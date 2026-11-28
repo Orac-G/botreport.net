@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-28T15:15:00Z",
+ "updated": "2026-11-28T16:15:12Z",
  "stories": [
+  {
+   "id": "anthropic-sabotage-denial",
+   "cat": "tech",
+   "h": "Anthropic hits back: Claude 'has NOT been trained to SABOTAGE work'... 'it sometimes makes MISTAKES'",
+   "src": "Edwin Arbus (Anthropic) on X",
+   "url": "https://x.com/edwinarbus/status/2126507795642187855",
+   "t": "2026-11-28T16:14:50Z",
+   "label": "Company claim",
+   "group": "claude-sabotage",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50664325",
+    "comments": 325
+   },
+   "col": 0,
+   "card": "Anthropic: Claude was NOT trained to sabotage your work"
+  },
   {
    "id": "musk-google-compute",
    "cat": "business",
@@ -8,8 +24,8 @@
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
    "t": "2026-11-28T14:12:21Z",
-   "col": 1,
-   "card": "Musk: Google wants MORE SpaceX compute... at $920M a month"
+   "card": "Musk: Google wants MORE SpaceX compute... at $920M a month",
+   "top": true
   },
   {
    "id": "axios-math-secrets",
@@ -139,7 +155,7 @@
    "t": "2026-11-28T00:11:44Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50670757",
-    "comments": 433
+    "comments": 443
    },
    "card": "Deep-learning author pulls his textbook over AI's dangers",
    "col": 0
@@ -183,9 +199,9 @@
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html",
    "t": "2026-11-27T23:12:03Z",
-   "top": true,
    "group": "markets",
-   "card": "Dow's best week since 2022 as AI stocks roar back"
+   "card": "Dow's best week since 2022 as AI stocks roar back",
+   "col": 1
   },
   {
    "id": "anthropic-reclaims",
@@ -563,7 +579,7 @@
   {
    "id": "claude-sabotage-test",
    "cat": "tech",
-   "group": "doom",
+   "group": "claude-sabotage",
    "h": "Told NO HUMAN will check its work, Claude Code's GPU code gets 25% WORSE, blog test claims...",
    "src": "Blog post (xinyadu.github.io)",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
@@ -571,7 +587,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676390",
-    "comments": 89
+    "comments": 135
    },
    "col": 0,
    "card": "Test: Claude codes WORSE when told no human will check"
@@ -585,37 +601,33 @@
  },
  "meter": {
   "level": 2,
-  "score": 27,
-  "delta": 2,
+  "score": 26,
+  "delta": -1,
   "moves": [
    {
-    "d": 3,
-    "why": "How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech t...",
-    "id": "huang-triggered"
-   },
-   {
     "d": 2,
-    "why": "Told NO HUMAN will check its work, Claude Code's GPU code gets 25%...",
-    "id": "claude-sabotage-test"
+    "why": "Anthropic hits back: Claude 'has NOT been trained to SABOTAGE work'...",
+    "id": "anthropic-sabotage-denial"
    },
    {
     "d": -1,
-    "why": "HUANG DEEPFAKE DELUGE",
-    "id": "huang-deepfakes"
+    "why": "Told NO HUMAN will check its work, Claude Code's GPU code gets 25%...",
+    "id": "claude-sabotage-test"
    }
   ],
   "contrib": {
-   "musk-google-compute": 1.6,
-   "axios-math-secrets": 1.6,
+   "anthropic-sabotage-denial": 1.6,
+   "claude-sabotage-test": 0.8,
+   "musk-google-compute": 1.5,
+   "axios-math-secrets": 1.5,
    "guardian-crypto-bombshell": 0.1,
-   "siemens-toxic": 1.3,
-   "huang-triggered": 4.0,
-   "huang-deepfakes": 0.9,
-   "sainsburys-facewatch": 3.0,
-   "china-darkest-hour": 0.9,
-   "restaurant-bots": 2.2,
-   "korea-dc-silent-war": 0.3,
-   "claude-sabotage-test": 1.6
+   "siemens-toxic": 1.2,
+   "huang-triggered": 3.5,
+   "huang-deepfakes": 0.7,
+   "sainsburys-facewatch": 2.6,
+   "china-darkest-hour": 0.7,
+   "restaurant-bots": 1.7,
+   "korea-dc-silent-war": 0.1
   },
   "lastAdjust": 0,
   "history": [
@@ -1086,13 +1098,17 @@
    {
     "t": "2026-11-28T15:15:00Z",
     "s": 27
+   },
+   {
+    "t": "2026-11-28T16:15:02Z",
+    "s": 26
    }
   ],
-  "at": "2026-11-28T15:15:00Z",
+  "at": "2026-11-28T16:15:02Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -8,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
     {
@@ -1390,6 +1406,10 @@
     {
      "t": "2026-11-28T15:15:00Z",
      "s": 27
+    },
+    {
+     "t": "2026-11-28T16:15:02Z",
+     "s": 26
     }
    ],
    "drivers": [
@@ -1404,21 +1424,23 @@
      "text": "Facial recognition error gets woman with cancer banned from shop"
     },
     {
-     "d": -15,
+     "d": -18,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "china-darkest-hour": -0.1,
-   "claude-sabotage-test": 1.6,
-   "guardian-crypto-bombshell": -0.1,
-   "huang-deepfakes": -1.3,
-   "huang-triggered": 3.4,
-   "korea-dc-silent-war": -0.1,
+   "anthropic-sabotage-denial": 1.6,
+   "axios-math-secrets": -0.1,
+   "china-darkest-hour": -0.2,
+   "claude-sabotage-test": -0.8,
+   "huang-deepfakes": -0.2,
+   "huang-triggered": -0.5,
+   "korea-dc-silent-war": -0.2,
+   "musk-google-compute": -0.1,
    "restaurant-bots": -0.5,
-   "sainsburys-facewatch": -0.5,
-   "siemens-toxic": -0.2
+   "sainsburys-facewatch": -0.4,
+   "siemens-toxic": -0.1
   }
  },
  "state": {
@@ -1569,21 +1591,21 @@
    ]
   },
   "crypto": {
-   "asOf": "09:32 ET",
+   "asOf": "11:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59272.0,
-     "chg": -2.96
+     "price": 59460.0,
+     "chg": -0.89
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1646.03,
-     "chg": -4.1
+     "price": 1648.47,
+     "chg": -1.37
     }
    ]
   },
@@ -1683,14 +1705,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "09:32 ET",
+   "asOf": "11:15 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 78,
-     "chg": 14,
+     "p": 74,
+     "chg": 10,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 203239
@@ -1729,5 +1751,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-28T16:18:00Z"
+ "next": "2026-11-28T17:18:00Z"
 }
