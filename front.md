@@ -17,6 +17,7 @@ Updated Saturday, November 28, 2026, 14:15 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [AI Girlfriend Spending A Lot Of Time With AI Personal Trainer](https://theonion.com/ai-girlfriend-spending-a-lot-of-time-with-ai-personal-trainer/) (The Onion · Humor)
 - [AI-boosted readers BURY Donald Knuth in error reports... so he STOPS reading them](https://cs.stanford.edu/~knuth/moratorium.html) (Donald Knuth (Stanford))
 - [Vitalik Buterin: Contra Scott on SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html) (Vitalik Buterin (blog) · Opinion)
 - [Simon Willison: Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) (Simon Willison · Opinion)
