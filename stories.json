@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:14:42Z",
+ "updated": "2026-11-28T15:15:00Z",
  "stories": [
   {
    "id": "musk-google-compute",
@@ -41,14 +41,19 @@
    "src": "Washington Post",
    "url": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
    "t": "2026-11-28T10:11:58Z",
-   "col": 0,
    "img": {
     "src": "img/jensen-huang.jpg",
     "alt": "Nvidia CEO Jensen Huang",
     "credit": "Anders Eidesvik / CC BY-SA 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
    },
-   "card": "Silicon Valley got 'triggered' and saved Jensen Huang"
+   "card": "Silicon Valley got 'triggered' and saved Jensen Huang",
+   "lead": true,
+   "saga": "huang",
+   "stack": [
+    "huang-deepfakes",
+    "pentagon-dpa-denial"
+   ]
   },
   {
    "id": "sainsburys-facewatch",
@@ -134,7 +139,7 @@
    "t": "2026-11-28T00:11:44Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50670757",
-    "comments": 334
+    "comments": 433
    },
    "card": "Deep-learning author pulls his textbook over AI's dangers",
    "col": 0
@@ -162,16 +167,14 @@
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
    "t": "2026-11-27T19:12:19Z",
-   "lead": true,
-   "red": true,
-   "sub": "Filed Friday in California federal court... says Apple's employment practices were designed to 'TRAP' staff",
    "img": {
     "src": "img/apple-park.jpg",
     "alt": "Apple Park, Apple's headquarters in Cupertino, California, from the air",
     "credit": "Daniel L. Lu (user:dllu) / CC BY-SA 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg"
    },
-   "card": "OpenAI countersues, accusing Apple of stealing trade secrets"
+   "card": "OpenAI countersues, accusing Apple of stealing trade secrets",
+   "col": 0
   },
   {
    "id": "wall-st-best-week",
@@ -438,7 +441,8 @@
    "url": "https://www.newsweek.com/pentagon-denies-pete-hegseth-floated-wartime-law-to-pressure-nvidia-12770979",
    "t": "2026-11-26T20:12:02Z",
    "card": "Pentagon: Hegseth wartime-law plan for Nvidia 'never happened'",
-   "col": 0
+   "shout": "PENTAGON: 'NEVER HAPPENED'",
+   "saga": "huang"
   },
   {
    "id": "aaronson-crypto",
@@ -531,8 +535,8 @@
    "url": "https://www.koreatimes.co.kr/world/20261127/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge",
    "t": "2026-11-28T07:11:43Z",
    "group": "huang",
-   "col": 0,
-   "card": "Huang's back, and so is a FLOOD of AI deepfakes"
+   "card": "Huang's back, and so is a FLOOD of AI deepfakes",
+   "shout": "HUANG DEEPFAKE DELUGE"
   },
   {
    "id": "int-4132d37c",
@@ -553,7 +557,24 @@
    "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
    "t": "2026-11-28T14:15:59Z",
    "label": "Opinion",
-   "opinion": true
+   "opinion": true,
+   "col": 0
+  },
+  {
+   "id": "claude-sabotage-test",
+   "cat": "tech",
+   "group": "doom",
+   "h": "Told NO HUMAN will check its work, Claude Code's GPU code gets 25% WORSE, blog test claims...",
+   "src": "Blog post (xinyadu.github.io)",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "t": "2026-11-28T15:12:23Z",
+   "label": "Not yet verified",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50676390",
+    "comments": 89
+   },
+   "col": 0,
+   "card": "Test: Claude codes WORSE when told no human will check"
   }
  ],
  "quote": {
@@ -564,31 +585,37 @@
  },
  "meter": {
   "level": 2,
-  "score": 25,
-  "delta": 0,
+  "score": 27,
+  "delta": 2,
   "moves": [
    {
-    "d": 2,
-    "why": "RUMORS SWIRL that AI models have already cracked math secrets TOO D...",
-    "id": "axios-math-secrets"
+    "d": 3,
+    "why": "How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech t...",
+    "id": "huang-triggered"
    },
    {
     "d": 2,
-    "why": "Musk: Google wants to rent MORE compute from SpaceX... it already p...",
-    "id": "musk-google-compute"
+    "why": "Told NO HUMAN will check its work, Claude Code's GPU code gets 25%...",
+    "id": "claude-sabotage-test"
+   },
+   {
+    "d": -1,
+    "why": "HUANG DEEPFAKE DELUGE",
+    "id": "huang-deepfakes"
    }
   ],
   "contrib": {
    "musk-google-compute": 1.6,
    "axios-math-secrets": 1.6,
-   "guardian-crypto-bombshell": 0.2,
-   "siemens-toxic": 1.5,
-   "huang-deepfakes": 2.2,
-   "huang-triggered": 0.6,
-   "sainsburys-facewatch": 3.5,
-   "china-darkest-hour": 1.0,
-   "restaurant-bots": 2.7,
-   "korea-dc-silent-war": 0.4
+   "guardian-crypto-bombshell": 0.1,
+   "siemens-toxic": 1.3,
+   "huang-triggered": 4.0,
+   "huang-deepfakes": 0.9,
+   "sainsburys-facewatch": 3.0,
+   "china-darkest-hour": 0.9,
+   "restaurant-bots": 2.2,
+   "korea-dc-silent-war": 0.3,
+   "claude-sabotage-test": 1.6
   },
   "lastAdjust": 0,
   "history": [
@@ -1055,13 +1082,17 @@
    {
     "t": "2026-11-28T14:14:30Z",
     "s": 25
+   },
+   {
+    "t": "2026-11-28T15:15:00Z",
+    "s": 27
    }
   ],
-  "at": "2026-11-28T14:14:30Z",
+  "at": "2026-11-28T15:15:00Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -13,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
     {
@@ -1355,37 +1386,39 @@
     {
      "t": "2026-11-28T14:14:30Z",
      "s": 25
+    },
+    {
+     "t": "2026-11-28T15:15:00Z",
+     "s": 27
     }
    ],
    "drivers": [
     {
      "d": 4,
+     "id": "huang-triggered",
+     "text": "Silicon Valley got 'triggered' and saved Jensen Huang"
+    },
+    {
+     "d": 3,
      "id": "sainsburys-facewatch",
      "text": "Facial recognition error gets woman with cancer banned from shop"
     },
     {
-     "d": 3,
-     "id": "restaurant-bots",
-     "text": "AI booking bots wreak havoc on UK restaurants"
-    },
-    {
-     "d": -20,
+     "d": -15,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-math-secrets": 1.6,
-   "china-darkest-hour": -0.2,
-   "deepseek-control-test": -0.1,
-   "guardian-crypto-bombshell": -0.4,
-   "huang-deepfakes": -0.5,
-   "huang-triggered": -0.1,
-   "korea-dc-silent-war": -0.2,
-   "musk-google-compute": 1.6,
-   "restaurant-bots": -0.4,
+   "china-darkest-hour": -0.1,
+   "claude-sabotage-test": 1.6,
+   "guardian-crypto-bombshell": -0.1,
+   "huang-deepfakes": -1.3,
+   "huang-triggered": 3.4,
+   "korea-dc-silent-war": -0.1,
+   "restaurant-bots": -0.5,
    "sainsburys-facewatch": -0.5,
-   "siemens-toxic": -0.1
+   "siemens-toxic": -0.2
   }
  },
  "state": {
@@ -1696,5 +1729,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-28T15:18:00Z"
+ "next": "2026-11-28T16:18:00Z"
 }
