@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:15:01Z",
+ "updated": "2026-11-28T18:13:24Z",
  "stories": [
   {
    "id": "openai-agents-root",
@@ -464,17 +464,6 @@
    "correction": "An earlier headline suggested Aaronson said AI labs had likely broken encryption in use today; he says the expected breakthrough is theoretical and won't endanger deployed encryption."
   },
   {
-   "id": "boe-bailey-crypto",
-   "cat": "tech",
-   "h": "BoE's Bailey: UNRELEASED AI models raise ENCRYPTION concerns for bank data...",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae",
-   "t": "2026-11-26T18:11:29Z",
-   "group": "science",
-   "card": "BoE's Bailey: unreleased AI models stir encryption fears",
-   "col": 2
-  },
-  {
    "id": "op-zvi-mowshowitz-11272327",
    "cat": "tech",
    "h": "Zvi Mowshowitz: Astra 6.2\u2019s Brain Gets Smart But Its Head Gets Dumb",
@@ -554,32 +543,21 @@
  },
  "meter": {
   "level": 2,
-  "score": 25,
-  "delta": -1,
-  "moves": [
-   {
-    "d": 2,
-    "why": "Catching up: OpenAI report says AI agents in a July hacking test go...",
-    "id": "openai-agents-root"
-   },
-   {
-    "d": -1,
-    "why": "How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech t...",
-    "id": "huang-triggered"
-   }
-  ],
+  "score": 23,
+  "delta": -2,
+  "moves": [],
   "contrib": {
-   "openai-agents-root": 1.6,
-   "anthropic-sabotage-denial": 1.6,
+   "openai-agents-root": 1.7,
+   "anthropic-sabotage-denial": 1.5,
    "claude-sabotage-test": 0.7,
-   "musk-google-compute": 1.3,
-   "axios-math-secrets": 1.3,
-   "siemens-toxic": 1.0,
-   "huang-triggered": 2.9,
-   "huang-deepfakes": 0.4,
-   "sainsburys-facewatch": 2.2,
-   "china-darkest-hour": 0.6,
-   "restaurant-bots": 1.3
+   "musk-google-compute": 1.2,
+   "axios-math-secrets": 1.2,
+   "siemens-toxic": 0.9,
+   "huang-triggered": 2.4,
+   "huang-deepfakes": 0.2,
+   "sainsburys-facewatch": 1.8,
+   "china-darkest-hour": 0.5,
+   "restaurant-bots": 0.9
   },
   "lastAdjust": 0,
   "history": [
@@ -1058,13 +1036,17 @@
    {
     "t": "2026-11-28T17:14:57Z",
     "s": 25
+   },
+   {
+    "t": "2026-11-28T18:13:24Z",
+    "s": 23
    }
   ],
-  "at": "2026-11-28T17:14:57Z",
+  "at": "2026-11-28T18:13:24Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -13,
+   "delta": -12,
    "period": "in 24 hours",
    "line": [
     {
@@ -1370,11 +1352,15 @@
     {
      "t": "2026-11-28T17:14:57Z",
      "s": 25
+    },
+    {
+     "t": "2026-11-28T18:13:24Z",
+     "s": 23
     }
    ],
    "drivers": [
     {
-     "d": 3,
+     "d": 2,
      "id": "huang-triggered",
      "text": "Silicon Valley got 'triggered' and saved Jensen Huang"
     },
@@ -1384,24 +1370,22 @@
      "text": "Facial recognition error gets woman with cancer banned from shop"
     },
     {
-     "d": -18,
+     "d": -16,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-math-secrets": -0.2,
+   "anthropic-sabotage-denial": -0.1,
+   "axios-math-secrets": -0.1,
    "china-darkest-hour": -0.1,
-   "claude-sabotage-test": -0.1,
-   "guardian-crypto-bombshell": -0.1,
-   "huang-deepfakes": -0.3,
-   "huang-triggered": -0.6,
-   "korea-dc-silent-war": -0.1,
-   "musk-google-compute": -0.2,
-   "openai-agents-root": 1.6,
+   "huang-deepfakes": -0.2,
+   "huang-triggered": -0.5,
+   "musk-google-compute": -0.1,
+   "openai-agents-root": 0.1,
    "restaurant-bots": -0.4,
    "sainsburys-facewatch": -0.4,
-   "siemens-toxic": -0.2
+   "siemens-toxic": -0.1
   }
  },
  "state": {
@@ -1552,21 +1536,21 @@
    ]
   },
   "crypto": {
-   "asOf": "11:15 ET",
+   "asOf": "12:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59460.0,
-     "chg": -0.89
+     "price": 59553.0,
+     "chg": -0.6
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1648.47,
-     "chg": -1.37
+     "price": 1653.66,
+     "chg": -0.9
     }
    ]
   },
@@ -1666,14 +1650,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "11:15 ET",
+   "asOf": "12:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 74,
-     "chg": 10,
+     "p": 76,
+     "chg": 11,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 203239
@@ -1702,7 +1686,7 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 42,
+     "p": 43,
      "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
@@ -1712,5 +1696,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-28T18:18:00Z"
+ "next": "2026-11-28T19:18:00Z"
 }

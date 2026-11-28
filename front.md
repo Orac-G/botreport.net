@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, November 28, 2026, 12:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, November 28, 2026, 13:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -56,7 +56,6 @@ Updated Saturday, November 28, 2026, 12:15 ET. Every headline links to the origi
 - [Stanford physicist proposes a QUANTUM THEORY OF GRAVITY... built partly with GPT-6 Astra](https://arxiv.org/abs/2611.34924) (arXiv · Preprint)
 - [Pentagon official on WaPo's Hegseth WARTIME LAW report for Nvidia: it 'NEVER HAPPENED'...](https://www.newsweek.com/pentagon-denies-pete-hegseth-floated-wartime-law-to-pressure-nvidia-12770979) (Newsweek)
 - [Scott Aaronson: AI labs will soon unveil a 'MAJOR BREAKTHROUGH' in cryptanalysis... but one he says won't endanger today's encryption](https://scottaaronson.blog/?p=10387) (Shtetl-Optimized (Scott Aaronson) · Opinion · Corrected: An earlier headline suggested Aaronson said AI labs had likely broken encryption in use today; he says the expected breakthrough is theoretical and won't endanger deployed encryption.)
-- [BoE's Bailey: UNRELEASED AI models raise ENCRYPTION concerns for bank data...](https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae) (Financial Times)
 
 ## Quote of the Day
 
@@ -65,15 +64,15 @@ Updated Saturday, November 28, 2026, 12:15 ET. Every headline links to the origi
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **25/100, Restless (level 2 of 5), down 13 in 24 hours.**
+How nervous should humanity be about AI today? **23/100, Restless (level 2 of 5), down 12 in 24 hours.**
 
 What moved it:
 
-- Silicon Valley got 'triggered' and saved Jensen Huang (+3)
+- Silicon Valley got 'triggered' and saved Jensen Huang (+2)
 - Facial recognition error gets woman with cancer banned from shop (+2)
-- Older stories cooling off (-18)
+- Older stories cooling off (-16)
 
-Last 24 hours: 39 at 15:14 ET, 30 at 18:14 ET, 27 at 21:31 ET, 23 at 00:14 ET, 26 at 03:13 ET, 27 at 06:13 ET, 25 at 09:14 ET, 25 at 12:14 ET.
+Last 24 hours: 35 at 13:13 ET, 36 at 16:13 ET, 30 at 19:14 ET, 25 at 22:14 ET, 21 at 01:13 ET, 26 at 04:13 ET, 26 at 07:15 ET, 27 at 10:15 ET, 23 at 13:13 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
