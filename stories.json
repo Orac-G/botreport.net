@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-28T21:14:26Z",
+ "updated": "2026-11-28T22:13:36Z",
  "stories": [
+  {
+   "id": "trump-sec-si",
+   "cat": "politics",
+   "h": "Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?",
+   "src": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
+   "t": "2026-11-28T22:13:36Z",
+   "top": true,
+   "label": "Not yet verified",
+   "card": "Trump: SEC will make 'SUPER INTELLIGENCE' mandatory",
+   "added": "2026-11-28T22:13:43Z"
+  },
   {
    "id": "hf-gguf-malware",
    "cat": "tech",
@@ -11,7 +23,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676752",
-    "comments": 62
+    "comments": 69
    },
    "col": 2,
    "card": "Researcher: AI models on Hugging Face hid MALWARE",
@@ -215,8 +227,8 @@
    "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/",
    "t": "2026-11-28T01:11:56Z",
    "card": "Japan moves to put PENALTIES into its AI law",
-   "top": true,
-   "added": "2026-11-28T01:11:56Z"
+   "added": "2026-11-28T01:11:56Z",
+   "col": 2
   },
   {
    "id": "nielsen-pulls-book",
@@ -602,7 +614,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676390",
-    "comments": 281
+    "comments": 301
    },
    "col": 0,
    "card": "Test: Claude codes WORSE when told no human will check",
@@ -666,30 +678,29 @@
  "meter": {
   "level": 1,
   "score": 19,
-  "delta": -5,
+  "delta": 0,
   "moves": [
    {
-    "d": -5,
-    "why": "Donald Knuth: Moratorium",
-    "id": "knuth-moratorium"
+    "d": 2,
+    "why": "Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'....",
+    "id": "trump-sec-si"
    },
    {
-    "d": 2,
-    "why": "Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOA...",
-    "id": "hf-gguf-malware"
+    "d": -1,
+    "why": "How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech t...",
+    "id": "huang-triggered"
    }
   ],
   "contrib": {
+   "trump-sec-si": 1.7,
    "hf-gguf-malware": 1.7,
-   "collegeboard-ai-hack": 1.7,
-   "openai-agents-root": 1.2,
-   "anthropic-sabotage-denial": 1.1,
-   "claude-sabotage-test": 0.5,
-   "musk-google-compute": 0.8,
-   "axios-math-secrets": 0.8,
-   "siemens-toxic": 0.5,
-   "huang-triggered": 0.6,
-   "sainsburys-facewatch": 0.4
+   "collegeboard-ai-hack": 1.6,
+   "openai-agents-root": 1.1,
+   "anthropic-sabotage-denial": 0.9,
+   "claude-sabotage-test": 0.4,
+   "musk-google-compute": 0.6,
+   "axios-math-secrets": 0.6,
+   "siemens-toxic": 0.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1184,13 +1195,17 @@
    {
     "t": "2026-11-28T21:14:26Z",
     "s": 19
+   },
+   {
+    "t": "2026-11-28T22:13:36Z",
+    "s": 19
    }
   ],
-  "at": "2026-11-28T21:14:26Z",
+  "at": "2026-11-28T22:13:36Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -17,
+   "delta": -14,
    "period": "in 24 hours",
    "line": [
     {
@@ -1512,37 +1527,40 @@
     {
      "t": "2026-11-28T21:14:26Z",
      "s": 19
+    },
+    {
+     "t": "2026-11-28T22:13:36Z",
+     "s": 19
     }
    ],
    "drivers": [
-    {
-     "d": 2,
-     "id": "collegeboard-ai-hack",
-     "text": "College Board says it's probing a possible AI HACK"
-    },
     {
      "d": 2,
      "id": "hf-gguf-malware",
      "text": "Researcher: AI models on Hugging Face hid MALWARE"
     },
     {
-     "d": -21,
+     "d": 2,
+     "id": "trump-sec-si",
+     "text": "Trump: SEC will make 'SUPER INTELLIGENCE' mandatory"
+    },
+    {
+     "d": -18,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sabotage-denial": -0.1,
-   "axios-math-secrets": -0.1,
-   "china-darkest-hour": -0.1,
-   "collegeboard-ai-hack": 0.1,
-   "hf-gguf-malware": 1.7,
-   "huang-triggered": -0.5,
-   "knuth-moratorium": -4.9,
-   "musk-google-compute": -0.1,
+   "anthropic-sabotage-denial": -0.2,
+   "axios-math-secrets": -0.2,
+   "claude-sabotage-test": -0.1,
+   "collegeboard-ai-hack": -0.1,
+   "huang-triggered": -0.6,
+   "musk-google-compute": -0.2,
    "openai-agents-root": -0.1,
-   "sainsburys-facewatch": -0.5,
-   "siemens-toxic": -0.1
+   "sainsburys-facewatch": -0.4,
+   "siemens-toxic": -0.2,
+   "trump-sec-si": 1.7
   }
  },
  "state": {
@@ -1853,5 +1871,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-28T22:18:00Z"
+ "next": "2026-11-28T23:18:00Z"
 }
