@@ -17,6 +17,7 @@ Updated Saturday, November 28, 2026, 09:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'](https://drive.google.com/file/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view) (Situational Awareness LP (investor letter) · Interesting)
 - [Musk: Google wants to rent MORE compute from SpaceX... it already pays $920 MILLION A MONTH](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html) (CNBC)
 - [RUMORS SWIRL that AI models have already cracked math secrets TOO DANGEROUS TO PUBLISH...](https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np) (Axios · Not yet verified)
 - [Siemens automation chief: Silicon Valley's AI jobs story was 'pretty TOXIC AND SELF-SERVING'...](https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/) (Fortune)
