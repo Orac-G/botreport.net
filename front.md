@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, November 28, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, November 28, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, November 28, 2026, 14:15 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [College Board says it's investigating a possible AI HACK... 'took IMMEDIATE ACTION' to protect users](https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/) (Washington Post · Not yet verified)
 - [AI Girlfriend Spending A Lot Of Time With AI Personal Trainer](https://theonion.com/ai-girlfriend-spending-a-lot-of-time-with-ai-personal-trainer/) (The Onion · Humor)
 - [AI-boosted readers BURY Donald Knuth in error reports... so he STOPS reading them](https://cs.stanford.edu/~knuth/moratorium.html) (Donald Knuth (Stanford))
 - [Vitalik Buterin: Contra Scott on SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html) (Vitalik Buterin (blog) · Opinion)
@@ -68,15 +69,15 @@ Updated Saturday, November 28, 2026, 14:15 ET. Every headline links to the origi
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **25/100, Restless (level 2 of 5), down 17 in 24 hours.**
+How nervous should humanity be about AI today? **23/100, Restless (level 2 of 5), down 16 in 24 hours.**
 
 What moved it:
 
 - AI-fuelled error reports BURY Donald Knuth (+5)
-- Silicon Valley got 'triggered' and saved Jensen Huang (+2)
-- Older stories cooling off (-24)
+- OpenAI: test agents got ROOT on its own clusters in July (+1)
+- Older stories cooling off (-22)
 
-Last 24 hours: 42 at 14:15 ET, 33 at 17:13 ET, 29 at 20:13 ET, 22 at 23:13 ET, 23 at 02:13 ET, 29 at 05:14 ET, 25 at 08:15 ET, 26 at 11:15 ET, 25 at 14:15 ET.
+Last 24 hours: 39 at 15:14 ET, 30 at 18:14 ET, 27 at 21:31 ET, 23 at 00:14 ET, 26 at 03:13 ET, 27 at 06:13 ET, 25 at 09:14 ET, 25 at 12:14 ET, 23 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
