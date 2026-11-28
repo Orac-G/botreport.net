@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:13:36Z",
+ "updated": "2026-11-28T23:13:27Z",
  "stories": [
   {
    "id": "trump-sec-si",
@@ -23,7 +23,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676752",
-    "comments": 69
+    "comments": 75
    },
    "col": 2,
    "card": "Researcher: AI models on Hugging Face hid MALWARE",
@@ -240,7 +240,7 @@
    "t": "2026-11-28T00:11:44Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50670757",
-    "comments": 475
+    "comments": 487
    },
    "card": "Deep-learning author pulls his textbook over AI's dangers",
    "col": 0,
@@ -614,7 +614,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676390",
-    "comments": 301
+    "comments": 326
    },
    "col": 0,
    "card": "Test: Claude codes WORSE when told no human will check",
@@ -677,30 +677,19 @@
  },
  "meter": {
   "level": 1,
-  "score": 19,
-  "delta": 0,
-  "moves": [
-   {
-    "d": 2,
-    "why": "Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'....",
-    "id": "trump-sec-si"
-   },
-   {
-    "d": -1,
-    "why": "How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech t...",
-    "id": "huang-triggered"
-   }
-  ],
+  "score": 18,
+  "delta": -1,
+  "moves": [],
   "contrib": {
    "trump-sec-si": 1.7,
-   "hf-gguf-malware": 1.7,
-   "collegeboard-ai-hack": 1.6,
-   "openai-agents-root": 1.1,
-   "anthropic-sabotage-denial": 0.9,
-   "claude-sabotage-test": 0.4,
-   "musk-google-compute": 0.6,
-   "axios-math-secrets": 0.6,
-   "siemens-toxic": 0.3
+   "hf-gguf-malware": 1.6,
+   "collegeboard-ai-hack": 1.4,
+   "openai-agents-root": 1.0,
+   "anthropic-sabotage-denial": 0.8,
+   "claude-sabotage-test": 0.3,
+   "musk-google-compute": 0.5,
+   "axios-math-secrets": 0.5,
+   "siemens-toxic": 0.2
   },
   "lastAdjust": 0,
   "history": [
@@ -1199,13 +1188,17 @@
    {
     "t": "2026-11-28T22:13:36Z",
     "s": 19
+   },
+   {
+    "t": "2026-11-28T23:13:27Z",
+    "s": 18
    }
   ],
-  "at": "2026-11-28T22:13:36Z",
+  "at": "2026-11-28T23:13:27Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -14,
+   "delta": -12,
    "period": "in 24 hours",
    "line": [
     {
@@ -1531,36 +1524,38 @@
     {
      "t": "2026-11-28T22:13:36Z",
      "s": 19
+    },
+    {
+     "t": "2026-11-28T23:13:27Z",
+     "s": 18
     }
    ],
    "drivers": [
-    {
-     "d": 2,
-     "id": "hf-gguf-malware",
-     "text": "Researcher: AI models on Hugging Face hid MALWARE"
-    },
     {
      "d": 2,
      "id": "trump-sec-si",
      "text": "Trump: SEC will make 'SUPER INTELLIGENCE' mandatory"
     },
     {
-     "d": -18,
+     "d": 2,
+     "id": "hf-gguf-malware",
+     "text": "Researcher: AI models on Hugging Face hid MALWARE"
+    },
+    {
+     "d": -16,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sabotage-denial": -0.2,
-   "axios-math-secrets": -0.2,
+   "anthropic-sabotage-denial": -0.1,
+   "axios-math-secrets": -0.1,
    "claude-sabotage-test": -0.1,
-   "collegeboard-ai-hack": -0.1,
-   "huang-triggered": -0.6,
-   "musk-google-compute": -0.2,
+   "collegeboard-ai-hack": -0.2,
+   "hf-gguf-malware": -0.1,
+   "musk-google-compute": -0.1,
    "openai-agents-root": -0.1,
-   "sainsburys-facewatch": -0.4,
-   "siemens-toxic": -0.2,
-   "trump-sec-si": 1.7
+   "siemens-toxic": -0.1
   }
  },
  "state": {
@@ -1711,21 +1706,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:14 ET",
+   "asOf": "17:57 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59300.0,
-     "chg": -0.83
+     "price": 59348.0,
+     "chg": -0.72
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1645.71,
-     "chg": -1.2
+     "price": 1645.11,
+     "chg": -0.69
     }
    ]
   },
@@ -1825,14 +1820,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:14 ET",
+   "asOf": "17:57 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 73,
-     "chg": 8,
+     "p": 38,
+     "chg": -26,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 203239
@@ -1842,7 +1837,7 @@
      "q": "Open-source model ranked #1 on Arena by...?",
      "lead": "Dec 31, 2027",
      "p": 24,
-     "chg": 3,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/open-source-model-ranked-1-on-arena-by",
      "v24": 69618
@@ -1852,7 +1847,7 @@
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 78,
-     "chg": 2,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 68534
@@ -1871,5 +1866,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-28T23:18:00Z"
+ "next": "2026-11-29T00:18:00Z"
 }
