@@ -799,17 +799,12 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
       .filter((s) => beat === "new" || (!s.lead && !s.top && !stackIds.has(s.id)))
       .filter((s) => beat === "all" || (beat === "new" ? forYou.has(s.id) : s.cat === beat))
       .sort(byNewest);
-    // Stories sharing a "group" stay together as one block; everything else is a block of one.
-    const units = [], groups = new Map();
-    list.forEach((s) => {
-      if (s.group) {
-        if (!groups.has(s.group)) { const u = []; groups.set(s.group, u); units.push(u); }
-        groups.get(s.group).push(s);
-      } else units.push([s]);
-    });
+    // Strictly newest-first in every column (founder, Nov. 28, 2026): each story is its own block. A "group" no
+    // longer pulls older stories up beside a newer one; it only keeps related stories in one column (columns.py).
+    const units = list.map((s) => [s]);
     // Blocks go out newest-first. The first three open the three columns (so each starts with a fresh story);
     // after that each block goes to the currently shortest column, so the columns end up about the same length.
-    // A divider goes around each group, and after every three single stories, as on Drudge.
+    // A divider goes after every three stories, as on Drudge.
     // At most two photos per column, for visual balance; later photos in a full column are simply not shown.
     const MAX_PHOTOS_PER_COL = 2;
     const state = cols.map(() => ({ n: 0, run: 0, prevGrouped: false, photos: 0, est: 0 }));
