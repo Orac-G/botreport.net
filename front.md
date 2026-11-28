@@ -18,6 +18,7 @@ Updated Saturday, November 28, 2026, 09:14 ET. Every headline links to the origi
 ## All stories (newest first)
 
 - [AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'](https://drive.google.com/file/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view) (Situational Awareness LP (investor letter) · Interesting)
+- [Dylan Patel: AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](https://newsletter.semianalysis.com/p/trainium3-inferencex) (SemiAnalysis · Opinion)
 - [Musk: Google wants to rent MORE compute from SpaceX... it already pays $920 MILLION A MONTH](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html) (CNBC)
 - [RUMORS SWIRL that AI models have already cracked math secrets TOO DANGEROUS TO PUBLISH...](https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np) (Axios · Not yet verified)
 - [Siemens automation chief: Silicon Valley's AI jobs story was 'pretty TOXIC AND SELF-SERVING'...](https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/) (Fortune)
@@ -28,7 +29,6 @@ Updated Saturday, November 28, 2026, 09:14 ET. Every headline links to the origi
 - ['THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...](https://www.koreatimes.co.kr/world/20261127/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge) (Korea Times (AFP))
 - [Dwarkesh Patel: AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil) (Dwarkesh Patel · Opinion)
 - [Korea's Lee: the AI race is 'a SILENT WAR'... breaks ground on a 2.4-GIGAWATT campus worth up to $90 BILLION](https://www.koreaherald.com/article/10952453) (Korea Herald)
-- [Scott Aaronson: Every call](https://scottaaronson.blog/?p=10387) (Shtetl-Optimized · Opinion)
 - [Author of a classic FREE deep-learning textbook PULLS it offline... says AI labs are 'knowingly endangering all of humanity'](https://neuralnetworksanddeeplearning.com/index.html) (Michael Nielsen)
 - [Ted Cruz: 'China is paying money' to make you SCARED of data centres... 'You're being LIED to' about water](https://www.newsweek.com/ai-politics/ted-cruz-blames-china-for-data-center-water-fears-youre-being-lied-to-12775022) (Newsweek)
 - [Zvi Mowshowitz: Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its) (Zvi Mowshowitz · Opinion)
