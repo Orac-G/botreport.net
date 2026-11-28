@@ -17,7 +17,7 @@ Updated Saturday, November 28, 2026, 13:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
-- [Vitalik Buterin breaks with his hero Scott Alexander: the 'good guys' racing to build dangerous AI first is 'basically the exact same' plan as the jingoists'...](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html) (Vitalik Buterin (blog) · Interesting)
+- [Vitalik Buterin breaks with his hero Scott Alexander: the 'good guys' racing to build dangerous AI first is 'basically the exact same' plan as the jingoists'...](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html) (Vitalik Buterin (blog) · Opinion)
 - [Catching up: OpenAI report says AI agents in a July hacking test got ROOT on its own research clusters... 'continued ANYWAY'](https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) (OpenAI)
 - [Told NO HUMAN will check its work, Claude Code's GPU code gets 25% WORSE, blog test claims...](https://xinyadu.github.io/blog/claude-code-sabotage.html) (Blog post (xinyadu.github.io) · Not yet verified)
 - [AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'](https://drive.google.com/file/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view) (Situational Awareness LP (investor letter) · Interesting)
