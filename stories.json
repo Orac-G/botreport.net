@@ -1,6 +1,35 @@
 {
- "updated": "2026-11-29T10:13:16Z",
+ "updated": "2026-11-29T11:13:36Z",
  "stories": [
+  {
+   "id": "feifei-war",
+   "cat": "military",
+   "h": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/",
+   "t": "2026-11-29T11:12:07Z",
+   "img": {
+    "src": "img/fei-fei-li.jpg",
+    "alt": "Fei-Fei Li speaking at AI for Good 2017",
+    "credit": "ITU Pictures / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg"
+   },
+   "col": 0,
+   "card": "Fei-Fei Li U-TURN: war 'WILL be using AI'",
+   "added": "2026-11-29T11:13:43Z"
+  },
+  {
+   "id": "claude-dwarf-planet",
+   "cat": "tech",
+   "h": "Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+   "t": "2026-11-29T11:12:07Z",
+   "label": "Not yet verified",
+   "top": true,
+   "card": "Claude-written code helps spot a possible DWARF PLANET",
+   "added": "2026-11-29T11:13:43Z"
+  },
   {
    "id": "hyundai-gpu-fund",
    "cat": "business",
@@ -80,7 +109,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676752",
-    "comments": 93
+    "comments": 94
    },
    "col": 2,
    "card": "Researcher: AI models on Hugging Face hid MALWARE",
@@ -145,8 +174,8 @@
     "comments": 328
    },
    "card": "Anthropic: Claude was NOT trained to sabotage your work",
-   "top": true,
-   "added": "2026-11-28T16:14:50Z"
+   "added": "2026-11-28T16:14:50Z",
+   "col": 0
   },
   {
    "id": "musk-google-compute",
@@ -323,7 +352,7 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg"
    },
    "card": "OpenAI countersues, accusing Apple of stealing trade secrets",
-   "col": 0,
+   "col": 1,
    "added": "2026-11-27T19:12:19Z"
   },
   {
@@ -503,7 +532,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676390",
-    "comments": 375
+    "comments": 384
    },
    "col": 0,
    "card": "Test: Claude codes WORSE when told no human will check",
@@ -565,10 +594,20 @@
   "day": "2026-11-28"
  },
  "meter": {
-  "level": 1,
-  "score": 18,
-  "delta": -1,
+  "level": 2,
+  "score": 24,
+  "delta": 6,
   "moves": [
+   {
+    "d": 7,
+    "why": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was '...",
+    "id": "feifei-war"
+   },
+   {
+    "d": 2,
+    "why": "Amateurs with CLAUDE-written code spot a possible hidden DWARF PLAN...",
+    "id": "claude-dwarf-planet"
+   },
    {
     "d": -1,
     "why": "Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... t...",
@@ -576,10 +615,12 @@
    }
   ],
   "contrib": {
-   "hyundai-gpu-fund": 1.7,
-   "deepmind-self-improve": 1.1,
-   "huang-hearings-week": 2.5,
-   "characterai-chat-auction": 2.4
+   "feifei-war": 6.6,
+   "claude-dwarf-planet": 1.6,
+   "hyundai-gpu-fund": 1.5,
+   "deepmind-self-improve": 0.9,
+   "huang-hearings-week": 1.8,
+   "characterai-chat-auction": 1.8
   },
   "lastAdjust": 0,
   "history": [
@@ -1126,13 +1167,17 @@
    {
     "t": "2026-11-29T10:13:16Z",
     "s": 18
+   },
+   {
+    "t": "2026-11-29T11:13:36Z",
+    "s": 24
    }
   ],
-  "at": "2026-11-29T10:13:16Z",
+  "at": "2026-11-29T11:13:36Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -11,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -1506,13 +1551,17 @@
     {
      "t": "2026-11-29T10:13:16Z",
      "s": 18
+    },
+    {
+     "t": "2026-11-29T11:13:36Z",
+     "s": 24
     }
    ],
    "drivers": [
     {
-     "d": 2,
-     "id": "huang-hearings-week",
-     "text": "Jensen's WEEK OF RECKONING: closed doors, then the Senate"
+     "d": 7,
+     "id": "feifei-war",
+     "text": "Fei-Fei Li U-TURN: war 'WILL be using AI'"
     },
     {
      "d": 2,
@@ -1520,16 +1569,18 @@
      "text": "Bankrupt Character.AI puts 21M users' chats UP FOR SALE"
     },
     {
-     "d": -15,
+     "d": -12,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "characterai-chat-auction": -0.4,
-   "deepmind-self-improve": -0.1,
-   "huang-hearings-week": -0.6,
-   "trump-sec-si": -0.2
+   "characterai-chat-auction": -0.6,
+   "claude-dwarf-planet": 1.6,
+   "deepmind-self-improve": -0.2,
+   "feifei-war": 6.6,
+   "huang-hearings-week": -0.7,
+   "hyundai-gpu-fund": -0.2
   }
  },
  "state": {
@@ -1840,5 +1891,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T11:18:00Z"
+ "next": "2026-11-29T12:18:00Z"
 }

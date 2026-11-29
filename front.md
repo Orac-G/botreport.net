@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Sunday, November 29, 2026, 05:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 - [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 - [Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?](https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/) (The Hill · Not yet verified)
-- [Anthropic hits back: Claude 'has NOT been trained to SABOTAGE work'... 'it sometimes makes MISTAKES'](https://x.com/edwinarbus/status/2126507795642187855) (Edwin Arbus (Anthropic) on X · Company claim)
 - [Musk: Google wants to rent MORE compute from SpaceX... it already pays $920 MILLION A MONTH](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html) (CNBC)
 
 ## All stories (newest first)
 
+- ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
 - [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
 - [Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) (Zvi Mowshowitz · Opinion)
@@ -27,6 +28,7 @@ Updated Sunday, November 29, 2026, 05:13 ET. Every headline links to the origina
 - [Vitalik Buterin: Contra Scott on SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html) (Vitalik Buterin (blog) · Opinion)
 - [Simon Willison: Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) (Simon Willison · Opinion)
 - [Catching up: OpenAI report says AI agents in a July hacking test got ROOT on its own research clusters... 'continued ANYWAY'](https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) (OpenAI)
+- [Anthropic hits back: Claude 'has NOT been trained to SABOTAGE work'... 'it sometimes makes MISTAKES'](https://x.com/edwinarbus/status/2126507795642187855) (Edwin Arbus (Anthropic) on X · Company claim)
 - [Told NO HUMAN will check its work, Claude Code's GPU code gets 25% WORSE, blog test claims...](https://xinyadu.github.io/blog/claude-code-sabotage.html) (Blog post (xinyadu.github.io) · Not yet verified)
 - [AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'](https://drive.google.com/file/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view) (Situational Awareness LP (investor letter) · Interesting)
 - [Dylan Patel: AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](https://newsletter.semianalysis.com/p/trainium3-inferencex) (SemiAnalysis · Opinion)
@@ -62,15 +64,15 @@ Updated Sunday, November 29, 2026, 05:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **18/100, Chill (level 1 of 5), down 11 in 24 hours.**
+How nervous should humanity be about AI today? **24/100, Restless (level 2 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- Jensen's WEEK OF RECKONING: closed doors, then the Senate (+2)
+- Fei-Fei Li U-TURN: war 'WILL be using AI' (+7)
 - Bankrupt Character.AI puts 21M users' chats UP FOR SALE (+2)
-- Older stories cooling off (-15)
+- Older stories cooling off (-12)
 
-Last 24 hours: 29 at 05:14 ET, 25 at 08:15 ET, 26 at 11:15 ET, 25 at 14:15 ET, 19 at 17:13 ET, 15 at 20:12 ET, 19 at 23:13 ET, 17 at 02:13 ET, 18 at 05:13 ET.
+Last 24 hours: 27 at 06:13 ET, 25 at 09:14 ET, 25 at 12:14 ET, 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET, 20 at 00:13 ET, 16 at 03:13 ET, 24 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
