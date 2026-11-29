@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, November 28, 2026, 20:12 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, November 28, 2026, 21:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Saturday, November 28, 2026, 20:12 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
+- [Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) (Zvi Mowshowitz · Opinion)
 - [Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOADS... one trick fools CODING AGENTS](https://malspark.com/blog/malicious-gguf-models-hugging-face/) (Malspark (researcher's scan) · Not yet verified)
 - [College Board says it's investigating a possible AI HACK... 'took IMMEDIATE ACTION' to protect users](https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/) (Washington Post · Not yet verified)
 - [AI Girlfriend Spending A Lot Of Time With AI Personal Trainer](https://theonion.com/ai-girlfriend-spending-a-lot-of-time-with-ai-personal-trainer/) (The Onion · Humor)
@@ -36,7 +38,6 @@ Updated Saturday, November 28, 2026, 20:12 ET. Every headline links to the origi
 - [Experts warn AI labs may be sitting on encryption 'BOMBSHELL'... that could cause GLOBAL CHAOS for banks and governments](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) (The Guardian · Not yet verified)
 - [Korea's Lee: the AI race is 'a SILENT WAR'... breaks ground on a 2.4-GIGAWATT campus worth up to $90 BILLION](https://www.koreaherald.com/article/10952453) (Korea Herald)
 - [DeepSeek orders an outside test of whether its V4 Pro model could ESCAPE HUMAN CONTROL...](https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai) (South China Morning Post)
-- [Scott Aaronson: Every call](https://scottaaronson.blog/?p=10387) (Shtetl-Optimized · Opinion)
 - [Japan to revise its AI law to bring in PENALTIES... bill headed for parliament](https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/) (Japan Times)
 - [Author of a classic FREE deep-learning textbook PULLS it offline... says AI labs are 'knowingly endangering all of humanity'](https://neuralnetworksanddeeplearning.com/index.html) (Michael Nielsen)
 - [Ted Cruz: 'China is paying money' to make you SCARED of data centres... 'You're being LIED to' about water](https://www.newsweek.com/ai-politics/ted-cruz-blames-china-for-data-center-water-fears-youre-being-lied-to-12775022) (Newsweek)
@@ -57,8 +58,6 @@ Updated Saturday, November 28, 2026, 20:12 ET. Every headline links to the origi
 - [UK nature watchdog OBJECTED to an AI datacentre... weeks later, ministers threatened to ABOLISH it](https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol) (The Guardian)
 - [1-GIGAWATT AI campus floated for outback cattle station at the heart of a High Court WATER FIGHT... green group: 'TONE-DEAF'](https://www.abc.net.au/news/2026-11-27/singleton-station-data-centre-proposal-water-licence-dispute/107429770) (ABC (Australia))
 - [After Apple boots it, AI companion Talkie goes DARK in Australia and the UK... 'One down, THOUSANDS to go'](https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834) (ABC (Australia))
-- [Trump: Jensen is EXCITED about his 'SECOND TERM' at Nvidia...](https://www.bloomberg.com/news/articles/2026-11-27/trump-jensen-huang-ceo-second-term-at-nvidia) (Bloomberg)
-- [Pentagon official on WaPo's Hegseth WARTIME LAW report for Nvidia: it 'NEVER HAPPENED'...](https://www.newsweek.com/pentagon-denies-pete-hegseth-floated-wartime-law-to-pressure-nvidia-12770979) (Newsweek)
 
 ## Quote of the Day
 
@@ -67,15 +66,15 @@ Updated Saturday, November 28, 2026, 20:12 ET. Every headline links to the origi
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **15/100, Chill (level 1 of 5), down 14 in 24 hours.**
+How nervous should humanity be about AI today? **16/100, Chill (level 1 of 5), down 11 in 24 hours.**
 
 What moved it:
 
+- Jensen's WEEK OF RECKONING: closed doors, then the Senate (+2)
 - Trump: SEC will make 'SUPER INTELLIGENCE' mandatory (+1)
-- Researcher: AI models on Hugging Face hid MALWARE (+1)
-- Older stories cooling off (-16)
+- Older stories cooling off (-14)
 
-Last 24 hours: 29 at 20:13 ET, 22 at 23:13 ET, 23 at 02:13 ET, 29 at 05:14 ET, 25 at 08:15 ET, 26 at 11:15 ET, 25 at 14:15 ET, 19 at 17:13 ET, 15 at 20:12 ET.
+Last 24 hours: 27 at 21:31 ET, 23 at 00:14 ET, 26 at 03:13 ET, 27 at 06:13 ET, 25 at 09:14 ET, 25 at 12:14 ET, 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

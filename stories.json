@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-29T01:12:45Z",
+ "updated": "2026-11-29T02:14:15Z",
  "stories": [
+  {
+   "id": "huang-hearings-week",
+   "cat": "politics",
+   "h": "Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC",
+   "src": "Korea Times (AFP)",
+   "url": "https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress",
+   "t": "2026-11-29T02:12:14Z",
+   "group": "huang",
+   "shout": "WEEK OF RECKONING",
+   "card": "Jensen's WEEK OF RECKONING: closed doors, then the Senate",
+   "added": "2026-11-29T02:14:19Z"
+  },
   {
    "id": "trump-sec-si",
    "cat": "politics",
@@ -144,8 +156,8 @@
    "lead": true,
    "saga": "huang",
    "stack": [
-    "huang-deepfakes",
-    "pentagon-dpa-denial"
+    "huang-hearings-week",
+    "huang-deepfakes"
    ],
    "added": "2026-11-28T10:11:58Z"
   },
@@ -473,39 +485,8 @@
    "url": "https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834",
    "t": "2026-11-27T04:13:09Z",
    "card": "AI companion Talkie goes dark in Australia and the UK",
-   "col": 1,
-   "added": "2026-11-27T04:13:09Z"
-  },
-  {
-   "id": "trump-huang-term",
-   "cat": "politics",
-   "group": "huang",
-   "h": "Trump: Jensen is EXCITED about his 'SECOND TERM' at Nvidia...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/trump-jensen-huang-ceo-second-term-at-nvidia",
-   "t": "2026-11-27T02:12:19Z",
-   "card": "Trump says Huang is excited about his 'second term'",
    "col": 0,
-   "img": {
-    "src": "img/donald-trump.jpg",
-    "alt": "President Donald Trump",
-    "credit": "Daniel Torok / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
-   },
-   "added": "2026-11-27T02:12:19Z"
-  },
-  {
-   "id": "pentagon-dpa-denial",
-   "cat": "politics",
-   "group": "huang-probe",
-   "h": "Pentagon official on WaPo's Hegseth WARTIME LAW report for Nvidia: it 'NEVER HAPPENED'...",
-   "src": "Newsweek",
-   "url": "https://www.newsweek.com/pentagon-denies-pete-hegseth-floated-wartime-law-to-pressure-nvidia-12770979",
-   "t": "2026-11-26T20:12:02Z",
-   "card": "Pentagon: Hegseth wartime-law plan for Nvidia 'never happened'",
-   "shout": "PENTAGON: 'NEVER HAPPENED'",
-   "saga": "huang",
-   "added": "2026-11-26T20:12:02Z"
+   "added": "2026-11-27T04:13:09Z"
   },
   {
    "id": "op-dwarkesh-patel-11280515",
@@ -597,18 +578,6 @@
    "added": "2026-11-28T18:14:47Z"
   },
   {
-   "id": "op-scott-aaronson-11280114",
-   "cat": "tech",
-   "h": "Scott Aaronson: Every call",
-   "src": "Shtetl-Optimized",
-   "url": "https://scottaaronson.blog/?p=10387",
-   "t": "2026-11-28T01:14:46Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-11-28T01:14:46Z"
-  },
-  {
    "id": "int-f0ef9e3d",
    "cat": "quirky",
    "h": "AI Girlfriend Spending A Lot Of Time With AI Personal Trainer",
@@ -619,6 +588,18 @@
    "interesting": true,
    "col": 1,
    "added": "2026-11-28T19:25:00Z"
+  },
+  {
+   "id": "op-zvi-mowshowitz-11290114",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
+   "t": "2026-11-29T01:14:09Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "added": "2026-11-29T02:14:19Z"
   }
  ],
  "quote": {
@@ -629,18 +610,23 @@
  },
  "meter": {
   "level": 1,
-  "score": 15,
-  "delta": -2,
-  "moves": [],
+  "score": 16,
+  "delta": 1,
+  "moves": [
+   {
+    "d": 2,
+    "why": "WEEK OF RECKONING",
+    "id": "huang-hearings-week"
+   }
+  ],
   "contrib": {
-   "trump-sec-si": 1.4,
-   "hf-gguf-malware": 1.3,
-   "collegeboard-ai-hack": 1.1,
-   "openai-agents-root": 0.6,
-   "anthropic-sabotage-denial": 0.5,
-   "claude-sabotage-test": 0.2,
-   "musk-google-compute": 0.2,
-   "axios-math-secrets": 0.2
+   "huang-hearings-week": 1.8,
+   "trump-sec-si": 1.3,
+   "hf-gguf-malware": 1.1,
+   "collegeboard-ai-hack": 1.0,
+   "openai-agents-root": 0.5,
+   "anthropic-sabotage-denial": 0.3,
+   "claude-sabotage-test": 0.1
   },
   "lastAdjust": 0,
   "history": [
@@ -1151,13 +1137,17 @@
    {
     "t": "2026-11-29T01:12:45Z",
     "s": 15
+   },
+   {
+    "t": "2026-11-29T02:14:07Z",
+    "s": 16
    }
   ],
-  "at": "2026-11-29T01:12:45Z",
+  "at": "2026-11-29T02:14:07Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -14,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
     {
@@ -1495,33 +1485,39 @@
     {
      "t": "2026-11-29T01:12:45Z",
      "s": 15
+    },
+    {
+     "t": "2026-11-29T02:14:07Z",
+     "s": 16
     }
    ],
    "drivers": [
+    {
+     "d": 2,
+     "id": "huang-hearings-week",
+     "text": "Jensen's WEEK OF RECKONING: closed doors, then the Senate"
+    },
     {
      "d": 1,
      "id": "trump-sec-si",
      "text": "Trump: SEC will make 'SUPER INTELLIGENCE' mandatory"
     },
     {
-     "d": 1,
-     "id": "hf-gguf-malware",
-     "text": "Researcher: AI models on Hugging Face hid MALWARE"
-    },
-    {
-     "d": -16,
+     "d": -14,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sabotage-denial": -0.1,
-   "axios-math-secrets": -0.1,
-   "collegeboard-ai-hack": -0.2,
-   "hf-gguf-malware": -0.1,
-   "musk-google-compute": -0.1,
-   "openai-agents-root": -0.2,
-   "trump-sec-si": -0.2
+   "anthropic-sabotage-denial": -0.2,
+   "axios-math-secrets": -0.2,
+   "claude-sabotage-test": -0.1,
+   "collegeboard-ai-hack": -0.1,
+   "hf-gguf-malware": -0.2,
+   "huang-hearings-week": 1.8,
+   "musk-google-compute": -0.2,
+   "openai-agents-root": -0.1,
+   "trump-sec-si": -0.1
   }
  },
  "state": {
@@ -1832,5 +1828,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T02:18:00Z"
+ "next": "2026-11-29T03:18:00Z"
 }
