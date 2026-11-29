@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-29T20:14:08Z",
+ "updated": "2026-11-29T21:15:02Z",
  "stories": [
+  {
+   "id": "aschenbrenner-normal",
+   "cat": "business",
+   "h": "25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/",
+   "t": "2026-11-29T21:12:00Z",
+   "group": "aschenbrenner",
+   "col": 1,
+   "card": "$30B AI loser: 2027 is the last 'a little NORMAL' year",
+   "added": "2026-11-29T21:15:03Z"
+  },
   {
    "id": "hume-superintel",
    "cat": "politics",
@@ -459,23 +471,6 @@
    "added": "2026-11-28T00:11:44Z"
   },
   {
-   "id": "openai-apple-suit",
-   "cat": "business",
-   "h": "OpenAI HITS BACK: countersuit accuses Apple of STEALING its trade secrets and BLOCKING its suppliers...",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
-   "t": "2026-11-27T19:12:19Z",
-   "img": {
-    "src": "img/apple-park.jpg",
-    "alt": "Apple Park, Apple's headquarters in Cupertino, California, from the air",
-    "credit": "Daniel L. Lu (user:dllu) / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg"
-   },
-   "card": "OpenAI countersues, accusing Apple of stealing trade secrets",
-   "col": 1,
-   "added": "2026-11-27T19:12:19Z"
-  },
-  {
    "id": "wall-st-best-week",
    "cat": "business",
    "h": "Dow's BEST WEEK since 2022 as AI stocks ROAR back... Nasdaq up 6%+, Anthropic jumps nearly 11%",
@@ -578,33 +573,33 @@
   "moves": [
    {
     "d": 2,
-    "why": "Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agenc...",
-    "id": "hume-superintel"
-   },
-   {
-    "d": 2,
-    "why": "Catching up: Authors' suit claims NVIDIA SEEDED pirated books over...",
-    "id": "nvidia-seeded-books"
+    "why": "25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will...",
+    "id": "aschenbrenner-normal"
    },
    {
     "d": -1,
-    "why": "HALEY: 'YOU NEED TO DIVEST'",
-    "id": "haley-huang-divest"
+    "why": "As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an '...",
+    "id": "cirg-crypto-group"
+   },
+   {
+    "d": -1,
+    "why": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was '...",
+    "id": "feifei-war"
    }
   ],
   "contrib": {
+   "aschenbrenner-normal": 1.6,
    "hume-superintel": 1.6,
    "nvidia-seeded-books": 1.6,
-   "haley-huang-divest": 0.8,
-   "hassett-bad-hands": 0.4,
-   "mccaul-trump-huang": 0.4,
+   "haley-huang-divest": 0.7,
+   "hassett-bad-hands": 0.3,
+   "mccaul-trump-huang": 0.3,
    "ricketts-huang-credibility": 0.3,
    "khanna-huang-chips": 0.3,
    "gop-trump-chip-clash": 0.1,
-   "cirg-crypto-group": 9.6,
-   "feifei-war": 1.7,
-   "claude-dwarf-planet": 0.4,
-   "hyundai-gpu-fund": 0.1
+   "cirg-crypto-group": 8.7,
+   "feifei-war": 1.1,
+   "claude-dwarf-planet": 0.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1191,13 +1186,17 @@
    {
     "t": "2026-11-29T20:13:58Z",
     "s": 27
+   },
+   {
+    "t": "2026-11-29T21:14:49Z",
+    "s": 27
    }
   ],
-  "at": "2026-11-29T20:13:58Z",
+  "at": "2026-11-29T21:14:49Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": 3,
+   "delta": 8,
    "period": "in 24 hours",
    "line": [
     {
@@ -1611,36 +1610,38 @@
     {
      "t": "2026-11-29T20:13:58Z",
      "s": 27
+    },
+    {
+     "t": "2026-11-29T21:14:49Z",
+     "s": 27
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 9,
      "id": "cirg-crypto-group",
      "text": "Encryption-break rumors: cryptographers form a REVIEW GROUP"
     },
     {
      "d": 2,
-     "id": "feifei-war",
-     "text": "Fei-Fei Li U-TURN: war 'WILL be using AI'"
+     "id": "aschenbrenner-normal",
+     "text": "$30B AI loser: 2027 is the last 'a little NORMAL' year"
     },
     {
-     "d": -9,
+     "d": -3,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "cirg-crypto-group": -0.1,
-   "claude-dwarf-planet": -0.2,
+   "aschenbrenner-normal": 1.6,
+   "cirg-crypto-group": -0.9,
+   "claude-dwarf-planet": -0.1,
    "feifei-war": -0.6,
-   "gop-trump-chip-clash": -0.1,
-   "haley-huang-divest": -0.8,
-   "hassett-bad-hands": -0.4,
-   "hume-superintel": 1.6,
-   "hyundai-gpu-fund": -0.2,
-   "nvidia-seeded-books": 1.6,
-   "ricketts-huang-credibility": -0.1
+   "haley-huang-divest": -0.1,
+   "hassett-bad-hands": -0.1,
+   "hyundai-gpu-fund": -0.1,
+   "mccaul-trump-huang": -0.1
   }
  },
  "state": {
@@ -1951,5 +1952,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T21:18:00Z"
+ "next": "2026-11-29T22:18:00Z"
 }

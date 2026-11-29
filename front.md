@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 16:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, November 29, 2026, 15:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
 - [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
 - [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
 - [GOP's McCaul on Trump rescuing Huang: 'UNPRECEDENTED'... 'I would NOT have done that'](https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296) (ABC News)
@@ -53,7 +54,6 @@ Updated Sunday, November 29, 2026, 15:14 ET. Every headline links to the origina
 - [Author of a classic FREE deep-learning textbook PULLS it offline... says AI labs are 'knowingly endangering all of humanity'](https://neuralnetworksanddeeplearning.com/index.html) (Michael Nielsen)
 - [Ted Cruz: 'China is paying money' to make you SCARED of data centres... 'You're being LIED to' about water](https://www.newsweek.com/ai-politics/ted-cruz-blames-china-for-data-center-water-fears-youre-being-lied-to-12775022) (Newsweek)
 - [Dow's BEST WEEK since 2022 as AI stocks ROAR back... Nasdaq up 6%+, Anthropic jumps nearly 11%](https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html) (CNBC)
-- [OpenAI HITS BACK: countersuit accuses Apple of STEALING its trade secrets and BLOCKING its suppliers...](https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html) (CNBC)
 
 ## Quote of the Day
 
@@ -62,15 +62,15 @@ Updated Sunday, November 29, 2026, 15:14 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **27/100, Restless (level 2 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **27/100, Restless (level 2 of 5), up 8 in 24 hours.**
 
 What moved it:
 
-- Encryption-break rumors: cryptographers form a REVIEW GROUP (+10)
-- Fei-Fei Li U-TURN: war 'WILL be using AI' (+2)
-- Older stories cooling off (-9)
+- Encryption-break rumors: cryptographers form a REVIEW GROUP (+9)
+- $30B AI loser: 2027 is the last 'a little NORMAL' year (+2)
+- Older stories cooling off (-3)
 
-Last 24 hours: 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET, 20 at 00:13 ET, 16 at 03:13 ET, 24 at 06:13 ET, 20 at 09:14 ET, 18 at 12:13 ET, 27 at 15:13 ET.
+Last 24 hours: 17 at 19:14 ET, 20 at 22:14 ET, 19 at 01:13 ET, 19 at 04:14 ET, 24 at 07:13 ET, 19 at 10:14 ET, 18 at 13:14 ET, 27 at 16:14 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
