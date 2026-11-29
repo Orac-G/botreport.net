@@ -1,6 +1,34 @@
 {
- "updated": "2026-11-29T19:14:54Z",
+ "updated": "2026-11-29T20:14:08Z",
  "stories": [
+  {
+   "id": "hume-superintel",
+   "cat": "politics",
+   "h": "Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY",
+   "src": "Newsweek",
+   "url": "https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828",
+   "t": "2026-11-29T20:11:50Z",
+   "group": "superintel",
+   "card": "Brit Hume to Trump: no agency can mandate 'SUPER INTELLIGENCE'",
+   "top": true,
+   "added": "2026-11-29T20:14:14Z"
+  },
+  {
+   "id": "nvidia-seeded-books",
+   "cat": "business",
+   "h": "Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE",
+   "src": "TorrentFreak",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "t": "2026-11-29T20:11:50Z",
+   "label": "From Nov. 24",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50689389",
+    "comments": 48
+   },
+   "card": "Suit claims Nvidia SEEDED pirated books... and shared them",
+   "col": 2,
+   "added": "2026-11-29T20:14:14Z"
+  },
   {
    "id": "haley-huang-divest",
    "cat": "politics",
@@ -112,9 +140,9 @@
    "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
    "t": "2026-11-29T11:12:07Z",
    "label": "Not yet verified",
-   "top": true,
    "card": "Claude-written code helps spot a possible DWARF PLANET",
-   "added": "2026-11-29T11:13:43Z"
+   "added": "2026-11-29T11:13:43Z",
+   "col": 1
   },
   {
    "id": "hyundai-gpu-fund",
@@ -188,7 +216,8 @@
    "label": "Not yet verified",
    "card": "Trump: SEC will make 'SUPER INTELLIGENCE' mandatory",
    "added": "2026-11-28T22:13:43Z",
-   "col": 2
+   "col": 2,
+   "group": "superintel"
   },
   {
    "id": "hf-gguf-malware",
@@ -545,35 +574,37 @@
  "meter": {
   "level": 2,
   "score": 27,
-  "delta": 9,
+  "delta": 0,
   "moves": [
    {
-    "d": 10,
-    "why": "As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an '...",
-    "id": "cirg-crypto-group"
+    "d": 2,
+    "why": "Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agenc...",
+    "id": "hume-superintel"
    },
    {
     "d": 2,
-    "why": "HALEY: 'YOU NEED TO DIVEST'",
-    "id": "haley-huang-divest"
+    "why": "Catching up: Authors' suit claims NVIDIA SEEDED pirated books over...",
+    "id": "nvidia-seeded-books"
    },
    {
     "d": -1,
-    "why": "White House's Hassett: US can still 'WIN THE RACE'... despite Nvidi...",
-    "id": "hassett-bad-hands"
+    "why": "HALEY: 'YOU NEED TO DIVEST'",
+    "id": "haley-huang-divest"
    }
   ],
   "contrib": {
-   "haley-huang-divest": 1.6,
-   "hassett-bad-hands": 0.8,
+   "hume-superintel": 1.6,
+   "nvidia-seeded-books": 1.6,
+   "haley-huang-divest": 0.8,
+   "hassett-bad-hands": 0.4,
    "mccaul-trump-huang": 0.4,
-   "ricketts-huang-credibility": 0.4,
+   "ricketts-huang-credibility": 0.3,
    "khanna-huang-chips": 0.3,
-   "gop-trump-chip-clash": 0.2,
-   "cirg-crypto-group": 9.7,
-   "feifei-war": 2.3,
-   "claude-dwarf-planet": 0.6,
-   "hyundai-gpu-fund": 0.3
+   "gop-trump-chip-clash": 0.1,
+   "cirg-crypto-group": 9.6,
+   "feifei-war": 1.7,
+   "claude-dwarf-planet": 0.4,
+   "hyundai-gpu-fund": 0.1
   },
   "lastAdjust": 0,
   "history": [
@@ -1156,13 +1187,17 @@
    {
     "t": "2026-11-29T19:14:50Z",
     "s": 27
+   },
+   {
+    "t": "2026-11-29T20:13:58Z",
+    "s": 27
    }
   ],
-  "at": "2026-11-29T19:14:50Z",
+  "at": "2026-11-29T20:13:58Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": 2,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
     {
@@ -1572,6 +1607,10 @@
     {
      "t": "2026-11-29T19:14:50Z",
      "s": 27
+    },
+    {
+     "t": "2026-11-29T20:13:58Z",
+     "s": 27
     }
    ],
    "drivers": [
@@ -1586,20 +1625,22 @@
      "text": "Fei-Fei Li U-TURN: war 'WILL be using AI'"
     },
     {
-     "d": -10,
+     "d": -9,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "cirg-crypto-group": 9.7,
+   "cirg-crypto-group": -0.1,
    "claude-dwarf-planet": -0.2,
-   "feifei-war": -0.8,
-   "haley-huang-divest": 1.6,
-   "hassett-bad-hands": -0.9,
+   "feifei-war": -0.6,
+   "gop-trump-chip-clash": -0.1,
+   "haley-huang-divest": -0.8,
+   "hassett-bad-hands": -0.4,
+   "hume-superintel": 1.6,
    "hyundai-gpu-fund": -0.2,
-   "khanna-huang-chips": -0.1,
-   "mccaul-trump-huang": -0.5
+   "nvidia-seeded-books": 1.6,
+   "ricketts-huang-credibility": -0.1
   }
  },
  "state": {
@@ -1750,21 +1791,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:14 ET",
+   "asOf": "15:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 60068.0,
-     "chg": 1.16
+     "price": 60406.0,
+     "chg": 1.86
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1657.07,
-     "chg": 0.83
+     "price": 1666.73,
+     "chg": 1.28
     }
    ]
   },
@@ -1864,14 +1905,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:14 ET",
+   "asOf": "15:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 44,
-     "chg": -28,
+     "chg": -33,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 244428
@@ -1880,8 +1921,8 @@
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
-     "p": 78,
-     "chg": 0,
+     "p": 80,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 46874
@@ -1891,7 +1932,7 @@
      "q": "Which AI companies get a credit downgrade before 2028?",
      "lead": "NVIDIA",
      "p": 56,
-     "chg": -1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-get-a-credit-downgrade-before-2028",
      "v24": 38853
@@ -1910,5 +1951,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T20:18:00Z"
+ "next": "2026-11-29T21:18:00Z"
 }

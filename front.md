@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Sunday, November 29, 2026, 14:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY](https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828) (Newsweek)
 - [As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an 'INCIDENT REVIEW GROUP'... no public evidence of a break yet](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
-- [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 - [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
 - [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 
 ## All stories (newest first)
 
+- [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
 - [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
 - [GOP's McCaul on Trump rescuing Huang: 'UNPRECEDENTED'... 'I would NOT have done that'](https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296) (ABC News)
 - [White House's Hassett: US can still 'WIN THE RACE'... despite Nvidia chips getting into 'BAD HANDS'](https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/) (The Hill)
@@ -24,6 +25,7 @@ Updated Sunday, November 29, 2026, 14:14 ET. Every headline links to the origina
 - [Khanna vows to grill Huang: 'Did China STEAL our most advanced chips?'... 'The issue is NOT Jensen's personal conduct'](https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759) (NBC News)
 - [Trump's alliance with Jensen Huang sets up a lame-duck CLASH with his own party over CHINA CHIPS...](https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/) (The Hill · Analysis)
 - ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
+- [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 - [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
 - [Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) (Zvi Mowshowitz · Opinion)
 - [Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?](https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/) (The Hill · Not yet verified)
@@ -60,15 +62,15 @@ Updated Sunday, November 29, 2026, 14:14 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **27/100, Restless (level 2 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **27/100, Restless (level 2 of 5), up 3 in 24 hours.**
 
 What moved it:
 
 - Encryption-break rumors: cryptographers form a REVIEW GROUP (+10)
 - Fei-Fei Li U-TURN: war 'WILL be using AI' (+2)
-- Older stories cooling off (-10)
+- Older stories cooling off (-9)
 
-Last 24 hours: 25 at 14:15 ET, 19 at 17:13 ET, 15 at 20:12 ET, 19 at 23:13 ET, 17 at 02:13 ET, 18 at 05:13 ET, 22 at 08:13 ET, 19 at 11:13 ET, 27 at 14:14 ET.
+Last 24 hours: 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET, 20 at 00:13 ET, 16 at 03:13 ET, 24 at 06:13 ET, 20 at 09:14 ET, 18 at 12:13 ET, 27 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
