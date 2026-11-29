@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -36,7 +36,6 @@ Updated Sunday, November 29, 2026, 00:13 ET. Every headline links to the origina
 - ['TOTAL LOCKDOWN': Chinese VC's 'DARKEST HOUR' post on US chip curbs... TAKEN DOWN](https://www.koreatimes.co.kr/world/20261127/us-chip-restrictions-cast-shadow-over-chinese-ai-labs) (Korea Times (AFP))
 - ['I told it to NEVER CALL ME AGAIN': AI bots wreak HAVOC on UK restaurant bookings... owners go back to the phone](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse) (The Guardian)
 - ['THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...](https://www.koreatimes.co.kr/world/20261127/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge) (Korea Times (AFP))
-- [Dwarkesh Patel: AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil) (Dwarkesh Patel · Opinion)
 - [Experts warn AI labs may be sitting on encryption 'BOMBSHELL'... that could cause GLOBAL CHAOS for banks and governments](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) (The Guardian · Not yet verified)
 - [Korea's Lee: the AI race is 'a SILENT WAR'... breaks ground on a 2.4-GIGAWATT campus worth up to $90 BILLION](https://www.koreaherald.com/article/10952453) (Korea Herald)
 - [DeepSeek orders an outside test of whether its V4 Pro model could ESCAPE HUMAN CONTROL...](https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai) (South China Morning Post)
@@ -66,15 +65,15 @@ Updated Sunday, November 29, 2026, 00:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **20/100, Restless (level 2 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- Bankrupt Character.AI puts 21M users' chats UP FOR SALE (+5)
+- Bankrupt Character.AI puts 21M users' chats UP FOR SALE (+4)
 - DeepMind chief: AI's big leap came from SELF-IMPROVEMENT (+2)
-- Older stories cooling off (-10)
+- Older stories cooling off (-8)
 
-Last 24 hours: 23 at 00:14 ET, 26 at 03:13 ET, 27 at 06:13 ET, 25 at 09:14 ET, 25 at 12:14 ET, 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET, 20 at 00:13 ET.
+Last 24 hours: 21 at 01:13 ET, 26 at 04:13 ET, 26 at 07:15 ET, 27 at 10:15 ET, 23 at 13:13 ET, 19 at 16:14 ET, 17 at 19:14 ET, 20 at 22:14 ET, 19 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
