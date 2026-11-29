@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Sunday, November 29, 2026, 12:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [GOP's McCaul on Trump rescuing Huang: 'UNPRECEDENTED'... 'I would NOT have done that'](https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296) (ABC News)
+- [White House's Hassett: US can still 'WIN THE RACE'... despite Nvidia chips getting into 'BAD HANDS'](https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/) (The Hill)
 - [GOP Sen. Ricketts: Huang has 'NO CREDIBILITY'... Nvidia comeback 'DOESN'T ABSOLVE' him](https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/) (The Hill)
 - [Khanna vows to grill Huang: 'Did China STEAL our most advanced chips?'... 'The issue is NOT Jensen's personal conduct'](https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759) (NBC News)
 - [Trump's alliance with Jensen Huang sets up a lame-duck CLASH with his own party over CHINA CHIPS...](https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/) (The Hill · Analysis)
@@ -59,15 +61,15 @@ Updated Sunday, November 29, 2026, 12:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **18/100, Chill (level 1 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **18/100, Chill (level 1 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- Fei-Fei Li U-TURN: war 'WILL be using AI' (+4)
-- GOP senator: Huang has 'NO CREDIBILITY' (+2)
-- Older stories cooling off (-13)
+- Fei-Fei Li U-TURN: war 'WILL be using AI' (+3)
+- Hassett: US can still 'WIN' despite chips in 'BAD HANDS' (+2)
+- Older stories cooling off (-10)
 
-Last 24 hours: 25 at 12:14 ET, 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET, 20 at 00:13 ET, 16 at 03:13 ET, 24 at 06:13 ET, 20 at 09:14 ET, 18 at 12:13 ET.
+Last 24 hours: 19 at 16:14 ET, 17 at 19:14 ET, 20 at 22:14 ET, 19 at 01:13 ET, 19 at 04:14 ET, 24 at 07:13 ET, 19 at 10:14 ET, 18 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
