@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:13:49Z",
+ "updated": "2026-11-29T08:13:08Z",
  "stories": [
   {
    "id": "deepmind-self-improve",
@@ -61,7 +61,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676752",
-    "comments": 92
+    "comments": 93
    },
    "col": 2,
    "card": "Researcher: AI models on Hugging Face hid MALWARE",
@@ -471,17 +471,6 @@
    "added": "2026-11-27T09:11:54Z"
   },
   {
-   "id": "blender-gpu",
-   "cat": "quirky",
-   "h": "AI chip FRENZY sends a Chinese BLENDER MAKER's stock soaring 370%... GPUs or 'grain processing units'?",
-   "src": "South China Morning Post",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3376026/why-did-ai-chip-frenzy-send-chinese-blender-makers-stock-soaring-390",
-   "t": "2026-11-27T08:11:41Z",
-   "card": "AI chip frenzy sends a Chinese blender maker up 370%",
-   "col": 0,
-   "added": "2026-11-27T08:11:41Z"
-  },
-  {
    "id": "huang-deepfakes",
    "cat": "quirky",
    "h": "'THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...",
@@ -528,7 +517,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676390",
-    "comments": 371
+    "comments": 375
    },
    "col": 0,
    "card": "Test: Claude codes WORSE when told no human will check",
@@ -591,16 +580,15 @@
  },
  "meter": {
   "level": 1,
-  "score": 17,
-  "delta": -2,
+  "score": 16,
+  "delta": -1,
   "moves": [],
   "contrib": {
-   "deepmind-self-improve": 1.6,
-   "huang-hearings-week": 1.1,
-   "characterai-chat-auction": 3.8,
-   "trump-sec-si": 0.5,
-   "hf-gguf-malware": 0.3,
-   "collegeboard-ai-hack": 0.2
+   "deepmind-self-improve": 1.4,
+   "huang-hearings-week": 1.0,
+   "characterai-chat-auction": 3.3,
+   "trump-sec-si": 0.3,
+   "hf-gguf-malware": 0.2
   },
   "lastAdjust": 0,
   "history": [
@@ -1135,13 +1123,17 @@
    {
     "t": "2026-11-29T07:13:43Z",
     "s": 17
+   },
+   {
+    "t": "2026-11-29T08:13:08Z",
+    "s": 16
    }
   ],
-  "at": "2026-11-29T07:13:43Z",
+  "at": "2026-11-29T08:13:08Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -6,
+   "delta": -10,
    "period": "in 24 hours",
    "line": [
     {
@@ -1503,32 +1495,36 @@
     {
      "t": "2026-11-29T07:13:43Z",
      "s": 17
+    },
+    {
+     "t": "2026-11-29T08:13:08Z",
+     "s": 16
     }
    ],
    "drivers": [
     {
-     "d": 4,
+     "d": 3,
      "id": "characterai-chat-auction",
      "text": "Bankrupt Character.AI puts 21M users' chats UP FOR SALE"
     },
     {
-     "d": 2,
+     "d": 1,
      "id": "deepmind-self-improve",
      "text": "DeepMind chief: AI's big leap came from SELF-IMPROVEMENT"
     },
     {
-     "d": -12,
+     "d": -14,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "characterai-chat-auction": -0.4,
-   "collegeboard-ai-hack": -0.1,
-   "deepmind-self-improve": -0.1,
-   "hf-gguf-malware": -0.2,
-   "huang-hearings-week": -0.2,
-   "trump-sec-si": -0.1
+   "characterai-chat-auction": -0.5,
+   "collegeboard-ai-hack": -0.2,
+   "deepmind-self-improve": -0.2,
+   "hf-gguf-malware": -0.1,
+   "huang-hearings-week": -0.1,
+   "trump-sec-si": -0.2
   }
  },
  "state": {
@@ -1679,21 +1675,21 @@
    ]
   },
   "crypto": {
-   "asOf": "01:13 ET",
+   "asOf": "03:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59494.0,
-     "chg": -0.33
+     "price": 59301.0,
+     "chg": -0.71
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1649.9,
-     "chg": -0.3
+     "price": 1646.05,
+     "chg": -0.64
     }
    ]
   },
@@ -1793,13 +1789,13 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "01:13 ET",
+   "asOf": "03:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 42,
+     "p": 43,
      "chg": -30,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -1810,7 +1806,7 @@
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 78,
-     "chg": -1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 46874
@@ -1820,7 +1816,7 @@
      "q": "Which AI companies get a credit downgrade before 2028?",
      "lead": "NVIDIA",
      "p": 56,
-     "chg": 24,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-get-a-credit-downgrade-before-2028",
      "v24": 38853
@@ -1839,5 +1835,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T08:18:00Z"
+ "next": "2026-11-29T09:18:00Z"
 }
