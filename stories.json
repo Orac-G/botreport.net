@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:13:54Z",
+ "updated": "2026-11-29T14:14:15Z",
  "stories": [
   {
    "id": "gop-trump-chip-clash",
@@ -50,9 +50,9 @@
    "src": "Korea Herald",
    "url": "https://www.koreaherald.com/article/10953011",
    "t": "2026-11-29T09:12:12Z",
-   "col": 1,
    "card": "Seoul fund backs Hyundai's 20,000-GPU 'AI FACTORY'",
-   "added": "2026-11-29T09:14:18Z"
+   "added": "2026-11-29T09:14:18Z",
+   "top": true
   },
   {
    "id": "deepmind-self-improve",
@@ -198,8 +198,8 @@
    "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
    "t": "2026-11-28T14:12:21Z",
    "card": "Musk: Google wants MORE SpaceX compute... at $920M a month",
-   "top": true,
-   "added": "2026-11-28T14:12:21Z"
+   "added": "2026-11-28T14:12:21Z",
+   "col": 2
   },
   {
    "id": "axios-math-secrets",
@@ -304,7 +304,7 @@
    "t": "2026-11-28T02:11:38Z",
    "group": "doom",
    "card": "DeepSeek tests if its model could escape human control",
-   "col": 0,
+   "col": 2,
    "added": "2026-11-28T02:11:38Z"
   },
   {
@@ -316,7 +316,7 @@
    "t": "2026-11-28T01:11:56Z",
    "card": "Japan moves to put PENALTIES into its AI law",
    "added": "2026-11-28T01:11:56Z",
-   "col": 2
+   "col": 0
   },
   {
    "id": "nielsen-pulls-book",
@@ -331,7 +331,7 @@
     "comments": 487
    },
    "card": "Deep-learning author pulls his textbook over AI's dangers",
-   "col": 0,
+   "col": 2,
    "added": "2026-11-28T00:11:44Z"
   },
   {
@@ -400,7 +400,7 @@
    "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
    "t": "2026-11-27T17:11:49Z",
    "card": "Belgium orders Google to halt datacentre build over permits",
-   "col": 2,
+   "col": 0,
    "added": "2026-11-27T17:11:49Z"
   },
   {
@@ -411,7 +411,7 @@
    "url": "https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/",
    "t": "2026-11-27T17:11:49Z",
    "group": "doom",
-   "col": 0,
+   "col": 2,
    "card": "Russia's patriarch warns of AI 'Apocalypse'",
    "added": "2026-11-27T17:11:49Z"
   },
@@ -424,7 +424,7 @@
    "url": "https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188",
    "t": "2026-11-27T16:13:47Z",
    "card": "Day five: hunger striker at Anthropic HQ demands an AI halt",
-   "col": 0,
+   "col": 2,
    "added": "2026-11-27T16:13:47Z"
   },
   {
@@ -438,23 +438,6 @@
    "col": 1,
    "card": "Amazon, eBay, United curb AI shopping bots on Black Friday",
    "added": "2026-11-27T16:13:47Z"
-  },
-  {
-   "id": "poland-palantir",
-   "cat": "military",
-   "h": "'WATERSHED MOMENT': Poland signs $300 MILLION Palantir deal for AI battlefield software... as Europe frets over US tech",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
-   "t": "2026-11-27T13:16:40Z",
-   "card": "Poland signs $300M Palantir deal for AI battlefield software",
-   "col": 2,
-   "img": {
-    "src": "img/alex-karp.jpg",
-    "alt": "Palantir CEO Alex Karp",
-    "credit": "UK Government / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Alex_Karp_attends_AI_Summit_(53302457013)_4-5_ratio.jpg"
-   },
-   "added": "2026-11-27T13:16:40Z"
   },
   {
    "id": "huang-deepfakes",
@@ -566,17 +549,22 @@
  },
  "meter": {
   "level": 2,
-  "score": 22,
+  "score": 20,
   "delta": -2,
-  "moves": [],
+  "moves": [
+   {
+    "d": -1,
+    "why": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was '...",
+    "id": "feifei-war"
+   }
+  ],
   "contrib": {
-   "gop-trump-chip-clash": 1.7,
-   "huang-hearings-week": 0.3,
-   "feifei-war": 6.1,
-   "claude-dwarf-planet": 1.5,
-   "hyundai-gpu-fund": 1.2,
-   "deepmind-self-improve": 0.6,
-   "characterai-chat-auction": 0.9
+   "gop-trump-chip-clash": 1.5,
+   "feifei-war": 5.5,
+   "claude-dwarf-planet": 1.4,
+   "hyundai-gpu-fund": 1.1,
+   "deepmind-self-improve": 0.5,
+   "characterai-chat-auction": 0.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1135,13 +1123,17 @@
    {
     "t": "2026-11-29T13:13:54Z",
     "s": 22
+   },
+   {
+    "t": "2026-11-29T14:14:15Z",
+    "s": 20
    }
   ],
-  "at": "2026-11-29T13:13:54Z",
+  "at": "2026-11-29T14:14:15Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -3,
+   "delta": -5,
    "period": "in 24 hours",
    "line": [
     {
@@ -1527,6 +1519,10 @@
     {
      "t": "2026-11-29T13:13:54Z",
      "s": 22
+    },
+    {
+     "t": "2026-11-29T14:14:15Z",
+     "s": 20
     }
    ],
    "drivers": [
@@ -1541,16 +1537,17 @@
      "text": "Trump's Huang alliance sets up a CLASH with his own party"
     },
     {
-     "d": -11,
+     "d": -13,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "characterai-chat-auction": -0.4,
+   "characterai-chat-auction": -0.5,
    "claude-dwarf-planet": -0.1,
    "deepmind-self-improve": -0.1,
-   "feifei-war": -0.5,
+   "feifei-war": -0.6,
+   "gop-trump-chip-clash": -0.2,
    "huang-hearings-week": -0.3,
    "hyundai-gpu-fund": -0.1
   }
@@ -1703,21 +1700,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:14 ET",
+   "asOf": "08:49 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59088.0,
-     "chg": -0.26
+     "price": 59455.0,
+     "chg": 0.85
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1638.54,
-     "chg": -0.64
+     "price": 1650.91,
+     "chg": 0.92
     }
    ]
   },
@@ -1817,14 +1814,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:14 ET",
+   "asOf": "08:49 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 42,
-     "chg": -34,
+     "p": 40,
+     "chg": -37,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 244428
@@ -1842,9 +1839,9 @@
     {
      "key": "pm:which-ai-companies-get-a-credit-downgrade-before-2028",
      "q": "Which AI companies get a credit downgrade before 2028?",
-     "lead": "NVIDIA",
-     "p": 56,
-     "chg": 4,
+     "lead": "SoftBank Group",
+     "p": 58,
+     "chg": 17,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-get-a-credit-downgrade-before-2028",
      "v24": 38853
@@ -1863,5 +1860,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T14:18:00Z"
+ "next": "2026-11-29T15:18:00Z"
 }
