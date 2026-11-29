@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:13:27Z",
+ "updated": "2026-11-29T00:14:34Z",
  "stories": [
   {
    "id": "trump-sec-si",
@@ -466,18 +466,6 @@
    "added": "2026-11-27T05:11:39Z"
   },
   {
-   "id": "sg-chip-talks",
-   "cat": "politics",
-   "h": "Singapore in TALKS with Washington to keep its AI chip access after US curbs, Deputy PM says...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/singapore-talking-to-us-to-keep-ai-chip-access-deputy-pm-says",
-   "t": "2026-11-27T05:11:39Z",
-   "group": "nvda-china",
-   "card": "Singapore pleads with US to keep its AI chip access",
-   "col": 0,
-   "added": "2026-11-27T05:11:39Z"
-  },
-  {
    "id": "talkie-geoblock",
    "cat": "quirky",
    "h": "After Apple boots it, AI companion Talkie goes DARK in Australia and the UK... 'One down, THOUSANDS to go'",
@@ -486,18 +474,6 @@
    "t": "2026-11-27T04:13:09Z",
    "card": "AI companion Talkie goes dark in Australia and the UK",
    "col": 1,
-   "added": "2026-11-27T04:13:09Z"
-  },
-  {
-   "id": "taiwan-exodus",
-   "cat": "business",
-   "h": "Foreign funds on pace for a RECORD Taiwan stock exodus in the AI rout...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/foreign-funds-on-pace-for-record-taiwan-stock-exodus-in-ai-rout",
-   "t": "2026-11-27T04:13:09Z",
-   "group": "markets",
-   "col": 1,
-   "card": "Foreign funds head for record Taiwan stock exodus in AI rout",
    "added": "2026-11-27T04:13:09Z"
   },
   {
@@ -519,18 +495,6 @@
    "added": "2026-11-27T02:12:19Z"
   },
   {
-   "id": "astra-gravity",
-   "cat": "tech",
-   "h": "Stanford physicist proposes a QUANTUM THEORY OF GRAVITY... built partly with GPT-6 Astra",
-   "src": "arXiv",
-   "url": "https://arxiv.org/abs/2611.34924",
-   "t": "2026-11-27T00:11:58Z",
-   "label": "Preprint",
-   "col": 2,
-   "card": "Physicist's quantum gravity preprint built partly with GPT-6",
-   "added": "2026-11-27T00:11:58Z"
-  },
-  {
    "id": "pentagon-dpa-denial",
    "cat": "politics",
    "group": "huang-probe",
@@ -542,18 +506,6 @@
    "shout": "PENTAGON: 'NEVER HAPPENED'",
    "saga": "huang",
    "added": "2026-11-26T20:12:02Z"
-  },
-  {
-   "id": "op-zvi-mowshowitz-11272327",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: Astra 6.2\u2019s Brain Gets Smart But Its Head Gets Dumb",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its",
-   "t": "2026-11-27T23:27:28Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-11-27T23:27:28Z"
   },
   {
    "id": "op-dwarkesh-patel-11280515",
@@ -677,19 +629,18 @@
  },
  "meter": {
   "level": 1,
-  "score": 18,
+  "score": 17,
   "delta": -1,
   "moves": [],
   "contrib": {
-   "trump-sec-si": 1.7,
-   "hf-gguf-malware": 1.6,
-   "collegeboard-ai-hack": 1.4,
-   "openai-agents-root": 1.0,
-   "anthropic-sabotage-denial": 0.8,
-   "claude-sabotage-test": 0.3,
-   "musk-google-compute": 0.5,
-   "axios-math-secrets": 0.5,
-   "siemens-toxic": 0.2
+   "trump-sec-si": 1.6,
+   "hf-gguf-malware": 1.4,
+   "collegeboard-ai-hack": 1.3,
+   "openai-agents-root": 0.8,
+   "anthropic-sabotage-denial": 0.6,
+   "claude-sabotage-test": 0.2,
+   "musk-google-compute": 0.3,
+   "axios-math-secrets": 0.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1192,13 +1143,17 @@
    {
     "t": "2026-11-28T23:13:27Z",
     "s": 18
+   },
+   {
+    "t": "2026-11-29T00:14:34Z",
+    "s": 17
    }
   ],
-  "at": "2026-11-28T23:13:27Z",
+  "at": "2026-11-29T00:14:34Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -12,
+   "delta": -13,
    "period": "in 24 hours",
    "line": [
     {
@@ -1528,6 +1483,10 @@
     {
      "t": "2026-11-28T23:13:27Z",
      "s": 18
+    },
+    {
+     "t": "2026-11-29T00:14:34Z",
+     "s": 17
     }
    ],
    "drivers": [
@@ -1537,7 +1496,7 @@
      "text": "Trump: SEC will make 'SUPER INTELLIGENCE' mandatory"
     },
     {
-     "d": 2,
+     "d": 1,
      "id": "hf-gguf-malware",
      "text": "Researcher: AI models on Hugging Face hid MALWARE"
     },
@@ -1548,14 +1507,15 @@
    ]
   },
   "change": {
-   "anthropic-sabotage-denial": -0.1,
-   "axios-math-secrets": -0.1,
+   "anthropic-sabotage-denial": -0.2,
+   "axios-math-secrets": -0.2,
    "claude-sabotage-test": -0.1,
-   "collegeboard-ai-hack": -0.2,
-   "hf-gguf-malware": -0.1,
-   "musk-google-compute": -0.1,
-   "openai-agents-root": -0.1,
-   "siemens-toxic": -0.1
+   "collegeboard-ai-hack": -0.1,
+   "hf-gguf-malware": -0.2,
+   "musk-google-compute": -0.2,
+   "openai-agents-root": -0.2,
+   "siemens-toxic": -0.2,
+   "trump-sec-si": -0.1
   }
  },
  "state": {
@@ -1866,5 +1826,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T00:18:00Z"
+ "next": "2026-11-29T01:18:00Z"
 }
