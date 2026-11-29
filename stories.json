@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-29T21:15:02Z",
+ "updated": "2026-11-29T22:13:34Z",
  "stories": [
+  {
+   "id": "date-recorder-claude",
+   "cat": "quirky",
+   "h": "Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "t": "2026-11-29T22:14:00Z",
+   "col": 1,
+   "added": "2026-11-29T22:13:40Z"
+  },
   {
    "id": "aschenbrenner-normal",
    "cat": "business",
@@ -427,17 +437,6 @@
    "added": "2026-11-28T02:11:38Z"
   },
   {
-   "id": "japan-ai-penalties",
-   "cat": "politics",
-   "h": "Japan to revise its AI law to bring in PENALTIES... bill headed for parliament",
-   "src": "Japan Times",
-   "url": "https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/",
-   "t": "2026-11-28T01:11:56Z",
-   "card": "Japan moves to put PENALTIES into its AI law",
-   "added": "2026-11-28T01:11:56Z",
-   "col": 0
-  },
-  {
    "id": "nielsen-pulls-book",
    "cat": "quirky",
    "group": "doom",
@@ -469,18 +468,6 @@
    "col": 1,
    "card": "Cruz: China is paying to make you fear data centres",
    "added": "2026-11-28T00:11:44Z"
-  },
-  {
-   "id": "wall-st-best-week",
-   "cat": "business",
-   "h": "Dow's BEST WEEK since 2022 as AI stocks ROAR back... Nasdaq up 6%+, Anthropic jumps nearly 11%",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html",
-   "t": "2026-11-27T23:12:03Z",
-   "group": "markets",
-   "card": "Dow's best week since 2022 as AI stocks roar back",
-   "col": 1,
-   "added": "2026-11-27T23:12:03Z"
   },
   {
    "id": "huang-deepfakes",
@@ -567,26 +554,37 @@
   "day": "2026-11-29"
  },
  "meter": {
-  "level": 3,
-  "score": 41,
-  "delta": 2,
-  "moves": [],
+  "level": 2,
+  "score": 30,
+  "delta": -11,
+  "moves": [
+   {
+    "d": -9,
+    "why": "As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an '...",
+    "id": "cirg-crypto-group"
+   },
+   {
+    "d": -1,
+    "why": "25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will...",
+    "id": "aschenbrenner-normal"
+   }
+  ],
   "contrib": {
    "openai-agents-root": 0.8,
    "hf-gguf-malware": 0.7,
    "deepmind-self-improve": 3.1,
    "hyundai-gpu-fund": 0.1,
    "feifei-war": 0.6,
-   "claude-dwarf-planet": 3.4,
-   "nvidia-seeded-books": 5.1,
-   "hassett-bad-hands": 0.8,
+   "claude-dwarf-planet": 3.5,
+   "nvidia-seeded-books": 4.6,
+   "hassett-bad-hands": 0.7,
    "khanna-huang-chips": 0.2,
    "haley-huang-divest": 0.1,
    "mccaul-trump-huang": 0.1,
    "ricketts-huang-credibility": 0.1,
-   "cirg-crypto-group": 7.6,
-   "hume-superintel": 1.7,
-   "aschenbrenner-normal": 6.4,
+   "cirg-crypto-group": -1.4,
+   "hume-superintel": 1.5,
+   "aschenbrenner-normal": 5.8,
    "anthropic-sabotage-denial": -0.1
   },
   "lastAdjust": 0,
@@ -1178,13 +1176,17 @@
    {
     "t": "2026-11-29T21:22:12Z",
     "s": 41
+   },
+   {
+    "t": "2026-11-29T22:13:29Z",
+    "s": 30
    }
   ],
-  "at": "2026-11-29T21:22:12Z",
+  "at": "2026-11-29T22:13:29Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -16,
+   "delta": -27,
    "period": "in 24 hours",
    "line": [
     {
@@ -1654,59 +1656,66 @@
     {
      "t": "2026-11-29T21:22:12Z",
      "s": 41
+    },
+    {
+     "t": "2026-11-29T22:13:29Z",
+     "s": 30
     }
    ],
    "drivers": [
-    {
-     "d": 8,
-     "id": "cirg-crypto-group",
-     "text": "Encryption-break rumors: cryptographers form a REVIEW GROUP"
-    },
     {
      "d": 6,
      "id": "aschenbrenner-normal",
      "text": "$30B AI loser: 2027 is the last 'a little NORMAL' year"
     },
     {
-     "d": -30,
+     "d": 5,
+     "id": "nvidia-seeded-books",
+     "text": "Suit claims Nvidia SEEDED pirated books... and shared them"
+    },
+    {
+     "d": -38,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aschenbrenner-normal": -0.1,
-   "claude-dwarf-planet": -0.1,
-   "nvidia-seeded-books": -0.1
+   "aschenbrenner-normal": -0.6,
+   "cirg-crypto-group": -9.0,
+   "claude-dwarf-planet": 0.1,
+   "hassett-bad-hands": -0.1,
+   "hume-superintel": -0.2,
+   "nvidia-seeded-books": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "anthropic-sabotage-denial": 0.9,
-   "aschenbrenner-normal": 6.4,
-   "axios-math-secrets": -5.8,
+   "aschenbrenner-normal": 5.8,
+   "axios-math-secrets": -5.5,
    "china-darkest-hour": -0.3,
-   "cirg-crypto-group": 7.6,
-   "claude-dwarf-planet": 3.4,
-   "claude-sabotage-test": -6.5,
-   "collegeboard-ai-hack": -4.4,
+   "cirg-crypto-group": -1.4,
+   "claude-dwarf-planet": 3.5,
+   "claude-sabotage-test": -6.2,
+   "collegeboard-ai-hack": -3.8,
    "deepmind-self-improve": 3.1,
    "deepseek-control-test": 0.3,
    "feifei-war": 0.6,
-   "guardian-crypto-bombshell": -0.7,
+   "guardian-crypto-bombshell": -0.6,
    "haley-huang-divest": 0.1,
-   "hassett-bad-hands": 0.8,
-   "hf-gguf-malware": -8.6,
-   "huang-deepfakes": -0.2,
-   "hume-superintel": 1.7,
+   "hassett-bad-hands": 0.7,
+   "hf-gguf-malware": -8.1,
+   "huang-triggered": -0.1,
+   "hume-superintel": 1.5,
    "hyundai-gpu-fund": 0.1,
    "japan-ai-penalties": 0.3,
    "khanna-huang-chips": 0.2,
-   "knuth-moratorium": -3.5,
+   "knuth-moratorium": -3.0,
    "mccaul-trump-huang": 0.1,
-   "musk-google-compute": -0.4,
-   "nvidia-seeded-books": 5.1,
-   "openai-agents-root": -9.8,
-   "restaurant-bots": -2.1,
+   "musk-google-compute": -0.3,
+   "nvidia-seeded-books": 4.6,
+   "openai-agents-root": -9.3,
+   "restaurant-bots": -2.0,
    "ricketts-huang-credibility": 0.1,
    "sainsburys-facewatch": -0.4,
    "shopbot-blocks": 0.1,
@@ -1862,21 +1871,21 @@
    ]
   },
   "crypto": {
-   "asOf": "15:14 ET",
+   "asOf": "16:29 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 60406.0,
-     "chg": 1.86
+     "price": 59815.0,
+     "chg": 0.91
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1666.73,
-     "chg": 1.28
+     "price": 1651.59,
+     "chg": 0.46
     }
    ]
   },
@@ -1976,14 +1985,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "15:14 ET",
+   "asOf": "16:29 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 44,
-     "chg": -33,
+     "p": 42,
+     "chg": -34,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 244428
@@ -2022,5 +2031,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T22:18:00Z"
+ "next": "2026-11-29T23:18:00Z"
 }

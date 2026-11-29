@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 16:15 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, November 29, 2026, 16:15 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
 - [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
 - [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
@@ -50,10 +51,8 @@ Updated Sunday, November 29, 2026, 16:15 ET. Every headline links to the origina
 - [Experts warn AI labs may be sitting on encryption 'BOMBSHELL'... that could cause GLOBAL CHAOS for banks and governments](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) (The Guardian · Not yet verified)
 - [Korea's Lee: the AI race is 'a SILENT WAR'... breaks ground on a 2.4-GIGAWATT campus worth up to $90 BILLION](https://www.koreaherald.com/article/10952453) (Korea Herald)
 - [DeepSeek orders an outside test of whether its V4 Pro model could ESCAPE HUMAN CONTROL...](https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai) (South China Morning Post)
-- [Japan to revise its AI law to bring in PENALTIES... bill headed for parliament](https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/) (Japan Times)
 - [Author of a classic FREE deep-learning textbook PULLS it offline... says AI labs are 'knowingly endangering all of humanity'](https://neuralnetworksanddeeplearning.com/index.html) (Michael Nielsen)
 - [Ted Cruz: 'China is paying money' to make you SCARED of data centres... 'You're being LIED to' about water](https://www.newsweek.com/ai-politics/ted-cruz-blames-china-for-data-center-water-fears-youre-being-lied-to-12775022) (Newsweek)
-- [Dow's BEST WEEK since 2022 as AI stocks ROAR back... Nasdaq up 6%+, Anthropic jumps nearly 11%](https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html) (CNBC)
 
 ## Quote of the Day
 
@@ -62,15 +61,15 @@ Updated Sunday, November 29, 2026, 16:15 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 16 in 24 hours.**
+How nervous should humanity be about AI today? **30/100, Restless (level 2 of 5), down 27 in 24 hours.**
 
 What moved it:
 
-- Encryption-break rumors: cryptographers form a REVIEW GROUP (+8)
 - $30B AI loser: 2027 is the last 'a little NORMAL' year (+6)
-- Older stories cooling off (-30)
+- Suit claims Nvidia SEEDED pirated books... and shared them (+5)
+- Older stories cooling off (-38)
 
-Last 24 hours: 51 at 19:14 ET, 37 at 22:14 ET, 46 at 01:13 ET, 45 at 04:14 ET, 49 at 07:13 ET, 41 at 10:14 ET, 34 at 13:14 ET, 41 at 16:22 ET.
+Last 24 hours: 57 at 17:13 ET, 42 at 20:12 ET, 38 at 23:13 ET, 43 at 02:13 ET, 42 at 05:13 ET, 46 at 08:13 ET, 40 at 11:13 ET, 37 at 14:14 ET, 30 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
