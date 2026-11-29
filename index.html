@@ -745,12 +745,12 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
     return span;
   }
   // NEW marks what this reader hasn't seen: stories added since their last visit, or that arrived while the page was open.
-  // A first-time visitor has no last visit, so for them NEW marks the latest update's stories (within NEW_MINUTES of it).
+  // A first-time visitor has no last visit: nothing is NEW for them (founder, Nov. 29, 2026); the welcome line greets them
+  // instead. Stories that arrive while they read are still marked.
   // Both go by when a story reached the page ("added", stamped by publish_site.py), not its date (founder, Nov. 28, 2026).
-  const NEW_MINUTES = 45;
   const arrived = (s) => new Date(s.added || s.t);
   const newTag = () => { const n = document.createElement("span"); n.className = "newtag"; n.textContent = "NEW"; return n; };
-  const isNew = (s) => data && (lastVisit ? forYou.has(s.id) : (new Date(data.updated) - arrived(s)) / 6e4 <= NEW_MINUTES);
+  const isNew = (s) => data && forYou.has(s.id);
   function age(s) {
     const mins = Math.max(0, Math.round((Date.now() - new Date(s.t)) / 6e4));
     if (mins < 60) return mins <= 1 ? "Just in" : mins + " min ago";
