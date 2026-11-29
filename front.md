@@ -2,16 +2,16 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 18:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC: Three House committees grill him BEHIND CLOSED DOORS over chip SMUGGLING to China... Senate Banking hearing Thursday](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
+- [MIT crypto workshop's panel on 'Understanding the ANTHROPIC RESULTS'... RENAMED to just 'Discussion': Sunday edit to the invitation-only MIT CSAIL workshop's public schedule... it never said what the 'results' are](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) (Lattice Frontier workshop (GitHub))
 
 ## Top stories
 
 - [Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY](https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828) (Newsweek)
-- [As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an 'INCIDENT REVIEW GROUP'... no public evidence of a break yet](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
+- [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
 - [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
 - [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 
@@ -20,7 +20,7 @@ Updated Sunday, November 29, 2026, 17:13 ET. Every headline links to the origina
 - [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
 - [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
-- [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
+- [As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an 'INCIDENT REVIEW GROUP'... no public evidence of a break yet](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
 - [GOP's McCaul on Trump rescuing Huang: 'UNPRECEDENTED'... 'I would NOT have done that'](https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296) (ABC News)
 - [White House's Hassett: US can still 'WIN THE RACE'... despite Nvidia chips getting into 'BAD HANDS'](https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/) (The Hill)
 - [GOP Sen. Ricketts: Huang has 'NO CREDIBILITY'... Nvidia comeback 'DOESN'T ABSOLVE' him](https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/) (The Hill)
@@ -29,6 +29,7 @@ Updated Sunday, November 29, 2026, 17:13 ET. Every headline links to the origina
 - ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 - [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
+- [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
 - [Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) (Zvi Mowshowitz · Opinion)
 - [Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?](https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/) (The Hill · Not yet verified)
 - [Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOADS... one trick fools CODING AGENTS](https://malspark.com/blog/malicious-gguf-models-hugging-face/) (Malspark (researcher's scan) · Not yet verified)
@@ -61,15 +62,15 @@ Updated Sunday, November 29, 2026, 17:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **30/100, Restless (level 2 of 5), down 27 in 24 hours.**
+How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
 
 What moved it:
 
-- $30B AI loser: 2027 is the last 'a little NORMAL' year (+6)
-- Suit claims Nvidia SEEDED pirated books... and shared them (+5)
-- Older stories cooling off (-38)
+- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+15)
+- $30B AI loser: 2027 is the last 'a little NORMAL' year (+4)
+- Older stories cooling off (-32)
 
-Last 24 hours: 57 at 17:13 ET, 42 at 20:12 ET, 38 at 23:13 ET, 43 at 02:13 ET, 42 at 05:13 ET, 46 at 08:13 ET, 40 at 11:13 ET, 37 at 14:14 ET, 30 at 17:13 ET.
+Last 24 hours: 40 at 21:14 ET, 49 at 00:13 ET, 40 at 03:13 ET, 51 at 06:13 ET, 43 at 09:14 ET, 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
