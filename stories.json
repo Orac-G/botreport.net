@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:14:46Z",
+ "updated": "2026-11-29T04:13:02Z",
  "stories": [
   {
    "id": "huang-hearings-week",
@@ -624,24 +624,17 @@
   "day": "2026-11-28"
  },
  "meter": {
-  "level": 2,
-  "score": 20,
-  "delta": 4,
-  "moves": [
-   {
-    "d": 5,
-    "why": "Catching up: Bankrupt Character.AI puts 21 MILLION users' private c...",
-    "id": "characterai-chat-auction"
-   }
-  ],
+  "level": 1,
+  "score": 19,
+  "delta": -1,
+  "moves": [],
   "contrib": {
-   "huang-hearings-week": 1.7,
+   "huang-hearings-week": 1.6,
    "characterai-chat-auction": 5.1,
-   "trump-sec-si": 1.1,
-   "hf-gguf-malware": 0.9,
-   "collegeboard-ai-hack": 0.8,
-   "openai-agents-root": 0.3,
-   "anthropic-sabotage-denial": 0.2
+   "trump-sec-si": 0.9,
+   "hf-gguf-malware": 0.8,
+   "collegeboard-ai-hack": 0.6,
+   "openai-agents-root": 0.2
   },
   "lastAdjust": 0,
   "history": [
@@ -1160,13 +1153,17 @@
    {
     "t": "2026-11-29T03:14:40Z",
     "s": 20
+   },
+   {
+    "t": "2026-11-29T04:13:01Z",
+    "s": 19
    }
   ],
-  "at": "2026-11-29T03:14:40Z",
+  "at": "2026-11-29T04:13:01Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -5,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -1512,6 +1509,10 @@
     {
      "t": "2026-11-29T03:14:40Z",
      "s": 20
+    },
+    {
+     "t": "2026-11-29T04:13:01Z",
+     "s": 19
     }
    ],
    "drivers": [
@@ -1526,19 +1527,17 @@
      "text": "Jensen's WEEK OF RECKONING: closed doors, then the Senate"
     },
     {
-     "d": -12,
+     "d": -10,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sabotage-denial": -0.1,
-   "characterai-chat-auction": 5.1,
-   "claude-sabotage-test": -0.1,
+   "anthropic-sabotage-denial": -0.2,
    "collegeboard-ai-hack": -0.2,
-   "hf-gguf-malware": -0.2,
+   "hf-gguf-malware": -0.1,
    "huang-hearings-week": -0.1,
-   "openai-agents-root": -0.2,
+   "openai-agents-root": -0.1,
    "trump-sec-si": -0.2
   }
  },
@@ -1690,21 +1689,21 @@
    ]
   },
   "crypto": {
-   "asOf": "22:14 ET",
+   "asOf": "22:58 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59348.0,
-     "chg": -0.98
+     "price": 59259.0,
+     "chg": -1.09
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1645.65,
-     "chg": -1.07
+     "price": 1642.6,
+     "chg": -1.25
     }
    ]
   },
@@ -1804,14 +1803,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "22:14 ET",
+   "asOf": "22:58 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 44,
-     "chg": -33,
+     "chg": -32,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 244428
@@ -1850,5 +1849,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T04:18:00Z"
+ "next": "2026-11-29T05:18:00Z"
 }
