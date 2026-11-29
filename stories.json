@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-29T18:14:21Z",
+ "updated": "2026-11-29T19:14:54Z",
  "stories": [
+  {
+   "id": "haley-huang-divest",
+   "cat": "politics",
+   "h": "Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'",
+   "src": "NBC News (Meet the Press)",
+   "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
+   "t": "2026-11-29T19:12:07Z",
+   "group": "huang",
+   "shout": "HALEY: 'YOU NEED TO DIVEST'",
+   "card": "Haley on Trump's Huang rescue: 'you need to DIVEST'",
+   "added": "2026-11-29T19:15:21Z"
+  },
+  {
+   "id": "cirg-crypto-group",
+   "cat": "tech",
+   "h": "As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an 'INCIDENT REVIEW GROUP'... no public evidence of a break yet",
+   "src": "CyberScoop",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+   "t": "2026-11-29T19:12:07Z",
+   "top": true,
+   "red": true,
+   "saga": "science",
+   "card": "Encryption-break rumors: cryptographers form a REVIEW GROUP",
+   "added": "2026-11-29T19:15:21Z"
+  },
   {
    "id": "mccaul-trump-huang",
    "cat": "politics",
@@ -133,6 +158,7 @@
    },
    "sub": "Three House committees grill him BEHIND CLOSED DOORS over chip SMUGGLING to China... Senate Banking hearing Thursday",
    "stack": [
+    "haley-huang-divest",
     "ricketts-huang-credibility",
     "khanna-huang-chips"
    ]
@@ -159,10 +185,10 @@
    "src": "The Hill",
    "url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
    "t": "2026-11-28T22:13:36Z",
-   "top": true,
    "label": "Not yet verified",
    "card": "Trump: SEC will make 'SUPER INTELLIGENCE' mandatory",
-   "added": "2026-11-28T22:13:43Z"
+   "added": "2026-11-28T22:13:43Z",
+   "col": 2
   },
   {
    "id": "hf-gguf-malware",
@@ -433,29 +459,6 @@
    "added": "2026-11-27T23:12:03Z"
   },
   {
-   "id": "anthropic-reclaims",
-   "cat": "business",
-   "h": "Anthropic shares CLAW BACK above their $83 IPO price... as a rocky first week on the Nasdaq ends",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
-   "t": "2026-11-27T17:11:49Z",
-   "group": "markets",
-   "col": 1,
-   "card": "Anthropic shares climb back above their $83 IPO price",
-   "added": "2026-11-27T17:11:49Z"
-  },
-  {
-   "id": "google-belgium-halt",
-   "cat": "politics",
-   "h": "Belgium orders Google to HALT datacentre construction over missing permits... after Greenpeace showed work CARRYING ON",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-   "t": "2026-11-27T17:11:49Z",
-   "card": "Belgium orders Google to halt datacentre build over permits",
-   "col": 0,
-   "added": "2026-11-27T17:11:49Z"
-  },
-  {
    "id": "huang-deepfakes",
    "cat": "quirky",
    "h": "'THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...",
@@ -509,18 +512,6 @@
    "added": "2026-11-28T18:53:46Z"
   },
   {
-   "id": "op-simon-willison-11281814",
-   "cat": "tech",
-   "h": "Simon Willison: Code-driven AI illustrations are more useful than images from dedicated image models",
-   "src": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "t": "2026-11-28T18:14:47Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-11-28T18:14:47Z"
-  },
-  {
    "id": "int-f0ef9e3d",
    "cat": "quirky",
    "h": "AI Girlfriend Spending A Lot Of Time With AI Personal Trainer",
@@ -546,41 +537,43 @@
   }
  ],
  "quote": {
-  "text": "The AI industry, especially the high-tech story coming out of Silicon Valley was pretty toxic and self-serving.",
-  "who": "Ujjwal Kumar, president of Siemens' automation business in the Americas, on Silicon Valley's AI jobs narrative",
-  "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
-  "day": "2026-11-28"
+  "text": "I don't think an American president should ever tell a private company who should lead that company",
+  "who": "Nikki Haley, former U.N. ambassador, on Trump's role in Jensen Huang's return to Nvidia, on NBC's Meet the Press",
+  "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
+  "day": "2026-11-29"
  },
  "meter": {
-  "level": 1,
-  "score": 18,
-  "delta": 0,
+  "level": 2,
+  "score": 27,
+  "delta": 9,
   "moves": [
    {
+    "d": 10,
+    "why": "As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an '...",
+    "id": "cirg-crypto-group"
+   },
+   {
     "d": 2,
-    "why": "White House's Hassett: US can still 'WIN THE RACE'... despite Nvidi...",
-    "id": "hassett-bad-hands"
+    "why": "HALEY: 'YOU NEED TO DIVEST'",
+    "id": "haley-huang-divest"
    },
    {
     "d": -1,
-    "why": "GOP SENATOR: 'NO CREDIBILITY'",
-    "id": "ricketts-huang-credibility"
-   },
-   {
-    "d": 1,
-    "why": "GOP's McCaul on Trump rescuing Huang: 'UNPRECEDENTED'... 'I would N...",
-    "id": "mccaul-trump-huang"
+    "why": "White House's Hassett: US can still 'WIN THE RACE'... despite Nvidi...",
+    "id": "hassett-bad-hands"
    }
   ],
   "contrib": {
-   "hassett-bad-hands": 1.7,
-   "mccaul-trump-huang": 0.9,
+   "haley-huang-divest": 1.6,
+   "hassett-bad-hands": 0.8,
+   "mccaul-trump-huang": 0.4,
    "ricketts-huang-credibility": 0.4,
-   "khanna-huang-chips": 0.4,
+   "khanna-huang-chips": 0.3,
    "gop-trump-chip-clash": 0.2,
-   "feifei-war": 3.1,
-   "claude-dwarf-planet": 0.8,
-   "hyundai-gpu-fund": 0.5
+   "cirg-crypto-group": 9.7,
+   "feifei-war": 2.3,
+   "claude-dwarf-planet": 0.6,
+   "hyundai-gpu-fund": 0.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1159,13 +1152,17 @@
    {
     "t": "2026-11-29T18:14:21Z",
     "s": 18
+   },
+   {
+    "t": "2026-11-29T19:14:50Z",
+    "s": 27
    }
   ],
-  "at": "2026-11-29T18:14:21Z",
+  "at": "2026-11-29T19:14:50Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -5,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
     {
@@ -1571,18 +1568,22 @@
     {
      "t": "2026-11-29T18:14:21Z",
      "s": 18
+    },
+    {
+     "t": "2026-11-29T19:14:50Z",
+     "s": 27
     }
    ],
    "drivers": [
     {
-     "d": 3,
-     "id": "feifei-war",
-     "text": "Fei-Fei Li U-TURN: war 'WILL be using AI'"
+     "d": 10,
+     "id": "cirg-crypto-group",
+     "text": "Encryption-break rumors: cryptographers form a REVIEW GROUP"
     },
     {
      "d": 2,
-     "id": "hassett-bad-hands",
-     "text": "Hassett: US can still 'WIN' despite chips in 'BAD HANDS'"
+     "id": "feifei-war",
+     "text": "Fei-Fei Li U-TURN: war 'WILL be using AI'"
     },
     {
      "d": -10,
@@ -1591,14 +1592,14 @@
    ]
   },
   "change": {
-   "claude-dwarf-planet": -0.1,
-   "feifei-war": -0.7,
-   "gop-trump-chip-clash": -0.1,
-   "hassett-bad-hands": 1.7,
-   "hyundai-gpu-fund": -0.1,
-   "khanna-huang-chips": -0.5,
-   "mccaul-trump-huang": 0.9,
-   "ricketts-huang-credibility": -1.3
+   "cirg-crypto-group": 9.7,
+   "claude-dwarf-planet": -0.2,
+   "feifei-war": -0.8,
+   "haley-huang-divest": 1.6,
+   "hassett-bad-hands": -0.9,
+   "hyundai-gpu-fund": -0.2,
+   "khanna-huang-chips": -0.1,
+   "mccaul-trump-huang": -0.5
   }
  },
  "state": {
@@ -1909,5 +1910,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T19:18:00Z"
+ "next": "2026-11-29T20:18:00Z"
 }
