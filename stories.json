@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:13:00Z",
+ "updated": "2026-11-29T07:13:49Z",
  "stories": [
   {
    "id": "deepmind-self-improve",
@@ -478,19 +478,8 @@
    "url": "https://www.scmp.com/tech/tech-trends/article/3376026/why-did-ai-chip-frenzy-send-chinese-blender-makers-stock-soaring-390",
    "t": "2026-11-27T08:11:41Z",
    "card": "AI chip frenzy sends a Chinese blender maker up 370%",
-   "col": 1,
-   "added": "2026-11-27T08:11:41Z"
-  },
-  {
-   "id": "ne-datacentre",
-   "cat": "politics",
-   "h": "UK nature watchdog OBJECTED to an AI datacentre... weeks later, ministers threatened to ABOLISH it",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol",
-   "t": "2026-11-27T07:13:32Z",
-   "card": "Watchdog opposes AI datacentre; ministers threaten to scrap it",
    "col": 0,
-   "added": "2026-11-27T07:13:32Z"
+   "added": "2026-11-27T08:11:41Z"
   },
   {
    "id": "huang-deepfakes",
@@ -602,16 +591,16 @@
  },
  "meter": {
   "level": 1,
-  "score": 19,
-  "delta": -1,
+  "score": 17,
+  "delta": -2,
   "moves": [],
   "contrib": {
-   "deepmind-self-improve": 1.7,
-   "huang-hearings-week": 1.3,
-   "characterai-chat-auction": 4.2,
-   "trump-sec-si": 0.6,
-   "hf-gguf-malware": 0.5,
-   "collegeboard-ai-hack": 0.3
+   "deepmind-self-improve": 1.6,
+   "huang-hearings-week": 1.1,
+   "characterai-chat-auction": 3.8,
+   "trump-sec-si": 0.5,
+   "hf-gguf-malware": 0.3,
+   "collegeboard-ai-hack": 0.2
   },
   "lastAdjust": 0,
   "history": [
@@ -1142,13 +1131,17 @@
    {
     "t": "2026-11-29T06:13:00Z",
     "s": 19
+   },
+   {
+    "t": "2026-11-29T07:13:43Z",
+    "s": 17
    }
   ],
-  "at": "2026-11-29T06:13:00Z",
+  "at": "2026-11-29T07:13:43Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -2,
+   "delta": -6,
    "period": "in 24 hours",
    "line": [
     {
@@ -1506,6 +1499,10 @@
     {
      "t": "2026-11-29T06:13:00Z",
      "s": 19
+    },
+    {
+     "t": "2026-11-29T07:13:43Z",
+     "s": 17
     }
    ],
    "drivers": [
@@ -1520,17 +1517,18 @@
      "text": "DeepMind chief: AI's big leap came from SELF-IMPROVEMENT"
     },
     {
-     "d": -8,
+     "d": -12,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "characterai-chat-auction": -0.5,
-   "collegeboard-ai-hack": -0.2,
-   "hf-gguf-malware": -0.1,
-   "huang-hearings-week": -0.1,
-   "trump-sec-si": -0.2
+   "characterai-chat-auction": -0.4,
+   "collegeboard-ai-hack": -0.1,
+   "deepmind-self-improve": -0.1,
+   "hf-gguf-malware": -0.2,
+   "huang-hearings-week": -0.2,
+   "trump-sec-si": -0.1
   }
  },
  "state": {
@@ -1841,5 +1839,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T07:18:00Z"
+ "next": "2026-11-29T08:18:00Z"
 }

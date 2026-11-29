@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -56,7 +56,6 @@ Updated Sunday, November 29, 2026, 01:13 ET. Every headline links to the origina
 - [Pizza history: an AI AGENT buys a Papa John's order with NO CARD... a UK FIRST](https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer) (The Guardian)
 - [China's chip stocks have their BIGGEST DAY EVER... up 17% as Beijing signals market support](https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html) (CNBC)
 - [AI chip FRENZY sends a Chinese BLENDER MAKER's stock soaring 370%... GPUs or 'grain processing units'?](https://www.scmp.com/tech/tech-trends/article/3376026/why-did-ai-chip-frenzy-send-chinese-blender-makers-stock-soaring-390) (South China Morning Post)
-- [UK nature watchdog OBJECTED to an AI datacentre... weeks later, ministers threatened to ABOLISH it](https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol) (The Guardian)
 
 ## Quote of the Day
 
@@ -65,15 +64,15 @@ Updated Sunday, November 29, 2026, 01:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **17/100, Chill (level 1 of 5), down 6 in 24 hours.**
 
 What moved it:
 
 - Bankrupt Character.AI puts 21M users' chats UP FOR SALE (+4)
 - DeepMind chief: AI's big leap came from SELF-IMPROVEMENT (+2)
-- Older stories cooling off (-8)
+- Older stories cooling off (-12)
 
-Last 24 hours: 21 at 01:13 ET, 26 at 04:13 ET, 26 at 07:15 ET, 27 at 10:15 ET, 23 at 13:13 ET, 19 at 16:14 ET, 17 at 19:14 ET, 20 at 22:14 ET, 19 at 01:13 ET.
+Last 24 hours: 29 at 05:14 ET, 25 at 08:15 ET, 26 at 11:15 ET, 25 at 14:15 ET, 19 at 17:13 ET, 15 at 20:12 ET, 19 at 23:13 ET, 17 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
