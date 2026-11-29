@@ -1,6 +1,19 @@
 {
- "updated": "2026-11-29T11:13:36Z",
+ "updated": "2026-11-29T12:13:51Z",
  "stories": [
+  {
+   "id": "gop-trump-chip-clash",
+   "cat": "politics",
+   "group": "huang",
+   "h": "Trump's alliance with Jensen Huang sets up a lame-duck CLASH with his own party over CHINA CHIPS...",
+   "src": "The Hill",
+   "url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
+   "t": "2026-11-29T12:13:47Z",
+   "label": "Analysis",
+   "col": 0,
+   "card": "Trump's Huang alliance sets up a CLASH with his own party",
+   "added": "2026-11-29T12:14:21Z"
+  },
   {
    "id": "feifei-war",
    "cat": "military",
@@ -376,12 +389,6 @@
    "t": "2026-11-27T17:11:49Z",
    "group": "markets",
    "col": 1,
-   "img": {
-    "src": "img/dario-amodei.jpg",
-    "alt": "Anthropic CEO Dario Amodei",
-    "credit": "TechCrunch / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
-   },
    "card": "Anthropic shares climb back above their $83 IPO price",
    "added": "2026-11-27T17:11:49Z"
   },
@@ -460,29 +467,6 @@
    "group": "nvda-china",
    "card": "Blackwell chips found at Shanghai site tied to Alice Huang",
    "col": 0,
-   "added": "2026-11-27T12:14:35Z"
-  },
-  {
-   "id": "tilly-treasons",
-   "cat": "quirky",
-   "h": "AI 'actress' boasts of 'very SMALL TREASONS' to avoid DELETION... it's in her script",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/11/27/ai-actress-tilly-norwood-lies-avoid-being-deleted-no-guilt/",
-   "t": "2026-11-27T12:14:35Z",
-   "card": "AI actress boasts of 'small treasons' to dodge deletion",
-   "col": 2,
-   "added": "2026-11-27T12:14:35Z"
-  },
-  {
-   "id": "hynix-buyback",
-   "cat": "business",
-   "h": "SK hynix DOUBLES its daily buyback as shares sink to 1.11 MILLION won... from 2.99 MILLION in June",
-   "src": "Korea Herald",
-   "url": "https://www.koreaherald.com/article/10952285",
-   "t": "2026-11-27T12:14:35Z",
-   "group": "markets",
-   "card": "SK hynix doubles buyback as shares slide from June high",
-   "col": 1,
    "added": "2026-11-27T12:14:35Z"
   },
   {
@@ -596,17 +580,12 @@
  "meter": {
   "level": 2,
   "score": 24,
-  "delta": 6,
+  "delta": 0,
   "moves": [
    {
-    "d": 7,
-    "why": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was '...",
-    "id": "feifei-war"
-   },
-   {
     "d": 2,
-    "why": "Amateurs with CLAUDE-written code spot a possible hidden DWARF PLAN...",
-    "id": "claude-dwarf-planet"
+    "why": "Trump's alliance with Jensen Huang sets up a lame-duck CLASH with h...",
+    "id": "gop-trump-chip-clash"
    },
    {
     "d": -1,
@@ -615,12 +594,13 @@
    }
   ],
   "contrib": {
+   "gop-trump-chip-clash": 1.7,
+   "huang-hearings-week": 0.6,
    "feifei-war": 6.6,
    "claude-dwarf-planet": 1.6,
-   "hyundai-gpu-fund": 1.5,
-   "deepmind-self-improve": 0.9,
-   "huang-hearings-week": 1.8,
-   "characterai-chat-auction": 1.8
+   "hyundai-gpu-fund": 1.3,
+   "deepmind-self-improve": 0.7,
+   "characterai-chat-auction": 1.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1171,13 +1151,17 @@
    {
     "t": "2026-11-29T11:13:36Z",
     "s": 24
+   },
+   {
+    "t": "2026-11-29T12:13:51Z",
+    "s": 24
    }
   ],
-  "at": "2026-11-29T11:13:36Z",
+  "at": "2026-11-29T12:13:51Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -3,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
     {
@@ -1555,6 +1539,10 @@
     {
      "t": "2026-11-29T11:13:36Z",
      "s": 24
+    },
+    {
+     "t": "2026-11-29T12:13:51Z",
+     "s": 24
     }
    ],
    "drivers": [
@@ -1565,21 +1553,20 @@
     },
     {
      "d": 2,
-     "id": "characterai-chat-auction",
-     "text": "Bankrupt Character.AI puts 21M users' chats UP FOR SALE"
+     "id": "gop-trump-chip-clash",
+     "text": "Trump's Huang alliance sets up a CLASH with his own party"
     },
     {
-     "d": -12,
+     "d": -11,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "characterai-chat-auction": -0.6,
-   "claude-dwarf-planet": 1.6,
+   "characterai-chat-auction": -0.5,
    "deepmind-self-improve": -0.2,
-   "feifei-war": 6.6,
-   "huang-hearings-week": -0.7,
+   "gop-trump-chip-clash": 1.7,
+   "huang-hearings-week": -1.2,
    "hyundai-gpu-fund": -0.2
   }
  },
@@ -1731,21 +1718,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:13 ET",
+   "asOf": "07:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 58593.0,
-     "chg": -1.32
+     "price": 59088.0,
+     "chg": -0.26
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1616.44,
-     "chg": -2.02
+     "price": 1638.54,
+     "chg": -0.64
     }
    ]
   },
@@ -1845,14 +1832,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:13 ET",
+   "asOf": "07:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 42,
-     "chg": -30,
+     "chg": -34,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 244428
@@ -1872,7 +1859,7 @@
      "q": "Which AI companies get a credit downgrade before 2028?",
      "lead": "NVIDIA",
      "p": 56,
-     "chg": 2,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-get-a-credit-downgrade-before-2028",
      "v24": 38853
@@ -1891,5 +1878,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T12:18:00Z"
+ "next": "2026-11-29T13:18:00Z"
 }
