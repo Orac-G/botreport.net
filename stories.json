@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-29T16:13:14Z",
+ "updated": "2026-11-29T17:13:55Z",
  "stories": [
+  {
+   "id": "ricketts-huang-credibility",
+   "cat": "politics",
+   "h": "GOP Sen. Ricketts: Huang has 'NO CREDIBILITY'... Nvidia comeback 'DOESN'T ABSOLVE' him",
+   "src": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/",
+   "t": "2026-11-29T17:12:07Z",
+   "group": "huang",
+   "shout": "GOP SENATOR: 'NO CREDIBILITY'",
+   "card": "GOP senator: Huang has 'NO CREDIBILITY'",
+   "added": "2026-11-29T17:14:08Z"
+  },
   {
    "id": "khanna-huang-chips",
    "cat": "politics",
@@ -9,9 +21,9 @@
    "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
    "t": "2026-11-29T16:11:47Z",
    "group": "huang",
-   "col": 0,
    "card": "Khanna: 'Did China STEAL our most advanced chips?'",
-   "added": "2026-11-29T16:13:31Z"
+   "added": "2026-11-29T16:13:31Z",
+   "shout": "KHANNA: DID CHINA STEAL CHIPS?"
   },
   {
    "id": "gop-trump-chip-clash",
@@ -95,7 +107,11 @@
     "credit": "Anders Eidesvik / CC BY-SA 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
    },
-   "sub": "Three House committees grill him BEHIND CLOSED DOORS over chip SMUGGLING to China... Senate Banking hearing Thursday"
+   "sub": "Three House committees grill him BEHIND CLOSED DOORS over chip SMUGGLING to China... Senate Banking hearing Thursday",
+   "stack": [
+    "ricketts-huang-credibility",
+    "khanna-huang-chips"
+   ]
   },
   {
    "id": "characterai-chat-auction",
@@ -513,18 +529,18 @@
  },
  "meter": {
   "level": 1,
-  "score": 19,
-  "delta": 0,
+  "score": 18,
+  "delta": -1,
   "moves": [
    {
     "d": 2,
-    "why": "Khanna vows to grill Huang: 'Did China STEAL our most advanced chip...",
-    "id": "khanna-huang-chips"
+    "why": "GOP SENATOR: 'NO CREDIBILITY'",
+    "id": "ricketts-huang-credibility"
    },
    {
     "d": -1,
-    "why": "Trump's alliance with Jensen Huang sets up a lame-duck CLASH with h...",
-    "id": "gop-trump-chip-clash"
+    "why": "KHANNA: DID CHINA STEAL CHIPS?",
+    "id": "khanna-huang-chips"
    },
    {
     "d": -1,
@@ -533,12 +549,12 @@
    }
   ],
   "contrib": {
-   "khanna-huang-chips": 1.7,
-   "gop-trump-chip-clash": 0.6,
-   "feifei-war": 4.4,
-   "claude-dwarf-planet": 1.1,
-   "hyundai-gpu-fund": 0.8,
-   "deepmind-self-improve": 0.2
+   "ricketts-huang-credibility": 1.7,
+   "khanna-huang-chips": 0.9,
+   "gop-trump-chip-clash": 0.3,
+   "feifei-war": 3.8,
+   "claude-dwarf-planet": 0.9,
+   "hyundai-gpu-fund": 0.6
   },
   "lastAdjust": 0,
   "history": [
@@ -1109,9 +1125,13 @@
    {
     "t": "2026-11-29T16:13:14Z",
     "s": 19
+   },
+   {
+    "t": "2026-11-29T17:13:55Z",
+    "s": 18
    }
   ],
-  "at": "2026-11-29T16:13:14Z",
+  "at": "2026-11-29T17:13:55Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
@@ -1513,6 +1533,10 @@
     {
      "t": "2026-11-29T16:13:14Z",
      "s": 19
+    },
+    {
+     "t": "2026-11-29T17:13:55Z",
+     "s": 18
     }
    ],
    "drivers": [
@@ -1523,8 +1547,8 @@
     },
     {
      "d": 2,
-     "id": "khanna-huang-chips",
-     "text": "Khanna: 'Did China STEAL our most advanced chips?'"
+     "id": "ricketts-huang-credibility",
+     "text": "GOP senator: Huang has 'NO CREDIBILITY'"
     },
     {
      "d": -13,
@@ -1533,12 +1557,13 @@
    ]
   },
   "change": {
-   "claude-dwarf-planet": -0.1,
-   "deepmind-self-improve": -0.1,
+   "claude-dwarf-planet": -0.2,
+   "deepmind-self-improve": -0.2,
    "feifei-war": -0.6,
-   "gop-trump-chip-clash": -0.8,
-   "hyundai-gpu-fund": -0.1,
-   "khanna-huang-chips": 1.7
+   "gop-trump-chip-clash": -0.3,
+   "hyundai-gpu-fund": -0.2,
+   "khanna-huang-chips": -0.8,
+   "ricketts-huang-credibility": 1.7
   }
  },
  "state": {
@@ -1849,5 +1874,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T17:18:00Z"
+ "next": "2026-11-29T18:18:00Z"
 }
