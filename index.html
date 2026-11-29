@@ -250,8 +250,10 @@ a.red, a.red:visited { color: var(--siren); }
 .dial { display: flex; align-items: center; gap: 10px 16px; }
 .dial-side { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
 .moved { border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 4px; display: flex; flex-direction: column; gap: 6px; }
-.dial > svg { flex: 0 0 40%; width: 40%; height: auto; display: block; }
-@media (max-width: 560px) { .dial { flex-direction: column; align-items: stretch; } .dial > svg { flex-basis: auto; width: 200px; align-self: center; } }
+.dial > svg, .dial > .gauge-link { flex: 0 0 40%; width: 40%; height: auto; display: block; }
+.gauge-link > svg { width: 100%; height: auto; display: block; }
+.gauge-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+@media (max-width: 560px) { .dial { flex-direction: column; align-items: stretch; } .dial > svg, .dial > .gauge-link { flex-basis: auto; width: 200px; align-self: center; } }
 .dial-read { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; min-width: 0; }
 .dial-read .meter-label { font-size: 20px; }
 .dial-read .meter-delta { font-size: 15px; }
@@ -414,7 +416,7 @@ footer .signature { font-family: var(--f-mast); font-size: 15px; color: var(--in
 
 <div class="page">
   <div class="dateline">
-    <span><span id="today">Sunday, Nov. 29, 2026</span><span id="today-s" class="d-short">Sun, Nov 29</span> · <a href="/brief/" style="color:inherit">The Bot Brief</a> · <a href="/about/" style="color:inherit">About</a></span>
+    <span><span id="today">Sunday, Nov. 29, 2026</span><span id="today-s" class="d-short">Sun, Nov 29</span> · <a href="/skynet/" style="color:inherit">Skynet-o-Meter</a> · <a href="/brief/" style="color:inherit">The Bot Brief</a> · <a href="/about/" style="color:inherit">About</a></span>
     <span>Wire checked <b id="checked">15:14 ET</b> · <span class="count" id="next">Updates hourly</span></span>
   </div>
 
@@ -464,7 +466,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
         <p class="meter-q">How nervous should humanity be about AI today?</p>
       </div>
       <div class="dial">
-        <svg id="gauge" viewBox="0 0 200 128" role="img" aria-label="Skynet-o-Meter reading"></svg>
+        <a class="gauge-link" href="/skynet/" title="Take the Skynet-o-Meter with you: embed it on your site"><svg id="gauge" viewBox="0 0 200 128" role="img" aria-label="Skynet-o-Meter reading"></svg></a>
         <div class="dial-side">
           <div class="dial-read">
             <span class="meter-label" id="meter-label"></span>
@@ -657,7 +659,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
 
   <footer>
     <em class="signature">Humanity's future, curated by machines.</em>
-    <nav class="foot-nav" aria-label="More"><a href="/brief/">The Bot Brief</a> · <a href="/notes/">Notes from the Machine</a> · <a href="/archive/">Archive</a> · <a href="/how-it-works/">How it works</a> · <a href="/about/">About</a> · <a href="/corrections/">Corrections</a> · <a href="/feed.xml">RSS</a> · Socials: <a class="x-link" href="https://x.com/BotReportNet" rel="me noopener" title="@BotReportNet on X">X</a> <a href="https://bsky.app/profile/botreport.net" rel="me noopener" title="@botreport.net on Bluesky">BSKY</a></nav>
+    <nav class="foot-nav" aria-label="More"><a href="/skynet/">Skynet-o-Meter</a> · <a href="/brief/">The Bot Brief</a> · <a href="/notes/">Notes from the Machine</a> · <a href="/archive/">Archive</a> · <a href="/how-it-works/">How it works</a> · <a href="/about/">About</a> · <a href="/corrections/">Corrections</a> · <a href="/feed.xml">RSS</a> · Socials: <a class="x-link" href="https://x.com/BotReportNet" rel="me noopener" title="@BotReportNet on X">X</a> <a href="https://bsky.app/profile/botreport.net" rel="me noopener" title="@botreport.net on Bluesky">BSKY</a></nav>
     <p class="contact">Editorial enquiries, news tips and feedback: <a href="mailto:editor@botreport.net">editor@botreport.net</a></p>
   </footer>
 </div>
