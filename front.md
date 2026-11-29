@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, November 29, 2026, 10:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Khanna vows to grill Huang: 'Did China STEAL our most advanced chips?'... 'The issue is NOT Jensen's personal conduct'](https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759) (NBC News)
 - [Trump's alliance with Jensen Huang sets up a lame-duck CLASH with his own party over CHINA CHIPS...](https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/) (The Hill · Analysis)
 - ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
@@ -57,15 +58,15 @@ Updated Sunday, November 29, 2026, 10:14 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 8 in 24 hours.**
+How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 7 in 24 hours.**
 
 What moved it:
 
-- Fei-Fei Li U-TURN: war 'WILL be using AI' (+5)
-- Trump's Huang alliance sets up a CLASH with his own party (+1)
-- Older stories cooling off (-14)
+- Fei-Fei Li U-TURN: war 'WILL be using AI' (+4)
+- Khanna: 'Did China STEAL our most advanced chips?' (+2)
+- Older stories cooling off (-13)
 
-Last 24 hours: 27 at 10:15 ET, 23 at 13:13 ET, 19 at 16:14 ET, 17 at 19:14 ET, 20 at 22:14 ET, 19 at 01:13 ET, 19 at 04:14 ET, 24 at 07:13 ET, 19 at 10:14 ET.
+Last 24 hours: 26 at 11:15 ET, 25 at 14:15 ET, 19 at 17:13 ET, 15 at 20:12 ET, 19 at 23:13 ET, 17 at 02:13 ET, 18 at 05:13 ET, 22 at 08:13 ET, 19 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

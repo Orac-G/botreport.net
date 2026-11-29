@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-29T15:14:42Z",
+ "updated": "2026-11-29T16:13:14Z",
  "stories": [
+  {
+   "id": "khanna-huang-chips",
+   "cat": "politics",
+   "h": "Khanna vows to grill Huang: 'Did China STEAL our most advanced chips?'... 'The issue is NOT Jensen's personal conduct'",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+   "t": "2026-11-29T16:11:47Z",
+   "group": "huang",
+   "col": 0,
+   "card": "Khanna: 'Did China STEAL our most advanced chips?'",
+   "added": "2026-11-29T16:13:31Z"
+  },
   {
    "id": "gop-trump-chip-clash",
    "cat": "politics",
@@ -502,14 +514,31 @@
  "meter": {
   "level": 1,
   "score": 19,
-  "delta": -1,
-  "moves": [],
+  "delta": 0,
+  "moves": [
+   {
+    "d": 2,
+    "why": "Khanna vows to grill Huang: 'Did China STEAL our most advanced chip...",
+    "id": "khanna-huang-chips"
+   },
+   {
+    "d": -1,
+    "why": "Trump's alliance with Jensen Huang sets up a lame-duck CLASH with h...",
+    "id": "gop-trump-chip-clash"
+   },
+   {
+    "d": -1,
+    "why": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was '...",
+    "id": "feifei-war"
+   }
+  ],
   "contrib": {
-   "gop-trump-chip-clash": 1.4,
-   "feifei-war": 5.0,
-   "claude-dwarf-planet": 1.2,
-   "hyundai-gpu-fund": 0.9,
-   "deepmind-self-improve": 0.3
+   "khanna-huang-chips": 1.7,
+   "gop-trump-chip-clash": 0.6,
+   "feifei-war": 4.4,
+   "claude-dwarf-planet": 1.1,
+   "hyundai-gpu-fund": 0.8,
+   "deepmind-self-improve": 0.2
   },
   "lastAdjust": 0,
   "history": [
@@ -1076,13 +1105,17 @@
    {
     "t": "2026-11-29T15:14:42Z",
     "s": 19
+   },
+   {
+    "t": "2026-11-29T16:13:14Z",
+    "s": 19
    }
   ],
-  "at": "2026-11-29T15:14:42Z",
+  "at": "2026-11-29T16:13:14Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -8,
+   "delta": -7,
    "period": "in 24 hours",
    "line": [
     {
@@ -1476,32 +1509,36 @@
     {
      "t": "2026-11-29T15:14:42Z",
      "s": 19
+    },
+    {
+     "t": "2026-11-29T16:13:14Z",
+     "s": 19
     }
    ],
    "drivers": [
     {
-     "d": 5,
+     "d": 4,
      "id": "feifei-war",
      "text": "Fei-Fei Li U-TURN: war 'WILL be using AI'"
     },
     {
-     "d": 1,
-     "id": "gop-trump-chip-clash",
-     "text": "Trump's Huang alliance sets up a CLASH with his own party"
+     "d": 2,
+     "id": "khanna-huang-chips",
+     "text": "Khanna: 'Did China STEAL our most advanced chips?'"
     },
     {
-     "d": -14,
+     "d": -13,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "characterai-chat-auction": -0.4,
-   "claude-dwarf-planet": -0.2,
-   "deepmind-self-improve": -0.2,
-   "feifei-war": -0.5,
-   "gop-trump-chip-clash": -0.1,
-   "hyundai-gpu-fund": -0.2
+   "claude-dwarf-planet": -0.1,
+   "deepmind-self-improve": -0.1,
+   "feifei-war": -0.6,
+   "gop-trump-chip-clash": -0.8,
+   "hyundai-gpu-fund": -0.1,
+   "khanna-huang-chips": 1.7
   }
  },
  "state": {
@@ -1652,21 +1689,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:49 ET",
+   "asOf": "11:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59455.0,
-     "chg": 0.85
+     "price": 59900.0,
+     "chg": 0.73
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1650.91,
-     "chg": 0.92
+     "price": 1656.93,
+     "chg": 0.5
     }
    ]
   },
@@ -1766,14 +1803,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:49 ET",
+   "asOf": "11:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 40,
-     "chg": -37,
+     "p": 42,
+     "chg": -33,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 244428
@@ -1783,7 +1820,7 @@
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 78,
-     "chg": -1,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 46874
@@ -1791,9 +1828,9 @@
     {
      "key": "pm:which-ai-companies-get-a-credit-downgrade-before-2028",
      "q": "Which AI companies get a credit downgrade before 2028?",
-     "lead": "SoftBank Group",
-     "p": 58,
-     "chg": 17,
+     "lead": "NVIDIA",
+     "p": 56,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-get-a-credit-downgrade-before-2028",
      "v24": 38853
@@ -1812,5 +1849,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T16:18:00Z"
+ "next": "2026-11-29T17:18:00Z"
 }
