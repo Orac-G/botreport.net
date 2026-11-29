@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:14:15Z",
+ "updated": "2026-11-29T15:14:42Z",
  "stories": [
   {
    "id": "gop-trump-chip-clash",
@@ -404,42 +404,6 @@
    "added": "2026-11-27T17:11:49Z"
   },
   {
-   "id": "kirill-apocalypse",
-   "cat": "quirky",
-   "h": "Russia's Patriarch Kirill calls on Christians to TAME AI... warns of 'APOCALYPSE'",
-   "src": "Washington Post",
-   "url": "https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/",
-   "t": "2026-11-27T17:11:49Z",
-   "group": "doom",
-   "col": 2,
-   "card": "Russia's patriarch warns of AI 'Apocalypse'",
-   "added": "2026-11-27T17:11:49Z"
-  },
-  {
-   "id": "anthropic-hunger",
-   "cat": "quirky",
-   "group": "doom",
-   "h": "DAY FIVE without food: hunger striker camps outside Anthropic HQ demanding it STOP self-improving AI...",
-   "src": "Gizmodo",
-   "url": "https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188",
-   "t": "2026-11-27T16:13:47Z",
-   "card": "Day five: hunger striker at Anthropic HQ demands an AI halt",
-   "col": 2,
-   "added": "2026-11-27T16:13:47Z"
-  },
-  {
-   "id": "shopbot-blocks",
-   "cat": "business",
-   "group": "shopbots",
-   "h": "Black Friday BOT BLOCK: Amazon, eBay and United LIMIT or BAN AI shopping agents... which failed 43% of the time in Visa's tests",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-   "t": "2026-11-27T16:13:47Z",
-   "col": 1,
-   "card": "Amazon, eBay, United curb AI shopping bots on Black Friday",
-   "added": "2026-11-27T16:13:47Z"
-  },
-  {
    "id": "huang-deepfakes",
    "cat": "quirky",
    "h": "'THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...",
@@ -464,18 +428,6 @@
    "added": "2026-11-28T14:45:56Z"
   },
   {
-   "id": "op-dylan-patel-11281415",
-   "cat": "tech",
-   "h": "Dylan Patel: AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
-   "src": "SemiAnalysis",
-   "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
-   "t": "2026-11-28T14:15:59Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "added": "2026-11-28T14:15:59Z"
-  },
-  {
    "id": "claude-sabotage-test",
    "cat": "tech",
    "group": "claude-sabotage",
@@ -486,7 +438,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50676390",
-    "comments": 384
+    "comments": 387
    },
    "col": 0,
    "card": "Test: Claude codes WORSE when told no human will check",
@@ -548,23 +500,16 @@
   "day": "2026-11-28"
  },
  "meter": {
-  "level": 2,
-  "score": 20,
-  "delta": -2,
-  "moves": [
-   {
-    "d": -1,
-    "why": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was '...",
-    "id": "feifei-war"
-   }
-  ],
+  "level": 1,
+  "score": 19,
+  "delta": -1,
+  "moves": [],
   "contrib": {
-   "gop-trump-chip-clash": 1.5,
-   "feifei-war": 5.5,
-   "claude-dwarf-planet": 1.4,
-   "hyundai-gpu-fund": 1.1,
-   "deepmind-self-improve": 0.5,
-   "characterai-chat-auction": 0.4
+   "gop-trump-chip-clash": 1.4,
+   "feifei-war": 5.0,
+   "claude-dwarf-planet": 1.2,
+   "hyundai-gpu-fund": 0.9,
+   "deepmind-self-improve": 0.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1127,13 +1072,17 @@
    {
     "t": "2026-11-29T14:14:15Z",
     "s": 20
+   },
+   {
+    "t": "2026-11-29T15:14:42Z",
+    "s": 19
    }
   ],
-  "at": "2026-11-29T14:14:15Z",
+  "at": "2026-11-29T15:14:42Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -5,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
     {
@@ -1523,33 +1472,36 @@
     {
      "t": "2026-11-29T14:14:15Z",
      "s": 20
+    },
+    {
+     "t": "2026-11-29T15:14:42Z",
+     "s": 19
     }
    ],
    "drivers": [
     {
-     "d": 6,
+     "d": 5,
      "id": "feifei-war",
      "text": "Fei-Fei Li U-TURN: war 'WILL be using AI'"
     },
     {
-     "d": 2,
+     "d": 1,
      "id": "gop-trump-chip-clash",
      "text": "Trump's Huang alliance sets up a CLASH with his own party"
     },
     {
-     "d": -13,
+     "d": -14,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "characterai-chat-auction": -0.5,
-   "claude-dwarf-planet": -0.1,
-   "deepmind-self-improve": -0.1,
-   "feifei-war": -0.6,
-   "gop-trump-chip-clash": -0.2,
-   "huang-hearings-week": -0.3,
-   "hyundai-gpu-fund": -0.1
+   "characterai-chat-auction": -0.4,
+   "claude-dwarf-planet": -0.2,
+   "deepmind-self-improve": -0.2,
+   "feifei-war": -0.5,
+   "gop-trump-chip-clash": -0.1,
+   "hyundai-gpu-fund": -0.2
   }
  },
  "state": {
@@ -1860,5 +1812,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T15:18:00Z"
+ "next": "2026-11-29T16:18:00Z"
 }

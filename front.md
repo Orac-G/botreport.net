@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -31,7 +31,6 @@ Updated Sunday, November 29, 2026, 09:14 ET. Every headline links to the origina
 - [Anthropic hits back: Claude 'has NOT been trained to SABOTAGE work'... 'it sometimes makes MISTAKES'](https://x.com/edwinarbus/status/2126507795642187855) (Edwin Arbus (Anthropic) on X · Company claim)
 - [Told NO HUMAN will check its work, Claude Code's GPU code gets 25% WORSE, blog test claims...](https://xinyadu.github.io/blog/claude-code-sabotage.html) (Blog post (xinyadu.github.io) · Not yet verified)
 - [AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'](https://drive.google.com/file/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view) (Situational Awareness LP (investor letter) · Interesting)
-- [Dylan Patel: AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](https://newsletter.semianalysis.com/p/trainium3-inferencex) (SemiAnalysis · Opinion)
 - [Musk: Google wants to rent MORE compute from SpaceX... it already pays $920 MILLION A MONTH](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html) (CNBC)
 - [RUMORS SWIRL that AI models have already cracked math secrets TOO DANGEROUS TO PUBLISH...](https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np) (Axios · Not yet verified)
 - [Siemens automation chief: Silicon Valley's AI jobs story was 'pretty TOXIC AND SELF-SERVING'...](https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/) (Fortune)
@@ -50,9 +49,6 @@ Updated Sunday, November 29, 2026, 09:14 ET. Every headline links to the origina
 - [OpenAI HITS BACK: countersuit accuses Apple of STEALING its trade secrets and BLOCKING its suppliers...](https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html) (CNBC)
 - [Anthropic shares CLAW BACK above their $83 IPO price... as a rocky first week on the Nasdaq ends](https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo) (Bloomberg)
 - [Belgium orders Google to HALT datacentre construction over missing permits... after Greenpeace showed work CARRYING ON](https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits) (The Guardian)
-- [Russia's Patriarch Kirill calls on Christians to TAME AI... warns of 'APOCALYPSE'](https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/) (Washington Post)
-- [DAY FIVE without food: hunger striker camps outside Anthropic HQ demanding it STOP self-improving AI...](https://gizmodo.com/a-hunger-strike-against-self-improving-ai-is-happening-outside-of-anthropics-san-francisco-headquarters-2000846188) (Gizmodo)
-- [Black Friday BOT BLOCK: Amazon, eBay and United LIMIT or BAN AI shopping agents... which failed 43% of the time in Visa's tests](https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html) (CNBC)
 
 ## Quote of the Day
 
@@ -61,15 +57,15 @@ Updated Sunday, November 29, 2026, 09:14 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **20/100, Restless (level 2 of 5), down 5 in 24 hours.**
+How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 8 in 24 hours.**
 
 What moved it:
 
-- Fei-Fei Li U-TURN: war 'WILL be using AI' (+6)
-- Trump's Huang alliance sets up a CLASH with his own party (+2)
-- Older stories cooling off (-13)
+- Fei-Fei Li U-TURN: war 'WILL be using AI' (+5)
+- Trump's Huang alliance sets up a CLASH with his own party (+1)
+- Older stories cooling off (-14)
 
-Last 24 hours: 25 at 09:14 ET, 25 at 12:14 ET, 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET, 20 at 00:13 ET, 16 at 03:13 ET, 24 at 06:13 ET, 20 at 09:14 ET.
+Last 24 hours: 27 at 10:15 ET, 23 at 13:13 ET, 19 at 16:14 ET, 17 at 19:14 ET, 20 at 22:14 ET, 19 at 01:13 ET, 19 at 04:14 ET, 24 at 07:13 ET, 19 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
