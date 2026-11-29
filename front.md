@@ -62,16 +62,16 @@ Updated Sunday, November 29, 2026, 16:15 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **27/100, Restless (level 2 of 5), up 8 in 24 hours.**
+How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 16 in 24 hours.**
 
 What moved it:
 
-- Encryption-break rumors: cryptographers form a REVIEW GROUP (+9)
-- $30B AI loser: 2027 is the last 'a little NORMAL' year (+2)
-- Older stories cooling off (-3)
+- Encryption-break rumors: cryptographers form a REVIEW GROUP (+8)
+- $30B AI loser: 2027 is the last 'a little NORMAL' year (+6)
+- Older stories cooling off (-30)
 
-Last 24 hours: 17 at 19:14 ET, 20 at 22:14 ET, 19 at 01:13 ET, 19 at 04:14 ET, 24 at 07:13 ET, 19 at 10:14 ET, 18 at 13:14 ET, 27 at 16:14 ET.
+Last 24 hours: 51 at 19:14 ET, 37 at 22:14 ET, 46 at 01:13 ET, 45 at 04:14 ET, 49 at 07:13 ET, 41 at 10:14 ET, 34 at 13:14 ET, 41 at 16:22 ET.
 
-How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
+How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
 Archive: https://botreport.net/archive/ · About: https://botreport.net/about/ · Corrections: https://botreport.net/corrections/ · RSS: https://botreport.net/feed.xml

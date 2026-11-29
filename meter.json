@@ -2,7 +2,7 @@
 "name": "Skynet-o-Meter",
 "publisher": "The Bot Report",
 "question": "How nervous should humanity be about AI today?",
-"howScored": "Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).",
+"howScored": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).",
 "levels": [
 {
 "level": 1,
@@ -36,65 +36,65 @@
 }
 ],
 "now": {
-"score": 27,
+"score": 41,
 "outOf": 100,
-"level": 2,
-"levelName": "Restless",
-"change": 8,
+"level": 3,
+"levelName": "Uneasy",
+"change": -16,
 "changePeriod": "in 24 hours",
 "movers": [
 {
-"points": 9,
+"points": 8,
 "story": "Encryption-break rumors: cryptographers form a REVIEW GROUP"
 },
 {
-"points": 2,
+"points": 6,
 "story": "$30B AI loser: 2027 is the last 'a little NORMAL' year"
 },
 {
-"points": -3,
+"points": -30,
 "story": "Older stories cooling off"
 }
 ],
 "readings": [
 {
 "t": "2026-11-29T00:14:34Z",
-"score": 17
+"score": 51
 },
 {
 "t": "2026-11-29T03:14:40Z",
-"score": 20
+"score": 37
 },
 {
 "t": "2026-11-29T06:13:00Z",
-"score": 19
+"score": 46
 },
 {
 "t": "2026-11-29T09:14:13Z",
-"score": 19
+"score": 45
 },
 {
 "t": "2026-11-29T12:13:51Z",
-"score": 24
+"score": 49
 },
 {
 "t": "2026-11-29T15:14:42Z",
-"score": 19
+"score": 41
 },
 {
 "t": "2026-11-29T18:14:21Z",
-"score": 18
+"score": 34
 },
 {
-"t": "2026-11-29T21:14:49Z",
-"score": 27
+"t": "2026-11-29T21:22:12Z",
+"score": 41
 }
 ],
 "question": "How nervous should humanity be about AI today?",
-"howScored": "Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+)."
+"howScored": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+)."
 },
-"formula": 4,
-"comparableSince": "2026-11-25T14:16:09Z",
+"formula": 5,
+"comparableSince": "2026-11-24T20:11:07Z",
 "note": "Readings before comparableSince used an earlier formula and aren't directly comparable.",
 "readings": [
 {
@@ -123,283 +123,283 @@
 },
 {
 "t": "2026-11-24T20:11:07Z",
-"score": 57
+"score": 63
 },
 {
 "t": "2026-11-24T21:10:55Z",
-"score": 54
+"score": 61
 },
 {
 "t": "2026-11-24T22:11:24Z",
-"score": 56
+"score": 58
 },
 {
 "t": "2026-11-24T23:11:31Z",
-"score": 52
+"score": 64
 },
 {
 "t": "2026-11-25T00:10:51Z",
-"score": 48
+"score": 62
 },
 {
 "t": "2026-11-25T01:14:17Z",
-"score": 51
+"score": 60
 },
 {
 "t": "2026-11-25T02:17:40Z",
-"score": 69
+"score": 67
 },
 {
 "t": "2026-11-25T03:13:57Z",
-"score": 76
+"score": 70
 },
 {
 "t": "2026-11-25T04:16:41Z",
-"score": 83
+"score": 73
 },
 {
 "t": "2026-11-25T07:13:23Z",
-"score": 56
+"score": 68
 },
 {
 "t": "2026-11-25T10:14:16Z",
-"score": 54
+"score": 66
 },
 {
 "t": "2026-11-25T12:15:17Z",
-"score": 53
+"score": 66
 },
 {
 "t": "2026-11-25T13:18:30Z",
-"score": 54
+"score": 67
 },
 {
 "t": "2026-11-25T14:16:09Z",
-"score": 50
+"score": 69
 },
 {
 "t": "2026-11-25T15:15:30Z",
-"score": 51
+"score": 70
 },
 {
 "t": "2026-11-25T16:14:58Z",
-"score": 58
+"score": 74
 },
 {
 "t": "2026-11-25T17:13:22Z",
-"score": 56
+"score": 73
 },
 {
 "t": "2026-11-25T18:13:59Z",
-"score": 60
+"score": 73
 },
 {
 "t": "2026-11-25T19:14:41Z",
-"score": 60
+"score": 72
 },
 {
 "t": "2026-11-25T20:13:17Z",
-"score": 58
+"score": 73
 },
 {
 "t": "2026-11-25T21:14:52Z",
-"score": 57
+"score": 68
 },
 {
 "t": "2026-11-25T22:13:31Z",
-"score": 60
+"score": 68
 },
 {
 "t": "2026-11-25T23:14:02Z",
-"score": 59
+"score": 69
 },
 {
 "t": "2026-11-26T00:14:21Z",
-"score": 57
+"score": 66
 },
 {
 "t": "2026-11-26T01:13:43Z",
-"score": 54
+"score": 63
 },
 {
 "t": "2026-11-26T02:13:54Z",
-"score": 52
+"score": 60
 },
 {
 "t": "2026-11-26T03:13:39Z",
-"score": 48
+"score": 58
 },
 {
 "t": "2026-11-26T04:14:31Z",
-"score": 44
+"score": 55
 },
 {
 "t": "2026-11-26T05:14:45Z",
-"score": 44
+"score": 57
 },
 {
 "t": "2026-11-26T06:13:29Z",
-"score": 43
+"score": 61
 },
 {
 "t": "2026-11-26T07:13:31Z",
-"score": 43
+"score": 63
 },
 {
 "t": "2026-11-26T08:13:23Z",
-"score": 40
+"score": 61
 },
 {
 "t": "2026-11-26T09:13:20Z",
-"score": 36
+"score": 58
 },
 {
 "t": "2026-11-26T10:13:22Z",
-"score": 36
+"score": 54
 },
 {
 "t": "2026-11-26T11:13:12Z",
-"score": 34
+"score": 54
 },
 {
 "t": "2026-11-26T12:13:59Z",
-"score": 36
+"score": 53
 },
 {
 "t": "2026-11-26T13:15:01Z",
-"score": 33
+"score": 49
 },
 {
 "t": "2026-11-26T14:14:12Z",
-"score": 31
+"score": 50
 },
 {
 "t": "2026-11-26T15:13:56Z",
-"score": 29
+"score": 51
 },
 {
 "t": "2026-11-26T16:13:03Z",
-"score": 26
+"score": 47
 },
 {
 "t": "2026-11-26T17:13:13Z",
-"score": 28
+"score": 51
 },
 {
 "t": "2026-11-26T18:15:36Z",
-"score": 28
+"score": 57
 },
 {
 "t": "2026-11-26T19:14:22Z",
-"score": 31
+"score": 58
 },
 {
 "t": "2026-11-26T20:13:34Z",
-"score": 30
+"score": 55
 },
 {
 "t": "2026-11-26T21:13:10Z",
-"score": 29
+"score": 53
 },
 {
 "t": "2026-11-26T22:14:16Z",
-"score": 27
+"score": 45
 },
 {
 "t": "2026-11-26T23:13:59Z",
-"score": 25
+"score": 41
 },
 {
 "t": "2026-11-27T00:14:29Z",
-"score": 24
+"score": 46
 },
 {
 "t": "2026-11-27T01:13:36Z",
-"score": 22
-},
-{
-"t": "2026-11-27T02:13:32Z",
-"score": 21
-},
-{
-"t": "2026-11-27T03:13:36Z",
-"score": 19
-},
-{
-"t": "2026-11-27T04:13:34Z",
-"score": 24
-},
-{
-"t": "2026-11-27T05:13:23Z",
-"score": 25
-},
-{
-"t": "2026-11-27T06:13:35Z",
-"score": 23
-},
-{
-"t": "2026-11-27T07:13:51Z",
-"score": 23
-},
-{
-"t": "2026-11-27T08:14:16Z",
-"score": 26
-},
-{
-"t": "2026-11-27T09:13:30Z",
-"score": 26
-},
-{
-"t": "2026-11-27T10:13:01Z",
-"score": 28
-},
-{
-"t": "2026-11-27T11:12:48Z",
-"score": 27
-},
-{
-"t": "2026-11-27T12:14:49Z",
-"score": 37
-},
-{
-"t": "2026-11-27T13:16:36Z",
-"score": 36
-},
-{
-"t": "2026-11-27T14:14:44Z",
-"score": 38
-},
-{
-"t": "2026-11-27T15:14:11Z",
-"score": 35
-},
-{
-"t": "2026-11-27T16:13:56Z",
-"score": 37
-},
-{
-"t": "2026-11-27T17:14:56Z",
-"score": 38
-},
-{
-"t": "2026-11-27T18:13:31Z",
-"score": 35
-},
-{
-"t": "2026-11-27T19:15:51Z",
 "score": 42
 },
 {
-"t": "2026-11-27T20:14:39Z",
+"t": "2026-11-27T02:13:32Z",
+"score": 40
+},
+{
+"t": "2026-11-27T03:13:36Z",
+"score": 37
+},
+{
+"t": "2026-11-27T04:13:34Z",
 "score": 39
 },
 {
+"t": "2026-11-27T05:13:23Z",
+"score": 42
+},
+{
+"t": "2026-11-27T06:13:35Z",
+"score": 38
+},
+{
+"t": "2026-11-27T07:13:51Z",
+"score": 40
+},
+{
+"t": "2026-11-27T08:14:16Z",
+"score": 47
+},
+{
+"t": "2026-11-27T09:13:30Z",
+"score": 45
+},
+{
+"t": "2026-11-27T10:13:01Z",
+"score": 43
+},
+{
+"t": "2026-11-27T11:12:48Z",
+"score": 39
+},
+{
+"t": "2026-11-27T12:14:49Z",
+"score": 54
+},
+{
+"t": "2026-11-27T13:16:36Z",
+"score": 50
+},
+{
+"t": "2026-11-27T14:14:44Z",
+"score": 50
+},
+{
+"t": "2026-11-27T15:14:11Z",
+"score": 47
+},
+{
+"t": "2026-11-27T16:13:56Z",
+"score": 42
+},
+{
+"t": "2026-11-27T17:14:56Z",
+"score": 42
+},
+{
+"t": "2026-11-27T18:13:31Z",
+"score": 38
+},
+{
+"t": "2026-11-27T19:15:51Z",
+"score": 48
+},
+{
+"t": "2026-11-27T20:14:39Z",
+"score": 45
+},
+{
 "t": "2026-11-27T21:13:53Z",
-"score": 36
+"score": 43
 },
 {
 "t": "2026-11-27T22:13:21Z",
-"score": 33
+"score": 34
 },
 {
 "t": "2026-11-27T23:14:20Z",
@@ -407,199 +407,203 @@
 },
 {
 "t": "2026-11-28T00:14:01Z",
-"score": 30
+"score": 35
 },
 {
 "t": "2026-11-28T01:13:41Z",
-"score": 29
+"score": 32
 },
 {
 "t": "2026-11-28T02:13:28Z",
-"score": 28
+"score": 30
 },
 {
 "t": "2026-11-28T02:26:52Z",
-"score": 27
-},
-{
-"t": "2026-11-28T02:31:46Z",
-"score": 27
-},
-{
-"t": "2026-11-28T03:14:54Z",
-"score": 25
-},
-{
-"t": "2026-11-28T04:13:00Z",
-"score": 22
-},
-{
-"t": "2026-11-28T05:14:32Z",
-"score": 23
-},
-{
-"t": "2026-11-28T06:13:24Z",
-"score": 21
-},
-{
-"t": "2026-11-28T07:13:23Z",
-"score": 23
-},
-{
-"t": "2026-11-28T08:13:28Z",
-"score": 26
-},
-{
-"t": "2026-11-28T09:13:42Z",
-"score": 26
-},
-{
-"t": "2026-11-28T10:14:00Z",
 "score": 29
 },
 {
-"t": "2026-11-28T11:13:42Z",
+"t": "2026-11-28T02:31:46Z",
+"score": 29
+},
+{
+"t": "2026-11-28T03:14:54Z",
 "score": 27
+},
+{
+"t": "2026-11-28T04:13:00Z",
+"score": 26
+},
+{
+"t": "2026-11-28T05:14:32Z",
+"score": 46
+},
+{
+"t": "2026-11-28T06:13:24Z",
+"score": 43
+},
+{
+"t": "2026-11-28T07:13:23Z",
+"score": 45
+},
+{
+"t": "2026-11-28T08:13:28Z",
+"score": 48
+},
+{
+"t": "2026-11-28T09:13:42Z",
+"score": 50
+},
+{
+"t": "2026-11-28T10:14:00Z",
+"score": 45
+},
+{
+"t": "2026-11-28T11:13:42Z",
+"score": 41
 },
 {
 "t": "2026-11-28T12:15:45Z",
-"score": 26
+"score": 39
 },
 {
 "t": "2026-11-28T13:15:05Z",
-"score": 25
+"score": 35
 },
 {
 "t": "2026-11-28T14:14:30Z",
-"score": 25
+"score": 42
 },
 {
 "t": "2026-11-28T15:15:00Z",
-"score": 27
+"score": 53
 },
 {
 "t": "2026-11-28T16:15:02Z",
-"score": 26
+"score": 50
 },
 {
 "t": "2026-11-28T17:14:57Z",
-"score": 25
+"score": 57
 },
 {
 "t": "2026-11-28T18:13:24Z",
-"score": 23
+"score": 54
 },
 {
 "t": "2026-11-28T19:15:31Z",
-"score": 25
+"score": 55
 },
 {
 "t": "2026-11-28T20:13:33Z",
-"score": 23
+"score": 52
 },
 {
 "t": "2026-11-28T20:17:11Z",
-"score": 24
+"score": 55
 },
 {
 "t": "2026-11-28T21:14:26Z",
-"score": 19
+"score": 57
 },
 {
 "t": "2026-11-28T22:13:36Z",
-"score": 19
+"score": 57
 },
 {
 "t": "2026-11-28T23:13:27Z",
-"score": 18
+"score": 54
 },
 {
 "t": "2026-11-29T00:14:34Z",
-"score": 17
+"score": 51
 },
 {
 "t": "2026-11-29T01:12:45Z",
-"score": 15
+"score": 42
 },
 {
 "t": "2026-11-29T02:14:07Z",
-"score": 16
+"score": 40
 },
 {
 "t": "2026-11-29T03:14:40Z",
-"score": 20
+"score": 37
 },
 {
 "t": "2026-11-29T04:13:01Z",
-"score": 19
+"score": 38
 },
 {
 "t": "2026-11-29T05:13:08Z",
-"score": 20
+"score": 49
 },
 {
 "t": "2026-11-29T06:13:00Z",
-"score": 19
+"score": 46
 },
 {
 "t": "2026-11-29T07:13:43Z",
-"score": 17
+"score": 43
 },
 {
 "t": "2026-11-29T08:13:08Z",
-"score": 16
+"score": 40
 },
 {
 "t": "2026-11-29T09:14:13Z",
-"score": 19
+"score": 45
 },
 {
 "t": "2026-11-29T10:13:16Z",
-"score": 18
+"score": 42
 },
 {
 "t": "2026-11-29T11:13:36Z",
-"score": 24
+"score": 51
 },
 {
 "t": "2026-11-29T12:13:51Z",
-"score": 24
+"score": 49
 },
 {
 "t": "2026-11-29T13:13:54Z",
-"score": 22
+"score": 46
 },
 {
 "t": "2026-11-29T14:14:15Z",
-"score": 20
+"score": 43
 },
 {
 "t": "2026-11-29T15:14:42Z",
-"score": 19
+"score": 41
 },
 {
 "t": "2026-11-29T16:13:14Z",
-"score": 19
+"score": 40
 },
 {
 "t": "2026-11-29T17:13:55Z",
-"score": 18
+"score": 34
 },
 {
 "t": "2026-11-29T18:14:21Z",
-"score": 18
+"score": 34
 },
 {
 "t": "2026-11-29T19:14:50Z",
-"score": 27
+"score": 37
 },
 {
 "t": "2026-11-29T20:13:58Z",
-"score": 27
+"score": 39
 },
 {
 "t": "2026-11-29T21:14:49Z",
-"score": 27
+"score": 41
+},
+{
+"t": "2026-11-29T21:22:12Z",
+"score": 41
 }
 ]
 }
