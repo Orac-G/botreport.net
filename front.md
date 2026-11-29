@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, November 28, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, November 28, 2026, 23:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
 - [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 - [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
 - [Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) (Zvi Mowshowitz · Opinion)
@@ -57,8 +58,6 @@ Updated Saturday, November 28, 2026, 23:13 ET. Every headline links to the origi
 - [China's chip stocks have their BIGGEST DAY EVER... up 17% as Beijing signals market support](https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html) (CNBC)
 - [AI chip FRENZY sends a Chinese BLENDER MAKER's stock soaring 370%... GPUs or 'grain processing units'?](https://www.scmp.com/tech/tech-trends/article/3376026/why-did-ai-chip-frenzy-send-chinese-blender-makers-stock-soaring-390) (South China Morning Post)
 - [UK nature watchdog OBJECTED to an AI datacentre... weeks later, ministers threatened to ABOLISH it](https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol) (The Guardian)
-- [1-GIGAWATT AI campus floated for outback cattle station at the heart of a High Court WATER FIGHT... green group: 'TONE-DEAF'](https://www.abc.net.au/news/2026-11-27/singleton-station-data-centre-proposal-water-licence-dispute/107429770) (ABC (Australia))
-- [After Apple boots it, AI companion Talkie goes DARK in Australia and the UK... 'One down, THOUSANDS to go'](https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834) (ABC (Australia))
 
 ## Quote of the Day
 
@@ -67,15 +66,15 @@ Updated Saturday, November 28, 2026, 23:13 ET. Every headline links to the origi
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **20/100, Restless (level 2 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - Bankrupt Character.AI puts 21M users' chats UP FOR SALE (+5)
-- Jensen's WEEK OF RECKONING: closed doors, then the Senate (+2)
+- DeepMind chief: AI's big leap came from SELF-IMPROVEMENT (+2)
 - Older stories cooling off (-10)
 
-Last 24 hours: 23 at 02:13 ET, 29 at 05:14 ET, 25 at 08:15 ET, 26 at 11:15 ET, 25 at 14:15 ET, 19 at 17:13 ET, 15 at 20:12 ET, 19 at 23:13 ET.
+Last 24 hours: 23 at 00:14 ET, 26 at 03:13 ET, 27 at 06:13 ET, 25 at 09:14 ET, 25 at 12:14 ET, 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET, 20 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

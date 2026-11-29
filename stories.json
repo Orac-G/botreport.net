@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-29T04:13:02Z",
+ "updated": "2026-11-29T05:13:11Z",
  "stories": [
+  {
+   "id": "deepmind-self-improve",
+   "cat": "tech",
+   "h": "Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+   "t": "2026-11-29T05:13:02Z",
+   "col": 2,
+   "card": "DeepMind chief: AI's big leap came from SELF-IMPROVEMENT",
+   "added": "2026-11-29T05:13:16Z"
+  },
   {
    "id": "huang-hearings-week",
    "cat": "politics",
@@ -482,28 +493,6 @@
    "added": "2026-11-27T07:13:32Z"
   },
   {
-   "id": "singleton-dc",
-   "cat": "business",
-   "h": "1-GIGAWATT AI campus floated for outback cattle station at the heart of a High Court WATER FIGHT... green group: 'TONE-DEAF'",
-   "src": "ABC (Australia)",
-   "url": "https://www.abc.net.au/news/2026-11-27/singleton-station-data-centre-proposal-water-licence-dispute/107429770",
-   "t": "2026-11-27T05:11:39Z",
-   "card": "1GW AI campus pitched for outback station in water fight",
-   "col": 2,
-   "added": "2026-11-27T05:11:39Z"
-  },
-  {
-   "id": "talkie-geoblock",
-   "cat": "quirky",
-   "h": "After Apple boots it, AI companion Talkie goes DARK in Australia and the UK... 'One down, THOUSANDS to go'",
-   "src": "ABC (Australia)",
-   "url": "https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834",
-   "t": "2026-11-27T04:13:09Z",
-   "card": "AI companion Talkie goes dark in Australia and the UK",
-   "col": 0,
-   "added": "2026-11-27T04:13:09Z"
-  },
-  {
    "id": "op-dwarkesh-patel-11280515",
    "cat": "tech",
    "h": "Dwarkesh Patel: AI researchers debate what we should do next \u2013 Daniel Kokotajlo and Ege Erdil",
@@ -624,17 +613,23 @@
   "day": "2026-11-28"
  },
  "meter": {
-  "level": 1,
-  "score": 19,
-  "delta": -1,
-  "moves": [],
+  "level": 2,
+  "score": 20,
+  "delta": 1,
+  "moves": [
+   {
+    "d": 2,
+    "why": "Google DeepMind chief: the recent LEAP in AI capabilities comes fro...",
+    "id": "deepmind-self-improve"
+   }
+  ],
   "contrib": {
-   "huang-hearings-week": 1.6,
-   "characterai-chat-auction": 5.1,
-   "trump-sec-si": 0.9,
-   "hf-gguf-malware": 0.8,
-   "collegeboard-ai-hack": 0.6,
-   "openai-agents-root": 0.2
+   "deepmind-self-improve": 1.7,
+   "huang-hearings-week": 1.4,
+   "characterai-chat-auction": 4.7,
+   "trump-sec-si": 0.8,
+   "hf-gguf-malware": 0.6,
+   "collegeboard-ai-hack": 0.5
   },
   "lastAdjust": 0,
   "history": [
@@ -1157,9 +1152,13 @@
    {
     "t": "2026-11-29T04:13:01Z",
     "s": 19
+   },
+   {
+    "t": "2026-11-29T05:13:08Z",
+    "s": 20
    }
   ],
-  "at": "2026-11-29T04:13:01Z",
+  "at": "2026-11-29T05:13:08Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
@@ -1513,6 +1512,10 @@
     {
      "t": "2026-11-29T04:13:01Z",
      "s": 19
+    },
+    {
+     "t": "2026-11-29T05:13:08Z",
+     "s": 20
     }
    ],
    "drivers": [
@@ -1523,8 +1526,8 @@
     },
     {
      "d": 2,
-     "id": "huang-hearings-week",
-     "text": "Jensen's WEEK OF RECKONING: closed doors, then the Senate"
+     "id": "deepmind-self-improve",
+     "text": "DeepMind chief: AI's big leap came from SELF-IMPROVEMENT"
     },
     {
      "d": -10,
@@ -1533,12 +1536,13 @@
    ]
   },
   "change": {
-   "anthropic-sabotage-denial": -0.2,
-   "collegeboard-ai-hack": -0.2,
-   "hf-gguf-malware": -0.1,
-   "huang-hearings-week": -0.1,
-   "openai-agents-root": -0.1,
-   "trump-sec-si": -0.2
+   "characterai-chat-auction": -0.4,
+   "collegeboard-ai-hack": -0.1,
+   "deepmind-self-improve": 1.7,
+   "hf-gguf-malware": -0.2,
+   "huang-hearings-week": -0.2,
+   "openai-agents-root": -0.2,
+   "trump-sec-si": -0.1
   }
  },
  "state": {
@@ -1708,7 +1712,7 @@
    ]
   },
   "deals": {
-   "asOf": "Nov 28",
+   "asOf": "Nov 29",
    "total": "$1.28 trillion",
    "count": 24,
    "since": "Jan 6",
@@ -1758,7 +1762,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Nov 28",
+   "asOf": "Nov 29",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -1849,5 +1853,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T05:18:00Z"
+ "next": "2026-11-29T06:18:00Z"
 }
