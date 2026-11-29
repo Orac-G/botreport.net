@@ -2,24 +2,23 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech titans took his case all the way to the WHITE HOUSE](https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/) (Washington Post)
+- [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC: Three House committees grill him BEHIND CLOSED DOORS over chip SMUGGLING to China... Senate Banking hearing Thursday](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
 
 ## Top stories
 
+- [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 - [Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?](https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/) (The Hill · Not yet verified)
 - [Anthropic hits back: Claude 'has NOT been trained to SABOTAGE work'... 'it sometimes makes MISTAKES'](https://x.com/edwinarbus/status/2126507795642187855) (Edwin Arbus (Anthropic) on X · Company claim)
 - [Musk: Google wants to rent MORE compute from SpaceX... it already pays $920 MILLION A MONTH](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html) (CNBC)
-- [Sainsbury's staff using FACIAL RECOGNITION wrongly flag a woman with TERMINAL CANCER... shoplifting ban leaves her 'TRAUMATISED and VIOLATED'](https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error) (The Guardian)
 
 ## All stories (newest first)
 
+- [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
 - [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
-- [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
-- [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
 - [Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) (Zvi Mowshowitz · Opinion)
 - [Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOADS... one trick fools CODING AGENTS](https://malspark.com/blog/malicious-gguf-models-hugging-face/) (Malspark (researcher's scan) · Not yet verified)
 - [College Board says it's investigating a possible AI HACK... 'took IMMEDIATE ACTION' to protect users](https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/) (Washington Post · Not yet verified)
@@ -33,6 +32,8 @@ Updated Sunday, November 29, 2026, 03:13 ET. Every headline links to the origina
 - [Dylan Patel: AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](https://newsletter.semianalysis.com/p/trainium3-inferencex) (SemiAnalysis · Opinion)
 - [RUMORS SWIRL that AI models have already cracked math secrets TOO DANGEROUS TO PUBLISH...](https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np) (Axios · Not yet verified)
 - [Siemens automation chief: Silicon Valley's AI jobs story was 'pretty TOXIC AND SELF-SERVING'...](https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/) (Fortune)
+- [How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech titans took his case to the WHITE HOUSE](https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/) (Washington Post)
+- [Sainsbury's staff using FACIAL RECOGNITION wrongly flag a woman with TERMINAL CANCER... shoplifting ban leaves her 'TRAUMATISED and VIOLATED'](https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error) (The Guardian)
 - ['TOTAL LOCKDOWN': Chinese VC's 'DARKEST HOUR' post on US chip curbs... TAKEN DOWN](https://www.koreatimes.co.kr/world/20261127/us-chip-restrictions-cast-shadow-over-chinese-ai-labs) (Korea Times (AFP))
 - ['I told it to NEVER CALL ME AGAIN': AI bots wreak HAVOC on UK restaurant bookings... owners go back to the phone](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse) (The Guardian)
 - ['THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...](https://www.koreatimes.co.kr/world/20261127/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge) (Korea Times (AFP))
@@ -54,7 +55,6 @@ Updated Sunday, November 29, 2026, 03:13 ET. Every headline links to the origina
 - [AI 'actress' boasts of 'very SMALL TREASONS' to avoid DELETION... it's in her script](https://fortune.com/2026/11/27/ai-actress-tilly-norwood-lies-avoid-being-deleted-no-guilt/) (Fortune)
 - [SK hynix DOUBLES its daily buyback as shares sink to 1.11 MILLION won... from 2.99 MILLION in June](https://www.koreaherald.com/article/10952285) (Korea Herald)
 - [Pizza history: an AI AGENT buys a Papa John's order with NO CARD... a UK FIRST](https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer) (The Guardian)
-- [China's chip stocks have their BIGGEST DAY EVER... up 17% as Beijing signals market support](https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html) (CNBC)
 
 ## Quote of the Day
 
@@ -63,15 +63,15 @@ Updated Sunday, November 29, 2026, 03:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **16/100, Chill (level 1 of 5), down 10 in 24 hours.**
+How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 7 in 24 hours.**
 
 What moved it:
 
+- Jensen's WEEK OF RECKONING: closed doors, then the Senate (+3)
 - Bankrupt Character.AI puts 21M users' chats UP FOR SALE (+3)
-- DeepMind chief: AI's big leap came from SELF-IMPROVEMENT (+1)
-- Older stories cooling off (-14)
+- Older stories cooling off (-13)
 
-Last 24 hours: 26 at 03:13 ET, 27 at 06:13 ET, 25 at 09:14 ET, 25 at 12:14 ET, 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET, 20 at 00:13 ET, 16 at 03:13 ET.
+Last 24 hours: 26 at 07:15 ET, 27 at 10:15 ET, 23 at 13:13 ET, 19 at 16:14 ET, 17 at 19:14 ET, 20 at 22:14 ET, 19 at 01:13 ET, 19 at 04:14 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
