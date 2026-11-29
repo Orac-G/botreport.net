@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, November 28, 2026, 21:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, November 28, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, November 28, 2026, 21:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 - [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
 - [Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) (Zvi Mowshowitz · Opinion)
 - [Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOADS... one trick fools CODING AGENTS](https://malspark.com/blog/malicious-gguf-models-hugging-face/) (Malspark (researcher's scan) · Not yet verified)
@@ -66,15 +67,15 @@ Updated Saturday, November 28, 2026, 21:14 ET. Every headline links to the origi
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **16/100, Chill (level 1 of 5), down 11 in 24 hours.**
+How nervous should humanity be about AI today? **20/100, Restless (level 2 of 5), down 5 in 24 hours.**
 
 What moved it:
 
+- Bankrupt Character.AI puts 21M users' chats UP FOR SALE (+5)
 - Jensen's WEEK OF RECKONING: closed doors, then the Senate (+2)
-- Trump: SEC will make 'SUPER INTELLIGENCE' mandatory (+1)
-- Older stories cooling off (-14)
+- Older stories cooling off (-12)
 
-Last 24 hours: 27 at 21:31 ET, 23 at 00:14 ET, 26 at 03:13 ET, 27 at 06:13 ET, 25 at 09:14 ET, 25 at 12:14 ET, 24 at 15:17 ET, 18 at 18:13 ET, 16 at 21:14 ET.
+Last 24 hours: 25 at 22:14 ET, 21 at 01:13 ET, 26 at 04:13 ET, 26 at 07:15 ET, 27 at 10:15 ET, 23 at 13:13 ET, 19 at 16:14 ET, 17 at 19:14 ET, 20 at 22:14 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
