@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:13:51Z",
+ "updated": "2026-11-29T13:13:54Z",
  "stories": [
   {
    "id": "gop-trump-chip-clash",
@@ -457,19 +457,6 @@
    "added": "2026-11-27T13:16:40Z"
   },
   {
-   "id": "blackwell-alice",
-   "cat": "politics",
-   "h": "Nvidia BLACKWELL chips turn up at a Shanghai data centre tied to ALICE HUANG...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-   "t": "2026-11-27T12:14:35Z",
-   "red": true,
-   "group": "nvda-china",
-   "card": "Blackwell chips found at Shanghai site tied to Alice Huang",
-   "col": 0,
-   "added": "2026-11-27T12:14:35Z"
-  },
-  {
    "id": "huang-deepfakes",
    "cat": "quirky",
    "h": "'THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...",
@@ -579,28 +566,17 @@
  },
  "meter": {
   "level": 2,
-  "score": 24,
-  "delta": 0,
-  "moves": [
-   {
-    "d": 2,
-    "why": "Trump's alliance with Jensen Huang sets up a lame-duck CLASH with h...",
-    "id": "gop-trump-chip-clash"
-   },
-   {
-    "d": -1,
-    "why": "Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... t...",
-    "id": "huang-hearings-week"
-   }
-  ],
+  "score": 22,
+  "delta": -2,
+  "moves": [],
   "contrib": {
    "gop-trump-chip-clash": 1.7,
-   "huang-hearings-week": 0.6,
-   "feifei-war": 6.6,
-   "claude-dwarf-planet": 1.6,
-   "hyundai-gpu-fund": 1.3,
-   "deepmind-self-improve": 0.7,
-   "characterai-chat-auction": 1.3
+   "huang-hearings-week": 0.3,
+   "feifei-war": 6.1,
+   "claude-dwarf-planet": 1.5,
+   "hyundai-gpu-fund": 1.2,
+   "deepmind-self-improve": 0.6,
+   "characterai-chat-auction": 0.9
   },
   "lastAdjust": 0,
   "history": [
@@ -1155,13 +1131,17 @@
    {
     "t": "2026-11-29T12:13:51Z",
     "s": 24
+   },
+   {
+    "t": "2026-11-29T13:13:54Z",
+    "s": 22
    }
   ],
-  "at": "2026-11-29T12:13:51Z",
+  "at": "2026-11-29T13:13:54Z",
   "formulaSince": "2026-11-25T14:16:09Z",
   "formula": 4,
   "show": {
-   "delta": -2,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -1543,11 +1523,15 @@
     {
      "t": "2026-11-29T12:13:51Z",
      "s": 24
+    },
+    {
+     "t": "2026-11-29T13:13:54Z",
+     "s": 22
     }
    ],
    "drivers": [
     {
-     "d": 7,
+     "d": 6,
      "id": "feifei-war",
      "text": "Fei-Fei Li U-TURN: war 'WILL be using AI'"
     },
@@ -1563,11 +1547,12 @@
    ]
   },
   "change": {
-   "characterai-chat-auction": -0.5,
-   "deepmind-self-improve": -0.2,
-   "gop-trump-chip-clash": 1.7,
-   "huang-hearings-week": -1.2,
-   "hyundai-gpu-fund": -0.2
+   "characterai-chat-auction": -0.4,
+   "claude-dwarf-planet": -0.1,
+   "deepmind-self-improve": -0.1,
+   "feifei-war": -0.5,
+   "huang-hearings-week": -0.3,
+   "hyundai-gpu-fund": -0.1
   }
  },
  "state": {
@@ -1878,5 +1863,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-29T13:18:00Z"
+ "next": "2026-11-29T14:18:00Z"
 }
