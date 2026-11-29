@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, November 28, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, November 28, 2026, 20:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -67,15 +67,15 @@ Updated Saturday, November 28, 2026, 19:14 ET. Every headline links to the origi
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **17/100, Chill (level 1 of 5), down 13 in 24 hours.**
+How nervous should humanity be about AI today? **15/100, Chill (level 1 of 5), down 14 in 24 hours.**
 
 What moved it:
 
-- Trump: SEC will make 'SUPER INTELLIGENCE' mandatory (+2)
+- Trump: SEC will make 'SUPER INTELLIGENCE' mandatory (+1)
 - Researcher: AI models on Hugging Face hid MALWARE (+1)
 - Older stories cooling off (-16)
 
-Last 24 hours: 25 at 22:14 ET, 21 at 01:13 ET, 26 at 04:13 ET, 26 at 07:15 ET, 27 at 10:15 ET, 23 at 13:13 ET, 19 at 16:14 ET, 17 at 19:14 ET.
+Last 24 hours: 29 at 20:13 ET, 22 at 23:13 ET, 23 at 02:13 ET, 29 at 05:14 ET, 25 at 08:15 ET, 26 at 11:15 ET, 25 at 14:15 ET, 19 at 17:13 ET, 15 at 20:12 ET.
 
 How it's scored: Scored 0-100 every hour from the stories on the page: points for news, big red stories, military, can't-look-away stories, the lead and Hacker News buzz; stories fade to nothing over 12 hours, related stories count less, and a curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
