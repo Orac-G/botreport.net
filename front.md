@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, November 30, 2026, 15:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Claude's crypto result is a QUANTUM attack on lattice encryption, Aaronson says... but Bitcoin and Ethereum SAFE, researchers say](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe) (CoinDesk · Not yet verified)
+- [Queensland HITS PAUSE on Anthropic-backed data centre... deputy premier cites its huge demand for POWER and WATER](https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382) (ABC (Australia))
 - [Daniel Kokotajlo: Safety-case-based pacing is not the right way to pace right now](https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the) (AI Futures Project · Opinion)
 - [Wired: Anthropic PROBABLY DIDN'T break today's encryption... but its result could pose a POST-QUANTUM threat](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired · Not yet verified)
 - [Nvidia pours 200,000+ AI CHIPS into ISRAEL... 'massive' AI factory build-out through 2030](https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958) (ABC News (AP))
@@ -59,10 +61,8 @@ Updated Monday, November 30, 2026, 15:13 ET. Every headline links to the origina
 - [As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an 'INCIDENT REVIEW GROUP'... no public evidence of a break yet](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
 - [GOP's McCaul on Trump rescuing Huang: 'UNPRECEDENTED'... 'I would NOT have done that'](https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296) (ABC News)
 - [White House's Hassett: US can still 'WIN THE RACE'... despite Nvidia chips getting into 'BAD HANDS'](https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/) (The Hill)
-- [GOP Sen. Ricketts: Huang has 'NO CREDIBILITY'... Nvidia comeback 'DOESN'T ABSOLVE' him](https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/) (The Hill)
 - ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
-- [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
 
 ## Quote of the Day
 
@@ -71,15 +71,15 @@ Updated Monday, November 30, 2026, 15:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 33 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 31 in 24 hours.**
 
 What moved it:
 
-- Anthropic to announce it CRACKED quantum-proof encryption (+22)
-- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+6)
+- Anthropic to announce it CRACKED quantum-proof encryption (+21)
+- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+5)
 - Everything else (+5)
 
-Last 24 hours: 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET.
+Last 24 hours: 41 at 16:22 ET, 35 at 19:15 ET, 40 at 22:13 ET, 42 at 01:13 ET, 38 at 04:14 ET, 51 at 07:15 ET, 71 at 10:15 ET, 74 at 13:13 ET, 72 at 16:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

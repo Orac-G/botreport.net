@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:13:52Z",
+ "updated": "2026-11-30T21:13:41Z",
  "stories": [
   {
    "id": "anthropic-pq-crack",
@@ -15,8 +15,8 @@
    "t": "2026-11-30T19:14:49Z",
    "stack": [
     "kobeissi-anthropic-result",
-    "wired-anthropic-lattice",
-    "bsi-rsa-review"
+    "coindesk-lattice-quantum",
+    "wired-anthropic-lattice"
    ],
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50704044",
@@ -30,6 +30,34 @@
    },
    "card": "Anthropic to announce it CRACKED quantum-proof encryption",
    "added": "2026-11-30T19:15:04Z"
+  },
+  {
+   "id": "coindesk-lattice-quantum",
+   "cat": "tech",
+   "saga": "crypto-break",
+   "h": "Claude's crypto result is a QUANTUM attack on lattice encryption, Aaronson says... but Bitcoin and Ethereum SAFE, researchers say",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "t": "2026-11-30T21:11:42Z",
+   "label": "Not yet verified",
+   "shout": "A QUANTUM ATTACK ON LATTICES",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50701252",
+    "comments": 462
+   },
+   "card": "Aaronson: Claude's result is a QUANTUM attack on lattices",
+   "added": "2026-11-30T21:13:45Z"
+  },
+  {
+   "id": "queensland-anthropic-dc-pause",
+   "cat": "business",
+   "h": "Queensland HITS PAUSE on Anthropic-backed data centre... deputy premier cites its huge demand for POWER and WATER",
+   "src": "ABC (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382",
+   "t": "2026-11-30T21:11:42Z",
+   "col": 0,
+   "card": "Queensland PAUSES Anthropic-backed data centre",
+   "added": "2026-11-30T21:13:45Z"
   },
   {
    "id": "openai-astra-historian",
@@ -64,7 +92,7 @@
    "card": "Germany checks claims RSA-2048 was CRACKED",
    "t": "2026-11-30T17:11:59Z",
    "added": "2026-11-30T17:14:23Z",
-   "shout": "GERMANY 'INTENSIVELY REVIEWING'"
+   "col": 1
   },
   {
    "id": "google-ai-chemistry",
@@ -547,18 +575,6 @@
    "card": "Hassett: US can still 'WIN' despite chips in 'BAD HANDS'"
   },
   {
-   "id": "ricketts-huang-credibility",
-   "cat": "politics",
-   "h": "GOP Sen. Ricketts: Huang has 'NO CREDIBILITY'... Nvidia comeback 'DOESN'T ABSOLVE' him",
-   "src": "The Hill",
-   "url": "https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility/",
-   "t": "2026-11-29T17:12:07Z",
-   "group": "huang",
-   "card": "GOP senator: Huang has 'NO CREDIBILITY'",
-   "added": "2026-11-29T17:14:08Z",
-   "col": 0
-  },
-  {
    "id": "feifei-war",
    "cat": "military",
    "h": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'",
@@ -588,19 +604,8 @@
    "col": 1,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50693649",
-    "comments": 187
+    "comments": 188
    }
-  },
-  {
-   "id": "hyundai-gpu-fund",
-   "cat": "business",
-   "h": "Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next",
-   "src": "Korea Herald",
-   "url": "https://www.koreaherald.com/article/10953011",
-   "t": "2026-11-29T09:12:12Z",
-   "card": "Seoul fund backs Hyundai's 20,000-GPU 'AI FACTORY'",
-   "added": "2026-11-29T09:14:18Z",
-   "col": 1
   },
   {
    "id": "op-dylan-patel-11301419",
@@ -671,65 +676,61 @@
  "meter": {
   "level": 4,
   "score": 72,
-  "delta": -2,
+  "delta": 0,
   "moves": [
    {
-    "d": 6,
-    "why": "OpenAI's new model UNMASKS an 1808 sketchbook's mystery artist in 2...",
-    "id": "openai-astra-historian"
+    "d": 4,
+    "why": "Queensland HITS PAUSE on Anthropic-backed data centre... deputy pre...",
+    "id": "queensland-anthropic-dc-pause"
    },
    {
-    "d": -5,
-    "why": "UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions...",
-    "id": "dwp-ai-hack"
+    "d": 2,
+    "why": "A QUANTUM ATTACK ON LATTICES",
+    "id": "coindesk-lattice-quantum"
    },
    {
     "d": -1,
-    "why": "GERMANY 'INTENSIVELY REVIEWING'",
+    "why": "Germany's cyber agency 'INTENSIVELY REVIEWING' claims RSA-2048 encr...",
     "id": "bsi-rsa-review"
    }
   ],
   "contrib": {
-   "inkigayo-ai-song": 1.0,
-   "ai-super-callers": 0.1,
+   "inkigayo-ai-song": 0.9,
    "samsung-humanoid": 0.2,
    "actors-deepfakes": 0.1,
-   "kobeissi-anthropic-result": 5.9,
-   "vaikuntanathan-rumors": -0.5,
-   "iran-datacenter-threat": 1.8,
-   "deepseek-shutdown": 2.9,
-   "gigabyte-nvidia-malaysia": 1.4,
+   "kobeissi-anthropic-result": 5.4,
+   "vaikuntanathan-rumors": -0.4,
+   "iran-datacenter-threat": 1.7,
+   "deepseek-shutdown": 2.6,
+   "gigabyte-nvidia-malaysia": 1.1,
    "nvidia-board-shakeup": 0.2,
    "huang-intel-dropped": 0.1,
    "nvidia-israel-ai-factory": 0.1,
-   "huang-congress-week": 0.1,
-   "nvidia-compliance-overhaul": -1.0,
-   "react2keys-ai-heist": 2.6,
-   "anthropic-training-delay": 4.1,
-   "china-robot-export-controls": 0.3,
-   "apple-siri-news-deals": 0.4,
-   "fincher-ai-pitt": 1.1,
-   "openai-apple-countersuit": 1.1,
-   "dwp-ai-hack": 5.2,
-   "burnham-tipping-point": 0.9,
-   "anthropic-pq-crack": 21.5,
-   "bsi-rsa-review": 1.0,
-   "wired-anthropic-lattice": -1.2,
-   "google-ai-chemistry": 5.8,
-   "google-search-ai-training": -0.7,
-   "collegeboard-ai-tools": 1.7,
-   "amodei-five-rules": 0.6,
-   "openai-astra-historian": 5.8,
+   "nvidia-compliance-overhaul": -0.9,
+   "react2keys-ai-heist": 2.4,
+   "anthropic-training-delay": 3.7,
+   "china-robot-export-controls": 0.2,
+   "apple-siri-news-deals": 0.3,
+   "fincher-ai-pitt": 0.9,
+   "openai-apple-countersuit": 0.9,
+   "dwp-ai-hack": 4.7,
+   "burnham-tipping-point": 0.8,
+   "anthropic-pq-crack": 21.1,
+   "coindesk-lattice-quantum": 2.1,
+   "bsi-rsa-review": 0.4,
+   "wired-anthropic-lattice": -1.1,
+   "google-ai-chemistry": 5.2,
+   "google-search-ai-training": -0.6,
+   "collegeboard-ai-tools": 1.4,
+   "amodei-five-rules": 0.5,
+   "openai-astra-historian": 5.3,
+   "queensland-anthropic-dc-pause": 3.5,
    "cirg-crypto-group": -0.1,
    "weis-cirg-post": -0.2,
    "korea-rescue-fund": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-23T20:16:36Z",
-    "s": 15
-   },
    {
     "t": "2026-11-23T21:16:36Z",
     "s": 15
@@ -1381,13 +1382,17 @@
    {
     "t": "2026-11-30T20:13:52Z",
     "s": 72
+   },
+   {
+    "t": "2026-11-30T21:13:37Z",
+    "s": 72
    }
   ],
-  "at": "2026-11-30T20:13:52Z",
+  "at": "2026-11-30T21:13:37Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 33,
+   "delta": 31,
    "period": "in 24 hours",
    "line": [
     {
@@ -1949,16 +1954,20 @@
     {
      "t": "2026-11-30T20:13:52Z",
      "s": 72
+    },
+    {
+     "t": "2026-11-30T21:13:37Z",
+     "s": 72
     }
    ],
    "drivers": [
     {
-     "d": 22,
+     "d": 21,
      "id": "anthropic-pq-crack",
      "text": "Anthropic to announce it CRACKED quantum-proof encryption"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "kobeissi-anthropic-result",
      "text": "Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT'"
     },
@@ -1971,79 +1980,83 @@
   "change": {
    "ai-super-callers": -0.1,
    "amodei-five-rules": -0.1,
-   "anthropic-pq-crack": 0.8,
-   "anthropic-training-delay": -0.2,
-   "bsi-rsa-review": -1.2,
+   "anthropic-pq-crack": -0.4,
+   "anthropic-training-delay": -0.4,
+   "apple-siri-news-deals": -0.1,
+   "bsi-rsa-review": -0.6,
    "burnham-tipping-point": -0.1,
+   "china-robot-export-controls": -0.1,
+   "coindesk-lattice-quantum": 2.1,
    "collegeboard-ai-tools": -0.3,
-   "deepseek-shutdown": -0.1,
-   "dwp-ai-hack": -4.6,
-   "dwp-fraud-warning": -0.1,
+   "deepseek-shutdown": -0.3,
+   "dwp-ai-hack": -0.5,
    "fincher-ai-pitt": -0.2,
-   "gigabyte-nvidia-malaysia": -0.2,
-   "google-ai-chemistry": -0.2,
-   "google-search-ai-training": -0.1,
+   "gigabyte-nvidia-malaysia": -0.3,
+   "google-ai-chemistry": -0.6,
+   "google-search-ai-training": 0.1,
+   "huang-congress-week": -0.1,
    "inkigayo-ai-song": -0.1,
    "iran-datacenter-threat": -0.1,
-   "kobeissi-anthropic-result": -0.3,
-   "korea-rescue-fund": 0.1,
-   "nvidia-board-shakeup": -0.1,
+   "kobeissi-anthropic-result": -0.5,
+   "nvidia-compliance-overhaul": 0.1,
    "openai-apple-countersuit": -0.2,
-   "openai-astra-historian": 5.8,
-   "react2keys-ai-heist": -0.1,
-   "samsung-humanoid": -0.1
+   "openai-astra-historian": -0.5,
+   "queensland-anthropic-dc-pause": 3.5,
+   "react2keys-ai-heist": -0.2,
+   "vaikuntanathan-rumors": 0.1,
+   "wired-anthropic-lattice": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "actors-deepfakes": 0.1,
-   "ai-super-callers": 0.1,
-   "amodei-five-rules": 0.6,
-   "anthropic-pq-crack": 21.5,
+   "amodei-five-rules": 0.5,
+   "anthropic-pq-crack": 21.1,
    "anthropic-sabotage-denial": 0.1,
-   "anthropic-training-delay": 4.1,
-   "apple-siri-news-deals": 0.4,
-   "bsi-rsa-review": 1.0,
-   "burnham-tipping-point": 0.9,
-   "china-robot-export-controls": 0.3,
+   "anthropic-training-delay": 3.7,
+   "apple-siri-news-deals": 0.3,
+   "aschenbrenner-normal": -7.1,
+   "bsi-rsa-review": 0.4,
+   "burnham-tipping-point": 0.8,
+   "china-robot-export-controls": 0.2,
    "cirg-crypto-group": 1.2,
-   "claude-dwarf-planet": -4.3,
-   "claude-sabotage-test": -0.6,
-   "collegeboard-ai-tools": 1.7,
-   "deepmind-self-improve": -3.9,
-   "deepseek-shutdown": 2.9,
-   "dwp-ai-hack": 5.2,
-   "feifei-war": -0.9,
-   "fincher-ai-pitt": 1.1,
-   "gigabyte-nvidia-malaysia": 1.4,
-   "google-ai-chemistry": 5.8,
-   "google-search-ai-training": -0.7,
-   "haley-huang-divest": -0.2,
-   "hassett-bad-hands": -1.1,
-   "hf-gguf-malware": -0.9,
-   "huang-congress-week": 0.1,
+   "claude-dwarf-planet": -3.7,
+   "coindesk-lattice-quantum": 2.1,
+   "collegeboard-ai-tools": 1.4,
+   "deepmind-self-improve": -3.4,
+   "deepseek-shutdown": 2.6,
+   "dwp-ai-hack": 4.7,
+   "feifei-war": -0.7,
+   "fincher-ai-pitt": 0.9,
+   "gigabyte-nvidia-malaysia": 1.1,
+   "google-ai-chemistry": 5.2,
+   "google-search-ai-training": -0.6,
+   "haley-huang-divest": -0.1,
+   "hassett-bad-hands": -0.9,
+   "hf-gguf-malware": -0.7,
    "huang-intel-dropped": 0.1,
-   "hume-superintel": -2.4,
-   "hyundai-gpu-fund": -0.2,
-   "inkigayo-ai-song": 1.0,
-   "iran-datacenter-threat": 1.8,
-   "khanna-huang-chips": -0.3,
-   "kobeissi-anthropic-result": 5.9,
+   "hume-superintel": -1.9,
+   "hyundai-gpu-fund": -0.1,
+   "inkigayo-ai-song": 0.9,
+   "iran-datacenter-threat": 1.7,
+   "khanna-huang-chips": -0.2,
+   "kobeissi-anthropic-result": 5.4,
    "korea-rescue-fund": -0.2,
-   "mccaul-trump-huang": -0.2,
+   "mccaul-trump-huang": -0.1,
    "nvidia-board-shakeup": 0.2,
-   "nvidia-compliance-overhaul": -1.0,
+   "nvidia-compliance-overhaul": -0.9,
    "nvidia-israel-ai-factory": 0.1,
-   "nvidia-seeded-books": -7.2,
-   "openai-agents-root": -1.0,
-   "openai-apple-countersuit": 1.1,
-   "openai-astra-historian": 5.8,
-   "react2keys-ai-heist": 2.6,
+   "nvidia-seeded-books": -5.6,
+   "openai-agents-root": -0.8,
+   "openai-apple-countersuit": 0.9,
+   "openai-astra-historian": 5.3,
+   "queensland-anthropic-dc-pause": 3.5,
+   "react2keys-ai-heist": 2.4,
    "ricketts-huang-credibility": -0.1,
    "samsung-humanoid": 0.2,
-   "vaikuntanathan-rumors": -0.5,
+   "vaikuntanathan-rumors": -0.4,
    "weis-cirg-post": -0.2,
-   "wired-anthropic-lattice": -1.2
+   "wired-anthropic-lattice": -1.1
   }
  },
  "state": {
@@ -2354,5 +2367,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T21:18:00Z"
+ "next": "2026-11-30T22:18:00Z"
 }
