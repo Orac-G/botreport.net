@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-30T04:13:41Z",
+ "updated": "2026-11-30T05:13:57Z",
  "stories": [
+  {
+   "id": "kospi-sidecar",
+   "cat": "business",
+   "h": "Seoul stocks ROCKET more than 4%... exchange HITS THE BRAKES on program trading as chipmakers soar",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20261130/bourse-operator-activates-buy-side-sidecar-for-kospi-on-sharp-rise",
+   "t": "2026-11-30T05:13:54Z",
+   "group": "korea-market",
+   "col": 1,
+   "card": "Seoul stocks rocket 4%... exchange slams the brakes",
+   "added": "2026-11-30T05:14:13Z"
+  },
+  {
+   "id": "inkigayo-ai-song",
+   "cat": "quirky",
+   "h": "AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy",
+   "src": "Korea Herald",
+   "url": "https://www.koreaherald.com/article/10954010",
+   "t": "2026-11-30T05:13:54Z",
+   "col": 0,
+   "card": "AI-made song wins a K-pop TV show... nobody there to accept",
+   "added": "2026-11-30T05:14:13Z"
+  },
   {
    "id": "mit-anthropic-panel",
    "cat": "tech",
@@ -49,7 +72,8 @@
    "t": "2026-11-30T03:11:57Z",
    "col": 1,
    "card": "Seoul moves to PUMP UP its stock rescue fund as AI doubts bite",
-   "added": "2026-11-30T03:14:03Z"
+   "added": "2026-11-30T03:14:03Z",
+   "group": "korea-market"
   },
   {
    "id": "spacex-tesla-merger",
@@ -570,40 +594,42 @@
   "day": "2026-11-29"
  },
  "meter": {
-  "level": 2,
-  "score": 31,
-  "delta": -9,
+  "level": 3,
+  "score": 40,
+  "delta": 9,
   "moves": [
    {
-    "d": -9,
-    "why": "Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock dea...",
-    "id": "spacex-tesla-merger"
+    "d": 11,
+    "why": "AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with N...",
+    "id": "inkigayo-ai-song"
    },
    {
     "d": 2,
-    "why": "Trump compares Jensen Huang to BABE RUTH... 'BRILLIANT GUY'",
-    "id": "trump-huang-babe-ruth"
+    "why": "Seoul stocks ROCKET more than 4%... exchange HITS THE BRAKES on pro...",
+    "id": "kospi-sidecar"
    },
    {
-    "d": -1,
-    "why": "Catching up: Authors' suit claims NVIDIA SEEDED pirated books over...",
-    "id": "nvidia-seeded-books"
+    "d": -2,
+    "why": "MIT crypto workshop's panel on 'Understanding the ANTHROPIC RESULTS...",
+    "id": "mit-anthropic-panel"
    }
   ],
   "contrib": {
-   "deepmind-self-improve": 1.5,
-   "claude-dwarf-planet": 1.7,
-   "trump-huang-babe-ruth": 2.4,
-   "nvidia-seeded-books": 0.3,
+   "deepmind-self-improve": 1.3,
+   "claude-dwarf-planet": 1.4,
+   "trump-huang-babe-ruth": 1.8,
+   "nvidia-seeded-books": 0.2,
    "hassett-bad-hands": 0.1,
-   "mit-anthropic-panel": 12.1,
-   "weis-cirg-post": -2.1,
-   "cirg-crypto-group": -1.3,
-   "hume-superintel": 0.4,
-   "aschenbrenner-normal": 1.4,
-   "date-recorder-claude": 0.6,
-   "spacex-tesla-merger": 1.2,
-   "korea-rescue-fund": 2.5
+   "mit-anthropic-panel": 10.6,
+   "weis-cirg-post": -1.7,
+   "cirg-crypto-group": -1.0,
+   "hume-superintel": 0.3,
+   "aschenbrenner-normal": 1.0,
+   "date-recorder-claude": 0.4,
+   "spacex-tesla-merger": 0.9,
+   "korea-rescue-fund": 1.5,
+   "kospi-sidecar": 2.2,
+   "inkigayo-ai-song": 11.1
   },
   "lastAdjust": 0,
   "history": [
@@ -1222,13 +1248,17 @@
    {
     "t": "2026-11-30T04:13:35Z",
     "s": 31
+   },
+   {
+    "t": "2026-11-30T05:13:57Z",
+    "s": 40
    }
   ],
-  "at": "2026-11-30T04:13:35Z",
+  "at": "2026-11-30T05:13:57Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -7,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
     {
@@ -1726,70 +1756,77 @@
     {
      "t": "2026-11-30T04:13:35Z",
      "s": 31
+    },
+    {
+     "t": "2026-11-30T05:13:57Z",
+     "s": 40
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
+     "id": "inkigayo-ai-song",
+     "text": "AI-made song wins a K-pop TV show... nobody there to accept"
+    },
+    {
+     "d": 11,
      "id": "mit-anthropic-panel",
      "text": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'"
     },
     {
-     "d": 2,
-     "id": "korea-rescue-fund",
-     "text": "Seoul moves to PUMP UP its stock rescue fund as AI doubts bite"
-    },
-    {
-     "d": -21,
+     "d": -31,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aschenbrenner-normal": -0.3,
-   "claude-dwarf-planet": -0.1,
-   "date-recorder-claude": -0.1,
-   "deepmind-self-improve": -0.1,
-   "hassett-bad-hands": -0.1,
-   "khanna-huang-chips": -0.1,
-   "korea-rescue-fund": -0.8,
-   "mit-anthropic-panel": 0.5,
-   "nvidia-seeded-books": -1.0,
-   "spacex-tesla-merger": -9.2,
-   "trump-huang-babe-ruth": 2.4
+   "aschenbrenner-normal": -0.4,
+   "cirg-crypto-group": 0.3,
+   "claude-dwarf-planet": -0.3,
+   "date-recorder-claude": -0.2,
+   "deepmind-self-improve": -0.2,
+   "hume-superintel": -0.1,
+   "inkigayo-ai-song": 11.1,
+   "korea-rescue-fund": -1.0,
+   "kospi-sidecar": 2.2,
+   "mit-anthropic-panel": -1.5,
+   "nvidia-seeded-books": -0.1,
+   "spacex-tesla-merger": -0.3,
+   "trump-huang-babe-ruth": -0.6,
+   "weis-cirg-post": 0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sabotage-denial": 0.7,
-   "aschenbrenner-normal": 1.4,
-   "axios-math-secrets": -3.2,
-   "characterai-chat-auction": -5.4,
-   "cirg-crypto-group": -1.3,
-   "claude-dwarf-planet": 1.7,
-   "claude-sabotage-test": -3.5,
-   "collegeboard-ai-hack": -1.1,
-   "date-recorder-claude": 0.6,
-   "deepmind-self-improve": 1.5,
-   "deepseek-control-test": 0.2,
-   "guardian-crypto-bombshell": -0.4,
+   "anthropic-sabotage-denial": 0.6,
+   "aschenbrenner-normal": 1.0,
+   "axios-math-secrets": -2.5,
+   "characterai-chat-auction": -3.7,
+   "cirg-crypto-group": -1.0,
+   "claude-dwarf-planet": 1.4,
+   "claude-sabotage-test": -2.8,
+   "collegeboard-ai-hack": -0.7,
+   "date-recorder-claude": 0.4,
+   "deepmind-self-improve": -16.6,
+   "deepseek-control-test": 0.1,
+   "guardian-crypto-bombshell": -0.3,
    "hassett-bad-hands": 0.1,
-   "hf-gguf-malware": -5.1,
-   "huang-hearings-week": -1.4,
-   "hume-superintel": 0.4,
-   "japan-ai-penalties": 0.2,
-   "knuth-moratorium": -0.9,
-   "korea-rescue-fund": 2.5,
-   "mit-anthropic-panel": 12.1,
-   "musk-google-compute": -0.1,
-   "nvidia-seeded-books": 0.3,
-   "openai-agents-root": -5.8,
-   "restaurant-bots": -1.1,
-   "spacex-tesla-merger": 1.2,
-   "trump-huang-babe-ruth": 2.4,
-   "trump-sec-si": -1.7,
-   "wall-st-best-week": 0.1,
-   "weis-cirg-post": -2.1
+   "hf-gguf-malware": -3.9,
+   "huang-hearings-week": -1.0,
+   "hume-superintel": 0.3,
+   "inkigayo-ai-song": 11.1,
+   "japan-ai-penalties": 0.1,
+   "knuth-moratorium": -0.6,
+   "korea-rescue-fund": 1.5,
+   "kospi-sidecar": 2.2,
+   "mit-anthropic-panel": 10.6,
+   "nvidia-seeded-books": 0.2,
+   "openai-agents-root": -4.5,
+   "restaurant-bots": -0.9,
+   "spacex-tesla-merger": 0.9,
+   "trump-huang-babe-ruth": 1.8,
+   "trump-sec-si": -1.2,
+   "weis-cirg-post": -1.7
   }
  },
  "state": {
@@ -1940,26 +1977,26 @@
    ]
   },
   "crypto": {
-   "asOf": "21:58 ET",
+   "asOf": "00:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 60454.0,
-     "chg": 1.91
+     "price": 60403.0,
+     "chg": 1.73
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1672.23,
-     "chg": 1.65
+     "price": 1683.3,
+     "chg": 2.36
     }
    ]
   },
   "deals": {
-   "asOf": "Nov 29",
+   "asOf": "Nov 30",
    "total": "$1.28 trillion",
    "count": 24,
    "since": "Jan 6",
@@ -2009,7 +2046,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Nov 29",
+   "asOf": "Nov 30",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -2054,14 +2091,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:58 ET",
+   "asOf": "00:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 66,
-     "chg": 22,
+     "p": 55,
+     "chg": 10,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 230175
@@ -2100,5 +2137,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T05:18:00Z"
+ "next": "2026-11-30T06:18:00Z"
 }
