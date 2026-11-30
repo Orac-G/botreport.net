@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Skynet-o-Meter by The Bot Report</title><meta name="robots" content="noindex">
+<title>Skynet-O-Meter by The Bot Report</title><meta name="robots" content="noindex">
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root{--bg:#fff;--ink:#111214;--muted:#5a5f69;--rule:#d6d9df;--warn:#c8102e;--l1:#1e9a50;--l2:#7aa81c;--l3:#d9a400;--l4:#ea6a12;--l5:#d3162a;
@@ -29,7 +29,7 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:12px/1.35 var(-
 .compact .q,.compact #c,.compact .ax,.compact #g,.compact .emb{display:none}
 .msg{color:var(--muted);margin:auto;text-align:center}
 </style></head><body>
-<div class="w" id="w"><div class="msg">Loading the Skynet-o-Meter…</div></div>
+<div class="w" id="w"><div class="msg">Loading the Skynet-O-Meter…</div></div>
 <script>
 (()=>{
 const P=new URLSearchParams(location.search);
@@ -86,7 +86,7 @@ function render(s){
 function ok(s){return s&&Number.isInteger(s.score)&&s.score>=0&&s.score<=100&&s.level>=1&&s.level<=5&&!isNaN(Date.parse(s.updated_at))}
 async function load(){
   try{const r=await fetch("/api/v1/som.json",{cache:"no-store"});const s=await r.json();if(!ok(s))throw 0;last=s;render(s)}
-  catch(_){if(last)render(last);else{W.replaceChildren(el("div","msg","The Skynet-o-Meter can't be reached right now."))}}
+  catch(_){if(last)render(last);else{W.replaceChildren(el("div","msg","The Skynet-O-Meter can't be reached right now."))}}
 }
 load();setInterval(load,10*60*1000);
 })();

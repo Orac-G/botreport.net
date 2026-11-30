@@ -70,7 +70,7 @@ Updated Monday, November 30, 2026, 12:14 ET. Every headline links to the origina
 > “I don't think an American president should ever tell a private company who should lead that company”
 > — Nikki Haley, former U.N. ambassador, on Trump's role in Jensen Huang's return to Nvidia, on NBC's Meet the Press ([source](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775))
 
-## Skynet-o-Meter
+## Skynet-O-Meter
 
 How nervous should humanity be about AI today? **76/100, Feverish (level 4 of 5), up 42 in 24 hours.**
 
