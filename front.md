@@ -67,15 +67,15 @@ Updated Monday, November 30, 2026, 09:19 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **45/100, Uneasy (level 3 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 15 in 24 hours.**
 
 What moved it:
 
 - DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests (+10)
 - AI-powered hackers stole 50,000 logins, researchers say (+10)
-- Older stories cooling off (-18)
+- Older stories cooling off (-5)
 
-Last 24 hours: 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 45 at 09:17 ET.
+Last 24 hours: 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 58 at 09:17 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
