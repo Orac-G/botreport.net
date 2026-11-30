@@ -37,7 +37,7 @@ const size=P.get("size")==="compact"?"compact":"full";
 const theme=["light","dark","auto"].includes(P.get("theme"))?P.get("theme"):"light";
 document.documentElement.dataset.theme=theme;
 const W=document.getElementById("w"); if(size==="compact")W.classList.add("compact");
-const LINK="https://botreport.net/?ref=som-widget", NS="http://www.w3.org/2000/svg";
+const LINK="https://botreport.net/skynet/?ref=som-widget", NS="http://www.w3.org/2000/svg";
 const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=String(x);return n};
 const sv=(p,t,a)=>{const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);p.append(n);return n};
 let last=null;
