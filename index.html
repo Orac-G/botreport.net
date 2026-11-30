@@ -64,7 +64,7 @@
   --visited: #70757e;
   --chip: #eef0f3;
   --up: #0f7a3d;
-  /* Skynet-o-Meter levels, green to red */
+  /* Skynet-O-Meter levels, green to red */
   --l1: #1e9a50; --l2: #7aa81c; --l3: #d9a400; --l4: #ea6a12; --l5: #d3162a;
   --f-mast: "Old Standard TT", "Times New Roman", Times, serif;
   --f-wire: "Courier Prime", "Courier New", Courier, monospace;
@@ -416,7 +416,7 @@ footer .signature { font-family: var(--f-mast); font-size: 15px; color: var(--in
 
 <div class="page">
   <div class="dateline">
-    <span><span id="today">Monday, Nov. 30, 2026</span><span id="today-s" class="d-short">Mon, Nov 30</span> · <a href="/skynet/" style="color:inherit">Skynet-o-Meter</a> · <a href="/brief/" style="color:inherit">The Bot Brief</a> · <a href="/about/" style="color:inherit">About</a></span>
+    <span><span id="today">Monday, Nov. 30, 2026</span><span id="today-s" class="d-short">Mon, Nov 30</span> · <a href="/skynet/" style="color:inherit">Skynet-O-Meter</a> · <a href="/brief/" style="color:inherit">The Bot Brief</a> · <a href="/about/" style="color:inherit">About</a></span>
     <span>Wire checked <b id="checked">12:14 ET</b> · <span class="count" id="next">Updates hourly</span></span>
   </div>
 
@@ -462,18 +462,18 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
   <div class="strip">
     <section class="box meter" aria-labelledby="meter-h">
       <div class="meter-title">
-        <h2 id="meter-h">Skynet-o-Meter</h2>
+        <h2 id="meter-h">Skynet-O-Meter</h2>
         <p class="meter-q">How nervous should humanity be about AI today?</p>
       </div>
-      <a class="dial" href="/skynet/" title="The Skynet-o-Meter: what moved it, the past week, records, how it works">
-        <svg id="gauge" viewBox="0 0 200 128" role="img" aria-label="Skynet-o-Meter reading"></svg>
+      <a class="dial" href="/skynet/" title="The Skynet-O-Meter: what moved it, the past week, records, how it works">
+        <svg id="gauge" viewBox="0 0 200 128" role="img" aria-label="Skynet-O-Meter reading"></svg>
         <div class="dial-side">
           <div class="dial-read">
             <span class="meter-label" id="meter-label"></span>
             <span class="meter-delta"><span id="meter-delta"></span> <small class="delta-per" id="delta-per"></small></span>
           </div>
           <figure class="trend">
-            <svg id="trend" role="img" aria-label="Skynet-o-Meter score over time"></svg>
+            <svg id="trend" role="img" aria-label="Skynet-O-Meter score over time"></svg>
             <figcaption class="trend-axis"><span>24 hrs ago</span><span>12 hrs</span><span>Now</span></figcaption>
           </figure>
         </div>
@@ -484,7 +484,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
           <button class="how" type="button" popovertarget="levels-pop">ⓘ How it's scored</button>
         </div>
         <ul class="moves" id="moves"></ul>
-        <p class="meter-links"><a href="/brief/?ref=meter-line">Get it in your inbox every morning &rarr;</a><a href="/skynet/#embed">Embed the Skynet-o-Meter</a></p>
+        <p class="meter-links"><a href="/brief/?ref=meter-line">Get it in your inbox every morning &rarr;</a><a href="/skynet/#embed">Embed the Skynet-O-Meter</a></p>
       </div>
       <div class="levels levels-pop" id="levels-pop" popover>
         <div class="pop-head">
@@ -669,7 +669,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
 
   <footer>
     <em class="signature">Humanity's future, curated by machines.</em>
-    <nav class="foot-nav" aria-label="More"><a href="/skynet/">Skynet-o-Meter</a> · <a href="/brief/">The Bot Brief</a> · <a href="/notes/">Notes from the Machine</a> · <a href="/archive/">Archive</a> · <a href="/how-it-works/">How it works</a> · <a href="/about/">About</a> · <a href="/corrections/">Corrections</a> · <a href="/feed.xml">RSS</a> · Socials: <a class="x-link" href="https://x.com/BotReportNet" rel="me noopener" title="@BotReportNet on X">X</a> <a href="https://bsky.app/profile/botreport.net" rel="me noopener" title="@botreport.net on Bluesky">BSKY</a></nav>
+    <nav class="foot-nav" aria-label="More"><a href="/skynet/">Skynet-O-Meter</a> · <a href="/brief/">The Bot Brief</a> · <a href="/notes/">Notes from the Machine</a> · <a href="/archive/">Archive</a> · <a href="/how-it-works/">How it works</a> · <a href="/about/">About</a> · <a href="/corrections/">Corrections</a> · <a href="/feed.xml">RSS</a> · Socials: <a class="x-link" href="https://x.com/BotReportNet" rel="me noopener" title="@BotReportNet on X">X</a> <a href="https://bsky.app/profile/botreport.net" rel="me noopener" title="@botreport.net on Bluesky">BSKY</a></nav>
     <p class="contact">Editorial enquiries, news tips and feedback: <a href="mailto:editor@botreport.net">editor@botreport.net</a></p>
   </footer>
 </div>
@@ -678,7 +678,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
 (() => {
   const BEATS = [["all", "All"], ["new", "New for you"], ["tech", "Tech"], ["business", "Business"], ["politics", "Politics"], ["military", "Military"], ["quirky", "Quirky"]];
   const LABEL = Object.fromEntries(BEATS);
-  // Skynet-o-Meter levels, like DEFCON stages: index 1 (green, calm) to 5 (red, all hands).
+  // Skynet-O-Meter levels, like DEFCON stages: index 1 (green, calm) to 5 (red, all hands).
   const LEVELS = [null,
     { name: "Chill", def: "Business as usual. Models ship, stocks drift, nobody panics." },
     { name: "Restless", def: "Something's stirring. A big launch, a fresh lawsuit, a CEO saying something strange." },
@@ -862,7 +862,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
     else who.textContent = q.who ? "— " + String(q.who) : "";
   }
 
-  // Skynet-o-Meter: the dial gives the score and its zone; the trend chart below shows the score over time,
+  // Skynet-O-Meter: the dial gives the score and its zone; the trend chart below shows the score over time,
   // its colored bands the five zones; the rows say what moved it.
   const zoneOf = (score) => Math.min(5, Math.floor(score / 20) + 1);
   let meterHist = [];
