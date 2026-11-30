@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -11,14 +11,13 @@ Updated Sunday, November 29, 2026, 20:14 ET. Every headline links to the origina
 ## Top stories
 
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
+- [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY](https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828) (Newsweek)
 - [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
-- [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 
 ## All stories (newest first)
 
 - [Anthropic engineer's link to cryptographers' new 'INCIDENT REVIEW' group hits 1.9 MILLION views... 'NOT an Anthropic group,' he says](https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622) (The Block)
-- [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
 - [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
 - [As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an 'INCIDENT REVIEW GROUP'... no public evidence of a break yet](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
@@ -31,6 +30,7 @@ Updated Sunday, November 29, 2026, 20:14 ET. Every headline links to the origina
 - [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 - [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
 - [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
+- [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 - [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
 - [Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?](https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/) (The Hill · Not yet verified)
 - [Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOADS... one trick fools CODING AGENTS](https://malspark.com/blog/malicious-gguf-models-hugging-face/) (Malspark (researcher's scan) · Not yet verified)
@@ -52,8 +52,6 @@ Updated Sunday, November 29, 2026, 20:14 ET. Every headline links to the origina
 - ['THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...](https://www.koreatimes.co.kr/world/20261127/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge) (Korea Times (AFP))
 - [Experts warn AI labs may be sitting on encryption 'BOMBSHELL'... that could cause GLOBAL CHAOS for banks and governments](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) (The Guardian · Not yet verified)
 - [Korea's Lee: the AI race is 'a SILENT WAR'... breaks ground on a 2.4-GIGAWATT campus worth up to $90 BILLION](https://www.koreaherald.com/article/10952453) (Korea Herald)
-- [DeepSeek orders an outside test of whether its V4 Pro model could ESCAPE HUMAN CONTROL...](https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai) (South China Morning Post)
-- [Author of a classic FREE deep-learning textbook PULLS it offline... says AI labs are 'knowingly endangering all of humanity'](https://neuralnetworksanddeeplearning.com/index.html) (Michael Nielsen)
 
 ## Quote of the Day
 
@@ -62,15 +60,15 @@ Updated Sunday, November 29, 2026, 20:14 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **42/100, Uneasy (level 3 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **39/100, Restless (level 2 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+13)
+- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+12)
 - SpaceX and Tesla reportedly NEAR a record mega-merger (+11)
 - Older stories cooling off (-24)
 
-Last 24 hours: 38 at 23:13 ET, 43 at 02:13 ET, 42 at 05:13 ET, 46 at 08:13 ET, 40 at 11:13 ET, 37 at 14:14 ET, 30 at 17:13 ET, 42 at 20:14 ET.
+Last 24 hours: 40 at 21:14 ET, 49 at 00:13 ET, 40 at 03:13 ET, 51 at 06:13 ET, 43 at 09:14 ET, 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
