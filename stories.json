@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:13:46Z",
+ "updated": "2026-11-30T03:13:58Z",
  "stories": [
   {
    "id": "mit-anthropic-panel",
@@ -28,6 +28,17 @@
    },
    "card": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'",
    "added": "2026-11-29T23:14:51Z"
+  },
+  {
+   "id": "korea-rescue-fund",
+   "cat": "business",
+   "h": "Seoul's financial giants agree to PUMP UP the $8 BILLION stock rescue fund... as AI doubts rattle Korea's market",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20261130/financial-firms-agree-to-jack-up-contributions-for-stock-market-stabilization-fund",
+   "t": "2026-11-30T03:11:57Z",
+   "col": 1,
+   "card": "Seoul moves to PUMP UP its stock rescue fund as AI doubts bite",
+   "added": "2026-11-30T03:14:03Z"
   },
   {
    "id": "spacex-tesla-merger",
@@ -548,24 +559,35 @@
   "day": "2026-11-29"
  },
  "meter": {
-  "level": 2,
-  "score": 39,
-  "delta": -3,
-  "moves": [],
+  "level": 3,
+  "score": 40,
+  "delta": 1,
+  "moves": [
+   {
+    "d": 3,
+    "why": "Seoul's financial giants agree to PUMP UP the $8 BILLION stock resc...",
+    "id": "korea-rescue-fund"
+   },
+   {
+    "d": -1,
+    "why": "MIT crypto workshop's panel on 'Understanding the ANTHROPIC RESULTS...",
+    "id": "mit-anthropic-panel"
+   }
+  ],
   "contrib": {
-   "hf-gguf-malware": 0.4,
-   "deepmind-self-improve": 1.8,
-   "claude-dwarf-planet": 2.0,
-   "nvidia-seeded-books": 1.7,
-   "hassett-bad-hands": 0.3,
+   "deepmind-self-improve": 1.6,
+   "claude-dwarf-planet": 1.8,
+   "nvidia-seeded-books": 1.3,
+   "hassett-bad-hands": 0.2,
    "khanna-huang-chips": 0.1,
-   "mit-anthropic-panel": 12.4,
-   "weis-cirg-post": -2.3,
-   "cirg-crypto-group": -1.5,
-   "hume-superintel": 0.6,
-   "aschenbrenner-normal": 2.1,
-   "date-recorder-claude": 0.9,
-   "spacex-tesla-merger": 10.8
+   "mit-anthropic-panel": 11.6,
+   "weis-cirg-post": -2.1,
+   "cirg-crypto-group": -1.3,
+   "hume-superintel": 0.4,
+   "aschenbrenner-normal": 1.7,
+   "date-recorder-claude": 0.7,
+   "spacex-tesla-merger": 10.4,
+   "korea-rescue-fund": 3.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1176,13 +1198,17 @@
    {
     "t": "2026-11-30T02:13:46Z",
     "s": 39
+   },
+   {
+    "t": "2026-11-30T03:13:54Z",
+    "s": 40
    }
   ],
-  "at": "2026-11-30T02:13:46Z",
+  "at": "2026-11-30T03:13:54Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
     {
@@ -1672,6 +1698,10 @@
     {
      "t": "2026-11-30T02:13:46Z",
      "s": 39
+    },
+    {
+     "t": "2026-11-30T03:13:54Z",
+     "s": 40
     }
    ],
    "drivers": [
@@ -1681,61 +1711,63 @@
      "text": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'"
     },
     {
-     "d": 11,
+     "d": 10,
      "id": "spacex-tesla-merger",
      "text": "SpaceX and Tesla reportedly NEAR a record mega-merger"
     },
     {
-     "d": -24,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aschenbrenner-normal": -0.5,
-   "cirg-crypto-group": 0.1,
+   "aschenbrenner-normal": -0.4,
+   "cirg-crypto-group": 0.2,
    "claude-dwarf-planet": -0.2,
    "date-recorder-claude": -0.2,
    "deepmind-self-improve": -0.2,
-   "feifei-war": -0.3,
-   "haley-huang-divest": -0.1,
-   "hume-superintel": -0.1,
-   "mit-anthropic-panel": -0.5,
+   "hassett-bad-hands": -0.1,
+   "hf-gguf-malware": -0.4,
+   "hume-superintel": -0.2,
+   "korea-rescue-fund": 3.3,
+   "mit-anthropic-panel": -0.8,
    "nvidia-seeded-books": -0.4,
-   "spacex-tesla-merger": -0.2,
+   "spacex-tesla-merger": -0.4,
    "weis-cirg-post": 0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sabotage-denial": 0.8,
-   "aschenbrenner-normal": 2.1,
-   "axios-math-secrets": -3.9,
-   "cirg-crypto-group": -1.5,
-   "claude-dwarf-planet": 2.0,
-   "claude-sabotage-test": -4.4,
-   "collegeboard-ai-hack": -1.7,
-   "date-recorder-claude": 0.9,
-   "deepmind-self-improve": 1.8,
+   "anthropic-sabotage-denial": 0.7,
+   "aschenbrenner-normal": 1.7,
+   "axios-math-secrets": -3.4,
+   "characterai-chat-auction": -6.5,
+   "cirg-crypto-group": -1.3,
+   "claude-dwarf-planet": 1.8,
+   "claude-sabotage-test": -3.8,
+   "collegeboard-ai-hack": -1.3,
+   "date-recorder-claude": 0.7,
+   "deepmind-self-improve": 1.6,
    "deepseek-control-test": 0.2,
    "guardian-crypto-bombshell": -0.4,
-   "hassett-bad-hands": 0.3,
-   "hf-gguf-malware": -5.8,
-   "huang-hearings-week": -2.2,
-   "hume-superintel": 0.6,
+   "hassett-bad-hands": 0.2,
+   "hf-gguf-malware": -5.4,
+   "huang-hearings-week": -1.7,
+   "hume-superintel": 0.4,
    "japan-ai-penalties": 0.2,
    "khanna-huang-chips": 0.1,
-   "knuth-moratorium": -1.3,
-   "mit-anthropic-panel": 12.4,
+   "knuth-moratorium": -1.0,
+   "korea-rescue-fund": 3.3,
+   "mit-anthropic-panel": 11.6,
    "musk-google-compute": -0.1,
-   "nvidia-seeded-books": 1.7,
-   "openai-agents-root": -7.1,
-   "restaurant-bots": -1.4,
-   "siemens-toxic": -0.1,
-   "spacex-tesla-merger": 10.8,
-   "trump-sec-si": -2.7,
+   "nvidia-seeded-books": 1.3,
+   "openai-agents-root": -6.2,
+   "restaurant-bots": -1.2,
+   "spacex-tesla-merger": 10.4,
+   "trump-sec-si": -2.1,
    "wall-st-best-week": 0.1,
-   "weis-cirg-post": -2.3
+   "weis-cirg-post": -2.1
   }
  },
  "state": {
@@ -1886,21 +1918,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:14 ET",
+   "asOf": "21:58 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 60167.0,
-     "chg": 1.67
+     "price": 60454.0,
+     "chg": 1.91
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1662.74,
-     "chg": 1.38
+     "price": 1672.23,
+     "chg": 1.65
     }
    ]
   },
@@ -2000,13 +2032,13 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:14 ET",
+   "asOf": "21:58 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 64,
+     "p": 66,
      "chg": 22,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -2026,8 +2058,8 @@
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 94,
-     "chg": 1,
+     "p": 93,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 84758
@@ -2036,8 +2068,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 40,
-     "chg": -2,
+     "p": 39,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 38298
@@ -2046,5 +2078,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T03:18:00Z"
+ "next": "2026-11-30T04:18:00Z"
 }
