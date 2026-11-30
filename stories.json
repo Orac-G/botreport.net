@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:14:36Z",
+ "updated": "2026-11-30T00:15:18Z",
  "stories": [
   {
    "id": "mit-anthropic-panel",
@@ -13,8 +13,8 @@
    "sub": "Sunday edit to the invitation-only MIT CSAIL workshop's public schedule... it never said what the 'results' are",
    "stack": [
     "cirg-crypto-group",
-    "guardian-crypto-bombshell",
-    "axios-math-secrets"
+    "weis-cirg-post",
+    "guardian-crypto-bombshell"
    ],
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50692564",
@@ -28,6 +28,17 @@
    },
    "card": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'",
    "added": "2026-11-29T23:14:51Z"
+  },
+  {
+   "id": "weis-cirg-post",
+   "cat": "tech",
+   "h": "Anthropic engineer's link to cryptographers' new 'INCIDENT REVIEW' group hits 1.9 MILLION views... 'NOT an Anthropic group,' he says",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+   "t": "2026-11-30T00:15:15Z",
+   "saga": "science",
+   "shout": "'NOT AN ANTHROPIC GROUP'",
+   "added": "2026-11-30T00:15:36Z"
   },
   {
    "id": "date-recorder-claude",
@@ -363,7 +374,7 @@
    "group": "science",
    "card": "Rumors: AI already cracked math TOO DANGEROUS to publish",
    "added": "2026-11-28T14:12:21Z",
-   "shout": "MATH 'TOO DANGEROUS TO PUBLISH'?"
+   "col": 2
   },
   {
    "id": "siemens-toxic",
@@ -576,44 +587,42 @@
   "day": "2026-11-29"
  },
  "meter": {
-  "level": 3,
-  "score": 41,
-  "delta": 11,
+  "level": 2,
+  "score": 35,
+  "delta": -6,
   "moves": [
    {
-    "d": 15,
-    "why": "MIT crypto workshop's panel on 'Understanding the ANTHROPIC RESULTS...",
-    "id": "mit-anthropic-panel"
+    "d": -3,
+    "why": "'NOT AN ANTHROPIC GROUP'",
+    "id": "weis-cirg-post"
    },
    {
-    "d": -2,
+    "d": -1,
     "why": "25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will...",
     "id": "aschenbrenner-normal"
    },
    {
-    "d": 2,
-    "why": "Hedge-fund suitor SECRETLY RECORDED his dates... then fed the trans...",
-    "id": "date-recorder-claude"
+    "d": -1,
+    "why": "Catching up: OpenAI report says AI agents in a July hacking test go...",
+    "id": "openai-agents-root"
    }
   ],
   "contrib": {
-   "openai-agents-root": 0.6,
    "hf-gguf-malware": 0.5,
-   "deepmind-self-improve": 2.5,
-   "hyundai-gpu-fund": 0.1,
-   "feifei-war": 0.4,
-   "claude-dwarf-planet": 2.7,
-   "nvidia-seeded-books": 3.3,
-   "hassett-bad-hands": 0.5,
+   "deepmind-self-improve": 2.3,
+   "feifei-war": 0.3,
+   "claude-dwarf-planet": 2.6,
+   "nvidia-seeded-books": 2.8,
+   "hassett-bad-hands": 0.4,
    "khanna-huang-chips": 0.1,
    "haley-huang-divest": 0.1,
    "mccaul-trump-huang": 0.1,
-   "ricketts-huang-credibility": 0.1,
-   "mit-anthropic-panel": 15.3,
+   "mit-anthropic-panel": 14.9,
+   "weis-cirg-post": -2.9,
    "cirg-crypto-group": -1.9,
-   "hume-superintel": 1.1,
-   "aschenbrenner-normal": 4.1,
-   "date-recorder-claude": 1.7
+   "hume-superintel": 0.9,
+   "aschenbrenner-normal": 3.5,
+   "date-recorder-claude": 1.5
   },
   "lastAdjust": 0,
   "history": [
@@ -1212,13 +1221,17 @@
    {
     "t": "2026-11-29T23:14:36Z",
     "s": 41
+   },
+   {
+    "t": "2026-11-30T00:15:18Z",
+    "s": 35
    }
   ],
-  "at": "2026-11-29T23:14:36Z",
+  "at": "2026-11-30T00:15:18Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -13,
+   "delta": -16,
    "period": "in 24 hours",
    "line": [
     {
@@ -1696,6 +1709,10 @@
     {
      "t": "2026-11-29T23:14:36Z",
      "s": 41
+    },
+    {
+     "t": "2026-11-30T00:15:18Z",
+     "s": 35
     }
    ],
    "drivers": [
@@ -1710,63 +1727,60 @@
      "text": "$30B AI loser: 2027 is the last 'a little NORMAL' year"
     },
     {
-     "d": -32,
+     "d": -35,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sabotage-denial": 0.1,
-   "aschenbrenner-normal": -1.7,
-   "cirg-crypto-group": -0.5,
-   "claude-dwarf-planet": -0.8,
-   "date-recorder-claude": 1.7,
-   "deepmind-self-improve": -0.6,
-   "feifei-war": -0.2,
-   "hassett-bad-hands": -0.2,
-   "hf-gguf-malware": -0.2,
-   "hume-superintel": -0.4,
-   "khanna-huang-chips": -0.1,
-   "mit-anthropic-panel": 15.3,
-   "nvidia-seeded-books": -1.3,
-   "openai-agents-root": -0.2
+   "aschenbrenner-normal": -0.6,
+   "claude-dwarf-planet": -0.1,
+   "date-recorder-claude": -0.2,
+   "deepmind-self-improve": -0.2,
+   "feifei-war": -0.1,
+   "hassett-bad-hands": -0.1,
+   "hume-superintel": -0.2,
+   "hyundai-gpu-fund": -0.1,
+   "mit-anthropic-panel": -0.4,
+   "nvidia-seeded-books": -0.5,
+   "openai-agents-root": -0.6,
+   "ricketts-huang-credibility": -0.1,
+   "weis-cirg-post": -2.9
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "anthropic-sabotage-denial": 0.9,
-   "aschenbrenner-normal": 4.1,
-   "axios-math-secrets": -4.9,
-   "china-darkest-hour": -0.2,
+   "aschenbrenner-normal": 3.5,
+   "axios-math-secrets": -4.6,
    "cirg-crypto-group": -1.9,
-   "claude-dwarf-planet": 2.7,
-   "claude-sabotage-test": -5.5,
-   "collegeboard-ai-hack": -3.0,
-   "date-recorder-claude": 1.7,
-   "deepmind-self-improve": 2.5,
-   "deepseek-control-test": 0.3,
-   "feifei-war": 0.4,
-   "guardian-crypto-bombshell": -0.6,
+   "claude-dwarf-planet": 2.6,
+   "claude-sabotage-test": -5.2,
+   "collegeboard-ai-hack": -2.5,
+   "date-recorder-claude": 1.5,
+   "deepmind-self-improve": 2.3,
+   "deepseek-control-test": 0.2,
+   "feifei-war": 0.3,
+   "guardian-crypto-bombshell": -0.5,
    "haley-huang-divest": 0.1,
-   "hassett-bad-hands": 0.5,
-   "hf-gguf-malware": -7.4,
+   "hassett-bad-hands": 0.4,
+   "hf-gguf-malware": -6.9,
    "huang-triggered": -0.1,
-   "hume-superintel": 1.1,
-   "hyundai-gpu-fund": 0.1,
+   "hume-superintel": 0.9,
    "japan-ai-penalties": 0.2,
    "khanna-huang-chips": 0.1,
-   "knuth-moratorium": -2.4,
+   "knuth-moratorium": -2.0,
    "mccaul-trump-huang": 0.1,
-   "mit-anthropic-panel": 15.3,
+   "mit-anthropic-panel": 14.9,
    "musk-google-compute": -0.2,
-   "nvidia-seeded-books": 3.3,
+   "nvidia-seeded-books": 2.8,
    "openai-agents-root": -8.4,
-   "restaurant-bots": -1.8,
-   "ricketts-huang-credibility": 0.1,
-   "sainsburys-facewatch": -0.3,
-   "siemens-toxic": -0.2,
-   "trump-sec-si": -4.7,
-   "wall-st-best-week": 0.2
+   "restaurant-bots": -1.6,
+   "sainsburys-facewatch": -0.2,
+   "siemens-toxic": -0.1,
+   "trump-sec-si": -3.9,
+   "wall-st-best-week": 0.2,
+   "weis-cirg-post": -2.9
   }
  },
  "state": {
@@ -2077,5 +2091,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T00:18:00Z"
+ "next": "2026-11-30T01:18:00Z"
 }

@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 18:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 19:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, November 29, 2026, 18:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Anthropic engineer's link to cryptographers' new 'INCIDENT REVIEW' group hits 1.9 MILLION views... 'NOT an Anthropic group,' he says](https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622) (The Block)
 - [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
 - [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
@@ -62,15 +63,15 @@ Updated Sunday, November 29, 2026, 18:14 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
+How nervous should humanity be about AI today? **35/100, Restless (level 2 of 5), down 16 in 24 hours.**
 
 What moved it:
 
 - MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+15)
 - $30B AI loser: 2027 is the last 'a little NORMAL' year (+4)
-- Older stories cooling off (-32)
+- Older stories cooling off (-35)
 
-Last 24 hours: 40 at 21:14 ET, 49 at 00:13 ET, 40 at 03:13 ET, 51 at 06:13 ET, 43 at 09:14 ET, 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET.
+Last 24 hours: 37 at 22:14 ET, 46 at 01:13 ET, 45 at 04:14 ET, 49 at 07:13 ET, 41 at 10:14 ET, 34 at 13:14 ET, 41 at 16:22 ET, 35 at 19:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
