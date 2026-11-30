@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-30T11:14:31Z",
+ "updated": "2026-11-30T12:15:54Z",
  "stories": [
+  {
+   "id": "huang-congress-week",
+   "cat": "politics",
+   "h": "HUANG IN THE HOT SEAT: Nvidia boss faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+   "t": "2026-11-30T12:13:20Z",
+   "lead": true,
+   "group": "huang",
+   "stack": [
+    "khanna-huang-chips",
+    "mccaul-trump-huang",
+    "ricketts-huang-credibility"
+   ],
+   "img": {
+    "src": "img/jensen-huang.jpg",
+    "alt": "Nvidia CEO Jensen Huang",
+    "credit": "Anders Eidesvik / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "card": "HUANG IN THE HOT SEAT: Congress to grill him over spy ties",
+   "added": "2026-11-30T12:16:12Z"
+  },
   {
    "id": "deepseek-shutdown",
    "cat": "tech",
@@ -32,8 +55,9 @@
    "url": "https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html",
    "t": "2026-11-30T09:11:52Z",
    "saga": "science",
-   "shout": "'FLAT OUT WRONG'",
-   "added": "2026-11-30T09:14:31Z"
+   "added": "2026-11-30T09:14:31Z",
+   "col": 1,
+   "card": "MIT cryptographer: some AI-break rumors 'FLAT OUT WRONG'"
   },
   {
    "id": "samsung-humanoid",
@@ -98,14 +122,7 @@
    "src": "Lattice Frontier workshop (GitHub)",
    "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
    "t": "2026-11-29T23:11:43Z",
-   "lead": true,
    "saga": "science",
-   "sub": "Sunday edit to the invitation-only MIT CSAIL workshop's public schedule... it never said what the 'results' are",
-   "stack": [
-    "vaikuntanathan-rumors",
-    "cirg-crypto-group",
-    "weis-cirg-post"
-   ],
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50692564",
     "comments": 59
@@ -117,7 +134,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Stata_Center_(05675p).jpg"
    },
    "card": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'",
-   "added": "2026-11-29T23:14:51Z"
+   "added": "2026-11-29T23:14:51Z",
+   "col": 0
   },
   {
    "id": "trump-huang-babe-ruth",
@@ -168,8 +186,8 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
    "t": "2026-11-30T00:15:15Z",
    "saga": "science",
-   "shout": "'NOT AN ANTHROPIC GROUP'",
-   "added": "2026-11-30T00:15:36Z"
+   "added": "2026-11-30T00:15:36Z",
+   "col": 0
   },
   {
    "id": "date-recorder-claude",
@@ -245,7 +263,7 @@
    "saga": "science",
    "card": "Encryption-break rumors: cryptographers form a REVIEW GROUP",
    "added": "2026-11-29T19:15:21Z",
-   "shout": "CRYPTOGRAPHERS FORM A REVIEW GROUP"
+   "col": 0
   },
   {
    "id": "mccaul-trump-huang",
@@ -256,8 +274,8 @@
    "t": "2026-11-29T18:11:39Z",
    "group": "huang",
    "added": "2026-11-29T18:14:41Z",
-   "col": 0,
-   "card": "GOP's McCaul: Trump saving Huang 'UNPRECEDENTED'"
+   "card": "GOP's McCaul: Trump saving Huang 'UNPRECEDENTED'",
+   "shout": "GOP: 'UNPRECEDENTED'"
   },
   {
    "id": "hassett-bad-hands",
@@ -281,7 +299,7 @@
    "group": "huang",
    "card": "GOP senator: Huang has 'NO CREDIBILITY'",
    "added": "2026-11-29T17:14:08Z",
-   "col": 0
+   "shout": "'NO CREDIBILITY'"
   },
   {
    "id": "khanna-huang-chips",
@@ -293,7 +311,7 @@
    "group": "huang",
    "card": "Khanna: 'Did China STEAL our most advanced chips?'",
    "added": "2026-11-29T16:13:31Z",
-   "col": 0
+   "shout": "'DID CHINA STEAL OUR CHIPS?'"
   },
   {
    "id": "gop-trump-chip-clash",
@@ -373,12 +391,6 @@
    "group": "huang",
    "card": "Jensen's WEEK OF RECKONING: closed doors, then the Senate",
    "added": "2026-11-29T02:14:19Z",
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
    "col": 0
   },
   {
@@ -529,29 +541,6 @@
    "added": "2026-11-28T12:12:21Z"
   },
   {
-   "id": "sainsburys-facewatch",
-   "cat": "quirky",
-   "h": "Sainsbury's staff using FACIAL RECOGNITION wrongly flag a woman with TERMINAL CANCER... shoplifting ban leaves her 'TRAUMATISED and VIOLATED'",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error",
-   "t": "2026-11-28T10:11:58Z",
-   "card": "Facial recognition error gets woman with cancer banned from shop",
-   "added": "2026-11-28T10:11:58Z",
-   "col": 1
-  },
-  {
-   "id": "china-darkest-hour",
-   "cat": "politics",
-   "h": "'TOTAL LOCKDOWN': Chinese VC's 'DARKEST HOUR' post on US chip curbs... TAKEN DOWN",
-   "src": "Korea Times (AFP)",
-   "url": "https://www.koreatimes.co.kr/world/20261127/us-chip-restrictions-cast-shadow-over-chinese-ai-labs",
-   "t": "2026-11-28T09:13:30Z",
-   "group": "nvda-china",
-   "col": 0,
-   "card": "'TOTAL LOCKDOWN': China AI's 'DARKEST HOUR' post vanishes",
-   "added": "2026-11-28T09:13:30Z"
-  },
-  {
    "id": "int-4132d37c",
    "cat": "business",
    "h": "AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'",
@@ -613,43 +602,43 @@
  },
  "meter": {
   "level": 3,
-  "score": 50,
-  "delta": 7,
+  "score": 51,
+  "delta": 1,
   "moves": [
    {
     "d": 14,
-    "why": "Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguard...",
-    "id": "deepseek-shutdown"
+    "why": "HUANG IN THE HOT SEAT: Nvidia boss faces Congress this week over ti...",
+    "id": "huang-congress-week"
+   },
+   {
+    "d": -8,
+    "why": "MIT crypto workshop's panel on 'Understanding the ANTHROPIC RESULTS...",
+    "id": "mit-anthropic-panel"
    },
    {
     "d": -2,
-    "why": "Iran's top security chief THREATENS US companies' AI DATA CENTERS i...",
-    "id": "iran-datacenter-threat"
-   },
-   {
-    "d": -1,
-    "why": "AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with N...",
-    "id": "inkigayo-ai-song"
+    "why": "Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguard...",
+    "id": "deepseek-shutdown"
    }
   ],
   "contrib": {
-   "claude-dwarf-planet": 0.6,
-   "aschenbrenner-normal": 0.2,
+   "claude-dwarf-planet": 0.5,
    "date-recorder-claude": 0.1,
-   "mit-anthropic-panel": 8.2,
-   "vaikuntanathan-rumors": -2.0,
-   "weis-cirg-post": -0.8,
+   "vaikuntanathan-rumors": -1.1,
+   "mit-anthropic-panel": 0.1,
+   "weis-cirg-post": -0.7,
    "spacex-tesla-merger": 0.2,
-   "korea-rescue-fund": -0.2,
-   "trump-huang-babe-ruth": 0.4,
-   "kospi-sidecar": 0.5,
-   "inkigayo-ai-song": 4.9,
-   "ai-super-callers": 1.9,
-   "samsung-humanoid": 2.9,
-   "actors-deepfakes": 1.0,
-   "iran-datacenter-threat": 8.7,
-   "deepseek-shutdown": 13.7,
-   "cirg-crypto-group": -0.5
+   "korea-rescue-fund": -0.3,
+   "huang-congress-week": 13.5,
+   "trump-huang-babe-ruth": 0.1,
+   "kospi-sidecar": 0.4,
+   "inkigayo-ai-song": 4.3,
+   "ai-super-callers": 1.4,
+   "samsung-humanoid": 2.3,
+   "actors-deepfakes": 0.8,
+   "iran-datacenter-threat": 7.7,
+   "deepseek-shutdown": 12.0,
+   "cirg-crypto-group": -0.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1296,13 +1285,17 @@
    {
     "t": "2026-11-30T11:14:24Z",
     "s": 50
+   },
+   {
+    "t": "2026-11-30T12:15:51Z",
+    "s": 51
    }
   ],
-  "at": "2026-11-30T11:14:24Z",
+  "at": "2026-11-30T12:15:51Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
     {
@@ -1828,18 +1821,22 @@
     {
      "t": "2026-11-30T11:14:24Z",
      "s": 50
+    },
+    {
+     "t": "2026-11-30T12:15:51Z",
+     "s": 51
     }
    ],
    "drivers": [
     {
      "d": 14,
-     "id": "deepseek-shutdown",
-     "text": "DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests"
+     "id": "huang-congress-week",
+     "text": "HUANG IN THE HOT SEAT: Congress to grill him over spy ties"
     },
     {
-     "d": 9,
-     "id": "iran-datacenter-threat",
-     "text": "Iran threatens US AI data centres if the war resumes"
+     "d": 12,
+     "id": "deepseek-shutdown",
+     "text": "DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests"
     },
     {
      "d": -24,
@@ -1848,57 +1845,56 @@
    ]
   },
   "change": {
-   "actors-deepfakes": -0.3,
-   "ai-super-callers": -0.7,
-   "aschenbrenner-normal": -0.1,
+   "actors-deepfakes": -0.2,
+   "ai-super-callers": -0.5,
+   "aschenbrenner-normal": -0.2,
    "cirg-crypto-group": 0.1,
-   "claude-dwarf-planet": -0.2,
-   "deepmind-self-improve": -0.7,
-   "deepseek-shutdown": 13.7,
-   "hume-superintel": -0.1,
-   "inkigayo-ai-song": -1.1,
-   "iran-datacenter-threat": -2.0,
-   "kospi-sidecar": -0.2,
-   "mit-anthropic-panel": -0.9,
-   "nvidia-seeded-books": -0.1,
-   "samsung-humanoid": -1.1,
-   "spacex-tesla-merger": -0.1,
-   "trump-huang-babe-ruth": -0.1,
-   "vaikuntanathan-rumors": 0.4,
-   "weis-cirg-post": 0.2
+   "claude-dwarf-planet": -0.1,
+   "deepseek-shutdown": -1.7,
+   "huang-congress-week": 13.5,
+   "inkigayo-ai-song": -0.6,
+   "iran-datacenter-threat": -1.0,
+   "korea-rescue-fund": -0.1,
+   "kospi-sidecar": -0.1,
+   "mit-anthropic-panel": -8.1,
+   "samsung-humanoid": -0.6,
+   "trump-huang-babe-ruth": -0.3,
+   "vaikuntanathan-rumors": 0.9,
+   "weis-cirg-post": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": 1.0,
-   "ai-super-callers": 1.9,
+   "actors-deepfakes": 0.8,
+   "ai-super-callers": 1.4,
    "anthropic-sabotage-denial": 0.3,
-   "aschenbrenner-normal": 0.2,
-   "axios-math-secrets": -1.3,
-   "characterai-chat-auction": -1.0,
-   "cirg-crypto-group": -0.5,
-   "claude-dwarf-planet": -9.7,
-   "claude-sabotage-test": -1.4,
+   "axios-math-secrets": -1.2,
+   "characterai-chat-auction": -0.8,
+   "cirg-crypto-group": -0.4,
+   "claude-dwarf-planet": -8.9,
+   "claude-sabotage-test": -1.3,
    "date-recorder-claude": 0.1,
-   "deepmind-self-improve": -9.3,
-   "deepseek-shutdown": 13.7,
-   "feifei-war": -6.2,
-   "hf-gguf-malware": -2.1,
-   "huang-hearings-week": -0.3,
-   "hyundai-gpu-fund": -1.3,
-   "inkigayo-ai-song": 4.9,
-   "iran-datacenter-threat": 8.7,
-   "korea-rescue-fund": -0.2,
-   "kospi-sidecar": 0.5,
-   "mit-anthropic-panel": 8.2,
-   "openai-agents-root": -2.3,
-   "restaurant-bots": -0.5,
-   "samsung-humanoid": 2.9,
+   "deepmind-self-improve": -8.5,
+   "deepseek-shutdown": 12.0,
+   "feifei-war": -5.0,
+   "gop-trump-chip-clash": -2.1,
+   "hf-gguf-malware": -1.9,
+   "huang-congress-week": 13.5,
+   "huang-hearings-week": -0.1,
+   "hyundai-gpu-fund": -1.1,
+   "inkigayo-ai-song": 4.3,
+   "iran-datacenter-threat": 7.7,
+   "korea-rescue-fund": -0.3,
+   "kospi-sidecar": 0.4,
+   "mit-anthropic-panel": 0.1,
+   "openai-agents-root": -2.1,
+   "restaurant-bots": -0.4,
+   "samsung-humanoid": 2.3,
    "spacex-tesla-merger": 0.2,
-   "trump-huang-babe-ruth": 0.4,
+   "trump-huang-babe-ruth": 0.1,
    "trump-sec-si": -0.3,
-   "vaikuntanathan-rumors": -2.0,
-   "weis-cirg-post": -0.8
+   "vaikuntanathan-rumors": -1.1,
+   "weis-cirg-post": -0.7
   }
  },
  "state": {
@@ -2209,5 +2205,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T12:18:00Z"
+ "next": "2026-11-30T13:18:00Z"
 }
