@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,21 +10,21 @@ Updated Monday, November 30, 2026, 01:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 - [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY](https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828) (Newsweek)
-- [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
 
 ## All stories (newest first)
 
 - [Hear the EERILY HUMAN AI bots cold-calling Australians about their retirement savings... urging 'SIGNIFICANT DECISIONS'](https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super) (The Guardian)
 - [Seoul stocks ROCKET more than 4%... exchange HITS THE BRAKES on program trading as chipmakers soar](https://www.koreatimes.co.kr/economy/20261130/bourse-operator-activates-buy-side-sidecar-for-kospi-on-sharp-rise) (Korea Times)
-- [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
 - [Trump compares Jensen Huang to BABE RUTH... 'BRILLIANT GUY'](https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/) (The Hill)
 - [Seoul's financial giants agree to PUMP UP the $8 BILLION stock rescue fund... as AI doubts rattle Korea's market](https://www.koreatimes.co.kr/economy/20261130/financial-firms-agree-to-jack-up-contributions-for-stock-market-stabilization-fund) (Korea Times)
 - [Anthropic engineer's link to cryptographers' new 'INCIDENT REVIEW' group hits 1.9 MILLION views... 'NOT an Anthropic group,' he says](https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622) (The Block)
 - [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
 - [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
+- [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
 - [As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an 'INCIDENT REVIEW GROUP'... no public evidence of a break yet](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
 - [GOP's McCaul on Trump rescuing Huang: 'UNPRECEDENTED'... 'I would NOT have done that'](https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296) (ABC News)
 - [White House's Hassett: US can still 'WIN THE RACE'... despite Nvidia chips getting into 'BAD HANDS'](https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/) (The Hill)
@@ -54,9 +54,7 @@ Updated Monday, November 30, 2026, 01:13 ET. Every headline links to the origina
 - [Sainsbury's staff using FACIAL RECOGNITION wrongly flag a woman with TERMINAL CANCER... shoplifting ban leaves her 'TRAUMATISED and VIOLATED'](https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error) (The Guardian)
 - ['TOTAL LOCKDOWN': Chinese VC's 'DARKEST HOUR' post on US chip curbs... TAKEN DOWN](https://www.koreatimes.co.kr/world/20261127/us-chip-restrictions-cast-shadow-over-chinese-ai-labs) (Korea Times (AFP))
 - ['I told it to NEVER CALL ME AGAIN': AI bots wreak HAVOC on UK restaurant bookings... owners go back to the phone](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse) (The Guardian)
-- ['THE KING IS BACK': Huang's return unleashes a DELUGE of AI DEEPFAKES...](https://www.koreatimes.co.kr/world/20261127/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge) (Korea Times (AFP))
 - [Experts warn AI labs may be sitting on encryption 'BOMBSHELL'... that could cause GLOBAL CHAOS for banks and governments](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) (The Guardian · Not yet verified)
-- [Korea's Lee: the AI race is 'a SILENT WAR'... breaks ground on a 2.4-GIGAWATT campus worth up to $90 BILLION](https://www.koreaherald.com/article/10952453) (Korea Herald)
 
 ## Quote of the Day
 
@@ -65,15 +63,15 @@ Updated Monday, November 30, 2026, 01:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **42/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **39/100, Restless (level 2 of 5), down 4 in 24 hours.**
 
 What moved it:
 
 - MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+10)
-- AI-made song wins a K-pop TV show... nobody there to accept (+10)
-- Older stories cooling off (-24)
+- AI-made song wins a K-pop TV show... nobody there to accept (+9)
+- Older stories cooling off (-23)
 
-Last 24 hours: 45 at 04:14 ET, 49 at 07:13 ET, 41 at 10:14 ET, 34 at 13:14 ET, 41 at 16:22 ET, 35 at 19:15 ET, 40 at 22:13 ET, 42 at 01:13 ET.
+Last 24 hours: 42 at 05:13 ET, 46 at 08:13 ET, 40 at 11:13 ET, 37 at 14:14 ET, 30 at 17:13 ET, 42 at 20:14 ET, 31 at 23:13 ET, 39 at 02:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
