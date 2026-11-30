@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 08:17 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, November 30, 2026, 07:15 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations... and billed victims for CLAUDE, researchers say](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) (BleepingComputer)
 - [Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) (Concordia AI · From Nov. 27)
 - [MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...](https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html) (Notebookcheck)
 - [Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it after a 90-MINUTE demo, sources say](https://www.koreaherald.com/article/10954234) (Korea Herald)
@@ -64,15 +65,15 @@ Updated Monday, November 30, 2026, 07:15 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **51/100, Uneasy (level 3 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **47/100, Uneasy (level 3 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- HUANG IN THE HOT SEAT: Congress to grill him over spy ties (+14)
-- DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests (+12)
-- Older stories cooling off (-24)
+- HUANG IN THE HOT SEAT: Congress to grill him over spy ties (+13)
+- DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests (+11)
+- Older stories cooling off (-23)
 
-Last 24 hours: 41 at 10:14 ET, 34 at 13:14 ET, 41 at 16:22 ET, 35 at 19:15 ET, 40 at 22:13 ET, 42 at 01:13 ET, 38 at 04:14 ET, 51 at 07:15 ET.
+Last 24 hours: 40 at 11:13 ET, 37 at 14:14 ET, 30 at 17:13 ET, 42 at 20:14 ET, 31 at 23:13 ET, 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
