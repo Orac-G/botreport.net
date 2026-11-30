@@ -1,20 +1,42 @@
 {
- "updated": "2026-11-30T13:17:43Z",
+ "updated": "2026-11-30T14:17:15Z",
  "stories": [
+  {
+   "id": "anthropic-training-delay",
+   "cat": "tech",
+   "h": "Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security",
+   "sub": "Amodei: for 14 DAYS after each frontier model, it won't be used to build smarter AI... and he wants a legal 'SPEED LIMIT' on self-improving AI",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay",
+   "t": "2026-11-30T14:17:00Z",
+   "lead": true,
+   "red": true,
+   "img": {
+    "src": "img/dario-amodei.jpg",
+    "alt": "Anthropic CEO Dario Amodei",
+    "credit": "TechCrunch / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
+   },
+   "added": "2026-11-30T14:17:21Z"
+  },
+  {
+   "id": "china-robot-export-controls",
+   "cat": "politics",
+   "h": "China SLAPS export controls on LEGGED ROBOTS from Dec. 29... to 'safeguard NATIONAL SECURITY'",
+   "src": "Xinhua",
+   "url": "https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html",
+   "t": "2026-11-30T14:17:00Z",
+   "col": 2,
+   "added": "2026-11-30T14:17:21Z"
+  },
   {
    "id": "huang-congress-week",
    "cat": "politics",
-   "h": "HUANG IN THE HOT SEAT: Nvidia boss faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'",
+   "h": "Nvidia's Huang faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
    "t": "2026-11-30T12:13:20Z",
-   "lead": true,
    "group": "huang",
-   "stack": [
-    "khanna-huang-chips",
-    "mccaul-trump-huang",
-    "ricketts-huang-credibility"
-   ],
    "img": {
     "src": "img/jensen-huang.jpg",
     "alt": "Nvidia CEO Jensen Huang",
@@ -22,7 +44,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
    },
    "card": "HUANG IN THE HOT SEAT: Congress to grill him over spy ties",
-   "added": "2026-11-30T12:16:12Z"
+   "added": "2026-11-30T12:16:12Z",
+   "col": 0
   },
   {
    "id": "react2keys-ai-heist",
@@ -31,8 +54,9 @@
    "src": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
    "t": "2026-11-30T13:17:00Z",
-   "col": 0,
-   "added": "2026-11-30T13:17:58Z"
+   "added": "2026-11-30T13:17:58Z",
+   "top": true,
+   "card": "AI-powered hackers stole 50,000 logins, researchers say"
   },
   {
    "id": "deepseek-shutdown",
@@ -137,12 +161,6 @@
     "url": "https://news.ycombinator.com/item?id=50692564",
     "comments": 59
    },
-   "img": {
-    "src": "img/stata-center.jpg",
-    "alt": "MIT's Stata Center, home of CSAIL, in Cambridge, Massachusetts",
-    "credit": "Rhododendrites / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Stata_Center_(05675p).jpg"
-   },
    "card": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'",
    "added": "2026-11-29T23:14:51Z",
    "col": 0
@@ -208,7 +226,7 @@
    "t": "2026-11-29T22:14:00Z",
    "added": "2026-11-29T22:13:40Z",
    "card": "Suitor SECRETLY RECORDED dates, fed them to CLAUDE",
-   "top": true
+   "col": 1
   },
   {
    "id": "aschenbrenner-normal",
@@ -285,7 +303,7 @@
    "group": "huang",
    "added": "2026-11-29T18:14:41Z",
    "card": "GOP's McCaul: Trump saving Huang 'UNPRECEDENTED'",
-   "shout": "GOP: 'UNPRECEDENTED'"
+   "col": 0
   },
   {
    "id": "hassett-bad-hands",
@@ -309,7 +327,7 @@
    "group": "huang",
    "card": "GOP senator: Huang has 'NO CREDIBILITY'",
    "added": "2026-11-29T17:14:08Z",
-   "shout": "'NO CREDIBILITY'"
+   "col": 0
   },
   {
    "id": "khanna-huang-chips",
@@ -321,7 +339,7 @@
    "group": "huang",
    "card": "Khanna: 'Did China STEAL our most advanced chips?'",
    "added": "2026-11-29T16:13:31Z",
-   "shout": "'DID CHINA STEAL OUR CHIPS?'"
+   "col": 0
   },
   {
    "id": "gop-trump-chip-clash",
@@ -540,17 +558,6 @@
    "col": 2
   },
   {
-   "id": "siemens-toxic",
-   "cat": "business",
-   "h": "Siemens automation chief: Silicon Valley's AI jobs story was 'pretty TOXIC AND SELF-SERVING'...",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
-   "t": "2026-11-28T12:12:21Z",
-   "col": 2,
-   "card": "Siemens exec: Silicon Valley's AI jobs story was 'toxic'",
-   "added": "2026-11-28T12:12:21Z"
-  },
-  {
    "id": "int-4132d37c",
    "cat": "business",
    "h": "AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'",
@@ -612,49 +619,45 @@
  },
  "meter": {
   "level": 3,
-  "score": 47,
-  "delta": -4,
+  "score": 45,
+  "delta": -2,
   "moves": [
    {
-    "d": -1,
-    "why": "Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguard...",
-    "id": "deepseek-shutdown"
+    "d": 10,
+    "why": "AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations....",
+    "id": "react2keys-ai-heist"
    },
    {
-    "d": -1,
-    "why": "HUANG IN THE HOT SEAT: Nvidia boss faces Congress this week over ti...",
+    "d": -9,
+    "why": "Nvidia's Huang faces Congress this week over ties to a SUSPECTED CH...",
     "id": "huang-congress-week"
    },
    {
     "d": -1,
-    "why": "Iran's top security chief THREATENS US companies' AI DATA CENTERS i...",
-    "id": "iran-datacenter-threat"
+    "why": "Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguard...",
+    "id": "deepseek-shutdown"
    }
   ],
   "contrib": {
    "claude-dwarf-planet": 0.5,
    "vaikuntanathan-rumors": -1.1,
-   "mit-anthropic-panel": 0.1,
-   "weis-cirg-post": -0.7,
+   "weis-cirg-post": -0.6,
    "spacex-tesla-merger": 0.1,
    "korea-rescue-fund": -0.4,
-   "huang-congress-week": 12.9,
+   "huang-congress-week": 3.9,
    "trump-huang-babe-ruth": 0.1,
    "kospi-sidecar": 0.3,
-   "inkigayo-ai-song": 4.0,
-   "ai-super-callers": 1.2,
-   "samsung-humanoid": 1.9,
-   "actors-deepfakes": 0.6,
-   "iran-datacenter-threat": 7.1,
-   "deepseek-shutdown": 11.2,
-   "cirg-crypto-group": -0.4
+   "inkigayo-ai-song": 3.7,
+   "ai-super-callers": 1.0,
+   "samsung-humanoid": 1.5,
+   "actors-deepfakes": 0.5,
+   "iran-datacenter-threat": 6.5,
+   "deepseek-shutdown": 10.3,
+   "react2keys-ai-heist": 9.5,
+   "cirg-crypto-group": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-23T14:16:36Z",
-    "s": 16
-   },
    {
     "t": "2026-11-23T15:16:36Z",
     "s": 16
@@ -1302,13 +1305,17 @@
    {
     "t": "2026-11-30T13:17:43Z",
     "s": 47
+   },
+   {
+    "t": "2026-11-30T14:17:04Z",
+    "s": 45
    }
   ],
-  "at": "2026-11-30T13:17:43Z",
+  "at": "2026-11-30T14:17:04Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 1,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
     {
@@ -1842,68 +1849,71 @@
     {
      "t": "2026-11-30T13:17:43Z",
      "s": 47
+    },
+    {
+     "t": "2026-11-30T14:17:04Z",
+     "s": 45
     }
    ],
    "drivers": [
     {
-     "d": 13,
-     "id": "huang-congress-week",
-     "text": "HUANG IN THE HOT SEAT: Congress to grill him over spy ties"
-    },
-    {
-     "d": 11,
+     "d": 10,
      "id": "deepseek-shutdown",
      "text": "DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests"
     },
     {
-     "d": -23,
+     "d": 10,
+     "id": "react2keys-ai-heist",
+     "text": "AI-powered hackers stole 50,000 logins, researchers say"
+    },
+    {
+     "d": -18,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "actors-deepfakes": -0.2,
+   "actors-deepfakes": -0.1,
    "ai-super-callers": -0.2,
-   "date-recorder-claude": -0.1,
-   "deepseek-shutdown": -0.8,
-   "huang-congress-week": -0.6,
+   "cirg-crypto-group": 0.1,
+   "deepseek-shutdown": -0.9,
+   "huang-congress-week": -9.0,
    "inkigayo-ai-song": -0.3,
    "iran-datacenter-threat": -0.6,
-   "korea-rescue-fund": -0.1,
-   "kospi-sidecar": -0.1,
+   "mit-anthropic-panel": -0.1,
+   "react2keys-ai-heist": 9.5,
    "samsung-humanoid": -0.4,
-   "spacex-tesla-merger": -0.1
+   "weis-cirg-post": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": 0.6,
-   "ai-super-callers": 1.2,
+   "actors-deepfakes": 0.5,
+   "ai-super-callers": 1.0,
    "anthropic-sabotage-denial": 0.3,
-   "axios-math-secrets": -1.1,
-   "characterai-chat-auction": -0.6,
-   "cirg-crypto-group": -0.4,
-   "claude-dwarf-planet": -8.3,
-   "claude-sabotage-test": -1.2,
-   "deepmind-self-improve": -7.9,
-   "deepseek-shutdown": 11.2,
-   "feifei-war": -4.1,
-   "gop-trump-chip-clash": -1.7,
-   "hf-gguf-malware": -1.7,
-   "huang-congress-week": 12.9,
-   "hyundai-gpu-fund": -0.9,
-   "inkigayo-ai-song": 4.0,
-   "iran-datacenter-threat": 7.1,
+   "axios-math-secrets": -1.0,
+   "characterai-chat-auction": -0.5,
+   "cirg-crypto-group": -0.3,
+   "claude-dwarf-planet": -7.6,
+   "claude-sabotage-test": -1.1,
+   "deepmind-self-improve": -7.3,
+   "deepseek-shutdown": 10.3,
+   "feifei-war": -3.4,
+   "gop-trump-chip-clash": -1.4,
+   "hf-gguf-malware": -1.6,
+   "huang-congress-week": 3.9,
+   "hyundai-gpu-fund": -0.7,
+   "inkigayo-ai-song": 3.7,
+   "iran-datacenter-threat": 6.5,
    "korea-rescue-fund": -0.4,
    "kospi-sidecar": 0.3,
-   "mit-anthropic-panel": 0.1,
-   "openai-agents-root": -2.0,
-   "restaurant-bots": -0.4,
-   "samsung-humanoid": 1.9,
+   "openai-agents-root": -1.8,
+   "react2keys-ai-heist": 9.5,
+   "samsung-humanoid": 1.5,
    "spacex-tesla-merger": 0.1,
    "trump-huang-babe-ruth": 0.1,
    "vaikuntanathan-rumors": -1.1,
-   "weis-cirg-post": -0.7
+   "weis-cirg-post": -0.6
   }
  },
  "state": {
@@ -2214,5 +2224,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T14:18:00Z"
+ "next": "2026-11-30T15:18:00Z"
 }

@@ -2,22 +2,23 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 08:17 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 09:17 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [HUANG IN THE HOT SEAT: Nvidia boss faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'](https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html) (CNBC)
+- [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security: Amodei: for 14 DAYS after each frontier model, it won't be used to build smarter AI... and he wants a legal 'SPEED LIMIT' on self-improving AI](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
 
 ## Top stories
 
+- [AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations... and billed victims for CLAUDE, researchers say](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) (BleepingComputer)
 - [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 - [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
-- [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 
 ## All stories (newest first)
 
-- [AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations... and billed victims for CLAUDE, researchers say](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) (BleepingComputer)
+- [China SLAPS export controls on LEGGED ROBOTS from Dec. 29... to 'safeguard NATIONAL SECURITY'](https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html) (Xinhua)
+- [Nvidia's Huang faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'](https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html) (CNBC)
 - [Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) (Concordia AI · From Nov. 27)
 - [MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...](https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html) (Notebookcheck)
 - [Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it after a 90-MINUTE demo, sources say](https://www.koreaherald.com/article/10954234) (Korea Herald)
@@ -28,6 +29,7 @@ Updated Monday, November 30, 2026, 08:17 ET. Every headline links to the origina
 - [Seoul's financial giants agree to PUMP UP the $8 BILLION stock rescue fund... as AI doubts rattle Korea's market](https://www.koreatimes.co.kr/economy/20261130/financial-firms-agree-to-jack-up-contributions-for-stock-market-stabilization-fund) (Korea Times)
 - [Anthropic engineer's link to cryptographers' new 'INCIDENT REVIEW' group hits 1.9 MILLION views... 'NOT an Anthropic group,' he says](https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622) (The Block)
 - [MIT crypto workshop's panel on 'Understanding the ANTHROPIC RESULTS'... RENAMED to just 'Discussion'](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) (Lattice Frontier workshop (GitHub))
+- [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
 - [Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY](https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828) (Newsweek)
 - [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
@@ -56,7 +58,6 @@ Updated Monday, November 30, 2026, 08:17 ET. Every headline links to the origina
 - [AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'](https://drive.google.com/file/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view) (Situational Awareness LP (investor letter) · Interesting)
 - [Musk: Google wants to rent MORE compute from SpaceX... it already pays $920 MILLION A MONTH](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html) (CNBC)
 - [RUMORS SWIRL that AI models have already cracked math secrets TOO DANGEROUS TO PUBLISH...](https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np) (Axios · Not yet verified)
-- [Siemens automation chief: Silicon Valley's AI jobs story was 'pretty TOXIC AND SELF-SERVING'...](https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/) (Fortune)
 
 ## Quote of the Day
 
@@ -65,15 +66,15 @@ Updated Monday, November 30, 2026, 08:17 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **47/100, Uneasy (level 3 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **45/100, Uneasy (level 3 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- HUANG IN THE HOT SEAT: Congress to grill him over spy ties (+13)
-- DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests (+11)
-- Older stories cooling off (-23)
+- DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests (+10)
+- AI-powered hackers stole 50,000 logins, researchers say (+10)
+- Older stories cooling off (-18)
 
-Last 24 hours: 40 at 11:13 ET, 37 at 14:14 ET, 30 at 17:13 ET, 42 at 20:14 ET, 31 at 23:13 ET, 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET.
+Last 24 hours: 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 45 at 09:17 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
