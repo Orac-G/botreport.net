@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-30T08:13:24Z",
+ "updated": "2026-11-30T09:14:26Z",
  "stories": [
+  {
+   "id": "vaikuntanathan-rumors",
+   "cat": "tech",
+   "h": "MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...",
+   "src": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html",
+   "t": "2026-11-30T09:11:52Z",
+   "saga": "science",
+   "shout": "'FLAT OUT WRONG'",
+   "added": "2026-11-30T09:14:31Z"
+  },
   {
    "id": "samsung-humanoid",
    "cat": "tech",
@@ -68,9 +79,9 @@
    "saga": "science",
    "sub": "Sunday edit to the invitation-only MIT CSAIL workshop's public schedule... it never said what the 'results' are",
    "stack": [
+    "vaikuntanathan-rumors",
     "cirg-crypto-group",
-    "weis-cirg-post",
-    "guardian-crypto-bombshell"
+    "weis-cirg-post"
    ],
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50692564",
@@ -524,19 +535,6 @@
    "added": "2026-11-28T09:13:30Z"
   },
   {
-   "id": "guardian-crypto-bombshell",
-   "cat": "tech",
-   "h": "Experts warn AI labs may be sitting on encryption 'BOMBSHELL'... that could cause GLOBAL CHAOS for banks and governments",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-   "t": "2026-11-28T05:12:15Z",
-   "label": "Not yet verified",
-   "saga": "science",
-   "card": "Experts: AI labs may hold an encryption 'bombshell'",
-   "added": "2026-11-28T05:12:15Z",
-   "shout": "EXPERTS WARN OF 'GLOBAL CHAOS'"
-  },
-  {
    "id": "int-4132d37c",
    "cat": "business",
    "h": "AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'",
@@ -597,44 +595,44 @@
   "day": "2026-11-29"
  },
  "meter": {
-  "level": 3,
-  "score": 43,
-  "delta": 4,
+  "level": 2,
+  "score": 38,
+  "delta": -5,
   "moves": [
    {
-    "d": 6,
+    "d": -3,
+    "why": "'FLAT OUT WRONG'",
+    "id": "vaikuntanathan-rumors"
+   },
+   {
+    "d": -1,
     "why": "Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it...",
     "id": "samsung-humanoid"
    },
    {
-    "d": 2,
-    "why": "Blanchett, Winslet and McKellen URGE action on 'MALICIOUS' AI deepf...",
-    "id": "actors-deepfakes"
-   },
-   {
     "d": -1,
-    "why": "AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with N...",
-    "id": "inkigayo-ai-song"
+    "why": "Hear the EERILY HUMAN AI bots cold-calling Australians about their...",
+    "id": "ai-super-callers"
    }
   ],
   "contrib": {
-   "deepmind-self-improve": 0.9,
+   "deepmind-self-improve": 0.8,
    "claude-dwarf-planet": 0.9,
-   "trump-huang-babe-ruth": 0.8,
+   "trump-huang-babe-ruth": 0.7,
    "nvidia-seeded-books": 0.1,
-   "mit-anthropic-panel": 9.4,
+   "mit-anthropic-panel": 9.9,
+   "vaikuntanathan-rumors": -2.9,
    "weis-cirg-post": -1.2,
    "cirg-crypto-group": -0.7,
    "hume-superintel": 0.1,
-   "aschenbrenner-normal": 0.5,
+   "aschenbrenner-normal": 0.4,
    "date-recorder-claude": 0.2,
    "spacex-tesla-merger": 0.4,
-   "korea-rescue-fund": 0.2,
-   "kospi-sidecar": 1.1,
-   "inkigayo-ai-song": 7.6,
-   "ai-super-callers": 4.1,
-   "samsung-humanoid": 6.4,
-   "actors-deepfakes": 2.1
+   "kospi-sidecar": 0.9,
+   "inkigayo-ai-song": 7.2,
+   "ai-super-callers": 3.4,
+   "samsung-humanoid": 5.4,
+   "actors-deepfakes": 1.8
   },
   "lastAdjust": 0,
   "history": [
@@ -1269,13 +1267,17 @@
    {
     "t": "2026-11-30T08:13:24Z",
     "s": 43
+   },
+   {
+    "t": "2026-11-30T09:14:23Z",
+    "s": 38
    }
   ],
-  "at": "2026-11-30T08:13:24Z",
+  "at": "2026-11-30T09:14:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 3,
+   "delta": -7,
    "period": "in 24 hours",
    "line": [
     {
@@ -1789,74 +1791,74 @@
     {
      "t": "2026-11-30T08:13:24Z",
      "s": 43
+    },
+    {
+     "t": "2026-11-30T09:14:23Z",
+     "s": 38
     }
    ],
    "drivers": [
     {
-     "d": 9,
+     "d": 10,
      "id": "mit-anthropic-panel",
      "text": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "inkigayo-ai-song",
      "text": "AI-made song wins a K-pop TV show... nobody there to accept"
     },
     {
-     "d": -14,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "actors-deepfakes": 2.1,
-   "ai-super-callers": -1.2,
-   "aschenbrenner-normal": -0.2,
-   "cirg-crypto-group": 0.1,
-   "claude-dwarf-planet": -0.2,
-   "date-recorder-claude": -0.1,
+   "actors-deepfakes": -0.3,
+   "ai-super-callers": -0.7,
+   "aschenbrenner-normal": -0.1,
    "deepmind-self-improve": -0.1,
-   "hume-superintel": -0.1,
-   "inkigayo-ai-song": -1.3,
-   "korea-rescue-fund": -0.3,
-   "kospi-sidecar": -0.3,
-   "mit-anthropic-panel": -0.7,
-   "samsung-humanoid": 6.4,
-   "spacex-tesla-merger": -0.2,
-   "trump-huang-babe-ruth": -0.3,
-   "weis-cirg-post": 0.2
+   "inkigayo-ai-song": -0.4,
+   "korea-rescue-fund": -0.2,
+   "kospi-sidecar": -0.2,
+   "mit-anthropic-panel": 0.5,
+   "samsung-humanoid": -1.0,
+   "trump-huang-babe-ruth": -0.1,
+   "vaikuntanathan-rumors": -2.9
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": 2.1,
-   "ai-super-callers": 4.1,
+   "actors-deepfakes": 1.8,
+   "ai-super-callers": 3.4,
    "anthropic-sabotage-denial": 0.5,
-   "aschenbrenner-normal": 0.5,
-   "axios-math-secrets": -2.0,
-   "characterai-chat-auction": -2.1,
+   "aschenbrenner-normal": 0.4,
+   "axios-math-secrets": -1.8,
+   "characterai-chat-auction": -1.7,
    "cirg-crypto-group": -0.7,
    "claude-dwarf-planet": 0.9,
-   "claude-sabotage-test": -2.2,
-   "collegeboard-ai-hack": -0.4,
+   "claude-sabotage-test": -2.0,
+   "collegeboard-ai-hack": -0.3,
    "date-recorder-claude": 0.2,
-   "deepmind-self-improve": -13.4,
+   "deepmind-self-improve": -12.0,
    "guardian-crypto-bombshell": -0.2,
-   "hf-gguf-malware": -3.1,
-   "huang-hearings-week": -0.6,
+   "hf-gguf-malware": -2.8,
+   "huang-hearings-week": -0.4,
    "hume-superintel": 0.1,
-   "inkigayo-ai-song": 7.6,
+   "hyundai-gpu-fund": -2.3,
+   "inkigayo-ai-song": 7.2,
    "knuth-moratorium": -0.3,
-   "korea-rescue-fund": 0.2,
-   "kospi-sidecar": 1.1,
-   "mit-anthropic-panel": 9.4,
+   "kospi-sidecar": 0.9,
+   "mit-anthropic-panel": 9.9,
    "nvidia-seeded-books": 0.1,
-   "openai-agents-root": -3.6,
-   "restaurant-bots": -0.7,
-   "samsung-humanoid": 6.4,
+   "openai-agents-root": -3.2,
+   "restaurant-bots": -0.6,
+   "samsung-humanoid": 5.4,
    "spacex-tesla-merger": 0.4,
-   "trump-huang-babe-ruth": 0.8,
-   "trump-sec-si": -0.7,
+   "trump-huang-babe-ruth": 0.7,
+   "trump-sec-si": -0.5,
+   "vaikuntanathan-rumors": -2.9,
    "weis-cirg-post": -1.2
   }
  },
@@ -2008,21 +2010,21 @@
    ]
   },
   "crypto": {
-   "asOf": "02:14 ET",
+   "asOf": "04:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59988.0,
-     "chg": 0.88
+     "price": 59309.0,
+     "chg": 0.99
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1670.81,
-     "chg": 1.36
+     "price": 1653.83,
+     "chg": 1.74
     }
    ]
   },
@@ -2122,14 +2124,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "02:14 ET",
+   "asOf": "04:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 61,
-     "chg": 19,
+     "p": 62,
+     "chg": 20,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 230175
@@ -2158,7 +2160,7 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 39,
+     "p": 38,
      "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
@@ -2168,5 +2170,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T09:18:00Z"
+ "next": "2026-11-30T10:18:00Z"
 }

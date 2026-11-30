@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, November 30, 2026, 03:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...](https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html) (Notebookcheck)
 - [Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it after a 90-MINUTE demo, sources say](https://www.koreaherald.com/article/10954234) (Korea Herald)
 - [Blanchett, Winslet and McKellen URGE action on 'MALICIOUS' AI deepfakes... want 'PERSONALITY RIGHTS' over voice and likeness](https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes) (The Guardian)
 - [Hear the EERILY HUMAN AI bots cold-calling Australians about their retirement savings... urging 'SIGNIFICANT DECISIONS'](https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super) (The Guardian)
@@ -55,7 +56,6 @@ Updated Monday, November 30, 2026, 03:13 ET. Every headline links to the origina
 - [How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech titans took his case to the WHITE HOUSE](https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/) (Washington Post)
 - [Sainsbury's staff using FACIAL RECOGNITION wrongly flag a woman with TERMINAL CANCER... shoplifting ban leaves her 'TRAUMATISED and VIOLATED'](https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error) (The Guardian)
 - ['TOTAL LOCKDOWN': Chinese VC's 'DARKEST HOUR' post on US chip curbs... TAKEN DOWN](https://www.koreatimes.co.kr/world/20261127/us-chip-restrictions-cast-shadow-over-chinese-ai-labs) (Korea Times (AFP))
-- [Experts warn AI labs may be sitting on encryption 'BOMBSHELL'... that could cause GLOBAL CHAOS for banks and governments](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) (The Guardian · Not yet verified)
 
 ## Quote of the Day
 
@@ -64,15 +64,15 @@ Updated Monday, November 30, 2026, 03:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **38/100, Restless (level 2 of 5), down 7 in 24 hours.**
 
 What moved it:
 
-- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+9)
-- AI-made song wins a K-pop TV show... nobody there to accept (+8)
-- Older stories cooling off (-14)
+- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+10)
+- AI-made song wins a K-pop TV show... nobody there to accept (+7)
+- Older stories cooling off (-24)
 
-Last 24 hours: 51 at 06:13 ET, 43 at 09:14 ET, 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET.
+Last 24 hours: 49 at 07:13 ET, 41 at 10:14 ET, 34 at 13:14 ET, 41 at 16:22 ET, 35 at 19:15 ET, 40 at 22:13 ET, 42 at 01:13 ET, 38 at 04:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
