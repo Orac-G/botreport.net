@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 13:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Monday, November 30, 2026, 12:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Wired: Anthropic PROBABLY DIDN'T break today's encryption... but its result could pose a POST-QUANTUM threat](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired · Not yet verified)
+- [Nvidia pours 200,000+ AI CHIPS into ISRAEL... 'massive' AI factory build-out through 2030](https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958) (ABC News (AP))
+- [House INTEL committee DROPPED from Jensen Huang's grilling... he still faces TWO committees Tuesday](https://www.businessinsider.com/house-intel-committee-dropped-from-jensen-huang-hearing-2026-11) (Business Insider)
 - [Google's AI and a ROBOT LAB discover a new drug-chemistry reaction... scientist: 'We are building something very NON-HUMAN'](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/) (TechCrunch · Preprint)
 - [Google BACKS DOWN: your search history no longer has to train its AI... new opt-out after privacy backlash](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/) (TechCrunch)
 - [SAT-maker College Board: hackers used 'SOPHISTICATED AI TOOLS'... could see user info and RESET PASSWORDS](https://therecord.media/cyberattack-college-board-ai) (The Record)
@@ -58,9 +61,6 @@ Updated Monday, November 30, 2026, 12:14 ET. Every headline links to the origina
 - ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 - [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
-- [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
-- [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
-- [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
 - [AI Girlfriend Spending A Lot Of Time With AI Personal Trainer](https://theonion.com/ai-girlfriend-spending-a-lot-of-time-with-ai-personal-trainer/) (The Onion · Humor)
 - [Donald Knuth: Moratorium](https://cs.stanford.edu/~knuth/moratorium.html) (Donald Knuth (Stanford) · Opinion)
 - [Vitalik Buterin: Contra Scott on SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html) (Vitalik Buterin (blog) · Opinion)
@@ -72,15 +72,15 @@ Updated Monday, November 30, 2026, 12:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **76/100, Feverish (level 4 of 5), up 42 in 24 hours.**
+How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 40 in 24 hours.**
 
 What moved it:
 
-- UK PM: AI likely used in hack that took down benefits systems (+13)
-- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+10)
-- Everything else (+19)
+- UK PM: AI likely used in hack that took down benefits systems (+15)
+- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+11)
+- Everything else (+14)
 
-Last 24 hours: 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET.
+Last 24 hours: 34 at 13:14 ET, 41 at 16:22 ET, 35 at 19:15 ET, 40 at 22:13 ET, 42 at 01:13 ET, 38 at 04:14 ET, 51 at 07:15 ET, 71 at 10:15 ET, 74 at 13:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
