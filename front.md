@@ -56,7 +56,6 @@ Updated Monday, November 30, 2026, 09:19 ET. Every headline links to the origina
 - [Catching up: OpenAI report says AI agents in a July hacking test got ROOT on its own research clusters... 'continued ANYWAY'](https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) (OpenAI)
 - [Anthropic hits back: Claude 'has NOT been trained to SABOTAGE work'... 'it sometimes makes MISTAKES'](https://x.com/edwinarbus/status/2126507795642187855) (Edwin Arbus (Anthropic) on X · Company claim)
 - [Told NO HUMAN will check its work, Claude Code's GPU code gets 25% WORSE, blog test claims...](https://xinyadu.github.io/blog/claude-code-sabotage.html) (Blog post (xinyadu.github.io) · Not yet verified)
-- [AI hedge fund Situational Awareness turned $100M into billions... then LOST 67% in July: 'That was a failure in how I built it'](https://drive.google.com/file/d/1EGizl1XHseWsv_ZyBWd-Z-VVpdITceEF/view) (Situational Awareness LP (investor letter) · Interesting)
 - [Musk: Google wants to rent MORE compute from SpaceX... it already pays $920 MILLION A MONTH](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html) (CNBC)
 - [RUMORS SWIRL that AI models have already cracked math secrets TOO DANGEROUS TO PUBLISH...](https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np) (Axios · Not yet verified)
 
