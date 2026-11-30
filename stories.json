@@ -17,7 +17,8 @@
     "credit": "TechCrunch / CC BY 2.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
    },
-   "added": "2026-11-30T14:17:21Z"
+   "added": "2026-11-30T14:17:21Z",
+   "card": "Anthropic DELAYS next AI model at least six weeks for security"
   },
   {
    "id": "china-robot-export-controls",
@@ -635,19 +636,19 @@
   "delta": 15,
   "moves": [
    {
-    "d": 10,
-    "why": "AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations....",
-    "id": "react2keys-ai-heist"
+    "d": 24,
+    "why": "Anthropic HITS THE BRAKES: training of its next AI model DELAYED at...",
+    "id": "anthropic-training-delay"
    },
    {
-    "d": -9,
-    "why": "Nvidia's Huang faces Congress this week over ties to a SUSPECTED CH...",
-    "id": "huang-congress-week"
-   },
-   {
-    "d": -1,
+    "d": -3,
     "why": "Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguard...",
     "id": "deepseek-shutdown"
+   },
+   {
+    "d": -3,
+    "why": "AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations....",
+    "id": "react2keys-ai-heist"
    }
   ],
   "contrib": {
@@ -1870,17 +1871,17 @@
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 24,
+     "id": "anthropic-training-delay",
+     "text": "Anthropic DELAYS next AI model at least six weeks for security"
+    },
+    {
+     "d": 8,
      "id": "deepseek-shutdown",
      "text": "DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests"
     },
     {
-     "d": 10,
-     "id": "react2keys-ai-heist",
-     "text": "AI-powered hackers stole 50,000 logins, researchers say"
-    },
-    {
-     "d": -1,
+     "d": -13,
      "text": "Older stories cooling off"
     }
    ]
@@ -1901,32 +1902,33 @@
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": 0.5,
-   "ai-super-callers": 1.0,
+   "actors-deepfakes": 0.4,
+   "ai-super-callers": 0.7,
    "anthropic-sabotage-denial": 0.3,
+   "anthropic-training-delay": 23.8,
    "axios-math-secrets": -1.0,
    "characterai-chat-auction": -0.5,
+   "china-robot-export-controls": 1.6,
    "cirg-crypto-group": -0.3,
-   "claude-dwarf-planet": -7.6,
+   "claude-dwarf-planet": -7.8,
    "claude-sabotage-test": -1.1,
    "deepmind-self-improve": -7.3,
-   "deepseek-shutdown": 10.3,
+   "deepseek-shutdown": 7.8,
    "feifei-war": -3.4,
    "gop-trump-chip-clash": -1.4,
    "hf-gguf-malware": -1.6,
-   "huang-congress-week": 3.9,
+   "huang-congress-week": 3.0,
    "hyundai-gpu-fund": -0.7,
-   "inkigayo-ai-song": 3.7,
-   "iran-datacenter-threat": 6.5,
-   "korea-rescue-fund": -0.4,
-   "kospi-sidecar": 0.3,
+   "inkigayo-ai-song": 2.8,
+   "iran-datacenter-threat": 5.0,
+   "korea-rescue-fund": -0.3,
+   "kospi-sidecar": 0.2,
    "openai-agents-root": -1.8,
-   "react2keys-ai-heist": 9.5,
-   "samsung-humanoid": 1.5,
+   "react2keys-ai-heist": 7.1,
+   "samsung-humanoid": 1.2,
    "spacex-tesla-merger": 0.1,
-   "trump-huang-babe-ruth": 0.1,
-   "vaikuntanathan-rumors": -1.1,
-   "weis-cirg-post": -0.6
+   "vaikuntanathan-rumors": -0.8,
+   "weis-cirg-post": -0.5
   }
  },
  "state": {

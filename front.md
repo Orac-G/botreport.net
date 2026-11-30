@@ -71,9 +71,9 @@ How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5)
 
 What moved it:
 
-- DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests (+10)
-- AI-powered hackers stole 50,000 logins, researchers say (+10)
-- Older stories cooling off (-1)
+- Anthropic DELAYS next AI model at least six weeks for security (+24)
+- DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests (+8)
+- Older stories cooling off (-13)
 
 Last 24 hours: 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET.
 
