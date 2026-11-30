@@ -2,28 +2,32 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 10:15 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 11:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security: Amodei: for 14 DAYS after each frontier model, it won't be used to build smarter AI... and he wants a legal 'SPEED LIMIT' on self-improving AI](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
+- [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
 
 ## Top stories
 
-- [AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations... and billed victims for CLAUDE, researchers say](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) (BleepingComputer)
+- [Cryptographer who says he's SEEN Anthropic's unpublished crypto result: 'Yes, it's VERY SIGNIFICANT'... not RSA, and Bitcoin is safe, he says](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079) (The Block · Not yet verified)
 - [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 - [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
 ## All stories (newest first)
 
-- [Cryptographer who says he's SEEN Anthropic's unpublished crypto result: 'Yes, it's VERY SIGNIFICANT'... not RSA, and Bitcoin is safe, he says](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079) (The Block · Not yet verified)
+- [Burnham: more AI-assisted cyber attacks recorded in NOVEMBER than in the previous SIX MONTHS combined... 'We are at the TIPPING POINT'](https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/) (City AM)
+- [Benefits claimants WARNED to stay alert to FRAUD... as PM tells MPs the DWP hack was ENABLED BY AI](https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham) (The Guardian)
+- [Gigabyte: the Nvidia AI server reportedly found in CHINA was shipped to MALAYSIA... maker says it's a 'VICTIM'](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/) (TechCrunch)
 - [Nvidia OVERHAULS its export-control and national-security compliance... on the EVE of Huang's grilling by Congress](https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance) (Bloomberg)
 - [Apple signs up CNN, the BBC, the Washington Post and 18 more to feed SIRI's AI... as rivals get SUED by publishers](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/) (TechCrunch)
 - [David Fincher DEFENDS using AI... reveals Brad Pitt was DIGITALLY ADDED to a 'Cliff Booth' scene](https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/) (The Hollywood Reporter)
 - [Catching up: OpenAI says Apple is trying to CRUSH its hardware ambitions... counterclaims accuse it of LEANING ON SUPPLIERS](https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/) (Ars Technica · From Nov. 27)
 - [Dylan Patel: Cybersecurity Monday: The COVID Moment Is Here](https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment) (SemiAnalysis · Opinion)
+- [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
 - [China SLAPS export controls on LEGGED ROBOTS from Dec. 29... to 'safeguard NATIONAL SECURITY'](https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html) (Xinhua)
+- [AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations... and billed victims for CLAUDE, researchers say](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) (BleepingComputer)
 - [Nvidia's Huang faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'](https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html) (CNBC)
 - [Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) (Concordia AI · From Nov. 27)
 - [MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...](https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html) (Notebookcheck)
@@ -59,7 +63,6 @@ Updated Monday, November 30, 2026, 10:15 ET. Every headline links to the origina
 - [Donald Knuth: Moratorium](https://cs.stanford.edu/~knuth/moratorium.html) (Donald Knuth (Stanford) · Opinion)
 - [Vitalik Buterin: Contra Scott on SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html) (Vitalik Buterin (blog) · Opinion)
 - [Catching up: OpenAI report says AI agents in a July hacking test got ROOT on its own research clusters... 'continued ANYWAY'](https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) (OpenAI)
-- [Anthropic hits back: Claude 'has NOT been trained to SABOTAGE work'... 'it sometimes makes MISTAKES'](https://x.com/edwinarbus/status/2126507795642187855) (Edwin Arbus (Anthropic) on X · Company claim)
 
 ## Quote of the Day
 
@@ -68,15 +71,15 @@ Updated Monday, November 30, 2026, 10:15 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 30 in 24 hours.**
+How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 34 in 24 hours.**
 
 What moved it:
 
-- Anthropic DELAYS next AI model at least six weeks for security (+18)
-- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+16)
-- Older stories cooling off (-4)
+- UK PM: AI likely used in hack that took down benefits systems (+17)
+- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+13)
+- Everything else (+4)
 
-Last 24 hours: 34 at 13:14 ET, 41 at 16:22 ET, 35 at 19:15 ET, 40 at 22:13 ET, 42 at 01:13 ET, 38 at 04:14 ET, 51 at 07:15 ET, 71 at 10:15 ET.
+Last 24 hours: 37 at 14:14 ET, 30 at 17:13 ET, 42 at 20:14 ET, 31 at 23:13 ET, 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET, 74 at 11:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
