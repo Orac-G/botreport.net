@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, November 30, 2026, 00:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Hear the EERILY HUMAN AI bots cold-calling Australians about their retirement savings... urging 'SIGNIFICANT DECISIONS'](https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super) (The Guardian)
 - [Seoul stocks ROCKET more than 4%... exchange HITS THE BRAKES on program trading as chipmakers soar](https://www.koreatimes.co.kr/economy/20261130/bourse-operator-activates-buy-side-sidecar-for-kospi-on-sharp-rise) (Korea Times)
 - [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
 - [Trump compares Jensen Huang to BABE RUTH... 'BRILLIANT GUY'](https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/) (The Hill)
@@ -64,15 +65,15 @@ Updated Monday, November 30, 2026, 00:13 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **40/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **42/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- AI-made song wins a K-pop TV show... nobody there to accept (+11)
-- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+11)
-- Older stories cooling off (-31)
+- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+10)
+- AI-made song wins a K-pop TV show... nobody there to accept (+10)
+- Older stories cooling off (-24)
 
-Last 24 hours: 40 at 03:13 ET, 51 at 06:13 ET, 43 at 09:14 ET, 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET.
+Last 24 hours: 45 at 04:14 ET, 49 at 07:13 ET, 41 at 10:14 ET, 34 at 13:14 ET, 41 at 16:22 ET, 35 at 19:15 ET, 40 at 22:13 ET, 42 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
