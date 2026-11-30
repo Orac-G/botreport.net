@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, November 29, 2026, 19:15 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, November 29, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,9 +10,9 @@ Updated Sunday, November 29, 2026, 19:15 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 - [Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY](https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828) (Newsweek)
 - [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
-- [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
 - [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 
 ## All stories (newest first)
@@ -29,9 +29,9 @@ Updated Sunday, November 29, 2026, 19:15 ET. Every headline links to the origina
 - [Trump's alliance with Jensen Huang sets up a lame-duck CLASH with his own party over CHINA CHIPS...](https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/) (The Hill · Analysis)
 - ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
+- [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
 - [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
 - [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
-- [Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) (Zvi Mowshowitz · Opinion)
 - [Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?](https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/) (The Hill · Not yet verified)
 - [Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOADS... one trick fools CODING AGENTS](https://malspark.com/blog/malicious-gguf-models-hugging-face/) (Malspark (researcher's scan) · Not yet verified)
 - [College Board says it's investigating a possible AI HACK... 'took IMMEDIATE ACTION' to protect users](https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/) (Washington Post · Not yet verified)
@@ -54,7 +54,6 @@ Updated Sunday, November 29, 2026, 19:15 ET. Every headline links to the origina
 - [Korea's Lee: the AI race is 'a SILENT WAR'... breaks ground on a 2.4-GIGAWATT campus worth up to $90 BILLION](https://www.koreaherald.com/article/10952453) (Korea Herald)
 - [DeepSeek orders an outside test of whether its V4 Pro model could ESCAPE HUMAN CONTROL...](https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai) (South China Morning Post)
 - [Author of a classic FREE deep-learning textbook PULLS it offline... says AI labs are 'knowingly endangering all of humanity'](https://neuralnetworksanddeeplearning.com/index.html) (Michael Nielsen)
-- [Ted Cruz: 'China is paying money' to make you SCARED of data centres... 'You're being LIED to' about water](https://www.newsweek.com/ai-politics/ted-cruz-blames-china-for-data-center-water-fears-youre-being-lied-to-12775022) (Newsweek)
 
 ## Quote of the Day
 
@@ -63,15 +62,15 @@ Updated Sunday, November 29, 2026, 19:15 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **35/100, Restless (level 2 of 5), down 16 in 24 hours.**
+How nervous should humanity be about AI today? **42/100, Uneasy (level 3 of 5), unchanged in 24 hours.**
 
 What moved it:
 
-- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+15)
-- $30B AI loser: 2027 is the last 'a little NORMAL' year (+4)
-- Older stories cooling off (-35)
+- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+13)
+- SpaceX and Tesla reportedly NEAR a record mega-merger (+11)
+- Older stories cooling off (-24)
 
-Last 24 hours: 37 at 22:14 ET, 46 at 01:13 ET, 45 at 04:14 ET, 49 at 07:13 ET, 41 at 10:14 ET, 34 at 13:14 ET, 41 at 16:22 ET, 35 at 19:15 ET.
+Last 24 hours: 38 at 23:13 ET, 43 at 02:13 ET, 42 at 05:13 ET, 46 at 08:13 ET, 40 at 11:13 ET, 37 at 14:14 ET, 30 at 17:13 ET, 42 at 20:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

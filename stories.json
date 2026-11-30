@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:15:18Z",
+ "updated": "2026-11-30T01:14:24Z",
  "stories": [
   {
    "id": "mit-anthropic-panel",
@@ -28,6 +28,18 @@
    },
    "card": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'",
    "added": "2026-11-29T23:14:51Z"
+  },
+  {
+   "id": "spacex-tesla-merger",
+   "cat": "business",
+   "h": "Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION",
+   "src": "CNBC (citing WSJ)",
+   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+   "t": "2026-11-30T01:12:21Z",
+   "red": true,
+   "top": true,
+   "card": "SpaceX and Tesla reportedly NEAR a record mega-merger",
+   "added": "2026-11-30T01:18:41Z"
   },
   {
    "id": "weis-cirg-post",
@@ -190,7 +202,7 @@
     "credit": "ITU Pictures / CC BY 2.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg"
    },
-   "col": 0,
+   "col": 1,
    "card": "Fei-Fei Li U-TURN: war 'WILL be using AI'",
    "added": "2026-11-29T11:13:43Z"
   },
@@ -215,7 +227,7 @@
    "t": "2026-11-29T09:12:12Z",
    "card": "Seoul fund backs Hyundai's 20,000-GPU 'AI FACTORY'",
    "added": "2026-11-29T09:14:18Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "deepmind-self-improve",
@@ -361,7 +373,13 @@
    "t": "2026-11-28T14:12:21Z",
    "card": "Musk: Google wants MORE SpaceX compute... at $920M a month",
    "added": "2026-11-28T14:12:21Z",
-   "col": 2
+   "col": 2,
+   "img": {
+    "src": "img/elon-musk.jpg",
+    "alt": "Elon Musk",
+    "credit": "Gage Skidmore / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
+   }
   },
   {
    "id": "axios-math-secrets",
@@ -408,7 +426,7 @@
    "t": "2026-11-28T10:11:58Z",
    "card": "Facial recognition error gets woman with cancer banned from shop",
    "added": "2026-11-28T10:11:58Z",
-   "col": 1
+   "col": 0
   },
   {
    "id": "china-darkest-hour",
@@ -466,7 +484,7 @@
    "t": "2026-11-28T02:11:38Z",
    "group": "doom",
    "card": "DeepSeek tests if its model could escape human control",
-   "col": 2,
+   "col": 0,
    "added": "2026-11-28T02:11:38Z"
   },
   {
@@ -482,24 +500,7 @@
     "comments": 487
    },
    "card": "Deep-learning author pulls his textbook over AI's dangers",
-   "col": 2,
-   "added": "2026-11-28T00:11:44Z"
-  },
-  {
-   "id": "cruz-china-water",
-   "cat": "politics",
-   "h": "Ted Cruz: 'China is paying money' to make you SCARED of data centres... 'You're being LIED to' about water",
-   "src": "Newsweek",
-   "url": "https://www.newsweek.com/ai-politics/ted-cruz-blames-china-for-data-center-water-fears-youre-being-lied-to-12775022",
-   "t": "2026-11-28T00:11:44Z",
-   "img": {
-    "src": "img/ted-cruz.jpg",
-    "alt": "Sen. Ted Cruz of Texas, official portrait",
-    "credit": "U.S. Senate Photographic Studio / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Ted_Cruz_official_116th_portrait_(3x4_cropped).jpg"
-   },
-   "col": 1,
-   "card": "Cruz: China is paying to make you fear data centres",
+   "col": 0,
    "added": "2026-11-28T00:11:44Z"
   },
   {
@@ -566,18 +567,6 @@
    "interesting": true,
    "col": 1,
    "added": "2026-11-28T19:25:00Z"
-  },
-  {
-   "id": "op-zvi-mowshowitz-11290114",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: OpenAI Somewhat Embeds Good Evaluators",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
-   "t": "2026-11-29T01:14:09Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "added": "2026-11-29T02:14:19Z"
   }
  ],
  "quote": {
@@ -587,42 +576,42 @@
   "day": "2026-11-29"
  },
  "meter": {
-  "level": 2,
-  "score": 35,
-  "delta": -6,
+  "level": 3,
+  "score": 42,
+  "delta": 7,
   "moves": [
    {
-    "d": -3,
-    "why": "'NOT AN ANTHROPIC GROUP'",
-    "id": "weis-cirg-post"
+    "d": 11,
+    "why": "Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock dea...",
+    "id": "spacex-tesla-merger"
+   },
+   {
+    "d": -2,
+    "why": "MIT crypto workshop's panel on 'Understanding the ANTHROPIC RESULTS...",
+    "id": "mit-anthropic-panel"
    },
    {
     "d": -1,
     "why": "25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will...",
     "id": "aschenbrenner-normal"
-   },
-   {
-    "d": -1,
-    "why": "Catching up: OpenAI report says AI agents in a July hacking test go...",
-    "id": "openai-agents-root"
    }
   ],
   "contrib": {
-   "hf-gguf-malware": 0.5,
-   "deepmind-self-improve": 2.3,
+   "hf-gguf-malware": 0.4,
+   "deepmind-self-improve": 2.0,
    "feifei-war": 0.3,
-   "claude-dwarf-planet": 2.6,
-   "nvidia-seeded-books": 2.8,
-   "hassett-bad-hands": 0.4,
+   "claude-dwarf-planet": 2.2,
+   "nvidia-seeded-books": 2.1,
+   "hassett-bad-hands": 0.3,
    "khanna-huang-chips": 0.1,
    "haley-huang-divest": 0.1,
-   "mccaul-trump-huang": 0.1,
-   "mit-anthropic-panel": 14.9,
-   "weis-cirg-post": -2.9,
-   "cirg-crypto-group": -1.9,
-   "hume-superintel": 0.9,
-   "aschenbrenner-normal": 3.5,
-   "date-recorder-claude": 1.5
+   "mit-anthropic-panel": 12.9,
+   "weis-cirg-post": -2.5,
+   "cirg-crypto-group": -1.6,
+   "hume-superintel": 0.7,
+   "aschenbrenner-normal": 2.6,
+   "date-recorder-claude": 1.1,
+   "spacex-tesla-merger": 11.0
   },
   "lastAdjust": 0,
   "history": [
@@ -1225,13 +1214,17 @@
    {
     "t": "2026-11-30T00:15:18Z",
     "s": 35
+   },
+   {
+    "t": "2026-11-30T01:14:20Z",
+    "s": 42
    }
   ],
-  "at": "2026-11-30T00:15:18Z",
+  "at": "2026-11-30T01:14:20Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -16,
+   "delta": 0,
    "period": "in 24 hours",
    "line": [
     {
@@ -1713,74 +1706,76 @@
     {
      "t": "2026-11-30T00:15:18Z",
      "s": 35
+    },
+    {
+     "t": "2026-11-30T01:14:20Z",
+     "s": 42
     }
    ],
    "drivers": [
     {
-     "d": 15,
+     "d": 13,
      "id": "mit-anthropic-panel",
      "text": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'"
     },
     {
-     "d": 4,
-     "id": "aschenbrenner-normal",
-     "text": "$30B AI loser: 2027 is the last 'a little NORMAL' year"
+     "d": 11,
+     "id": "spacex-tesla-merger",
+     "text": "SpaceX and Tesla reportedly NEAR a record mega-merger"
     },
     {
-     "d": -35,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aschenbrenner-normal": -0.6,
-   "claude-dwarf-planet": -0.1,
-   "date-recorder-claude": -0.2,
-   "deepmind-self-improve": -0.2,
-   "feifei-war": -0.1,
+   "aschenbrenner-normal": -0.9,
+   "cirg-crypto-group": 0.3,
+   "claude-dwarf-planet": -0.4,
+   "date-recorder-claude": -0.4,
+   "deepmind-self-improve": -0.3,
    "hassett-bad-hands": -0.1,
+   "hf-gguf-malware": -0.1,
    "hume-superintel": -0.2,
-   "hyundai-gpu-fund": -0.1,
-   "mit-anthropic-panel": -0.4,
-   "nvidia-seeded-books": -0.5,
-   "openai-agents-root": -0.6,
-   "ricketts-huang-credibility": -0.1,
-   "weis-cirg-post": -2.9
+   "mccaul-trump-huang": -0.1,
+   "mit-anthropic-panel": -2.0,
+   "nvidia-seeded-books": -0.7,
+   "spacex-tesla-merger": 11.0,
+   "weis-cirg-post": 0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "anthropic-sabotage-denial": 0.9,
-   "aschenbrenner-normal": 3.5,
-   "axios-math-secrets": -4.6,
-   "cirg-crypto-group": -1.9,
-   "claude-dwarf-planet": 2.6,
-   "claude-sabotage-test": -5.2,
-   "collegeboard-ai-hack": -2.5,
-   "date-recorder-claude": 1.5,
-   "deepmind-self-improve": 2.3,
+   "aschenbrenner-normal": 2.6,
+   "axios-math-secrets": -4.3,
+   "cirg-crypto-group": -1.6,
+   "claude-dwarf-planet": 2.2,
+   "claude-sabotage-test": -4.8,
+   "collegeboard-ai-hack": -2.1,
+   "date-recorder-claude": 1.1,
+   "deepmind-self-improve": 2.0,
    "deepseek-control-test": 0.2,
    "feifei-war": 0.3,
    "guardian-crypto-bombshell": -0.5,
    "haley-huang-divest": 0.1,
-   "hassett-bad-hands": 0.4,
-   "hf-gguf-malware": -6.9,
-   "huang-triggered": -0.1,
-   "hume-superintel": 0.9,
+   "hassett-bad-hands": 0.3,
+   "hf-gguf-malware": -6.5,
+   "hume-superintel": 0.7,
    "japan-ai-penalties": 0.2,
    "khanna-huang-chips": 0.1,
-   "knuth-moratorium": -2.0,
-   "mccaul-trump-huang": 0.1,
-   "mit-anthropic-panel": 14.9,
+   "knuth-moratorium": -1.7,
+   "mit-anthropic-panel": 12.9,
    "musk-google-compute": -0.2,
-   "nvidia-seeded-books": 2.8,
-   "openai-agents-root": -8.4,
-   "restaurant-bots": -1.6,
-   "sainsburys-facewatch": -0.2,
+   "nvidia-seeded-books": 2.1,
+   "openai-agents-root": -7.8,
+   "restaurant-bots": -1.5,
    "siemens-toxic": -0.1,
-   "trump-sec-si": -3.9,
+   "spacex-tesla-merger": 11.0,
+   "trump-sec-si": -3.3,
    "wall-st-best-week": 0.2,
-   "weis-cirg-post": -2.9
+   "weis-cirg-post": -2.5
   }
  },
  "state": {
@@ -1931,21 +1926,21 @@
    ]
   },
   "crypto": {
-   "asOf": "18:14 ET",
+   "asOf": "20:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 58951.0,
-     "chg": -0.74
+     "price": 60167.0,
+     "chg": 1.67
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1625.85,
-     "chg": -1.29
+     "price": 1662.74,
+     "chg": 1.38
     }
    ]
   },
@@ -2045,37 +2040,17 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "18:14 ET",
+   "asOf": "20:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 72,
-     "chg": 30,
+     "p": 64,
+     "chg": 22,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-     "v24": 244428
-    },
-    {
-     "key": "pm:which-company-has-best-ai-model-end-of-2026",
-     "q": "Which company has best AI model end of 2026?",
-     "lead": "Google",
-     "p": 80,
-     "chg": 1,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-     "v24": 46874
-    },
-    {
-     "key": "pm:which-ai-companies-get-a-credit-downgrade-before-2028",
-     "q": "Which AI companies get a credit downgrade before 2028?",
-     "lead": "SoftBank Group",
-     "p": 64,
-     "chg": 10,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-ai-companies-get-a-credit-downgrade-before-2028",
-     "v24": 38853
+     "v24": 230175
     },
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2085,11 +2060,31 @@
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-     "v24": 31201
+     "v24": 162427
+    },
+    {
+     "key": "pm:largest-company-end-of-december-2026",
+     "q": "Largest Company end of December 2026?",
+     "lead": "Apple",
+     "p": 94,
+     "chg": 1,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
+     "v24": 84758
+    },
+    {
+     "key": "pm:ai-bubble-burst-by",
+     "q": "AI bubble burst by...?",
+     "lead": "Jun 30, 2027",
+     "p": 40,
+     "chg": -2,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/ai-bubble-burst-by",
+     "v24": 38298
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T01:18:00Z"
+ "next": "2026-11-30T02:18:00Z"
 }
