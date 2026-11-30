@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Monday, November 30, 2026, 14:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [OpenAI's new model UNMASKS an 1808 sketchbook's mystery artist in 20 MINUTES... historian: it 'frightens me, quite frankly'](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) (TechCrunch)
 - [Nvidia board weighs a SHAKE-UP after the Huang fiasco... directors could be ADDED or REPLACED, sources say](https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance) (Semafor)
 - [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
 - [David Fincher DEFENDS using AI... reveals Brad Pitt was DIGITALLY ADDED to a 'Cliff Booth' scene](https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/) (The Hollywood Reporter)
-- [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 
 ## All stories (newest first)
 
@@ -39,6 +39,7 @@ Updated Monday, November 30, 2026, 14:14 ET. Every headline links to the origina
 - [AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations... and billed victims for CLAUDE, researchers say](https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/) (BleepingComputer)
 - [Nvidia's Huang faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'](https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html) (CNBC)
 - [Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) (Concordia AI · From Nov. 27)
+- [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 - [MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...](https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html) (Notebookcheck)
 - [Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it after a 90-MINUTE demo, sources say](https://www.koreaherald.com/article/10954234) (Korea Herald)
 - [Blanchett, Winslet and McKellen URGE action on 'MALICIOUS' AI deepfakes... want 'PERSONALITY RIGHTS' over voice and likeness](https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes) (The Guardian)
@@ -62,8 +63,6 @@ Updated Monday, November 30, 2026, 14:14 ET. Every headline links to the origina
 - ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 - [Korea's growth fund OKs 2.2 TRILLION won for Hyundai's 20,000-GPU 'AI FACTORY'... robots and self-driving cars next](https://www.koreaherald.com/article/10953011) (Korea Herald)
-- [AI Girlfriend Spending A Lot Of Time With AI Personal Trainer](https://theonion.com/ai-girlfriend-spending-a-lot-of-time-with-ai-personal-trainer/) (The Onion · Humor)
-- [Donald Knuth: Moratorium](https://cs.stanford.edu/~knuth/moratorium.html) (Donald Knuth (Stanford) · Opinion)
 
 ## Quote of the Day
 
@@ -72,15 +71,15 @@ Updated Monday, November 30, 2026, 14:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 37 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 33 in 24 hours.**
 
 What moved it:
 
-- Anthropic to announce it CRACKED quantum-proof encryption (+21)
-- UK PM: AI likely used in hack that took down benefits systems (+10)
-- Everything else (+6)
+- Anthropic to announce it CRACKED quantum-proof encryption (+22)
+- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+6)
+- Everything else (+5)
 
-Last 24 hours: 30 at 17:13 ET, 42 at 20:14 ET, 31 at 23:13 ET, 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET, 74 at 11:15 ET, 74 at 14:14 ET.
+Last 24 hours: 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
