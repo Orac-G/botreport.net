@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Anthropic to announce it has CRACKED encryption designed to protect against QUANTUM COMPUTERS, Guardian reports...: Reuters: an announcement on the 'security of post-quantum encryption' could come as soon as TODAY](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) (The Guardian · Not yet verified)
+- [REVEALED: Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption...: Scientific American: it solves a 14-year-old lattice problem, but the attack is 'galactic', slower than brute force at real sizes](https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/) (Scientific American · Company claim)
 
 ## Top stories
 
@@ -17,12 +17,15 @@ Updated Monday, November 30, 2026, 17:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Cryptographers' review group: Anthropic's attack 'falls FAR SHORT of compromising' today's NIST encryption standards... keep migrating](https://cirg.org/statements/1/) (Cryptography Incident Review Group)
+- [FBI launches program to defend businesses, local governments and UTILITIES against the SURGING pace of AI CYBERATTACKS...](https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks) (Axios)
+- [Valve CANCELS February's Steam Next Fest... swamped by AI SLOP it can't review fast enough](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (Ars Technica)
 - [Now OpenAI's Altman and Brockman want LIMITS on how smart SUPERINTELLIGENCE gets... 'beyond our understanding may also be BEYOND OUR CONTROL'](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) (TechCrunch)
 - [Oxford's word of the year is 'SLOPAGANDA'... low-quality PROPAGANDA made with AI and spread online](https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo) (BBC)
-- [Claude's crypto result is a QUANTUM attack on lattice encryption, Aaronson says... but Bitcoin and Ethereum SAFE, researchers say](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe) (CoinDesk · Not yet verified)
+- [Claude's crypto result is a QUANTUM attack on lattice encryption, Aaronson says... but Bitcoin and Ethereum SAFE, researchers say](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe) (CoinDesk)
 - [Queensland HITS PAUSE on Anthropic-backed data centre... deputy premier cites its huge demand for POWER and WATER](https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382) (ABC (Australia))
 - [Daniel Kokotajlo: Safety-case-based pacing is not the right way to pace right now](https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the) (AI Futures Project · Opinion)
-- [Wired: Anthropic PROBABLY DIDN'T break today's encryption... but its result could pose a POST-QUANTUM threat](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired · Not yet verified)
+- [Wired: Anthropic PROBABLY DIDN'T break today's encryption... but its result could pose a POST-QUANTUM threat](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired)
 - [Nvidia pours 200,000+ AI CHIPS into ISRAEL... 'massive' AI factory build-out through 2030](https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958) (ABC News (AP))
 - [House INTEL committee DROPPED from Jensen Huang's grilling... he still faces TWO committees Tuesday](https://www.businessinsider.com/house-intel-committee-dropped-from-jensen-huang-hearing-2026-11) (Business Insider)
 - [Germany's cyber agency 'INTENSIVELY REVIEWING' claims RSA-2048 encryption has been CRACKED...](https://www.reuters.com/business/media-telecom/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-2026-11-30/) (Reuters · Not yet verified)
@@ -33,7 +36,6 @@ Updated Monday, November 30, 2026, 17:14 ET. Every headline links to the origina
 - [Burnham: more AI-assisted cyber attacks recorded in NOVEMBER than in the previous SIX MONTHS combined... 'We are at the TIPPING POINT'](https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/) (City AM)
 - [Benefits claimants WARNED to stay alert to FRAUD... as PM tells MPs the DWP hack was ENABLED BY AI](https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham) (The Guardian)
 - [Gigabyte: the Nvidia AI server reportedly found in CHINA was shipped to MALAYSIA... maker says it's a 'VICTIM'](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/) (TechCrunch)
-- [Cryptographer who says he's SEEN Anthropic's unpublished crypto result: 'Yes, it's VERY SIGNIFICANT'... not RSA, and Bitcoin is safe, he says](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079) (The Block · Not yet verified)
 - [Nvidia OVERHAULS its export-control and national-security compliance... on the EVE of Huang's grilling by Congress](https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance) (Bloomberg)
 - [Apple signs up CNN, the BBC, the Washington Post and 18 more to feed SIRI's AI... as rivals get SUED by publishers](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/) (TechCrunch)
 - [Catching up: OpenAI says Apple is trying to CRUSH its hardware ambitions... counterclaims accuse it of LEANING ON SUPPLIERS](https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/) (Ars Technica · From Nov. 27)
@@ -54,13 +56,11 @@ Updated Monday, November 30, 2026, 17:14 ET. Every headline links to the origina
 - [Seoul's financial giants agree to PUMP UP the $8 BILLION stock rescue fund... as AI doubts rattle Korea's market](https://www.koreatimes.co.kr/economy/20261130/financial-firms-agree-to-jack-up-contributions-for-stock-market-stabilization-fund) (Korea Times)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 - [Anthropic engineer's link to cryptographers' new 'INCIDENT REVIEW' group hits 1.9 MILLION views... 'NOT an Anthropic group,' he says](https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622) (The Block)
-- [MIT crypto workshop's panel on 'Understanding the ANTHROPIC RESULTS'... RENAMED to just 'Discussion'](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) (Lattice Frontier workshop (GitHub))
 - [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
 - [Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY](https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828) (Newsweek)
 - [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
 - [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
-- [As rumors swirl of an AI ENCRYPTION BREAK, cryptographers form an 'INCIDENT REVIEW GROUP'... no public evidence of a break yet](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
 - ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 
@@ -71,15 +71,15 @@ Updated Monday, November 30, 2026, 17:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 43 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 30 in 24 hours.**
 
 What moved it:
 
-- Anthropic to announce it CRACKED quantum-proof encryption (+19)
-- OpenAI now wants LIMITS on how smart superintelligence gets (+10)
-- Everything else (+14)
+- Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math (+14)
+- OpenAI now wants LIMITS on how smart superintelligence gets (+11)
+- Everything else (+5)
 
-Last 24 hours: 42 at 20:14 ET, 31 at 23:13 ET, 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET, 74 at 11:15 ET, 74 at 14:14 ET, 73 at 17:14 ET.
+Last 24 hours: 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET, 71 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
