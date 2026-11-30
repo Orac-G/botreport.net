@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 11:15 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,16 +10,21 @@ Updated Monday, November 30, 2026, 11:15 ET. Every headline links to the origina
 
 ## Top stories
 
-- [Cryptographer who says he's SEEN Anthropic's unpublished crypto result: 'Yes, it's VERY SIGNIFICANT'... not RSA, and Bitcoin is safe, he says](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079) (The Block · Not yet verified)
+- [Germany's cyber agency 'INTENSIVELY REVIEWING' claims RSA-2048 encryption has been CRACKED...](https://www.reuters.com/business/media-telecom/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-2026-11-30/) (Reuters · Not yet verified)
 - [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 - [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
 ## All stories (newest first)
 
+- [Google's AI and a ROBOT LAB discover a new drug-chemistry reaction... scientist: 'We are building something very NON-HUMAN'](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/) (TechCrunch · Preprint)
+- [Google BACKS DOWN: your search history no longer has to train its AI... new opt-out after privacy backlash](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/) (TechCrunch)
+- [SAT-maker College Board: hackers used 'SOPHISTICATED AI TOOLS'... could see user info and RESET PASSWORDS](https://therecord.media/cyberattack-college-board-ai) (The Record)
+- [Anthropic's Amodei wants a 'SPEED LIMIT' on AI... 'no one should trust self-regulation by large tech companies as a complete solution'](https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312) (Newsweek)
 - [Burnham: more AI-assisted cyber attacks recorded in NOVEMBER than in the previous SIX MONTHS combined... 'We are at the TIPPING POINT'](https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/) (City AM)
 - [Benefits claimants WARNED to stay alert to FRAUD... as PM tells MPs the DWP hack was ENABLED BY AI](https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham) (The Guardian)
 - [Gigabyte: the Nvidia AI server reportedly found in CHINA was shipped to MALAYSIA... maker says it's a 'VICTIM'](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/) (TechCrunch)
+- [Cryptographer who says he's SEEN Anthropic's unpublished crypto result: 'Yes, it's VERY SIGNIFICANT'... not RSA, and Bitcoin is safe, he says](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079) (The Block · Not yet verified)
 - [Nvidia OVERHAULS its export-control and national-security compliance... on the EVE of Huang's grilling by Congress](https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance) (Bloomberg)
 - [Apple signs up CNN, the BBC, the Washington Post and 18 more to feed SIRI's AI... as rivals get SUED by publishers](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/) (TechCrunch)
 - [David Fincher DEFENDS using AI... reveals Brad Pitt was DIGITALLY ADDED to a 'Cliff Booth' scene](https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/) (The Hollywood Reporter)
@@ -56,13 +61,9 @@ Updated Monday, November 30, 2026, 11:15 ET. Every headline links to the origina
 - [Google DeepMind chief: the recent LEAP in AI capabilities comes from SELF-IMPROVEMENT...](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1) (Financial Times)
 - [Catching up: Bankrupt Character.AI puts 21 MILLION users' private chats UP FOR SALE... 40-plus states try to STOP it](https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233) (Newsweek)
 - [Jensen's WEEK OF RECKONING: CLOSED-DOOR House grilling Tuesday... then the Senate in PUBLIC](https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress) (Korea Times (AFP))
-- [Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?](https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/) (The Hill · Not yet verified)
-- [Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOADS... one trick fools CODING AGENTS](https://malspark.com/blog/malicious-gguf-models-hugging-face/) (Malspark (researcher's scan) · Not yet verified)
-- [College Board says it's investigating a possible AI HACK... 'took IMMEDIATE ACTION' to protect users](https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/) (Washington Post · Not yet verified)
 - [AI Girlfriend Spending A Lot Of Time With AI Personal Trainer](https://theonion.com/ai-girlfriend-spending-a-lot-of-time-with-ai-personal-trainer/) (The Onion · Humor)
 - [Donald Knuth: Moratorium](https://cs.stanford.edu/~knuth/moratorium.html) (Donald Knuth (Stanford) · Opinion)
 - [Vitalik Buterin: Contra Scott on SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html) (Vitalik Buterin (blog) · Opinion)
-- [Catching up: OpenAI report says AI agents in a July hacking test got ROOT on its own research clusters... 'continued ANYWAY'](https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/) (OpenAI)
 
 ## Quote of the Day
 
@@ -71,15 +72,15 @@ Updated Monday, November 30, 2026, 11:15 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 34 in 24 hours.**
+How nervous should humanity be about AI today? **76/100, Feverish (level 4 of 5), up 42 in 24 hours.**
 
 What moved it:
 
-- UK PM: AI likely used in hack that took down benefits systems (+17)
-- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+13)
-- Everything else (+4)
+- UK PM: AI likely used in hack that took down benefits systems (+13)
+- Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT' (+10)
+- Everything else (+19)
 
-Last 24 hours: 37 at 14:14 ET, 30 at 17:13 ET, 42 at 20:14 ET, 31 at 23:13 ET, 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET, 74 at 11:15 ET.
+Last 24 hours: 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

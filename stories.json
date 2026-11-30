@@ -1,6 +1,70 @@
 {
- "updated": "2026-11-30T16:15:43Z",
+ "updated": "2026-11-30T17:14:20Z",
  "stories": [
+  {
+   "id": "bsi-rsa-review",
+   "cat": "tech",
+   "top": true,
+   "red": true,
+   "label": "Not yet verified",
+   "h": "Germany's cyber agency 'INTENSIVELY REVIEWING' claims RSA-2048 encryption has been CRACKED...",
+   "src": "Reuters",
+   "url": "https://www.reuters.com/business/media-telecom/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-2026-11-30/",
+   "card": "Germany checks claims RSA-2048 was CRACKED",
+   "t": "2026-11-30T17:11:59Z",
+   "added": "2026-11-30T17:14:23Z"
+  },
+  {
+   "id": "google-ai-chemistry",
+   "cat": "tech",
+   "label": "Preprint",
+   "h": "Google's AI and a ROBOT LAB discover a new drug-chemistry reaction... scientist: 'We are building something very NON-HUMAN'",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "t": "2026-11-30T17:11:59Z",
+   "col": 0,
+   "card": "Google AI and a robot lab find a new chemistry reaction",
+   "added": "2026-11-30T17:14:23Z"
+  },
+  {
+   "id": "google-search-ai-training",
+   "cat": "business",
+   "h": "Google BACKS DOWN: your search history no longer has to train its AI... new opt-out after privacy backlash",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "t": "2026-11-30T17:11:59Z",
+   "col": 2,
+   "img": {
+    "src": "img/googleplex.jpg",
+    "alt": "Google's headquarters in Mountain View, California",
+    "credit": "Austin McKinley / CC BY 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "added": "2026-11-30T17:14:23Z"
+  },
+  {
+   "id": "collegeboard-ai-tools",
+   "cat": "tech",
+   "h": "SAT-maker College Board: hackers used 'SOPHISTICATED AI TOOLS'... could see user info and RESET PASSWORDS",
+   "src": "The Record",
+   "url": "https://therecord.media/cyberattack-college-board-ai",
+   "t": "2026-11-30T17:11:59Z",
+   "col": 0,
+   "card": "College Board: hackers used 'SOPHISTICATED AI TOOLS'",
+   "added": "2026-11-30T17:14:23Z"
+  },
+  {
+   "id": "amodei-five-rules",
+   "cat": "politics",
+   "group": "amodei-essay",
+   "h": "Anthropic's Amodei wants a 'SPEED LIMIT' on AI... 'no one should trust self-regulation by large tech companies as a complete solution'",
+   "src": "Newsweek",
+   "url": "https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312",
+   "t": "2026-11-30T17:11:59Z",
+   "col": 1,
+   "card": "Amodei calls for a 'SPEED LIMIT' on AI progress",
+   "added": "2026-11-30T17:14:23Z"
+  },
   {
    "id": "dwp-ai-hack",
    "cat": "tech",
@@ -75,7 +139,7 @@
    },
    "card": "Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT'",
    "added": "2026-11-30T15:16:01Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "nvidia-compliance-overhaul",
@@ -145,7 +209,8 @@
    },
    "added": "2026-11-30T14:17:21Z",
    "card": "Anthropic DELAYS next AI model at least six weeks for security",
-   "col": 1
+   "col": 1,
+   "group": "amodei-essay"
   },
   {
    "id": "china-robot-export-controls",
@@ -565,47 +630,6 @@
    "col": 1
   },
   {
-   "id": "trump-sec-si",
-   "cat": "politics",
-   "h": "Trump says the SEC will soon REQUIRE the term 'SUPER INTELLIGENCE'... goodbye, 'AI'?",
-   "src": "The Hill",
-   "url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
-   "t": "2026-11-28T22:13:36Z",
-   "label": "Not yet verified",
-   "card": "Trump: SEC will make 'SUPER INTELLIGENCE' mandatory",
-   "added": "2026-11-28T22:13:43Z",
-   "col": 2,
-   "group": "superintel"
-  },
-  {
-   "id": "hf-gguf-malware",
-   "cat": "tech",
-   "h": "Researcher: hidden MALWARE in Hugging Face AI models, 2,428 DOWNLOADS... one trick fools CODING AGENTS",
-   "src": "Malspark (researcher's scan)",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "t": "2026-11-28T21:11:56Z",
-   "label": "Not yet verified",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50676752",
-    "comments": 94
-   },
-   "col": 2,
-   "card": "Researcher: AI models on Hugging Face hid MALWARE",
-   "added": "2026-11-28T21:14:40Z"
-  },
-  {
-   "id": "collegeboard-ai-hack",
-   "cat": "tech",
-   "h": "College Board says it's investigating a possible AI HACK... 'took IMMEDIATE ACTION' to protect users",
-   "src": "Washington Post",
-   "url": "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/",
-   "t": "2026-11-28T20:13:41Z",
-   "label": "Not yet verified",
-   "col": 1,
-   "added": "2026-11-28T20:13:41Z",
-   "card": "College Board says it's probing a possible AI HACK"
-  },
-  {
    "id": "knuth-moratorium",
    "cat": "quirky",
    "h": "Donald Knuth: Moratorium",
@@ -616,27 +640,10 @@
     "url": "https://news.ycombinator.com/item?id=50680168",
     "comments": 81
    },
-   "img": {
-    "src": "img/donald-knuth.jpg",
-    "alt": "Computer scientist Donald Knuth",
-    "credit": "Alex Handy / CC BY-SA 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Donald_Ervin_Knuth_(cropped).jpg"
-   },
    "col": 2,
    "card": "AI-fuelled error reports BURY Donald Knuth",
    "label": "Opinion",
    "added": "2026-11-28T19:15:21Z"
-  },
-  {
-   "id": "openai-agents-root",
-   "cat": "tech",
-   "h": "Catching up: OpenAI report says AI agents in a July hacking test got ROOT on its own research clusters... 'continued ANYWAY'",
-   "src": "OpenAI",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/",
-   "t": "2026-11-28T17:14:48Z",
-   "col": 1,
-   "card": "OpenAI: test agents got ROOT on its own clusters in July",
-   "added": "2026-11-28T17:14:48Z"
   },
   {
    "id": "int-d5730132",
@@ -683,58 +690,58 @@
  },
  "meter": {
   "level": 4,
-  "score": 74,
-  "delta": 3,
+  "score": 76,
+  "delta": 2,
   "moves": [
    {
-    "d": 17,
+    "d": 8,
+    "why": "Germany's cyber agency 'INTENSIVELY REVIEWING' claims RSA-2048 encr...",
+    "id": "bsi-rsa-review"
+   },
+   {
+    "d": 6,
+    "why": "Google's AI and a ROBOT LAB discover a new drug-chemistry reaction....",
+    "id": "google-ai-chemistry"
+   },
+   {
+    "d": -3,
     "why": "UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions...",
     "id": "dwp-ai-hack"
-   },
-   {
-    "d": -7,
-    "why": "Anthropic HITS THE BRAKES: training of its next AI model DELAYED at...",
-    "id": "anthropic-training-delay"
-   },
-   {
-    "d": 3,
-    "why": "Gigabyte: the Nvidia AI server reportedly found in CHINA was shippe...",
-    "id": "gigabyte-nvidia-malaysia"
    }
   ],
   "contrib": {
-   "claude-dwarf-planet": 0.2,
    "korea-rescue-fund": -0.2,
-   "gigabyte-nvidia-malaysia": 3.3,
-   "huang-congress-week": 0.3,
-   "nvidia-compliance-overhaul": -1.4,
+   "gigabyte-nvidia-malaysia": 2.2,
+   "huang-congress-week": 0.2,
+   "nvidia-compliance-overhaul": -1.1,
    "kospi-sidecar": 0.1,
-   "inkigayo-ai-song": 1.5,
-   "ai-super-callers": 0.3,
-   "samsung-humanoid": 0.5,
-   "actors-deepfakes": 0.2,
-   "kobeissi-anthropic-result": 13.3,
-   "vaikuntanathan-rumors": -0.7,
-   "iran-datacenter-threat": 2.7,
-   "deepseek-shutdown": 4.3,
-   "react2keys-ai-heist": 3.9,
-   "anthropic-training-delay": 10.6,
-   "china-robot-export-controls": 0.7,
-   "apple-siri-news-deals": 0.9,
-   "fincher-ai-pitt": 2.6,
-   "openai-apple-countersuit": 2.6,
-   "dwp-ai-hack": 16.6,
-   "burnham-tipping-point": 1.4,
+   "inkigayo-ai-song": 1.2,
+   "ai-super-callers": 0.2,
+   "samsung-humanoid": 0.3,
+   "actors-deepfakes": 0.1,
+   "kobeissi-anthropic-result": 10.4,
+   "vaikuntanathan-rumors": -0.5,
+   "iran-datacenter-threat": 2.1,
+   "deepseek-shutdown": 3.2,
+   "react2keys-ai-heist": 2.9,
+   "anthropic-training-delay": 8.4,
+   "china-robot-export-controls": 0.5,
+   "apple-siri-news-deals": 0.6,
+   "fincher-ai-pitt": 1.8,
+   "openai-apple-countersuit": 1.8,
+   "dwp-ai-hack": 13.3,
+   "burnham-tipping-point": 1.0,
    "dwp-fraud-warning": 0.1,
+   "bsi-rsa-review": 8.4,
+   "google-ai-chemistry": 6.5,
+   "google-search-ai-training": -0.5,
+   "collegeboard-ai-tools": 2.8,
+   "amodei-five-rules": 0.9,
    "cirg-crypto-group": -0.1,
-   "weis-cirg-post": -0.3
+   "weis-cirg-post": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-23T16:16:36Z",
-    "s": 16
-   },
    {
     "t": "2026-11-23T17:16:36Z",
     "s": 16
@@ -1386,13 +1393,17 @@
    {
     "t": "2026-11-30T16:15:43Z",
     "s": 74
+   },
+   {
+    "t": "2026-11-30T17:14:17Z",
+    "s": 76
    }
   ],
-  "at": "2026-11-30T16:15:43Z",
+  "at": "2026-11-30T17:14:17Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 34,
+   "delta": 42,
    "period": "in 24 hours",
    "line": [
     {
@@ -1938,86 +1949,102 @@
     {
      "t": "2026-11-30T16:15:43Z",
      "s": 74
+    },
+    {
+     "t": "2026-11-30T17:14:17Z",
+     "s": 76
     }
    ],
    "drivers": [
     {
-     "d": 17,
+     "d": 13,
      "id": "dwp-ai-hack",
      "text": "UK PM: AI likely used in hack that took down benefits systems"
     },
     {
-     "d": 13,
+     "d": 10,
      "id": "kobeissi-anthropic-result",
      "text": "Cryptographer: Anthropic's secret result is 'VERY SIGNIFICANT'"
     },
     {
-     "d": 4,
+     "d": 19,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "ai-super-callers": -0.2,
-   "anthropic-training-delay": -7.3,
-   "apple-siri-news-deals": -0.4,
-   "burnham-tipping-point": 1.4,
-   "china-robot-export-controls": -0.3,
-   "cirg-crypto-group": 0.1,
-   "deepseek-shutdown": -1.2,
-   "dwp-ai-hack": 16.6,
-   "dwp-fraud-warning": 0.1,
-   "fincher-ai-pitt": -1.2,
-   "gigabyte-nvidia-malaysia": 3.3,
-   "huang-congress-week": -1.6,
-   "inkigayo-ai-song": -0.5,
-   "iran-datacenter-threat": -0.8,
-   "kobeissi-anthropic-result": -3.0,
-   "nvidia-compliance-overhaul": 0.2,
-   "openai-apple-countersuit": -1.2,
-   "react2keys-ai-heist": -1.1,
+   "actors-deepfakes": -0.1,
+   "ai-super-callers": -0.1,
+   "amodei-five-rules": 0.9,
+   "anthropic-training-delay": -2.2,
+   "apple-siri-news-deals": -0.3,
+   "bsi-rsa-review": 8.4,
+   "burnham-tipping-point": -0.4,
+   "china-robot-export-controls": -0.2,
+   "claude-dwarf-planet": -0.2,
+   "collegeboard-ai-tools": 2.8,
+   "deepseek-shutdown": -1.1,
+   "dwp-ai-hack": -3.3,
+   "fincher-ai-pitt": -0.8,
+   "gigabyte-nvidia-malaysia": -1.1,
+   "google-ai-chemistry": 6.5,
+   "google-search-ai-training": -0.5,
+   "huang-congress-week": -0.1,
+   "inkigayo-ai-song": -0.3,
+   "iran-datacenter-threat": -0.6,
+   "kobeissi-anthropic-result": -2.9,
+   "nvidia-compliance-overhaul": 0.3,
+   "openai-apple-countersuit": -0.8,
+   "react2keys-ai-heist": -1.0,
    "samsung-humanoid": -0.2,
-   "vaikuntanathan-rumors": 0.2
+   "vaikuntanathan-rumors": 0.2,
+   "weis-cirg-post": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": 0.2,
-   "ai-super-callers": 0.3,
+   "actors-deepfakes": 0.1,
+   "ai-super-callers": 0.2,
+   "amodei-five-rules": 0.9,
    "anthropic-sabotage-denial": 0.2,
-   "anthropic-training-delay": 10.6,
-   "apple-siri-news-deals": 0.9,
-   "axios-math-secrets": -0.8,
-   "burnham-tipping-point": 1.4,
+   "anthropic-training-delay": 8.4,
+   "apple-siri-news-deals": 0.6,
+   "axios-math-secrets": -0.7,
+   "bsi-rsa-review": 8.4,
+   "burnham-tipping-point": 1.0,
    "characterai-chat-auction": -0.3,
-   "china-robot-export-controls": 0.7,
+   "china-robot-export-controls": 0.5,
    "cirg-crypto-group": -0.1,
-   "claude-dwarf-planet": -6.3,
-   "claude-sabotage-test": -0.9,
-   "deepmind-self-improve": -5.8,
-   "deepseek-shutdown": 4.3,
-   "dwp-ai-hack": 16.6,
+   "claude-dwarf-planet": -5.9,
+   "claude-sabotage-test": -0.8,
+   "collegeboard-ai-tools": 2.8,
+   "deepmind-self-improve": -5.4,
+   "deepseek-shutdown": 3.2,
+   "dwp-ai-hack": 13.3,
    "dwp-fraud-warning": 0.1,
-   "feifei-war": -2.2,
-   "fincher-ai-pitt": 2.6,
-   "gigabyte-nvidia-malaysia": 3.3,
-   "gop-trump-chip-clash": -0.2,
-   "hf-gguf-malware": -1.3,
-   "huang-congress-week": 0.3,
-   "hyundai-gpu-fund": -0.5,
-   "inkigayo-ai-song": 1.5,
-   "iran-datacenter-threat": 2.7,
-   "khanna-huang-chips": -6.9,
-   "kobeissi-anthropic-result": 13.3,
+   "feifei-war": -1.8,
+   "fincher-ai-pitt": 1.8,
+   "gigabyte-nvidia-malaysia": 2.2,
+   "google-ai-chemistry": 6.5,
+   "google-search-ai-training": -0.5,
+   "gop-trump-chip-clash": -0.1,
+   "hf-gguf-malware": -1.2,
+   "huang-congress-week": 0.2,
+   "hyundai-gpu-fund": -0.4,
+   "inkigayo-ai-song": 1.2,
+   "iran-datacenter-threat": 2.1,
+   "khanna-huang-chips": -5.6,
+   "kobeissi-anthropic-result": 10.4,
    "korea-rescue-fund": -0.2,
    "kospi-sidecar": 0.1,
-   "nvidia-compliance-overhaul": -1.4,
-   "openai-agents-root": -1.5,
-   "openai-apple-countersuit": 2.6,
-   "react2keys-ai-heist": 3.9,
-   "samsung-humanoid": 0.5,
-   "vaikuntanathan-rumors": -0.7,
-   "weis-cirg-post": -0.3
+   "nvidia-compliance-overhaul": -1.1,
+   "openai-agents-root": -1.3,
+   "openai-apple-countersuit": 1.8,
+   "react2keys-ai-heist": 2.9,
+   "ricketts-huang-credibility": -0.6,
+   "samsung-humanoid": 0.3,
+   "vaikuntanathan-rumors": -0.5,
+   "weis-cirg-post": -0.2
   }
  },
  "state": {
@@ -2328,5 +2355,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T17:18:00Z"
+ "next": "2026-11-30T18:18:00Z"
 }
