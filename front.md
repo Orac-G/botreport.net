@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 09:17 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 09:19 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, November 30, 2026, 09:17 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Dylan Patel: Cybersecurity Monday: The COVID Moment Is Here](https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment) (SemiAnalysis · Opinion)
 - [China SLAPS export controls on LEGGED ROBOTS from Dec. 29... to 'safeguard NATIONAL SECURITY'](https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html) (Xinhua)
 - [Nvidia's Huang faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'](https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html) (CNBC)
 - [Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) (Concordia AI · From Nov. 27)
