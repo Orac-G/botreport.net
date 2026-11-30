@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T10:14:19Z",
+ "updated": "2026-11-30T11:14:31Z",
  "stories": [
+  {
+   "id": "deepseek-shutdown",
+   "cat": "tech",
+   "h": "Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...",
+   "src": "Concordia AI",
+   "url": "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/",
+   "t": "2026-11-30T11:12:24Z",
+   "label": "From Nov. 27",
+   "col": 2,
+   "card": "DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests",
+   "added": "2026-11-30T11:14:36Z"
+  },
   {
    "id": "iran-datacenter-threat",
    "cat": "military",
@@ -204,7 +216,7 @@
    "label": "From Nov. 24",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50689389",
-    "comments": 91
+    "comments": 92
    },
    "card": "Suit claims Nvidia SEEDED pirated books... and shared them",
    "col": 2,
@@ -326,7 +338,7 @@
    "col": 1,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50693649",
-    "comments": 136
+    "comments": 151
    }
   },
   {
@@ -517,18 +529,6 @@
    "added": "2026-11-28T12:12:21Z"
   },
   {
-   "id": "huang-triggered",
-   "cat": "politics",
-   "group": "huang",
-   "h": "How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech titans took his case to the WHITE HOUSE",
-   "src": "Washington Post",
-   "url": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
-   "t": "2026-11-28T10:11:58Z",
-   "card": "Silicon Valley got 'triggered' and saved Jensen Huang",
-   "added": "2026-11-28T10:11:58Z",
-   "col": 0
-  },
-  {
    "id": "sainsburys-facewatch",
    "cat": "quirky",
    "h": "Sainsbury's staff using FACIAL RECOGNITION wrongly flag a woman with TERMINAL CANCER... shoplifting ban leaves her 'TRAUMATISED and VIOLATED'",
@@ -613,18 +613,18 @@
  },
  "meter": {
   "level": 3,
-  "score": 43,
-  "delta": 5,
+  "score": 50,
+  "delta": 7,
   "moves": [
    {
-    "d": 11,
-    "why": "Iran's top security chief THREATENS US companies' AI DATA CENTERS i...",
-    "id": "iran-datacenter-threat"
+    "d": 14,
+    "why": "Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguard...",
+    "id": "deepseek-shutdown"
    },
    {
-    "d": -1,
-    "why": "Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it...",
-    "id": "samsung-humanoid"
+    "d": -2,
+    "why": "Iran's top security chief THREATENS US companies' AI DATA CENTERS i...",
+    "id": "iran-datacenter-threat"
    },
    {
     "d": -1,
@@ -633,25 +633,23 @@
    }
   ],
   "contrib": {
-   "deepmind-self-improve": 0.7,
-   "claude-dwarf-planet": 0.8,
-   "hume-superintel": 0.1,
-   "trump-huang-babe-ruth": 0.5,
-   "nvidia-seeded-books": 0.1,
-   "aschenbrenner-normal": 0.3,
+   "claude-dwarf-planet": 0.6,
+   "aschenbrenner-normal": 0.2,
    "date-recorder-claude": 0.1,
-   "mit-anthropic-panel": 9.1,
-   "vaikuntanathan-rumors": -2.4,
-   "weis-cirg-post": -1.0,
-   "spacex-tesla-merger": 0.3,
+   "mit-anthropic-panel": 8.2,
+   "vaikuntanathan-rumors": -2.0,
+   "weis-cirg-post": -0.8,
+   "spacex-tesla-merger": 0.2,
    "korea-rescue-fund": -0.2,
-   "kospi-sidecar": 0.7,
-   "inkigayo-ai-song": 6.0,
-   "ai-super-callers": 2.6,
-   "samsung-humanoid": 4.0,
-   "actors-deepfakes": 1.3,
-   "iran-datacenter-threat": 10.7,
-   "cirg-crypto-group": -0.6
+   "trump-huang-babe-ruth": 0.4,
+   "kospi-sidecar": 0.5,
+   "inkigayo-ai-song": 4.9,
+   "ai-super-callers": 1.9,
+   "samsung-humanoid": 2.9,
+   "actors-deepfakes": 1.0,
+   "iran-datacenter-threat": 8.7,
+   "deepseek-shutdown": 13.7,
+   "cirg-crypto-group": -0.5
   },
   "lastAdjust": 0,
   "history": [
@@ -1294,13 +1292,17 @@
    {
     "t": "2026-11-30T10:14:01Z",
     "s": 43
+   },
+   {
+    "t": "2026-11-30T11:14:24Z",
+    "s": 50
    }
   ],
-  "at": "2026-11-30T10:14:01Z",
+  "at": "2026-11-30T11:14:24Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 1,
+   "delta": -1,
    "period": "in 24 hours",
    "line": [
     {
@@ -1822,79 +1824,81 @@
     {
      "t": "2026-11-30T10:14:01Z",
      "s": 43
+    },
+    {
+     "t": "2026-11-30T11:14:24Z",
+     "s": 50
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 14,
+     "id": "deepseek-shutdown",
+     "text": "DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests"
+    },
+    {
+     "d": 9,
      "id": "iran-datacenter-threat",
      "text": "Iran threatens US AI data centres if the war resumes"
     },
     {
-     "d": 9,
-     "id": "mit-anthropic-panel",
-     "text": "MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion'"
-    },
-    {
-     "d": -19,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "actors-deepfakes": -0.5,
-   "ai-super-callers": -0.8,
+   "actors-deepfakes": -0.3,
+   "ai-super-callers": -0.7,
    "aschenbrenner-normal": -0.1,
    "cirg-crypto-group": 0.1,
-   "claude-dwarf-planet": -0.1,
-   "date-recorder-claude": -0.1,
-   "deepmind-self-improve": -0.1,
-   "inkigayo-ai-song": -1.2,
-   "iran-datacenter-threat": 10.7,
-   "korea-rescue-fund": -0.2,
+   "claude-dwarf-planet": -0.2,
+   "deepmind-self-improve": -0.7,
+   "deepseek-shutdown": 13.7,
+   "hume-superintel": -0.1,
+   "inkigayo-ai-song": -1.1,
+   "iran-datacenter-threat": -2.0,
    "kospi-sidecar": -0.2,
-   "mit-anthropic-panel": -0.8,
-   "samsung-humanoid": -1.4,
+   "mit-anthropic-panel": -0.9,
+   "nvidia-seeded-books": -0.1,
+   "samsung-humanoid": -1.1,
    "spacex-tesla-merger": -0.1,
-   "trump-huang-babe-ruth": -0.2,
-   "vaikuntanathan-rumors": 0.5,
+   "trump-huang-babe-ruth": -0.1,
+   "vaikuntanathan-rumors": 0.4,
    "weis-cirg-post": 0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": 1.3,
-   "ai-super-callers": 2.6,
-   "anthropic-sabotage-denial": 0.4,
-   "aschenbrenner-normal": 0.3,
-   "axios-math-secrets": -1.6,
-   "characterai-chat-auction": -1.4,
-   "cirg-crypto-group": -0.6,
-   "claude-dwarf-planet": 0.8,
-   "claude-sabotage-test": -1.8,
-   "collegeboard-ai-hack": -0.3,
+   "actors-deepfakes": 1.0,
+   "ai-super-callers": 1.9,
+   "anthropic-sabotage-denial": 0.3,
+   "aschenbrenner-normal": 0.2,
+   "axios-math-secrets": -1.3,
+   "characterai-chat-auction": -1.0,
+   "cirg-crypto-group": -0.5,
+   "claude-dwarf-planet": -9.7,
+   "claude-sabotage-test": -1.4,
    "date-recorder-claude": 0.1,
-   "deepmind-self-improve": -11.1,
-   "guardian-crypto-bombshell": -0.2,
-   "hf-gguf-malware": -2.6,
-   "huang-hearings-week": -0.4,
-   "hume-superintel": 0.1,
-   "hyundai-gpu-fund": -1.8,
-   "inkigayo-ai-song": 6.0,
-   "iran-datacenter-threat": 10.7,
-   "knuth-moratorium": -0.2,
+   "deepmind-self-improve": -9.3,
+   "deepseek-shutdown": 13.7,
+   "feifei-war": -6.2,
+   "hf-gguf-malware": -2.1,
+   "huang-hearings-week": -0.3,
+   "hyundai-gpu-fund": -1.3,
+   "inkigayo-ai-song": 4.9,
+   "iran-datacenter-threat": 8.7,
    "korea-rescue-fund": -0.2,
-   "kospi-sidecar": 0.7,
-   "mit-anthropic-panel": 9.1,
-   "nvidia-seeded-books": 0.1,
-   "openai-agents-root": -3.0,
-   "restaurant-bots": -0.6,
-   "samsung-humanoid": 4.0,
-   "spacex-tesla-merger": 0.3,
-   "trump-huang-babe-ruth": 0.5,
-   "trump-sec-si": -0.4,
-   "vaikuntanathan-rumors": -2.4,
-   "weis-cirg-post": -1.0
+   "kospi-sidecar": 0.5,
+   "mit-anthropic-panel": 8.2,
+   "openai-agents-root": -2.3,
+   "restaurant-bots": -0.5,
+   "samsung-humanoid": 2.9,
+   "spacex-tesla-merger": 0.2,
+   "trump-huang-babe-ruth": 0.4,
+   "trump-sec-si": -0.3,
+   "vaikuntanathan-rumors": -2.0,
+   "weis-cirg-post": -0.8
   }
  },
  "state": {
@@ -2045,21 +2049,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:14 ET",
+   "asOf": "06:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59309.0,
-     "chg": 0.99
+     "price": 59703.0,
+     "chg": 1.8
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1653.83,
-     "chg": 1.74
+     "price": 1664.22,
+     "chg": 2.61
     }
    ]
   },
@@ -2159,14 +2163,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:14 ET",
+   "asOf": "06:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI solve in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 62,
-     "chg": 20,
+     "p": 60,
+     "chg": 18,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 230175
@@ -2195,8 +2199,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 38,
-     "chg": -2,
+     "p": 39,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 38298
@@ -2205,5 +2209,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-11-30T11:18:00Z"
+ "next": "2026-11-30T12:18:00Z"
 }

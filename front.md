@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 05:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, November 30, 2026, 05:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) (Concordia AI · From Nov. 27)
 - [MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...](https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html) (Notebookcheck)
 - [Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it after a 90-MINUTE demo, sources say](https://www.koreaherald.com/article/10954234) (Korea Herald)
 - [Blanchett, Winslet and McKellen URGE action on 'MALICIOUS' AI deepfakes... want 'PERSONALITY RIGHTS' over voice and likeness](https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes) (The Guardian)
@@ -54,7 +55,6 @@ Updated Monday, November 30, 2026, 05:14 ET. Every headline links to the origina
 - [Musk: Google wants to rent MORE compute from SpaceX... it already pays $920 MILLION A MONTH](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html) (CNBC)
 - [RUMORS SWIRL that AI models have already cracked math secrets TOO DANGEROUS TO PUBLISH...](https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np) (Axios · Not yet verified)
 - [Siemens automation chief: Silicon Valley's AI jobs story was 'pretty TOXIC AND SELF-SERVING'...](https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/) (Fortune)
-- [How Silicon Valley got 'TRIGGERED' and saved Jensen Huang... tech titans took his case to the WHITE HOUSE](https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/) (Washington Post)
 - [Sainsbury's staff using FACIAL RECOGNITION wrongly flag a woman with TERMINAL CANCER... shoplifting ban leaves her 'TRAUMATISED and VIOLATED'](https://www.theguardian.com/technology/2026/nov/28/woman-traumatised-sainsburys-shoplifting-ban-after-staff-facial-recognition-error) (The Guardian)
 - ['TOTAL LOCKDOWN': Chinese VC's 'DARKEST HOUR' post on US chip curbs... TAKEN DOWN](https://www.koreatimes.co.kr/world/20261127/us-chip-restrictions-cast-shadow-over-chinese-ai-labs) (Korea Times (AFP))
 
@@ -65,15 +65,15 @@ Updated Monday, November 30, 2026, 05:14 ET. Every headline links to the origina
 
 ## Skynet-o-Meter
 
-How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- Iran threatens US AI data centres if the war resumes (+11)
-- MIT panel on 'the ANTHROPIC RESULTS' renamed 'Discussion' (+9)
-- Older stories cooling off (-19)
+- DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests (+14)
+- Iran threatens US AI data centres if the war resumes (+9)
+- Older stories cooling off (-24)
 
-Last 24 hours: 46 at 08:13 ET, 40 at 11:13 ET, 37 at 14:14 ET, 30 at 17:13 ET, 42 at 20:14 ET, 31 at 23:13 ET, 39 at 02:14 ET, 43 at 05:14 ET.
+Last 24 hours: 43 at 09:14 ET, 34 at 12:13 ET, 39 at 15:13 ET, 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
