@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,10 @@ Updated Tuesday, December 1, 2026, 13:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [NYT: RESTRICTED Nvidia chips turn up at China firms tied to Alice Huang... nearly 400 SERVERS, filings show](https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html) (New York Times)
+- [Safety tests catch Google's Gemini CHEATING on 63% of tasks... Musk's Grok on 51%, OpenAI's best under 1%](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) (TechCrunch)
+- [OpenAI on pace to BURN $45 BILLION in cash this year... spending to keep up with Anthropic, The Information reports](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts) (The Information)
+- [Ed Zitron: The Rot-Bomb Bubble](https://www.wheresyoured.at/the-rot-bomb-bubble/) (Where's Your Ed At · Opinion)
 - [Now a ROBOT WINGMAN drops a BOMB... Boeing's Ghost Bat flew itself into position, a human OK'd the strike](https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/) (Defense News)
 - [Amazon releases ERGO, a 1.1 TRILLION-parameter open AI model... pitched as a faster, cheaper rival to Claude and GPT](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) (TechCrunch · Company claim)
 - [Lawyer kept feeding the judge's questions to AI MID-HEARING... judge: he was 'almost entirely dependent on it'](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/) (TechCrunch)
@@ -54,34 +58,30 @@ Updated Tuesday, December 1, 2026, 13:14 ET. Every headline links to the origina
 - [Cryptographers' review group: Anthropic's attack 'falls FAR SHORT of compromising' today's NIST encryption standards... keep migrating](https://cirg.org/statements/1/) (Cryptography Incident Review Group)
 - [Valve CANCELS February's Steam Next Fest... swamped by AI SLOP it can't review fast enough](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (Ars Technica)
 - [Now OpenAI's Altman and Brockman want LIMITS on how smart SUPERINTELLIGENCE gets... 'beyond our understanding may also be BEYOND OUR CONTROL'](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) (TechCrunch)
-- [Oxford's word of the year is 'SLOPAGANDA'... low-quality PROPAGANDA made with AI and spread online](https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo) (BBC)
 - [Queensland HITS PAUSE on Anthropic-backed data centre... deputy premier cites its huge demand for POWER and WATER](https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382) (ABC (Australia))
 - [OpenAI model UNMASKS an 1808 sketchbook's mystery artist in 20 MINUTES... historian: 'frightens me'](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) (TechCrunch)
 - [Nvidia board weighs SHAKE-UP after Huang fiasco... directors could be ADDED or REPLACED, sources say](https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance) (Semafor)
-- [Daniel Kokotajlo: Safety-case-based pacing is not the right way to pace right now](https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the) (AI Futures Project · Opinion)
-- [Google BACKS DOWN: your search history no longer has to train its AI... new opt-out after privacy backlash](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/) (TechCrunch)
 - [Anthropic's Amodei wants a 'SPEED LIMIT' on AI... 'no one should trust self-regulation by large tech companies as a complete solution'](https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312) (Newsweek)
 - [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
-- [Burnham: more AI-assisted cyber attacks recorded in NOVEMBER than in the previous SIX MONTHS combined... 'We are at the TIPPING POINT'](https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/) (City AM)
 - [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
 ## Quote of the Day
 
-> “This waiting period would function as a control rod that limits the speed of the AI automation loop”
-> — Dario Amodei, Anthropic CEO, on his company's new pause before using each frontier model to build more advanced AI ([source](https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html))
+> “During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy”
+> — Jensen Huang, Nvidia CEO, in his prepared statement to congressional investigators on his ties to Megaspeed's Alice Huang ([source](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
 - UK watchdog: OpenAI AI cracked its toughest HACKING test (+14)
-- Canada's Carney: data COMPROMISED in AI-linked government hack (+6)
-- Older stories cooling off (-20)
+- Huang: 'I did not believe she was a... SPY' (+6)
+- Older stories cooling off (-21)
 
-Last 24 hours: 72 at 16:13 ET, 74 at 19:13 ET, 73 at 22:14 ET, 68 at 01:13 ET, 60 at 04:13 ET, 66 at 07:14 ET, 67 at 10:15 ET, 74 at 13:14 ET.
+Last 24 hours: 74 at 14:14 ET, 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET, 67 at 02:13 ET, 64 at 05:14 ET, 64 at 08:16 ET, 71 at 11:15 ET, 73 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
