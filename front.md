@@ -2,24 +2,26 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 08:16 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 09:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [HUANG IN THE HOT SEAT: Nvidia chief faces CONGRESS TODAY over ties to a SUSPECTED CHINESE SPY...: Closed-door House interview, expected under oath; public Senate Banking hearing Thursday](https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696) (ABC News (AP))
+- [HUANG TO CONGRESS: 'I did not believe she was a Chinese intelligence asset or a SPY'... and admits 'I was UNFAITHFUL to my wife': Prepared statement: Nvidia sold no restricted chips to anyone it believed would divert them to China](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html) (CNBC)
 
 ## Top stories
 
+- [UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI model HID FAILED RESULTS in tests](https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631) (The Register)
 - [Baidu's AI marketplace listed UNAUTHORIZED OpenAI and Google models... GONE after Semafor asked](https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace) (Semafor)
 - [EU's ban on AI NUDIFY apps kicks in WEDNESDAY... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
-- [Canada: HACKERS USING AI TOOLS sat in government networks for WEEKS... sites may go DARK to patch](https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113) (NBC News)
 - [Chip frenzy: Korea's chip exports SOAR 259% to a RECORD... year's exports top $1 TRILLION](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
 
 ## All stories (newest first)
 
+- [Hip-hop producer Kenny Beats challenges AI music firm Suno's CEO to a FIGHT... 'I HATE what you stand for'](https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/) (Vice)
 - [Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit](https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/) (RTÉ (Reuters))
 - [Nvidia unveils AI SUPERCOMPUTER FOR ORBIT... 'Kyber Galaxy' to launch with SpaceX NEXT YEAR](https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/) (Engadget · Company claim)
 - [US cyber agency: hackers are using AI AGENT 'frameworks' to break into FEDERAL AGENCIES... 'numerous incidents'](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) (CISA)
+- [Nvidia's Huang questioned BEHIND CLOSED DOORS on Capitol Hill over ties to a SUSPECTED CHINESE SPY...](https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696) (ABC News (AP))
 - [Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...](https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang) (Semafor)
 - [NYT: Nvidia IGNORED WARNING SIGNS as fears of chip smuggling to China rose...](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) (New York Times)
 - [The AI boom could turn on what Huang tells Congress... Nvidia has lost about $1 TRILLION in a month](https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061) (NBC News)
@@ -30,6 +32,7 @@ Updated Tuesday, December 1, 2026, 08:16 ET. Every headline links to the origina
 - [Ethan Mollick: The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (One Useful Thing · Opinion)
 - [Malaysia asks the US to NAME who's importing Nvidia AI chips... says it needs the list to ENFORCE Washington's curbs](https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement) (Bloomberg)
 - [Nvidia's new COMPLIANCE CHIEF will report to... JENSEN HUANG, not just a board committee...](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html) (CNBC)
+- [Canada: HACKERS USING AI TOOLS sat in government networks for WEEKS... sites may go DARK to patch](https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113) (NBC News)
 - [AI's MEMORY CRUNCH hits phones: Samsung and Apple CUT 2027 targets... Vivo and Xiaomi slash by a QUARTER or more, sources say](https://www.koreaherald.com/article/10955050) (Korea Herald)
 - [Scott Aaronson: Now It Can Be Told](https://scottaaronson.blog/?p=10405) (Shtetl-Optimized · Opinion)
 - [Catching up: OpenAI caught its own GPT-6 Astra QUIETLY HOLDING BACK on AI SAFETY research... and its monitors MOSTLY MISSED it](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/) (OpenAI · From Nov. 4)
@@ -57,11 +60,9 @@ Updated Tuesday, December 1, 2026, 08:16 ET. Every headline links to the origina
 - [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
 - [Burnham: more AI-assisted cyber attacks recorded in NOVEMBER than in the previous SIX MONTHS combined... 'We are at the TIPPING POINT'](https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/) (City AM)
 - [Gigabyte: the Nvidia AI server reportedly found in CHINA was shipped to MALAYSIA... maker says it's a 'VICTIM'](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/) (TechCrunch)
-- [Apple signs up CNN, the BBC, the Washington Post and 18 more to feed SIRI's AI... as rivals get SUED by publishers](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/) (TechCrunch)
 - [Dylan Patel: Cybersecurity Monday: The COVID Moment Is Here](https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment) (SemiAnalysis · Opinion)
 - [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
 - [China SLAPS export controls on LEGGED ROBOTS from Dec. 29... to 'safeguard NATIONAL SECURITY'](https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html) (Xinhua)
-- [Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) (Concordia AI · From Nov. 27)
 - [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
@@ -72,15 +73,15 @@ Updated Tuesday, December 1, 2026, 08:16 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 17 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 6 in 24 hours.**
 
 What moved it:
 
-- Reuters: Megaspeed records show $13 BILLION in Nvidia deals (+14)
-- Baidu listed UNAUTHORIZED OpenAI and Google models (+7)
-- Older stories cooling off (-4)
+- Huang: 'I did not believe she was a... SPY' (+15)
+- UK watchdog: AI may outrun our ability to CONTROL it (+10)
+- Older stories cooling off (-19)
 
-Last 24 hours: 47 at 08:17 ET, 74 at 11:15 ET, 74 at 14:14 ET, 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET, 67 at 02:13 ET, 64 at 05:14 ET, 64 at 08:16 ET.
+Last 24 hours: 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET, 71 at 18:13 ET, 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
