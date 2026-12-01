@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, November 30, 2026, 22:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Nvidia's new COMPLIANCE CHIEF will report to... JENSEN HUANG, not just a board committee as it first said...](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html) (CNBC)
 - [Chip frenzy: Korea's semiconductor exports SOAR 259% to a RECORD... year's exports top $1 TRILLION for the first time](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
 - [AI's MEMORY CRUNCH hits phones: Samsung and Apple CUT 2027 targets... Vivo and Xiaomi slash by a QUARTER or more, sources say](https://www.koreaherald.com/article/10955050) (Korea Herald)
 - [Scott Aaronson: Now It Can Be Told](https://scottaaronson.blog/?p=10405) (Shtetl-Optimized · Opinion)
@@ -62,9 +63,7 @@ Updated Monday, November 30, 2026, 22:14 ET. Every headline links to the origina
 - [Seoul stocks ROCKET more than 4%... exchange HITS THE BRAKES on program trading as chipmakers soar](https://www.koreatimes.co.kr/economy/20261130/bourse-operator-activates-buy-side-sidecar-for-kospi-on-sharp-rise) (Korea Times)
 - [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
 - [Trump compares Jensen Huang to BABE RUTH... 'BRILLIANT GUY'](https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/) (The Hill)
-- [Seoul's financial giants agree to PUMP UP the $8 BILLION stock rescue fund... as AI doubts rattle Korea's market](https://www.koreatimes.co.kr/economy/20261130/financial-firms-agree-to-jack-up-contributions-for-stock-market-stabilization-fund) (Korea Times)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
-- [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 
 ## Quote of the Day
 
@@ -73,15 +72,15 @@ Updated Monday, November 30, 2026, 22:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 33 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 40 in 24 hours.**
 
 What moved it:
 
-- Canada: hackers using AI tools in govt networks for WEEKS (+10)
+- Canada: hackers using AI tools in govt networks for WEEKS (+11)
 - Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math (+10)
-- Everything else (+13)
+- Everything else (+19)
 
-Last 24 hours: 42 at 01:13 ET, 38 at 04:14 ET, 51 at 07:15 ET, 71 at 10:15 ET, 74 at 13:13 ET, 72 at 16:13 ET, 74 at 19:13 ET, 73 at 22:14 ET.
+Last 24 hours: 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET, 74 at 11:15 ET, 74 at 14:14 ET, 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
