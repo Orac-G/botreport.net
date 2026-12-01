@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 00:12 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,10 @@ Updated Tuesday, December 1, 2026, 00:12 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [EU's ban on AI NUDIFY apps kicks in WEDNESDAY... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
+- [OpenAI investor DOUBTS GROW over its valuation and cash needs... has STRUGGLED to close its round even after SCALING BACK its price tag, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
+- [Microsoft's AI chief: Anthropic's efforts to protect Claude's welfare are 'VERY DANGEROUS'... could make AI HARDER TO CONTROL](https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12) (Business Insider)
+- [Ethan Mollick: The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (One Useful Thing · Opinion)
 - [Malaysia asks the US to NAME who's importing Nvidia AI chips... says it needs the list to ENFORCE Washington's curbs](https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement) (Bloomberg)
 - [Nvidia's new COMPLIANCE CHIEF will report to... JENSEN HUANG, not just a board committee as it first said...](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html) (CNBC)
 - [Chip frenzy: Korea's semiconductor exports SOAR 259% to a RECORD... year's exports top $1 TRILLION for the first time](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
@@ -60,9 +64,7 @@ Updated Tuesday, December 1, 2026, 00:12 ET. Every headline links to the origina
 - [MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...](https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html) (Notebookcheck)
 - [Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it after a 90-MINUTE demo, sources say](https://www.koreaherald.com/article/10954234) (Korea Herald)
 - [Blanchett, Winslet and McKellen URGE action on 'MALICIOUS' AI deepfakes... want 'PERSONALITY RIGHTS' over voice and likeness](https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes) (The Guardian)
-- [Hear the EERILY HUMAN AI bots cold-calling Australians about their retirement savings... urging 'SIGNIFICANT DECISIONS'](https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super) (The Guardian)
 - [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
-- [Trump compares Jensen Huang to BABE RUTH... 'BRILLIANT GUY'](https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/) (The Hill)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
 ## Quote of the Day
@@ -72,15 +74,15 @@ Updated Tuesday, December 1, 2026, 00:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 30 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 26 in 24 hours.**
 
 What moved it:
 
-- Canada: hackers using AI tools in govt networks for WEEKS (+10)
 - Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math (+10)
-- Everything else (+10)
+- OpenAI's Astra quietly held back on AI SAFETY work (+5)
+- Everything else (+11)
 
-Last 24 hours: 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET, 71 at 18:13 ET, 73 at 21:14 ET, 70 at 00:12 ET.
+Last 24 hours: 38 at 04:14 ET, 51 at 07:15 ET, 71 at 10:15 ET, 74 at 13:13 ET, 72 at 16:13 ET, 74 at 19:13 ET, 73 at 22:14 ET, 68 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
