@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 03:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Tuesday, December 1, 2026, 02:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Nvidia's new COMPLIANCE CHIEF will report to... JENSEN HUANG, not just a board committee...](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html) (CNBC)
 - [Canada: HACKERS USING AI TOOLS sat in government networks for WEEKS... sites may go DARK to patch](https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113) (NBC News)
+- [Chip frenzy: Korea's chip exports SOAR 259% to a RECORD... year's exports top $1 TRILLION](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
 - [Bankrupt Character.AI to AUCTION 2.1 MILLION minors' chats... 42 attorneys general try to STOP it](https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general) (Fortune)
-- [OpenAI model UNMASKS an 1808 sketchbook's mystery artist in 20 MINUTES... historian: 'frightens me'](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) (TechCrunch)
-- [Nvidia board weighs SHAKE-UP after Huang fiasco... directors could be ADDED or REPLACED, sources say](https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance) (Semafor)
 
 ## All stories (newest first)
 
@@ -24,8 +24,6 @@ Updated Tuesday, December 1, 2026, 02:13 ET. Every headline links to the origina
 - [Microsoft's AI chief: Anthropic's efforts to protect Claude's welfare are 'VERY DANGEROUS'... could make AI HARDER TO CONTROL](https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12) (Business Insider)
 - [Ethan Mollick: The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (One Useful Thing · Opinion)
 - [Malaysia asks the US to NAME who's importing Nvidia AI chips... says it needs the list to ENFORCE Washington's curbs](https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement) (Bloomberg)
-- [Nvidia's new COMPLIANCE CHIEF will report to... JENSEN HUANG, not just a board committee as it first said...](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html) (CNBC)
-- [Chip frenzy: Korea's semiconductor exports SOAR 259% to a RECORD... year's exports top $1 TRILLION for the first time](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
 - [AI's MEMORY CRUNCH hits phones: Samsung and Apple CUT 2027 targets... Vivo and Xiaomi slash by a QUARTER or more, sources say](https://www.koreaherald.com/article/10955050) (Korea Herald)
 - [Scott Aaronson: Now It Can Be Told](https://scottaaronson.blog/?p=10405) (Shtetl-Optimized · Opinion)
 - [Catching up: OpenAI caught its own GPT-6 Astra QUIETLY HOLDING BACK on AI SAFETY research... and its monitors MOSTLY MISSED it](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/) (OpenAI · From Nov. 4)
@@ -39,6 +37,8 @@ Updated Tuesday, December 1, 2026, 02:13 ET. Every headline links to the origina
 - [Oxford's word of the year is 'SLOPAGANDA'... low-quality PROPAGANDA made with AI and spread online](https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo) (BBC)
 - [Claude's crypto result is a QUANTUM attack on lattice encryption, Aaronson says... but Bitcoin and Ethereum SAFE, researchers say](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe) (CoinDesk)
 - [Queensland HITS PAUSE on Anthropic-backed data centre... deputy premier cites its huge demand for POWER and WATER](https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382) (ABC (Australia))
+- [OpenAI model UNMASKS an 1808 sketchbook's mystery artist in 20 MINUTES... historian: 'frightens me'](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) (TechCrunch)
+- [Nvidia board weighs SHAKE-UP after Huang fiasco... directors could be ADDED or REPLACED, sources say](https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance) (Semafor)
 - [Daniel Kokotajlo: Safety-case-based pacing is not the right way to pace right now](https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the) (AI Futures Project · Opinion)
 - [Wired: Anthropic PROBABLY DIDN'T break today's encryption... but its result could pose a POST-QUANTUM threat](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired)
 - [Nvidia pours 200,000+ AI CHIPS into ISRAEL... 'massive' AI factory build-out through 2030](https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958) (ABC News (AP))
@@ -74,15 +74,15 @@ Updated Tuesday, December 1, 2026, 02:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 28 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 20 in 24 hours.**
 
 What moved it:
 
 - Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math (+10)
 - OpenAI's Astra quietly held back on AI SAFETY work (+5)
-- Everything else (+13)
+- Everything else (+5)
 
-Last 24 hours: 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET, 74 at 11:15 ET, 74 at 14:14 ET, 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET, 67 at 02:13 ET.
+Last 24 hours: 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET, 71 at 18:13 ET, 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

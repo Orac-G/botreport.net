@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:13:29Z",
+ "updated": "2026-12-01T08:12:40Z",
  "stories": [
   {
    "id": "btc-rebound-lattice",
@@ -77,14 +77,14 @@
   {
    "id": "nvidia-compliance-chief-huang",
    "cat": "business",
-   "h": "Nvidia's new COMPLIANCE CHIEF will report to... JENSEN HUANG, not just a board committee as it first said...",
+   "h": "Nvidia's new COMPLIANCE CHIEF will report to... JENSEN HUANG, not just a board committee...",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
    "t": "2026-12-01T04:12:14Z",
    "group": "huang",
-   "col": 0,
    "card": "Nvidia's new compliance chief will answer to Huang himself",
-   "added": "2026-12-01T04:13:45Z"
+   "added": "2026-12-01T04:13:45Z",
+   "top": true
   },
   {
    "id": "canada-ai-hack",
@@ -101,14 +101,14 @@
   {
    "id": "korea-chip-exports",
    "cat": "business",
-   "h": "Chip frenzy: Korea's semiconductor exports SOAR 259% to a RECORD... year's exports top $1 TRILLION for the first time",
+   "h": "Chip frenzy: Korea's chip exports SOAR 259% to a RECORD... year's exports top $1 TRILLION",
    "src": "Korea Times",
    "url": "https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales",
    "t": "2026-12-01T03:12:03Z",
    "group": "korea-market",
-   "col": 1,
    "card": "Korea's chip exports SOAR 259% to a record month",
-   "added": "2026-12-01T03:14:37Z"
+   "added": "2026-12-01T03:14:37Z",
+   "top": true
   },
   {
    "id": "phone-memory-crunch",
@@ -305,9 +305,9 @@
    "src": "TechCrunch",
    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
    "t": "2026-11-30T20:11:48Z",
-   "top": true,
    "card": "OpenAI model unmasks a 200-year-old mystery artist in 20 MINUTES",
-   "added": "2026-11-30T20:14:03Z"
+   "added": "2026-11-30T20:14:03Z",
+   "col": 1
   },
   {
    "id": "nvidia-board-shakeup",
@@ -317,8 +317,8 @@
    "src": "Semafor",
    "url": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance",
    "t": "2026-11-30T19:14:49Z",
-   "top": true,
-   "added": "2026-11-30T19:15:04Z"
+   "added": "2026-11-30T19:15:04Z",
+   "col": 0
   },
   {
    "id": "bsi-rsa-review",
@@ -686,74 +686,59 @@
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": -1,
+  "score": 63,
+  "delta": -4,
   "moves": [
    {
-    "d": 4,
+    "d": -1,
     "why": "Australia's biggest hardware chain to SCAN SHOPPERS' FACES... Bunni...",
     "id": "bunnings-face-scan"
-   },
-   {
-    "d": -1,
-    "why": "OpenAI investor DOUBTS GROW over its valuation and cash needs... ha...",
-    "id": "openai-investor-doubts"
-   },
-   {
-    "d": -1,
-    "why": "Microsoft's AI chief: Anthropic's efforts to protect Claude's welfa...",
-    "id": "suleyman-claude-welfare"
    }
   ],
   "contrib": {
-   "inkigayo-ai-song": 0.4,
+   "inkigayo-ai-song": 0.3,
    "iran-datacenter-threat": 0.6,
    "deepseek-shutdown": 1.0,
    "react2keys-ai-heist": 0.9,
    "anthropic-training-delay": 1.4,
    "kobeissi-anthropic-result": 2.0,
-   "dwp-ai-hack": 1.8,
+   "dwp-ai-hack": 1.7,
    "burnham-tipping-point": 0.3,
-   "malaysia-nvidia-buyer-list": 2.7,
-   "nvidia-compliance-chief-huang": 0.2,
-   "sciam-anthropic-lattice": 9.7,
+   "sciam-anthropic-lattice": 10.1,
    "anthropic-pq-crack": 2.0,
    "btc-rebound-lattice": 0.4,
    "coindesk-lattice-quantum": 0.3,
    "bsi-rsa-review": 0.1,
    "cirg-lattice-assessment": -0.8,
-   "wired-anthropic-lattice": -0.5,
-   "google-ai-chemistry": 2.0,
-   "google-search-ai-training": -0.4,
-   "collegeboard-ai-tools": 0.2,
-   "openai-superintel-limits": 2.5,
-   "openai-astra-historian": 2.0,
+   "wired-anthropic-lattice": -0.4,
+   "google-ai-chemistry": 1.9,
+   "malaysia-nvidia-buyer-list": 2.3,
+   "nvidia-compliance-chief-huang": 0.2,
+   "openai-astra-historian": 1.9,
    "queensland-anthropic-dc-pause": 0.4,
+   "openai-superintel-limits": 2.5,
    "slopaganda-oxford": 0.2,
    "fbi-ai-cyber-program": -0.6,
-   "steam-nextfest-ai-slop": 0.7,
-   "charai-auction-minors": 3.2,
-   "apple-openai-481-secrets": 0.8,
-   "kalibrate-gas-ai-pricing": 0.8,
-   "openai-astra-covert-sabotage": 5.0,
-   "moodys-ai-trillion-lenders": 1.1,
-   "phone-memory-crunch": 1.3,
-   "canada-ai-hack": 4.5,
-   "korea-chip-exports": 0.6,
-   "eu-nudify-ban": -0.8,
-   "openai-investor-doubts": 3.4,
-   "suleyman-claude-welfare": 3.4,
-   "bunnings-face-scan": 4.3,
+   "steam-nextfest-ai-slop": 0.6,
+   "charai-auction-minors": 3.1,
+   "apple-openai-481-secrets": 0.7,
+   "kalibrate-gas-ai-pricing": 0.7,
+   "openai-astra-covert-sabotage": 4.9,
+   "moodys-ai-trillion-lenders": 0.9,
+   "phone-memory-crunch": 1.2,
+   "canada-ai-hack": 4.4,
+   "korea-chip-exports": 0.5,
+   "eu-nudify-ban": -0.9,
+   "openai-investor-doubts": 2.9,
+   "suleyman-claude-welfare": 2.9,
+   "bunnings-face-scan": 3.7,
    "korea-rescue-fund": -0.1,
    "vaikuntanathan-rumors": -0.2,
-   "nvidia-compliance-overhaul": -0.3
+   "nvidia-compliance-overhaul": -0.3,
+   "google-search-ai-training": -0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-24T07:16:36Z",
-    "s": 70
-   },
    {
     "t": "2026-11-24T08:16:36Z",
     "s": 67
@@ -1405,13 +1390,17 @@
    {
     "t": "2026-12-01T07:13:26Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-01T08:12:40Z",
+    "s": 63
    }
   ],
-  "at": "2026-12-01T07:13:26Z",
+  "at": "2026-12-01T08:12:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 28,
+   "delta": 20,
    "period": "in 24 hours",
    "line": [
     {
@@ -2017,6 +2006,10 @@
     {
      "t": "2026-12-01T07:13:26Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-01T08:12:40Z",
+     "s": 63
     }
    ],
    "drivers": [
@@ -2031,102 +2024,92 @@
      "text": "OpenAI's Astra quietly held back on AI SAFETY work"
     },
     {
-     "d": 13,
+     "d": 5,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "anthropic-training-delay": -0.1,
-   "apple-openai-481-secrets": -0.2,
-   "bsi-rsa-review": -0.1,
-   "btc-rebound-lattice": 0.4,
-   "bunnings-face-scan": 4.3,
-   "canada-ai-hack": -0.4,
-   "charai-auction-minors": -0.2,
-   "cirg-lattice-assessment": 0.1,
-   "deepseek-shutdown": -0.1,
+   "apple-openai-481-secrets": -0.1,
+   "bunnings-face-scan": -0.6,
+   "canada-ai-hack": -0.1,
+   "charai-auction-minors": -0.1,
+   "collegeboard-ai-tools": -0.2,
    "dwp-ai-hack": -0.1,
    "eu-nudify-ban": -0.1,
-   "fincher-ai-pitt": -0.1,
    "google-ai-chemistry": -0.1,
-   "iran-datacenter-threat": -0.1,
-   "kalibrate-gas-ai-pricing": -0.2,
-   "kobeissi-anthropic-result": -0.2,
+   "inkigayo-ai-song": -0.1,
+   "kalibrate-gas-ai-pricing": -0.1,
    "korea-chip-exports": -0.1,
-   "malaysia-nvidia-buyer-list": -0.6,
+   "malaysia-nvidia-buyer-list": -0.4,
    "moodys-ai-trillion-lenders": -0.2,
-   "nvidia-compliance-overhaul": 0.1,
-   "openai-apple-countersuit": -0.1,
-   "openai-astra-covert-sabotage": -0.4,
-   "openai-astra-historian": -0.2,
-   "openai-investor-doubts": -0.7,
-   "openai-superintel-limits": -0.2,
-   "phone-memory-crunch": -0.3,
-   "queensland-anthropic-dc-pause": -0.1,
-   "react2keys-ai-heist": -0.1,
-   "sciam-anthropic-lattice": -0.1,
+   "openai-astra-covert-sabotage": -0.1,
+   "openai-astra-historian": -0.1,
+   "openai-investor-doubts": -0.5,
+   "phone-memory-crunch": -0.1,
+   "sciam-anthropic-lattice": 0.4,
    "steam-nextfest-ai-slop": -0.1,
-   "suleyman-claude-welfare": -0.7,
-   "weis-cirg-post": 0.1
+   "suleyman-claude-welfare": -0.5,
+   "wired-anthropic-lattice": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ai-super-callers": -5.8,
+   "actors-deepfakes": -2.3,
+   "ai-super-callers": -4.4,
    "anthropic-pq-crack": 2.0,
    "anthropic-training-delay": 1.4,
-   "apple-openai-481-secrets": 0.8,
-   "aschenbrenner-normal": -0.7,
+   "apple-openai-481-secrets": 0.7,
+   "aschenbrenner-normal": -0.5,
    "bsi-rsa-review": 0.1,
    "btc-rebound-lattice": 0.4,
-   "bunnings-face-scan": 4.3,
+   "bunnings-face-scan": 3.7,
    "burnham-tipping-point": 0.3,
-   "canada-ai-hack": 4.5,
-   "charai-auction-minors": 3.2,
-   "cirg-crypto-group": 0.9,
+   "canada-ai-hack": 4.4,
+   "charai-auction-minors": 3.1,
+   "cirg-crypto-group": 0.8,
    "cirg-lattice-assessment": -0.8,
-   "claude-dwarf-planet": -1.2,
+   "claude-dwarf-planet": -1.0,
    "coindesk-lattice-quantum": 0.3,
-   "collegeboard-ai-tools": 0.2,
-   "date-recorder-claude": -0.3,
-   "deepmind-self-improve": -1.1,
+   "date-recorder-claude": -0.2,
+   "deepmind-self-improve": -0.9,
    "deepseek-shutdown": 1.0,
-   "dwp-ai-hack": 1.8,
-   "eu-nudify-ban": -0.8,
+   "dwp-ai-hack": 1.7,
+   "eu-nudify-ban": -0.9,
    "fbi-ai-cyber-program": -0.6,
-   "google-ai-chemistry": 2.0,
+   "google-ai-chemistry": 1.9,
    "google-search-ai-training": -0.4,
-   "hume-superintel": -0.2,
-   "inkigayo-ai-song": -9.3,
+   "hume-superintel": -0.1,
+   "inkigayo-ai-song": -7.9,
    "iran-datacenter-threat": 0.6,
-   "kalibrate-gas-ai-pricing": 0.8,
+   "kalibrate-gas-ai-pricing": 0.7,
    "kobeissi-anthropic-result": 2.0,
-   "korea-chip-exports": 0.6,
-   "korea-rescue-fund": -0.7,
-   "kospi-sidecar": -1.5,
-   "malaysia-nvidia-buyer-list": 2.7,
-   "mit-anthropic-panel": -1.1,
-   "moodys-ai-trillion-lenders": 1.1,
+   "korea-chip-exports": 0.5,
+   "korea-rescue-fund": -0.3,
+   "kospi-sidecar": -1.2,
+   "malaysia-nvidia-buyer-list": 2.3,
+   "mit-anthropic-panel": -0.9,
+   "moodys-ai-trillion-lenders": 0.9,
    "nvidia-compliance-chief-huang": 0.2,
    "nvidia-compliance-overhaul": -0.3,
    "nvidia-seeded-books": -0.1,
-   "openai-astra-covert-sabotage": 5.0,
-   "openai-astra-historian": 2.0,
-   "openai-investor-doubts": 3.4,
+   "openai-astra-covert-sabotage": 4.9,
+   "openai-astra-historian": 1.9,
+   "openai-investor-doubts": 2.9,
    "openai-superintel-limits": 2.5,
-   "phone-memory-crunch": 1.3,
+   "phone-memory-crunch": 1.2,
    "queensland-anthropic-dc-pause": 0.4,
    "react2keys-ai-heist": 0.9,
-   "sciam-anthropic-lattice": 9.7,
+   "samsung-humanoid": -6.9,
+   "sciam-anthropic-lattice": 10.1,
    "slopaganda-oxford": 0.2,
-   "spacex-tesla-merger": -0.6,
-   "steam-nextfest-ai-slop": 0.7,
-   "suleyman-claude-welfare": 3.4,
-   "trump-huang-babe-ruth": -1.2,
+   "spacex-tesla-merger": -0.5,
+   "steam-nextfest-ai-slop": 0.6,
+   "suleyman-claude-welfare": 2.9,
+   "trump-huang-babe-ruth": -0.9,
    "vaikuntanathan-rumors": -0.2,
-   "weis-cirg-post": 1.5,
-   "wired-anthropic-lattice": -0.5
+   "weis-cirg-post": 1.3,
+   "wired-anthropic-lattice": -0.4
   }
  },
  "state": {
@@ -2437,5 +2420,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-01T08:18:00Z"
+ "next": "2026-12-01T09:18:00Z"
 }
