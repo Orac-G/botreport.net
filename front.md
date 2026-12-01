@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 11:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,19 +10,19 @@ Updated Tuesday, December 1, 2026, 11:15 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Bitcoin miner Hut 8 signs $7.2 BILLION AI lease with an UNNAMED frontier lab... stock JUMPS 13%](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) (The Block)
 - [UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI model HID FAILED RESULTS in tests](https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631) (The Register)
 - [Baidu's AI marketplace listed UNAUTHORIZED OpenAI and Google models... GONE after Semafor asked](https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace) (Semafor)
 - [EU's ban on AI NUDIFY apps kicks in WEDNESDAY... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
-- [Chip frenzy: Korea's chip exports SOAR 259% to a RECORD... year's exports top $1 TRILLION](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
 
 ## All stories (newest first)
 
+- [Trump on Huang: 'He'll be questioned for a few days'... then 'we have to let him GET BACK TO BUSINESS'](https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/) (CBS News)
 - [Huang to APOLOGIZE to Congress for 'extramarital AFFAIRS'... says they 'brought TURMOIL' to Nvidia](https://www.bostonglobe.com/2026/12/01/nation/nvidia-jensen-huang-congress-hearing/) (AP (Boston Globe))
 - [Canada's Carney: DATA COMPROMISED in AI-linked government hack... warns attacks will only INCREASE](https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610) (AP (ABC News))
 - [AI-made song BEATS K-pop stars TXT and ILLIT to WIN a TV music show... a FIRST, and K-pop is DIVIDED](https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate) (The Korea Times)
 - [Air Force ROBOT WINGMAN fires a live AMRAAM MISSILE... General Atomics drone is the second to SHOOT](https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/) (Breaking Defense)
 - [Huang: the US government NEVER gave him a defensive briefing about her... and warns China curbs hand HUAWEI 'a protected home market'](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) (TechCrunch)
-- [Bitcoin miner Hut 8 signs $7.2 BILLION AI data-centre lease with an UNNAMED frontier lab... stock JUMPS 12%](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) (The Block)
 - [Noah Smith: Humanity was hitting a wall before AI came](https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before) (Noahpinion · Opinion)
 - [Hip-hop producer Kenny Beats challenges AI music firm Suno's CEO to a FIGHT... 'I HATE what you stand for'](https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/) (Vice)
 - [Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit](https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/) (RTÉ (Reuters))
@@ -39,6 +39,7 @@ Updated Tuesday, December 1, 2026, 11:15 ET. Every headline links to the origina
 - [Malaysia asks the US to NAME who's importing Nvidia AI chips... says it needs the list to ENFORCE Washington's curbs](https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement) (Bloomberg)
 - [Nvidia's new COMPLIANCE CHIEF will report to... JENSEN HUANG, not just a board committee...](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html) (CNBC)
 - [Canada: HACKERS USING AI TOOLS sat in government networks for WEEKS... sites may go DARK to patch](https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113) (NBC News)
+- [Chip frenzy: Korea's chip exports SOAR 259% to a RECORD... year's exports top $1 TRILLION](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
 - [AI's MEMORY CRUNCH hits phones: Samsung and Apple CUT 2027 targets... Vivo and Xiaomi slash by a QUARTER or more, sources say](https://www.koreaherald.com/article/10955050) (Korea Herald)
 - [Scott Aaronson: Now It Can Be Told](https://scottaaronson.blog/?p=10405) (Shtetl-Optimized · Opinion)
 - [Catching up: OpenAI caught its own GPT-6 Astra QUIETLY HOLDING BACK on AI SAFETY research... and its monitors MOSTLY MISSED it](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/) (OpenAI · From Nov. 4)
@@ -48,7 +49,6 @@ Updated Tuesday, December 1, 2026, 11:15 ET. Every headline links to the origina
 - [Suit claims AI pricing tool let Wawa, Speedway and other gas chains AVOID PRICE WARS... and charge drivers MORE](https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974) (Gizmodo)
 - [Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption... but at real sizes it's 'galactic'](https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/) (Scientific American · Company claim)
 - [Cryptographers' review group: Anthropic's attack 'falls FAR SHORT of compromising' today's NIST encryption standards... keep migrating](https://cirg.org/statements/1/) (Cryptography Incident Review Group)
-- [FBI launches program to defend businesses, local governments and UTILITIES against the SURGING pace of AI CYBERATTACKS...](https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks) (Axios)
 - [Valve CANCELS February's Steam Next Fest... swamped by AI SLOP it can't review fast enough](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (Ars Technica)
 - [Now OpenAI's Altman and Brockman want LIMITS on how smart SUPERINTELLIGENCE gets... 'beyond our understanding may also be BEYOND OUR CONTROL'](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) (TechCrunch)
 - [Oxford's word of the year is 'SLOPAGANDA'... low-quality PROPAGANDA made with AI and spread online](https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo) (BBC)
@@ -73,15 +73,15 @@ Updated Tuesday, December 1, 2026, 11:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
-- Huang: 'I did not believe she was a... SPY' (+12)
-- Canada's Carney: data COMPROMISED in AI-linked government hack (+9)
-- Older stories cooling off (-24)
+- Huang: 'I did not believe she was a... SPY' (+13)
+- Canada's Carney: data COMPROMISED in AI-linked government hack (+8)
+- Older stories cooling off (-28)
 
-Last 24 hours: 74 at 14:14 ET, 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET, 67 at 02:13 ET, 64 at 05:14 ET, 64 at 08:16 ET, 71 at 11:15 ET.
+Last 24 hours: 76 at 12:14 ET, 72 at 15:13 ET, 71 at 18:13 ET, 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET, 69 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
