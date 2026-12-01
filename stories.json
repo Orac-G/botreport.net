@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01T02:14:24Z",
+ "updated": "2026-12-01T03:14:36Z",
  "stories": [
+  {
+   "id": "canada-ai-hack",
+   "cat": "politics",
+   "h": "Canada says HACKERS USING AI TOOLS got into government networks for WEEKS... public sites may go DARK for patches",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113",
+   "t": "2026-12-01T03:12:03Z",
+   "red": true,
+   "top": true,
+   "card": "Canada: hackers using AI tools in govt networks for WEEKS",
+   "added": "2026-12-01T03:14:37Z"
+  },
+  {
+   "id": "korea-chip-exports",
+   "cat": "business",
+   "h": "Chip frenzy: Korea's semiconductor exports SOAR 259% to a RECORD... year's exports top $1 TRILLION for the first time",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales",
+   "t": "2026-12-01T03:12:03Z",
+   "group": "korea-market",
+   "col": 1,
+   "card": "Korea's chip exports SOAR 259% to a record month",
+   "added": "2026-12-01T03:14:37Z"
+  },
   {
    "id": "phone-memory-crunch",
    "cat": "business",
@@ -286,7 +310,7 @@
    "saga": "dwp",
    "card": "UK PM: AI likely used in hack that took down benefits systems",
    "added": "2026-11-30T16:15:53Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "burnham-tipping-point",
@@ -561,17 +585,6 @@
    "col": 1
   },
   {
-   "id": "weis-cirg-post",
-   "cat": "tech",
-   "h": "Anthropic engineer's link to cryptographers' new 'INCIDENT REVIEW' group hits 1.9 MILLION views... 'NOT an Anthropic group,' he says",
-   "src": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
-   "t": "2026-11-30T00:15:15Z",
-   "saga": "science",
-   "added": "2026-11-30T00:15:36Z",
-   "col": 0
-  },
-  {
    "id": "date-recorder-claude",
    "cat": "quirky",
    "h": "Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'",
@@ -581,18 +594,6 @@
    "added": "2026-11-29T22:13:40Z",
    "card": "Suitor SECRETLY RECORDED dates, fed them to CLAUDE",
    "col": 1
-  },
-  {
-   "id": "aschenbrenner-normal",
-   "cat": "business",
-   "h": "25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/",
-   "t": "2026-11-29T21:12:00Z",
-   "group": "aschenbrenner",
-   "col": 1,
-   "card": "$30B AI loser: 2027 is the last 'a little NORMAL' year",
-   "added": "2026-11-29T21:15:03Z"
   },
   {
    "id": "op-dylan-patel-11301419",
@@ -674,61 +675,68 @@
  "meter": {
   "level": 4,
   "score": 73,
-  "delta": -1,
+  "delta": 0,
   "moves": [
    {
-    "d": 3,
-    "why": "AI's MEMORY CRUNCH hits phones: Samsung and Apple CUT 2027 targets....",
-    "id": "phone-memory-crunch"
+    "d": 10,
+    "why": "Canada says HACKERS USING AI TOOLS got into government networks for...",
+    "id": "canada-ai-hack"
+   },
+   {
+    "d": -5,
+    "why": "Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid...",
+    "id": "apple-openai-481-secrets"
+   },
+   {
+    "d": 1,
+    "why": "Chip frenzy: Korea's semiconductor exports SOAR 259% to a RECORD......",
+    "id": "korea-chip-exports"
    }
   ],
   "contrib": {
    "inkigayo-ai-song": 0.5,
-   "iran-datacenter-threat": 0.9,
-   "deepseek-shutdown": 1.4,
-   "gigabyte-nvidia-malaysia": 0.3,
-   "nvidia-board-shakeup": 0.1,
-   "nvidia-compliance-overhaul": -0.5,
-   "react2keys-ai-heist": 1.3,
-   "anthropic-training-delay": 2.0,
+   "iran-datacenter-threat": 0.8,
+   "deepseek-shutdown": 1.3,
+   "react2keys-ai-heist": 1.2,
+   "anthropic-training-delay": 1.8,
    "china-robot-export-controls": 0.1,
-   "kobeissi-anthropic-result": 2.9,
+   "kobeissi-anthropic-result": 2.6,
+   "gigabyte-nvidia-malaysia": 0.3,
+   "nvidia-compliance-overhaul": -0.4,
    "apple-siri-news-deals": 0.1,
-   "fincher-ai-pitt": 0.3,
-   "openai-apple-countersuit": 0.3,
-   "dwp-ai-hack": 2.6,
-   "burnham-tipping-point": 0.5,
-   "sciam-anthropic-lattice": 10.4,
-   "anthropic-pq-crack": 2.1,
-   "coindesk-lattice-quantum": 0.5,
+   "fincher-ai-pitt": 0.2,
+   "openai-apple-countersuit": 0.2,
+   "dwp-ai-hack": 2.3,
+   "burnham-tipping-point": 0.4,
+   "sciam-anthropic-lattice": 9.8,
+   "anthropic-pq-crack": 2.0,
+   "coindesk-lattice-quantum": 0.4,
    "bsi-rsa-review": 0.2,
-   "cirg-lattice-assessment": -1.2,
+   "cirg-lattice-assessment": -1.1,
    "wired-anthropic-lattice": -0.6,
-   "google-ai-chemistry": 2.9,
-   "google-search-ai-training": -0.5,
-   "collegeboard-ai-tools": 0.4,
-   "openai-superintel-limits": 3.6,
-   "openai-astra-historian": 2.9,
-   "queensland-anthropic-dc-pause": 1.1,
-   "slopaganda-oxford": 0.5,
+   "google-ai-chemistry": 2.6,
+   "google-search-ai-training": -0.4,
+   "collegeboard-ai-tools": 0.3,
+   "openai-superintel-limits": 3.3,
+   "openai-astra-historian": 2.6,
+   "queensland-anthropic-dc-pause": 0.9,
+   "slopaganda-oxford": 0.4,
    "fbi-ai-cyber-program": -0.6,
-   "steam-nextfest-ai-slop": 1.7,
-   "charai-auction-minors": 4.6,
-   "apple-openai-481-secrets": 6.8,
-   "kalibrate-gas-ai-pricing": 2.2,
-   "openai-astra-covert-sabotage": 7.2,
-   "moodys-ai-trillion-lenders": 2.8,
-   "phone-memory-crunch": 3.4,
+   "steam-nextfest-ai-slop": 1.4,
+   "charai-auction-minors": 4.1,
+   "apple-openai-481-secrets": 1.7,
+   "kalibrate-gas-ai-pricing": 1.7,
+   "openai-astra-covert-sabotage": 6.5,
+   "moodys-ai-trillion-lenders": 2.2,
+   "phone-memory-crunch": 2.7,
+   "canada-ai-hack": 10.4,
+   "korea-chip-exports": 1.2,
    "weis-cirg-post": -0.1,
    "korea-rescue-fund": -0.1,
    "vaikuntanathan-rumors": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-24T02:16:36Z",
-    "s": 76
-   },
    {
     "t": "2026-11-24T03:16:36Z",
     "s": 80
@@ -1380,13 +1388,17 @@
    {
     "t": "2026-12-01T02:14:21Z",
     "s": 73
+   },
+   {
+    "t": "2026-12-01T03:14:31Z",
+    "s": 73
    }
   ],
-  "at": "2026-12-01T02:14:21Z",
+  "at": "2026-12-01T03:14:31Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 34,
+   "delta": 33,
    "period": "in 24 hours",
    "line": [
     {
@@ -1972,104 +1984,115 @@
     {
      "t": "2026-12-01T02:14:21Z",
      "s": 73
+    },
+    {
+     "t": "2026-12-01T03:14:31Z",
+     "s": 73
     }
    ],
    "drivers": [
+    {
+     "d": 10,
+     "id": "canada-ai-hack",
+     "text": "Canada: hackers using AI tools in govt networks for WEEKS"
+    },
     {
      "d": 10,
      "id": "sciam-anthropic-lattice",
      "text": "Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math"
     },
     {
-     "d": 7,
-     "id": "openai-astra-covert-sabotage",
-     "text": "OpenAI's Astra quietly held back on AI SAFETY work"
-    },
-    {
-     "d": 17,
+     "d": 13,
      "text": "Everything else"
     }
    ]
   },
   "change": {
+   "anthropic-pq-crack": -0.1,
    "anthropic-training-delay": -0.2,
-   "apple-openai-481-secrets": -0.2,
-   "charai-auction-minors": -0.3,
+   "apple-openai-481-secrets": -5.1,
+   "burnham-tipping-point": -0.1,
+   "canada-ai-hack": 10.4,
+   "charai-auction-minors": -0.5,
+   "cirg-lattice-assessment": 0.1,
+   "coindesk-lattice-quantum": -0.1,
    "collegeboard-ai-tools": -0.1,
    "deepseek-shutdown": -0.1,
-   "dwp-ai-hack": -0.1,
-   "gigabyte-nvidia-malaysia": -0.1,
-   "google-ai-chemistry": -0.1,
+   "dwp-ai-hack": -0.3,
+   "fincher-ai-pitt": -0.1,
+   "google-ai-chemistry": -0.3,
+   "google-search-ai-training": 0.1,
    "iran-datacenter-threat": -0.1,
-   "kalibrate-gas-ai-pricing": -0.4,
-   "kobeissi-anthropic-result": -0.2,
-   "moodys-ai-trillion-lenders": -0.5,
-   "openai-astra-covert-sabotage": -0.5,
-   "openai-astra-historian": -0.2,
+   "kalibrate-gas-ai-pricing": -0.5,
+   "kobeissi-anthropic-result": -0.3,
+   "korea-chip-exports": 1.2,
+   "moodys-ai-trillion-lenders": -0.6,
+   "nvidia-board-shakeup": -0.1,
+   "nvidia-compliance-overhaul": 0.1,
+   "openai-apple-countersuit": -0.1,
+   "openai-astra-covert-sabotage": -0.7,
+   "openai-astra-historian": -0.3,
    "openai-superintel-limits": -0.3,
-   "phone-memory-crunch": 3.4,
+   "phone-memory-crunch": -0.7,
    "queensland-anthropic-dc-pause": -0.2,
    "react2keys-ai-heist": -0.1,
-   "sciam-anthropic-lattice": -0.1,
+   "sciam-anthropic-lattice": -0.6,
    "slopaganda-oxford": -0.1,
-   "steam-nextfest-ai-slop": -0.4,
-   "vaikuntanathan-rumors": 0.1,
-   "wired-anthropic-lattice": 0.1
+   "steam-nextfest-ai-slop": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-pq-crack": 2.1,
-   "anthropic-training-delay": 2.0,
-   "apple-openai-481-secrets": 6.8,
+   "anthropic-pq-crack": 2.0,
+   "anthropic-training-delay": 1.8,
+   "apple-openai-481-secrets": 1.7,
    "apple-siri-news-deals": 0.1,
-   "aschenbrenner-normal": -2.5,
+   "aschenbrenner-normal": -1.9,
    "bsi-rsa-review": 0.2,
-   "burnham-tipping-point": 0.5,
-   "charai-auction-minors": 4.6,
+   "burnham-tipping-point": 0.4,
+   "canada-ai-hack": 10.4,
+   "charai-auction-minors": 4.1,
    "china-robot-export-controls": 0.1,
-   "cirg-crypto-group": 1.7,
-   "cirg-lattice-assessment": -1.2,
-   "claude-dwarf-planet": -2.3,
-   "coindesk-lattice-quantum": 0.5,
-   "collegeboard-ai-tools": 0.4,
-   "date-recorder-claude": -1.0,
-   "deepmind-self-improve": -2.1,
-   "deepseek-shutdown": 1.4,
-   "dwp-ai-hack": 2.6,
+   "cirg-crypto-group": 1.5,
+   "cirg-lattice-assessment": -1.1,
+   "claude-dwarf-planet": -2.1,
+   "coindesk-lattice-quantum": 0.4,
+   "collegeboard-ai-tools": 0.3,
+   "date-recorder-claude": -0.8,
+   "deepmind-self-improve": -1.9,
+   "deepseek-shutdown": 1.3,
+   "dwp-ai-hack": 2.3,
    "fbi-ai-cyber-program": -0.6,
-   "fincher-ai-pitt": 0.3,
+   "fincher-ai-pitt": 0.2,
    "gigabyte-nvidia-malaysia": 0.3,
-   "google-ai-chemistry": 2.9,
-   "google-search-ai-training": -0.5,
-   "haley-huang-divest": -0.1,
-   "hassett-bad-hands": -0.3,
-   "hf-gguf-malware": -0.5,
-   "hume-superintel": -0.7,
+   "google-ai-chemistry": 2.6,
+   "google-search-ai-training": -0.4,
+   "hassett-bad-hands": -0.2,
+   "hume-superintel": -0.5,
    "inkigayo-ai-song": 0.5,
-   "iran-datacenter-threat": 0.9,
-   "kalibrate-gas-ai-pricing": 2.2,
+   "iran-datacenter-threat": 0.8,
+   "kalibrate-gas-ai-pricing": 1.7,
    "khanna-huang-chips": -0.1,
-   "kobeissi-anthropic-result": 2.9,
-   "korea-rescue-fund": -0.1,
-   "mit-anthropic-panel": -3.9,
-   "moodys-ai-trillion-lenders": 2.8,
-   "nvidia-board-shakeup": 0.1,
-   "nvidia-compliance-overhaul": -0.5,
-   "nvidia-seeded-books": -2.0,
-   "openai-apple-countersuit": 0.3,
-   "openai-astra-covert-sabotage": 7.2,
-   "openai-astra-historian": 2.9,
-   "openai-superintel-limits": 3.6,
-   "phone-memory-crunch": 3.4,
-   "queensland-anthropic-dc-pause": 1.1,
-   "react2keys-ai-heist": 1.3,
-   "sciam-anthropic-lattice": 10.4,
-   "slopaganda-oxford": 0.5,
-   "spacex-tesla-merger": -2.1,
-   "steam-nextfest-ai-slop": 1.7,
+   "kobeissi-anthropic-result": 2.6,
+   "korea-chip-exports": 1.2,
+   "korea-rescue-fund": -4.0,
+   "mit-anthropic-panel": -3.1,
+   "moodys-ai-trillion-lenders": 2.2,
+   "nvidia-compliance-overhaul": -0.4,
+   "nvidia-seeded-books": -1.5,
+   "openai-apple-countersuit": 0.2,
+   "openai-astra-covert-sabotage": 6.5,
+   "openai-astra-historian": 2.6,
+   "openai-superintel-limits": 3.3,
+   "phone-memory-crunch": 2.7,
+   "queensland-anthropic-dc-pause": 0.9,
+   "react2keys-ai-heist": 1.2,
+   "sciam-anthropic-lattice": 9.8,
+   "slopaganda-oxford": 0.4,
+   "spacex-tesla-merger": -1.6,
+   "steam-nextfest-ai-slop": 1.4,
    "vaikuntanathan-rumors": -0.2,
-   "weis-cirg-post": 2.6,
+   "weis-cirg-post": 2.4,
    "wired-anthropic-lattice": -0.6
   }
  },
@@ -2381,5 +2404,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-01T03:18:00Z"
+ "next": "2026-12-01T04:18:00Z"
 }
