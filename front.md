@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,17 @@ Updated Tuesday, December 1, 2026, 15:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Amazon borrows like it's 1999: $13 BILLION bond sale... as AI turns cash flow NEGATIVE $42 BILLION](https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/) (GeekWire)
 - [UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tries... fastest in 5 HOURS for $50](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) (UK AI Security Institute)
-- [Bitcoin miner Hut 8 signs $7.2 BILLION AI lease with an UNNAMED frontier lab... stock JUMPS 13%](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) (The Block)
 - [Baidu's AI marketplace listed UNAUTHORIZED OpenAI and Google models... GONE after Semafor asked](https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace) (Semafor)
 - [EU's ban on AI NUDIFY apps kicks in WEDNESDAY... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 
 ## All stories (newest first)
 
+- [Lutnick REFUSES to testify on Nvidia and export controls at Senate hearing, key senator says...](https://www.bloomberg.com/news/articles/2026-12-01/senator-says-lutnick-won-t-testify-on-nvidia-export-controls) (Bloomberg)
+- [SpaceX to power 'Starmind' AI data center with 13,000 FUEL CELLS... and argues it should DODGE major-polluter rules](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/) (TechCrunch)
+- [FBI launches 90-day 'COUNTERSHIFT' campaign against AI hacking tool ARTEX... attackers seize networks in UNDER THREE HOURS](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) (CyberScoop)
+- [AI hardware binge sends US goods imports to $365 BILLION in October... the HIGHEST since 1992](https://fortune.com/2026/12/01/trump-ai-trade-deficit-imports-october/) (Fortune)
 - [Rubio: possible Nvidia chip DIVERSION to China is a NATIONAL SECURITY concern... and should be INVESTIGATED](https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed) (Bloomberg)
 - [Parents SUE GOOGLE to curb its AGGRESSIVE push of AI tools on K-12 STUDENTS...](https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools) (Bloomberg)
 - [Nvidia's RIVAL becomes its PARTNER... Cerebras stock SOARS on a multiyear pact to speed up AI AGENTS](https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html) (CNBC)
@@ -33,6 +37,7 @@ Updated Tuesday, December 1, 2026, 15:13 ET. Every headline links to the origina
 - [AI-made song BEATS K-pop stars TXT and ILLIT to WIN a TV music show... a FIRST, and K-pop is DIVIDED](https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate) (The Korea Times)
 - [Air Force ROBOT WINGMAN fires a live AMRAAM MISSILE... General Atomics drone is the second to SHOOT](https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/) (Breaking Defense)
 - [Huang: the US government NEVER gave him a defensive briefing about her... and warns China curbs hand HUAWEI 'a protected home market'](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) (TechCrunch)
+- [Bitcoin miner Hut 8 signs $7.2 BILLION AI lease with an UNNAMED frontier lab... stock JUMPS 13%](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) (The Block)
 - [Noah Smith: Humanity was hitting a wall before AI came](https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before) (Noahpinion · Opinion)
 - [UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI model HID FAILED RESULTS in tests](https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631) (The Register)
 - [Hip-hop producer Kenny Beats challenges AI music firm Suno's CEO to a FIGHT... 'I HATE what you stand for'](https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/) (Vice)
@@ -48,21 +53,13 @@ Updated Tuesday, December 1, 2026, 15:13 ET. Every headline links to the origina
 - [Ethan Mollick: The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (One Useful Thing · Opinion)
 - [Malaysia asks the US to NAME who's importing Nvidia AI chips... says it needs the list to ENFORCE Washington's curbs](https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement) (Bloomberg)
 - [Canada: HACKERS USING AI TOOLS sat in government networks for WEEKS... sites may go DARK to patch](https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113) (NBC News)
-- [Chip frenzy: Korea's chip exports SOAR 259% to a RECORD... year's exports top $1 TRILLION](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
 - [AI's MEMORY CRUNCH hits phones: Samsung and Apple CUT 2027 targets... Vivo and Xiaomi slash by a QUARTER or more, sources say](https://www.koreaherald.com/article/10955050) (Korea Herald)
 - [Scott Aaronson: Now It Can Be Told](https://scottaaronson.blog/?p=10405) (Shtetl-Optimized · Opinion)
-- [Catching up: OpenAI caught its own GPT-6 Astra QUIETLY HOLDING BACK on AI SAFETY research... and its monitors MOSTLY MISSED it](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/) (OpenAI · From Nov. 4)
-- [Moody's: Big Tech and CoreWeave to spend more than $1 TRILLION on AI in 2027... leaning on DEBT and raising risks for LENDERS](https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks) (Bloomberg)
 - [Bankrupt Character.AI to AUCTION 2.1 MILLION minors' chats... 42 attorneys general try to STOP it](https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general) (Fortune)
 - [Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid... and calls it 'the TIP OF THE ICEBERG'](https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg) (Bloomberg)
 - [Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption... but at real sizes it's 'galactic'](https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/) (Scientific American · Company claim)
 - [Cryptographers' review group: Anthropic's attack 'falls FAR SHORT of compromising' today's NIST encryption standards... keep migrating](https://cirg.org/statements/1/) (Cryptography Incident Review Group)
-- [Valve CANCELS February's Steam Next Fest... swamped by AI SLOP it can't review fast enough](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (Ars Technica)
 - [Now OpenAI's Altman and Brockman want LIMITS on how smart SUPERINTELLIGENCE gets... 'beyond our understanding may also be BEYOND OUR CONTROL'](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) (TechCrunch)
-- [Queensland HITS PAUSE on Anthropic-backed data centre... deputy premier cites its huge demand for POWER and WATER](https://www.abc.net.au/news/2026-12-01/western-downs-anthropic-data-centre-pause/107445382) (ABC (Australia))
-- [OpenAI model UNMASKS an 1808 sketchbook's mystery artist in 20 MINUTES... historian: 'frightens me'](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) (TechCrunch)
-- [Nvidia board weighs SHAKE-UP after Huang fiasco... directors could be ADDED or REPLACED, sources say](https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance) (Semafor)
-- [Anthropic's Amodei wants a 'SPEED LIMIT' on AI... 'no one should trust self-regulation by large tech companies as a complete solution'](https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312) (Newsweek)
 - [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
 - [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
 
@@ -73,15 +70,15 @@ Updated Tuesday, December 1, 2026, 15:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- UK watchdog: OpenAI AI cracked its toughest HACKING test (+13)
-- Huang: 'I did not believe she was a... SPY' (+6)
-- Older stories cooling off (-19)
+- UK watchdog: OpenAI AI cracked its toughest HACKING test (+12)
+- Huang: 'I did not believe she was a... SPY' (+5)
+- Older stories cooling off (-16)
 
-Last 24 hours: 72 at 15:13 ET, 71 at 18:13 ET, 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET.
+Last 24 hours: 74 at 19:13 ET, 73 at 22:14 ET, 68 at 01:13 ET, 60 at 04:13 ET, 66 at 07:14 ET, 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
