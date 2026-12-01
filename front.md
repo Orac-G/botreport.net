@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, November 30, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, November 30, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Monday, November 30, 2026, 18:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Bankrupt Character.AI to AUCTION chats from 2.1 MILLION minors' accounts... 42 attorneys general try to STOP it](https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general) (Fortune)
 - [OpenAI's new model UNMASKS an 1808 sketchbook's mystery artist in 20 MINUTES... historian: it 'frightens me, quite frankly'](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) (TechCrunch)
 - [Nvidia board weighs a SHAKE-UP after the Huang fiasco... directors could be ADDED or REPLACED, sources say](https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance) (Semafor)
 - [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
-- [David Fincher DEFENDS using AI... reveals Brad Pitt was DIGITALLY ADDED to a 'Cliff Booth' scene](https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/) (The Hollywood Reporter)
 
 ## All stories (newest first)
 
+- [Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid... and calls it 'the TIP OF THE ICEBERG'](https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg) (Bloomberg)
+- [Suit claims AI pricing tool let Wawa, Speedway and other gas chains AVOID PRICE WARS... and charge drivers MORE](https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974) (Gizmodo)
 - [Cryptographers' review group: Anthropic's attack 'falls FAR SHORT of compromising' today's NIST encryption standards... keep migrating](https://cirg.org/statements/1/) (Cryptography Incident Review Group)
 - [FBI launches program to defend businesses, local governments and UTILITIES against the SURGING pace of AI CYBERATTACKS...](https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks) (Axios)
 - [Valve CANCELS February's Steam Next Fest... swamped by AI SLOP it can't review fast enough](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (Ars Technica)
@@ -38,6 +40,7 @@ Updated Monday, November 30, 2026, 18:13 ET. Every headline links to the origina
 - [Gigabyte: the Nvidia AI server reportedly found in CHINA was shipped to MALAYSIA... maker says it's a 'VICTIM'](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/) (TechCrunch)
 - [Nvidia OVERHAULS its export-control and national-security compliance... on the EVE of Huang's grilling by Congress](https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance) (Bloomberg)
 - [Apple signs up CNN, the BBC, the Washington Post and 18 more to feed SIRI's AI... as rivals get SUED by publishers](https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/) (TechCrunch)
+- [David Fincher DEFENDS using AI... reveals Brad Pitt was DIGITALLY ADDED to a 'Cliff Booth' scene](https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/) (The Hollywood Reporter)
 - [Catching up: OpenAI says Apple is trying to CRUSH its hardware ambitions... counterclaims accuse it of LEANING ON SUPPLIERS](https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/) (Ars Technica · From Nov. 27)
 - [Dylan Patel: Cybersecurity Monday: The COVID Moment Is Here](https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment) (SemiAnalysis · Opinion)
 - [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
@@ -58,10 +61,7 @@ Updated Monday, November 30, 2026, 18:13 ET. Every headline links to the origina
 - [Anthropic engineer's link to cryptographers' new 'INCIDENT REVIEW' group hits 1.9 MILLION views... 'NOT an Anthropic group,' he says](https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622) (The Block)
 - [Hedge-fund suitor SECRETLY RECORDED his dates... then fed the transcripts to CLAUDE for a 'post-date INTELLIGENCE REPORT'](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) (TechCrunch)
 - [25-year-old whose AI fund LOST an estimated $30 BILLION: 2027 will be the LAST year life feels 'a little NORMAL'...](https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/) (Fortune)
-- [Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY](https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828) (Newsweek)
-- [Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) (TorrentFreak · From Nov. 24)
 - [Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775) (NBC News (Meet the Press))
-- ['Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/) (Fortune)
 - [Amateurs with CLAUDE-written code spot a possible hidden DWARF PLANET... 365 miles wide, astronomer says 'probably real'](https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/) (Scientific American · Not yet verified)
 
 ## Quote of the Day
@@ -71,15 +71,15 @@ Updated Monday, November 30, 2026, 18:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 30 in 24 hours.**
+How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 39 in 24 hours.**
 
 What moved it:
 
-- Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math (+14)
-- OpenAI now wants LIMITS on how smart superintelligence gets (+11)
-- Everything else (+5)
+- Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math (+11)
+- OpenAI now wants LIMITS on how smart superintelligence gets (+9)
+- Everything else (+19)
 
-Last 24 hours: 41 at 18:14 ET, 39 at 21:13 ET, 40 at 00:13 ET, 43 at 03:13 ET, 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET, 71 at 18:13 ET.
+Last 24 hours: 35 at 19:15 ET, 40 at 22:13 ET, 42 at 01:13 ET, 38 at 04:14 ET, 51 at 07:15 ET, 71 at 10:15 ET, 74 at 13:13 ET, 72 at 16:13 ET, 74 at 19:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

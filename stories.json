@@ -1,6 +1,41 @@
 {
- "updated": "2026-11-30T23:13:52Z",
+ "updated": "2026-12-01T00:13:55Z",
  "stories": [
+  {
+   "id": "charai-auction-minors",
+   "cat": "politics",
+   "top": true,
+   "h": "Bankrupt Character.AI to AUCTION chats from 2.1 MILLION minors' accounts... 42 attorneys general try to STOP it",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general",
+   "t": "2026-12-01T00:11:33Z",
+   "card": "Character.AI to AUCTION 2.1M minors' chats; 42 AGs object",
+   "added": "2026-12-01T00:17:42Z"
+  },
+  {
+   "id": "apple-openai-481-secrets",
+   "cat": "business",
+   "red": true,
+   "group": "apple-openai",
+   "h": "Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid... and calls it 'the TIP OF THE ICEBERG'",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+   "t": "2026-12-01T00:11:33Z",
+   "col": 2,
+   "card": "Apple claims OpenAI STOLE at least 481 trade secrets",
+   "added": "2026-12-01T00:17:42Z"
+  },
+  {
+   "id": "kalibrate-gas-ai-pricing",
+   "cat": "business",
+   "h": "Suit claims AI pricing tool let Wawa, Speedway and other gas chains AVOID PRICE WARS... and charge drivers MORE",
+   "src": "Gizmodo",
+   "url": "https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974",
+   "t": "2026-12-01T00:11:33Z",
+   "col": 2,
+   "card": "Suit claims AI pricing tool kept gas prices HIGH",
+   "added": "2026-12-01T00:17:42Z"
+  },
   {
    "id": "sciam-anthropic-lattice",
    "cat": "tech",
@@ -291,7 +326,7 @@
    "t": "2026-11-30T15:15:36Z",
    "card": "Fincher DEFENDS AI... Brad Pitt was DIGITALLY ADDED",
    "added": "2026-11-30T15:16:01Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "openai-apple-countersuit",
@@ -303,7 +338,8 @@
    "label": "From Nov. 27",
    "col": 2,
    "card": "OpenAI: Apple is trying to CRUSH our hardware",
-   "added": "2026-11-30T15:16:01Z"
+   "added": "2026-11-30T15:16:01Z",
+   "group": "apple-openai"
   },
   {
    "id": "anthropic-training-delay",
@@ -525,34 +561,6 @@
    "added": "2026-11-29T21:15:03Z"
   },
   {
-   "id": "hume-superintel",
-   "cat": "politics",
-   "h": "Fox's Brit Hume to Trump: 'This is AMERICA'... 'no government agency can make any name' for AI MANDATORY",
-   "src": "Newsweek",
-   "url": "https://www.newsweek.com/fox-news-brit-hume-trump-ai-super-intelligence-first-amendment-12776828",
-   "t": "2026-11-29T20:11:50Z",
-   "group": "superintel",
-   "card": "Brit Hume to Trump: no agency can mandate 'SUPER INTELLIGENCE'",
-   "added": "2026-11-29T20:14:14Z",
-   "col": 2
-  },
-  {
-   "id": "nvidia-seeded-books",
-   "cat": "business",
-   "h": "Catching up: Authors' suit claims NVIDIA SEEDED pirated books over BitTorrent... and shared them with ADOBE",
-   "src": "TorrentFreak",
-   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-   "t": "2026-11-29T20:11:50Z",
-   "label": "From Nov. 24",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50689389",
-    "comments": 98
-   },
-   "card": "Suit claims Nvidia SEEDED pirated books... and shared them",
-   "col": 2,
-   "added": "2026-11-29T20:14:14Z"
-  },
-  {
    "id": "haley-huang-divest",
    "cat": "politics",
    "h": "Nikki Haley RAPS Trump's Huang rescue: a president should NEVER pick a company's boss... and Trump should 'DIVEST'",
@@ -563,17 +571,6 @@
    "card": "Haley on Trump's Huang rescue: 'you need to DIVEST'",
    "added": "2026-11-29T19:15:21Z",
    "col": 0
-  },
-  {
-   "id": "feifei-war",
-   "cat": "military",
-   "h": "'Godmother of AI' U-TURN: Fei-Fei Li once said weaponizing AI was 'DEEPLY AGAINST' her principles... now says war 'WILL be using AI'",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/",
-   "t": "2026-11-29T11:12:07Z",
-   "col": 0,
-   "card": "Fei-Fei Li U-TURN: war 'WILL be using AI'",
-   "added": "2026-11-29T11:13:43Z"
   },
   {
    "id": "claude-dwarf-planet",
@@ -658,68 +655,67 @@
  },
  "meter": {
   "level": 4,
-  "score": 71,
-  "delta": -2,
+  "score": 74,
+  "delta": 3,
   "moves": [
    {
-    "d": -16,
-    "why": "Anthropic to announce it has CRACKED encryption designed to protect...",
-    "id": "anthropic-pq-crack"
+    "d": 8,
+    "why": "Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid...",
+    "id": "apple-openai-481-secrets"
    },
    {
-    "d": 14,
-    "why": "REVEALED: Anthropic's AI found a QUANTUM attack on the math behind...",
-    "id": "sciam-anthropic-lattice"
+    "d": 6,
+    "why": "Bankrupt Character.AI to AUCTION chats from 2.1 MILLION minors' acc...",
+    "id": "charai-auction-minors"
    },
    {
-    "d": 4,
-    "why": "Valve CANCELS February's Steam Next Fest... swamped by AI SLOP it c...",
-    "id": "steam-nextfest-ai-slop"
+    "d": 3,
+    "why": "Suit claims AI pricing tool let Wawa, Speedway and other gas chains...",
+    "id": "kalibrate-gas-ai-pricing"
    }
   ],
   "contrib": {
-   "inkigayo-ai-song": 0.8,
-   "kobeissi-anthropic-result": 4.5,
-   "vaikuntanathan-rumors": -0.4,
-   "iran-datacenter-threat": 1.4,
-   "deepseek-shutdown": 2.2,
-   "gigabyte-nvidia-malaysia": 0.8,
+   "inkigayo-ai-song": 0.6,
+   "iran-datacenter-threat": 1.1,
+   "deepseek-shutdown": 1.7,
+   "gigabyte-nvidia-malaysia": 0.5,
    "nvidia-board-shakeup": 0.1,
-   "nvidia-compliance-overhaul": -0.7,
-   "react2keys-ai-heist": 2.0,
-   "anthropic-training-delay": 3.1,
-   "china-robot-export-controls": 0.2,
-   "apple-siri-news-deals": 0.2,
-   "fincher-ai-pitt": 0.6,
-   "openai-apple-countersuit": 0.6,
-   "dwp-ai-hack": 3.9,
-   "burnham-tipping-point": 0.7,
-   "sciam-anthropic-lattice": 13.8,
-   "anthropic-pq-crack": 2.7,
-   "coindesk-lattice-quantum": 0.7,
-   "bsi-rsa-review": 0.3,
-   "cirg-lattice-assessment": -1.8,
-   "wired-anthropic-lattice": -0.9,
-   "google-ai-chemistry": 4.4,
-   "google-search-ai-training": -0.6,
-   "collegeboard-ai-tools": 0.9,
-   "openai-superintel-limits": 10.6,
+   "nvidia-compliance-overhaul": -0.6,
+   "react2keys-ai-heist": 1.5,
+   "anthropic-training-delay": 2.4,
+   "china-robot-export-controls": 0.1,
+   "kobeissi-anthropic-result": 3.5,
+   "apple-siri-news-deals": 0.1,
+   "fincher-ai-pitt": 0.4,
+   "openai-apple-countersuit": 0.4,
+   "dwp-ai-hack": 3.1,
+   "burnham-tipping-point": 0.5,
+   "sciam-anthropic-lattice": 11.2,
+   "anthropic-pq-crack": 2.3,
+   "coindesk-lattice-quantum": 0.5,
+   "bsi-rsa-review": 0.2,
+   "cirg-lattice-assessment": -1.4,
+   "wired-anthropic-lattice": -0.7,
+   "google-ai-chemistry": 3.4,
+   "google-search-ai-training": -0.5,
+   "collegeboard-ai-tools": 0.6,
+   "openai-superintel-limits": 8.7,
    "amodei-five-rules": 0.1,
-   "openai-astra-historian": 4.4,
-   "queensland-anthropic-dc-pause": 2.3,
-   "slopaganda-oxford": 1.0,
+   "openai-astra-historian": 3.4,
+   "queensland-anthropic-dc-pause": 1.6,
+   "slopaganda-oxford": 0.7,
    "fbi-ai-cyber-program": -0.6,
-   "steam-nextfest-ai-slop": 3.8,
+   "steam-nextfest-ai-slop": 2.6,
+   "charai-auction-minors": 5.5,
+   "apple-openai-481-secrets": 7.7,
+   "kalibrate-gas-ai-pricing": 3.3,
    "cirg-crypto-group": -0.1,
    "weis-cirg-post": -0.1,
-   "korea-rescue-fund": -0.2
+   "korea-rescue-fund": -0.1,
+   "vaikuntanathan-rumors": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-23T23:16:36Z",
-    "s": 15
-   },
    {
     "t": "2026-11-24T00:16:36Z",
     "s": 21
@@ -1371,13 +1367,17 @@
    {
     "t": "2026-11-30T23:13:49Z",
     "s": 71
+   },
+   {
+    "t": "2026-12-01T00:13:50Z",
+    "s": 74
    }
   ],
-  "at": "2026-11-30T23:13:49Z",
+  "at": "2026-12-01T00:13:50Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 30,
+   "delta": 39,
    "period": "in 24 hours",
    "line": [
     {
@@ -1951,94 +1951,118 @@
     {
      "t": "2026-11-30T23:13:49Z",
      "s": 71
+    },
+    {
+     "t": "2026-12-01T00:13:50Z",
+     "s": 74
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 11,
      "id": "sciam-anthropic-lattice",
      "text": "Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math"
     },
     {
-     "d": 11,
+     "d": 9,
      "id": "openai-superintel-limits",
      "text": "OpenAI now wants LIMITS on how smart superintelligence gets"
     },
     {
-     "d": 5,
+     "d": 19,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "anthropic-pq-crack": -16.5,
-   "cirg-lattice-assessment": -1.8,
-   "coindesk-lattice-quantum": -1.0,
-   "collegeboard-ai-tools": -0.1,
-   "fbi-ai-cyber-program": -0.6,
-   "fincher-ai-pitt": -0.1,
-   "openai-apple-countersuit": -0.1,
-   "openai-superintel-limits": 0.6,
-   "queensland-anthropic-dc-pause": -0.3,
-   "samsung-humanoid": -0.1,
-   "sciam-anthropic-lattice": 13.8,
-   "slopaganda-oxford": -0.1,
-   "steam-nextfest-ai-slop": 3.8
+   "anthropic-pq-crack": -0.4,
+   "anthropic-training-delay": -0.7,
+   "apple-openai-481-secrets": 7.7,
+   "apple-siri-news-deals": -0.1,
+   "bsi-rsa-review": -0.1,
+   "burnham-tipping-point": -0.2,
+   "charai-auction-minors": 5.5,
+   "china-robot-export-controls": -0.1,
+   "cirg-lattice-assessment": 0.4,
+   "coindesk-lattice-quantum": -0.2,
+   "collegeboard-ai-tools": -0.3,
+   "deepseek-shutdown": -0.5,
+   "dwp-ai-hack": -0.8,
+   "fincher-ai-pitt": -0.2,
+   "gigabyte-nvidia-malaysia": -0.3,
+   "google-ai-chemistry": -1.0,
+   "google-search-ai-training": 0.1,
+   "inkigayo-ai-song": -0.2,
+   "iran-datacenter-threat": -0.3,
+   "kalibrate-gas-ai-pricing": 3.3,
+   "kobeissi-anthropic-result": -1.0,
+   "korea-rescue-fund": 0.1,
+   "nvidia-compliance-overhaul": 0.1,
+   "openai-apple-countersuit": -0.2,
+   "openai-astra-historian": -1.0,
+   "openai-superintel-limits": -1.9,
+   "queensland-anthropic-dc-pause": -0.7,
+   "react2keys-ai-heist": -0.5,
+   "sciam-anthropic-lattice": -2.6,
+   "slopaganda-oxford": -0.3,
+   "steam-nextfest-ai-slop": -1.2,
+   "vaikuntanathan-rumors": 0.1,
+   "wired-anthropic-lattice": 0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "amodei-five-rules": 0.1,
-   "anthropic-pq-crack": 2.7,
-   "anthropic-training-delay": 3.1,
-   "apple-siri-news-deals": 0.2,
-   "aschenbrenner-normal": -4.4,
-   "bsi-rsa-review": 0.3,
-   "burnham-tipping-point": 0.7,
-   "china-robot-export-controls": 0.2,
-   "cirg-crypto-group": 1.9,
-   "cirg-lattice-assessment": -1.8,
-   "claude-dwarf-planet": -3.0,
-   "coindesk-lattice-quantum": 0.7,
-   "collegeboard-ai-tools": 0.9,
-   "date-recorder-claude": -1.9,
-   "deepmind-self-improve": -2.7,
-   "deepseek-shutdown": 2.2,
-   "dwp-ai-hack": 3.9,
+   "anthropic-pq-crack": 2.3,
+   "anthropic-training-delay": 2.4,
+   "apple-openai-481-secrets": 7.7,
+   "apple-siri-news-deals": 0.1,
+   "aschenbrenner-normal": -3.7,
+   "bsi-rsa-review": 0.2,
+   "burnham-tipping-point": 0.5,
+   "charai-auction-minors": 5.5,
+   "china-robot-export-controls": 0.1,
+   "cirg-crypto-group": 1.8,
+   "cirg-lattice-assessment": -1.4,
+   "claude-dwarf-planet": -2.7,
+   "coindesk-lattice-quantum": 0.5,
+   "collegeboard-ai-tools": 0.6,
+   "date-recorder-claude": -1.6,
+   "deepmind-self-improve": -2.5,
+   "deepseek-shutdown": 1.7,
+   "dwp-ai-hack": 3.1,
    "fbi-ai-cyber-program": -0.6,
    "feifei-war": -0.4,
-   "fincher-ai-pitt": 0.6,
-   "gigabyte-nvidia-malaysia": 0.8,
-   "google-ai-chemistry": 4.4,
-   "google-search-ai-training": -0.6,
+   "fincher-ai-pitt": 0.4,
+   "gigabyte-nvidia-malaysia": 0.5,
+   "google-ai-chemistry": 3.4,
+   "google-search-ai-training": -0.5,
    "haley-huang-divest": -0.1,
-   "hassett-bad-hands": -0.6,
-   "hf-gguf-malware": -0.6,
-   "hume-superintel": -1.2,
-   "hyundai-gpu-fund": -0.1,
-   "inkigayo-ai-song": 0.8,
-   "iran-datacenter-threat": 1.4,
+   "hassett-bad-hands": -0.5,
+   "hf-gguf-malware": -0.5,
+   "hume-superintel": -1.0,
+   "inkigayo-ai-song": 0.6,
+   "iran-datacenter-threat": 1.1,
+   "kalibrate-gas-ai-pricing": 3.3,
    "khanna-huang-chips": -0.1,
-   "kobeissi-anthropic-result": 4.5,
-   "korea-rescue-fund": -0.2,
+   "kobeissi-anthropic-result": 3.5,
+   "korea-rescue-fund": -0.1,
    "mccaul-trump-huang": -0.1,
-   "mit-anthropic-panel": -7.1,
+   "mit-anthropic-panel": -5.8,
    "nvidia-board-shakeup": 0.1,
-   "nvidia-compliance-overhaul": -0.7,
-   "nvidia-seeded-books": -3.5,
-   "openai-agents-root": -0.7,
-   "openai-apple-countersuit": 0.6,
-   "openai-astra-historian": 4.4,
-   "openai-superintel-limits": 10.6,
-   "queensland-anthropic-dc-pause": 2.3,
-   "react2keys-ai-heist": 2.0,
-   "ricketts-huang-credibility": -0.1,
-   "sciam-anthropic-lattice": 13.8,
-   "slopaganda-oxford": 1.0,
-   "steam-nextfest-ai-slop": 3.8,
-   "vaikuntanathan-rumors": -0.4,
+   "nvidia-compliance-overhaul": -0.6,
+   "nvidia-seeded-books": -2.9,
+   "openai-apple-countersuit": 0.4,
+   "openai-astra-historian": 3.4,
+   "openai-superintel-limits": 8.7,
+   "queensland-anthropic-dc-pause": 1.6,
+   "react2keys-ai-heist": 1.5,
+   "sciam-anthropic-lattice": 11.2,
+   "slopaganda-oxford": 0.7,
+   "steam-nextfest-ai-slop": 2.6,
+   "vaikuntanathan-rumors": -0.3,
    "weis-cirg-post": -0.1,
-   "wired-anthropic-lattice": -0.9
+   "wired-anthropic-lattice": -0.7
   }
  },
  "state": {
@@ -2100,8 +2124,8 @@
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 47.39,
-     "chg": 7.34
+     "price": 47.96,
+     "chg": 8.63
     },
     {
      "sym": "NBIS",
@@ -2189,21 +2213,21 @@
    ]
   },
   "crypto": {
-   "asOf": "17:15 ET",
+   "asOf": "19:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59037.0,
-     "chg": -0.52
+     "price": 59421.0,
+     "chg": -1.09
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1651.09,
-     "chg": 0.88
+     "price": 1659.15,
+     "chg": 0.02
     }
    ]
   },
@@ -2303,17 +2327,37 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "15:14 ET",
+   "asOf": "19:13 ET",
    "items": [
     {
+     "key": "pm:will-rsa-2048-be-factored-by",
+     "q": "Will the RSA-2048 challenge number be factored by...?",
+     "lead": "Dec 31, 2028",
+     "p": 20,
+     "chg": null,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
+     "v24": 209400
+    },
+    {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
-     "q": "Which math problems will AI solve in 2026?",
+     "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 57,
-     "chg": 13,
+     "p": 60,
+     "chg": -9,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-     "v24": 230175
+     "v24": 196635
+    },
+    {
+     "key": "pm:largest-company-end-of-december-2026",
+     "q": "Largest Company end of December 2026?",
+     "lead": "Apple",
+     "p": 93,
+     "chg": 0,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
+     "v24": 168205
     },
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2323,31 +2367,11 @@
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-     "v24": 162427
-    },
-    {
-     "key": "pm:largest-company-end-of-december-2026",
-     "q": "Largest Company end of December 2026?",
-     "lead": "Apple",
-     "p": 94,
-     "chg": 0,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-     "v24": 84758
-    },
-    {
-     "key": "pm:ai-bubble-burst-by",
-     "q": "AI bubble burst by...?",
-     "lead": "Jun 30, 2027",
-     "p": 40,
-     "chg": 2,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/ai-bubble-burst-by",
-     "v24": 38298
+     "v24": 109983
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-01T00:18:00Z"
+ "next": "2026-12-01T01:18:00Z"
 }
