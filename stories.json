@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-01T09:13:09Z",
+ "updated": "2026-12-01T10:14:06Z",
  "stories": [
+  {
+   "id": "huang-capitol-hill",
+   "cat": "politics",
+   "lead": true,
+   "red": true,
+   "saga": "huang",
+   "h": "HUANG IN THE HOT SEAT: Nvidia chief faces CONGRESS TODAY over ties to a SUSPECTED CHINESE SPY...",
+   "sub": "Closed-door House interview, expected under oath; public Senate Banking hearing Thursday",
+   "src": "ABC News (AP)",
+   "url": "https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696",
+   "t": "2026-12-01T10:14:03Z",
+   "stack": [
+    "semafor-trump-nvidia-stake",
+    "nyt-nvidia-warning-signs",
+    "nbc-huang-trillion"
+   ],
+   "img": {
+    "src": "img/jensen-huang.jpg",
+    "alt": "Nvidia CEO Jensen Huang",
+    "credit": "Anders Eidesvik / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "card": "HUANG IN THE HOT SEAT: Congress questions him TODAY",
+   "added": "2026-12-01T10:14:15Z"
+  },
+  {
+   "id": "semafor-trump-nvidia-stake",
+   "cat": "politics",
+   "saga": "huang",
+   "shout": "TRUMP EYES A STAKE",
+   "h": "Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang",
+   "t": "2026-12-01T10:14:03Z",
+   "added": "2026-12-01T10:14:15Z"
+  },
+  {
+   "id": "nyt-nvidia-warning-signs",
+   "cat": "politics",
+   "saga": "huang",
+   "shout": "NYT: IGNORED WARNING SIGNS",
+   "h": "NYT: Nvidia IGNORED WARNING SIGNS as fears of chip smuggling to China rose...",
+   "src": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+   "t": "2026-12-01T10:14:03Z",
+   "card": "NYT: Nvidia IGNORED China smuggling WARNING SIGNS",
+   "added": "2026-12-01T10:14:15Z"
+  },
+  {
+   "id": "nbc-huang-trillion",
+   "cat": "business",
+   "saga": "huang",
+   "shout": "$1 TRILLION GONE IN A MONTH",
+   "h": "The AI boom could turn on what Huang tells Congress... Nvidia has lost about $1 TRILLION in a month",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+   "t": "2026-12-01T10:14:03Z",
+   "added": "2026-12-01T10:14:15Z"
+  },
   {
    "id": "btc-rebound-lattice",
    "cat": "business",
@@ -31,8 +90,8 @@
    "url": "https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps",
    "t": "2026-12-01T06:13:45Z",
    "card": "EU bans AI NUDIFY apps from Wednesday: fines up to 7%",
-   "col": 0,
-   "added": "2026-12-01T06:14:03Z"
+   "added": "2026-12-01T06:14:03Z",
+   "top": true
   },
   {
    "id": "openai-investor-doubts",
@@ -84,7 +143,7 @@
    "group": "huang",
    "card": "Nvidia's new compliance chief will answer to Huang himself",
    "added": "2026-12-01T04:13:45Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "canada-ai-hack",
@@ -182,19 +241,12 @@
   {
    "id": "sciam-anthropic-lattice",
    "cat": "tech",
-   "lead": true,
    "saga": "crypto-break",
    "label": "Company claim",
-   "h": "REVEALED: Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption...",
-   "sub": "Scientific American: it solves a 14-year-old lattice problem, but the attack is 'galactic', slower than brute force at real sizes",
+   "h": "Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption... but at real sizes it's 'galactic'",
    "src": "Scientific American",
    "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
    "t": "2026-11-30T23:13:39Z",
-   "stack": [
-    "cirg-lattice-assessment",
-    "coindesk-lattice-quantum",
-    "wired-anthropic-lattice"
-   ],
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50707834",
     "comments": 315
@@ -206,7 +258,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
    },
    "card": "Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math",
-   "added": "2026-11-30T23:13:54Z"
+   "added": "2026-11-30T23:13:54Z",
+   "col": 0
   },
   {
    "id": "cirg-lattice-assessment",
@@ -216,8 +269,8 @@
    "src": "Cryptography Incident Review Group",
    "url": "https://cirg.org/statements/1/",
    "t": "2026-11-30T23:13:39Z",
-   "shout": "'FALLS FAR SHORT'",
-   "added": "2026-11-30T23:13:54Z"
+   "added": "2026-11-30T23:13:54Z",
+   "col": 0
   },
   {
    "id": "fbi-ai-cyber-program",
@@ -248,13 +301,13 @@
    "src": "CoinDesk",
    "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
    "t": "2026-11-30T21:11:42Z",
-   "shout": "A QUANTUM ATTACK ON LATTICES",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50701252",
     "comments": 753
    },
    "card": "Aaronson: Claude's result is a QUANTUM attack on lattices",
-   "added": "2026-11-30T21:13:45Z"
+   "added": "2026-11-30T21:13:45Z",
+   "col": 0
   },
   {
    "id": "queensland-anthropic-dc-pause",
@@ -433,17 +486,6 @@
    "added": "2026-11-30T16:15:53Z"
   },
   {
-   "id": "nvidia-compliance-overhaul",
-   "cat": "politics",
-   "h": "Nvidia OVERHAULS its export-control and national-security compliance... on the EVE of Huang's grilling by Congress",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance",
-   "t": "2026-11-30T15:15:36Z",
-   "group": "huang",
-   "col": 0,
-   "added": "2026-11-30T15:16:01Z"
-  },
-  {
    "id": "apple-siri-news-deals",
    "cat": "business",
    "h": "Apple signs up CNN, the BBC, the Washington Post and 18 more to feed SIRI's AI... as rivals get SUED by publishers",
@@ -459,17 +501,6 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Tim_Cook_in_New_York_City_-_2026_(cropped).jpg"
    },
    "added": "2026-11-30T15:16:01Z"
-  },
-  {
-   "id": "fincher-ai-pitt",
-   "cat": "quirky",
-   "h": "David Fincher DEFENDS using AI... reveals Brad Pitt was DIGITALLY ADDED to a 'Cliff Booth' scene",
-   "src": "The Hollywood Reporter",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/",
-   "t": "2026-11-30T15:15:36Z",
-   "card": "Fincher DEFENDS AI... Brad Pitt was DIGITALLY ADDED",
-   "added": "2026-11-30T15:16:01Z",
-   "col": 0
   },
   {
    "id": "openai-apple-countersuit",
@@ -509,24 +540,6 @@
    "added": "2026-11-30T14:17:21Z"
   },
   {
-   "id": "huang-congress-week",
-   "cat": "politics",
-   "h": "Nvidia's Huang faces Congress this week over ties to a SUSPECTED CHINESE SPY... 'What information went from you to Alice Huang...'",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-   "t": "2026-11-30T12:13:20Z",
-   "group": "huang",
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
-   "card": "HUANG IN THE HOT SEAT: Congress to grill him over spy ties",
-   "added": "2026-11-30T12:16:12Z",
-   "col": 0
-  },
-  {
    "id": "react2keys-ai-heist",
    "cat": "tech",
    "h": "AI-powered hackers STOLE 50,000 CREDENTIALS from 400 organizations... and billed victims for CLAUDE, researchers say",
@@ -559,18 +572,6 @@
    "card": "Iran threatens US AI data centres if the war resumes",
    "added": "2026-11-30T10:14:23Z",
    "col": 2
-  },
-  {
-   "id": "vaikuntanathan-rumors",
-   "cat": "tech",
-   "h": "MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...",
-   "src": "Notebookcheck",
-   "url": "https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html",
-   "t": "2026-11-30T09:11:52Z",
-   "saga": "science",
-   "added": "2026-11-30T09:14:31Z",
-   "col": 1,
-   "card": "MIT cryptographer: some AI-break rumors 'FLAT OUT WRONG'"
   },
   {
    "id": "actors-deepfakes",
@@ -608,17 +609,6 @@
    "added": "2026-11-30T14:19:14Z"
   },
   {
-   "id": "wired-anthropic-lattice",
-   "cat": "tech",
-   "h": "Wired: Anthropic PROBABLY DIDN'T break today's encryption... but its result could pose a POST-QUANTUM threat",
-   "src": "Wired",
-   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-   "t": "2026-11-30T18:13:36Z",
-   "card": "Wired: Anthropic probably didn't break encryption... yet",
-   "added": "2026-11-30T18:13:48Z",
-   "shout": "WIRED: NOT TODAY'S ENCRYPTION"
-  },
-  {
    "id": "nvidia-israel-ai-factory",
    "cat": "business",
    "h": "Nvidia pours 200,000+ AI CHIPS into ISRAEL... 'massive' AI factory build-out through 2030",
@@ -627,18 +617,6 @@
    "t": "2026-11-30T18:13:36Z",
    "card": "Nvidia: 200,000+ AI chips headed for Israel by 2030",
    "col": 2,
-   "added": "2026-11-30T18:13:48Z"
-  },
-  {
-   "id": "huang-intel-dropped",
-   "cat": "politics",
-   "h": "House INTEL committee DROPPED from Jensen Huang's grilling... he still faces TWO committees Tuesday",
-   "src": "Business Insider",
-   "url": "https://www.businessinsider.com/house-intel-committee-dropped-from-jensen-huang-hearing-2026-11",
-   "t": "2026-11-30T18:13:36Z",
-   "group": "huang",
-   "card": "Intel committee DROPS OUT of Huang's Tuesday grilling",
-   "col": 0,
    "added": "2026-11-30T18:13:48Z"
   },
   {
@@ -686,62 +664,71 @@
  },
  "meter": {
   "level": 4,
-  "score": 60,
-  "delta": -3,
+  "score": 64,
+  "delta": 4,
   "moves": [
    {
-    "d": -1,
-    "why": "Australia's biggest hardware chain to SCAN SHOPPERS' FACES... Bunni...",
-    "id": "bunnings-face-scan"
+    "d": 17,
+    "why": "HUANG IN THE HOT SEAT: Nvidia chief faces CONGRESS TODAY over ties...",
+    "id": "huang-capitol-hill"
+   },
+   {
+    "d": -10,
+    "why": "Anthropic's AI found a QUANTUM attack on the math behind 'quantum-s...",
+    "id": "sciam-anthropic-lattice"
+   },
+   {
+    "d": 5,
+    "why": "Anthropic to announce it has CRACKED encryption designed to protect...",
+    "id": "anthropic-pq-crack"
    }
   ],
   "contrib": {
    "inkigayo-ai-song": 0.3,
-   "iran-datacenter-threat": 0.6,
-   "deepseek-shutdown": 0.9,
-   "react2keys-ai-heist": 0.8,
-   "anthropic-training-delay": 1.3,
-   "kobeissi-anthropic-result": 1.9,
-   "dwp-ai-hack": 1.6,
-   "burnham-tipping-point": 0.3,
-   "sciam-anthropic-lattice": 10.4,
-   "anthropic-pq-crack": 2.0,
-   "btc-rebound-lattice": 0.3,
-   "coindesk-lattice-quantum": 0.3,
+   "iran-datacenter-threat": 0.5,
+   "deepseek-shutdown": 0.7,
+   "react2keys-ai-heist": 0.7,
+   "anthropic-training-delay": 1.1,
+   "kobeissi-anthropic-result": 1.5,
+   "dwp-ai-hack": 1.3,
+   "burnham-tipping-point": 0.2,
+   "anthropic-pq-crack": 7.1,
+   "sciam-anthropic-lattice": 0.7,
+   "coindesk-lattice-quantum": 0.2,
+   "btc-rebound-lattice": 0.2,
    "bsi-rsa-review": 0.1,
-   "cirg-lattice-assessment": -0.8,
-   "wired-anthropic-lattice": -0.4,
-   "google-ai-chemistry": 1.8,
-   "malaysia-nvidia-buyer-list": 2.0,
-   "nvidia-compliance-chief-huang": 0.1,
-   "openai-astra-historian": 1.9,
-   "queensland-anthropic-dc-pause": 0.3,
-   "openai-superintel-limits": 2.3,
+   "cirg-lattice-assessment": -0.6,
+   "google-ai-chemistry": 1.5,
+   "huang-capitol-hill": 16.8,
+   "nyt-nvidia-warning-signs": 1.1,
+   "semafor-trump-nvidia-stake": 0.5,
+   "nbc-huang-trillion": 0.2,
+   "malaysia-nvidia-buyer-list": 0.1,
+   "openai-astra-historian": 1.5,
+   "queensland-anthropic-dc-pause": 0.2,
+   "openai-superintel-limits": 1.9,
    "slopaganda-oxford": 0.1,
-   "fbi-ai-cyber-program": -0.6,
-   "steam-nextfest-ai-slop": 0.5,
-   "charai-auction-minors": 2.9,
-   "apple-openai-481-secrets": 0.6,
-   "kalibrate-gas-ai-pricing": 0.6,
-   "openai-astra-covert-sabotage": 4.6,
-   "moodys-ai-trillion-lenders": 0.8,
-   "phone-memory-crunch": 1.0,
-   "canada-ai-hack": 4.2,
-   "korea-chip-exports": 0.4,
-   "eu-nudify-ban": -0.9,
-   "openai-investor-doubts": 2.5,
-   "suleyman-claude-welfare": 2.5,
-   "bunnings-face-scan": 3.1,
-   "vaikuntanathan-rumors": -0.2,
+   "fbi-ai-cyber-program": -0.5,
+   "steam-nextfest-ai-slop": 0.4,
+   "charai-auction-minors": 2.4,
+   "apple-openai-481-secrets": 0.4,
+   "kalibrate-gas-ai-pricing": 0.4,
+   "openai-astra-covert-sabotage": 3.8,
+   "moodys-ai-trillion-lenders": 0.6,
+   "phone-memory-crunch": 0.7,
+   "canada-ai-hack": 3.4,
+   "korea-chip-exports": 0.3,
+   "eu-nudify-ban": -0.8,
+   "openai-investor-doubts": 1.8,
+   "suleyman-claude-welfare": 1.8,
+   "bunnings-face-scan": 2.3,
+   "vaikuntanathan-rumors": -0.1,
    "nvidia-compliance-overhaul": -0.3,
-   "google-search-ai-training": -0.4
+   "google-search-ai-training": -0.3,
+   "wired-anthropic-lattice": -0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-24T09:16:36Z",
-    "s": 64
-   },
    {
     "t": "2026-11-24T10:16:36Z",
     "s": 61
@@ -1393,13 +1380,17 @@
    {
     "t": "2026-12-01T09:13:09Z",
     "s": 60
+   },
+   {
+    "t": "2026-12-01T10:14:06Z",
+    "s": 64
    }
   ],
-  "at": "2026-12-01T09:13:09Z",
+  "at": "2026-12-01T10:14:06Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 22,
+   "delta": 21,
    "period": "in 24 hours",
    "line": [
     {
@@ -2013,109 +2004,129 @@
     {
      "t": "2026-12-01T09:13:09Z",
      "s": 60
+    },
+    {
+     "t": "2026-12-01T10:14:06Z",
+     "s": 64
     }
    ],
    "drivers": [
     {
-     "d": 10,
-     "id": "sciam-anthropic-lattice",
-     "text": "Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math"
-    },
-    {
-     "d": 5,
-     "id": "openai-astra-covert-sabotage",
-     "text": "OpenAI's Astra quietly held back on AI SAFETY work"
+     "d": 17,
+     "id": "huang-capitol-hill",
+     "text": "HUANG IN THE HOT SEAT: Congress questions him TODAY"
     },
     {
      "d": 7,
-     "text": "Everything else"
+     "id": "anthropic-pq-crack",
+     "text": "Anthropic to announce it CRACKED quantum-proof encryption"
+    },
+    {
+     "d": -3,
+     "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-training-delay": -0.1,
-   "apple-openai-481-secrets": -0.1,
+   "anthropic-pq-crack": 5.1,
+   "anthropic-training-delay": -0.2,
+   "apple-openai-481-secrets": -0.2,
    "btc-rebound-lattice": -0.1,
-   "bunnings-face-scan": -0.6,
-   "canada-ai-hack": -0.2,
-   "charai-auction-minors": -0.2,
-   "deepseek-shutdown": -0.1,
-   "dwp-ai-hack": -0.1,
-   "google-ai-chemistry": -0.1,
-   "kalibrate-gas-ai-pricing": -0.1,
-   "kobeissi-anthropic-result": -0.1,
+   "bunnings-face-scan": -0.8,
+   "burnham-tipping-point": -0.1,
+   "canada-ai-hack": -0.8,
+   "charai-auction-minors": -0.5,
+   "cirg-lattice-assessment": 0.2,
+   "coindesk-lattice-quantum": -0.1,
+   "deepseek-shutdown": -0.2,
+   "dwp-ai-hack": -0.3,
+   "eu-nudify-ban": 0.1,
+   "fbi-ai-cyber-program": 0.1,
+   "google-ai-chemistry": -0.3,
+   "google-search-ai-training": 0.1,
+   "huang-capitol-hill": 16.8,
+   "iran-datacenter-threat": -0.1,
+   "kalibrate-gas-ai-pricing": -0.2,
+   "kobeissi-anthropic-result": -0.4,
    "korea-chip-exports": -0.1,
-   "korea-rescue-fund": 0.1,
-   "malaysia-nvidia-buyer-list": -0.3,
-   "moodys-ai-trillion-lenders": -0.1,
+   "malaysia-nvidia-buyer-list": -1.9,
+   "moodys-ai-trillion-lenders": -0.2,
+   "nbc-huang-trillion": 0.2,
    "nvidia-compliance-chief-huang": -0.1,
-   "openai-astra-covert-sabotage": -0.3,
-   "openai-investor-doubts": -0.4,
-   "openai-superintel-limits": -0.2,
-   "phone-memory-crunch": -0.2,
+   "nyt-nvidia-warning-signs": 1.1,
+   "openai-astra-covert-sabotage": -0.8,
+   "openai-astra-historian": -0.4,
+   "openai-investor-doubts": -0.7,
+   "openai-superintel-limits": -0.4,
+   "phone-memory-crunch": -0.3,
    "queensland-anthropic-dc-pause": -0.1,
    "react2keys-ai-heist": -0.1,
-   "sciam-anthropic-lattice": 0.3,
-   "slopaganda-oxford": -0.1,
+   "sciam-anthropic-lattice": -9.7,
+   "semafor-trump-nvidia-stake": 0.5,
    "steam-nextfest-ai-slop": -0.1,
-   "suleyman-claude-welfare": -0.4
+   "suleyman-claude-welfare": -0.7,
+   "vaikuntanathan-rumors": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": -1.9,
-   "ai-super-callers": -3.7,
-   "anthropic-pq-crack": 2.0,
-   "anthropic-training-delay": 1.3,
-   "apple-openai-481-secrets": 0.6,
-   "aschenbrenner-normal": -0.5,
+   "actors-deepfakes": -1.4,
+   "ai-super-callers": -2.7,
+   "anthropic-pq-crack": 7.1,
+   "anthropic-training-delay": 1.1,
+   "apple-openai-481-secrets": 0.4,
+   "aschenbrenner-normal": -0.3,
    "bsi-rsa-review": 0.1,
-   "btc-rebound-lattice": 0.3,
-   "bunnings-face-scan": 3.1,
-   "burnham-tipping-point": 0.3,
-   "canada-ai-hack": 4.2,
-   "charai-auction-minors": 2.9,
-   "cirg-crypto-group": 0.7,
-   "cirg-lattice-assessment": -0.8,
-   "claude-dwarf-planet": -1.0,
-   "coindesk-lattice-quantum": 0.3,
-   "date-recorder-claude": -0.2,
-   "deepmind-self-improve": -0.9,
-   "deepseek-shutdown": 0.9,
-   "dwp-ai-hack": 1.6,
-   "eu-nudify-ban": -0.9,
-   "fbi-ai-cyber-program": -0.6,
-   "google-ai-chemistry": 1.8,
-   "google-search-ai-training": -0.4,
+   "btc-rebound-lattice": 0.2,
+   "bunnings-face-scan": 2.3,
+   "burnham-tipping-point": 0.2,
+   "canada-ai-hack": 3.4,
+   "charai-auction-minors": 2.4,
+   "cirg-crypto-group": 0.6,
+   "cirg-lattice-assessment": -0.6,
+   "claude-dwarf-planet": -0.8,
+   "coindesk-lattice-quantum": 0.2,
+   "date-recorder-claude": -0.1,
+   "deepmind-self-improve": -0.7,
+   "deepseek-shutdown": 0.7,
+   "dwp-ai-hack": 1.3,
+   "eu-nudify-ban": -0.8,
+   "fbi-ai-cyber-program": -0.5,
+   "google-ai-chemistry": 1.5,
+   "google-search-ai-training": -0.3,
+   "huang-capitol-hill": 16.8,
    "hume-superintel": -0.1,
-   "inkigayo-ai-song": -7.4,
-   "iran-datacenter-threat": 0.6,
-   "kalibrate-gas-ai-pricing": 0.6,
-   "kobeissi-anthropic-result": 1.9,
-   "korea-chip-exports": 0.4,
-   "kospi-sidecar": -1.0,
-   "malaysia-nvidia-buyer-list": 2.0,
-   "mit-anthropic-panel": -0.2,
-   "moodys-ai-trillion-lenders": 0.8,
-   "nvidia-compliance-chief-huang": 0.1,
+   "inkigayo-ai-song": -6.2,
+   "iran-datacenter-threat": -11.0,
+   "kalibrate-gas-ai-pricing": 0.4,
+   "kobeissi-anthropic-result": 1.5,
+   "korea-chip-exports": 0.3,
+   "korea-rescue-fund": 0.2,
+   "kospi-sidecar": -0.7,
+   "malaysia-nvidia-buyer-list": 0.1,
+   "mit-anthropic-panel": -0.1,
+   "moodys-ai-trillion-lenders": 0.6,
+   "nbc-huang-trillion": 0.2,
    "nvidia-compliance-overhaul": -0.3,
    "nvidia-seeded-books": -0.1,
-   "openai-astra-covert-sabotage": 4.6,
-   "openai-astra-historian": 1.9,
-   "openai-investor-doubts": 2.5,
-   "openai-superintel-limits": 2.3,
-   "phone-memory-crunch": 1.0,
-   "queensland-anthropic-dc-pause": 0.3,
-   "react2keys-ai-heist": 0.8,
-   "samsung-humanoid": -5.8,
-   "sciam-anthropic-lattice": 10.4,
+   "nyt-nvidia-warning-signs": 1.1,
+   "openai-astra-covert-sabotage": 3.8,
+   "openai-astra-historian": 1.5,
+   "openai-investor-doubts": 1.8,
+   "openai-superintel-limits": 1.9,
+   "phone-memory-crunch": 0.7,
+   "queensland-anthropic-dc-pause": 0.2,
+   "react2keys-ai-heist": 0.7,
+   "samsung-humanoid": -4.3,
+   "sciam-anthropic-lattice": 0.7,
+   "semafor-trump-nvidia-stake": 0.5,
    "slopaganda-oxford": 0.1,
-   "spacex-tesla-merger": -0.4,
-   "steam-nextfest-ai-slop": 0.5,
-   "suleyman-claude-welfare": 2.5,
-   "trump-huang-babe-ruth": -0.8,
-   "vaikuntanathan-rumors": 1.0,
-   "weis-cirg-post": 1.3,
+   "spacex-tesla-merger": -0.3,
+   "steam-nextfest-ai-slop": 0.4,
+   "suleyman-claude-welfare": 1.8,
+   "trump-huang-babe-ruth": -0.6,
+   "vaikuntanathan-rumors": 1.2,
+   "weis-cirg-post": 1.1,
    "wired-anthropic-lattice": -0.4
   }
  },
@@ -2427,5 +2438,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-01T10:18:00Z"
+ "next": "2026-12-01T11:18:00Z"
 }
