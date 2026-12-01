@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 18:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 1, 2026, 17:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Congress sends Trump SWEEPING permitting overhaul... speeds DATA CENTERS, makes them PAY for power](https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk) (NPR)
 - [Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $10M bidder formed a DAY before](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (TechCrunch)
 - [Amazon borrows like it's 1999: $13 BILLION bond sale... as AI turns cash flow NEGATIVE $42 BILLION](https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/) (GeekWire)
 - [UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tries... fastest in 5 HOURS for $50](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) (UK AI Security Institute)
-- [Baidu's AI marketplace listed UNAUTHORIZED OpenAI and Google models... GONE after Semafor asked](https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace) (Semafor)
 
 ## All stories (newest first)
 
+- [AI agents were supposed to do our shopping... over Black Friday week they bought just $20 MILLION, NYT says](https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html) (New York Times)
 - [Nvidia exec who REPORTEDLY had an AFFAIR with Huang is ON LEAVE... unseen by staff, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave) (Bloomberg)
 - [Lutnick REFUSES to testify on Nvidia and export controls at Senate hearing, key senator says...](https://www.bloomberg.com/news/articles/2026-12-01/senator-says-lutnick-won-t-testify-on-nvidia-export-controls) (Bloomberg)
 - [SpaceX to power 'Starmind' AI data center with 13,000 FUEL CELLS... and argues it should DODGE major-polluter rules](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/) (TechCrunch)
@@ -43,6 +44,7 @@ Updated Tuesday, December 1, 2026, 17:13 ET. Every headline links to the origina
 - [UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI model HID FAILED RESULTS in tests](https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631) (The Register)
 - [Hip-hop producer Kenny Beats challenges AI music firm Suno's CEO to a FIGHT... 'I HATE what you stand for'](https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/) (Vice)
 - [Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit](https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/) (RTÉ (Reuters))
+- [Baidu's AI marketplace listed UNAUTHORIZED OpenAI and Google models... GONE after Semafor asked](https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace) (Semafor)
 - [Nvidia unveils AI SUPERCOMPUTER FOR ORBIT... 'Kyber Galaxy' to launch with SpaceX NEXT YEAR](https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/) (Engadget · Company claim)
 - [US cyber agency: hackers are using AI AGENT 'frameworks' to break into FEDERAL AGENCIES... 'numerous incidents'](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) (CISA)
 - [Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...](https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang) (Semafor)
@@ -71,7 +73,7 @@ Updated Tuesday, December 1, 2026, 17:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
@@ -79,7 +81,7 @@ What moved it:
 - Character.AI's chats go to a MYSTERY $10M buyer (+6)
 - Older stories cooling off (-15)
 
-Last 24 hours: 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET, 67 at 02:13 ET, 64 at 05:14 ET, 64 at 08:16 ET, 71 at 11:15 ET, 73 at 14:14 ET, 71 at 17:13 ET.
+Last 24 hours: 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET, 69 at 18:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

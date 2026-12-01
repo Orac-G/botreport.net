@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-01T22:13:51Z",
+ "updated": "2026-12-01T23:14:32Z",
  "stories": [
+  {
+   "id": "baaja-permitting-law",
+   "cat": "politics",
+   "h": "Congress sends Trump SWEEPING permitting overhaul... speeds DATA CENTERS, makes them PAY for power",
+   "src": "NPR",
+   "url": "https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk",
+   "t": "2026-12-01T23:12:28Z",
+   "top": true,
+   "card": "Congress fast-tracks DATA CENTERS... and makes them PAY",
+   "added": "2026-12-01T23:14:40Z"
+  },
+  {
+   "id": "nyt-agents-black-friday",
+   "cat": "business",
+   "h": "AI agents were supposed to do our shopping... over Black Friday week they bought just $20 MILLION, NYT says",
+   "src": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+   "t": "2026-12-01T23:12:28Z",
+   "col": 0,
+   "card": "AI shopping agents FLOP: just $20M on Black Friday, NYT says",
+   "added": "2026-12-01T23:14:40Z"
+  },
   {
    "id": "charai-mystery-buyer",
    "cat": "politics",
@@ -359,13 +381,13 @@
   {
    "id": "semafor-baidu-bootleg-models",
    "cat": "business",
-   "top": true,
    "h": "Baidu's AI marketplace listed UNAUTHORIZED OpenAI and Google models... GONE after Semafor asked",
    "src": "Semafor",
    "url": "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace",
    "t": "2026-12-01T12:14:37Z",
    "card": "Baidu listed UNAUTHORIZED OpenAI and Google models",
-   "added": "2026-12-01T12:15:19Z"
+   "added": "2026-12-01T12:15:19Z",
+   "col": 1
   },
   {
    "id": "nvidia-kyber-galaxy-space",
@@ -664,34 +686,32 @@
  },
  "meter": {
   "level": 4,
-  "score": 71,
+  "score": 69,
   "delta": -2,
   "moves": [
    {
-    "d": 6,
-    "why": "Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $...",
-    "id": "charai-mystery-buyer"
+    "d": 1,
+    "why": "Congress sends Trump SWEEPING permitting overhaul... speeds DATA CE...",
+    "id": "baaja-permitting-law"
    },
    {
-    "d": -5,
-    "why": "UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tr...",
-    "id": "aisi-zero-energy"
+    "d": 1,
+    "why": "AI agents were supposed to do our shopping... over Black Friday wee...",
+    "id": "nyt-agents-black-friday"
    }
   ],
   "contrib": {
-   "dwp-ai-hack": 0.3,
    "anthropic-pq-crack": 2.9,
-   "sciam-anthropic-lattice": 0.2,
-   "google-ai-chemistry": 0.3,
+   "sciam-anthropic-lattice": 0.1,
    "openai-astra-historian": 0.3,
    "openai-superintel-limits": 0.4,
    "charai-auction-minors": 0.5,
-   "openai-astra-covert-sabotage": 0.8,
+   "openai-astra-covert-sabotage": 0.7,
    "canada-ai-hack": 0.7,
-   "cnbc-huang-statement": 5.6,
-   "lutnick-skips-hearing": 0.7,
-   "rubio-nvidia-diversion": 0.2,
+   "cnbc-huang-statement": 5.9,
+   "lutnick-skips-hearing": 0.6,
    "reuters-megaspeed-13bn": 0.2,
+   "rubio-nvidia-diversion": 0.2,
    "nvidia-kyber-galaxy-space": 0.2,
    "nyt-huang-servers-china": 0.2,
    "nvidia-vp-on-leave": 0.1,
@@ -699,26 +719,27 @@
    "cerebras-inference-pact": 0.1,
    "techcrunch-huang-no-briefing": 0.1,
    "cisa-agentic-hacks": 1.7,
-   "semafor-baidu-bootleg-models": 2.0,
-   "aisi-control-warning": 3.5,
+   "semafor-baidu-bootleg-models": 1.9,
+   "aisi-control-warning": 3.3,
    "kenny-beats-suno-fight": 0.2,
    "hut8-frontier-lab-lease": 0.2,
-   "carney-data-compromised": 0.9,
-   "kpop-ai-song-inkigayo": 3.1,
-   "ga-cca-live-shot": 0.9,
-   "aisi-zero-energy": 7.1,
-   "boeing-ghost-bat-bomb": 1.5,
-   "amazon-ergo": 1.5,
-   "lawyer-ai-mid-hearing": 1.5,
-   "grayswan-agents-cheat": 4.4,
-   "openai-cash-burn-45bn": 1.9,
-   "google-parents-k12-suit": 2.4,
-   "amazon-13bn-convertible": 3.0,
-   "spacex-starmind-fuel-cells": 3.0,
-   "fbi-countershift-artex": 1.3,
-   "ai-imports-record": 1.0,
-   "charai-mystery-buyer": 6.2,
-   "google-search-ai-training": -0.1,
+   "carney-data-compromised": 0.8,
+   "kpop-ai-song-inkigayo": 3.0,
+   "ga-cca-live-shot": 0.8,
+   "aisi-zero-energy": 6.8,
+   "boeing-ghost-bat-bomb": 1.3,
+   "amazon-ergo": 1.3,
+   "lawyer-ai-mid-hearing": 1.3,
+   "grayswan-agents-cheat": 4.2,
+   "openai-cash-burn-45bn": 1.6,
+   "google-parents-k12-suit": 2.0,
+   "amazon-13bn-convertible": 2.5,
+   "spacex-starmind-fuel-cells": 2.5,
+   "fbi-countershift-artex": 0.9,
+   "ai-imports-record": 0.8,
+   "charai-mystery-buyer": 6.0,
+   "baaja-permitting-law": 1.3,
+   "nyt-agents-black-friday": 1.3,
    "wired-anthropic-lattice": -0.1,
    "cirg-lattice-assessment": -0.1,
    "fbi-ai-cyber-program": -0.1,
@@ -726,10 +747,6 @@
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-24T23:11:31Z",
-    "s": 64
-   },
    {
     "t": "2026-11-25T00:10:51Z",
     "s": 62
@@ -1377,19 +1394,19 @@
    {
     "t": "2026-12-01T22:13:45Z",
     "s": 71
+   },
+   {
+    "t": "2026-12-01T23:14:32Z",
+    "s": 69
    }
   ],
-  "at": "2026-12-01T22:13:45Z",
+  "at": "2026-12-01T23:14:32Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-24T23:11:31Z",
-     "s": 64
-    },
     {
      "t": "2026-11-25T00:10:51Z",
      "s": 62
@@ -2037,6 +2054,10 @@
     {
      "t": "2026-12-01T22:13:45Z",
      "s": 71
+    },
+    {
+     "t": "2026-12-01T23:14:32Z",
+     "s": 69
     }
    ],
    "drivers": [
@@ -2057,108 +2078,107 @@
    ]
   },
   "change": {
-   "ai-imports-record": -0.1,
-   "aisi-control-warning": -0.1,
-   "aisi-zero-energy": -4.8,
-   "amazon-13bn-convertible": -0.4,
+   "ai-imports-record": -0.2,
+   "aisi-control-warning": -0.2,
+   "aisi-zero-energy": -0.3,
+   "amazon-13bn-convertible": -0.5,
    "amazon-ergo": -0.2,
-   "anthropic-pq-crack": 0.1,
+   "baaja-permitting-law": 1.3,
    "boeing-ghost-bat-bomb": -0.2,
-   "bunnings-face-scan": -0.1,
-   "burnham-tipping-point": -0.1,
-   "carney-data-compromised": -0.2,
-   "charai-mystery-buyer": 6.2,
-   "cisa-agentic-hacks": -0.1,
+   "carney-data-compromised": -0.1,
+   "charai-mystery-buyer": -0.2,
    "cnbc-huang-statement": 0.3,
+   "dwp-ai-hack": -0.3,
    "fbi-countershift-artex": -0.4,
-   "ga-cca-live-shot": -0.2,
-   "google-parents-k12-suit": -0.3,
-   "grayswan-agents-cheat": -0.1,
-   "hut8-frontier-lab-lease": -0.1,
-   "kobeissi-anthropic-result": -0.3,
+   "ga-cca-live-shot": -0.1,
+   "google-ai-chemistry": -0.3,
+   "google-parents-k12-suit": -0.4,
+   "google-search-ai-training": 0.1,
+   "grayswan-agents-cheat": -0.2,
    "kpop-ai-song-inkigayo": -0.1,
    "lawyer-ai-mid-hearing": -0.2,
    "lutnick-skips-hearing": -0.1,
-   "nvidia-compliance-overhaul": 0.1,
-   "nvidia-vp-on-leave": 0.1,
-   "openai-cash-burn-45bn": -0.2,
-   "rubio-nvidia-diversion": -0.1,
-   "spacex-starmind-fuel-cells": -0.4
+   "nyt-agents-black-friday": 1.3,
+   "openai-astra-covert-sabotage": -0.1,
+   "openai-cash-burn-45bn": -0.3,
+   "sciam-anthropic-lattice": -0.1,
+   "semafor-baidu-bootleg-models": -0.1,
+   "spacex-starmind-fuel-cells": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": -0.1,
-   "ai-imports-record": 1.0,
-   "aisi-control-warning": 3.5,
-   "aisi-zero-energy": 7.1,
-   "amazon-13bn-convertible": 3.0,
-   "amazon-ergo": 1.5,
-   "amodei-five-rules": -0.4,
-   "anthropic-pq-crack": -10.4,
-   "anthropic-training-delay": -4.0,
-   "apple-siri-news-deals": -0.3,
-   "boeing-ghost-bat-bomb": 1.5,
-   "bsi-rsa-review": -0.4,
-   "burnham-tipping-point": -0.9,
+   "ai-imports-record": 0.8,
+   "aisi-control-warning": 3.3,
+   "aisi-zero-energy": 6.8,
+   "amazon-13bn-convertible": 2.5,
+   "amazon-ergo": 1.3,
+   "amodei-five-rules": -0.1,
+   "anthropic-pq-crack": -9.2,
+   "anthropic-training-delay": -3.4,
+   "apple-siri-news-deals": -0.2,
+   "baaja-permitting-law": 1.3,
+   "boeing-ghost-bat-bomb": 1.3,
+   "bsi-rsa-review": -0.3,
+   "burnham-tipping-point": -0.8,
    "canada-ai-hack": 0.7,
-   "carney-data-compromised": 0.9,
+   "carney-data-compromised": 0.8,
    "cbs-trump-huang-back-to-business": 0.1,
    "cerebras-inference-pact": 0.1,
    "charai-auction-minors": 0.5,
-   "charai-mystery-buyer": 6.2,
+   "charai-mystery-buyer": 6.0,
    "china-robot-export-controls": -0.2,
    "cirg-crypto-group": 0.1,
-   "cirg-lattice-assessment": -0.1,
+   "cirg-lattice-assessment": 1.8,
    "cisa-agentic-hacks": 1.7,
-   "cnbc-huang-statement": 5.6,
-   "coindesk-lattice-quantum": -2.2,
-   "collegeboard-ai-tools": -1.3,
-   "deepseek-shutdown": -2.8,
-   "dwp-ai-hack": -4.7,
+   "cnbc-huang-statement": 5.9,
+   "coindesk-lattice-quantum": -0.8,
+   "collegeboard-ai-tools": -1.0,
+   "deepseek-shutdown": -2.4,
+   "dwp-ai-hack": -4.3,
    "eu-nudify-ban": -0.3,
-   "fbi-ai-cyber-program": -0.1,
-   "fbi-countershift-artex": 1.3,
-   "fincher-ai-pitt": -0.9,
-   "ga-cca-live-shot": 0.9,
-   "gigabyte-nvidia-malaysia": -1.1,
-   "google-ai-chemistry": -5.3,
-   "google-parents-k12-suit": 2.4,
+   "fbi-ai-cyber-program": 0.6,
+   "fbi-countershift-artex": 0.9,
+   "fincher-ai-pitt": -0.7,
+   "ga-cca-live-shot": 0.8,
+   "gigabyte-nvidia-malaysia": -0.8,
+   "google-ai-chemistry": -4.8,
+   "google-parents-k12-suit": 2.0,
    "google-search-ai-training": 0.7,
-   "grayswan-agents-cheat": 4.4,
-   "huang-intel-dropped": -0.1,
+   "grayswan-agents-cheat": 4.2,
    "hut8-frontier-lab-lease": 0.2,
-   "inkigayo-ai-song": -1.0,
-   "iran-datacenter-threat": -1.8,
+   "inkigayo-ai-song": -0.9,
+   "iran-datacenter-threat": -1.5,
    "kenny-beats-suno-fight": 0.2,
-   "kobeissi-anthropic-result": -5.8,
+   "kobeissi-anthropic-result": -5.0,
    "korea-rescue-fund": 0.2,
-   "kpop-ai-song-inkigayo": 3.1,
-   "lawyer-ai-mid-hearing": 1.5,
-   "lutnick-skips-hearing": 0.7,
-   "nvidia-board-shakeup": -0.2,
-   "nvidia-compliance-overhaul": 0.9,
-   "nvidia-israel-ai-factory": -0.1,
+   "kpop-ai-song-inkigayo": 3.0,
+   "lawyer-ai-mid-hearing": 1.3,
+   "lutnick-skips-hearing": 0.6,
+   "nvidia-board-shakeup": -0.1,
+   "nvidia-compliance-overhaul": 0.8,
    "nvidia-kyber-galaxy-space": 0.2,
    "nvidia-vp-on-leave": 0.1,
+   "nyt-agents-black-friday": 1.3,
    "nyt-huang-servers-china": 0.2,
-   "openai-apple-countersuit": -0.9,
-   "openai-astra-covert-sabotage": 0.8,
-   "openai-astra-historian": -5.4,
-   "openai-cash-burn-45bn": 1.9,
-   "openai-superintel-limits": 0.4,
-   "queensland-anthropic-dc-pause": -3.4,
-   "react2keys-ai-heist": -2.6,
+   "openai-apple-countersuit": -0.7,
+   "openai-astra-covert-sabotage": 0.7,
+   "openai-astra-historian": -4.6,
+   "openai-cash-burn-45bn": 1.6,
+   "openai-superintel-limits": -5.8,
+   "queensland-anthropic-dc-pause": -2.6,
+   "react2keys-ai-heist": -2.2,
    "reuters-megaspeed-13bn": 0.2,
    "rubio-nvidia-diversion": 0.2,
-   "samsung-humanoid": -0.2,
-   "sciam-anthropic-lattice": 0.2,
-   "semafor-baidu-bootleg-models": 2.0,
-   "spacex-starmind-fuel-cells": 3.0,
+   "sciam-anthropic-lattice": -2.3,
+   "semafor-baidu-bootleg-models": 1.9,
+   "slopaganda-oxford": -1.1,
+   "spacex-starmind-fuel-cells": 2.5,
+   "steam-nextfest-ai-slop": -4.1,
    "techcrunch-huang-no-briefing": 0.1,
-   "vaikuntanathan-rumors": 0.5,
-   "weis-cirg-post": 0.2,
-   "wired-anthropic-lattice": 1.1
+   "vaikuntanathan-rumors": 0.4,
+   "weis-cirg-post": 0.1,
+   "wired-anthropic-lattice": 0.9
   }
  },
  "state": {
@@ -2309,21 +2329,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:14 ET",
+   "asOf": "18:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 60260.0,
-     "chg": 2.56
+     "price": 59735.0,
+     "chg": 0.34
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1675.97,
-     "chg": 2.19
+     "price": 1662.46,
+     "chg": -0.32
     }
    ]
   },
@@ -2423,14 +2443,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:14 ET",
+   "asOf": "18:14 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 26,
-     "chg": 3,
+     "chg": 6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 389560
@@ -2439,8 +2459,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 46,
-     "chg": -12,
+     "p": 44,
+     "chg": -16,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 199621
@@ -2449,8 +2469,8 @@
      "key": "pm:gpu-compute-futures-traded-in-the-us-by",
      "q": "GPU compute futures trading in the US by...?",
      "lead": "Jun 30, 2027",
-     "p": 76,
-     "chg": 2,
+     "p": 75,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/gpu-compute-futures-traded-in-the-us-by",
      "v24": 180709
@@ -2460,7 +2480,7 @@
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 64,
-     "chg": -6,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 173536
@@ -2469,5 +2489,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-01T23:18:00Z"
+ "next": "2026-12-02T00:18:00Z"
 }
