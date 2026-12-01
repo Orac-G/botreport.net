@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-01T15:15:06Z",
+ "updated": "2026-12-01T16:15:59Z",
  "stories": [
+  {
+   "id": "ap-huang-affairs-apology",
+   "cat": "politics",
+   "h": "Huang to APOLOGIZE to Congress for 'extramarital AFFAIRS'... says they 'brought TURMOIL' to Nvidia",
+   "src": "AP (Boston Globe)",
+   "url": "https://www.bostonglobe.com/2026/12/01/nation/nvidia-jensen-huang-congress-hearing/",
+   "t": "2026-12-01T16:13:34Z",
+   "shout": "'EXTRAMARITAL AFFAIRS' APOLOGY",
+   "saga": "huang",
+   "added": "2026-12-01T16:16:03Z"
+  },
+  {
+   "id": "carney-data-compromised",
+   "cat": "politics",
+   "h": "Canada's Carney: DATA COMPROMISED in AI-linked government hack... warns attacks will only INCREASE",
+   "src": "AP (ABC News)",
+   "url": "https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610",
+   "t": "2026-12-01T16:13:34Z",
+   "red": true,
+   "group": "canada-hack",
+   "col": 2,
+   "card": "Canada's Carney: data COMPROMISED in AI-linked government hack",
+   "added": "2026-12-01T16:16:03Z"
+  },
+  {
+   "id": "kpop-ai-song-inkigayo",
+   "cat": "quirky",
+   "h": "AI-made song BEATS K-pop stars TXT and ILLIT to WIN a TV music show... a FIRST, and K-pop is DIVIDED",
+   "src": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate",
+   "t": "2026-12-01T16:13:34Z",
+   "col": 2,
+   "card": "AI song BEATS K-pop idols on TV music show, a first",
+   "added": "2026-12-01T16:16:03Z"
+  },
+  {
+   "id": "ga-cca-live-shot",
+   "cat": "military",
+   "h": "Air Force ROBOT WINGMAN fires a live AMRAAM MISSILE... General Atomics drone is the second to SHOOT",
+   "src": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/",
+   "t": "2026-12-01T16:13:34Z",
+   "col": 2,
+   "img": {
+    "src": "img/yfq-42a.jpg",
+    "alt": "A US Air Force YFQ-42A drone wingman landing at Creech Air Force Base in July 2026",
+    "credit": "Staff Sgt. Jake Jacobsen, U.S. Air Force / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:A_USAF_YFQ-42A_Dark_Merlin_descends_before_landing_at_Creech_AFB_260722-F-HX125-1082.jpg"
+   },
+   "card": "Air Force robot wingman FIRES a live missile",
+   "added": "2026-12-01T16:16:03Z"
+  },
   {
    "id": "cnbc-huang-statement",
    "cat": "politics",
@@ -14,8 +66,8 @@
    "t": "2026-12-01T14:16:10Z",
    "stack": [
     "reuters-megaspeed-13bn",
-    "techcrunch-huang-no-briefing",
-    "semafor-trump-nvidia-stake"
+    "ap-huang-affairs-apology",
+    "techcrunch-huang-no-briefing"
    ],
    "img": {
     "src": "img/jensen-huang.jpg",
@@ -129,13 +181,13 @@
    "id": "semafor-trump-nvidia-stake",
    "cat": "politics",
    "saga": "huang",
-   "shout": "TRUMP EYES A STAKE",
    "h": "Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...",
    "src": "Semafor",
    "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang",
    "t": "2026-12-01T10:14:03Z",
    "added": "2026-12-01T10:14:15Z",
-   "card": "Trump SERIOUS about a US STAKE in Nvidia, officials say"
+   "card": "Trump SERIOUS about a US STAKE in Nvidia, officials say",
+   "col": 2
   },
   {
    "id": "nyt-nvidia-warning-signs",
@@ -255,7 +307,8 @@
    "red": true,
    "card": "Canada: hackers using AI tools in govt networks for WEEKS",
    "added": "2026-12-01T03:14:37Z",
-   "col": 2
+   "col": 2,
+   "group": "canada-hack"
   },
   {
    "id": "korea-chip-exports",
@@ -349,7 +402,7 @@
    "t": "2026-11-30T23:13:39Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50707834",
-    "comments": 388
+    "comments": 399
    },
    "img": {
     "src": "img/dario-amodei.jpg",
@@ -403,7 +456,7 @@
    "t": "2026-11-30T21:11:42Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50701252",
-    "comments": 762
+    "comments": 763
    },
    "card": "Aaronson: Claude's result is a QUANTUM attack on lattices",
    "added": "2026-11-30T21:13:45Z",
@@ -515,17 +568,6 @@
    "added": "2026-11-30T17:14:23Z"
   },
   {
-   "id": "collegeboard-ai-tools",
-   "cat": "tech",
-   "h": "SAT-maker College Board: hackers used 'SOPHISTICATED AI TOOLS'... could see user info and RESET PASSWORDS",
-   "src": "The Record",
-   "url": "https://therecord.media/cyberattack-college-board-ai",
-   "t": "2026-11-30T17:11:59Z",
-   "col": 0,
-   "card": "College Board: hackers used 'SOPHISTICATED AI TOOLS'",
-   "added": "2026-11-30T17:14:23Z"
-  },
-  {
    "id": "amodei-five-rules",
    "cat": "politics",
    "group": "amodei-essay",
@@ -563,18 +605,6 @@
    "col": 1
   },
   {
-   "id": "gigabyte-nvidia-malaysia",
-   "cat": "politics",
-   "h": "Gigabyte: the Nvidia AI server reportedly found in CHINA was shipped to MALAYSIA... maker says it's a 'VICTIM'",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-   "t": "2026-11-30T16:15:33Z",
-   "group": "nvda-china",
-   "col": 2,
-   "card": "Nvidia server reportedly in China? It went to MALAYSIA first",
-   "added": "2026-11-30T16:15:53Z"
-  },
-  {
    "id": "anthropic-training-delay",
    "cat": "tech",
    "h": "Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security",
@@ -589,17 +619,6 @@
    "group": "amodei-essay"
   },
   {
-   "id": "iran-datacenter-threat",
-   "cat": "military",
-   "h": "Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'",
-   "src": "CNN",
-   "url": "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
-   "t": "2026-11-30T10:12:18Z",
-   "card": "Iran threatens US AI data centres if the war resumes",
-   "added": "2026-11-30T10:14:23Z",
-   "col": 2
-  },
-  {
    "id": "spacex-tesla-merger",
    "cat": "business",
    "h": "Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION",
@@ -610,17 +629,6 @@
    "card": "SpaceX and Tesla reportedly NEAR a record mega-merger",
    "added": "2026-11-30T01:18:41Z",
    "col": 1
-  },
-  {
-   "id": "nvidia-israel-ai-factory",
-   "cat": "business",
-   "h": "Nvidia pours 200,000+ AI CHIPS into ISRAEL... 'massive' AI factory build-out through 2030",
-   "src": "ABC News (AP)",
-   "url": "https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958",
-   "t": "2026-11-30T18:13:36Z",
-   "card": "Nvidia: 200,000+ AI chips headed for Israel by 2030",
-   "col": 2,
-   "added": "2026-11-30T18:13:48Z"
   },
   {
    "id": "op-daniel-kokotajlo-11301814",
@@ -679,70 +687,71 @@
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": -1,
+  "score": 71,
+  "delta": 4,
   "moves": [
    {
-    "d": 1,
-    "why": "Bitcoin miner Hut 8 signs $7.2 BILLION AI data-centre lease with an...",
-    "id": "hut8-frontier-lab-lease"
+    "d": 9,
+    "why": "Canada's Carney: DATA COMPROMISED in AI-linked government hack... w...",
+    "id": "carney-data-compromised"
    },
    {
-    "d": -1,
-    "why": "UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI m...",
-    "id": "aisi-control-warning"
+    "d": 6,
+    "why": "AI-made song BEATS K-pop stars TXT and ILLIT to WIN a TV music show...",
+    "id": "kpop-ai-song-inkigayo"
+   },
+   {
+    "d": 4,
+    "why": "Air Force ROBOT WINGMAN fires a live AMRAAM MISSILE... General Atom...",
+    "id": "ga-cca-live-shot"
    }
   ],
   "contrib": {
-   "iran-datacenter-threat": 0.2,
-   "deepseek-shutdown": 0.4,
-   "react2keys-ai-heist": 0.4,
-   "anthropic-training-delay": 0.6,
-   "kobeissi-anthropic-result": 0.8,
-   "dwp-ai-hack": 0.7,
+   "deepseek-shutdown": 0.3,
+   "react2keys-ai-heist": 0.3,
+   "anthropic-training-delay": 0.4,
+   "kobeissi-anthropic-result": 0.6,
+   "dwp-ai-hack": 0.5,
    "burnham-tipping-point": 0.1,
-   "anthropic-pq-crack": 4.9,
-   "sciam-anthropic-lattice": 0.4,
+   "anthropic-pq-crack": 4.0,
+   "sciam-anthropic-lattice": 0.3,
    "coindesk-lattice-quantum": 0.1,
-   "btc-rebound-lattice": 0.1,
-   "bsi-rsa-review": 0.1,
-   "google-ai-chemistry": 0.8,
-   "openai-astra-historian": 0.8,
-   "openai-superintel-limits": 1.0,
-   "charai-auction-minors": 1.2,
-   "openai-astra-covert-sabotage": 2.0,
-   "moodys-ai-trillion-lenders": 0.2,
-   "phone-memory-crunch": 0.2,
-   "canada-ai-hack": 1.8,
+   "google-ai-chemistry": 0.6,
+   "openai-astra-historian": 0.6,
+   "openai-superintel-limits": 0.8,
+   "charai-auction-minors": 1.0,
+   "openai-astra-covert-sabotage": 1.5,
+   "phone-memory-crunch": 0.1,
+   "canada-ai-hack": 1.4,
    "korea-chip-exports": 0.1,
-   "cnbc-huang-statement": 14.8,
-   "reuters-megaspeed-13bn": 2.8,
-   "nvidia-kyber-galaxy-space": 0.5,
-   "techcrunch-huang-no-briefing": 0.4,
+   "cnbc-huang-statement": 12.2,
+   "reuters-megaspeed-13bn": 1.1,
+   "nvidia-kyber-galaxy-space": 0.4,
+   "techcrunch-huang-no-briefing": 0.3,
+   "ap-huang-affairs-apology": 0.1,
    "huang-capitol-hill": 0.1,
    "nyt-nvidia-warning-signs": 0.1,
    "semafor-trump-nvidia-stake": 0.1,
-   "eu-nudify-ban": -0.6,
-   "openai-investor-doubts": 0.5,
-   "suleyman-claude-welfare": 0.5,
-   "bunnings-face-scan": 0.7,
-   "cisa-agentic-hacks": 4.5,
-   "semafor-baidu-bootleg-models": 5.0,
-   "aisi-control-warning": 8.9,
-   "kenny-beats-suno-fight": 1.1,
-   "hut8-frontier-lab-lease": 1.4,
+   "eu-nudify-ban": -0.5,
+   "openai-investor-doubts": 0.4,
+   "suleyman-claude-welfare": 0.4,
+   "bunnings-face-scan": 0.5,
+   "cisa-agentic-hacks": 3.4,
+   "semafor-baidu-bootleg-models": 3.9,
+   "aisi-control-warning": 6.8,
+   "kenny-beats-suno-fight": 0.8,
+   "hut8-frontier-lab-lease": 1.0,
+   "carney-data-compromised": 8.6,
+   "kpop-ai-song-inkigayo": 6.1,
+   "ga-cca-live-shot": 3.7,
    "nvidia-compliance-overhaul": -0.1,
-   "google-search-ai-training": -0.2,
-   "wired-anthropic-lattice": -0.2,
+   "google-search-ai-training": -0.1,
+   "wired-anthropic-lattice": -0.1,
    "cirg-lattice-assessment": -0.3,
    "fbi-ai-cyber-program": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-24T16:11:11Z",
-    "s": 56
-   },
    {
     "t": "2026-11-24T17:11:24Z",
     "s": 56
@@ -1390,13 +1399,17 @@
    {
     "t": "2026-12-01T15:15:00Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-01T16:15:51Z",
+    "s": 71
    }
   ],
-  "at": "2026-12-01T15:15:00Z",
+  "at": "2026-12-01T16:15:51Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -2034,114 +2047,131 @@
     {
      "t": "2026-12-01T15:15:00Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-01T16:15:51Z",
+     "s": 71
     }
    ],
    "drivers": [
     {
-     "d": 15,
+     "d": 12,
      "id": "cnbc-huang-statement",
      "text": "Huang: 'I did not believe she was a... SPY'"
     },
     {
      "d": 9,
-     "id": "aisi-control-warning",
-     "text": "UK watchdog: AI may outrun our ability to CONTROL it"
+     "id": "carney-data-compromised",
+     "text": "Canada's Carney: data COMPROMISED in AI-linked government hack"
     },
     {
-     "d": -28,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aisi-control-warning": -0.6,
-   "anthropic-pq-crack": -0.1,
-   "apple-openai-481-secrets": -0.2,
-   "bunnings-face-scan": -0.1,
-   "canada-ai-hack": -0.1,
-   "charai-auction-minors": -0.1,
-   "cirg-lattice-assessment": 0.1,
-   "cisa-agentic-hacks": -0.3,
-   "cnbc-huang-statement": -0.2,
-   "fbi-ai-cyber-program": 0.1,
-   "huang-capitol-hill": -0.1,
-   "hut8-frontier-lab-lease": 1.4,
-   "iran-datacenter-threat": -0.1,
-   "kalibrate-gas-ai-pricing": -0.2,
+   "aisi-control-warning": -2.1,
+   "anthropic-pq-crack": -0.9,
+   "anthropic-training-delay": -0.2,
+   "ap-huang-affairs-apology": 0.1,
+   "bsi-rsa-review": -0.1,
+   "btc-rebound-lattice": -0.1,
+   "bunnings-face-scan": -0.2,
+   "canada-ai-hack": -0.4,
+   "carney-data-compromised": 8.6,
+   "charai-auction-minors": -0.2,
+   "cisa-agentic-hacks": -1.1,
+   "cnbc-huang-statement": -2.6,
+   "deepseek-shutdown": -0.1,
+   "dwp-ai-hack": -0.2,
+   "eu-nudify-ban": 0.1,
+   "ga-cca-live-shot": 3.7,
+   "google-ai-chemistry": -0.2,
+   "google-search-ai-training": 0.1,
+   "hut8-frontier-lab-lease": -0.4,
+   "iran-datacenter-threat": -0.2,
    "kenny-beats-suno-fight": -0.3,
-   "kobeissi-anthropic-result": -0.1,
-   "malaysia-nvidia-buyer-list": -0.1,
-   "nbc-huang-trillion": -0.1,
-   "nyt-nvidia-warning-signs": -0.1,
-   "openai-astra-covert-sabotage": -0.1,
+   "kobeissi-anthropic-result": -0.2,
+   "kpop-ai-song-inkigayo": 6.1,
+   "moodys-ai-trillion-lenders": -0.2,
+   "nvidia-kyber-galaxy-space": -0.1,
+   "openai-astra-covert-sabotage": -0.5,
+   "openai-astra-historian": -0.2,
    "openai-investor-doubts": -0.1,
-   "openai-superintel-limits": -0.1,
+   "openai-superintel-limits": -0.2,
    "phone-memory-crunch": -0.1,
-   "reuters-megaspeed-13bn": -0.1,
-   "semafor-baidu-bootleg-models": -0.4,
-   "semafor-trump-nvidia-stake": -0.1,
+   "react2keys-ai-heist": -0.1,
+   "reuters-megaspeed-13bn": -1.7,
+   "sciam-anthropic-lattice": -0.1,
+   "semafor-baidu-bootleg-models": -1.1,
    "suleyman-claude-welfare": -0.1,
-   "techcrunch-huang-no-briefing": 0.4,
-   "vaikuntanathan-rumors": 0.1
+   "techcrunch-huang-no-briefing": -0.1,
+   "wired-anthropic-lattice": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": -0.4,
-   "ai-super-callers": -0.7,
-   "aisi-control-warning": 8.9,
-   "anthropic-pq-crack": 4.9,
-   "anthropic-training-delay": -11.4,
-   "bsi-rsa-review": 0.1,
-   "btc-rebound-lattice": 0.1,
-   "bunnings-face-scan": 0.7,
-   "burnham-tipping-point": 0.1,
-   "canada-ai-hack": 1.8,
-   "charai-auction-minors": 1.2,
-   "china-robot-export-controls": -1.5,
-   "cirg-crypto-group": 0.3,
+   "actors-deepfakes": -0.2,
+   "ai-super-callers": -0.4,
+   "aisi-control-warning": 6.8,
+   "anthropic-pq-crack": 4.0,
+   "anthropic-training-delay": -7.3,
+   "ap-huang-affairs-apology": 0.1,
+   "apple-siri-news-deals": -1.1,
+   "bunnings-face-scan": 0.5,
+   "burnham-tipping-point": -1.6,
+   "canada-ai-hack": 1.4,
+   "carney-data-compromised": 8.6,
+   "charai-auction-minors": 1.0,
+   "china-robot-export-controls": -0.9,
+   "cirg-crypto-group": 0.2,
    "cirg-lattice-assessment": -0.3,
-   "cisa-agentic-hacks": 4.5,
-   "claude-dwarf-planet": -0.4,
-   "cnbc-huang-statement": 14.8,
+   "cisa-agentic-hacks": 3.4,
+   "claude-dwarf-planet": -0.2,
+   "cnbc-huang-statement": 12.2,
    "coindesk-lattice-quantum": 0.1,
-   "deepseek-shutdown": -8.0,
-   "dwp-ai-hack": 0.7,
-   "eu-nudify-ban": -0.6,
+   "deepseek-shutdown": -5.1,
+   "dwp-ai-hack": -9.2,
+   "dwp-fraud-warning": -0.1,
+   "eu-nudify-ban": -0.5,
    "fbi-ai-cyber-program": -0.3,
-   "google-ai-chemistry": 0.8,
-   "google-search-ai-training": -0.2,
+   "fincher-ai-pitt": -3.3,
+   "ga-cca-live-shot": 3.7,
+   "gigabyte-nvidia-malaysia": -4.2,
+   "google-ai-chemistry": 0.6,
+   "google-search-ai-training": -0.1,
    "huang-capitol-hill": 0.1,
-   "huang-congress-week": -2.9,
-   "hut8-frontier-lab-lease": 1.4,
-   "inkigayo-ai-song": -3.0,
-   "iran-datacenter-threat": -5.2,
-   "kenny-beats-suno-fight": 1.1,
-   "kobeissi-anthropic-result": 0.8,
+   "huang-congress-week": -0.4,
+   "hut8-frontier-lab-lease": 1.0,
+   "inkigayo-ai-song": -1.9,
+   "iran-datacenter-threat": -3.4,
+   "kenny-beats-suno-fight": 0.8,
+   "kobeissi-anthropic-result": -10.5,
    "korea-chip-exports": 0.1,
-   "korea-rescue-fund": 0.4,
-   "kospi-sidecar": -0.2,
-   "moodys-ai-trillion-lenders": 0.2,
-   "nvidia-compliance-overhaul": -0.1,
-   "nvidia-kyber-galaxy-space": 0.5,
+   "korea-rescue-fund": 0.3,
+   "kospi-sidecar": -0.1,
+   "kpop-ai-song-inkigayo": 6.1,
+   "nvidia-compliance-overhaul": 1.6,
+   "nvidia-kyber-galaxy-space": 0.4,
    "nyt-nvidia-warning-signs": 0.1,
-   "openai-astra-covert-sabotage": 2.0,
-   "openai-astra-historian": 0.8,
-   "openai-investor-doubts": 0.5,
-   "openai-superintel-limits": 1.0,
-   "phone-memory-crunch": 0.2,
-   "react2keys-ai-heist": -7.2,
-   "reuters-megaspeed-13bn": 2.8,
-   "samsung-humanoid": -1.1,
-   "sciam-anthropic-lattice": 0.4,
-   "semafor-baidu-bootleg-models": 5.0,
+   "openai-apple-countersuit": -3.3,
+   "openai-astra-covert-sabotage": 1.5,
+   "openai-astra-historian": 0.6,
+   "openai-investor-doubts": 0.4,
+   "openai-superintel-limits": 0.8,
+   "phone-memory-crunch": 0.1,
+   "react2keys-ai-heist": -4.6,
+   "reuters-megaspeed-13bn": 1.1,
+   "samsung-humanoid": -0.6,
+   "sciam-anthropic-lattice": 0.3,
+   "semafor-baidu-bootleg-models": 3.9,
    "semafor-trump-nvidia-stake": 0.1,
-   "spacex-tesla-merger": -0.1,
-   "suleyman-claude-welfare": 0.5,
-   "techcrunch-huang-no-briefing": 0.4,
-   "vaikuntanathan-rumors": 1.0,
-   "weis-cirg-post": 0.5,
-   "wired-anthropic-lattice": -0.2
+   "suleyman-claude-welfare": 0.4,
+   "techcrunch-huang-no-briefing": 0.3,
+   "vaikuntanathan-rumors": 0.9,
+   "weis-cirg-post": 0.3,
+   "wired-anthropic-lattice": -0.1
   }
  },
  "state": {
@@ -2452,5 +2482,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-01T16:18:00Z"
+ "next": "2026-12-01T17:18:00Z"
 }

@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 10:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 11:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,10 @@ Updated Tuesday, December 1, 2026, 10:15 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Huang to APOLOGIZE to Congress for 'extramarital AFFAIRS'... says they 'brought TURMOIL' to Nvidia](https://www.bostonglobe.com/2026/12/01/nation/nvidia-jensen-huang-congress-hearing/) (AP (Boston Globe))
+- [Canada's Carney: DATA COMPROMISED in AI-linked government hack... warns attacks will only INCREASE](https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610) (AP (ABC News))
+- [AI-made song BEATS K-pop stars TXT and ILLIT to WIN a TV music show... a FIRST, and K-pop is DIVIDED](https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate) (The Korea Times)
+- [Air Force ROBOT WINGMAN fires a live AMRAAM MISSILE... General Atomics drone is the second to SHOOT](https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/) (Breaking Defense)
 - [Huang: the US government NEVER gave him a defensive briefing about her... and warns China curbs hand HUAWEI 'a protected home market'](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) (TechCrunch)
 - [Bitcoin miner Hut 8 signs $7.2 BILLION AI data-centre lease with an UNNAMED frontier lab... stock JUMPS 12%](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) (The Block)
 - [Noah Smith: Humanity was hitting a wall before AI came](https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before) (Noahpinion · Opinion)
@@ -53,17 +57,13 @@ Updated Tuesday, December 1, 2026, 10:15 ET. Every headline links to the origina
 - [OpenAI model UNMASKS an 1808 sketchbook's mystery artist in 20 MINUTES... historian: 'frightens me'](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) (TechCrunch)
 - [Nvidia board weighs SHAKE-UP after Huang fiasco... directors could be ADDED or REPLACED, sources say](https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance) (Semafor)
 - [Daniel Kokotajlo: Safety-case-based pacing is not the right way to pace right now](https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the) (AI Futures Project · Opinion)
-- [Nvidia pours 200,000+ AI CHIPS into ISRAEL... 'massive' AI factory build-out through 2030](https://abcnews.com/Business/wireStory/nvidia-unveil-plans-ai-factory-build-israel-138538958) (ABC News (AP))
 - [Germany's cyber agency 'INTENSIVELY REVIEWING' claims RSA-2048 encryption has been CRACKED...](https://www.reuters.com/business/media-telecom/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked-2026-11-30/) (Reuters · Not yet verified)
 - [Google's AI and a ROBOT LAB discover a new drug-chemistry reaction... scientist: 'We are building something very NON-HUMAN'](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/) (TechCrunch · Preprint)
 - [Google BACKS DOWN: your search history no longer has to train its AI... new opt-out after privacy backlash](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/) (TechCrunch)
-- [SAT-maker College Board: hackers used 'SOPHISTICATED AI TOOLS'... could see user info and RESET PASSWORDS](https://therecord.media/cyberattack-college-board-ai) (The Record)
 - [Anthropic's Amodei wants a 'SPEED LIMIT' on AI... 'no one should trust self-regulation by large tech companies as a complete solution'](https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312) (Newsweek)
 - [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
 - [Burnham: more AI-assisted cyber attacks recorded in NOVEMBER than in the previous SIX MONTHS combined... 'We are at the TIPPING POINT'](https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/) (City AM)
-- [Gigabyte: the Nvidia AI server reportedly found in CHINA was shipped to MALAYSIA... maker says it's a 'VICTIM'](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/) (TechCrunch)
 - [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
-- [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
 ## Quote of the Day
@@ -73,15 +73,15 @@ Updated Tuesday, December 1, 2026, 10:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- Huang: 'I did not believe she was a... SPY' (+15)
-- UK watchdog: AI may outrun our ability to CONTROL it (+9)
-- Older stories cooling off (-28)
+- Huang: 'I did not believe she was a... SPY' (+12)
+- Canada's Carney: data COMPROMISED in AI-linked government hack (+9)
+- Older stories cooling off (-24)
 
-Last 24 hours: 71 at 10:15 ET, 74 at 13:13 ET, 72 at 16:13 ET, 74 at 19:13 ET, 73 at 22:14 ET, 68 at 01:13 ET, 60 at 04:13 ET, 66 at 07:14 ET, 67 at 10:15 ET.
+Last 24 hours: 74 at 14:14 ET, 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET, 67 at 02:13 ET, 64 at 05:14 ET, 64 at 08:16 ET, 71 at 11:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
