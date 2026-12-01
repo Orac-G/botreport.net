@@ -126,8 +126,8 @@ a.red, a.red:visited { color: var(--siren); }
 .top { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .top a { font-size: 16px; font-weight: 700; text-transform: uppercase; }
 /* Top links never wrap where a line can hold them (founder, Dec 1, 2026): the editor keeps them to 100 characters
-   (check_links.py), and fitTop() shrinks a longer one to at least 13px. */
-@media (min-width: 761px) { .top li { overflow: hidden; } .top a { display: inline-block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; vertical-align: top; } }
+   (check_links.py), and fitTop() shrinks a longer one to at least 12px. */
+@media (min-width: 781px) { .top li { overflow: hidden; } .top a { display: inline-block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; vertical-align: top; } }
 
 .lead { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; padding-block: 0; }
 /* A rotating police beacon: chrome base, red glass dome, a reflector beam sweeping inside it and a halo that flares as the beam faces the reader. The colors are the light's own, the same in both themes. */
@@ -763,10 +763,10 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
   // instead. Stories that arrive while they read are still marked.
   // Both go by when a story reached the page ("added", stamped by publish_site.py), not its date (founder, Nov. 28, 2026).
   const arrived = (s) => new Date(s.added || s.t);
-  // Shrink a top link that would overflow its line (16px down to 13px); on phones they wrap as before.
+  // Shrink a top link that would overflow its line (16px down to 12px); on phones they wrap as before.
   const fitTop = () => { document.querySelectorAll("#top a").forEach((a) => { a.style.fontSize = ""; a.title = "";
-    if (!matchMedia("(min-width: 761px)").matches) return;
-    for (let f = 16; f > 13 && a.scrollWidth > a.clientWidth + 1; f -= 0.5) a.style.fontSize = (f - 0.5) + "px";
+    if (!matchMedia("(min-width: 781px)").matches) return;
+    for (let f = 16; f > 12 && a.scrollWidth > a.clientWidth + 1; f -= 0.5) a.style.fontSize = (f - 0.5) + "px";
     if (a.scrollWidth > a.clientWidth + 1) a.title = a.textContent; }); };
   addEventListener("resize", () => { clearTimeout(fitTop.t); fitTop.t = setTimeout(fitTop, 150); });
   const newTag = () => { const n = document.createElement("span"); n.className = "newtag"; n.textContent = "NEW"; return n; };
