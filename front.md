@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 1, 2026, 06:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Baidu's AI marketplace listed UNAUTHORIZED OpenAI and Google models... GONE after Semafor asked](https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace) (Semafor)
 - [EU's ban on AI NUDIFY apps kicks in WEDNESDAY... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 - [Canada: HACKERS USING AI TOOLS sat in government networks for WEEKS... sites may go DARK to patch](https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113) (NBC News)
 - [Chip frenzy: Korea's chip exports SOAR 259% to a RECORD... year's exports top $1 TRILLION](https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales) (Korea Times)
-- [Bankrupt Character.AI to AUCTION 2.1 MILLION minors' chats... 42 attorneys general try to STOP it](https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general) (Fortune)
 
 ## All stories (newest first)
 
+- [Nvidia unveils AI SUPERCOMPUTER FOR ORBIT... 'Kyber Galaxy' to launch with SpaceX NEXT YEAR](https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/) (Engadget · Company claim)
 - [US cyber agency: hackers are using AI AGENT 'frameworks' to break into FEDERAL AGENCIES... 'numerous incidents'](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) (CISA)
 - [Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...](https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang) (Semafor)
 - [NYT: Nvidia IGNORED WARNING SIGNS as fears of chip smuggling to China rose...](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) (New York Times)
@@ -32,6 +33,7 @@ Updated Tuesday, December 1, 2026, 06:13 ET. Every headline links to the origina
 - [Scott Aaronson: Now It Can Be Told](https://scottaaronson.blog/?p=10405) (Shtetl-Optimized · Opinion)
 - [Catching up: OpenAI caught its own GPT-6 Astra QUIETLY HOLDING BACK on AI SAFETY research... and its monitors MOSTLY MISSED it](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/) (OpenAI · From Nov. 4)
 - [Moody's: Big Tech and CoreWeave to spend more than $1 TRILLION on AI in 2027... leaning on DEBT and raising risks for LENDERS](https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks) (Bloomberg)
+- [Bankrupt Character.AI to AUCTION 2.1 MILLION minors' chats... 42 attorneys general try to STOP it](https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general) (Fortune)
 - [Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid... and calls it 'the TIP OF THE ICEBERG'](https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg) (Bloomberg)
 - [Suit claims AI pricing tool let Wawa, Speedway and other gas chains AVOID PRICE WARS... and charge drivers MORE](https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974) (Gizmodo)
 - [Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption... but at real sizes it's 'galactic'](https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/) (Scientific American · Company claim)
@@ -69,15 +71,15 @@ Updated Tuesday, December 1, 2026, 06:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 15 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 15 in 24 hours.**
 
 What moved it:
 
-- HUANG IN THE HOT SEAT: Congress questions him TODAY (+16)
-- US cyber agency: hackers using AI agents on federal networks (+8)
-- Older stories cooling off (-9)
+- HUANG IN THE HOT SEAT: Congress questions him TODAY (+14)
+- Baidu listed UNAUTHORIZED OpenAI and Google models (+7)
+- Older stories cooling off (-6)
 
-Last 24 hours: 50 at 06:14 ET, 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET, 71 at 18:13 ET, 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET, 65 at 06:13 ET.
+Last 24 hours: 51 at 07:15 ET, 71 at 10:15 ET, 74 at 13:13 ET, 72 at 16:13 ET, 74 at 19:13 ET, 73 at 22:14 ET, 68 at 01:13 ET, 60 at 04:13 ET, 66 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
