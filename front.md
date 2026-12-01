@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 09:16 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 10:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 1, 2026, 09:16 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Huang: the US government NEVER gave him a defensive briefing about her... and warns China curbs hand HUAWEI 'a protected home market'](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) (TechCrunch)
+- [Bitcoin miner Hut 8 signs $7.2 BILLION AI data-centre lease with an UNNAMED frontier lab... stock JUMPS 12%](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) (The Block)
+- [Noah Smith: Humanity was hitting a wall before AI came](https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before) (Noahpinion · Opinion)
 - [Hip-hop producer Kenny Beats challenges AI music firm Suno's CEO to a FIGHT... 'I HATE what you stand for'](https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/) (Vice)
 - [Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit](https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/) (RTÉ (Reuters))
 - [Nvidia unveils AI SUPERCOMPUTER FOR ORBIT... 'Kyber Galaxy' to launch with SpaceX NEXT YEAR](https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/) (Engadget · Company claim)
@@ -24,7 +27,6 @@ Updated Tuesday, December 1, 2026, 09:16 ET. Every headline links to the origina
 - [Nvidia's Huang questioned BEHIND CLOSED DOORS on Capitol Hill over ties to a SUSPECTED CHINESE SPY...](https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696) (ABC News (AP))
 - [Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...](https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang) (Semafor)
 - [NYT: Nvidia IGNORED WARNING SIGNS as fears of chip smuggling to China rose...](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) (New York Times)
-- [The AI boom could turn on what Huang tells Congress... Nvidia has lost about $1 TRILLION in a month](https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061) (NBC News)
 - [Bitcoin CLAWS BACK above $60,000 after Claude's encryption SCARE... Bitcoin Core dev: 'zero impact to Bitcoin'](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical) (CoinDesk)
 - [Australia's biggest hardware chain to SCAN SHOPPERS' FACES... Bunnings checks every customer against a watchlist from February](https://www.abc.net.au/news/2026-12-01/bunnings-to-scan-customers-with-facial-recognition-technology/107447818) (ABC (Australia))
 - [OpenAI investor DOUBTS GROW over its valuation and cash needs... has STRUGGLED to close its round even after SCALING BACK its price tag, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
@@ -60,9 +62,7 @@ Updated Tuesday, December 1, 2026, 09:16 ET. Every headline links to the origina
 - [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
 - [Burnham: more AI-assisted cyber attacks recorded in NOVEMBER than in the previous SIX MONTHS combined... 'We are at the TIPPING POINT'](https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/) (City AM)
 - [Gigabyte: the Nvidia AI server reportedly found in CHINA was shipped to MALAYSIA... maker says it's a 'VICTIM'](https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/) (TechCrunch)
-- [Dylan Patel: Cybersecurity Monday: The COVID Moment Is Here](https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment) (SemiAnalysis · Opinion)
 - [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
-- [China SLAPS export controls on LEGGED ROBOTS from Dec. 29... to 'safeguard NATIONAL SECURITY'](https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html) (Xinhua)
 - [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
@@ -73,15 +73,15 @@ Updated Tuesday, December 1, 2026, 09:16 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
 - Huang: 'I did not believe she was a... SPY' (+15)
-- UK watchdog: AI may outrun our ability to CONTROL it (+10)
-- Older stories cooling off (-19)
+- UK watchdog: AI may outrun our ability to CONTROL it (+9)
+- Older stories cooling off (-28)
 
-Last 24 hours: 62 at 09:17 ET, 76 at 12:14 ET, 72 at 15:13 ET, 71 at 18:13 ET, 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET.
+Last 24 hours: 71 at 10:15 ET, 74 at 13:13 ET, 72 at 16:13 ET, 74 at 19:13 ET, 73 at 22:14 ET, 68 at 01:13 ET, 60 at 04:13 ET, 66 at 07:14 ET, 67 at 10:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

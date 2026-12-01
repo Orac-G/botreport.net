@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:16:16Z",
+ "updated": "2026-12-01T15:15:06Z",
  "stories": [
   {
    "id": "cnbc-huang-statement",
@@ -14,8 +14,8 @@
    "t": "2026-12-01T14:16:10Z",
    "stack": [
     "reuters-megaspeed-13bn",
-    "semafor-trump-nvidia-stake",
-    "nyt-nvidia-warning-signs"
+    "techcrunch-huang-no-briefing",
+    "semafor-trump-nvidia-stake"
    ],
    "img": {
     "src": "img/jensen-huang.jpg",
@@ -25,6 +25,28 @@
    },
    "card": "Huang: 'I did not believe she was a... SPY'",
    "added": "2026-12-01T14:16:21Z"
+  },
+  {
+   "id": "techcrunch-huang-no-briefing",
+   "cat": "politics",
+   "saga": "huang",
+   "shout": "NEVER BRIEFED ON HER, HE SAYS",
+   "h": "Huang: the US government NEVER gave him a defensive briefing about her... and warns China curbs hand HUAWEI 'a protected home market'",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "t": "2026-12-01T15:13:13Z",
+   "added": "2026-12-01T15:15:14Z"
+  },
+  {
+   "id": "hut8-frontier-lab-lease",
+   "cat": "business",
+   "h": "Bitcoin miner Hut 8 signs $7.2 BILLION AI data-centre lease with an UNNAMED frontier lab... stock JUMPS 12%",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+   "t": "2026-12-01T15:13:13Z",
+   "col": 2,
+   "card": "Hut 8 signs $7.2 BILLION AI lease with a MYSTERY lab",
+   "added": "2026-12-01T15:15:14Z"
   },
   {
    "id": "aisi-control-warning",
@@ -119,22 +141,11 @@
    "id": "nyt-nvidia-warning-signs",
    "cat": "politics",
    "saga": "huang",
-   "shout": "NYT: IGNORED WARNING SIGNS",
    "h": "NYT: Nvidia IGNORED WARNING SIGNS as fears of chip smuggling to China rose...",
    "src": "New York Times",
    "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
    "t": "2026-12-01T10:14:03Z",
    "card": "NYT: Nvidia IGNORED China smuggling WARNING SIGNS",
-   "added": "2026-12-01T10:14:15Z"
-  },
-  {
-   "id": "nbc-huang-trillion",
-   "cat": "business",
-   "saga": "huang",
-   "h": "The AI boom could turn on what Huang tells Congress... Nvidia has lost about $1 TRILLION in a month",
-   "src": "NBC News",
-   "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
-   "t": "2026-12-01T10:14:03Z",
    "added": "2026-12-01T10:14:15Z",
    "col": 2
   },
@@ -338,7 +349,7 @@
    "t": "2026-11-30T23:13:39Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50707834",
-    "comments": 315
+    "comments": 388
    },
    "img": {
     "src": "img/dario-amodei.jpg",
@@ -392,7 +403,7 @@
    "t": "2026-11-30T21:11:42Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50701252",
-    "comments": 753
+    "comments": 762
    },
    "card": "Aaronson: Claude's result is a QUANTUM attack on lattices",
    "added": "2026-11-30T21:13:45Z",
@@ -578,16 +589,6 @@
    "group": "amodei-essay"
   },
   {
-   "id": "china-robot-export-controls",
-   "cat": "politics",
-   "h": "China SLAPS export controls on LEGGED ROBOTS from Dec. 29... to 'safeguard NATIONAL SECURITY'",
-   "src": "Xinhua",
-   "url": "https://english.news.cn/20261130/b47814056f59439ab0f6c8a3a9ecd661/c.html",
-   "t": "2026-11-30T14:17:00Z",
-   "col": 2,
-   "added": "2026-11-30T14:17:21Z"
-  },
-  {
    "id": "iran-datacenter-threat",
    "cat": "military",
    "h": "Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'",
@@ -609,18 +610,6 @@
    "card": "SpaceX and Tesla reportedly NEAR a record mega-merger",
    "added": "2026-11-30T01:18:41Z",
    "col": 1
-  },
-  {
-   "id": "op-dylan-patel-11301419",
-   "cat": "tech",
-   "h": "Dylan Patel: Cybersecurity Monday: The COVID Moment Is Here",
-   "src": "SemiAnalysis",
-   "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
-   "t": "2026-11-30T14:19:09Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-11-30T14:19:14Z"
   },
   {
    "id": "nvidia-israel-ai-factory",
@@ -668,6 +657,18 @@
    "opinion": true,
    "col": 0,
    "added": "2026-12-01T06:14:03Z"
+  },
+  {
+   "id": "op-noah-smith-12011418",
+   "cat": "tech",
+   "h": "Noah Smith: Humanity was hitting a wall before AI came",
+   "src": "Noahpinion",
+   "url": "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
+   "t": "2026-12-01T14:18:12Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-01T15:15:14Z"
   }
  ],
  "quote": {
@@ -678,82 +679,66 @@
  },
  "meter": {
   "level": 4,
-  "score": 68,
-  "delta": 4,
+  "score": 67,
+  "delta": -1,
   "moves": [
    {
-    "d": 15,
-    "why": "HUANG TO CONGRESS: 'I did not believe she was a Chinese intelligenc...",
-    "id": "cnbc-huang-statement"
+    "d": 1,
+    "why": "Bitcoin miner Hut 8 signs $7.2 BILLION AI data-centre lease with an...",
+    "id": "hut8-frontier-lab-lease"
    },
    {
-    "d": -11,
-    "why": "$13 BILLION IN NVIDIA DEALS",
-    "id": "reuters-megaspeed-13bn"
-   },
-   {
-    "d": 10,
+    "d": -1,
     "why": "UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI m...",
     "id": "aisi-control-warning"
    }
   ],
   "contrib": {
-   "iran-datacenter-threat": 0.3,
+   "iran-datacenter-threat": 0.2,
    "deepseek-shutdown": 0.4,
    "react2keys-ai-heist": 0.4,
    "anthropic-training-delay": 0.6,
-   "kobeissi-anthropic-result": 0.9,
+   "kobeissi-anthropic-result": 0.8,
    "dwp-ai-hack": 0.7,
    "burnham-tipping-point": 0.1,
-   "anthropic-pq-crack": 5.0,
+   "anthropic-pq-crack": 4.9,
    "sciam-anthropic-lattice": 0.4,
    "coindesk-lattice-quantum": 0.1,
    "btc-rebound-lattice": 0.1,
    "bsi-rsa-review": 0.1,
    "google-ai-chemistry": 0.8,
    "openai-astra-historian": 0.8,
-   "openai-superintel-limits": 1.1,
-   "charai-auction-minors": 1.3,
-   "apple-openai-481-secrets": 0.2,
-   "kalibrate-gas-ai-pricing": 0.2,
-   "openai-astra-covert-sabotage": 2.1,
+   "openai-superintel-limits": 1.0,
+   "charai-auction-minors": 1.2,
+   "openai-astra-covert-sabotage": 2.0,
    "moodys-ai-trillion-lenders": 0.2,
-   "phone-memory-crunch": 0.3,
-   "canada-ai-hack": 1.9,
+   "phone-memory-crunch": 0.2,
+   "canada-ai-hack": 1.8,
    "korea-chip-exports": 0.1,
-   "cnbc-huang-statement": 15.0,
-   "reuters-megaspeed-13bn": 2.9,
+   "cnbc-huang-statement": 14.8,
+   "reuters-megaspeed-13bn": 2.8,
    "nvidia-kyber-galaxy-space": 0.5,
-   "huang-capitol-hill": 0.2,
-   "nyt-nvidia-warning-signs": 0.2,
-   "semafor-trump-nvidia-stake": 0.2,
-   "nbc-huang-trillion": 0.1,
-   "malaysia-nvidia-buyer-list": 0.1,
+   "techcrunch-huang-no-briefing": 0.4,
+   "huang-capitol-hill": 0.1,
+   "nyt-nvidia-warning-signs": 0.1,
+   "semafor-trump-nvidia-stake": 0.1,
    "eu-nudify-ban": -0.6,
-   "openai-investor-doubts": 0.6,
-   "suleyman-claude-welfare": 0.6,
-   "bunnings-face-scan": 0.8,
-   "cisa-agentic-hacks": 4.8,
-   "semafor-baidu-bootleg-models": 5.4,
-   "aisi-control-warning": 9.5,
-   "kenny-beats-suno-fight": 1.4,
-   "vaikuntanathan-rumors": -0.1,
+   "openai-investor-doubts": 0.5,
+   "suleyman-claude-welfare": 0.5,
+   "bunnings-face-scan": 0.7,
+   "cisa-agentic-hacks": 4.5,
+   "semafor-baidu-bootleg-models": 5.0,
+   "aisi-control-warning": 8.9,
+   "kenny-beats-suno-fight": 1.1,
+   "hut8-frontier-lab-lease": 1.4,
    "nvidia-compliance-overhaul": -0.1,
    "google-search-ai-training": -0.2,
    "wired-anthropic-lattice": -0.2,
-   "cirg-lattice-assessment": -0.4,
-   "fbi-ai-cyber-program": -0.4
+   "cirg-lattice-assessment": -0.3,
+   "fbi-ai-cyber-program": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-24T14:22:05Z",
-    "s": 60
-   },
-   {
-    "t": "2026-11-24T15:11:00Z",
-    "s": 59
-   },
    {
     "t": "2026-11-24T16:11:11Z",
     "s": 56
@@ -1401,13 +1386,17 @@
    {
     "t": "2026-12-01T14:16:16Z",
     "s": 68
+   },
+   {
+    "t": "2026-12-01T15:15:00Z",
+    "s": 67
    }
   ],
-  "at": "2026-12-01T14:16:16Z",
+  "at": "2026-12-01T15:15:00Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 6,
+   "delta": -4,
    "period": "in 24 hours",
    "line": [
     {
@@ -2041,6 +2030,10 @@
     {
      "t": "2026-12-01T14:16:16Z",
      "s": 68
+    },
+    {
+     "t": "2026-12-01T15:15:00Z",
+     "s": 67
     }
    ],
    "drivers": [
@@ -2050,109 +2043,104 @@
      "text": "Huang: 'I did not believe she was a... SPY'"
     },
     {
-     "d": 10,
+     "d": 9,
      "id": "aisi-control-warning",
      "text": "UK watchdog: AI may outrun our ability to CONTROL it"
     },
     {
-     "d": -19,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aisi-control-warning": 9.5,
-   "anthropic-pq-crack": -1.0,
-   "anthropic-training-delay": -0.2,
-   "bunnings-face-scan": -0.3,
-   "burnham-tipping-point": -0.1,
-   "canada-ai-hack": -0.5,
-   "charai-auction-minors": -0.4,
-   "cisa-agentic-hacks": -1.2,
-   "cnbc-huang-statement": 15.0,
-   "coindesk-lattice-quantum": -0.1,
-   "deepseek-shutdown": -0.1,
-   "dwp-ai-hack": -0.2,
-   "eu-nudify-ban": 0.1,
-   "google-ai-chemistry": -0.3,
-   "huang-capitol-hill": -1.9,
-   "kenny-beats-suno-fight": 1.4,
-   "kobeissi-anthropic-result": -0.2,
-   "moodys-ai-trillion-lenders": -0.1,
-   "nvidia-compliance-overhaul": 0.1,
-   "nvidia-kyber-galaxy-space": -0.2,
-   "openai-astra-covert-sabotage": -0.6,
-   "openai-astra-historian": -0.3,
-   "openai-investor-doubts": -0.3,
-   "openai-superintel-limits": -0.3,
+   "aisi-control-warning": -0.6,
+   "anthropic-pq-crack": -0.1,
+   "apple-openai-481-secrets": -0.2,
+   "bunnings-face-scan": -0.1,
+   "canada-ai-hack": -0.1,
+   "charai-auction-minors": -0.1,
+   "cirg-lattice-assessment": 0.1,
+   "cisa-agentic-hacks": -0.3,
+   "cnbc-huang-statement": -0.2,
+   "fbi-ai-cyber-program": 0.1,
+   "huang-capitol-hill": -0.1,
+   "hut8-frontier-lab-lease": 1.4,
+   "iran-datacenter-threat": -0.1,
+   "kalibrate-gas-ai-pricing": -0.2,
+   "kenny-beats-suno-fight": -0.3,
+   "kobeissi-anthropic-result": -0.1,
+   "malaysia-nvidia-buyer-list": -0.1,
+   "nbc-huang-trillion": -0.1,
+   "nyt-nvidia-warning-signs": -0.1,
+   "openai-astra-covert-sabotage": -0.1,
+   "openai-investor-doubts": -0.1,
+   "openai-superintel-limits": -0.1,
    "phone-memory-crunch": -0.1,
-   "react2keys-ai-heist": -0.1,
-   "reuters-megaspeed-13bn": -10.9,
-   "sciam-anthropic-lattice": -0.1,
-   "semafor-baidu-bootleg-models": -1.4,
-   "steam-nextfest-ai-slop": -0.2,
-   "suleyman-claude-welfare": -0.3,
-   "wired-anthropic-lattice": 0.1
+   "reuters-megaspeed-13bn": -0.1,
+   "semafor-baidu-bootleg-models": -0.4,
+   "semafor-trump-nvidia-stake": -0.1,
+   "suleyman-claude-welfare": -0.1,
+   "techcrunch-huang-no-briefing": 0.4,
+   "vaikuntanathan-rumors": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "actors-deepfakes": -0.5,
-   "ai-super-callers": -1.0,
-   "aisi-control-warning": 9.5,
-   "anthropic-pq-crack": 5.0,
-   "anthropic-training-delay": 0.6,
-   "apple-openai-481-secrets": 0.2,
+   "actors-deepfakes": -0.4,
+   "ai-super-callers": -0.7,
+   "aisi-control-warning": 8.9,
+   "anthropic-pq-crack": 4.9,
+   "anthropic-training-delay": -11.4,
    "bsi-rsa-review": 0.1,
    "btc-rebound-lattice": 0.1,
-   "bunnings-face-scan": 0.8,
+   "bunnings-face-scan": 0.7,
    "burnham-tipping-point": 0.1,
-   "canada-ai-hack": 1.9,
-   "charai-auction-minors": 1.3,
+   "canada-ai-hack": 1.8,
+   "charai-auction-minors": 1.2,
+   "china-robot-export-controls": -1.5,
    "cirg-crypto-group": 0.3,
-   "cirg-lattice-assessment": -0.4,
-   "cisa-agentic-hacks": 4.8,
-   "claude-dwarf-planet": -0.5,
-   "cnbc-huang-statement": 15.0,
+   "cirg-lattice-assessment": -0.3,
+   "cisa-agentic-hacks": 4.5,
+   "claude-dwarf-planet": -0.4,
+   "cnbc-huang-statement": 14.8,
    "coindesk-lattice-quantum": 0.1,
-   "deepseek-shutdown": -9.9,
+   "deepseek-shutdown": -8.0,
    "dwp-ai-hack": 0.7,
    "eu-nudify-ban": -0.6,
-   "fbi-ai-cyber-program": -0.4,
+   "fbi-ai-cyber-program": -0.3,
    "google-ai-chemistry": 0.8,
    "google-search-ai-training": -0.2,
-   "huang-capitol-hill": 0.2,
-   "huang-congress-week": -3.9,
-   "inkigayo-ai-song": -3.7,
-   "iran-datacenter-threat": -6.3,
-   "kalibrate-gas-ai-pricing": 0.2,
-   "kenny-beats-suno-fight": 1.4,
-   "kobeissi-anthropic-result": 0.9,
+   "huang-capitol-hill": 0.1,
+   "huang-congress-week": -2.9,
+   "hut8-frontier-lab-lease": 1.4,
+   "inkigayo-ai-song": -3.0,
+   "iran-datacenter-threat": -5.2,
+   "kenny-beats-suno-fight": 1.1,
+   "kobeissi-anthropic-result": 0.8,
    "korea-chip-exports": 0.1,
    "korea-rescue-fund": 0.4,
-   "kospi-sidecar": -0.3,
-   "malaysia-nvidia-buyer-list": 0.1,
+   "kospi-sidecar": -0.2,
    "moodys-ai-trillion-lenders": 0.2,
-   "nbc-huang-trillion": 0.1,
    "nvidia-compliance-overhaul": -0.1,
    "nvidia-kyber-galaxy-space": 0.5,
-   "nyt-nvidia-warning-signs": 0.2,
-   "openai-astra-covert-sabotage": 2.1,
+   "nyt-nvidia-warning-signs": 0.1,
+   "openai-astra-covert-sabotage": 2.0,
    "openai-astra-historian": 0.8,
-   "openai-investor-doubts": 0.6,
-   "openai-superintel-limits": 1.1,
-   "phone-memory-crunch": 0.3,
-   "react2keys-ai-heist": -9.0,
-   "reuters-megaspeed-13bn": 2.9,
-   "samsung-humanoid": -1.5,
+   "openai-investor-doubts": 0.5,
+   "openai-superintel-limits": 1.0,
+   "phone-memory-crunch": 0.2,
+   "react2keys-ai-heist": -7.2,
+   "reuters-megaspeed-13bn": 2.8,
+   "samsung-humanoid": -1.1,
    "sciam-anthropic-lattice": 0.4,
-   "semafor-baidu-bootleg-models": 5.4,
-   "semafor-trump-nvidia-stake": 0.2,
+   "semafor-baidu-bootleg-models": 5.0,
+   "semafor-trump-nvidia-stake": 0.1,
    "spacex-tesla-merger": -0.1,
-   "suleyman-claude-welfare": 0.6,
-   "trump-huang-babe-ruth": -0.1,
+   "suleyman-claude-welfare": 0.5,
+   "techcrunch-huang-no-briefing": 0.4,
    "vaikuntanathan-rumors": 1.0,
-   "weis-cirg-post": 0.6,
+   "weis-cirg-post": 0.5,
    "wired-anthropic-lattice": -0.2
   }
  },
@@ -2190,51 +2178,51 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Nov 30",
+   "asOf": "10:15 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 152.55,
-     "chg": 1.37
+     "price": 156.62,
+     "chg": 2.67
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 106.45,
-     "chg": 15.86
+     "price": 106.38,
+     "chg": -0.07
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 99.56,
-     "chg": 5.65
+     "price": 122.88,
+     "chg": 23.42
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 47.96,
-     "chg": 8.63
+     "price": 49.49,
+     "chg": 3.19
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 95.33,
-     "chg": 6.56
+     "price": 101.9,
+     "chg": 6.9
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 168.39,
-     "chg": -2.2
+     "price": 176.38,
+     "chg": 4.75
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24479.21,
-     "chg": 1.45
+     "price": 24531.04,
+     "chg": 0.21
     }
    ]
   },
@@ -2304,21 +2292,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:17 ET",
+   "asOf": "10:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 61020.0,
-     "chg": 2.43
+     "price": 60762.0,
+     "chg": 3.02
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1712.92,
-     "chg": 3.32
+     "price": 1697.95,
+     "chg": 3.73
     }
    ]
   },
@@ -2418,14 +2406,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:17 ET",
+   "asOf": "10:15 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 26,
-     "chg": null,
+     "chg": -24,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 209400
@@ -2434,8 +2422,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 44,
-     "chg": -15,
+     "p": 46,
+     "chg": -14,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 196635
@@ -2464,5 +2452,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-01T15:18:00Z"
+ "next": "2026-12-01T16:18:00Z"
 }
