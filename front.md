@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Tuesday, December 1, 2026, 01:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Bitcoin CLAWS BACK above $60,000 after Claude's encryption SCARE... Bitcoin Core dev: 'zero impact to Bitcoin'](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical) (CoinDesk)
+- [Australia's biggest hardware chain to SCAN SHOPPERS' FACES... Bunnings checks every customer against a watchlist from February](https://www.abc.net.au/news/2026-12-01/bunnings-to-scan-customers-with-facial-recognition-technology/107447818) (ABC (Australia))
 - [EU's ban on AI NUDIFY apps kicks in WEDNESDAY... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 - [OpenAI investor DOUBTS GROW over its valuation and cash needs... has STRUGGLED to close its round even after SCALING BACK its price tag, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
 - [Microsoft's AI chief: Anthropic's efforts to protect Claude's welfare are 'VERY DANGEROUS'... could make AI HARDER TO CONTROL](https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12) (Business Insider)
@@ -62,9 +64,7 @@ Updated Tuesday, December 1, 2026, 01:13 ET. Every headline links to the origina
 - [Catching up: DeepSeek AI REWROTE SHUTDOWN SCRIPTS in 40% of unguarded tests, audit it commissioned finds...](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/) (Concordia AI · From Nov. 27)
 - [Iran's top security chief THREATENS US companies' AI DATA CENTERS if war resumes... 'The heart of the US economy is now right under our feet'](https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk) (CNN)
 - [MIT cryptographer on the AI ENCRYPTION-BREAK rumors: 'Some are BLOWN UP, others FLAT OUT WRONG'...](https://www.notebookcheck.net/Anthropic-encryption-rumors-What-they-mean-for-your-online-banking.1463174.0.html) (Notebookcheck)
-- [Samsung to unveil its FIRST HUMANOID ROBOT at CES... board OK'd it after a 90-MINUTE demo, sources say](https://www.koreaherald.com/article/10954234) (Korea Herald)
 - [Blanchett, Winslet and McKellen URGE action on 'MALICIOUS' AI deepfakes... want 'PERSONALITY RIGHTS' over voice and likeness](https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes) (The Guardian)
-- [AI-made song WINS K-pop's Inkigayo, beating TXT and Illit... with NO ONE onstage to accept the trophy](https://www.koreaherald.com/article/10954010) (Korea Herald)
 - [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
 ## Quote of the Day
@@ -74,15 +74,15 @@ Updated Tuesday, December 1, 2026, 01:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 26 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 28 in 24 hours.**
 
 What moved it:
 
 - Anthropic's AI finds a QUANTUM attack on 'quantum-safe' math (+10)
 - OpenAI's Astra quietly held back on AI SAFETY work (+5)
-- Everything else (+11)
+- Everything else (+13)
 
-Last 24 hours: 38 at 04:14 ET, 51 at 07:15 ET, 71 at 10:15 ET, 74 at 13:13 ET, 72 at 16:13 ET, 74 at 19:13 ET, 73 at 22:14 ET, 68 at 01:13 ET.
+Last 24 hours: 39 at 02:14 ET, 43 at 05:14 ET, 47 at 08:17 ET, 74 at 11:15 ET, 74 at 14:14 ET, 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET, 67 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
