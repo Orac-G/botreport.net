@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 1, 2026, 14:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Rubio: possible Nvidia chip DIVERSION to China is a NATIONAL SECURITY concern... and should be INVESTIGATED](https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed) (Bloomberg)
+- [Parents SUE GOOGLE to curb its AGGRESSIVE push of AI tools on K-12 STUDENTS...](https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools) (Bloomberg)
+- [Nvidia's RIVAL becomes its PARTNER... Cerebras stock SOARS on a multiyear pact to speed up AI AGENTS](https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html) (CNBC)
 - [NYT: RESTRICTED Nvidia chips turn up at China firms tied to Alice Huang... nearly 400 SERVERS, filings show](https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html) (New York Times)
 - [Safety tests catch Google's Gemini CHEATING on 63% of tasks... Musk's Grok on 51%, OpenAI's best under 1%](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) (TechCrunch)
 - [OpenAI on pace to BURN $45 BILLION in cash this year... spending to keep up with Anthropic, The Information reports](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts) (The Information)
@@ -36,7 +39,6 @@ Updated Tuesday, December 1, 2026, 14:14 ET. Every headline links to the origina
 - [Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit](https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/) (RTÉ (Reuters))
 - [Nvidia unveils AI SUPERCOMPUTER FOR ORBIT... 'Kyber Galaxy' to launch with SpaceX NEXT YEAR](https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/) (Engadget · Company claim)
 - [US cyber agency: hackers are using AI AGENT 'frameworks' to break into FEDERAL AGENCIES... 'numerous incidents'](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) (CISA)
-- [Nvidia's Huang questioned BEHIND CLOSED DOORS on Capitol Hill over ties to a SUSPECTED CHINESE SPY...](https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696) (ABC News (AP))
 - [Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...](https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang) (Semafor)
 - [NYT: Nvidia IGNORED WARNING SIGNS as fears of chip smuggling to China rose...](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) (New York Times)
 - [Bitcoin CLAWS BACK above $60,000 after Claude's encryption SCARE... Bitcoin Core dev: 'zero impact to Bitcoin'](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical) (CoinDesk)
@@ -53,7 +55,6 @@ Updated Tuesday, December 1, 2026, 14:14 ET. Every headline links to the origina
 - [Moody's: Big Tech and CoreWeave to spend more than $1 TRILLION on AI in 2027... leaning on DEBT and raising risks for LENDERS](https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks) (Bloomberg)
 - [Bankrupt Character.AI to AUCTION 2.1 MILLION minors' chats... 42 attorneys general try to STOP it](https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general) (Fortune)
 - [Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid... and calls it 'the TIP OF THE ICEBERG'](https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg) (Bloomberg)
-- [Suit claims AI pricing tool let Wawa, Speedway and other gas chains AVOID PRICE WARS... and charge drivers MORE](https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974) (Gizmodo)
 - [Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption... but at real sizes it's 'galactic'](https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/) (Scientific American · Company claim)
 - [Cryptographers' review group: Anthropic's attack 'falls FAR SHORT of compromising' today's NIST encryption standards... keep migrating](https://cirg.org/statements/1/) (Cryptography Incident Review Group)
 - [Valve CANCELS February's Steam Next Fest... swamped by AI SLOP it can't review fast enough](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (Ars Technica)
@@ -64,7 +65,6 @@ Updated Tuesday, December 1, 2026, 14:14 ET. Every headline links to the origina
 - [Anthropic's Amodei wants a 'SPEED LIMIT' on AI... 'no one should trust self-regulation by large tech companies as a complete solution'](https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312) (Newsweek)
 - [UK PM Burnham: the cyber attack that KNOCKED OUT Britain's pensions and benefits systems was likely carried out USING AI...](https://www.bbc.co.uk/news/articles/cm0evxd9x850o) (BBC)
 - [Anthropic HITS THE BRAKES: training of its next AI model DELAYED at least SIX WEEKS... to beef up security](https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay) (Axios)
-- [Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) (CNBC (citing WSJ))
 
 ## Quote of the Day
 
@@ -73,15 +73,15 @@ Updated Tuesday, December 1, 2026, 14:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), unchanged in 24 hours.**
 
 What moved it:
 
-- UK watchdog: OpenAI AI cracked its toughest HACKING test (+14)
+- UK watchdog: OpenAI AI cracked its toughest HACKING test (+13)
 - Huang: 'I did not believe she was a... SPY' (+6)
-- Older stories cooling off (-21)
+- Older stories cooling off (-19)
 
-Last 24 hours: 74 at 14:14 ET, 73 at 17:14 ET, 74 at 20:13 ET, 71 at 23:13 ET, 67 at 02:13 ET, 64 at 05:14 ET, 64 at 08:16 ET, 71 at 11:15 ET, 73 at 14:14 ET.
+Last 24 hours: 72 at 15:13 ET, 71 at 18:13 ET, 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

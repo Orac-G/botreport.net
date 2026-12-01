@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-01T19:14:34Z",
+ "updated": "2026-12-01T20:13:38Z",
  "stories": [
+  {
+   "id": "rubio-nvidia-diversion",
+   "cat": "politics",
+   "h": "Rubio: possible Nvidia chip DIVERSION to China is a NATIONAL SECURITY concern... and should be INVESTIGATED",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed",
+   "t": "2026-12-01T20:13:26Z",
+   "saga": "huang",
+   "col": 2,
+   "img": {
+    "src": "img/marco-rubio.jpg",
+    "alt": "Secretary of State Marco Rubio",
+    "credit": "U.S. Department of State / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg"
+   },
+   "card": "Rubio: Nvidia chip DIVERSION should be INVESTIGATED",
+   "added": "2026-12-01T20:13:45Z"
+  },
+  {
+   "id": "google-parents-k12-suit",
+   "cat": "politics",
+   "h": "Parents SUE GOOGLE to curb its AGGRESSIVE push of AI tools on K-12 STUDENTS...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools",
+   "t": "2026-12-01T20:13:26Z",
+   "col": 1,
+   "card": "Parents SUE GOOGLE to curb its AI push on K-12 kids",
+   "added": "2026-12-01T20:13:45Z"
+  },
+  {
+   "id": "cerebras-inference-pact",
+   "cat": "business",
+   "h": "Nvidia's RIVAL becomes its PARTNER... Cerebras stock SOARS on a multiyear pact to speed up AI AGENTS",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+   "t": "2026-12-01T20:13:26Z",
+   "col": 2,
+   "added": "2026-12-01T20:13:45Z"
+  },
   {
    "id": "nyt-huang-servers-china",
    "cat": "politics",
@@ -218,19 +257,6 @@
    "col": 2,
    "card": "Kenny Beats dares Suno's CEO to a FIGHT",
    "added": "2026-12-01T14:16:21Z"
-  },
-  {
-   "id": "huang-capitol-hill",
-   "cat": "politics",
-   "red": true,
-   "saga": "huang",
-   "h": "Nvidia's Huang questioned BEHIND CLOSED DOORS on Capitol Hill over ties to a SUSPECTED CHINESE SPY...",
-   "src": "ABC News (AP)",
-   "url": "https://abcnews.com/Technology/wireStory/nvidias-jensen-huang-questioning-capitol-hill-probes-begin-138554696",
-   "t": "2026-12-01T10:14:03Z",
-   "card": "Huang questioned BEHIND CLOSED DOORS by Congress",
-   "added": "2026-12-01T10:14:15Z",
-   "col": 2
   },
   {
    "id": "reuters-megaspeed-13bn",
@@ -462,19 +488,8 @@
    "src": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
    "t": "2026-12-01T00:11:33Z",
-   "col": 2,
+   "col": 1,
    "card": "Apple claims OpenAI STOLE at least 481 trade secrets",
-   "added": "2026-12-01T00:17:42Z"
-  },
-  {
-   "id": "kalibrate-gas-ai-pricing",
-   "cat": "business",
-   "h": "Suit claims AI pricing tool let Wawa, Speedway and other gas chains AVOID PRICE WARS... and charge drivers MORE",
-   "src": "Gizmodo",
-   "url": "https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974",
-   "t": "2026-12-01T00:11:33Z",
-   "col": 2,
-   "card": "Suit claims AI pricing tool kept gas prices HIGH",
    "added": "2026-12-01T00:17:42Z"
   },
   {
@@ -615,18 +630,6 @@
    "group": "amodei-essay"
   },
   {
-   "id": "spacex-tesla-merger",
-   "cat": "business",
-   "h": "Musk MEGA-MERGER: SpaceX and Tesla reportedly NEAR an all-stock deal... each worth over $1.6 TRILLION",
-   "src": "CNBC (citing WSJ)",
-   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-   "t": "2026-11-30T01:12:21Z",
-   "red": true,
-   "card": "SpaceX and Tesla reportedly NEAR a record mega-merger",
-   "added": "2026-11-30T01:18:41Z",
-   "col": 1
-  },
-  {
    "id": "op-scott-aaronson-12010115",
    "cat": "tech",
    "h": "Scott Aaronson: Now It Can Be Told",
@@ -683,27 +686,21 @@
  },
  "meter": {
   "level": 4,
-  "score": 73,
+  "score": 72,
   "delta": -1,
   "moves": [
    {
-    "d": 6,
-    "why": "Safety tests catch Google's Gemini CHEATING on 63% of tasks... Musk...",
-    "id": "grayswan-agents-cheat"
+    "d": 4,
+    "why": "Parents SUE GOOGLE to curb its AGGRESSIVE push of AI tools on K-12...",
+    "id": "google-parents-k12-suit"
    },
    {
-    "d": -5,
-    "why": "Canada's Carney: DATA COMPROMISED in AI-linked government hack... w...",
-    "id": "carney-data-compromised"
-   },
-   {
-    "d": 3,
-    "why": "OpenAI on pace to BURN $45 BILLION in cash this year... spending to...",
-    "id": "openai-cash-burn-45bn"
+    "d": 1,
+    "why": "Rubio: possible Nvidia chip DIVERSION to China is a NATIONAL SECURI...",
+    "id": "rubio-nvidia-diversion"
    }
   ],
   "contrib": {
-   "react2keys-ai-heist": 0.2,
    "anthropic-training-delay": 0.3,
    "kobeissi-anthropic-result": 0.4,
    "dwp-ai-hack": 0.3,
@@ -715,33 +712,35 @@
    "openai-astra-historian": 0.4,
    "openai-superintel-limits": 0.5,
    "charai-auction-minors": 0.6,
-   "openai-astra-covert-sabotage": 1.0,
-   "canada-ai-hack": 0.9,
-   "cnbc-huang-statement": 5.6,
-   "nyt-huang-servers-china": 0.8,
-   "reuters-megaspeed-13bn": 0.3,
-   "nvidia-kyber-galaxy-space": 0.3,
-   "cbs-trump-huang-back-to-business": 0.2,
-   "techcrunch-huang-no-briefing": 0.1,
-   "ap-huang-affairs-apology": 0.1,
+   "openai-astra-covert-sabotage": 0.9,
+   "canada-ai-hack": 0.8,
    "eu-nudify-ban": -0.3,
-   "openai-investor-doubts": 0.2,
-   "suleyman-claude-welfare": 0.2,
+   "openai-investor-doubts": 0.1,
+   "suleyman-claude-welfare": 0.1,
    "bunnings-face-scan": 0.2,
-   "cisa-agentic-hacks": 2.2,
-   "semafor-baidu-bootleg-models": 2.5,
-   "aisi-control-warning": 4.4,
-   "kenny-beats-suno-fight": 0.4,
+   "cnbc-huang-statement": 5.6,
+   "rubio-nvidia-diversion": 0.9,
+   "nyt-huang-servers-china": 0.3,
+   "reuters-megaspeed-13bn": 0.3,
+   "nvidia-kyber-galaxy-space": 0.2,
+   "cbs-trump-huang-back-to-business": 0.2,
+   "cerebras-inference-pact": 0.1,
+   "techcrunch-huang-no-briefing": 0.1,
+   "cisa-agentic-hacks": 2.1,
+   "semafor-baidu-bootleg-models": 2.3,
+   "aisi-control-warning": 4.1,
+   "kenny-beats-suno-fight": 0.3,
    "hut8-frontier-lab-lease": 0.4,
-   "carney-data-compromised": 1.7,
-   "kpop-ai-song-inkigayo": 4.0,
-   "ga-cca-live-shot": 1.7,
-   "aisi-zero-energy": 13.5,
-   "boeing-ghost-bat-bomb": 2.7,
-   "amazon-ergo": 2.7,
-   "lawyer-ai-mid-hearing": 2.7,
-   "grayswan-agents-cheat": 5.6,
-   "openai-cash-burn-45bn": 3.3,
+   "carney-data-compromised": 1.4,
+   "kpop-ai-song-inkigayo": 3.7,
+   "ga-cca-live-shot": 1.4,
+   "aisi-zero-energy": 13.1,
+   "boeing-ghost-bat-bomb": 2.2,
+   "amazon-ergo": 2.2,
+   "lawyer-ai-mid-hearing": 2.2,
+   "grayswan-agents-cheat": 5.2,
+   "openai-cash-burn-45bn": 2.8,
+   "google-parents-k12-suit": 3.5,
    "nvidia-compliance-overhaul": -0.1,
    "google-search-ai-training": -0.1,
    "wired-anthropic-lattice": -0.1,
@@ -750,10 +749,6 @@
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-24T20:11:07Z",
-    "s": 63
-   },
    {
     "t": "2026-11-24T21:10:55Z",
     "s": 61
@@ -1401,19 +1396,19 @@
    {
     "t": "2026-12-01T19:14:23Z",
     "s": 73
+   },
+   {
+    "t": "2026-12-01T20:13:38Z",
+    "s": 72
    }
   ],
-  "at": "2026-12-01T19:14:23Z",
+  "at": "2026-12-01T20:13:38Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": 0,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-24T20:11:07Z",
-     "s": 63
-    },
     {
      "t": "2026-11-24T21:10:55Z",
      "s": 61
@@ -2061,11 +2056,15 @@
     {
      "t": "2026-12-01T19:14:23Z",
      "s": 73
+    },
+    {
+     "t": "2026-12-01T20:13:38Z",
+     "s": 72
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 13,
      "id": "aisi-zero-energy",
      "text": "UK watchdog: OpenAI AI cracked its toughest HACKING test"
     },
@@ -2075,110 +2074,109 @@
      "text": "Huang: 'I did not believe she was a... SPY'"
     },
     {
-     "d": -21,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aisi-control-warning": -0.4,
-   "aisi-zero-energy": -0.7,
-   "amazon-ergo": -0.6,
-   "anthropic-pq-crack": -0.1,
-   "boeing-ghost-bat-bomb": -0.6,
-   "bunnings-face-scan": -0.1,
+   "aisi-control-warning": -0.3,
+   "aisi-zero-energy": -0.4,
+   "amazon-ergo": -0.5,
+   "ap-huang-affairs-apology": -0.1,
+   "boeing-ghost-bat-bomb": -0.5,
    "canada-ai-hack": -0.1,
-   "carney-data-compromised": -4.7,
-   "cbs-trump-huang-back-to-business": -0.1,
-   "charai-auction-minors": -0.1,
-   "cisa-agentic-hacks": -0.2,
-   "cnbc-huang-statement": -0.1,
-   "dwp-ai-hack": -0.1,
-   "ga-cca-live-shot": -0.4,
-   "grayswan-agents-cheat": 5.6,
-   "huang-capitol-hill": -0.1,
-   "hut8-frontier-lab-lease": -0.1,
+   "carney-data-compromised": -0.3,
+   "cerebras-inference-pact": 0.1,
+   "cisa-agentic-hacks": -0.1,
+   "ga-cca-live-shot": -0.3,
+   "google-parents-k12-suit": 3.5,
+   "grayswan-agents-cheat": -0.4,
+   "kenny-beats-suno-fight": -0.1,
    "kpop-ai-song-inkigayo": -0.3,
-   "lawyer-ai-mid-hearing": -0.6,
-   "nyt-huang-servers-china": 0.8,
-   "nyt-nvidia-warning-signs": -0.1,
+   "lawyer-ai-mid-hearing": -0.5,
+   "nvidia-kyber-galaxy-space": -0.1,
+   "nyt-huang-servers-china": -0.5,
    "openai-astra-covert-sabotage": -0.1,
-   "openai-cash-burn-45bn": 3.3,
-   "reuters-megaspeed-13bn": -0.5,
+   "openai-cash-burn-45bn": -0.5,
+   "openai-investor-doubts": -0.1,
+   "react2keys-ai-heist": -0.2,
+   "rubio-nvidia-diversion": 0.9,
    "semafor-baidu-bootleg-models": -0.2,
-   "semafor-trump-nvidia-stake": -0.1,
-   "techcrunch-huang-no-briefing": -0.1
+   "suleyman-claude-welfare": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "actors-deepfakes": -0.1,
    "ai-super-callers": -0.2,
-   "aisi-control-warning": 4.4,
-   "aisi-zero-energy": 13.5,
-   "amazon-ergo": 2.7,
-   "amodei-five-rules": -0.9,
-   "anthropic-pq-crack": 3.1,
-   "anthropic-training-delay": -5.5,
-   "ap-huang-affairs-apology": 0.1,
-   "apple-siri-news-deals": -0.6,
-   "boeing-ghost-bat-bomb": 2.7,
-   "bsi-rsa-review": -5.8,
+   "aisi-control-warning": 4.1,
+   "aisi-zero-energy": 13.1,
+   "amazon-ergo": 2.2,
+   "amodei-five-rules": -0.7,
+   "anthropic-pq-crack": -10.5,
+   "anthropic-training-delay": -4.3,
+   "apple-siri-news-deals": -0.4,
+   "boeing-ghost-bat-bomb": 2.2,
+   "bsi-rsa-review": -1.2,
    "bunnings-face-scan": 0.2,
-   "burnham-tipping-point": -1.2,
-   "canada-ai-hack": 0.9,
-   "carney-data-compromised": 1.7,
+   "burnham-tipping-point": -0.9,
+   "canada-ai-hack": 0.8,
+   "carney-data-compromised": 1.4,
    "cbs-trump-huang-back-to-business": 0.2,
+   "cerebras-inference-pact": 0.1,
    "charai-auction-minors": 0.6,
-   "china-robot-export-controls": -0.5,
+   "china-robot-export-controls": -0.3,
    "cirg-crypto-group": 0.1,
    "cirg-lattice-assessment": -0.2,
-   "cisa-agentic-hacks": 2.2,
+   "cisa-agentic-hacks": 2.1,
    "cnbc-huang-statement": 5.6,
    "coindesk-lattice-quantum": 0.1,
-   "collegeboard-ai-tools": -2.7,
-   "deepseek-shutdown": -4.1,
-   "dwp-ai-hack": -7.0,
+   "collegeboard-ai-tools": -2.0,
+   "deepseek-shutdown": -3.2,
+   "dwp-ai-hack": -5.5,
    "dwp-fraud-warning": -0.1,
    "eu-nudify-ban": -0.3,
    "fbi-ai-cyber-program": -0.2,
-   "fincher-ai-pitt": -1.8,
-   "ga-cca-live-shot": 1.7,
-   "gigabyte-nvidia-malaysia": -2.2,
-   "google-ai-chemistry": -7.7,
-   "google-search-ai-training": 0.7,
-   "grayswan-agents-cheat": 5.6,
+   "fincher-ai-pitt": -1.2,
+   "ga-cca-live-shot": 1.4,
+   "gigabyte-nvidia-malaysia": -1.6,
+   "google-ai-chemistry": -6.1,
+   "google-parents-k12-suit": 3.5,
+   "google-search-ai-training": 0.6,
+   "grayswan-agents-cheat": 5.2,
    "huang-congress-week": -0.1,
-   "huang-intel-dropped": -0.3,
+   "huang-intel-dropped": -0.1,
    "hut8-frontier-lab-lease": 0.4,
-   "inkigayo-ai-song": -1.5,
-   "iran-datacenter-threat": -2.6,
-   "kenny-beats-suno-fight": 0.4,
-   "kobeissi-anthropic-result": -7.9,
+   "inkigayo-ai-song": -1.2,
+   "iran-datacenter-threat": -2.1,
+   "kenny-beats-suno-fight": 0.3,
+   "kobeissi-anthropic-result": -6.2,
    "korea-rescue-fund": 0.3,
-   "kospi-sidecar": -0.1,
-   "kpop-ai-song-inkigayo": 4.0,
-   "lawyer-ai-mid-hearing": 2.7,
-   "nvidia-compliance-overhaul": 1.2,
+   "kpop-ai-song-inkigayo": 3.7,
+   "lawyer-ai-mid-hearing": 2.2,
+   "nvidia-board-shakeup": -0.3,
+   "nvidia-compliance-overhaul": 1.0,
    "nvidia-israel-ai-factory": -0.1,
-   "nvidia-kyber-galaxy-space": 0.3,
-   "nyt-huang-servers-china": 0.8,
-   "openai-apple-countersuit": -1.8,
-   "openai-astra-covert-sabotage": 1.0,
-   "openai-astra-historian": 0.4,
-   "openai-cash-burn-45bn": 3.3,
-   "openai-investor-doubts": 0.2,
+   "nvidia-kyber-galaxy-space": 0.2,
+   "nyt-huang-servers-china": 0.3,
+   "openai-apple-countersuit": -1.2,
+   "openai-astra-covert-sabotage": 0.9,
+   "openai-astra-historian": -6.1,
+   "openai-cash-burn-45bn": 2.8,
+   "openai-investor-doubts": 0.1,
    "openai-superintel-limits": 0.5,
-   "react2keys-ai-heist": -3.5,
+   "react2keys-ai-heist": -2.9,
    "reuters-megaspeed-13bn": 0.3,
-   "samsung-humanoid": -0.3,
+   "rubio-nvidia-diversion": 0.9,
+   "samsung-humanoid": -0.2,
    "sciam-anthropic-lattice": 0.2,
-   "semafor-baidu-bootleg-models": 2.5,
-   "suleyman-claude-welfare": 0.2,
+   "semafor-baidu-bootleg-models": 2.3,
+   "suleyman-claude-welfare": 0.1,
    "techcrunch-huang-no-briefing": 0.1,
-   "vaikuntanathan-rumors": 0.7,
+   "vaikuntanathan-rumors": 0.5,
    "weis-cirg-post": 0.2,
-   "wired-anthropic-lattice": 1.0
+   "wired-anthropic-lattice": 1.2
   }
  },
  "state": {
@@ -2489,5 +2487,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-01T20:18:00Z"
+ "next": "2026-12-01T21:18:00Z"
 }
