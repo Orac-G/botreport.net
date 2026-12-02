@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-02T14:15:10Z",
+ "updated": "2026-12-02T15:14:12Z",
  "stories": [
+  {
+   "id": "cnbc-teter-grilled",
+   "cat": "politics",
+   "lead": true,
+   "saga": "huang",
+   "h": "Huang points at his LAWYER... Nvidia's top counsel GRILLED as lawmakers say he was named the 'DECISION MAKER' on chip diversion",
+   "sub": "Teter faced House leaders behind closed doors; Huang testifies publicly to the Senate on Thursday",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "t": "2026-12-02T15:12:14Z",
+   "stack": [
+    "cnbc-huang-deletes-texts",
+    "cbs-mast-willful-blindness",
+    "nbc-huang-eight-hours"
+   ],
+   "img": {
+    "src": "img/jensen-huang.jpg",
+    "alt": "Nvidia CEO Jensen Huang",
+    "credit": "Anders Eidesvik / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "card": "Huang points at his lawyer: Teter grilled as 'decision maker'",
+   "tldr": "Nvidia general counsel Tim Teter testified behind closed doors to House Foreign Affairs and China Select leaders on Wednesday, after Rep. Brian Mast said Huang named him as the decision maker on chip diversion. Huang testifies publicly to the Senate Banking Committee on Thursday.",
+   "added": "2026-12-02T15:14:25Z"
+  },
+  {
+   "id": "cnbc-huang-deletes-texts",
+   "cat": "politics",
+   "saga": "huang",
+   "h": "Meeks: Huang said he regularly DELETES his texts... 'which likely included texts with the PRESIDENT'",
+   "shout": "HE DELETES HIS TEXTS",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+   "t": "2026-12-02T15:12:14Z",
+   "card": "Meeks: Huang deletes his texts, likely incl. with the President",
+   "tldr": "Rep. Gregory Meeks says Jensen Huang told House committees he regularly deletes his text messages, which likely included texts with the president, and committed to preserving them from now on. Meeks also says Huang admitted under oath that some Nvidia chips were diverted to China.",
+   "added": "2026-12-02T15:14:25Z"
+  },
+  {
+   "id": "tc-chatgpt-100m-paying",
+   "cat": "business",
+   "h": "ChatGPT now has MORE THAN 100 MILLION paying subscribers, OpenAI says... as its Dots AGENT comes to the $20 Plus tier",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "t": "2026-12-02T15:12:14Z",
+   "label": "Company claim",
+   "card": "ChatGPT tops 100 MILLION paying subscribers, OpenAI says",
+   "tldr": "OpenAI says ChatGPT has more than 100 million paying subscribers and 1.2 billion weekly users, TechCrunch reports. Its Dots agent, which runs tasks on its own virtual computer, is now rolling out to Plus subscribers and to users in the UK and EEA.",
+   "col": 2,
+   "added": "2026-12-02T15:14:25Z"
+  },
   {
    "id": "404-apple-watch-recap",
    "cat": "tech",
@@ -179,28 +230,21 @@
   {
    "id": "cnbc-vance-reinstate",
    "cat": "politics",
-   "lead": true,
-   "red": true,
    "saga": "huang",
    "h": "Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION'",
-   "sub": "Huang said the contribution wasn't connected to the chip-export review; Vance's office didn't immediately respond",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
    "t": "2026-12-02T03:11:48Z",
-   "stack": [
-    "cbs-mast-willful-blindness",
-    "nbc-huang-eight-hours",
-    "reuters-megaspeed-13bn"
-   ],
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
    "card": "Khanna: Huang says Vance called Nvidia's board to reinstate him",
    "added": "2026-12-02T03:14:04Z",
-   "tldr": "Rep. Ro Khanna says Jensen Huang testified that a White House official, not the president, asked him for a contribution to Trump's ballroom while chip export policy was under review, and that Vice President Vance persuaded Nvidia's board to reinstate him. Vance's spokesman did not immediately comment."
+   "tldr": "Rep. Ro Khanna says Jensen Huang testified that a White House official, not the president, asked him for a contribution to Trump's ballroom while chip export policy was under review, and that Vice President Vance persuaded Nvidia's board to reinstate him. Vance's spokesman did not immediately comment.",
+   "col": 2,
+   "img": {
+    "src": "img/jd-vance.jpg",
+    "alt": "Vice President JD Vance",
+    "credit": "Emily J. Higgins / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg"
+   }
   },
   {
    "id": "nm-sues-musk-grok",
@@ -310,19 +354,6 @@
    "card": "Carlyle: AI credit bets can leave you 'DEVASTATED'",
    "added": "2026-12-02T01:14:08Z",
    "tldr": "Carlyle co-president Mark Jenkins warns that credit investors piling into AI infrastructure risk devastating losses. Up to $2 trillion of the $8 trillion investment-grade bond market is expected to fund AI build-outs, he says."
-  },
-  {
-   "id": "kennedy-lutnick-subpoena",
-   "cat": "politics",
-   "h": "GOP Sen. Kennedy on Lutnick's no-show: 'We may have to SUBPOENA him'... 'a HUGE MISTAKE'",
-   "src": "Newsweek",
-   "url": "https://www.newsweek.com/gop-senator-threatens-to-subpoena-trump-commerce-secretary-howard-lutnick-12784380",
-   "t": "2026-12-02T00:12:18Z",
-   "group": "lutnick",
-   "saga": "huang",
-   "col": 1,
-   "card": "GOP senator on Lutnick: 'We may have to SUBPOENA him'",
-   "added": "2026-12-02T00:14:21Z"
   },
   {
    "id": "ex-anthropic-staffer-race",
@@ -439,18 +470,6 @@
    "col": 1,
    "card": "AI binge pushes US imports to highest since 1992",
    "added": "2026-12-01T21:17:34Z"
-  },
-  {
-   "id": "rubio-nvidia-diversion",
-   "cat": "politics",
-   "h": "Rubio: possible Nvidia chip DIVERSION to China is a NATIONAL SECURITY concern... and should be INVESTIGATED",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/rubio-says-possible-nvidia-chips-diversion-should-be-probed",
-   "t": "2026-12-01T20:13:26Z",
-   "saga": "huang",
-   "col": 2,
-   "card": "Rubio: Nvidia chip DIVERSION should be INVESTIGATED",
-   "added": "2026-12-01T20:13:45Z"
   },
   {
    "id": "google-parents-k12-suit",
@@ -617,20 +636,6 @@
    "col": 2
   },
   {
-   "id": "reuters-megaspeed-13bn",
-   "cat": "politics",
-   "h": "Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit",
-   "src": "RT\u00c9 (Reuters)",
-   "url": "https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/",
-   "t": "2026-12-01T13:15:09Z",
-   "red": true,
-   "shout": "$13 BILLION IN NVIDIA DEALS",
-   "saga": "huang",
-   "card": "Reuters: Megaspeed records show $13 BILLION in Nvidia deals",
-   "added": "2026-12-01T13:17:01Z",
-   "tldr": "Internal documents seen by Reuters show Megaspeed, a Singapore firm once controlled by Alice Huang, booked $13.3 billion in contracts for export-controlled Nvidia hardware. Washington blacklisted it on Nov. 23; Megaspeed denies wrongdoing."
-  },
-  {
    "id": "eu-nudify-ban",
    "cat": "politics",
    "h": "EU's ban on AI NUDIFY apps is NOW IN FORCE... fines up to \u20ac35 MILLION or 7% of global revenue",
@@ -640,18 +645,6 @@
    "card": "EU's AI NUDIFY app ban now in force: fines up to 7%",
    "added": "2026-12-01T06:14:03Z",
    "col": 1
-  },
-  {
-   "id": "op-noah-smith-12011418",
-   "cat": "tech",
-   "h": "Noah Smith: Humanity was hitting a wall before AI came",
-   "src": "Noahpinion",
-   "url": "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
-   "t": "2026-12-01T14:18:12Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-01T15:15:14Z"
   },
   {
    "id": "op-ed-zitron-12011816",
@@ -688,6 +681,18 @@
    "opinion": true,
    "col": 0,
    "added": "2026-12-02T06:14:28Z"
+  },
+  {
+   "id": "op-jordan-schneider-12021416",
+   "cat": "tech",
+   "h": "Jordan Schneider: The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
+   "src": "ChinaTalk",
+   "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
+   "t": "2026-12-02T14:16:49Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "added": "2026-12-02T15:14:25Z"
   }
  ],
  "quote": {
@@ -698,60 +703,58 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": 7,
+  "score": 65,
+  "delta": 1,
   "moves": [
    {
-    "d": 8,
-    "why": "New Apple Watch AI LISTENS ALL THE TIME... in a test it caught stra...",
-    "id": "404-apple-watch-recap"
+    "d": 10,
+    "why": "Huang points at his LAWYER... Nvidia's top counsel GRILLED as lawma...",
+    "id": "cnbc-teter-grilled"
    },
    {
-    "d": 8,
-    "why": "Google DeepMind's open AI CellGemma ran a MILLION virtual drug test...",
-    "id": "google-cellgemma-cancer"
+    "d": -8,
+    "why": "Khanna: Huang told Congress VANCE called Nvidia's board to REINSTAT...",
+    "id": "cnbc-vance-reinstate"
    },
    {
-    "d": 5,
-    "why": "OpenAI's 3,775-acre Ohio data center could FILL IN 417 STREAMS and...",
-    "id": "fortune-ohio-417-streams"
+    "d": 4,
+    "why": "ChatGPT now has MORE THAN 100 MILLION paying subscribers, OpenAI sa...",
+    "id": "tc-chatgpt-100m-paying"
    }
   ],
   "contrib": {
-   "anthropic-pq-crack": 1.4,
+   "anthropic-pq-crack": 1.3,
    "cisa-agentic-hacks": 0.3,
-   "semafor-baidu-bootleg-models": 0.4,
-   "cnbc-vance-reinstate": 8.2,
-   "reuters-china-giants-nvidia-budgets": 0.4,
-   "aisi-control-warning": 0.7,
-   "kpop-ai-song-inkigayo": 0.6,
-   "aisi-zero-energy": 1.4,
-   "grayswan-agents-cheat": 0.8,
-   "charai-mystery-buyer": 1.2,
-   "ex-anthropic-staffer-race": 0.2,
+   "semafor-baidu-bootleg-models": 0.3,
+   "cnbc-teter-grilled": 10.4,
+   "cnbc-huang-deletes-texts": 1.9,
+   "cnbc-vance-reinstate": 0.2,
+   "reuters-china-giants-nvidia-budgets": 0.1,
+   "aisi-control-warning": 0.6,
+   "kpop-ai-song-inkigayo": 0.5,
+   "aisi-zero-energy": 1.2,
+   "grayswan-agents-cheat": 0.7,
+   "charai-mystery-buyer": 1.0,
    "carlyle-ai-credit-devastated": 0.1,
-   "ft-openai-20bn-stall": 2.8,
+   "ft-openai-20bn-stall": 2.2,
    "nyt-openai-foundation-167bn": 0.1,
-   "nm-sues-musk-grok": 0.7,
-   "caixin-deepseek-ascend-code": 0.9,
-   "bbc-clay-riemann-prize": 1.1,
-   "axios-sanders-ai-emergency": 1.8,
-   "bbc-ai-minister-two-accounts": 1.8,
-   "kh-claude-bomb-threat-police": 2.3,
-   "semafor-insilico-self-test": 5.3,
-   "semafor-mexico-ai-servers": 2.8,
+   "nm-sues-musk-grok": 0.6,
+   "caixin-deepseek-ascend-code": 0.7,
+   "bbc-clay-riemann-prize": 0.9,
+   "axios-sanders-ai-emergency": 1.4,
+   "bbc-ai-minister-two-accounts": 1.4,
+   "kh-claude-bomb-threat-police": 1.8,
+   "semafor-insilico-self-test": 4.7,
+   "semafor-mexico-ai-servers": 2.2,
    "guardian-dwp-uc-back": -0.8,
-   "404-apple-watch-recap": 7.6,
-   "google-cellgemma-cancer": 7.6,
-   "fortune-ohio-417-streams": 4.6,
+   "404-apple-watch-recap": 6.7,
+   "google-cellgemma-cancer": 6.7,
+   "fortune-ohio-417-streams": 3.6,
+   "tc-chatgpt-100m-paying": 4.4,
    "fbi-countershift-artex": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-25T14:16:09Z",
-    "s": 69
-   },
    {
     "t": "2026-11-25T15:15:30Z",
     "s": 70
@@ -1423,19 +1426,19 @@
    {
     "t": "2026-12-02T14:15:10Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-02T15:14:12Z",
+    "s": 65
    }
   ],
-  "at": "2026-12-02T14:15:10Z",
+  "at": "2026-12-02T15:14:12Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-25T14:16:09Z",
-     "s": 69
-    },
     {
      "t": "2026-11-25T15:15:30Z",
      "s": 70
@@ -2107,127 +2110,127 @@
     {
      "t": "2026-12-02T14:15:10Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-02T15:14:12Z",
+     "s": 65
     }
    ],
    "drivers": [
     {
-     "d": 8,
-     "id": "cnbc-vance-reinstate",
-     "text": "Khanna: Huang says Vance called Nvidia's board to reinstate him"
+     "d": 10,
+     "id": "cnbc-teter-grilled",
+     "text": "Huang points at his lawyer: Teter grilled as 'decision maker'"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "404-apple-watch-recap",
      "text": "Apple Watch AI caught strangers' chats and a THERAPY SESSION"
     },
     {
-     "d": -20,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-apple-watch-recap": 7.6,
-   "aisi-control-warning": -0.2,
-   "aisi-zero-energy": -0.4,
-   "anthropic-pq-crack": -0.3,
-   "axios-sanders-ai-emergency": -0.8,
-   "baaja-permitting-law": -0.1,
-   "bbc-ai-minister-two-accounts": -0.8,
-   "bbc-clay-riemann-prize": -0.6,
-   "bbg-doj-nvidia-subpoenas": -0.1,
-   "caixin-deepseek-ascend-code": -0.4,
-   "cbs-mast-willful-blindness": -0.1,
-   "charai-mystery-buyer": -0.4,
-   "cisa-agentic-hacks": -0.1,
-   "cnbc-vance-reinstate": -1.7,
-   "ex-anthropic-staffer-race": -0.1,
-   "fbi-countershift-artex": 0.1,
-   "fortune-ohio-417-streams": 4.6,
-   "ft-openai-20bn-stall": -1.4,
-   "google-cellgemma-cancer": 7.6,
-   "grayswan-agents-cheat": -0.3,
-   "guardian-dwp-uc-back": 0.1,
-   "kh-claude-bomb-threat-police": -1.0,
-   "kpop-ai-song-inkigayo": -0.2,
-   "nm-sues-musk-grok": -0.3,
-   "nyt-agents-black-friday": -0.1,
-   "reg-huawei-ascend-rent": -0.1,
-   "reuters-china-giants-nvidia-budgets": -0.1,
-   "reuters-megaspeed-13bn": -0.1,
+   "404-apple-watch-recap": -0.9,
+   "aisi-control-warning": -0.1,
+   "aisi-zero-energy": -0.2,
+   "anthropic-pq-crack": -0.1,
+   "axios-sanders-ai-emergency": -0.4,
+   "bbc-ai-minister-two-accounts": -0.4,
+   "bbc-clay-riemann-prize": -0.2,
+   "caixin-deepseek-ascend-code": -0.2,
+   "charai-mystery-buyer": -0.2,
+   "cnbc-huang-deletes-texts": 1.9,
+   "cnbc-teter-grilled": 10.4,
+   "cnbc-vance-reinstate": -8.0,
+   "ex-anthropic-staffer-race": -0.2,
+   "fortune-ohio-417-streams": -1.0,
+   "ft-openai-20bn-stall": -0.6,
+   "google-cellgemma-cancer": -0.9,
+   "grayswan-agents-cheat": -0.1,
+   "kh-claude-bomb-threat-police": -0.5,
+   "kpop-ai-song-inkigayo": -0.1,
+   "nm-sues-musk-grok": -0.1,
+   "reuters-china-giants-nvidia-budgets": -0.3,
    "semafor-baidu-bootleg-models": -0.1,
-   "semafor-insilico-self-test": -1.7,
-   "semafor-mexico-ai-servers": -1.4
+   "semafor-insilico-self-test": -0.6,
+   "semafor-mexico-ai-servers": -0.6,
+   "tc-chatgpt-100m-paying": 4.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 7.6,
-   "aisi-control-warning": 0.7,
-   "aisi-zero-energy": 1.4,
-   "anthropic-pq-crack": -5.1,
-   "anthropic-training-delay": -0.8,
-   "apple-openai-481-secrets": -0.2,
-   "axios-sanders-ai-emergency": 1.8,
-   "bbc-ai-minister-two-accounts": 1.8,
-   "bbc-clay-riemann-prize": 1.1,
+   "404-apple-watch-recap": 6.7,
+   "aisi-control-warning": -9.4,
+   "aisi-zero-energy": 1.2,
+   "anthropic-pq-crack": -4.3,
+   "anthropic-training-delay": -0.6,
+   "axios-sanders-ai-emergency": 1.4,
+   "bbc-ai-minister-two-accounts": 1.4,
+   "bbc-clay-riemann-prize": 0.9,
    "bsi-rsa-review": -0.1,
    "btc-rebound-lattice": -0.1,
-   "bunnings-face-scan": -1.0,
-   "burnham-tipping-point": -0.2,
-   "caixin-deepseek-ascend-code": 0.9,
-   "canada-ai-hack": -2.5,
+   "bunnings-face-scan": -0.8,
+   "burnham-tipping-point": -0.1,
+   "caixin-deepseek-ascend-code": 0.7,
+   "canada-ai-hack": -2.0,
    "carlyle-ai-credit-devastated": 0.1,
-   "charai-auction-minors": -1.7,
-   "charai-mystery-buyer": 1.2,
-   "cirg-lattice-assessment": 0.5,
-   "cisa-agentic-hacks": -5.9,
-   "cnbc-vance-reinstate": 8.2,
-   "coindesk-lattice-quantum": -0.2,
-   "deepseek-shutdown": -0.5,
-   "dwp-ai-hack": -1.0,
-   "eu-nudify-ban": 0.8,
-   "ex-anthropic-staffer-race": 0.2,
-   "fbi-ai-cyber-program": 0.5,
+   "charai-auction-minors": -1.4,
+   "charai-mystery-buyer": 1.0,
+   "cirg-lattice-assessment": 0.4,
+   "cisa-agentic-hacks": -4.7,
+   "cnbc-huang-deletes-texts": 1.9,
+   "cnbc-huang-statement": -0.4,
+   "cnbc-teter-grilled": 10.4,
+   "cnbc-vance-reinstate": 0.2,
+   "coindesk-lattice-quantum": -0.1,
+   "deepseek-shutdown": -0.4,
+   "dwp-ai-hack": -0.8,
+   "eu-nudify-ban": 0.6,
+   "fbi-ai-cyber-program": 0.4,
    "fbi-countershift-artex": -0.3,
-   "fortune-ohio-417-streams": 4.6,
-   "ft-openai-20bn-stall": 2.8,
-   "google-ai-chemistry": -1.1,
-   "google-cellgemma-cancer": 7.6,
+   "fortune-ohio-417-streams": 3.6,
+   "ft-openai-20bn-stall": 2.2,
+   "google-ai-chemistry": -0.9,
+   "google-cellgemma-cancer": 6.7,
    "google-search-ai-training": 0.2,
-   "grayswan-agents-cheat": 0.8,
+   "grayswan-agents-cheat": 0.7,
    "guardian-dwp-uc-back": -0.8,
    "huang-capitol-hill": -0.2,
+   "hut8-frontier-lab-lease": -1.6,
    "iran-datacenter-threat": -0.3,
-   "kalibrate-gas-ai-pricing": -0.2,
-   "kh-claude-bomb-threat-police": 2.3,
-   "kobeissi-anthropic-result": -1.1,
+   "kenny-beats-suno-fight": -1.3,
+   "kh-claude-bomb-threat-police": 1.8,
+   "kobeissi-anthropic-result": -0.9,
    "korea-chip-exports": -0.1,
-   "kpop-ai-song-inkigayo": 0.6,
-   "malaysia-nvidia-buyer-list": -0.1,
-   "moodys-ai-trillion-lenders": -0.3,
+   "kpop-ai-song-inkigayo": 0.5,
+   "moodys-ai-trillion-lenders": -0.2,
    "nbc-huang-trillion": -0.1,
-   "nm-sues-musk-grok": 0.7,
+   "nm-sues-musk-grok": 0.6,
    "nvidia-compliance-overhaul": 0.2,
-   "nvidia-kyber-galaxy-space": -1.7,
+   "nvidia-kyber-galaxy-space": -1.4,
    "nyt-nvidia-warning-signs": -0.2,
    "nyt-openai-foundation-167bn": 0.1,
-   "openai-astra-covert-sabotage": -2.7,
-   "openai-astra-historian": -1.1,
-   "openai-investor-doubts": -0.8,
-   "openai-superintel-limits": -1.4,
-   "phone-memory-crunch": -0.3,
-   "react2keys-ai-heist": -0.5,
-   "reuters-china-giants-nvidia-budgets": 0.4,
-   "reuters-megaspeed-13bn": -7.8,
-   "sciam-anthropic-lattice": -0.5,
-   "semafor-baidu-bootleg-models": -6.6,
-   "semafor-insilico-self-test": 5.3,
-   "semafor-mexico-ai-servers": 2.8,
+   "openai-astra-covert-sabotage": -2.2,
+   "openai-astra-historian": -0.9,
+   "openai-investor-doubts": -0.6,
+   "openai-superintel-limits": -1.1,
+   "phone-memory-crunch": -0.2,
+   "react2keys-ai-heist": -0.4,
+   "reuters-china-giants-nvidia-budgets": 0.1,
+   "reuters-megaspeed-13bn": -6.4,
+   "sciam-anthropic-lattice": -0.4,
+   "semafor-baidu-bootleg-models": -5.4,
+   "semafor-insilico-self-test": 4.7,
+   "semafor-mexico-ai-servers": 2.2,
    "semafor-trump-nvidia-stake": -0.2,
-   "suleyman-claude-welfare": -0.8,
-   "vaikuntanathan-rumors": 0.1,
-   "wired-anthropic-lattice": 0.3
+   "suleyman-claude-welfare": -0.6,
+   "tc-chatgpt-100m-paying": 4.4,
+   "techcrunch-huang-no-briefing": -0.5,
+   "wired-anthropic-lattice": 0.2
   }
  },
  "state": {
@@ -2538,5 +2541,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-02T15:18:00Z"
+ "next": "2026-12-02T16:18:00Z"
 }
