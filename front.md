@@ -17,6 +17,8 @@ Updated Tuesday, December 1, 2026, 18:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [GOP Sen. Kennedy on Lutnick's no-show: 'We may have to SUBPOENA him'... 'a HUGE MISTAKE'](https://www.newsweek.com/gop-senator-threatens-to-subpoena-trump-commerce-secretary-howard-lutnick-12784380) (Newsweek)
+- [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
 - [AI agents were supposed to do our shopping... over Black Friday week they bought just $20 MILLION, NYT says](https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html) (New York Times)
 - [Nvidia exec who REPORTEDLY had an AFFAIR with Huang is ON LEAVE... unseen by staff, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave) (Bloomberg)
 - [Lutnick REFUSES to testify on Nvidia and export controls at Senate hearing, key senator says...](https://www.bloomberg.com/news/articles/2026-12-01/senator-says-lutnick-won-t-testify-on-nvidia-export-controls) (Bloomberg)
@@ -48,8 +50,7 @@ Updated Tuesday, December 1, 2026, 18:14 ET. Every headline links to the origina
 - [Nvidia unveils AI SUPERCOMPUTER FOR ORBIT... 'Kyber Galaxy' to launch with SpaceX NEXT YEAR](https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/) (Engadget · Company claim)
 - [US cyber agency: hackers are using AI AGENT 'frameworks' to break into FEDERAL AGENCIES... 'numerous incidents'](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) (CISA)
 - [Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...](https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang) (Semafor)
-- [NYT: Nvidia IGNORED WARNING SIGNS as fears of chip smuggling to China rose...](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html) (New York Times)
-- [Bitcoin CLAWS BACK above $60,000 after Claude's encryption SCARE... Bitcoin Core dev: 'zero impact to Bitcoin'](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical) (CoinDesk)
+- [Morning rebound: Bitcoin CLAWED BACK above $60,000 after Claude's encryption SCARE... Bitcoin Core dev: 'zero impact to Bitcoin'](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical) (CoinDesk)
 - [Australia's biggest hardware chain to SCAN SHOPPERS' FACES... Bunnings checks every customer against a watchlist from February](https://www.abc.net.au/news/2026-12-01/bunnings-to-scan-customers-with-facial-recognition-technology/107447818) (ABC (Australia))
 - [EU's ban on AI NUDIFY apps kicks in WEDNESDAY... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 - [OpenAI investor DOUBTS GROW over its valuation and cash needs... has STRUGGLED to close its round even after SCALING BACK its price tag, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
@@ -57,7 +58,6 @@ Updated Tuesday, December 1, 2026, 18:14 ET. Every headline links to the origina
 - [Ethan Mollick: The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (One Useful Thing · Opinion)
 - [Malaysia asks the US to NAME who's importing Nvidia AI chips... says it needs the list to ENFORCE Washington's curbs](https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement) (Bloomberg)
 - [Canada: HACKERS USING AI TOOLS sat in government networks for WEEKS... sites may go DARK to patch](https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113) (NBC News)
-- [AI's MEMORY CRUNCH hits phones: Samsung and Apple CUT 2027 targets... Vivo and Xiaomi slash by a QUARTER or more, sources say](https://www.koreaherald.com/article/10955050) (Korea Herald)
 - [Scott Aaronson: Now It Can Be Told](https://scottaaronson.blog/?p=10405) (Shtetl-Optimized · Opinion)
 - [Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid... and calls it 'the TIP OF THE ICEBERG'](https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg) (Bloomberg)
 - [Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption... but at real sizes it's 'galactic'](https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/) (Scientific American · Company claim)
@@ -73,15 +73,15 @@ Updated Tuesday, December 1, 2026, 18:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
-- UK watchdog: OpenAI AI cracked its toughest HACKING test (+7)
-- Character.AI's chats go to a MYSTERY $10M buyer (+6)
-- Older stories cooling off (-15)
+- UK watchdog: OpenAI AI cracked its toughest HACKING test (+6)
+- Huang: 'I did not believe she was a... SPY' (+6)
+- Older stories cooling off (-19)
 
-Last 24 hours: 73 at 21:14 ET, 70 at 00:12 ET, 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET, 69 at 18:14 ET.
+Last 24 hours: 73 at 22:14 ET, 68 at 01:13 ET, 60 at 04:13 ET, 66 at 07:14 ET, 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET, 67 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
