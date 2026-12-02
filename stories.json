@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:14:12Z",
+ "updated": "2026-12-02T16:14:19Z",
  "stories": [
   {
    "id": "cnbc-teter-grilled",
@@ -12,9 +12,9 @@
    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
    "t": "2026-12-02T15:12:14Z",
    "stack": [
+    "cnbc-huang-gtc-surprise",
     "cnbc-huang-deletes-texts",
-    "cbs-mast-willful-blindness",
-    "nbc-huang-eight-hours"
+    "cbs-mast-willful-blindness"
    ],
    "img": {
     "src": "img/jensen-huang.jpg",
@@ -307,8 +307,8 @@
    "t": "2026-12-02T01:12:25Z",
    "card": "Huang grilled 8+ hours; Jeffries: not 'as forthcoming'",
    "added": "2026-12-02T01:14:08Z",
-   "shout": "GRILLED FOR 8+ HOURS",
-   "tldr": "Huang's closed-door session with lawmakers ran more than eleven hours, with repeated \"I do not recall\" answers. Members said his account was incomplete, including about times his devices were left with Alice Huang, a suspected Chinese asset."
+   "tldr": "Huang's closed-door session with lawmakers ran more than eleven hours, with repeated \"I do not recall\" answers. Members said his account was incomplete, including about times his devices were left with Alice Huang, a suspected Chinese asset.",
+   "col": 1
   },
   {
    "id": "nyt-openai-foundation-167bn",
@@ -693,6 +693,30 @@
    "opinion": true,
    "col": 1,
    "added": "2026-12-02T15:14:25Z"
+  },
+  {
+   "id": "cnbc-huang-gtc-surprise",
+   "cat": "business",
+   "saga": "huang",
+   "h": "Huang CRASHES Nvidia's GTC stage a day after the grilling: 'I missed Nvidia for like two weeks... You might not have heard'",
+   "shout": "'I MISSED NVIDIA'",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+   "t": "2026-12-02T16:12:34Z",
+   "tldr": "Jensen Huang made an unannounced appearance at Nvidia's GTC conference in Washington on Wednesday, a day after testifying to House committees, joking that he had missed Nvidia for about two weeks. He stayed about 20 minutes, did not mention his affairs, and testifies to the Senate Thursday.",
+   "added": "2026-12-02T16:14:39Z"
+  },
+  {
+   "id": "bbg-jeff-dean-1-2bn",
+   "cat": "business",
+   "h": "Google's former chief scientist Jeff Dean raises $1.2 BILLION for his own AI startup, FT says...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says",
+   "t": "2026-12-02T16:12:34Z",
+   "notldr": "Bloomberg page not opened (hard paywall); ran from Bloomberg's feed headline and summary under the blocked-page rule",
+   "col": 0,
+   "card": "Ex-Google AI chief Jeff Dean raises $1.2B, FT says",
+   "added": "2026-12-02T16:14:39Z"
   }
  ],
  "quote": {
@@ -703,21 +727,21 @@
  },
  "meter": {
   "level": 4,
-  "score": 65,
-  "delta": 1,
+  "score": 62,
+  "delta": -3,
   "moves": [
    {
-    "d": 10,
-    "why": "Huang points at his LAWYER... Nvidia's top counsel GRILLED as lawma...",
-    "id": "cnbc-teter-grilled"
+    "d": 2,
+    "why": "Google's former chief scientist Jeff Dean raises $1.2 BILLION for h...",
+    "id": "bbg-jeff-dean-1-2bn"
    },
    {
-    "d": -8,
-    "why": "Khanna: Huang told Congress VANCE called Nvidia's board to REINSTAT...",
-    "id": "cnbc-vance-reinstate"
+    "d": -1,
+    "why": "OpenAI's 3,775-acre Ohio data center could FILL IN 417 STREAMS and...",
+    "id": "fortune-ohio-417-streams"
    },
    {
-    "d": 4,
+    "d": -1,
     "why": "ChatGPT now has MORE THAN 100 MILLION paying subscribers, OpenAI sa...",
     "id": "tc-chatgpt-100m-paying"
    }
@@ -726,39 +750,35 @@
    "anthropic-pq-crack": 1.3,
    "cisa-agentic-hacks": 0.3,
    "semafor-baidu-bootleg-models": 0.3,
-   "cnbc-teter-grilled": 10.4,
-   "cnbc-huang-deletes-texts": 1.9,
+   "cnbc-teter-grilled": 10.1,
+   "cnbc-huang-deletes-texts": 1.8,
    "cnbc-vance-reinstate": 0.2,
+   "cnbc-huang-gtc-surprise": 0.2,
    "reuters-china-giants-nvidia-budgets": 0.1,
    "aisi-control-warning": 0.6,
    "kpop-ai-song-inkigayo": 0.5,
-   "aisi-zero-energy": 1.2,
+   "aisi-zero-energy": 1.1,
    "grayswan-agents-cheat": 0.7,
    "charai-mystery-buyer": 1.0,
-   "carlyle-ai-credit-devastated": 0.1,
-   "ft-openai-20bn-stall": 2.2,
-   "nyt-openai-foundation-167bn": 0.1,
-   "nm-sues-musk-grok": 0.6,
-   "caixin-deepseek-ascend-code": 0.7,
-   "bbc-clay-riemann-prize": 0.9,
-   "axios-sanders-ai-emergency": 1.4,
-   "bbc-ai-minister-two-accounts": 1.4,
-   "kh-claude-bomb-threat-police": 1.8,
-   "semafor-insilico-self-test": 4.7,
-   "semafor-mexico-ai-servers": 2.2,
-   "guardian-dwp-uc-back": -0.8,
-   "404-apple-watch-recap": 6.7,
-   "google-cellgemma-cancer": 6.7,
-   "fortune-ohio-417-streams": 3.6,
-   "tc-chatgpt-100m-paying": 4.4,
+   "ft-openai-20bn-stall": 1.9,
+   "nm-sues-musk-grok": 0.5,
+   "caixin-deepseek-ascend-code": 0.6,
+   "bbc-clay-riemann-prize": 0.7,
+   "axios-sanders-ai-emergency": 1.2,
+   "bbc-ai-minister-two-accounts": 1.2,
+   "kh-claude-bomb-threat-police": 1.5,
+   "semafor-insilico-self-test": 4.5,
+   "semafor-mexico-ai-servers": 1.9,
+   "guardian-dwp-uc-back": -0.9,
+   "404-apple-watch-recap": 6.3,
+   "google-cellgemma-cancer": 6.3,
+   "fortune-ohio-417-streams": 3.0,
+   "tc-chatgpt-100m-paying": 3.8,
+   "bbg-jeff-dean-1-2bn": 1.6,
    "fbi-countershift-artex": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-25T15:15:30Z",
-    "s": 70
-   },
    {
     "t": "2026-11-25T16:14:58Z",
     "s": 74
@@ -1430,19 +1450,19 @@
    {
     "t": "2026-12-02T15:14:12Z",
     "s": 65
+   },
+   {
+    "t": "2026-12-02T16:14:19Z",
+    "s": 62
    }
   ],
-  "at": "2026-12-02T15:14:12Z",
+  "at": "2026-12-02T16:14:19Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -2,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-25T15:15:30Z",
-     "s": 70
-    },
     {
      "t": "2026-11-25T16:14:58Z",
      "s": 74
@@ -2114,6 +2134,10 @@
     {
      "t": "2026-12-02T15:14:12Z",
      "s": 65
+    },
+    {
+     "t": "2026-12-02T16:14:19Z",
+     "s": 62
     }
    ],
    "drivers": [
@@ -2123,113 +2147,109 @@
      "text": "Huang points at his lawyer: Teter grilled as 'decision maker'"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "404-apple-watch-recap",
      "text": "Apple Watch AI caught strangers' chats and a THERAPY SESSION"
     },
     {
-     "d": -19,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-apple-watch-recap": -0.9,
-   "aisi-control-warning": -0.1,
-   "aisi-zero-energy": -0.2,
-   "anthropic-pq-crack": -0.1,
-   "axios-sanders-ai-emergency": -0.4,
-   "bbc-ai-minister-two-accounts": -0.4,
+   "404-apple-watch-recap": -0.4,
+   "aisi-zero-energy": -0.1,
+   "axios-sanders-ai-emergency": -0.2,
+   "bbc-ai-minister-two-accounts": -0.2,
    "bbc-clay-riemann-prize": -0.2,
-   "caixin-deepseek-ascend-code": -0.2,
-   "charai-mystery-buyer": -0.2,
-   "cnbc-huang-deletes-texts": 1.9,
-   "cnbc-teter-grilled": 10.4,
-   "cnbc-vance-reinstate": -8.0,
-   "ex-anthropic-staffer-race": -0.2,
-   "fortune-ohio-417-streams": -1.0,
-   "ft-openai-20bn-stall": -0.6,
-   "google-cellgemma-cancer": -0.9,
-   "grayswan-agents-cheat": -0.1,
-   "kh-claude-bomb-threat-police": -0.5,
-   "kpop-ai-song-inkigayo": -0.1,
+   "bbg-jeff-dean-1-2bn": 1.6,
+   "caixin-deepseek-ascend-code": -0.1,
+   "carlyle-ai-credit-devastated": -0.1,
+   "cnbc-huang-deletes-texts": -0.1,
+   "cnbc-huang-gtc-surprise": 0.2,
+   "cnbc-teter-grilled": -0.3,
+   "fortune-ohio-417-streams": -0.6,
+   "ft-openai-20bn-stall": -0.3,
+   "google-cellgemma-cancer": -0.4,
+   "guardian-dwp-uc-back": -0.1,
+   "kh-claude-bomb-threat-police": -0.3,
    "nm-sues-musk-grok": -0.1,
-   "reuters-china-giants-nvidia-budgets": -0.3,
-   "semafor-baidu-bootleg-models": -0.1,
-   "semafor-insilico-self-test": -0.6,
-   "semafor-mexico-ai-servers": -0.6,
-   "tc-chatgpt-100m-paying": 4.4
+   "nyt-openai-foundation-167bn": -0.1,
+   "semafor-insilico-self-test": -0.2,
+   "semafor-mexico-ai-servers": -0.3,
+   "tc-chatgpt-100m-paying": -0.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 6.7,
-   "aisi-control-warning": -9.4,
-   "aisi-zero-energy": 1.2,
-   "anthropic-pq-crack": -4.3,
-   "anthropic-training-delay": -0.6,
-   "axios-sanders-ai-emergency": 1.4,
-   "bbc-ai-minister-two-accounts": 1.4,
-   "bbc-clay-riemann-prize": 0.9,
+   "404-apple-watch-recap": 6.3,
+   "aisi-control-warning": -7.4,
+   "aisi-zero-energy": 1.1,
+   "anthropic-pq-crack": -3.4,
+   "anthropic-training-delay": -0.5,
+   "ap-huang-affairs-apology": -0.1,
+   "axios-sanders-ai-emergency": 1.2,
+   "bbc-ai-minister-two-accounts": 1.2,
+   "bbc-clay-riemann-prize": 0.7,
+   "bbg-jeff-dean-1-2bn": 1.6,
    "bsi-rsa-review": -0.1,
    "btc-rebound-lattice": -0.1,
-   "bunnings-face-scan": -0.8,
+   "bunnings-face-scan": -0.5,
    "burnham-tipping-point": -0.1,
-   "caixin-deepseek-ascend-code": 0.7,
-   "canada-ai-hack": -2.0,
-   "carlyle-ai-credit-devastated": 0.1,
-   "charai-auction-minors": -1.4,
+   "caixin-deepseek-ascend-code": 0.6,
+   "canada-ai-hack": -1.6,
+   "carney-data-compromised": -4.3,
+   "charai-auction-minors": -1.1,
    "charai-mystery-buyer": 1.0,
-   "cirg-lattice-assessment": 0.4,
-   "cisa-agentic-hacks": -4.7,
-   "cnbc-huang-deletes-texts": 1.9,
-   "cnbc-huang-statement": -0.4,
-   "cnbc-teter-grilled": 10.4,
+   "cirg-lattice-assessment": 0.3,
+   "cisa-agentic-hacks": -3.7,
+   "cnbc-huang-deletes-texts": 1.8,
+   "cnbc-huang-gtc-surprise": 0.2,
+   "cnbc-huang-statement": -0.3,
+   "cnbc-teter-grilled": 10.1,
    "cnbc-vance-reinstate": 0.2,
    "coindesk-lattice-quantum": -0.1,
    "deepseek-shutdown": -0.4,
-   "dwp-ai-hack": -0.8,
-   "eu-nudify-ban": 0.6,
-   "fbi-ai-cyber-program": 0.4,
+   "dwp-ai-hack": -0.6,
+   "eu-nudify-ban": 0.5,
+   "fbi-ai-cyber-program": 0.3,
    "fbi-countershift-artex": -0.3,
-   "fortune-ohio-417-streams": 3.6,
-   "ft-openai-20bn-stall": 2.2,
-   "google-ai-chemistry": -0.9,
-   "google-cellgemma-cancer": 6.7,
+   "fortune-ohio-417-streams": 3.0,
+   "ft-openai-20bn-stall": 1.9,
+   "ga-cca-live-shot": -4.3,
+   "google-ai-chemistry": -0.7,
+   "google-cellgemma-cancer": 6.3,
    "google-search-ai-training": 0.2,
    "grayswan-agents-cheat": 0.7,
-   "guardian-dwp-uc-back": -0.8,
-   "huang-capitol-hill": -0.2,
-   "hut8-frontier-lab-lease": -1.6,
-   "iran-datacenter-threat": -0.3,
-   "kenny-beats-suno-fight": -1.3,
-   "kh-claude-bomb-threat-police": 1.8,
-   "kobeissi-anthropic-result": -0.9,
+   "guardian-dwp-uc-back": -0.9,
+   "huang-capitol-hill": -0.1,
+   "hut8-frontier-lab-lease": -1.1,
+   "kenny-beats-suno-fight": -0.9,
+   "kh-claude-bomb-threat-police": 1.5,
+   "kobeissi-anthropic-result": -0.7,
    "korea-chip-exports": -0.1,
-   "kpop-ai-song-inkigayo": 0.5,
-   "moodys-ai-trillion-lenders": -0.2,
-   "nbc-huang-trillion": -0.1,
-   "nm-sues-musk-grok": 0.6,
-   "nvidia-compliance-overhaul": 0.2,
-   "nvidia-kyber-galaxy-space": -1.4,
-   "nyt-nvidia-warning-signs": -0.2,
-   "nyt-openai-foundation-167bn": 0.1,
-   "openai-astra-covert-sabotage": -2.2,
-   "openai-astra-historian": -0.9,
-   "openai-investor-doubts": -0.6,
-   "openai-superintel-limits": -1.1,
+   "kpop-ai-song-inkigayo": -6.7,
+   "nm-sues-musk-grok": 0.5,
+   "nvidia-compliance-overhaul": 0.1,
+   "nvidia-kyber-galaxy-space": -1.1,
+   "nyt-nvidia-warning-signs": -0.1,
+   "openai-astra-covert-sabotage": -1.8,
+   "openai-astra-historian": -0.7,
+   "openai-investor-doubts": -0.4,
+   "openai-superintel-limits": -0.9,
    "phone-memory-crunch": -0.2,
-   "react2keys-ai-heist": -0.4,
+   "react2keys-ai-heist": -0.3,
    "reuters-china-giants-nvidia-budgets": 0.1,
-   "reuters-megaspeed-13bn": -6.4,
+   "reuters-megaspeed-13bn": -5.1,
    "sciam-anthropic-lattice": -0.4,
-   "semafor-baidu-bootleg-models": -5.4,
-   "semafor-insilico-self-test": 4.7,
-   "semafor-mexico-ai-servers": 2.2,
-   "semafor-trump-nvidia-stake": -0.2,
-   "suleyman-claude-welfare": -0.6,
-   "tc-chatgpt-100m-paying": 4.4,
-   "techcrunch-huang-no-briefing": -0.5,
+   "semafor-baidu-bootleg-models": -4.2,
+   "semafor-insilico-self-test": 4.5,
+   "semafor-mexico-ai-servers": 1.9,
+   "semafor-trump-nvidia-stake": -0.1,
+   "suleyman-claude-welfare": -0.4,
+   "tc-chatgpt-100m-paying": 3.8,
+   "techcrunch-huang-no-briefing": -0.3,
    "wired-anthropic-lattice": 0.2
   }
  },
@@ -2267,51 +2287,51 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 1",
+   "asOf": "11:14 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 156.67,
-     "chg": 2.7
+     "price": 152.12,
+     "chg": -2.75
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 110.76,
-     "chg": 4.05
+     "price": 109.83,
+     "chg": -0.84
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 116.77,
-     "chg": 17.29
+     "price": 119.67,
+     "chg": 2.49
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 51.03,
-     "chg": 6.4
+     "price": 52.29,
+     "chg": 2.47
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 103.64,
-     "chg": 8.72
+     "price": 100.84,
+     "chg": -2.7
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 180.55,
-     "chg": 7.22
+     "price": 182.38,
+     "chg": 1.01
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24800.05,
-     "chg": 1.31
+     "price": 24684.81,
+     "chg": -0.46
     }
    ]
   },
@@ -2381,21 +2401,21 @@
    ]
   },
   "crypto": {
-   "asOf": "09:15 ET",
+   "asOf": "11:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59313.0,
-     "chg": -1.83
+     "price": 59696.0,
+     "chg": -1.93
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1662.56,
-     "chg": -1.95
+     "price": 1668.39,
+     "chg": -1.53
     }
    ]
   },
@@ -2495,14 +2515,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "09:15 ET",
+   "asOf": "11:14 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 26,
-     "chg": -1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 389560
@@ -2521,8 +2541,8 @@
      "key": "pm:gpu-compute-futures-traded-in-the-us-by",
      "q": "GPU compute futures trading in the US by...?",
      "lead": "Jun 30, 2027",
-     "p": 58,
-     "chg": -15,
+     "p": 60,
+     "chg": -13,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/gpu-compute-futures-traded-in-the-us-by",
      "v24": 180709
@@ -2532,7 +2552,7 @@
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 64,
-     "chg": 1,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 173536
@@ -2541,5 +2561,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-02T16:18:00Z"
+ "next": "2026-12-02T17:18:00Z"
 }

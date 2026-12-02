@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 2, 2026, 10:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Huang CRASHES Nvidia's GTC stage a day after the grilling: 'I missed Nvidia for like two weeks... You might not have heard'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html) (CNBC)
+- [Google's former chief scientist Jeff Dean raises $1.2 BILLION for his own AI startup, FT says...](https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says) (Bloomberg)
 - [Meeks: Huang said he regularly DELETES his texts... 'which likely included texts with the PRESIDENT'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html) (CNBC)
 - [ChatGPT now has MORE THAN 100 MILLION paying subscribers, OpenAI says... as its Dots AGENT comes to the $20 Plus tier](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) (TechCrunch · Company claim)
 - [Jordan Schneider: The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers](https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude) (ChinaTalk · Opinion)
@@ -73,15 +75,15 @@ Updated Wednesday, December 2, 2026, 10:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 9 in 24 hours.**
 
 What moved it:
 
 - Huang points at his lawyer: Teter grilled as 'decision maker' (+10)
-- Apple Watch AI caught strangers' chats and a THERAPY SESSION (+7)
-- Older stories cooling off (-19)
+- Apple Watch AI caught strangers' chats and a THERAPY SESSION (+6)
+- Older stories cooling off (-25)
 
-Last 24 hours: 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET, 57 at 01:14 ET, 54 at 04:14 ET, 61 at 07:15 ET, 65 at 10:14 ET.
+Last 24 hours: 71 at 11:15 ET, 73 at 14:14 ET, 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
