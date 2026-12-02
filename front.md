@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -11,19 +11,19 @@ Updated Wednesday, December 2, 2026, 03:13 ET. Every headline links to the origi
 ## Top stories
 
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
+- [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
 - [Congress sends Trump SWEEPING permitting overhaul... speeds DATA CENTERS, makes them PAY for power](https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk) (NPR)
 - [Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $10M bidder formed a DAY before](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (TechCrunch)
-- [Amazon borrows like it's 1999: $13 BILLION bond sale... as AI turns cash flow NEGATIVE $42 BILLION](https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/) (GeekWire)
 
 ## All stories (newest first)
 
+- [Tencent, Alibaba, ByteDance SHIFT 2027 Nvidia budgets to CHINESE chips after US curbs, sources say... Tencent mulls moving up to HALF](https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources) (South China Morning Post)
 - [DeepSeek OPEN-SOURCES the code to run its AI on HUAWEI chips... says it's already carrying V4.1 Flash's 'large-scale user traffic'](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html) (Caixin Global)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
 - [Daniel Kokotajlo: Reacting to Dario’s “We Must Pace the Frontier, Part 2”](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the) (AI Futures Project · Opinion)
 - [GOP chair: Huang showed 'WILLFUL BLINDNESS'... top Democrat Meeks says he 'ADMITTED that there was' chip SMUGGLING](https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/) (CBS News)
 - [DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING suspect Megaspeed... Nvidia a WITNESS, not the target, source says](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280) (NBC News)
 - [Huawei starts RENTING its flagship Ascend 950 AI clusters... superpods of up to 8,192 chips, while Nvidia's can't (officially) get in](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893) (The Register)
-- [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
 - [Senate Banking chair Tim Scott 'PREPARED TO COMPEL' Lutnick to testify... 'The American people DESERVE ANSWERS'](https://abcnews.com/Business/wireStory/gop-senate-chair-floats-subpoena-after-lutnick-backs-138585554) (AP (ABC News))
 - [Gary Marcus: Generative AI’s “Total Addressable Profitable Market” remains low](https://garymarcus.substack.com/p/generative-ais-total-addressable) (Marcus on AI · Opinion)
 - [HUANG GRILLED FOR 8+ HOURS... Jeffries: he 'has not been as FORTHCOMING as I think we would have liked'](https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061) (NBC News)
@@ -33,6 +33,7 @@ Updated Wednesday, December 2, 2026, 03:13 ET. Every headline links to the origi
 - [AI agents were supposed to do our shopping... over Black Friday week they bought just $20 MILLION, NYT says](https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html) (New York Times)
 - [Nvidia exec who REPORTEDLY had an AFFAIR with Huang is ON LEAVE... unseen by staff, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave) (Bloomberg)
 - [Lutnick REFUSES to testify on Nvidia and export controls at Senate hearing, key senator says...](https://www.bloomberg.com/news/articles/2026-12-01/senator-says-lutnick-won-t-testify-on-nvidia-export-controls) (Bloomberg)
+- [Amazon borrows like it's 1999: $13 BILLION bond sale... as AI turns cash flow NEGATIVE $42 BILLION](https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/) (GeekWire)
 - [SpaceX to power 'Starmind' AI data center with 13,000 FUEL CELLS... and argues it should DODGE major-polluter rules](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/) (TechCrunch)
 - [FBI launches 90-day 'COUNTERSHIFT' campaign against AI hacking tool ARTEX... attackers seize networks in UNDER THREE HOURS](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) (CyberScoop)
 - [AI hardware binge sends US goods imports to $365 BILLION in October... the HIGHEST since 1992](https://fortune.com/2026/12/01/trump-ai-trade-deficit-imports-october/) (Fortune)
@@ -51,7 +52,6 @@ Updated Wednesday, December 2, 2026, 03:13 ET. Every headline links to the origi
 - [Canada's Carney: DATA COMPROMISED in AI-linked government hack... warns attacks will only INCREASE](https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610) (AP (ABC News))
 - [AI-made song BEATS K-pop stars TXT and ILLIT to WIN a TV music show... a FIRST, and K-pop is DIVIDED](https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate) (The Korea Times)
 - [Air Force ROBOT WINGMAN fires a live AMRAAM MISSILE... General Atomics drone is the second to SHOOT](https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/) (Breaking Defense)
-- [Huang: the US government NEVER gave him a defensive briefing about her... and warns China curbs hand HUAWEI 'a protected home market'](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) (TechCrunch)
 - [Bitcoin miner Hut 8 signs $7.2 BILLION AI lease with an UNNAMED frontier lab... stock JUMPS 13%](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) (The Block)
 - [Noah Smith: Humanity was hitting a wall before AI came](https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before) (Noahpinion · Opinion)
 - [HUANG TO CONGRESS: 'I did not believe she was a Chinese intelligence asset or a SPY'... and admits 'I was UNFAITHFUL to my wife'](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html) (CNBC)
@@ -64,7 +64,6 @@ Updated Wednesday, December 2, 2026, 03:13 ET. Every headline links to the origi
 - [EU's ban on AI NUDIFY apps is NOW IN FORCE... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 - [Microsoft's AI chief: Anthropic's efforts to protect Claude's welfare are 'VERY DANGEROUS'... could make AI HARDER TO CONTROL](https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12) (Business Insider)
 - [Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid... and calls it 'the TIP OF THE ICEBERG'](https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg) (Bloomberg)
-- [Anthropic's AI found a QUANTUM attack on the math behind 'quantum-safe' encryption... but at real sizes it's 'galactic'](https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/) (Scientific American · Company claim)
 
 ## Quote of the Day
 
@@ -73,15 +72,15 @@ Updated Wednesday, December 2, 2026, 03:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **56/100, Uneasy (level 3 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- Khanna: Huang says Vance called Nvidia's board to reinstate him (+12)
-- Clay Institute unsure Claude-aided Riemann crack wins $1M (+5)
-- Older stories cooling off (-24)
+- China's tech giants shift Nvidia budgets HOME, sources say (+13)
+- Clay Institute unsure Claude-aided Riemann crack wins $1M (+4)
+- Older stories cooling off (-23)
 
-Last 24 hours: 65 at 06:13 ET, 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET, 69 at 18:14 ET, 65 at 21:13 ET, 62 at 00:13 ET, 56 at 03:13 ET.
+Last 24 hours: 66 at 07:14 ET, 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET, 57 at 01:14 ET, 54 at 04:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
