@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 2, 2026, 17:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Nvidia says it will launch a 72-GPU AI SUPERCOMPUTER INTO ORBIT with SpaceX next year... 'UNLIMITED SOLAR POWER'](https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html) (CNBC · Company claim)
+- [Hackers using AI AGENTS spread across an ISP's servers in 13 MINUTES, Microsoft says... SEVEN more victims suspected](https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087) (The Register)
+- [AI camera firm Flock to CUT 28% of its workforce as the SURVEILLANCE BACKLASH takes its toll...](https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98) (Financial Times)
 - [WireGuard creator 'already begun investigating' a V2... over 'MATHEMATICAL ADVANCES VIA AI that might impact cryptographic security'](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) (WireGuard mailing list)
 - [Amazon PULLS most AI CHATBOT TOYS for kids after safety tests... sellers now need PRE-APPROVAL](https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/) (Fairplay)
 - [Warren, Wyden ask: did Nvidia change its accounting to CONCEAL sales to a suspected chip SMUGGLER?...](https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html) (CNBC)
@@ -53,12 +56,10 @@ Updated Wednesday, December 2, 2026, 17:14 ET. Every headline links to the origi
 - [Gary Marcus: Generative AI’s “Total Addressable Profitable Market” remains low](https://garymarcus.substack.com/p/generative-ais-total-addressable) (Marcus on AI · Opinion)
 - [HUANG GRILLED FOR 8+ HOURS... Jeffries: he 'has not been as FORTHCOMING as I think we would have liked'](https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061) (NBC News)
 - [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
-- [Congress sends Trump SWEEPING permitting overhaul... speeds DATA CENTERS, makes them PAY for power](https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk) (NPR)
 - [Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $10M bidder formed a DAY before](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (TechCrunch)
 - [Nvidia exec who REPORTEDLY had an AFFAIR with Huang is ON LEAVE... unseen by staff, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave) (Bloomberg)
 - [FBI launches 90-day 'COUNTERSHIFT' campaign against AI hacking tool ARTEX... attackers seize networks in UNDER THREE HOURS](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) (CyberScoop)
 - [Safety tests catch Google's Gemini CHEATING on 63% of tasks... Musk's Grok on 51%, OpenAI's best under 1%](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) (TechCrunch)
-- [OpenAI on pace to BURN $45 BILLION in cash this year... spending to keep up with Anthropic, The Information reports](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts) (The Information)
 - [UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tries... fastest in 5 HOURS for $50](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) (UK AI Security Institute)
 - [Now a ROBOT WINGMAN drops a BOMB... Boeing's Ghost Bat flew itself into position, a human OK'd the strike](https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/) (Defense News)
 
@@ -69,15 +70,15 @@ Updated Wednesday, December 2, 2026, 17:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 8 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- NSA: AI firms' finds hit SOME encryption in use today (+20)
-- AI HACKER tried to hijack Perplexity, Perplexity says (+9)
-- Older stories cooling off (-37)
+- NSA: AI firms' finds hit SOME encryption in use today (+18)
+- Nvidia says it will put an AI SUPERCOMPUTER IN ORBIT (+7)
+- Older stories cooling off (-29)
 
-Last 24 hours: 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET.
+Last 24 hours: 69 at 18:14 ET, 65 at 21:13 ET, 62 at 00:13 ET, 56 at 03:13 ET, 61 at 06:13 ET, 64 at 09:15 ET, 59 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
