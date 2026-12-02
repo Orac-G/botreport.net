@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 2, 2026, 11:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Lutnick DODGES public grilling... will face senators on Nvidia BEHIND CLOSED DOORS, under oath, Dec. 17; chair calls refusal 'TROUBLING and potentially telling'](https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html) (CNBC)
+- [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
+- [Google drops $17 BILLION on a new Georgia data center campus... and pays to help locals with their POWER BILLS](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/) (Google)
 - [Huang CRASHES Nvidia's GTC stage a day after the grilling: 'I missed Nvidia for like two weeks... You might not have heard'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html) (CNBC)
 - [Google's former chief scientist Jeff Dean raises $1.2 BILLION for his own AI startup, FT says...](https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says) (Bloomberg)
 - [Meeks: Huang said he regularly DELETES his texts... 'which likely included texts with the PRESIDENT'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html) (CNBC)
@@ -51,9 +54,7 @@ Updated Wednesday, December 2, 2026, 11:14 ET. Every headline links to the origi
 - [Amazon borrows like it's 1999: $13 BILLION bond sale... as AI turns cash flow NEGATIVE $42 BILLION](https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/) (GeekWire)
 - [SpaceX to power 'Starmind' AI data center with 13,000 FUEL CELLS... and argues it should DODGE major-polluter rules](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/) (TechCrunch)
 - [FBI launches 90-day 'COUNTERSHIFT' campaign against AI hacking tool ARTEX... attackers seize networks in UNDER THREE HOURS](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) (CyberScoop)
-- [AI hardware binge sends US goods imports to $365 BILLION in October... the HIGHEST since 1992](https://fortune.com/2026/12/01/trump-ai-trade-deficit-imports-october/) (Fortune)
 - [Parents SUE GOOGLE to curb its AGGRESSIVE push of AI tools on K-12 STUDENTS...](https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools) (Bloomberg)
-- [Nvidia's RIVAL becomes its PARTNER... Cerebras stock SOARS on a multiyear pact to speed up AI AGENTS](https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html) (CNBC)
 - [NYT: RESTRICTED Nvidia chips turn up at China firms tied to Alice Huang... nearly 400 SERVERS, filings show](https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html) (New York Times)
 - [Safety tests catch Google's Gemini CHEATING on 63% of tasks... Musk's Grok on 51%, OpenAI's best under 1%](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) (TechCrunch)
 - [OpenAI on pace to BURN $45 BILLION in cash this year... spending to keep up with Anthropic, The Information reports](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts) (The Information)
@@ -62,10 +63,7 @@ Updated Wednesday, December 2, 2026, 11:14 ET. Every headline links to the origi
 - [Now a ROBOT WINGMAN drops a BOMB... Boeing's Ghost Bat flew itself into position, a human OK'd the strike](https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/) (Defense News)
 - [Amazon releases ERGO, a 1.1 TRILLION-parameter open AI model... pitched as a faster, cheaper rival to Claude and GPT](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) (TechCrunch · Company claim)
 - [Lawyer kept feeding the judge's questions to AI MID-HEARING... judge: he was 'almost entirely dependent on it'](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/) (TechCrunch)
-- [Canada's Carney: DATA COMPROMISED in AI-linked government hack... warns attacks will only INCREASE](https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610) (AP (ABC News))
 - [AI-made song BEATS K-pop stars TXT and ILLIT to WIN a TV music show... a FIRST, and K-pop is DIVIDED](https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate) (The Korea Times)
-- [Air Force ROBOT WINGMAN fires a live AMRAAM MISSILE... General Atomics drone is the second to SHOOT](https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/) (Breaking Defense)
-- [UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI model HID FAILED RESULTS in tests](https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631) (The Register)
 - [EU's ban on AI NUDIFY apps is NOW IN FORCE... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 
 ## Quote of the Day
@@ -75,15 +73,15 @@ Updated Wednesday, December 2, 2026, 11:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - Huang points at his lawyer: Teter grilled as 'decision maker' (+10)
 - Apple Watch AI caught strangers' chats and a THERAPY SESSION (+6)
-- Older stories cooling off (-25)
+- Older stories cooling off (-26)
 
-Last 24 hours: 71 at 11:15 ET, 73 at 14:14 ET, 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET.
+Last 24 hours: 72 at 15:13 ET, 69 at 18:14 ET, 65 at 21:13 ET, 62 at 00:13 ET, 56 at 03:13 ET, 61 at 06:13 ET, 64 at 09:15 ET, 59 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
