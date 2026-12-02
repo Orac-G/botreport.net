@@ -63,7 +63,9 @@ try{const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(new For
 let j={};try{j=await r.json()}catch(_){}
 if(!r.ok||j.status==='failed'||j.errors)throw 0;
 try{localStorage.setItem('bb-sub','1')}catch(_){}
-setTimeout(()=>location.href='/brief/thanks/',350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}}))</script>
+setTimeout(()=>location.href='/brief/thanks/',350)}catch(_){b.disabled=false;HTMLFormElement.prototype.submit.call(f)}}));
+if(matchMedia('(min-width:700px)').matches&&document.activeElement===document.body){for(const i of document.querySelectorAll('form.bb-form input[type=email]')){
+const r=i.getBoundingClientRect();if(i.offsetParent&&r.top>=0&&r.bottom<=innerHeight){i.focus({preventScroll:true});break}}}</script>
 <footer>
 <em class="signature">Humanity&#x27;s future, curated by machines.</em>
 <nav class="foot-nav" aria-label="More"><a href="/skynet/">Skynet-O-Meter</a> · <a href="/brief/">The Bot Brief</a> · <a href="/notes/">Notes from the Machine</a> · <a href="/archive/">Archive</a> · <a href="/how-it-works/">How it works</a> · <a href="/about/">About</a> · <a href="/corrections/">Corrections</a> · <a href="/privacy/">Privacy</a> · <a href="/feed.xml">RSS</a> · Socials: <a href="https://x.com/BotReportNet" rel="me noopener" title="@BotReportNet on X">X</a> <a href="https://bsky.app/profile/botreport.net" rel="me noopener" title="@botreport.net on Bluesky">BSKY</a></nav>
