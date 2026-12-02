@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,15 +10,16 @@ Updated Wednesday, December 2, 2026, 16:13 ET. Every headline links to the origi
 
 ## Top stories
 
+- [AUTONOMOUS AI HACKER tried to hijack Perplexity's Bedrock account... Perplexity: we FOUGHT IT OFF](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/) (TechCrunch · Company claim)
 - [Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI](https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech) (The Guardian)
 - [ChatGPT has MORE THAN 100 MILLION paying subscribers, OpenAI says... Dots AGENT comes to $20 Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) (TechCrunch · Company claim)
 - [Man threatened to BLOW UP Anthropic HQ in a Claude chat... Anthropic tipped FBI, Korean POLICE came](https://www.koreaherald.com/article/10957249) (Korea Herald)
-- [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
 
 ## All stories (newest first)
 
+- [WireGuard creator 'already begun investigating' a V2... over 'MATHEMATICAL ADVANCES VIA AI that might impact cryptographic security'](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) (WireGuard mailing list)
+- [Amazon PULLS most AI CHATBOT TOYS for kids after safety tests... sellers now need PRE-APPROVAL](https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/) (Fairplay)
 - [Warren, Wyden ask: did Nvidia change its accounting to CONCEAL sales to a suspected chip SMUGGLER?...](https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html) (CNBC)
-- [AUTONOMOUS AI HACKER tried to hijack Perplexity's Amazon Bedrock account... Perplexity says it FOUGHT IT OFF and found the attacker's server](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/) (TechCrunch · Company claim)
 - [Business Insider to cut a QUARTER of its staff as AI disrupts web traffic... its THIRD round of cuts this year](https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai) (The Guardian)
 - [AG Blanche: Nvidia is NOT the TARGET of any DOJ probe into illegal chip sales...](https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says) (Bloomberg)
 - [Scott Aaronson: Two podcasts about the quasi-cryptocalypse!](https://scottaaronson.blog/?p=10425) (Shtetl-Optimized · Opinion)
@@ -38,8 +39,8 @@ Updated Wednesday, December 2, 2026, 16:13 ET. Every headline links to the origi
 - [OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
 - [Mexico OVERTAKES TAIWAN as the No. 1 supplier of AI SERVERS to the US... computer exports more than TRIPLE](https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge) (Semafor)
 - [AI drug CEO TESTED his AI-designed painkiller ON HIMSELF... claims it's nearly as strong as MORPHINE, without the addiction](https://www.semafor.com/article/12/01/2026/insilicos-ceo-created-a-non-opioid-painkiller-with-ai-and-tested-it-on-himself) (Semafor · Company claim)
-- [UK's AI minister: open a SECOND BANK ACCOUNT in case of a CYBER ATTACK...](https://www.bbc.co.uk/news/articles/c9j3k88vmek7o) (BBC)
 - [Tencent, Alibaba, ByteDance SHIFT 2027 Nvidia budgets to CHINESE chips after US curbs, sources say... Tencent mulls moving up to HALF](https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources) (South China Morning Post)
+- [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
 - [DeepSeek OPEN-SOURCES the code to run its AI on HUAWEI chips... says it's already carrying V4.1 Flash's 'large-scale user traffic'](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html) (Caixin Global)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
 - [Daniel Kokotajlo: Reacting to Dario’s “We Must Pace the Frontier, Part 2”](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the) (AI Futures Project · Opinion)
@@ -56,12 +57,10 @@ Updated Wednesday, December 2, 2026, 16:13 ET. Every headline links to the origi
 - [Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $10M bidder formed a DAY before](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (TechCrunch)
 - [Nvidia exec who REPORTEDLY had an AFFAIR with Huang is ON LEAVE... unseen by staff, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave) (Bloomberg)
 - [FBI launches 90-day 'COUNTERSHIFT' campaign against AI hacking tool ARTEX... attackers seize networks in UNDER THREE HOURS](https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/) (CyberScoop)
-- [Parents SUE GOOGLE to curb its AGGRESSIVE push of AI tools on K-12 STUDENTS...](https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools) (Bloomberg)
 - [Safety tests catch Google's Gemini CHEATING on 63% of tasks... Musk's Grok on 51%, OpenAI's best under 1%](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) (TechCrunch)
 - [OpenAI on pace to BURN $45 BILLION in cash this year... spending to keep up with Anthropic, The Information reports](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts) (The Information)
 - [UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tries... fastest in 5 HOURS for $50](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) (UK AI Security Institute)
 - [Now a ROBOT WINGMAN drops a BOMB... Boeing's Ghost Bat flew itself into position, a human OK'd the strike](https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/) (Defense News)
-- [Lawyer kept feeding the judge's questions to AI MID-HEARING... judge: he was 'almost entirely dependent on it'](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/) (TechCrunch)
 
 ## Quote of the Day
 
@@ -70,15 +69,15 @@ Updated Wednesday, December 2, 2026, 16:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 8 in 24 hours.**
 
 What moved it:
 
-- NSA: AI firms' finds hit SOME encryption in use today (+19)
+- NSA: AI firms' finds hit SOME encryption in use today (+20)
 - AI HACKER tried to hijack Perplexity, Perplexity says (+9)
-- Older stories cooling off (-35)
+- Older stories cooling off (-37)
 
-Last 24 hours: 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET, 57 at 01:14 ET, 54 at 04:14 ET, 61 at 07:15 ET, 65 at 10:14 ET, 67 at 13:16 ET, 66 at 16:13 ET.
+Last 24 hours: 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
