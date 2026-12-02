@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -18,7 +18,7 @@ Updated Tuesday, December 1, 2026, 23:13 ET. Every headline links to the origina
 ## All stories (newest first)
 
 - [GOP chair: Huang showed 'WILLFUL BLINDNESS'... top Democrat Meeks says he 'ADMITTED that there was' chip SMUGGLING](https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/) (CBS News)
-- [DOJ sent SUBPOENAS to Nvidia for help in CRIMINAL chip-SMUGGLING probes, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes) (Bloomberg)
+- [DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING suspect Megaspeed... Nvidia a WITNESS, not the target, source says](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280) (NBC News)
 - [Huawei starts RENTING its flagship Ascend 950 AI clusters... superpods of up to 8,192 chips, while Nvidia's can't (officially) get in](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893) (The Register)
 - [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
 - [Senate Banking chair Tim Scott 'PREPARED TO COMPEL' Lutnick to testify... 'The American people DESERVE ANSWERS'](https://abcnews.com/Business/wireStory/gop-senate-chair-floats-subpoena-after-lutnick-backs-138585554) (AP (ABC News))
@@ -73,15 +73,15 @@ Updated Tuesday, December 1, 2026, 23:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 8 in 24 hours.**
 
 What moved it:
 
 - Khanna: Huang says Vance called Nvidia's board to reinstate him (+19)
 - UK watchdog: OpenAI AI cracked its toughest HACKING test (+4)
-- Older stories cooling off (-29)
+- Older stories cooling off (-31)
 
-Last 24 hours: 67 at 02:13 ET, 64 at 05:14 ET, 64 at 08:16 ET, 71 at 11:15 ET, 73 at 14:14 ET, 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET.
+Last 24 hours: 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET, 69 at 18:14 ET, 65 at 21:13 ET, 62 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
