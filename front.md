@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 01:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 2, 2026, 01:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [DeepSeek OPEN-SOURCES the code to run its AI on HUAWEI chips... says it's already carrying V4.1 Flash's 'large-scale user traffic'](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html) (Caixin Global)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
 - [Daniel Kokotajlo: Reacting to Dario’s “We Must Pace the Frontier, Part 2”](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the) (AI Futures Project · Opinion)
 - [GOP chair: Huang showed 'WILLFUL BLINDNESS'... top Democrat Meeks says he 'ADMITTED that there was' chip SMUGGLING](https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/) (CBS News)
@@ -74,15 +75,15 @@ Updated Wednesday, December 2, 2026, 01:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 11 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - Khanna: Huang says Vance called Nvidia's board to reinstate him (+13)
-- New Mexico sues MUSK over Grok's sexualized images of kids (+5)
-- Older stories cooling off (-29)
+- DeepSeek frees its AI to run on HUAWEI chips (+5)
+- Older stories cooling off (-28)
 
-Last 24 hours: 60 at 04:13 ET, 66 at 07:14 ET, 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET, 57 at 01:14 ET.
+Last 24 hours: 64 at 05:14 ET, 64 at 08:16 ET, 71 at 11:15 ET, 73 at 14:14 ET, 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
