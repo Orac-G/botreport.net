@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,18 +10,17 @@ Updated Wednesday, December 2, 2026, 07:15 ET. Every headline links to the origi
 
 ## Top stories
 
+- [Man threatened to BLOW UP Anthropic HQ in a Claude chat... Anthropic tipped FBI, Korean POLICE came](https://www.koreaherald.com/article/10957249) (Korea Herald)
+- [Bernie Sanders to declare AI a NATIONAL EMERGENCY on Senate floor... and call for IMMEDIATE ACTION](https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency) (Axios)
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
 - [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
-- [Congress sends Trump SWEEPING permitting overhaul... speeds DATA CENTERS, makes them PAY for power](https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk) (NPR)
-- [Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $10M bidder formed a DAY before](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (TechCrunch)
 
 ## All stories (newest first)
 
+- [UK's Universal Credit website BACK ONLINE after AI-enabled hack... pensions and other benefits services STILL DOWN](https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack) (The Guardian)
 - [OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
 - [Mexico OVERTAKES TAIWAN as the No. 1 supplier of AI SERVERS to the US... computer exports more than TRIPLE](https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge) (Semafor)
-- [Man threatened to BLOW UP Anthropic HQ in a chat with Claude... Anthropic tipped the FBI, and Korean POLICE showed up at his door](https://www.koreaherald.com/article/10957249) (Korea Herald)
 - [AI drug CEO TESTED his AI-designed painkiller ON HIMSELF... claims it's nearly as strong as MORPHINE, without the addiction](https://www.semafor.com/article/12/01/2026/insilicos-ceo-created-a-non-opioid-painkiller-with-ai-and-tested-it-on-himself) (Semafor · Company claim)
-- [Bernie Sanders to declare AI a NATIONAL EMERGENCY on the Senate floor... and call for IMMEDIATE ACTION](https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency) (Axios)
 - [UK's AI minister: open a SECOND BANK ACCOUNT in case of a CYBER ATTACK...](https://www.bbc.co.uk/news/articles/c9j3k88vmek7o) (BBC)
 - [Tencent, Alibaba, ByteDance SHIFT 2027 Nvidia budgets to CHINESE chips after US curbs, sources say... Tencent mulls moving up to HALF](https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources) (South China Morning Post)
 - [DeepSeek OPEN-SOURCES the code to run its AI on HUAWEI chips... says it's already carrying V4.1 Flash's 'large-scale user traffic'](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html) (Caixin Global)
@@ -36,7 +35,9 @@ Updated Wednesday, December 2, 2026, 07:15 ET. Every headline links to the origi
 - [Carlyle credit chief on AI debt binge: concentrated bets can leave you 'absolutely DEVASTATED'...](https://www.semafor.com/article/12/01/2026/carlyle-warns-concentrated-ai-credit-bets-could-leave-investors-devastated) (Semafor)
 - [GOP Sen. Kennedy on Lutnick's no-show: 'We may have to SUBPOENA him'... 'a HUGE MISTAKE'](https://www.newsweek.com/gop-senator-threatens-to-subpoena-trump-commerce-secretary-howard-lutnick-12784380) (Newsweek)
 - [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
+- [Congress sends Trump SWEEPING permitting overhaul... speeds DATA CENTERS, makes them PAY for power](https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk) (NPR)
 - [AI agents were supposed to do our shopping... over Black Friday week they bought just $20 MILLION, NYT says](https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html) (New York Times)
+- [Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $10M bidder formed a DAY before](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (TechCrunch)
 - [Nvidia exec who REPORTEDLY had an AFFAIR with Huang is ON LEAVE... unseen by staff, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave) (Bloomberg)
 - [Lutnick REFUSES to testify on Nvidia and export controls at Senate hearing, key senator says...](https://www.bloomberg.com/news/articles/2026-12-01/senator-says-lutnick-won-t-testify-on-nvidia-export-controls) (Bloomberg)
 - [Amazon borrows like it's 1999: $13 BILLION bond sale... as AI turns cash flow NEGATIVE $42 BILLION](https://www.geekwire.com/2026/amazon-is-borrowing-like-its-1999-new-13b-convertible-bond-sale-comes-as-ai-spending-outruns-cash/) (GeekWire)
@@ -63,7 +64,6 @@ Updated Wednesday, December 2, 2026, 07:15 ET. Every headline links to the origi
 - [HUANG TO CONGRESS: 'I did not believe she was a Chinese intelligence asset or a SPY'... and admits 'I was UNFAITHFUL to my wife'](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html) (CNBC)
 - [UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI model HID FAILED RESULTS in tests](https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631) (The Register)
 - [Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit](https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/) (RTÉ (Reuters))
-- [Nvidia unveils AI SUPERCOMPUTER FOR ORBIT... 'Kyber Galaxy' to launch with SpaceX NEXT YEAR](https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/) (Engadget · Company claim)
 - [EU's ban on AI NUDIFY apps is NOW IN FORCE... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 
 ## Quote of the Day
@@ -73,15 +73,15 @@ Updated Wednesday, December 2, 2026, 07:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 5 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 7 in 24 hours.**
 
 What moved it:
 
-- Khanna: Huang says Vance called Nvidia's board to reinstate him (+9)
+- Khanna: Huang says Vance called Nvidia's board to reinstate him (+10)
 - CEO tests his AI-made painkiller ON HIMSELF (+7)
-- Older stories cooling off (-21)
+- Older stories cooling off (-24)
 
-Last 24 hours: 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET, 57 at 01:14 ET, 54 at 04:14 ET, 61 at 07:15 ET.
+Last 24 hours: 64 at 08:16 ET, 71 at 11:15 ET, 73 at 14:14 ET, 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
