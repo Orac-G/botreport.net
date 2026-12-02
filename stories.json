@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:13:37Z",
+ "updated": "2026-12-02T06:14:20Z",
  "stories": [
   {
    "id": "cnbc-vance-reinstate",
@@ -26,6 +26,18 @@
    "card": "Khanna: Huang says Vance called Nvidia's board to reinstate him",
    "added": "2026-12-02T03:14:04Z",
    "tldr": "Rep. Ro Khanna says Jensen Huang testified that a White House official, not the president, asked him for a contribution to Trump's ballroom while chip export policy was under review, and that Vice President Vance persuaded Nvidia's board to reinstate him. Vance's spokesman did not immediately comment."
+  },
+  {
+   "id": "nm-sues-musk-grok",
+   "cat": "politics",
+   "h": "New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults",
+   "src": "Santa Fe New Mexican",
+   "url": "https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html",
+   "t": "2026-12-02T06:12:23Z",
+   "tldr": "New Mexico Attorney General Ra\u00fal Torrez sued Elon Musk, xAI, X and SpaceX, alleging Grok generated dozens of sexualized images of real adult and underage New Mexicans without consent. The suit seeks civil penalties of $5,000 per willful violation of the state's Unfair Practices Act and a jury trial.",
+   "col": 0,
+   "card": "New Mexico sues MUSK over Grok's sexualized images of kids",
+   "added": "2026-12-02T06:14:28Z"
   },
   {
    "id": "cbs-mast-willful-blindness",
@@ -646,18 +658,6 @@
    "col": 0
   },
   {
-   "id": "op-ethan-mollick-12010514",
-   "cat": "tech",
-   "h": "Ethan Mollick: The Organizational AI Gap",
-   "src": "One Useful Thing",
-   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-   "t": "2026-12-01T05:14:18Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "added": "2026-12-01T06:14:03Z"
-  },
-  {
    "id": "op-noah-smith-12011418",
    "cat": "tech",
    "h": "Noah Smith: Humanity was hitting a wall before AI came",
@@ -692,6 +692,18 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-02T02:13:56Z"
+  },
+  {
+   "id": "op-daniel-kokotajlo-12020514",
+   "cat": "tech",
+   "h": "Daniel Kokotajlo: Reacting to Dario\u2019s \u201cWe Must Pace the Frontier, Part 2\u201d",
+   "src": "AI Futures Project",
+   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
+   "t": "2026-12-02T05:14:52Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "added": "2026-12-02T06:14:28Z"
   }
  ],
  "quote": {
@@ -701,54 +713,65 @@
   "day": "2026-12-01"
  },
  "meter": {
-  "level": 4,
-  "score": 62,
-  "delta": -3,
-  "moves": [],
+  "level": 3,
+  "score": 57,
+  "delta": -5,
+  "moves": [
+   {
+    "d": -6,
+    "why": "Khanna: Huang told Congress VANCE called Nvidia's board to REINSTAT...",
+    "id": "cnbc-vance-reinstate"
+   },
+   {
+    "d": 5,
+    "why": "New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXU...",
+    "id": "nm-sues-musk-grok"
+   },
+   {
+    "d": -2,
+    "why": "DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING sus...",
+    "id": "bbg-doj-nvidia-subpoenas"
+   }
+  ],
   "contrib": {
-   "anthropic-pq-crack": 2.5,
-   "sciam-anthropic-lattice": 0.1,
-   "charai-auction-minors": 0.3,
+   "anthropic-pq-crack": 2.6,
    "openai-astra-covert-sabotage": 0.4,
    "canada-ai-hack": 0.4,
    "cisa-agentic-hacks": 1.0,
    "semafor-baidu-bootleg-models": 1.1,
-   "cnbc-vance-reinstate": 19.1,
-   "bbg-doj-nvidia-subpoenas": 2.3,
-   "cbs-mast-willful-blindness": 0.4,
+   "cnbc-vance-reinstate": 13.2,
+   "cbs-mast-willful-blindness": 0.8,
+   "bbg-doj-nvidia-subpoenas": 0.3,
    "reg-huawei-ascend-rent": 0.3,
    "ap-scott-compel-lutnick": 0.2,
    "nbc-huang-eight-hours": 0.2,
-   "kennedy-lutnick-subpoena": 0.2,
+   "kennedy-lutnick-subpoena": 0.1,
    "reuters-megaspeed-13bn": 0.1,
    "nvidia-kyber-galaxy-space": 0.1,
    "lutnick-skips-hearing": 0.1,
    "rubio-nvidia-diversion": 0.1,
-   "aisi-control-warning": 2.0,
-   "kenny-beats-suno-fight": 0.1,
-   "hut8-frontier-lab-lease": 0.1,
+   "aisi-control-warning": 1.9,
    "carney-data-compromised": 0.2,
-   "kpop-ai-song-inkigayo": 1.8,
+   "kpop-ai-song-inkigayo": 1.7,
    "ga-cca-live-shot": 0.2,
-   "aisi-zero-energy": 4.0,
-   "boeing-ghost-bat-bomb": 0.4,
-   "amazon-ergo": 0.4,
-   "lawyer-ai-mid-hearing": 0.4,
-   "grayswan-agents-cheat": 2.5,
-   "nyt-openai-foundation-167bn": 2.4,
+   "aisi-zero-energy": 3.9,
+   "boeing-ghost-bat-bomb": 0.3,
+   "amazon-ergo": 0.3,
+   "lawyer-ai-mid-hearing": 0.3,
+   "grayswan-agents-cheat": 2.4,
+   "nyt-openai-foundation-167bn": 2.1,
    "openai-cash-burn-45bn": 0.1,
-   "google-parents-k12-suit": 0.6,
-   "amazon-13bn-convertible": 0.7,
-   "spacex-starmind-fuel-cells": 0.7,
-   "fbi-countershift-artex": -0.2,
+   "google-parents-k12-suit": 0.5,
+   "amazon-13bn-convertible": 0.6,
+   "spacex-starmind-fuel-cells": 0.6,
+   "fbi-countershift-artex": -0.3,
    "ai-imports-record": 0.2,
-   "charai-mystery-buyer": 3.6,
-   "baaja-permitting-law": 0.4,
-   "nyt-agents-black-friday": 0.4,
-   "ex-anthropic-staffer-race": 1.5,
-   "carlyle-ai-credit-devastated": 0.6,
-   "cirg-lattice-assessment": -0.1,
-   "fbi-ai-cyber-program": -0.1,
+   "charai-mystery-buyer": 3.5,
+   "baaja-permitting-law": 0.3,
+   "nyt-agents-black-friday": 0.3,
+   "ex-anthropic-staffer-race": 1.3,
+   "carlyle-ai-credit-devastated": 0.5,
+   "nm-sues-musk-grok": 5.2,
    "eu-nudify-ban": -0.2
   },
   "lastAdjust": 0,
@@ -1408,13 +1431,17 @@
    {
     "t": "2026-12-02T05:13:37Z",
     "s": 62
+   },
+   {
+    "t": "2026-12-02T06:14:16Z",
+    "s": 57
    }
   ],
-  "at": "2026-12-02T05:13:37Z",
+  "at": "2026-12-02T06:14:16Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
     {
@@ -2072,132 +2099,140 @@
     {
      "t": "2026-12-02T05:13:37Z",
      "s": 62
+    },
+    {
+     "t": "2026-12-02T06:14:16Z",
+     "s": 57
     }
    ],
    "drivers": [
     {
-     "d": 19,
+     "d": 13,
      "id": "cnbc-vance-reinstate",
      "text": "Khanna: Huang says Vance called Nvidia's board to reinstate him"
     },
     {
-     "d": 4,
-     "id": "aisi-zero-energy",
-     "text": "UK watchdog: OpenAI AI cracked its toughest HACKING test"
+     "d": 5,
+     "id": "nm-sues-musk-grok",
+     "text": "New Mexico sues MUSK over Grok's sexualized images of kids"
     },
     {
-     "d": -31,
+     "d": -29,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ai-imports-record": -0.1,
    "aisi-control-warning": -0.1,
-   "aisi-zero-energy": -0.3,
-   "amazon-13bn-convertible": -0.2,
-   "ap-scott-compel-lutnick": -0.1,
+   "aisi-zero-energy": -0.1,
+   "amazon-13bn-convertible": -0.1,
+   "amazon-ergo": -0.1,
+   "anthropic-pq-crack": 0.1,
    "baaja-permitting-law": -0.1,
-   "bbg-doj-nvidia-subpoenas": -0.1,
+   "bbg-doj-nvidia-subpoenas": -2.0,
+   "boeing-ghost-bat-bomb": -0.1,
    "carlyle-ai-credit-devastated": -0.1,
-   "carney-data-compromised": -0.1,
+   "cbs-mast-willful-blindness": 0.4,
+   "charai-auction-minors": -0.3,
    "charai-mystery-buyer": -0.1,
-   "cnbc-vance-reinstate": 0.5,
-   "ex-anthropic-staffer-race": -0.3,
+   "cirg-lattice-assessment": 0.1,
+   "cnbc-vance-reinstate": -5.9,
+   "ex-anthropic-staffer-race": -0.2,
+   "fbi-ai-cyber-program": 0.1,
    "fbi-countershift-artex": -0.1,
-   "ga-cca-live-shot": -0.1,
    "google-parents-k12-suit": -0.1,
    "grayswan-agents-cheat": -0.1,
+   "hut8-frontier-lab-lease": -0.1,
+   "kennedy-lutnick-subpoena": -0.1,
+   "kenny-beats-suno-fight": -0.1,
    "kpop-ai-song-inkigayo": -0.1,
+   "lawyer-ai-mid-hearing": -0.1,
+   "nm-sues-musk-grok": 5.2,
    "nyt-agents-black-friday": -0.1,
-   "nyt-huang-servers-china": -0.1,
-   "nyt-openai-foundation-167bn": -0.4,
-   "openai-astra-covert-sabotage": -0.1,
-   "openai-superintel-limits": -0.2,
-   "reg-huawei-ascend-rent": -0.1,
-   "semafor-baidu-bootleg-models": -0.1,
-   "spacex-starmind-fuel-cells": -0.2
+   "nyt-openai-foundation-167bn": -0.3,
+   "sciam-anthropic-lattice": -0.1,
+   "spacex-starmind-fuel-cells": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "ai-imports-record": 0.2,
-   "aisi-control-warning": 2.0,
-   "aisi-zero-energy": 4.0,
-   "amazon-13bn-convertible": 0.7,
-   "amazon-ergo": 0.4,
-   "anthropic-pq-crack": -6.3,
-   "anthropic-training-delay": -1.8,
+   "aisi-control-warning": 1.9,
+   "aisi-zero-energy": 3.9,
+   "amazon-13bn-convertible": 0.6,
+   "amazon-ergo": 0.3,
+   "anthropic-pq-crack": -5.7,
+   "anthropic-training-delay": -1.6,
    "ap-scott-compel-lutnick": 0.2,
-   "apple-openai-481-secrets": -1.3,
-   "apple-siri-news-deals": -0.1,
-   "baaja-permitting-law": 0.4,
-   "bbg-doj-nvidia-subpoenas": 2.3,
-   "boeing-ghost-bat-bomb": 0.4,
+   "apple-openai-481-secrets": -1.1,
+   "baaja-permitting-law": 0.3,
+   "bbg-doj-nvidia-subpoenas": 0.3,
+   "boeing-ghost-bat-bomb": 0.3,
    "bsi-rsa-review": -0.2,
    "burnham-tipping-point": -0.4,
-   "canada-ai-hack": -5.2,
-   "carlyle-ai-credit-devastated": 0.6,
+   "canada-ai-hack": -4.6,
+   "carlyle-ai-credit-devastated": 0.5,
    "carney-data-compromised": 0.2,
-   "cbs-mast-willful-blindness": 0.4,
-   "charai-auction-minors": -3.7,
-   "charai-mystery-buyer": 3.6,
+   "cbs-mast-willful-blindness": 0.8,
+   "charai-auction-minors": -3.5,
+   "charai-mystery-buyer": 3.5,
    "cirg-lattice-assessment": 0.9,
    "cisa-agentic-hacks": 1.0,
-   "cnbc-vance-reinstate": 19.1,
-   "coindesk-lattice-quantum": -0.4,
-   "collegeboard-ai-tools": -0.3,
-   "deepseek-shutdown": -1.2,
-   "dwp-ai-hack": -2.2,
-   "eu-nudify-ban": -0.2,
-   "ex-anthropic-staffer-race": 1.5,
-   "fbi-ai-cyber-program": 0.6,
-   "fbi-countershift-artex": -0.2,
-   "fincher-ai-pitt": -0.2,
+   "cnbc-vance-reinstate": 13.2,
+   "coindesk-lattice-quantum": -0.3,
+   "collegeboard-ai-tools": -0.2,
+   "deepseek-shutdown": -1.1,
+   "dwp-ai-hack": -2.0,
+   "eu-nudify-ban": 0.5,
+   "ex-anthropic-staffer-race": 1.3,
+   "fbi-ai-cyber-program": 0.7,
+   "fbi-countershift-artex": -0.3,
+   "fincher-ai-pitt": -0.1,
    "ga-cca-live-shot": 0.2,
-   "google-ai-chemistry": -2.5,
-   "google-parents-k12-suit": 0.6,
+   "google-ai-chemistry": -2.2,
+   "google-parents-k12-suit": 0.5,
    "google-search-ai-training": 0.4,
-   "grayswan-agents-cheat": 2.5,
-   "hut8-frontier-lab-lease": 0.1,
+   "grayswan-agents-cheat": 2.4,
    "inkigayo-ai-song": -0.4,
-   "iran-datacenter-threat": -0.8,
-   "kalibrate-gas-ai-pricing": -1.3,
-   "kennedy-lutnick-subpoena": 0.2,
-   "kenny-beats-suno-fight": 0.1,
-   "kobeissi-anthropic-result": -2.6,
-   "korea-chip-exports": -0.9,
+   "iran-datacenter-threat": -0.7,
+   "kalibrate-gas-ai-pricing": -1.1,
+   "kennedy-lutnick-subpoena": 0.1,
+   "kobeissi-anthropic-result": -2.3,
+   "korea-chip-exports": -0.7,
    "korea-rescue-fund": 0.1,
-   "kpop-ai-song-inkigayo": 1.8,
-   "lawyer-ai-mid-hearing": 0.4,
+   "kpop-ai-song-inkigayo": 1.7,
+   "lawyer-ai-mid-hearing": 0.3,
    "lutnick-skips-hearing": 0.1,
-   "malaysia-nvidia-buyer-list": -4.3,
-   "moodys-ai-trillion-lenders": -1.7,
+   "malaysia-nvidia-buyer-list": -3.4,
+   "moodys-ai-trillion-lenders": -1.3,
    "nbc-huang-eight-hours": 0.2,
-   "nvidia-compliance-chief-huang": -0.3,
+   "nm-sues-musk-grok": 5.2,
+   "nvidia-compliance-chief-huang": -0.2,
    "nvidia-compliance-overhaul": 0.4,
    "nvidia-kyber-galaxy-space": 0.1,
-   "nyt-agents-black-friday": 0.4,
-   "nyt-openai-foundation-167bn": 2.4,
-   "openai-apple-countersuit": -0.2,
-   "openai-astra-covert-sabotage": -5.9,
-   "openai-astra-historian": -2.5,
+   "nyt-agents-black-friday": 0.3,
+   "nyt-openai-foundation-167bn": 2.1,
+   "openai-apple-countersuit": -0.1,
+   "openai-astra-covert-sabotage": -5.2,
+   "openai-astra-historian": -2.2,
    "openai-cash-burn-45bn": 0.1,
-   "openai-superintel-limits": -3.2,
-   "phone-memory-crunch": -2.1,
-   "queensland-anthropic-dc-pause": -0.7,
-   "react2keys-ai-heist": -1.1,
+   "openai-investor-doubts": -4.3,
+   "openai-superintel-limits": -2.8,
+   "phone-memory-crunch": -1.7,
+   "queensland-anthropic-dc-pause": -0.5,
+   "react2keys-ai-heist": -1.0,
    "reg-huawei-ascend-rent": 0.3,
    "reuters-megaspeed-13bn": 0.1,
    "rubio-nvidia-diversion": 0.1,
    "sciam-anthropic-lattice": -1.1,
    "semafor-baidu-bootleg-models": 1.1,
-   "slopaganda-oxford": -0.3,
-   "spacex-starmind-fuel-cells": 0.7,
-   "steam-nextfest-ai-slop": -1.1,
+   "slopaganda-oxford": -0.2,
+   "spacex-starmind-fuel-cells": 0.6,
+   "steam-nextfest-ai-slop": -0.8,
+   "suleyman-claude-welfare": -4.3,
    "vaikuntanathan-rumors": 0.2,
    "weis-cirg-post": 0.1,
-   "wired-anthropic-lattice": 0.6
+   "wired-anthropic-lattice": 0.5
   }
  },
  "state": {
@@ -2348,21 +2383,21 @@
    ]
   },
   "crypto": {
-   "asOf": "23:14 ET",
+   "asOf": "01:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59934.0,
-     "chg": -0.9
+     "price": 59855.0,
+     "chg": -0.82
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1667.95,
-     "chg": -1.93
+     "price": 1668.77,
+     "chg": -1.67
     }
    ]
   },
@@ -2462,14 +2497,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "23:14 ET",
+   "asOf": "01:14 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 26,
-     "chg": -2,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 389560
@@ -2479,7 +2514,7 @@
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 46,
-     "chg": -4,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 199621
@@ -2499,7 +2534,7 @@
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 64,
-     "chg": -2,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 173536
@@ -2508,5 +2543,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-02T06:18:00Z"
+ "next": "2026-12-02T07:18:00Z"
 }

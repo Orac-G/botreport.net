@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 01:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 2, 2026, 00:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
+- [Daniel Kokotajlo: Reacting to Dario’s “We Must Pace the Frontier, Part 2”](https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the) (AI Futures Project · Opinion)
 - [GOP chair: Huang showed 'WILLFUL BLINDNESS'... top Democrat Meeks says he 'ADMITTED that there was' chip SMUGGLING](https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/) (CBS News)
 - [DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING suspect Megaspeed... Nvidia a WITNESS, not the target, source says](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280) (NBC News)
 - [Huawei starts RENTING its flagship Ascend 950 AI clusters... superpods of up to 8,192 chips, while Nvidia's can't (officially) get in](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893) (The Register)
@@ -60,7 +62,6 @@ Updated Wednesday, December 2, 2026, 00:13 ET. Every headline links to the origi
 - [Trump SERIOUS about the US taking a STAKE in NVIDIA, White House officials tell Semafor...](https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang) (Semafor)
 - [EU's ban on AI NUDIFY apps is NOW IN FORCE... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 - [Microsoft's AI chief: Anthropic's efforts to protect Claude's welfare are 'VERY DANGEROUS'... could make AI HARDER TO CONTROL](https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12) (Business Insider)
-- [Ethan Mollick: The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) (One Useful Thing · Opinion)
 - [Malaysia asks the US to NAME who's importing Nvidia AI chips... says it needs the list to ENFORCE Washington's curbs](https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement) (Bloomberg)
 - [Canada: HACKERS USING AI TOOLS sat in government networks for WEEKS... sites may go DARK to patch](https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113) (NBC News)
 - [Apple claims OpenAI STOLE at least 481 TRADE SECRETS in talent raid... and calls it 'the TIP OF THE ICEBERG'](https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg) (Bloomberg)
@@ -73,15 +74,15 @@ Updated Wednesday, December 2, 2026, 00:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 8 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 11 in 24 hours.**
 
 What moved it:
 
-- Khanna: Huang says Vance called Nvidia's board to reinstate him (+19)
-- UK watchdog: OpenAI AI cracked its toughest HACKING test (+4)
-- Older stories cooling off (-31)
+- Khanna: Huang says Vance called Nvidia's board to reinstate him (+13)
+- New Mexico sues MUSK over Grok's sexualized images of kids (+5)
+- Older stories cooling off (-29)
 
-Last 24 hours: 63 at 03:12 ET, 65 at 06:13 ET, 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET, 69 at 18:14 ET, 65 at 21:13 ET, 62 at 00:13 ET.
+Last 24 hours: 60 at 04:13 ET, 66 at 07:14 ET, 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET, 57 at 01:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
