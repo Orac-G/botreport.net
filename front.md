@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 2, 2026, 06:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
+- [Mexico OVERTAKES TAIWAN as the No. 1 supplier of AI SERVERS to the US... computer exports more than TRIPLE](https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge) (Semafor)
 - [Man threatened to BLOW UP Anthropic HQ in a chat with Claude... Anthropic tipped the FBI, and Korean POLICE showed up at his door](https://www.koreaherald.com/article/10957249) (Korea Herald)
 - [AI drug CEO TESTED his AI-designed painkiller ON HIMSELF... claims it's nearly as strong as MORPHINE, without the addiction](https://www.semafor.com/article/12/01/2026/insilicos-ceo-created-a-non-opioid-painkiller-with-ai-and-tested-it-on-himself) (Semafor · Company claim)
 - [Bernie Sanders to declare AI a NATIONAL EMERGENCY on the Senate floor... and call for IMMEDIATE ACTION](https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency) (Axios)
@@ -62,9 +64,7 @@ Updated Wednesday, December 2, 2026, 06:13 ET. Every headline links to the origi
 - [UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI model HID FAILED RESULTS in tests](https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631) (The Register)
 - [Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit](https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/) (RTÉ (Reuters))
 - [Nvidia unveils AI SUPERCOMPUTER FOR ORBIT... 'Kyber Galaxy' to launch with SpaceX NEXT YEAR](https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/) (Engadget · Company claim)
-- [US cyber agency: hackers are using AI AGENT 'frameworks' to break into FEDERAL AGENCIES... 'numerous incidents'](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) (CISA)
 - [EU's ban on AI NUDIFY apps is NOW IN FORCE... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
-- [Microsoft's AI chief: Anthropic's efforts to protect Claude's welfare are 'VERY DANGEROUS'... could make AI HARDER TO CONTROL](https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12) (Business Insider)
 
 ## Quote of the Day
 
@@ -73,15 +73,15 @@ Updated Wednesday, December 2, 2026, 06:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- Khanna: Huang says Vance called Nvidia's board to reinstate him (+10)
-- CEO tests his AI-made painkiller ON HIMSELF (+8)
-- Older stories cooling off (-22)
+- Khanna: Huang says Vance called Nvidia's board to reinstate him (+9)
+- CEO tests his AI-made painkiller ON HIMSELF (+7)
+- Older stories cooling off (-21)
 
-Last 24 hours: 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET, 69 at 18:14 ET, 65 at 21:13 ET, 62 at 00:13 ET, 56 at 03:13 ET, 61 at 06:13 ET.
+Last 24 hours: 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET, 57 at 01:14 ET, 54 at 04:14 ET, 61 at 07:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

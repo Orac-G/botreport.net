@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-02T11:13:18Z",
+ "updated": "2026-12-02T12:15:03Z",
  "stories": [
+  {
+   "id": "ft-openai-20bn-stall",
+   "cat": "business",
+   "h": "OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+   "t": "2026-12-02T12:11:00Z",
+   "group": "openai-money",
+   "notldr": "FT page blocked to our tools; relied on Fortune's Dec. 2 newsletter and The Decoder's account of the FT report",
+   "col": 0,
+   "img": {
+    "src": "img/sam-altman.jpg",
+    "alt": "OpenAI CEO Sam Altman",
+    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   },
+   "card": "OpenAI STILL can't close its $20B round, FT reports",
+   "added": "2026-12-02T12:15:26Z"
+  },
+  {
+   "id": "semafor-mexico-ai-servers",
+   "cat": "business",
+   "h": "Mexico OVERTAKES TAIWAN as the No. 1 supplier of AI SERVERS to the US... computer exports more than TRIPLE",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge",
+   "t": "2026-12-02T12:11:00Z",
+   "tldr": "Mexico has surpassed Taiwan as the top provider of AI servers to the US, central bank data show, Semafor reports, with computer equipment exports more than tripling in the first nine months of 2026. Threats include Trump's tariff warnings and a slowdown in AI investment.",
+   "col": 1,
+   "card": "Mexico overtakes TAIWAN as top AI SERVER supplier to US",
+   "added": "2026-12-02T12:15:26Z"
+  },
   {
    "id": "kh-claude-bomb-threat-police",
    "cat": "quirky",
@@ -466,7 +497,7 @@
    "added": "2026-12-01T18:14:31Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50718402",
-    "comments": 536
+    "comments": 609
    }
   },
   {
@@ -591,7 +622,7 @@
    "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
    "t": "2026-12-01T12:14:37Z",
    "label": "Company claim",
-   "col": 0,
+   "col": 1,
    "img": {
     "src": "img/elon-musk.jpg",
     "alt": "SpaceX CEO Elon Musk, Nvidia's partner on the orbital Kyber Galaxy system",
@@ -600,19 +631,6 @@
    },
    "card": "Nvidia's AI SUPERCOMPUTER heads for ORBIT, Nvidia says",
    "added": "2026-12-01T12:15:19Z"
-  },
-  {
-   "id": "cisa-agentic-hacks",
-   "cat": "politics",
-   "h": "US cyber agency: hackers are using AI AGENT 'frameworks' to break into FEDERAL AGENCIES... 'numerous incidents'",
-   "src": "CISA",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-   "t": "2026-12-01T11:11:28Z",
-   "col": 1,
-   "card": "US cyber agency: hackers using AI agents on federal networks",
-   "added": "2026-12-01T11:13:23Z",
-   "group": "ai-hacks",
-   "tldr": "America's cyber agency says attackers are using agent frameworks such as ARTEX, Cairn and HexStrike to break in faster and at greater scale. It urges agencies to cut internet-facing systems, patch quickly and use phishing-resistant MFA."
   },
   {
    "id": "eu-nudify-ban",
@@ -624,23 +642,6 @@
    "card": "EU's AI NUDIFY app ban now in force: fines up to 7%",
    "added": "2026-12-01T06:14:03Z",
    "col": 1
-  },
-  {
-   "id": "suleyman-claude-welfare",
-   "cat": "tech",
-   "h": "Microsoft's AI chief: Anthropic's efforts to protect Claude's welfare are 'VERY DANGEROUS'... could make AI HARDER TO CONTROL",
-   "src": "Business Insider",
-   "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-   "t": "2026-12-01T06:13:45Z",
-   "card": "Microsoft AI chief: protecting Claude's welfare 'VERY DANGEROUS'",
-   "col": 1,
-   "img": {
-    "src": "img/mustafa-suleyman.jpg",
-    "alt": "Microsoft AI CEO Mustafa Suleyman",
-    "credit": "Christopher Wilson / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mustafa_Suleyman_photo_(cropped).jpg"
-   },
-   "added": "2026-12-01T06:14:03Z"
   },
   {
    "id": "op-noah-smith-12011418",
@@ -700,59 +701,55 @@
  "meter": {
   "level": 4,
   "score": 61,
-  "delta": 4,
+  "delta": 0,
   "moves": [
    {
-    "d": -9,
+    "d": 5,
+    "why": "OpenAI STILL can't close its $20 BILLION round... investors BALK at...",
+    "id": "ft-openai-20bn-stall"
+   },
+   {
+    "d": 5,
+    "why": "Mexico OVERTAKES TAIWAN as the No. 1 supplier of AI SERVERS to the...",
+    "id": "semafor-mexico-ai-servers"
+   },
+   {
+    "d": -2,
     "why": "Tencent, Alibaba, ByteDance SHIFT 2027 Nvidia budgets to CHINESE ch...",
     "id": "reuters-china-giants-nvidia-budgets"
-   },
-   {
-    "d": 8,
-    "why": "AI drug CEO TESTED his AI-designed painkiller ON HIMSELF... claims...",
-    "id": "semafor-insilico-self-test"
-   },
-   {
-    "d": 7,
-    "why": "Khanna: Huang told Congress VANCE called Nvidia's board to REINSTAT...",
-    "id": "cnbc-vance-reinstate"
    }
   ],
   "contrib": {
-   "anthropic-pq-crack": 1.8,
+   "anthropic-pq-crack": 1.7,
    "cisa-agentic-hacks": 0.5,
-   "semafor-baidu-bootleg-models": 0.6,
-   "cnbc-vance-reinstate": 9.8,
-   "reuters-china-giants-nvidia-budgets": 2.4,
+   "semafor-baidu-bootleg-models": 0.5,
+   "cnbc-vance-reinstate": 9.4,
+   "reuters-china-giants-nvidia-budgets": 0.6,
    "cbs-mast-willful-blindness": 0.1,
    "bbg-doj-nvidia-subpoenas": 0.1,
    "reg-huawei-ascend-rent": 0.1,
    "reuters-megaspeed-13bn": 0.1,
-   "ap-scott-compel-lutnick": 0.1,
    "nvidia-kyber-galaxy-space": 0.1,
-   "aisi-control-warning": 1.0,
-   "kpop-ai-song-inkigayo": 0.9,
-   "aisi-zero-energy": 2.1,
-   "grayswan-agents-cheat": 1.3,
-   "google-parents-k12-suit": 0.2,
-   "amazon-13bn-convertible": 0.2,
-   "spacex-starmind-fuel-cells": 0.2,
-   "fbi-countershift-artex": -0.3,
-   "ai-imports-record": 0.1,
-   "charai-mystery-buyer": 1.8,
+   "aisi-control-warning": 0.9,
+   "kpop-ai-song-inkigayo": 0.8,
+   "aisi-zero-energy": 1.8,
+   "grayswan-agents-cheat": 1.1,
+   "charai-mystery-buyer": 1.6,
    "baaja-permitting-law": 0.1,
    "nyt-agents-black-friday": 0.1,
-   "ex-anthropic-staffer-race": 0.4,
-   "carlyle-ai-credit-devastated": 0.2,
-   "nyt-openai-foundation-167bn": 0.6,
-   "nm-sues-musk-grok": 1.5,
-   "caixin-deepseek-ascend-code": 1.9,
-   "bbc-clay-riemann-prize": 2.4,
-   "axios-sanders-ai-emergency": 3.9,
-   "bbc-ai-minister-two-accounts": 3.9,
-   "kh-claude-bomb-threat-police": 4.9,
-   "semafor-insilico-self-test": 8.1,
-   "eu-nudify-ban": -0.1
+   "ex-anthropic-staffer-race": 0.3,
+   "carlyle-ai-credit-devastated": 0.1,
+   "ft-openai-20bn-stall": 4.8,
+   "nyt-openai-foundation-167bn": 0.1,
+   "nm-sues-musk-grok": 1.2,
+   "caixin-deepseek-ascend-code": 1.5,
+   "bbc-clay-riemann-prize": 1.9,
+   "axios-sanders-ai-emergency": 3.0,
+   "bbc-ai-minister-two-accounts": 3.0,
+   "kh-claude-bomb-threat-police": 3.8,
+   "semafor-insilico-self-test": 7.2,
+   "semafor-mexico-ai-servers": 4.8,
+   "fbi-countershift-artex": -0.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1427,13 +1424,17 @@
    {
     "t": "2026-12-02T11:13:18Z",
     "s": 61
+   },
+   {
+    "t": "2026-12-02T12:15:03Z",
+    "s": 61
    }
   ],
-  "at": "2026-12-02T11:13:18Z",
+  "at": "2026-12-02T12:15:03Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": -5,
    "period": "in 24 hours",
    "line": [
     {
@@ -2107,127 +2108,131 @@
     {
      "t": "2026-12-02T11:13:18Z",
      "s": 61
+    },
+    {
+     "t": "2026-12-02T12:15:03Z",
+     "s": 61
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 9,
      "id": "cnbc-vance-reinstate",
      "text": "Khanna: Huang says Vance called Nvidia's board to reinstate him"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "semafor-insilico-self-test",
      "text": "CEO tests his AI-made painkiller ON HIMSELF"
     },
     {
-     "d": -22,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aisi-control-warning": -0.2,
-   "aisi-zero-energy": -0.4,
-   "amazon-13bn-convertible": -0.1,
-   "anthropic-pq-crack": -0.2,
-   "axios-sanders-ai-emergency": -1.3,
-   "bbc-ai-minister-two-accounts": -1.3,
-   "bbc-clay-riemann-prize": -0.9,
-   "caixin-deepseek-ascend-code": -0.7,
-   "charai-mystery-buyer": -0.4,
-   "cisa-agentic-hacks": -0.1,
-   "cnbc-vance-reinstate": 7.1,
+   "ai-imports-record": -0.1,
+   "aisi-control-warning": -0.1,
+   "aisi-zero-energy": -0.3,
+   "amazon-13bn-convertible": -0.2,
+   "anthropic-pq-crack": -0.1,
+   "ap-scott-compel-lutnick": -0.1,
+   "axios-sanders-ai-emergency": -0.9,
+   "bbc-ai-minister-two-accounts": -0.9,
+   "bbc-clay-riemann-prize": -0.5,
+   "caixin-deepseek-ascend-code": -0.4,
+   "carlyle-ai-credit-devastated": -0.1,
+   "charai-mystery-buyer": -0.2,
+   "cnbc-vance-reinstate": -0.4,
+   "eu-nudify-ban": 0.1,
    "ex-anthropic-staffer-race": -0.1,
+   "fbi-countershift-artex": -0.1,
+   "ft-openai-20bn-stall": 4.8,
+   "google-parents-k12-suit": -0.2,
    "grayswan-agents-cheat": -0.2,
-   "kennedy-lutnick-subpoena": -0.1,
-   "kh-claude-bomb-threat-police": 4.9,
-   "kpop-ai-song-inkigayo": -0.2,
-   "nbc-huang-eight-hours": -0.1,
-   "nm-sues-musk-grok": -0.6,
-   "nyt-openai-foundation-167bn": -0.2,
-   "reuters-china-giants-nvidia-budgets": -8.8,
+   "kh-claude-bomb-threat-police": -1.1,
+   "kpop-ai-song-inkigayo": -0.1,
+   "nm-sues-musk-grok": -0.3,
+   "nyt-openai-foundation-167bn": -0.5,
+   "reuters-china-giants-nvidia-budgets": -1.8,
    "semafor-baidu-bootleg-models": -0.1,
-   "semafor-insilico-self-test": 8.1,
-   "spacex-starmind-fuel-cells": -0.1
+   "semafor-insilico-self-test": -0.9,
+   "semafor-mexico-ai-servers": 4.8,
+   "spacex-starmind-fuel-cells": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ai-imports-record": 0.1,
-   "aisi-control-warning": 1.0,
-   "aisi-zero-energy": 2.1,
-   "amazon-13bn-convertible": 0.2,
-   "anthropic-pq-crack": -5.7,
-   "anthropic-training-delay": -1.1,
-   "ap-scott-compel-lutnick": 0.1,
-   "apple-openai-481-secrets": -0.4,
-   "axios-sanders-ai-emergency": 3.9,
+   "aisi-control-warning": 0.9,
+   "aisi-zero-energy": 1.8,
+   "anthropic-pq-crack": -4.8,
+   "anthropic-training-delay": -0.9,
+   "apple-openai-481-secrets": -0.3,
+   "axios-sanders-ai-emergency": 3.0,
    "baaja-permitting-law": 0.1,
-   "bbc-ai-minister-two-accounts": 3.9,
-   "bbc-clay-riemann-prize": 2.4,
+   "bbc-ai-minister-two-accounts": 3.0,
+   "bbc-clay-riemann-prize": 1.9,
    "bbg-doj-nvidia-subpoenas": 0.1,
    "bsi-rsa-review": -0.1,
-   "btc-rebound-lattice": -0.2,
-   "bunnings-face-scan": -2.0,
+   "btc-rebound-lattice": -0.1,
+   "bunnings-face-scan": -1.5,
    "burnham-tipping-point": -0.2,
-   "caixin-deepseek-ascend-code": 1.9,
-   "canada-ai-hack": -3.4,
-   "carlyle-ai-credit-devastated": 0.2,
+   "caixin-deepseek-ascend-code": 1.5,
+   "canada-ai-hack": -2.8,
+   "carlyle-ai-credit-devastated": 0.1,
    "cbs-mast-willful-blindness": 0.1,
-   "charai-auction-minors": -2.4,
-   "charai-mystery-buyer": 1.8,
-   "cirg-lattice-assessment": 0.6,
-   "cisa-agentic-hacks": -8.0,
-   "cnbc-vance-reinstate": 9.8,
+   "charai-auction-minors": -2.0,
+   "charai-mystery-buyer": 1.6,
+   "cirg-lattice-assessment": 0.5,
+   "cisa-agentic-hacks": -6.5,
+   "cnbc-vance-reinstate": 9.4,
    "coindesk-lattice-quantum": -0.2,
-   "deepseek-shutdown": -0.7,
-   "dwp-ai-hack": -1.3,
+   "deepseek-shutdown": -0.6,
+   "dwp-ai-hack": -1.1,
    "eu-nudify-ban": 0.8,
-   "ex-anthropic-staffer-race": 0.4,
+   "ex-anthropic-staffer-race": 0.3,
    "fbi-ai-cyber-program": 0.5,
-   "fbi-countershift-artex": -0.3,
-   "google-ai-chemistry": -1.5,
-   "google-parents-k12-suit": 0.2,
+   "fbi-countershift-artex": -0.4,
+   "ft-openai-20bn-stall": 4.8,
+   "google-ai-chemistry": -1.2,
    "google-search-ai-training": 0.3,
-   "grayswan-agents-cheat": 1.3,
-   "huang-capitol-hill": -4.1,
-   "inkigayo-ai-song": -0.3,
-   "iran-datacenter-threat": -0.5,
-   "kalibrate-gas-ai-pricing": -0.4,
-   "kh-claude-bomb-threat-police": 4.9,
-   "kobeissi-anthropic-result": -1.5,
-   "korea-chip-exports": -0.3,
-   "kpop-ai-song-inkigayo": 0.9,
+   "grayswan-agents-cheat": 1.1,
+   "huang-capitol-hill": -0.7,
+   "iran-datacenter-threat": -0.4,
+   "kalibrate-gas-ai-pricing": -0.3,
+   "kh-claude-bomb-threat-police": 3.8,
+   "kobeissi-anthropic-result": -1.3,
+   "korea-chip-exports": -0.2,
+   "kpop-ai-song-inkigayo": 0.8,
    "malaysia-nvidia-buyer-list": -0.1,
-   "moodys-ai-trillion-lenders": -0.5,
+   "moodys-ai-trillion-lenders": -0.4,
    "nbc-huang-trillion": -0.1,
-   "nm-sues-musk-grok": 1.5,
-   "nvidia-compliance-overhaul": 0.3,
-   "nvidia-kyber-galaxy-space": 0.1,
+   "nm-sues-musk-grok": 1.2,
+   "nvidia-compliance-overhaul": 0.2,
+   "nvidia-kyber-galaxy-space": -7.8,
    "nyt-agents-black-friday": 0.1,
-   "nyt-nvidia-warning-signs": -1.0,
-   "nyt-openai-foundation-167bn": 0.6,
-   "openai-astra-covert-sabotage": -3.8,
-   "openai-astra-historian": -1.5,
-   "openai-investor-doubts": -1.6,
-   "openai-superintel-limits": -1.9,
-   "phone-memory-crunch": -0.6,
-   "queensland-anthropic-dc-pause": -0.2,
-   "react2keys-ai-heist": -0.7,
+   "nyt-nvidia-warning-signs": -0.3,
+   "nyt-openai-foundation-167bn": 0.1,
+   "openai-astra-covert-sabotage": -3.1,
+   "openai-astra-historian": -1.2,
+   "openai-investor-doubts": -1.2,
+   "openai-superintel-limits": -1.6,
+   "phone-memory-crunch": -0.5,
+   "react2keys-ai-heist": -0.6,
    "reg-huawei-ascend-rent": 0.1,
-   "reuters-china-giants-nvidia-budgets": 2.4,
+   "reuters-china-giants-nvidia-budgets": 0.6,
    "reuters-megaspeed-13bn": 0.1,
-   "sciam-anthropic-lattice": -0.7,
-   "semafor-baidu-bootleg-models": 0.6,
-   "semafor-insilico-self-test": 8.1,
-   "semafor-trump-nvidia-stake": -0.4,
+   "sciam-anthropic-lattice": -0.6,
+   "semafor-baidu-bootleg-models": -7.4,
+   "semafor-insilico-self-test": 7.2,
+   "semafor-mexico-ai-servers": 4.8,
+   "semafor-trump-nvidia-stake": -0.3,
    "slopaganda-oxford": -0.1,
-   "spacex-starmind-fuel-cells": 0.2,
-   "steam-nextfest-ai-slop": -0.3,
-   "suleyman-claude-welfare": -1.6,
+   "steam-nextfest-ai-slop": -0.2,
+   "suleyman-claude-welfare": -1.2,
    "vaikuntanathan-rumors": 0.1,
-   "wired-anthropic-lattice": 0.4
+   "wired-anthropic-lattice": 0.3
   }
  },
  "state": {
@@ -2378,21 +2383,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:13 ET",
+   "asOf": "07:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59586.0,
-     "chg": -2.14
+     "price": 59981.0,
+     "chg": -2.05
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1665.29,
-     "chg": -2.22
+     "price": 1681.57,
+     "chg": -1.73
     }
    ]
   },
@@ -2492,7 +2497,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:13 ET",
+   "asOf": "07:15 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
@@ -2509,7 +2514,7 @@
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 50,
-     "chg": 1,
+     "chg": 6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 199621
@@ -2518,7 +2523,7 @@
      "key": "pm:gpu-compute-futures-traded-in-the-us-by",
      "q": "GPU compute futures trading in the US by...?",
      "lead": "Jun 30, 2027",
-     "p": 60,
+     "p": 59,
      "chg": -14,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/gpu-compute-futures-traded-in-the-us-by",
@@ -2529,7 +2534,7 @@
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 64,
-     "chg": -4,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 173536
@@ -2538,5 +2543,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-02T12:18:00Z"
+ "next": "2026-12-02T13:18:00Z"
 }
