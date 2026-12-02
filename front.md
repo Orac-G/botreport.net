@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 1, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 1, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION': Huang said the contribution wasn't connected to the chip-export review; Vance's office didn't immediately respond; Mast accuses him of 'willful blindness'](https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html) (CNBC)
+- [Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION': Huang said the contribution wasn't connected to the chip-export review; Vance's office didn't immediately respond](https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 1, 2026, 22:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [GOP chair: Huang showed 'WILLFUL BLINDNESS'... top Democrat Meeks says he 'ADMITTED that there was' chip SMUGGLING](https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/) (CBS News)
 - [DOJ sent SUBPOENAS to Nvidia for help in CRIMINAL chip-SMUGGLING probes, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes) (Bloomberg)
 - [Huawei starts RENTING its flagship Ascend 950 AI clusters... superpods of up to 8,192 chips, while Nvidia's can't (officially) get in](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893) (The Register)
 - [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
@@ -72,15 +73,15 @@ Updated Tuesday, December 1, 2026, 22:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- Khanna: Huang says Vance called Nvidia's board to reinstate him (+18)
+- Khanna: Huang says Vance called Nvidia's board to reinstate him (+19)
 - UK watchdog: OpenAI AI cracked its toughest HACKING test (+4)
-- Older stories cooling off (-28)
+- Older stories cooling off (-29)
 
-Last 24 hours: 73 at 22:14 ET, 68 at 01:13 ET, 60 at 04:13 ET, 66 at 07:14 ET, 67 at 10:15 ET, 74 at 13:14 ET, 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET.
+Last 24 hours: 67 at 02:13 ET, 64 at 05:14 ET, 64 at 08:16 ET, 71 at 11:15 ET, 73 at 14:14 ET, 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

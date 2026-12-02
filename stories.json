@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:14:01Z",
+ "updated": "2026-12-02T04:13:52Z",
  "stories": [
   {
    "id": "cnbc-vance-reinstate",
@@ -8,13 +8,13 @@
    "red": true,
    "saga": "huang",
    "h": "Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION'",
-   "sub": "Huang said the contribution wasn't connected to the chip-export review; Vance's office didn't immediately respond; Mast accuses him of 'willful blindness'",
+   "sub": "Huang said the contribution wasn't connected to the chip-export review; Vance's office didn't immediately respond",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
    "t": "2026-12-02T03:11:48Z",
    "stack": [
+    "cbs-mast-willful-blindness",
     "nbc-huang-eight-hours",
-    "cnbc-huang-statement",
     "reuters-megaspeed-13bn"
    ],
    "img": {
@@ -24,7 +24,20 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
    },
    "card": "Khanna: Huang says Vance called Nvidia's board to reinstate him",
-   "added": "2026-12-02T03:14:04Z"
+   "added": "2026-12-02T03:14:04Z",
+   "tldr": "Rep. Ro Khanna says Jensen Huang testified that a White House official, not the president, asked him for a contribution to Trump's ballroom while chip export policy was under review, and that Vice President Vance persuaded Nvidia's board to reinstate him. Vance's spokesman did not immediately comment."
+  },
+  {
+   "id": "cbs-mast-willful-blindness",
+   "cat": "politics",
+   "saga": "huang",
+   "h": "GOP chair: Huang showed 'WILLFUL BLINDNESS'... top Democrat Meeks says he 'ADMITTED that there was' chip SMUGGLING",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
+   "t": "2026-12-02T04:12:18Z",
+   "shout": "'WILLFUL BLINDNESS'",
+   "tldr": "House Foreign Affairs chair Brian Mast said Jensen Huang's closed-door testimony showed \"willful blindness\" on national security, citing repeated \"I do not recall\" answers. Rep. Gregory Meeks said Huang admitted there was some chip smuggling; Huang testifies publicly to the Senate Banking Committee on Thursday.",
+   "added": "2026-12-02T04:14:11Z"
   },
   {
    "id": "bbg-doj-nvidia-subpoenas",
@@ -37,7 +50,8 @@
    "t": "2026-12-02T03:11:48Z",
    "col": 2,
    "card": "DOJ subpoenas Nvidia in chip-smuggling probes, Bloomberg says",
-   "added": "2026-12-02T03:14:04Z"
+   "added": "2026-12-02T03:14:04Z",
+   "notldr": "Bloomberg article is hard-paywalled; only the feed headline was read"
   },
   {
    "id": "reg-huawei-ascend-rent",
@@ -47,7 +61,8 @@
    "url": "https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893",
    "t": "2026-12-02T03:11:48Z",
    "col": 0,
-   "added": "2026-12-02T03:14:04Z"
+   "added": "2026-12-02T03:14:04Z",
+   "tldr": "Huawei Cloud has started renting its Lingqu clusters of up to 8,192 Ascend 950 chips to customers in China, chairman Xu Zhijun told Shanghai Securities News. Huawei will offer small amounts of inference hardware to some other countries."
   },
   {
    "id": "nbc-huang-eight-hours",
@@ -435,7 +450,7 @@
    "t": "2026-12-01T14:16:10Z",
    "card": "Huang: 'I did not believe she was a... SPY'",
    "added": "2026-12-01T14:16:21Z",
-   "shout": "'I DID NOT BELIEVE SHE WAS A SPY'"
+   "col": 1
   },
   {
    "id": "techcrunch-huang-no-briefing",
@@ -687,67 +702,53 @@
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": 2,
-  "moves": [
-   {
-    "d": 18,
-    "why": "Khanna: Huang told Congress VANCE called Nvidia's board to REINSTAT...",
-    "id": "cnbc-vance-reinstate"
-   },
-   {
-    "d": -9,
-    "why": "GRILLED FOR 8+ HOURS",
-    "id": "nbc-huang-eight-hours"
-   },
-   {
-    "d": 2,
-    "why": "DOJ sent SUBPOENAS to Nvidia for help in CRIMINAL chip-SMUGGLING pr...",
-    "id": "bbg-doj-nvidia-subpoenas"
-   }
-  ],
+  "score": 65,
+  "delta": -2,
+  "moves": [],
   "contrib": {
-   "anthropic-pq-crack": 2.4,
+   "anthropic-pq-crack": 2.5,
    "sciam-anthropic-lattice": 0.1,
    "openai-superintel-limits": 0.2,
    "charai-auction-minors": 0.3,
    "openai-astra-covert-sabotage": 0.5,
    "canada-ai-hack": 0.4,
-   "cisa-agentic-hacks": 1.1,
+   "cisa-agentic-hacks": 1.0,
    "semafor-baidu-bootleg-models": 1.2,
-   "cnbc-vance-reinstate": 18.2,
+   "cnbc-vance-reinstate": 18.6,
    "bbg-doj-nvidia-subpoenas": 2.4,
+   "cbs-mast-willful-blindness": 0.4,
    "reg-huawei-ascend-rent": 0.4,
    "ap-scott-compel-lutnick": 0.3,
-   "nbc-huang-eight-hours": 0.3,
+   "nbc-huang-eight-hours": 0.2,
    "kennedy-lutnick-subpoena": 0.2,
    "reuters-megaspeed-13bn": 0.1,
    "nvidia-kyber-galaxy-space": 0.1,
    "lutnick-skips-hearing": 0.1,
    "rubio-nvidia-diversion": 0.1,
    "nyt-huang-servers-china": 0.1,
-   "aisi-control-warning": 2.2,
+   "aisi-control-warning": 2.1,
    "kenny-beats-suno-fight": 0.1,
    "hut8-frontier-lab-lease": 0.1,
    "carney-data-compromised": 0.3,
-   "kpop-ai-song-inkigayo": 2.0,
+   "kpop-ai-song-inkigayo": 1.9,
    "ga-cca-live-shot": 0.3,
-   "aisi-zero-energy": 4.5,
-   "boeing-ghost-bat-bomb": 0.5,
-   "amazon-ergo": 0.5,
-   "lawyer-ai-mid-hearing": 0.5,
-   "grayswan-agents-cheat": 2.8,
-   "nyt-openai-foundation-167bn": 3.3,
-   "openai-cash-burn-45bn": 0.2,
-   "google-parents-k12-suit": 0.8,
-   "amazon-13bn-convertible": 1.0,
-   "spacex-starmind-fuel-cells": 1.0,
+   "aisi-zero-energy": 4.3,
+   "boeing-ghost-bat-bomb": 0.4,
+   "amazon-ergo": 0.4,
+   "lawyer-ai-mid-hearing": 0.4,
+   "grayswan-agents-cheat": 2.6,
+   "nyt-openai-foundation-167bn": 2.8,
+   "openai-cash-burn-45bn": 0.1,
+   "google-parents-k12-suit": 0.7,
+   "amazon-13bn-convertible": 0.9,
+   "spacex-starmind-fuel-cells": 0.9,
+   "fbi-countershift-artex": -0.1,
    "ai-imports-record": 0.3,
-   "charai-mystery-buyer": 3.9,
-   "baaja-permitting-law": 0.6,
-   "nyt-agents-black-friday": 0.6,
-   "ex-anthropic-staffer-race": 2.1,
-   "carlyle-ai-credit-devastated": 0.9,
+   "charai-mystery-buyer": 3.7,
+   "baaja-permitting-law": 0.5,
+   "nyt-agents-black-friday": 0.5,
+   "ex-anthropic-staffer-race": 1.8,
+   "carlyle-ai-credit-devastated": 0.7,
    "cirg-lattice-assessment": -0.1,
    "fbi-ai-cyber-program": -0.1,
    "eu-nudify-ban": -0.2
@@ -1405,9 +1406,13 @@
    {
     "t": "2026-12-02T03:13:57Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-02T04:13:52Z",
+    "s": 65
    }
   ],
-  "at": "2026-12-02T03:13:57Z",
+  "at": "2026-12-02T04:13:52Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
@@ -2065,11 +2070,15 @@
     {
      "t": "2026-12-02T03:13:57Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-02T04:13:52Z",
+     "s": 65
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 19,
      "id": "cnbc-vance-reinstate",
      "text": "Khanna: Huang says Vance called Nvidia's board to reinstate him"
     },
@@ -2079,126 +2088,115 @@
      "text": "UK watchdog: OpenAI AI cracked its toughest HACKING test"
     },
     {
-     "d": -28,
+     "d": -29,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ai-imports-record": -0.2,
-   "aisi-control-warning": -0.4,
-   "aisi-zero-energy": -0.8,
-   "amazon-13bn-convertible": -0.4,
-   "amazon-ergo": -0.2,
-   "anthropic-pq-crack": -0.3,
-   "ap-scott-compel-lutnick": -0.8,
+   "aisi-control-warning": -0.1,
+   "aisi-zero-energy": -0.2,
+   "amazon-13bn-convertible": -0.1,
+   "amazon-ergo": -0.1,
+   "anthropic-pq-crack": 0.1,
    "baaja-permitting-law": -0.1,
-   "bbg-doj-nvidia-subpoenas": 2.4,
-   "boeing-ghost-bat-bomb": -0.2,
-   "canada-ai-hack": -0.1,
-   "carlyle-ai-credit-devastated": -0.3,
-   "carney-data-compromised": -0.1,
-   "cbs-trump-huang-back-to-business": -0.1,
-   "charai-auction-minors": -0.1,
-   "charai-mystery-buyer": -0.8,
-   "cisa-agentic-hacks": -0.2,
-   "cnbc-vance-reinstate": 18.2,
-   "ex-anthropic-staffer-race": -0.7,
+   "boeing-ghost-bat-bomb": -0.1,
+   "carlyle-ai-credit-devastated": -0.2,
+   "cbs-mast-willful-blindness": 0.4,
+   "charai-mystery-buyer": -0.2,
+   "cisa-agentic-hacks": -0.1,
+   "cnbc-vance-reinstate": 0.4,
+   "ex-anthropic-staffer-race": -0.3,
    "fbi-countershift-artex": -0.1,
-   "ga-cca-live-shot": -0.1,
-   "google-parents-k12-suit": -0.3,
-   "grayswan-agents-cheat": -0.5,
-   "kennedy-lutnick-subpoena": -0.1,
-   "kpop-ai-song-inkigayo": -0.3,
-   "lawyer-ai-mid-hearing": -0.2,
-   "nbc-huang-eight-hours": -9.2,
-   "nvidia-vp-on-leave": -0.1,
+   "google-parents-k12-suit": -0.1,
+   "grayswan-agents-cheat": -0.2,
+   "kpop-ai-song-inkigayo": -0.1,
+   "lawyer-ai-mid-hearing": -0.1,
+   "nbc-huang-eight-hours": -0.1,
    "nyt-agents-black-friday": -0.1,
-   "nyt-openai-foundation-167bn": -1.1,
-   "openai-astra-covert-sabotage": -0.1,
-   "openai-superintel-limits": -0.1,
-   "reg-huawei-ascend-rent": 0.4,
-   "reuters-megaspeed-13bn": -0.1,
-   "semafor-baidu-bootleg-models": -0.3,
-   "spacex-starmind-fuel-cells": -0.4
+   "nyt-openai-foundation-167bn": -0.5,
+   "openai-cash-burn-45bn": -0.1,
+   "spacex-starmind-fuel-cells": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "ai-imports-record": 0.3,
-   "aisi-control-warning": 2.2,
-   "aisi-zero-energy": 4.5,
-   "amazon-13bn-convertible": 1.0,
-   "amazon-ergo": 0.5,
+   "aisi-control-warning": 2.1,
+   "aisi-zero-energy": 4.3,
+   "amazon-13bn-convertible": 0.9,
+   "amazon-ergo": 0.4,
    "anthropic-pq-crack": -6.4,
-   "anthropic-training-delay": -2.0,
+   "anthropic-training-delay": -1.9,
    "ap-scott-compel-lutnick": 0.3,
-   "apple-openai-481-secrets": -1.9,
+   "apple-openai-481-secrets": -1.6,
    "apple-siri-news-deals": -0.1,
-   "baaja-permitting-law": 0.6,
+   "baaja-permitting-law": 0.5,
    "bbg-doj-nvidia-subpoenas": 2.4,
-   "boeing-ghost-bat-bomb": 0.5,
+   "boeing-ghost-bat-bomb": 0.4,
    "bsi-rsa-review": -0.2,
    "burnham-tipping-point": -0.4,
-   "canada-ai-hack": -5.9,
-   "carlyle-ai-credit-devastated": 0.9,
+   "canada-ai-hack": -5.7,
+   "carlyle-ai-credit-devastated": 0.7,
    "carney-data-compromised": 0.3,
-   "charai-auction-minors": -4.2,
-   "charai-mystery-buyer": 3.9,
+   "cbs-mast-willful-blindness": 0.4,
+   "charai-auction-minors": -4.0,
+   "charai-mystery-buyer": 3.7,
    "china-robot-export-controls": -0.1,
    "cirg-lattice-assessment": 1.0,
-   "cisa-agentic-hacks": 1.1,
-   "cnbc-vance-reinstate": 18.2,
+   "cisa-agentic-hacks": 1.0,
+   "cnbc-vance-reinstate": 18.6,
    "coindesk-lattice-quantum": -0.4,
-   "collegeboard-ai-tools": -0.4,
-   "deepseek-shutdown": -1.4,
-   "dwp-ai-hack": -2.5,
+   "collegeboard-ai-tools": -0.3,
+   "deepseek-shutdown": -1.3,
+   "dwp-ai-hack": -2.4,
    "eu-nudify-ban": -0.2,
-   "ex-anthropic-staffer-race": 2.1,
+   "ex-anthropic-staffer-race": 1.8,
    "fbi-ai-cyber-program": 0.6,
+   "fbi-countershift-artex": -0.1,
    "fincher-ai-pitt": -0.2,
    "ga-cca-live-shot": 0.3,
-   "gigabyte-nvidia-malaysia": -0.3,
-   "google-ai-chemistry": -2.8,
-   "google-parents-k12-suit": 0.8,
+   "gigabyte-nvidia-malaysia": -0.1,
+   "google-ai-chemistry": -2.7,
+   "google-parents-k12-suit": 0.7,
    "google-search-ai-training": 0.5,
-   "grayswan-agents-cheat": 2.8,
+   "grayswan-agents-cheat": 2.6,
    "hut8-frontier-lab-lease": 0.1,
    "inkigayo-ai-song": -0.5,
    "iran-datacenter-threat": -0.9,
-   "kalibrate-gas-ai-pricing": -1.9,
+   "kalibrate-gas-ai-pricing": -1.6,
    "kennedy-lutnick-subpoena": 0.2,
    "kenny-beats-suno-fight": 0.1,
-   "kobeissi-anthropic-result": -2.9,
-   "korea-chip-exports": -1.3,
+   "kobeissi-anthropic-result": -2.7,
+   "korea-chip-exports": -1.1,
    "korea-rescue-fund": 0.1,
-   "kpop-ai-song-inkigayo": 2.0,
-   "lawyer-ai-mid-hearing": 0.5,
+   "kpop-ai-song-inkigayo": 1.9,
+   "lawyer-ai-mid-hearing": 0.4,
    "lutnick-skips-hearing": 0.1,
-   "moodys-ai-trillion-lenders": -2.4,
-   "nbc-huang-eight-hours": 0.3,
-   "nvidia-board-shakeup": -0.1,
+   "moodys-ai-trillion-lenders": -2.0,
+   "nbc-huang-eight-hours": 0.2,
+   "nvidia-compliance-chief-huang": -1.4,
    "nvidia-compliance-overhaul": 0.5,
    "nvidia-kyber-galaxy-space": 0.1,
-   "nyt-agents-black-friday": 0.6,
+   "nyt-agents-black-friday": 0.5,
    "nyt-huang-servers-china": 0.1,
-   "nyt-openai-foundation-167bn": 3.3,
+   "nyt-openai-foundation-167bn": 2.8,
    "openai-apple-countersuit": -0.2,
-   "openai-astra-covert-sabotage": -6.5,
-   "openai-astra-historian": -2.8,
-   "openai-cash-burn-45bn": 0.2,
-   "openai-superintel-limits": -3.4,
-   "phone-memory-crunch": -3.0,
-   "queensland-anthropic-dc-pause": -0.9,
-   "react2keys-ai-heist": -1.3,
+   "openai-astra-covert-sabotage": -6.3,
+   "openai-astra-historian": -2.7,
+   "openai-cash-burn-45bn": 0.1,
+   "openai-superintel-limits": -3.2,
+   "phone-memory-crunch": -2.6,
+   "queensland-anthropic-dc-pause": -0.8,
+   "react2keys-ai-heist": -1.2,
    "reg-huawei-ascend-rent": 0.4,
    "reuters-megaspeed-13bn": 0.1,
    "rubio-nvidia-diversion": 0.1,
-   "sciam-anthropic-lattice": -1.3,
+   "sciam-anthropic-lattice": -1.2,
    "semafor-baidu-bootleg-models": 1.2,
-   "slopaganda-oxford": -0.4,
-   "spacex-starmind-fuel-cells": 1.0,
-   "steam-nextfest-ai-slop": -1.5,
+   "slopaganda-oxford": -0.3,
+   "spacex-starmind-fuel-cells": 0.9,
+   "steam-nextfest-ai-slop": -1.3,
    "vaikuntanathan-rumors": 0.2,
    "weis-cirg-post": 0.1,
    "wired-anthropic-lattice": 0.6
@@ -2352,21 +2350,21 @@
    ]
   },
   "crypto": {
-   "asOf": "21:13 ET",
+   "asOf": "23:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59574.0,
-     "chg": 0.06
+     "price": 59934.0,
+     "chg": -0.9
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1656.97,
-     "chg": -0.59
+     "price": 1667.95,
+     "chg": -1.93
     }
    ]
   },
@@ -2466,14 +2464,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:13 ET",
+   "asOf": "23:14 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 26,
-     "chg": 5,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 389560
@@ -2482,8 +2480,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 44,
-     "chg": -7,
+     "p": 46,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 199621
@@ -2492,8 +2490,8 @@
      "key": "pm:gpu-compute-futures-traded-in-the-us-by",
      "q": "GPU compute futures trading in the US by...?",
      "lead": "Jun 30, 2027",
-     "p": 75,
-     "chg": 1,
+     "p": 70,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/gpu-compute-futures-traded-in-the-us-by",
      "v24": 180709
@@ -2502,7 +2500,7 @@
      "key": "pm:p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
-     "p": 65,
+     "p": 64,
      "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
@@ -2512,5 +2510,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-02T04:18:00Z"
+ "next": "2026-12-02T05:18:00Z"
 }
