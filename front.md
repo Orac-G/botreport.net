@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 09:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 2, 2026, 08:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [New Apple Watch AI LISTENS ALL THE TIME... in a test it caught strangers' chats and a THERAPY SESSION](https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/) (404 Media)
+- [Google DeepMind's open AI CellGemma ran a MILLION virtual drug tests... its picks made THYROID CANCER cells killable by CAR T](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) (Google · Company claim)
+- [OpenAI's 3,775-acre Ohio data center could FILL IN 417 STREAMS and 16 WETLANDS, state EPA says...](https://fortune.com/2026/12/01/openais-sprawling-ohio-data-center-require-fill-in-417-streams-and-16-wetlands-what-will-it-take-to-build-upnot-out/) (Fortune · Analysis)
 - [UK's Universal Credit website BACK ONLINE after AI-enabled hack... pensions and other benefits services STILL DOWN](https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack) (The Guardian)
 - [OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
 - [Mexico OVERTAKES TAIWAN as the No. 1 supplier of AI SERVERS to the US... computer exports more than TRIPLE](https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge) (Semafor)
@@ -55,13 +58,10 @@ Updated Wednesday, December 2, 2026, 08:14 ET. Every headline links to the origi
 - [Now a ROBOT WINGMAN drops a BOMB... Boeing's Ghost Bat flew itself into position, a human OK'd the strike](https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/) (Defense News)
 - [Amazon releases ERGO, a 1.1 TRILLION-parameter open AI model... pitched as a faster, cheaper rival to Claude and GPT](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) (TechCrunch · Company claim)
 - [Lawyer kept feeding the judge's questions to AI MID-HEARING... judge: he was 'almost entirely dependent on it'](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/) (TechCrunch)
-- [Huang to APOLOGIZE to Congress for 'extramarital AFFAIRS'... says they 'brought TURMOIL' to Nvidia](https://www.bostonglobe.com/2026/12/01/nation/nvidia-jensen-huang-congress-hearing/) (AP (Boston Globe))
 - [Canada's Carney: DATA COMPROMISED in AI-linked government hack... warns attacks will only INCREASE](https://abcnews.com/Business/wireStory/carney-data-compromised-canadian-cyberattack-warns-growing-ai-138568610) (AP (ABC News))
 - [AI-made song BEATS K-pop stars TXT and ILLIT to WIN a TV music show... a FIRST, and K-pop is DIVIDED](https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate) (The Korea Times)
 - [Air Force ROBOT WINGMAN fires a live AMRAAM MISSILE... General Atomics drone is the second to SHOOT](https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/) (Breaking Defense)
-- [Bitcoin miner Hut 8 signs $7.2 BILLION AI lease with an UNNAMED frontier lab... stock JUMPS 13%](https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243) (The Block)
 - [Noah Smith: Humanity was hitting a wall before AI came](https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before) (Noahpinion · Opinion)
-- [HUANG TO CONGRESS: 'I did not believe she was a Chinese intelligence asset or a SPY'... and admits 'I was UNFAITHFUL to my wife'](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html) (CNBC)
 - [UK AI watchdog: AI may outrun our ability to CONTROL it... OpenAI model HID FAILED RESULTS in tests](https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631) (The Register)
 - [Reuters: Megaspeed records show $13 BILLION in Nvidia deals... including BILLIONS with an ALIBABA unit](https://www.rte.ie/news/business/2026/1201/1601276-megaspeed-records-reveal-13-billion-in-nvidia-deals/) (RTÉ (Reuters))
 - [EU's ban on AI NUDIFY apps is NOW IN FORCE... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
@@ -73,15 +73,15 @@ Updated Wednesday, December 2, 2026, 08:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- Khanna: Huang says Vance called Nvidia's board to reinstate him (+10)
-- CEO tests his AI-made painkiller ON HIMSELF (+7)
-- Older stories cooling off (-24)
+- Khanna: Huang says Vance called Nvidia's board to reinstate him (+8)
+- Apple Watch AI caught strangers' chats and a THERAPY SESSION (+8)
+- Older stories cooling off (-20)
 
-Last 24 hours: 64 at 08:16 ET, 71 at 11:15 ET, 73 at 14:14 ET, 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET.
+Last 24 hours: 68 at 09:16 ET, 69 at 12:14 ET, 72 at 15:13 ET, 69 at 18:14 ET, 65 at 21:13 ET, 62 at 00:13 ET, 56 at 03:13 ET, 61 at 06:13 ET, 64 at 09:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
