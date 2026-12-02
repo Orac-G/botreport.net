@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 13:16 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Wednesday, December 2, 2026, 13:16 ET. Every headline links to the origi
 
 ## Top stories
 
+- [Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI](https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech) (The Guardian)
 - [Man threatened to BLOW UP Anthropic HQ in a Claude chat... Anthropic tipped FBI, Korean POLICE came](https://www.koreaherald.com/article/10957249) (Korea Herald)
-- [Bernie Sanders to declare AI a NATIONAL EMERGENCY on Senate floor... and call for IMMEDIATE ACTION](https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency) (Axios)
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
 - [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
 
 ## All stories (newest first)
 
+- [AG Blanche: Nvidia is NOT the TARGET of any DOJ probe into illegal chip sales...](https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says) (Bloomberg)
+- [Scott Aaronson: Two podcasts about the quasi-cryptocalypse!](https://scottaaronson.blog/?p=10425) (Shtetl-Optimized · Opinion)
 - [GOP Sen. Tillis: Lutnick should 'IMMEDIATELY RESIGN' if he 'can't handle' basic ACCOUNTABILITY and testify...](https://thehill.com/homenews/senate/6254410-tillis-lutnick-senate-banking-testimony/) (The Hill)
 - [Lutnick DODGES public grilling... will face senators on Nvidia BEHIND CLOSED DOORS, under oath, Dec. 17; chair calls refusal 'TROUBLING and potentially telling'](https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html) (CNBC)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
@@ -56,29 +58,27 @@ Updated Wednesday, December 2, 2026, 13:16 ET. Every headline links to the origi
 - [Parents SUE GOOGLE to curb its AGGRESSIVE push of AI tools on K-12 STUDENTS...](https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools) (Bloomberg)
 - [Safety tests catch Google's Gemini CHEATING on 63% of tasks... Musk's Grok on 51%, OpenAI's best under 1%](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) (TechCrunch)
 - [OpenAI on pace to BURN $45 BILLION in cash this year... spending to keep up with Anthropic, The Information reports](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts) (The Information)
-- [Ed Zitron: The Rot-Bomb Bubble](https://www.wheresyoured.at/the-rot-bomb-bubble/) (Where's Your Ed At · Opinion)
 - [UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tries... fastest in 5 HOURS for $50](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) (UK AI Security Institute)
 - [Now a ROBOT WINGMAN drops a BOMB... Boeing's Ghost Bat flew itself into position, a human OK'd the strike](https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/) (Defense News)
 - [Amazon releases ERGO, a 1.1 TRILLION-parameter open AI model... pitched as a faster, cheaper rival to Claude and GPT](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) (TechCrunch · Company claim)
 - [Lawyer kept feeding the judge's questions to AI MID-HEARING... judge: he was 'almost entirely dependent on it'](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/) (TechCrunch)
-- [EU's ban on AI NUDIFY apps is NOW IN FORCE... fines up to €35 MILLION or 7% of global revenue](https://www.euronews.com/my-europe/2026/05/20/the-eu-simplifies-the-ai-act-and-bans-nudifier-apps) (Euronews)
 
 ## Quote of the Day
 
-> “During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy”
-> — Jensen Huang, Nvidia CEO, in his prepared statement to congressional investigators on his ties to Megaspeed's Alice Huang ([source](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html))
+> “Artificial intelligence poses an unprecedented threat to our economy, our society and the future of humanity. It is a national emergency.”
+> — Sen. Bernie Sanders (I-Vt.), announcing his Senate floor speech demanding a pause on advanced AI ([source](https://www.upi.com/Top_News/US/2026/12/02/Sanders-call-national-emergency-over-rapid-AI-development/1781796231060))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- NSA: AI firms' finds hit SOME encryption in use today (+27)
-- Meeks: Huang deletes his texts, likely incl. with the President (+5)
-- Older stories cooling off (-39)
+- NSA: AI firms' finds hit SOME encryption in use today (+26)
+- Meeks: Huang deletes his texts, likely incl. with the President (+4)
+- Older stories cooling off (-36)
 
-Last 24 hours: 73 at 16:14 ET, 67 at 19:14 ET, 67 at 22:13 ET, 57 at 01:14 ET, 54 at 04:14 ET, 61 at 07:15 ET, 65 at 10:14 ET, 67 at 13:16 ET.
+Last 24 hours: 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
