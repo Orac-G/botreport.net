@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -11,12 +11,14 @@ Updated Wednesday, December 2, 2026, 14:15 ET. Every headline links to the origi
 ## Top stories
 
 - [Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI](https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech) (The Guardian)
+- [ChatGPT has MORE THAN 100 MILLION paying subscribers, OpenAI says... Dots AGENT comes to $20 Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) (TechCrunch · Company claim)
 - [Man threatened to BLOW UP Anthropic HQ in a Claude chat... Anthropic tipped FBI, Korean POLICE came](https://www.koreaherald.com/article/10957249) (Korea Herald)
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
-- [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
 
 ## All stories (newest first)
 
+- [AUTONOMOUS AI HACKER tried to hijack Perplexity's Amazon Bedrock account... Perplexity says it FOUGHT IT OFF and found the attacker's server](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/) (TechCrunch · Company claim)
+- [Business Insider to cut a QUARTER of its staff as AI disrupts web traffic... its THIRD round of cuts this year](https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai) (The Guardian)
 - [AG Blanche: Nvidia is NOT the TARGET of any DOJ probe into illegal chip sales...](https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says) (Bloomberg)
 - [Scott Aaronson: Two podcasts about the quasi-cryptocalypse!](https://scottaaronson.blog/?p=10425) (Shtetl-Optimized · Opinion)
 - [GOP Sen. Tillis: Lutnick should 'IMMEDIATELY RESIGN' if he 'can't handle' basic ACCOUNTABILITY and testify...](https://thehill.com/homenews/senate/6254410-tillis-lutnick-senate-banking-testimony/) (The Hill)
@@ -27,7 +29,6 @@ Updated Wednesday, December 2, 2026, 14:15 ET. Every headline links to the origi
 - [Google's former chief scientist Jeff Dean raises $1.2 BILLION for his own AI startup, FT says...](https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says) (Bloomberg)
 - [Huang points at his LAWYER... Nvidia's top counsel GRILLED as lawmakers say he was named the 'DECISION MAKER' on chip diversion](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html) (CNBC)
 - [Meeks: Huang said he regularly DELETES his texts... 'which likely included texts with the PRESIDENT'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html) (CNBC)
-- [ChatGPT now has MORE THAN 100 MILLION paying subscribers, OpenAI says... as its Dots AGENT comes to the $20 Plus tier](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) (TechCrunch · Company claim)
 - [Jordan Schneider: The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers](https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude) (ChinaTalk · Opinion)
 - [New Apple Watch AI LISTENS ALL THE TIME... in a test it caught strangers' chats and a THERAPY SESSION](https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/) (404 Media)
 - [Google DeepMind's open AI CellGemma ran a MILLION virtual drug tests... its picks made THYROID CANCER cells killable by CAR T](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) (Google · Company claim)
@@ -45,10 +46,10 @@ Updated Wednesday, December 2, 2026, 14:15 ET. Every headline links to the origi
 - [Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION'](https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html) (CNBC)
 - [DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING suspect Megaspeed... Nvidia a WITNESS, not the target, source says](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280) (NBC News)
 - [Huawei starts RENTING its flagship Ascend 950 AI clusters... superpods of up to 8,192 chips, while Nvidia's can't (officially) get in](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893) (The Register)
+- [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
 - [Senate Banking chair Tim Scott 'PREPARED TO COMPEL' Lutnick to testify... 'The American people DESERVE ANSWERS'](https://abcnews.com/Business/wireStory/gop-senate-chair-floats-subpoena-after-lutnick-backs-138585554) (AP (ABC News))
 - [Gary Marcus: Generative AI’s “Total Addressable Profitable Market” remains low](https://garymarcus.substack.com/p/generative-ais-total-addressable) (Marcus on AI · Opinion)
 - [HUANG GRILLED FOR 8+ HOURS... Jeffries: he 'has not been as FORTHCOMING as I think we would have liked'](https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061) (NBC News)
-- [Carlyle credit chief on AI debt binge: concentrated bets can leave you 'absolutely DEVASTATED'...](https://www.semafor.com/article/12/01/2026/carlyle-warns-concentrated-ai-credit-bets-could-leave-investors-devastated) (Semafor)
 - [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
 - [Congress sends Trump SWEEPING permitting overhaul... speeds DATA CENTERS, makes them PAY for power](https://www.nhpr.org/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk) (NPR)
 - [AI agents were supposed to do our shopping... over Black Friday week they bought just $20 MILLION, NYT says](https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html) (New York Times)
@@ -60,7 +61,6 @@ Updated Wednesday, December 2, 2026, 14:15 ET. Every headline links to the origi
 - [OpenAI on pace to BURN $45 BILLION in cash this year... spending to keep up with Anthropic, The Information reports](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts) (The Information)
 - [UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tries... fastest in 5 HOURS for $50](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) (UK AI Security Institute)
 - [Now a ROBOT WINGMAN drops a BOMB... Boeing's Ghost Bat flew itself into position, a human OK'd the strike](https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/) (Defense News)
-- [Amazon releases ERGO, a 1.1 TRILLION-parameter open AI model... pitched as a faster, cheaper rival to Claude and GPT](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) (TechCrunch · Company claim)
 - [Lawyer kept feeding the judge's questions to AI MID-HEARING... judge: he was 'almost entirely dependent on it'](https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/) (TechCrunch)
 
 ## Quote of the Day
@@ -70,15 +70,15 @@ Updated Wednesday, December 2, 2026, 14:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- NSA: AI firms' finds hit SOME encryption in use today (+26)
-- Meeks: Huang deletes his texts, likely incl. with the President (+4)
-- Older stories cooling off (-36)
+- NSA: AI firms' finds hit SOME encryption in use today (+23)
+- AI HACKER tried to hijack Perplexity, Perplexity says (+9)
+- Older stories cooling off (-34)
 
-Last 24 hours: 71 at 17:13 ET, 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET.
+Last 24 hours: 72 at 15:13 ET, 69 at 18:14 ET, 65 at 21:13 ET, 62 at 00:13 ET, 56 at 03:13 ET, 61 at 06:13 ET, 64 at 09:15 ET, 59 at 12:14 ET, 70 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
