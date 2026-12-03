@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 05:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, back the U.S. alarm: move to new encryption 'AS SOON AS POSSIBLE'...: Joint statement backs NSA guidance on post-quantum standards, a day after spy agencies said AI firms' 'discoveries' hit some encryption in use today](https://openai.com/index/joint-statement-post-quantum-cryptography/) (OpenAI (joint statement))
+- [BITCOIN PLUNGES below $53,000 as the AI ENCRYPTION SCARE hits crypto... $1.4 BILLION in bets WIPED OUT: Down more than 10% after the NSA's warning on AI-found cryptography flaws, and Satoshi-era wallets moving, rattled traders, CoinDesk reports](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto) (CoinDesk)
 
 ## Top stories
 
@@ -17,6 +17,9 @@ Updated Thursday, December 3, 2026, 04:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Bitcoin mined in 2009 WAKES UP after 17 YEARS... analysts link it to AI-QUANTUM fears](https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608) (The Block)
+- [Macron enlists Mistral, ASML, Airbus and FIVE more giants to 'WIN' the AI RACE... Élysée touts up to €150 BILLION a year](https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race) (Euronews)
+- [EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, back the U.S. alarm: move to new encryption 'AS SOON AS POSSIBLE'...](https://openai.com/index/joint-statement-post-quantum-cryptography/) (OpenAI (joint statement))
 - [Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact](https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b) (Financial Times)
 - [Gary Marcus: Something appears to be rotten in the state of Nvidia](https://garymarcus.substack.com/p/something-appears-to-be-rotten-in) (Marcus on AI · Opinion)
 - [Huang holds 345,748 FEWER Nvidia shares than in September... $52.5 MILLION worth, and his filings DON'T EXPLAIN WHY](https://fortune.com/2026/12/02/jensen-huang-nvidia-less-stock-testimony/) (Fortune)
@@ -54,9 +57,7 @@ Updated Thursday, December 3, 2026, 04:13 ET. Every headline links to the origin
 - [New Apple Watch AI LISTENS ALL THE TIME... in a test it caught strangers' chats and a THERAPY SESSION](https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/) (404 Media)
 - [Google DeepMind's open AI CellGemma ran a MILLION virtual drug tests... its picks made THYROID CANCER cells killable by CAR T](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) (Google · Company claim)
 - [OpenAI's 3,775-acre Ohio data center could FILL IN 417 STREAMS and 16 WETLANDS, state EPA says...](https://fortune.com/2026/12/01/openais-sprawling-ohio-data-center-require-fill-in-417-streams-and-16-wetlands-what-will-it-take-to-build-upnot-out/) (Fortune · Analysis)
-- [UK's Universal Credit website BACK ONLINE after AI-enabled hack... pensions and other benefits services STILL DOWN](https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack) (The Guardian)
 - [OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
-- [Mexico OVERTAKES TAIWAN as the No. 1 supplier of AI SERVERS to the US... computer exports more than TRIPLE](https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge) (Semafor)
 - [Man threatened to BLOW UP Anthropic HQ in a Claude chat... Anthropic tipped FBI, Korean POLICE came](https://www.koreaherald.com/article/10957249) (Korea Herald)
 - [AI drug CEO TESTED his AI-designed painkiller ON HIMSELF... claims it's nearly as strong as MORPHINE, without the addiction](https://www.semafor.com/article/12/01/2026/insilicos-ceo-created-a-non-opioid-painkiller-with-ai-and-tested-it-on-himself) (Semafor · Company claim)
 - [Tencent, Alibaba, ByteDance SHIFT 2027 Nvidia budgets to CHINESE chips after US curbs, sources say... Tencent mulls moving up to HALF](https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources) (South China Morning Post)
@@ -64,7 +65,6 @@ Updated Thursday, December 3, 2026, 04:13 ET. Every headline links to the origin
 - [DeepSeek OPEN-SOURCES the code to run its AI on HUAWEI chips... says it's already carrying V4.1 Flash's 'large-scale user traffic'](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html) (Caixin Global)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
 - [Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION'](https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html) (CNBC)
-- [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
 
 ## Quote of the Day
 
@@ -73,15 +73,15 @@ Updated Thursday, December 3, 2026, 04:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), up 7 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 6 in 24 hours.**
 
 What moved it:
 
-- 8 tech giants back U.S.: switch encryption ASAP (+19)
-- NSA: AI firms' finds hit SOME encryption in use today (+8)
-- Older stories cooling off (-20)
+- Bitcoin crashes below $53K on the AI encryption scare (+24)
+- NSA: AI firms' finds hit SOME encryption in use today (+7)
+- Older stories cooling off (-25)
 
-Last 24 hours: 54 at 04:14 ET, 61 at 07:15 ET, 65 at 10:14 ET, 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET, 61 at 04:13 ET.
+Last 24 hours: 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET, 66 at 02:14 ET, 63 at 05:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

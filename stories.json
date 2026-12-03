@@ -1,32 +1,78 @@
 {
- "updated": "2026-12-03T09:13:11Z",
+ "updated": "2026-12-03T10:15:00Z",
  "stories": [
+  {
+   "id": "coindesk-btc-quantum-plunge",
+   "cat": "business",
+   "lead": true,
+   "red": true,
+   "h": "BITCOIN PLUNGES below $53,000 as the AI ENCRYPTION SCARE hits crypto... $1.4 BILLION in bets WIPED OUT",
+   "sub": "Down more than 10% after the NSA's warning on AI-found cryptography flaws, and Satoshi-era wallets moving, rattled traders, CoinDesk reports",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+   "t": "2026-12-03T10:14:38Z",
+   "saga": "pq-crypto",
+   "group": "pq-crypto",
+   "stack": [
+    "theblock-og-miners-wake",
+    "openai-joint-pq-statement",
+    "record-nsa-ai-crypto"
+   ],
+   "img": {
+    "src": "img/bitcoin-golden-coin.jpg",
+    "alt": "Illustration of gold Bitcoin coins on a circuit-board pattern",
+    "credit": "Satheesh Sankaran / CC BY-SA 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
+   },
+   "tldr": "Bitcoin fell more than 10% to below $53,000 on Thursday, and more than $1.4 billion in leveraged bets were liquidated, CoinDesk reports. Traders were rattled by an NSA warning about AI-found cryptography flaws and by moves from Satoshi-era wallets, alongside talk of a Fed rate hike.",
+   "card": "Bitcoin crashes below $53K on the AI encryption scare",
+   "added": "2026-12-03T10:15:10Z"
+  },
+  {
+   "id": "theblock-og-miners-wake",
+   "cat": "business",
+   "group": "pq-crypto",
+   "saga": "pq-crypto",
+   "h": "Bitcoin mined in 2009 WAKES UP after 17 YEARS... analysts link it to AI-QUANTUM fears",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+   "t": "2026-12-03T10:14:38Z",
+   "shout": "17-YEAR-OLD COINS WAKE UP",
+   "tldr": "Six 50-bitcoin mining rewards from 2009 and early 2010, about $17 million, moved to new addresses after nearly 17 years untouched, The Block reports. Analysts linked the moves to AI-quantum threat concerns and called it a likely custody upgrade rather than a sale; the holders' reasons are unknown.",
+   "added": "2026-12-03T10:15:10Z"
+  },
+  {
+   "id": "euronews-macron-eight-ai",
+   "cat": "business",
+   "h": "Macron enlists Mistral, ASML, Airbus and FIVE more giants to 'WIN' the AI RACE... \u00c9lys\u00e9e touts up to \u20ac150 BILLION a year",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race",
+   "t": "2026-12-03T10:14:38Z",
+   "tldr": "Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP and Siemens agreed at the \u00c9lys\u00e9e Palace to joint AI projects, including European computing capacity and AI chip design centres, Euronews reports. The \u00c9lys\u00e9e says they could add up to 150 billion euros a year to European GDP by 2030-2035.",
+   "col": 1,
+   "img": {
+    "src": "img/emmanuel-macron.jpg",
+    "alt": "French President Emmanuel Macron",
+    "credit": "Neboj\u0161a Teji\u0107 / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
+   },
+   "card": "Macron rallies 8 European giants to 'win' the AI race",
+   "added": "2026-12-03T10:15:10Z"
+  },
   {
    "id": "openai-joint-pq-statement",
    "cat": "tech",
-   "lead": true,
-   "red": true,
    "h": "EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, back the U.S. alarm: move to new encryption 'AS SOON AS POSSIBLE'...",
    "sub": "Joint statement backs NSA guidance on post-quantum standards, a day after spy agencies said AI firms' 'discoveries' hit some encryption in use today",
    "src": "OpenAI (joint statement)",
    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
    "t": "2026-12-03T07:12:10Z",
-   "img": {
-    "src": "img/nsa-headquarters.jpg",
-    "alt": "National Security Agency headquarters at Fort Meade, Maryland",
-    "credit": "National Security Agency / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
-   },
    "saga": "pq-crypto",
    "group": "pq-crypto",
-   "stack": [
-    "record-nsa-ai-crypto",
-    "reuters-nsa-significant-threat",
-    "wireguard-v2-pq"
-   ],
    "card": "8 tech giants back U.S.: switch encryption ASAP",
    "tldr": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement on December 2 backing US government guidance to adopt NIST's post-quantum cryptography standards and \"accelerate the migration as soon as possible.\" The companies say they are helping organizations and governments make the change.",
-   "added": "2026-12-03T07:14:25Z"
+   "added": "2026-12-03T07:14:25Z",
+   "shout": "8 TECH GIANTS: SWITCH NOW"
   },
   {
    "id": "ft-china-robot-intimacy",
@@ -73,10 +119,10 @@
    "src": "Reuters (via Korea Herald)",
    "url": "https://www.koreaherald.com/article/10958104",
    "t": "2026-12-03T04:12:22Z",
-   "shout": "'SIGNIFICANT THREAT'",
    "tldr": "The NSA said unspecified discoveries by leading AI companies pose a \"significant threat\" to encryption and urged national security systems to \"immediately accelerate\" quantum-resistant upgrades, Reuters reports. A joint statement said the advances are not \"an immediate and widespread threat.\"",
    "card": "NSA: AI labs' finds a 'significant threat' to encryption",
-   "added": "2026-12-03T04:13:45Z"
+   "added": "2026-12-03T04:13:45Z",
+   "col": 2
   },
   {
    "id": "bbg-chip-loan-stalls",
@@ -195,7 +241,7 @@
    "tldr": "WireGuard creator Jason Donenfeld told the project's mailing list it is aware of mathematical advances via AI that might impact cryptographic security and has begun investigating a WireGuard v2. Until then, he points users to its 256-bit pre-shared key option and post-quantum key exchanges run inside existing tunnels.",
    "card": "WireGuard eyes a V2 over AI advances in crypto",
    "added": "2026-12-02T22:14:39Z",
-   "shout": "WIREGUARD PLANS A V2"
+   "col": 2
   },
   {
    "id": "fairplay-amazon-ai-toys",
@@ -288,12 +334,6 @@
    "src": "404 Media",
    "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
    "t": "2026-12-02T14:14:35Z",
-   "img": {
-    "src": "img/apple-watch-wrist.jpg",
-    "alt": "An Apple Watch on a wrist (an older model)",
-    "credit": "Jonathan Cutrer / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Black_Apple_Watch_on_my_wrist_-jcutrer_(35908678402).jpg"
-   },
    "tldr": "404 Media's Joseph Cox tested Apple's beta Live Rewind and Siri Recap features on the Apple Watch Series 12, which listen ambiently and summarise conversations. The watch captured a barista's talks with other customers and his partner's therapy session; Apple says raw audio is processed on-device and deleted.",
    "col": 1,
    "card": "Apple Watch AI caught strangers' chats and a THERAPY SESSION",
@@ -326,18 +366,6 @@
    "added": "2026-12-02T14:15:33Z"
   },
   {
-   "id": "guardian-dwp-uc-back",
-   "cat": "tech",
-   "h": "UK's Universal Credit website BACK ONLINE after AI-enabled hack... pensions and other benefits services STILL DOWN",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack",
-   "t": "2026-12-02T13:12:59Z",
-   "notldr": "Guardian page blocked to our tools; ran from the Guardian feed headline and summary",
-   "col": 1,
-   "card": "UK benefits site BACK after AI hack... pensions still DOWN",
-   "added": "2026-12-02T13:14:52Z"
-  },
-  {
    "id": "ft-openai-20bn-stall",
    "cat": "business",
    "h": "OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports",
@@ -354,18 +382,6 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
    },
    "card": "OpenAI STILL can't close its $20B round, FT reports",
-   "added": "2026-12-02T12:15:26Z"
-  },
-  {
-   "id": "semafor-mexico-ai-servers",
-   "cat": "business",
-   "h": "Mexico OVERTAKES TAIWAN as the No. 1 supplier of AI SERVERS to the US... computer exports more than TRIPLE",
-   "src": "Semafor",
-   "url": "https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge",
-   "t": "2026-12-02T12:11:00Z",
-   "tldr": "Mexico has surpassed Taiwan as the top provider of AI servers to the US, central bank data show, Semafor reports, with computer equipment exports more than tripling in the first nine months of 2026. Threats include Trump's tariff warnings and a slowdown in AI investment.",
-   "col": 1,
-   "card": "Mexico overtakes TAIWAN as top AI SERVER supplier to US",
    "added": "2026-12-02T12:15:26Z"
   },
   {
@@ -462,17 +478,6 @@
    "col": 0,
    "card": "New Mexico sues MUSK over Grok's sexualized images of kids",
    "added": "2026-12-02T06:14:28Z"
-  },
-  {
-   "id": "ex-anthropic-staffer-race",
-   "cat": "tech",
-   "h": "Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race",
-   "t": "2026-12-02T00:12:18Z",
-   "col": 2,
-   "card": "Ex-Anthropic staffer: it's ACCELERATING a DANGEROUS race",
-   "added": "2026-12-02T00:14:21Z"
   },
   {
    "id": "op-jordan-schneider-12021416",
@@ -727,52 +732,61 @@
  },
  "meter": {
   "level": 4,
-  "score": 61,
-  "delta": -2,
-  "moves": [],
+  "score": 63,
+  "delta": 2,
+  "moves": [
+   {
+    "d": 24,
+    "why": "BITCOIN PLUNGES below $53,000 as the AI ENCRYPTION SCARE hits crypt...",
+    "id": "coindesk-btc-quantum-plunge"
+   },
+   {
+    "d": -18,
+    "why": "8 TECH GIANTS: SWITCH NOW",
+    "id": "openai-joint-pq-statement"
+   },
+   {
+    "d": 2,
+    "why": "Macron enlists Mistral, ASML, Airbus and FIVE more giants to 'WIN'...",
+    "id": "euronews-macron-eight-ai"
+   }
+  ],
   "contrib": {
-   "semafor-insilico-self-test": 0.6,
-   "404-apple-watch-recap": 0.9,
-   "google-cellgemma-cancer": 0.9,
-   "cbs-huang-senate-sorry": 4.1,
-   "cnbc-teter-contradicts-huang": 0.9,
-   "cnbc-nvidia-kyber-orbit": 0.3,
-   "fortune-huang-missing-shares": 0.2,
-   "bbg-chip-loan-stalls": 0.2,
+   "semafor-insilico-self-test": 0.5,
+   "404-apple-watch-recap": 0.8,
+   "google-cellgemma-cancer": 0.8,
+   "cbs-huang-senate-sorry": 3.5,
+   "cnbc-teter-contradicts-huang": 0.8,
+   "cnbc-nvidia-kyber-orbit": 0.2,
+   "fortune-huang-missing-shares": 0.1,
+   "bbg-chip-loan-stalls": 0.1,
    "bbg-teter-reservations": 0.1,
    "cnbc-huang-deletes-texts": 0.1,
-   "cnbc-lutnick-closed-door": 0.1,
-   "record-nsa-ai-crypto": 7.5,
-   "wireguard-v2-pq": 0.6,
-   "guardian-sanders-emergency": 0.2,
-   "reg-ai-agents-card-theft": 2.9,
-   "reg-ms-isp-13-minutes": 0.6,
-   "tc-perplexity-ai-hacker": 0.3,
+   "record-nsa-ai-crypto": 6.8,
+   "wireguard-v2-pq": 0.5,
+   "reg-ai-agents-card-theft": 2.5,
+   "reg-ms-isp-13-minutes": 0.5,
+   "tc-perplexity-ai-hacker": 0.2,
    "guardian-bi-cuts-quarter": 0.2,
-   "fairplay-amazon-ai-toys": -0.6,
-   "ft-flock-cuts-28": 0.5,
+   "fairplay-amazon-ai-toys": -0.5,
+   "ft-flock-cuts-28": 0.4,
    "bbg-meta-crux-chips": 0.2,
-   "cnbc-salesforce-sinks-10": 0.3,
-   "tc-openai-cursor-spacex": 1.0,
-   "kh-tax-exam-ai-cheat": 1.2,
-   "guardian-china-ai-microdramas": -0.8,
-   "openai-joint-pq-statement": 19.4,
-   "reuters-nsa-significant-threat": 1.1,
-   "fortune-nec-agent-division": 5.7,
-   "ft-china-robot-intimacy": 3.1,
+   "cnbc-salesforce-sinks-10": 0.2,
+   "tc-openai-cursor-spacex": 0.7,
+   "kh-tax-exam-ai-cheat": 0.9,
+   "guardian-china-ai-microdramas": -0.7,
+   "coindesk-btc-quantum-plunge": 23.5,
+   "openai-joint-pq-statement": 1.4,
+   "theblock-og-miners-wake": 0.5,
+   "reuters-nsa-significant-threat": 0.4,
+   "fortune-nec-agent-division": 4.9,
+   "ft-china-robot-intimacy": 2.3,
+   "euronews-macron-eight-ai": 1.6,
    "guardian-dwp-uc-back": -0.2,
-   "euronews-nudify-dsa-probe": -0.4
+   "euronews-nudify-dsa-probe": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-26T09:13:20Z",
-    "s": 58
-   },
-   {
-    "t": "2026-11-26T10:13:22Z",
-    "s": 54
-   },
    {
     "t": "2026-11-26T11:13:12Z",
     "s": 54
@@ -1440,23 +1454,19 @@
    {
     "t": "2026-12-03T09:13:11Z",
     "s": 61
+   },
+   {
+    "t": "2026-12-03T10:15:00Z",
+    "s": 63
    }
   ],
-  "at": "2026-12-03T09:13:11Z",
+  "at": "2026-12-03T10:15:00Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 7,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-26T09:13:20Z",
-     "s": 58
-    },
-    {
-     "t": "2026-11-26T10:13:22Z",
-     "s": 54
-    },
     {
      "t": "2026-11-26T11:13:12Z",
      "s": 54
@@ -2124,113 +2134,129 @@
     {
      "t": "2026-12-03T09:13:11Z",
      "s": 61
+    },
+    {
+     "t": "2026-12-03T10:15:00Z",
+     "s": 63
     }
    ],
    "drivers": [
     {
-     "d": 19,
-     "id": "openai-joint-pq-statement",
-     "text": "8 tech giants back U.S.: switch encryption ASAP"
+     "d": 24,
+     "id": "coindesk-btc-quantum-plunge",
+     "text": "Bitcoin crashes below $53K on the AI encryption scare"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "record-nsa-ai-crypto",
      "text": "NSA: AI firms' finds hit SOME encryption in use today"
     },
     {
-     "d": -20,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "404-apple-watch-recap": -0.1,
-   "cbs-huang-senate-sorry": -0.2,
+   "bbg-chip-loan-stalls": -0.1,
+   "cbs-huang-senate-sorry": -0.6,
+   "cnbc-lutnick-closed-door": -0.1,
+   "cnbc-nvidia-kyber-orbit": -0.1,
+   "cnbc-salesforce-sinks-10": -0.1,
    "cnbc-teter-contradicts-huang": -0.1,
-   "fortune-nec-agent-division": -0.4,
-   "ft-china-robot-intimacy": -0.5,
+   "coindesk-btc-quantum-plunge": 23.5,
+   "euronews-macron-eight-ai": 1.6,
+   "euronews-nudify-dsa-probe": 0.1,
+   "fairplay-amazon-ai-toys": 0.1,
+   "fortune-huang-missing-shares": -0.1,
+   "fortune-nec-agent-division": -0.8,
+   "ft-china-robot-intimacy": -0.8,
    "ft-flock-cuts-28": -0.1,
    "google-cellgemma-cancer": -0.1,
-   "guardian-bi-cuts-quarter": -0.1,
-   "guardian-dwp-uc-back": 0.1,
-   "kh-tax-exam-ai-cheat": -0.2,
-   "openai-joint-pq-statement": 0.2,
-   "reg-ai-agents-card-theft": -0.2,
+   "guardian-china-ai-microdramas": 0.1,
+   "guardian-sanders-emergency": -0.2,
+   "kh-tax-exam-ai-cheat": -0.3,
+   "openai-joint-pq-statement": -18.0,
+   "record-nsa-ai-crypto": -0.7,
+   "reg-ai-agents-card-theft": -0.4,
    "reg-ms-isp-13-minutes": -0.1,
-   "reuters-nsa-significant-threat": -0.1,
+   "reuters-nsa-significant-threat": -0.7,
    "semafor-insilico-self-test": -0.1,
-   "tc-openai-cursor-spacex": -0.1
+   "tc-openai-cursor-spacex": -0.3,
+   "tc-perplexity-ai-hacker": -0.1,
+   "theblock-og-miners-wake": 0.5,
+   "wireguard-v2-pq": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 0.9,
+   "404-apple-watch-recap": 0.8,
    "ai-imports-record": -0.1,
-   "aisi-control-warning": -1.6,
-   "aisi-zero-energy": -3.2,
-   "amazon-13bn-convertible": -0.4,
-   "amazon-ergo": -0.2,
-   "anthropic-pq-crack": -2.5,
+   "aisi-control-warning": -1.3,
+   "aisi-zero-energy": -2.7,
+   "amazon-13bn-convertible": -0.3,
+   "anthropic-pq-crack": -2.2,
    "ap-scott-compel-lutnick": -0.1,
-   "baaja-permitting-law": -0.2,
-   "bbc-clay-riemann-prize": -4.7,
-   "bbg-chip-loan-stalls": 0.2,
+   "axios-sanders-ai-emergency": -5.7,
+   "baaja-permitting-law": -0.1,
+   "bbc-ai-minister-two-accounts": -5.7,
+   "bbc-clay-riemann-prize": -3.6,
+   "bbg-chip-loan-stalls": 0.1,
    "bbg-doj-nvidia-subpoenas": -0.1,
    "bbg-meta-crux-chips": 0.2,
    "bbg-teter-reservations": 0.1,
-   "boeing-ghost-bat-bomb": -0.2,
-   "caixin-deepseek-ascend-code": -3.8,
-   "carlyle-ai-credit-devastated": -0.3,
-   "cbs-huang-senate-sorry": 4.1,
-   "cbs-mast-willful-blindness": -0.2,
-   "charai-mystery-buyer": -2.8,
-   "cisa-agentic-hacks": -0.8,
+   "caixin-deepseek-ascend-code": -2.8,
+   "carlyle-ai-credit-devastated": -0.2,
+   "cbs-huang-senate-sorry": 3.5,
+   "cbs-mast-willful-blindness": -0.1,
+   "charai-mystery-buyer": -2.4,
+   "cisa-agentic-hacks": -0.7,
    "cnbc-huang-deletes-texts": 0.1,
-   "cnbc-lutnick-closed-door": 0.1,
-   "cnbc-nvidia-kyber-orbit": 0.3,
-   "cnbc-salesforce-sinks-10": 0.3,
-   "cnbc-teter-contradicts-huang": 0.9,
-   "cnbc-vance-reinstate": -1.2,
+   "cnbc-nvidia-kyber-orbit": 0.2,
+   "cnbc-salesforce-sinks-10": 0.2,
+   "cnbc-teter-contradicts-huang": 0.8,
+   "cnbc-vance-reinstate": -1.1,
+   "coindesk-btc-quantum-plunge": 23.5,
    "eu-nudify-ban": 0.1,
-   "euronews-nudify-dsa-probe": -0.4,
-   "ex-anthropic-staffer-race": -0.7,
-   "fairplay-amazon-ai-toys": -0.6,
+   "euronews-macron-eight-ai": 1.6,
+   "euronews-nudify-dsa-probe": -0.3,
+   "ex-anthropic-staffer-race": -0.6,
+   "fairplay-amazon-ai-toys": -0.5,
    "fbi-countershift-artex": 0.4,
-   "fortune-huang-missing-shares": 0.2,
-   "fortune-nec-agent-division": 5.7,
-   "ft-china-robot-intimacy": 3.1,
-   "ft-flock-cuts-28": 0.5,
-   "google-cellgemma-cancer": 0.9,
-   "google-parents-k12-suit": -0.3,
-   "grayswan-agents-cheat": -2.0,
+   "fortune-huang-missing-shares": 0.1,
+   "fortune-nec-agent-division": 4.9,
+   "ft-china-robot-intimacy": 2.3,
+   "ft-flock-cuts-28": 0.4,
+   "google-cellgemma-cancer": 0.8,
+   "google-parents-k12-suit": -0.2,
+   "grayswan-agents-cheat": -1.7,
    "guardian-bi-cuts-quarter": 0.2,
-   "guardian-china-ai-microdramas": -0.8,
+   "guardian-china-ai-microdramas": -0.7,
    "guardian-dwp-uc-back": -0.2,
-   "guardian-sanders-emergency": 0.2,
    "kennedy-lutnick-subpoena": -0.1,
-   "kh-tax-exam-ai-cheat": 1.2,
-   "kpop-ai-song-inkigayo": -1.4,
-   "lawyer-ai-mid-hearing": -0.2,
+   "kh-tax-exam-ai-cheat": 0.9,
+   "kpop-ai-song-inkigayo": -1.2,
    "nbc-huang-eight-hours": -0.1,
-   "nm-sues-musk-grok": -3.0,
+   "nm-sues-musk-grok": -2.3,
    "nvidia-kyber-galaxy-space": -0.1,
-   "nyt-agents-black-friday": -0.2,
-   "nyt-openai-foundation-167bn": -1.2,
-   "openai-cash-burn-45bn": -0.1,
-   "openai-joint-pq-statement": 19.4,
-   "record-nsa-ai-crypto": 7.5,
-   "reg-ai-agents-card-theft": 2.9,
+   "nyt-agents-black-friday": -0.1,
+   "nyt-openai-foundation-167bn": -0.9,
+   "openai-joint-pq-statement": 1.4,
+   "record-nsa-ai-crypto": 6.8,
+   "reg-ai-agents-card-theft": 2.5,
    "reg-huawei-ascend-rent": -0.1,
-   "reg-ms-isp-13-minutes": 0.6,
-   "reuters-china-giants-nvidia-budgets": -6.0,
+   "reg-ms-isp-13-minutes": 0.5,
+   "reuters-china-giants-nvidia-budgets": -4.5,
    "reuters-megaspeed-13bn": -0.1,
-   "reuters-nsa-significant-threat": 1.1,
-   "semafor-baidu-bootleg-models": -0.9,
-   "semafor-insilico-self-test": 0.6,
-   "spacex-starmind-fuel-cells": -0.4,
-   "tc-openai-cursor-spacex": 1.0,
-   "tc-perplexity-ai-hacker": 0.3,
-   "wireguard-v2-pq": 0.6
+   "reuters-nsa-significant-threat": 0.4,
+   "semafor-baidu-bootleg-models": -0.8,
+   "semafor-insilico-self-test": 0.5,
+   "spacex-starmind-fuel-cells": -0.3,
+   "tc-openai-cursor-spacex": 0.7,
+   "tc-perplexity-ai-hacker": 0.2,
+   "theblock-og-miners-wake": 0.5,
+   "wireguard-v2-pq": 0.5
   }
  },
  "state": {
@@ -2381,21 +2407,21 @@
    ]
   },
   "crypto": {
-   "asOf": "03:14 ET",
+   "asOf": "05:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 56129.0,
-     "chg": -6.94
+     "price": 53606.0,
+     "chg": -10.06
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1578.48,
-     "chg": -6.38
+     "price": 1534.01,
+     "chg": -7.93
     }
    ]
   },
@@ -2503,7 +2529,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "03:14 ET",
+   "asOf": "05:15 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2519,8 +2545,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 58,
-     "chg": 11,
+     "p": 57,
+     "chg": 7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 112010
@@ -2540,7 +2566,7 @@
      "q": "GPU compute futures trading in the US by...?",
      "lead": "Jun 30, 2027",
      "p": 68,
-     "chg": -3,
+     "chg": 8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/gpu-compute-futures-traded-in-the-us-by",
      "v24": 98894
@@ -2549,5 +2575,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T10:18:00Z"
+ "next": "2026-12-03T11:18:00Z"
 }
