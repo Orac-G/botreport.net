@@ -2,24 +2,24 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [BITCOIN CRASHES 13% to a TWO-YEAR LOW as the AI ENCRYPTION SCARE spreads... $2.2 BILLION in bets WIPED OUT: Down to $50,926 at the low, its weakest since August 2024, after the NSA's warning on AI-found cryptography flaws; 'no public evidence that this encryption has been broken,' one trader says](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html) (CNBC)
+- [BITCOIN CRASHES 13% to a TWO-YEAR LOW as the AI ENCRYPTION SCARE spreads... $2.2 BILLION in bets WIPED OUT: Down to $50,910 at the low, its weakest since August 2024, after the NSA's warning on AI-found cryptography flaws; 'no public evidence that this encryption has been broken,' one trader says](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html) (CNBC)
 
 ## Top stories
 
+- [Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 - [Nvidia chips helped train a Chinese SATELLITE's AI... then it was SOLD to Iran's Revolutionary Guard](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) (CNBC)
+- [EU ORDERS Meta to shield users from AI SCAM ADS on Instagram, Facebook... says it isn't doing enough](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) (New York Times)
 - [NEC creates a unit of 'ONLY AI AGENTS, NOT PEOPLE'... exec heard finance work fell to ONE-SEVENTH](https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/) (Fortune)
-- [Huang to tell Senate: 'I made SERIOUS MISTAKES in my personal life... I am DEEPLY SORRY'](https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/) (CBS News)
-- [Benioff hails 'INCREDIBLE ACCELERATION' in AI... Salesforce stock SINKS 10% on weak forecast anyway](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Warren: Huang came to Capitol Hill to do his 'IMITATION OF BAMBI'... floats BREAKING UP Nvidia as Senate grilling begins](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
+- [Zvi Mowshowitz: On Dario’s Second Pacing the Frontier Essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) (Zvi Mowshowitz · Opinion)
 - [CYBERSECURITY STOCKS SOAR on the AI encryption warning... Cloudflare UP 11% as Coinbase and Strategy SINK](https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html) (CNBC)
-- [Bankrupt Character.AI SELLS itself to a MYSTERY BUYER for $32 MILLION... and a DISNEY affiliate wins a $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
-- [EU ORDERS Meta to protect users from AI SCAM ADS on Instagram and Facebook... says it isn't doing enough](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) (New York Times)
 - [Vitalik Buterin SLAMS the secrecy over AI encryption threats: a 'TOXIC SOCIAL GAME'... name the algorithms!](https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography) (Decrypt)
 - [Musk: Bitcoin is SAFE... 'FOR NOW'... as the AI ENCRYPTION SCARE spreads](https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614) (The Block)
 - [Bitcoin mined in 2009 WAKES UP after 17 YEARS... analysts link it to AI-QUANTUM fears](https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608) (The Block)
@@ -30,12 +30,14 @@ Updated Thursday, December 3, 2026, 09:14 ET. Every headline links to the origin
 - [Huang holds 345,748 FEWER Nvidia shares than in September... $52.5 MILLION worth, and his filings DON'T EXPLAIN WHY](https://fortune.com/2026/12/02/jensen-huang-nvidia-less-stock-testimony/) (Fortune)
 - [NSA: AI firms' discoveries pose a 'SIGNIFICANT THREAT' to encryption... Reuters can't say WHICH labs](https://www.koreaherald.com/article/10958104) (Reuters (via Korea Herald))
 - [$3.1 BILLION AI chip loan STALLS with lenders... despite an Nvidia BACKSTOP](https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop) (Bloomberg)
+- [Huang to tell Senate: 'I made SERIOUS MISTAKES in my personal life... I am DEEPLY SORRY'](https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/) (CBS News)
 - [Nvidia's own top lawyer had RESERVATIONS about Huang's RETURN as CEO, Democratic lawmaker says...](https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says) (Bloomberg)
 - [Korea's TOP SCORER on the tax accountant exam admitted CHEATING with a HIDDEN CAMERA and AI... court REJECTS his ARREST](https://www.koreaherald.com/article/10958615) (Korea Herald)
 - [China CRACKS DOWN on a flood of 'VULGAR' and 'HOMOGENEOUS' AI MICRODRAMAS... hundreds of thousands launched in under a year](https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas) (The Guardian)
 - [Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer 'ABSOLUTELY' contradicted him](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
 - [OpenAI REVERSES its Cursor cutoff... new deal with Musk's SpaceX keeps its models in 'Grok Build'](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/) (TechCrunch)
 - [Dwarkesh Patel: Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) (Dwarkesh Patel · Opinion)
+- [Benioff hails 'INCREDIBLE ACCELERATION' in AI... Salesforce stock SINKS 10% on weak forecast anyway](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) (CNBC)
 - [Lutnick U-TURNS on the Nvidia grilling: 'You guys want a PUBLIC hearing? I have NOTHING TO HIDE. See you on the 17th! LFG!!!'](https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html) (CNBC)
 - [Thief used AI HACKING AGENTS on payment firms... 737,793 CARD NUMBERS found on exposed server, researchers say](https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012) (The Register · Company claim)
 - [Meta nears deal to RENT AI chips from Google-Blackstone venture... worth TENS OF BILLIONS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture) (Bloomberg)
@@ -57,8 +59,6 @@ Updated Thursday, December 3, 2026, 09:14 ET. Every headline links to the origin
 - [Huang points at his LAWYER... Nvidia's top counsel GRILLED as lawmakers say he was named the 'DECISION MAKER' on chip diversion](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html) (CNBC)
 - [Meeks: Huang said he regularly DELETES his texts... 'which likely included texts with the PRESIDENT'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html) (CNBC)
 - [ChatGPT has MORE THAN 100 MILLION paying subscribers, OpenAI says... Dots AGENT comes to $20 Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) (TechCrunch · Company claim)
-- [Jordan Schneider: The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers](https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude) (ChinaTalk · Opinion)
-- [New Apple Watch AI LISTENS ALL THE TIME... in a test it caught strangers' chats and a THERAPY SESSION](https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/) (404 Media)
 - [Google DeepMind's open AI CellGemma ran a MILLION virtual drug tests... its picks made THYROID CANCER cells killable by CAR T](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) (Google · Company claim)
 - [OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
 - [Man threatened to BLOW UP Anthropic HQ in a Claude chat... Anthropic tipped FBI, Korean POLICE came](https://www.koreaherald.com/article/10957249) (Korea Herald)
@@ -73,15 +73,15 @@ Updated Thursday, December 3, 2026, 09:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - Bitcoin crashes 13% to a two-year low on AI encryption fears (+22)
-- Nvidia chips helped train satellite AI later sold to Iran's IRGC (+15)
-- Older stories cooling off (-37)
+- Nvidia chips helped train satellite AI later sold to Iran's IRGC (+14)
+- Older stories cooling off (-39)
 
-Last 24 hours: 64 at 09:15 ET, 59 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 65 at 21:14 ET, 64 at 00:13 ET, 63 at 03:14 ET, 61 at 06:13 ET, 64 at 09:14 ET.
+Last 24 hours: 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-03T14:14:23Z",
+ "updated": "2026-12-03T15:14:36Z",
  "stories": [
+  {
+   "id": "cnbc-warren-huang-bambi",
+   "cat": "politics",
+   "saga": "huang",
+   "h": "Warren: Huang came to Capitol Hill to do his 'IMITATION OF BAMBI'... floats BREAKING UP Nvidia as Senate grilling begins",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "t": "2026-12-03T15:20:00Z",
+   "card": "Warren mocks Huang's 'Bambi' act, floats Nvidia breakup",
+   "tldr": "Sen. Elizabeth Warren told CNBC that Jensen Huang \"shows up on Capitol Hill and tries to do his imitation of Bambi\" and said \"maybe the right answer here is we get more competition,\" CNBC reports. Huang is the sole witness at Thursday's Senate Banking Committee hearing on export controls.",
+   "col": 2,
+   "img": {
+    "src": "img/elizabeth-warren.jpg",
+    "alt": "Sen. Elizabeth Warren",
+    "credit": "Gage Skidmore / CC BY-SA 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_by_Gage_Skidmore.jpg"
+   },
+   "added": "2026-12-03T15:14:50Z"
+  },
   {
    "id": "cnbc-nvidia-iran-satellite",
    "cat": "military",
@@ -17,13 +36,13 @@
   {
    "id": "nyt-eu-meta-ai-scams",
    "cat": "politics",
-   "h": "EU ORDERS Meta to protect users from AI SCAM ADS on Instagram and Facebook... says it isn't doing enough",
+   "h": "EU ORDERS Meta to shield users from AI SCAM ADS on Instagram, Facebook... says it isn't doing enough",
    "src": "New York Times",
    "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
    "t": "2026-12-03T12:20:00Z",
    "notldr": "NYT and Bloomberg pages blocked to our tools; run from the feed headline and summary under the blocked-page rule",
-   "col": 0,
-   "added": "2026-12-03T12:15:33Z"
+   "added": "2026-12-03T12:15:33Z",
+   "top": true
   },
   {
    "id": "decrypt-vitalik-vagueposting",
@@ -44,7 +63,7 @@
    "lead": true,
    "red": true,
    "h": "BITCOIN CRASHES 13% to a TWO-YEAR LOW as the AI ENCRYPTION SCARE spreads... $2.2 BILLION in bets WIPED OUT",
-   "sub": "Down to $50,926 at the low, its weakest since August 2024, after the NSA's warning on AI-found cryptography flaws; 'no public evidence that this encryption has been broken,' one trader says",
+   "sub": "Down to $50,910 at the low, its weakest since August 2024, after the NSA's warning on AI-found cryptography flaws; 'no public evidence that this encryption has been broken,' one trader says",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
    "t": "2026-12-03T13:12:58Z",
@@ -208,7 +227,6 @@
    "id": "cbs-huang-senate-sorry",
    "cat": "politics",
    "saga": "huang",
-   "top": true,
    "red": true,
    "h": "Huang to tell Senate: 'I made SERIOUS MISTAKES in my personal life... I am DEEPLY SORRY'",
    "src": "CBS News",
@@ -216,7 +234,8 @@
    "t": "2026-12-03T03:12:16Z",
    "card": "Huang to senators: 'I am deeply sorry'",
    "tldr": "Nvidia CEO Jensen Huang plans to tell the Senate Banking Committee on Thursday that Nvidia did not knowingly sell restricted chips to customers diverting them to China, and that \"I want to get to the bottom of this,\" CBS News reports. He is also expected to apologize for his affairs.",
-   "added": "2026-12-03T03:15:15Z"
+   "added": "2026-12-03T03:15:15Z",
+   "col": 1
   },
   {
    "id": "bbg-teter-reservations",
@@ -397,18 +416,6 @@
    "col": 0
   },
   {
-   "id": "404-apple-watch-recap",
-   "cat": "tech",
-   "h": "New Apple Watch AI LISTENS ALL THE TIME... in a test it caught strangers' chats and a THERAPY SESSION",
-   "src": "404 Media",
-   "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
-   "t": "2026-12-02T14:14:35Z",
-   "tldr": "404 Media's Joseph Cox tested Apple's beta Live Rewind and Siri Recap features on the Apple Watch Series 12, which listen ambiently and summarise conversations. The watch captured a barista's talks with other customers and his partner's therapy session; Apple says raw audio is processed on-device and deleted.",
-   "col": 1,
-   "card": "Apple Watch AI caught strangers' chats and a THERAPY SESSION",
-   "added": "2026-12-02T14:15:33Z"
-  },
-  {
    "id": "google-cellgemma-cancer",
    "cat": "tech",
    "label": "Company claim",
@@ -489,18 +496,6 @@
    "col": 0,
    "card": "New Mexico sues MUSK over Grok's sexualized images of kids",
    "added": "2026-12-02T06:14:28Z"
-  },
-  {
-   "id": "op-jordan-schneider-12021416",
-   "cat": "tech",
-   "h": "Jordan Schneider: The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
-   "src": "ChinaTalk",
-   "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
-   "t": "2026-12-02T14:16:49Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "added": "2026-12-02T15:14:25Z"
   },
   {
    "id": "cnbc-lutnick-closed-door",
@@ -658,7 +653,7 @@
    "card": "Salesforce hails AI boom, then sinks 10% on weak forecast",
    "tldr": "Salesforce shares fell about 10% in extended trading on Wednesday after its fourth-quarter revenue and earnings forecast came in below analysts' estimates, CNBC reports. CEO Marc Benioff said the company is seeing \"incredible acceleration\" in adoption of its AI products.",
    "added": "2026-12-03T01:13:46Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "cnbc-teter-contradicts-huang",
@@ -713,14 +708,26 @@
   {
    "id": "engadget-charai-sold-32m",
    "cat": "quirky",
-   "h": "Bankrupt Character.AI SELLS itself to a MYSTERY BUYER for $32 MILLION... and a DISNEY affiliate wins a $20M licence",
+   "h": "Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence",
    "src": "Engadget",
    "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
    "t": "2026-12-03T13:12:58Z",
    "tldr": "Bankrupt Character.AI agreed to sell itself to Smirks and Pangs Acquisition LLC for just over $32 million, Engadget reports, while a Disney affiliate won a $20 million licence to some of its IP. Data of users under 18 won't transfer; the sale needs court approval.",
    "card": "Bankrupt Character.AI sold for $32M; Disney arm buys IP licence",
-   "col": 2,
-   "added": "2026-12-03T13:14:49Z"
+   "added": "2026-12-03T13:14:49Z",
+   "top": true
+  },
+  {
+   "id": "op-zvi-mowshowitz-12031415",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: On Dario\u2019s Second Pacing the Frontier Essay",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+   "t": "2026-12-03T14:15:59Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "added": "2026-12-03T15:14:50Z"
   }
  ],
  "quote": {
@@ -731,52 +738,45 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
+  "score": 62,
   "delta": -2,
   "moves": [],
   "contrib": {
    "semafor-insilico-self-test": 0.3,
-   "404-apple-watch-recap": 0.5,
-   "google-cellgemma-cancer": 0.5,
-   "cnbc-nvidia-iran-satellite": 14.7,
+   "404-apple-watch-recap": 0.4,
+   "google-cellgemma-cancer": 0.4,
+   "cnbc-nvidia-iran-satellite": 14.4,
    "cbs-huang-senate-sorry": 0.5,
    "cnbc-teter-contradicts-huang": 0.2,
    "cnbc-nvidia-kyber-orbit": 0.1,
-   "fortune-huang-missing-shares": 0.1,
-   "cnbc-huang-deletes-texts": 0.1,
-   "record-nsa-ai-crypto": 5.3,
+   "record-nsa-ai-crypto": 5.2,
    "wireguard-v2-pq": 0.3,
-   "reg-ai-agents-card-theft": 1.5,
+   "reg-ai-agents-card-theft": 1.4,
    "reg-ms-isp-13-minutes": 0.3,
    "tc-perplexity-ai-hacker": 0.1,
-   "bbg-meta-crux-chips": 0.1,
    "cnbc-salesforce-sinks-10": 0.1,
-   "tc-openai-cursor-spacex": 0.3,
-   "kh-tax-exam-ai-cheat": 0.4,
+   "tc-openai-cursor-spacex": 0.2,
+   "kh-tax-exam-ai-cheat": 0.3,
    "guardian-china-ai-microdramas": -0.5,
-   "cnbc-btc-two-year-low": 21.7,
-   "coindesk-btc-quantum-plunge": 1.7,
-   "cnbc-cyber-stocks-pq-surge": 0.5,
+   "cnbc-btc-two-year-low": 21.6,
+   "coindesk-btc-quantum-plunge": 1.6,
+   "cnbc-cyber-stocks-pq-surge": 0.4,
    "openai-joint-pq-statement": 0.3,
    "reuters-nsa-significant-threat": 0.2,
    "theblock-og-miners-wake": 0.2,
    "decrypt-vitalik-vagueposting": 0.1,
    "theblock-musk-btc-safe-for-now": 0.1,
-   "fortune-nec-agent-division": 3.0,
-   "ft-china-robot-intimacy": 0.9,
-   "euronews-macron-eight-ai": 0.6,
+   "fortune-nec-agent-division": 2.8,
+   "ft-china-robot-intimacy": 0.7,
+   "euronews-macron-eight-ai": 0.5,
    "nyt-eu-meta-ai-scams": -0.9,
-   "engadget-charai-sold-32m": 1.2,
+   "engadget-charai-sold-32m": 1.0,
    "guardian-dwp-uc-back": -0.1,
    "euronews-nudify-dsa-probe": -0.2,
-   "fairplay-amazon-ai-toys": -0.4
+   "fairplay-amazon-ai-toys": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-26T15:13:56Z",
-    "s": 51
-   },
    {
     "t": "2026-11-26T16:13:03Z",
     "s": 47
@@ -1444,19 +1444,19 @@
    {
     "t": "2026-12-03T14:14:23Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-03T15:14:36Z",
+    "s": 62
    }
   ],
-  "at": "2026-12-03T14:14:23Z",
+  "at": "2026-12-03T15:14:36Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 0,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-26T15:13:56Z",
-     "s": 51
-    },
     {
      "t": "2026-11-26T16:13:03Z",
      "s": 47
@@ -2124,6 +2124,10 @@
     {
      "t": "2026-12-03T14:14:23Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-03T15:14:36Z",
+     "s": 62
     }
    ],
    "drivers": [
@@ -2133,95 +2137,92 @@
      "text": "Bitcoin crashes 13% to a two-year low on AI encryption fears"
     },
     {
-     "d": 15,
+     "d": 14,
      "id": "cnbc-nvidia-iran-satellite",
      "text": "Nvidia chips helped train satellite AI later sold to Iran's IRGC"
     },
     {
-     "d": -37,
+     "d": -39,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-chip-loan-stalls": -0.1,
-   "cbs-huang-senate-sorry": -0.1,
-   "cnbc-btc-two-year-low": -0.2,
-   "cnbc-cyber-stocks-pq-surge": 0.5,
-   "cnbc-nvidia-iran-satellite": -0.4,
+   "404-apple-watch-recap": -0.1,
+   "bbg-meta-crux-chips": -0.1,
+   "cnbc-btc-two-year-low": -0.1,
+   "cnbc-cyber-stocks-pq-surge": -0.1,
+   "cnbc-huang-deletes-texts": -0.1,
+   "cnbc-nvidia-iran-satellite": -0.3,
    "coindesk-btc-quantum-plunge": -0.1,
-   "engadget-charai-sold-32m": -0.3,
+   "engadget-charai-sold-32m": -0.2,
    "euronews-macron-eight-ai": -0.1,
+   "fairplay-amazon-ai-toys": 0.1,
+   "fortune-huang-missing-shares": -0.1,
    "fortune-nec-agent-division": -0.2,
    "ft-china-robot-intimacy": -0.2,
-   "ft-flock-cuts-28": -0.2,
-   "nyt-eu-meta-ai-scams": -0.1,
-   "openai-joint-pq-statement": -0.1,
+   "google-cellgemma-cancer": -0.1,
+   "kh-tax-exam-ai-cheat": -0.1,
    "record-nsa-ai-crypto": -0.1,
    "reg-ai-agents-card-theft": -0.1,
-   "reg-ms-isp-13-minutes": -0.1,
-   "reuters-nsa-significant-threat": -0.1,
-   "semafor-insilico-self-test": -0.1
+   "tc-openai-cursor-spacex": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 0.5,
-   "aisi-control-warning": -0.9,
-   "aisi-zero-energy": -1.8,
-   "anthropic-pq-crack": -1.9,
-   "axios-sanders-ai-emergency": -2.4,
-   "bbc-ai-minister-two-accounts": -2.4,
-   "bbc-clay-riemann-prize": -1.5,
-   "bbg-meta-crux-chips": 0.1,
-   "caixin-deepseek-ascend-code": -1.2,
+   "404-apple-watch-recap": -6.5,
+   "aisi-control-warning": -0.6,
+   "aisi-zero-energy": -1.2,
+   "anthropic-pq-crack": -1.3,
+   "axios-sanders-ai-emergency": -1.5,
+   "bbc-ai-minister-two-accounts": -1.5,
+   "bbc-clay-riemann-prize": -0.9,
+   "caixin-deepseek-ascend-code": -0.7,
    "carlyle-ai-credit-devastated": -0.1,
    "cbs-huang-senate-sorry": 0.5,
-   "cbs-mast-willful-blindness": -0.1,
-   "charai-mystery-buyer": -1.6,
-   "cisa-agentic-hacks": -0.4,
-   "cnbc-btc-two-year-low": 21.7,
-   "cnbc-cyber-stocks-pq-surge": 0.5,
-   "cnbc-huang-deletes-texts": 0.1,
-   "cnbc-nvidia-iran-satellite": 14.7,
+   "charai-mystery-buyer": -1.1,
+   "cisa-agentic-hacks": -0.3,
+   "cnbc-btc-two-year-low": 21.6,
+   "cnbc-cyber-stocks-pq-surge": 0.4,
+   "cnbc-huang-deletes-texts": -7.7,
+   "cnbc-nvidia-iran-satellite": 14.4,
    "cnbc-nvidia-kyber-orbit": 0.1,
    "cnbc-salesforce-sinks-10": 0.1,
    "cnbc-teter-contradicts-huang": 0.2,
-   "cnbc-vance-reinstate": -2.8,
-   "coindesk-btc-quantum-plunge": 1.7,
+   "cnbc-teter-grilled": -1.2,
+   "cnbc-vance-reinstate": -0.2,
+   "coindesk-btc-quantum-plunge": 1.6,
    "decrypt-vitalik-vagueposting": 0.1,
-   "engadget-charai-sold-32m": 1.2,
-   "euronews-macron-eight-ai": 0.6,
+   "engadget-charai-sold-32m": 1.0,
+   "euronews-macron-eight-ai": 0.5,
    "euronews-nudify-dsa-probe": -0.2,
-   "ex-anthropic-staffer-race": -0.2,
-   "fairplay-amazon-ai-toys": -0.4,
-   "fbi-countershift-artex": 0.4,
-   "fortune-huang-missing-shares": 0.1,
-   "fortune-nec-agent-division": 3.0,
-   "ft-china-robot-intimacy": 0.9,
-   "ft-openai-20bn-stall": -3.8,
-   "google-cellgemma-cancer": 0.5,
-   "grayswan-agents-cheat": -1.1,
+   "fairplay-amazon-ai-toys": -0.3,
+   "fbi-countershift-artex": 0.3,
+   "fortune-nec-agent-division": 2.8,
+   "fortune-ohio-417-streams": -3.7,
+   "ft-china-robot-intimacy": 0.7,
+   "ft-openai-20bn-stall": -2.3,
+   "google-cellgemma-cancer": -6.5,
+   "grayswan-agents-cheat": -0.8,
    "guardian-china-ai-microdramas": -0.5,
-   "guardian-dwp-uc-back": 1.0,
-   "kh-claude-bomb-threat-police": -3.0,
-   "kh-tax-exam-ai-cheat": 0.4,
-   "kpop-ai-song-inkigayo": -0.8,
-   "nm-sues-musk-grok": -1.0,
-   "nvidia-kyber-galaxy-space": -0.1,
+   "guardian-dwp-uc-back": 0.8,
+   "kh-claude-bomb-threat-police": -1.8,
+   "kh-tax-exam-ai-cheat": 0.3,
+   "kpop-ai-song-inkigayo": -0.5,
+   "nm-sues-musk-grok": -0.6,
    "nyt-eu-meta-ai-scams": -0.9,
    "nyt-openai-foundation-167bn": -0.1,
    "openai-joint-pq-statement": 0.3,
-   "record-nsa-ai-crypto": 5.3,
-   "reg-ai-agents-card-theft": 1.5,
+   "record-nsa-ai-crypto": 5.2,
+   "reg-ai-agents-card-theft": 1.4,
    "reg-ms-isp-13-minutes": 0.3,
-   "reuters-china-giants-nvidia-budgets": -0.5,
-   "reuters-megaspeed-13bn": -0.1,
+   "reuters-china-giants-nvidia-budgets": -0.1,
    "reuters-nsa-significant-threat": 0.2,
-   "semafor-baidu-bootleg-models": -0.5,
-   "semafor-insilico-self-test": -6.8,
-   "semafor-mexico-ai-servers": -3.8,
-   "tc-openai-cursor-spacex": 0.3,
+   "semafor-baidu-bootleg-models": -0.3,
+   "semafor-insilico-self-test": -4.6,
+   "semafor-mexico-ai-servers": -2.3,
+   "tc-chatgpt-100m-paying": -4.6,
+   "tc-openai-cursor-spacex": 0.2,
    "tc-perplexity-ai-hacker": 0.1,
    "theblock-musk-btc-safe-for-now": 0.1,
    "theblock-og-miners-wake": 0.2,
@@ -2544,5 +2545,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T15:18:00Z"
+ "next": "2026-12-03T16:18:00Z"
 }
