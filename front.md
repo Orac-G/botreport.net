@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Thursday, December 3, 2026, 16:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [OpenAI and Anthropic's PRIVATE DISCLOSURES set off the U.S. encryption ALARM... but RSA-2048 is NOT BROKEN, sources tell FT](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39) (Financial Times)
+- [Ransomware gang claims it STOLE 650 GB from NVIDIA, Vera Rubin files included... says it PHONED HUANG'S WIFE AND SON](https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398) (The Register · Not yet verified)
+- [American Bar Association's website DOWN for over a WEEK... blames 'AI-POWERED malicious activity'](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/) (BleepingComputer)
 - [Trump hails Huang as the 'BABE RUTH' of chips as senators grill him... 'I refuse to be the Late, Great, President Herbert Hoover!'](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [Waymo in talks to sell staff shares at a $140 BILLION valuation, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer) (Bloomberg)
 - [Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan) (Bloomberg)
@@ -58,8 +61,6 @@ Updated Thursday, December 3, 2026, 16:14 ET. Every headline links to the origin
 - [Nvidia says it will launch a 72-GPU AI SUPERCOMPUTER INTO ORBIT with SpaceX next year... 'UNLIMITED SOLAR POWER'](https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html) (CNBC · Company claim)
 - [Hackers using AI AGENTS spread across an ISP's servers in 13 MINUTES, Microsoft says... SEVEN more victims suspected](https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087) (The Register)
 - [AI camera firm Flock to CUT 28% of its workforce as the SURVEILLANCE BACKLASH takes its toll...](https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98) (Financial Times)
-- [WireGuard creator 'already begun investigating' a V2... over 'MATHEMATICAL ADVANCES VIA AI that might impact cryptographic security'](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) (WireGuard mailing list)
-- [AUTONOMOUS AI HACKER tried to hijack Perplexity's Bedrock account... Perplexity: we FOUGHT IT OFF](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/) (TechCrunch · Company claim)
 - [Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI](https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech) (The Guardian)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
@@ -72,15 +73,15 @@ Updated Thursday, December 3, 2026, 16:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 7 in 24 hours.**
 
 What moved it:
 
 - Claim: AI found a no-quantum attack on Bitcoin's curve (+18)
 - Huang admits another affair, with a senior Nvidia employee (+14)
-- Older stories cooling off (-27)
+- Older stories cooling off (-25)
 
-Last 24 hours: 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET, 69 at 13:14 ET, 71 at 16:14 ET.
+Last 24 hours: 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET, 66 at 02:14 ET, 63 at 05:15 ET, 66 at 08:14 ET, 65 at 11:14 ET, 65 at 14:15 ET, 70 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
