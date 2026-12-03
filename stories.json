@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:15:03Z",
+ "updated": "2026-12-03T13:14:40Z",
  "stories": [
   {
    "id": "cnbc-nvidia-iran-satellite",
@@ -11,7 +11,8 @@
    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
    "t": "2026-12-03T12:20:00Z",
    "tldr": "Documents reviewed by CNBC show 16 Nvidia A800 chips were used to train the AI of a satellite built by China's Chang Guang, which was later sold to Iran's Revolutionary Guard Corps. Nvidia says the A800 hasn't been sold since 2023 and was delivered in compliance with U.S. export controls.",
-   "added": "2026-12-03T12:15:33Z"
+   "added": "2026-12-03T12:15:33Z",
+   "card": "Nvidia chips helped train satellite AI later sold to Iran's IRGC"
   },
   {
    "id": "nyt-eu-meta-ai-scams",
@@ -38,15 +39,15 @@
    "added": "2026-12-03T12:15:33Z"
   },
   {
-   "id": "coindesk-btc-quantum-plunge",
+   "id": "cnbc-btc-two-year-low",
    "cat": "business",
    "lead": true,
    "red": true,
-   "h": "BITCOIN PLUNGES below $53,000 as the AI ENCRYPTION SCARE hits crypto... $1.4 BILLION in bets WIPED OUT",
-   "sub": "Down more than 10% after the NSA's warning on AI-found cryptography flaws, and Satoshi-era wallets moving, rattled traders, CoinDesk reports",
-   "src": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-   "t": "2026-12-03T10:14:38Z",
+   "h": "BITCOIN CRASHES 13% to a TWO-YEAR LOW as the AI ENCRYPTION SCARE spreads... $2.2 BILLION in bets WIPED OUT",
+   "sub": "Down to $50,926 at the low, its weakest since August 2024, after the NSA's warning on AI-found cryptography flaws; 'no public evidence that this encryption has been broken,' one trader says",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+   "t": "2026-12-03T13:12:58Z",
    "saga": "pq-crypto",
    "group": "pq-crypto",
    "stack": [
@@ -60,9 +61,9 @@
     "credit": "Satheesh Sankaran / CC BY-SA 2.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
    },
-   "tldr": "Bitcoin fell more than 10% to below $53,000 on Thursday, and more than $1.4 billion in leveraged bets were liquidated, CoinDesk reports. Traders were rattled by an NSA warning about AI-found cryptography flaws and by moves from Satoshi-era wallets, alongside talk of a Fed rate hike.",
-   "card": "Bitcoin crashes below $53K on the AI encryption scare",
-   "added": "2026-12-03T10:15:10Z"
+   "tldr": "Bitcoin fell 13% to around $51,359 on Thursday morning after touching $50,926, its lowest since August 2024, CNBC reports, citing CoinMetrics. More than $2.2 billion in crypto positions were liquidated in 24 hours as traders reacted to the NSA's call to accelerate post-quantum upgrades.",
+   "card": "Bitcoin crashes 13% to a two-year low on AI encryption fears",
+   "added": "2026-12-03T13:14:49Z"
   },
   {
    "id": "theblock-og-miners-wake",
@@ -721,6 +722,18 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-03T06:13:17Z"
+  },
+  {
+   "id": "engadget-charai-sold-32m",
+   "cat": "quirky",
+   "h": "Bankrupt Character.AI SELLS itself to a MYSTERY BUYER for $32 MILLION... and a DISNEY affiliate wins a $20M licence",
+   "src": "Engadget",
+   "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+   "t": "2026-12-03T13:12:58Z",
+   "tldr": "Bankrupt Character.AI agreed to sell itself to Smirks and Pangs Acquisition LLC for just over $32 million, Engadget reports, while a Disney affiliate won a $20 million licence to some of its IP. Data of users under 18 won't transfer; the sale needs court approval.",
+   "card": "Bankrupt Character.AI sold for $32M; Disney arm buys IP licence",
+   "col": 2,
+   "added": "2026-12-03T13:14:49Z"
   }
  ],
  "quote": {
@@ -730,43 +743,63 @@
   "day": "2026-12-02"
  },
  "meter": {
-  "level": 3,
-  "score": 58,
-  "delta": -3,
-  "moves": [],
+  "level": 4,
+  "score": 66,
+  "delta": 8,
+  "moves": [
+   {
+    "d": 22,
+    "why": "BITCOIN CRASHES 13% to a TWO-YEAR LOW as the AI ENCRYPTION SCARE sp...",
+    "id": "cnbc-btc-two-year-low"
+   },
+   {
+    "d": -22,
+    "why": "BITCOIN PLUNGES below $53,000 as the AI ENCRYPTION SCARE hits crypt...",
+    "id": "coindesk-btc-quantum-plunge"
+   },
+   {
+    "d": 15,
+    "why": "Nvidia chips helped train a Chinese SATELLITE's AI... then it was S...",
+    "id": "cnbc-nvidia-iran-satellite"
+   }
+  ],
   "contrib": {
-   "semafor-insilico-self-test": 0.5,
-   "404-apple-watch-recap": 0.7,
-   "google-cellgemma-cancer": 0.7,
-   "cbs-huang-senate-sorry": 3.0,
-   "cnbc-teter-contradicts-huang": 0.7,
-   "cnbc-nvidia-kyber-orbit": 0.2,
+   "semafor-insilico-self-test": 0.4,
+   "404-apple-watch-recap": 0.5,
+   "google-cellgemma-cancer": 0.5,
+   "cnbc-nvidia-iran-satellite": 15.1,
+   "cbs-huang-senate-sorry": 0.6,
+   "cnbc-teter-contradicts-huang": 0.2,
+   "cnbc-nvidia-kyber-orbit": 0.1,
    "fortune-huang-missing-shares": 0.1,
-   "bbg-chip-loan-stalls": 0.1,
    "cnbc-huang-deletes-texts": 0.1,
-   "bbg-teter-reservations": 0.1,
-   "record-nsa-ai-crypto": 6.7,
-   "wireguard-v2-pq": 0.4,
-   "reg-ai-agents-card-theft": 2.1,
-   "reg-ms-isp-13-minutes": 0.5,
-   "tc-perplexity-ai-hacker": 0.2,
-   "fairplay-amazon-ai-toys": -0.4,
-   "ft-flock-cuts-28": 0.3,
+   "bbg-chip-loan-stalls": 0.1,
+   "record-nsa-ai-crypto": 5.4,
+   "wireguard-v2-pq": 0.3,
+   "reg-ai-agents-card-theft": 1.6,
+   "reg-ms-isp-13-minutes": 0.4,
+   "tc-perplexity-ai-hacker": 0.1,
+   "ft-flock-cuts-28": 0.2,
    "bbg-meta-crux-chips": 0.1,
    "cnbc-salesforce-sinks-10": 0.1,
-   "tc-openai-cursor-spacex": 0.5,
-   "kh-tax-exam-ai-cheat": 0.6,
-   "guardian-china-ai-microdramas": -0.7,
-   "coindesk-btc-quantum-plunge": 23.3,
-   "openai-joint-pq-statement": 1.2,
+   "tc-openai-cursor-spacex": 0.3,
+   "kh-tax-exam-ai-cheat": 0.4,
+   "guardian-china-ai-microdramas": -0.5,
+   "cnbc-btc-two-year-low": 21.9,
+   "coindesk-btc-quantum-plunge": 1.8,
+   "openai-joint-pq-statement": 0.4,
    "reuters-nsa-significant-threat": 0.3,
-   "theblock-og-miners-wake": 0.3,
+   "theblock-og-miners-wake": 0.2,
+   "decrypt-vitalik-vagueposting": 0.1,
    "theblock-musk-btc-safe-for-now": 0.1,
-   "fortune-nec-agent-division": 4.3,
-   "ft-china-robot-intimacy": 1.6,
-   "euronews-macron-eight-ai": 1.1,
-   "guardian-dwp-uc-back": -0.2,
-   "euronews-nudify-dsa-probe": -0.3
+   "fortune-nec-agent-division": 3.2,
+   "ft-china-robot-intimacy": 1.1,
+   "euronews-macron-eight-ai": 0.7,
+   "nyt-eu-meta-ai-scams": -0.8,
+   "engadget-charai-sold-32m": 1.5,
+   "guardian-dwp-uc-back": -0.1,
+   "euronews-nudify-dsa-probe": -0.2,
+   "fairplay-amazon-ai-toys": -0.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1441,13 +1474,17 @@
    {
     "t": "2026-12-03T12:15:02Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-03T13:14:40Z",
+    "s": 66
    }
   ],
-  "at": "2026-12-03T12:15:02Z",
+  "at": "2026-12-03T13:14:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": 9,
    "period": "in 24 hours",
    "line": [
     {
@@ -2121,108 +2158,128 @@
     {
      "t": "2026-12-03T12:15:02Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-03T13:14:40Z",
+     "s": 66
     }
    ],
    "drivers": [
     {
-     "d": 23,
-     "id": "coindesk-btc-quantum-plunge",
-     "text": "Bitcoin crashes below $53K on the AI encryption scare"
+     "d": 22,
+     "id": "cnbc-btc-two-year-low",
+     "text": "Bitcoin crashes 13% to a two-year low on AI encryption fears"
     },
     {
-     "d": 7,
-     "id": "record-nsa-ai-crypto",
-     "text": "NSA: AI firms' finds hit SOME encryption in use today"
+     "d": 15,
+     "id": "cnbc-nvidia-iran-satellite",
+     "text": "Nvidia chips helped train satellite AI later sold to Iran's IRGC"
     },
     {
-     "d": -33,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "cbs-huang-senate-sorry": -0.3,
-   "cnbc-salesforce-sinks-10": -0.1,
-   "coindesk-btc-quantum-plunge": -0.1,
-   "euronews-macron-eight-ai": -0.2,
-   "fairplay-amazon-ai-toys": 0.1,
-   "fortune-nec-agent-division": -0.3,
-   "ft-china-robot-intimacy": -0.3,
+   "404-apple-watch-recap": -0.2,
+   "bbg-teter-reservations": -0.1,
+   "cbs-huang-senate-sorry": -2.4,
+   "cnbc-btc-two-year-low": 21.9,
+   "cnbc-nvidia-iran-satellite": 15.1,
+   "cnbc-nvidia-kyber-orbit": -0.1,
+   "cnbc-teter-contradicts-huang": -0.5,
+   "coindesk-btc-quantum-plunge": -21.5,
+   "decrypt-vitalik-vagueposting": 0.1,
+   "engadget-charai-sold-32m": 1.5,
+   "euronews-macron-eight-ai": -0.4,
+   "euronews-nudify-dsa-probe": 0.1,
+   "fortune-nec-agent-division": -1.1,
+   "ft-china-robot-intimacy": -0.5,
+   "ft-flock-cuts-28": -0.1,
+   "google-cellgemma-cancer": -0.2,
+   "guardian-china-ai-microdramas": 0.2,
+   "guardian-dwp-uc-back": 0.1,
    "kh-tax-exam-ai-cheat": -0.2,
-   "openai-joint-pq-statement": -0.1,
-   "record-nsa-ai-crypto": -0.1,
-   "reg-ai-agents-card-theft": -0.2,
-   "reuters-nsa-significant-threat": -0.1,
-   "tc-openai-cursor-spacex": -0.1,
-   "theblock-musk-btc-safe-for-now": -0.1,
+   "nyt-eu-meta-ai-scams": -0.8,
+   "openai-joint-pq-statement": -0.8,
+   "record-nsa-ai-crypto": -1.3,
+   "reg-ai-agents-card-theft": -0.5,
+   "reg-ms-isp-13-minutes": -0.1,
+   "semafor-insilico-self-test": -0.1,
+   "tc-openai-cursor-spacex": -0.2,
+   "tc-perplexity-ai-hacker": -0.1,
    "theblock-og-miners-wake": -0.1,
    "wireguard-v2-pq": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 0.7,
-   "aisi-control-warning": -1.0,
-   "aisi-zero-energy": -2.0,
+   "404-apple-watch-recap": 0.5,
+   "aisi-control-warning": -0.9,
+   "aisi-zero-energy": -1.9,
    "anthropic-pq-crack": -1.8,
-   "ap-scott-compel-lutnick": -0.1,
-   "axios-sanders-ai-emergency": -3.3,
+   "axios-sanders-ai-emergency": -2.8,
    "baaja-permitting-law": -0.1,
-   "bbc-ai-minister-two-accounts": -3.3,
-   "bbc-clay-riemann-prize": -2.0,
+   "bbc-ai-minister-two-accounts": -2.8,
+   "bbc-clay-riemann-prize": -1.8,
    "bbg-chip-loan-stalls": 0.1,
    "bbg-doj-nvidia-subpoenas": -0.1,
    "bbg-meta-crux-chips": 0.1,
-   "bbg-teter-reservations": 0.1,
-   "caixin-deepseek-ascend-code": -1.6,
+   "caixin-deepseek-ascend-code": -1.4,
    "carlyle-ai-credit-devastated": -0.1,
-   "cbs-huang-senate-sorry": 3.0,
+   "cbs-huang-senate-sorry": 0.6,
    "cbs-mast-willful-blindness": -0.1,
    "charai-mystery-buyer": -1.7,
    "cisa-agentic-hacks": -0.5,
+   "cnbc-btc-two-year-low": 21.9,
    "cnbc-huang-deletes-texts": 0.1,
-   "cnbc-nvidia-kyber-orbit": 0.2,
+   "cnbc-nvidia-iran-satellite": 15.1,
+   "cnbc-nvidia-kyber-orbit": 0.1,
    "cnbc-salesforce-sinks-10": 0.1,
-   "cnbc-teter-contradicts-huang": 0.7,
-   "cnbc-vance-reinstate": -3.1,
-   "coindesk-btc-quantum-plunge": 23.3,
-   "euronews-macron-eight-ai": 1.1,
-   "euronews-nudify-dsa-probe": -0.3,
+   "cnbc-teter-contradicts-huang": 0.2,
+   "cnbc-vance-reinstate": -3.0,
+   "coindesk-btc-quantum-plunge": 1.8,
+   "decrypt-vitalik-vagueposting": 0.1,
+   "engadget-charai-sold-32m": 1.5,
+   "euronews-macron-eight-ai": 0.7,
+   "euronews-nudify-dsa-probe": -0.2,
    "ex-anthropic-staffer-race": -0.3,
    "fairplay-amazon-ai-toys": -0.4,
-   "fbi-countershift-artex": 0.5,
+   "fbi-countershift-artex": 0.4,
    "fortune-huang-missing-shares": 0.1,
-   "fortune-nec-agent-division": 4.3,
-   "ft-china-robot-intimacy": 1.6,
-   "ft-flock-cuts-28": 0.3,
-   "ft-openai-20bn-stall": -5.1,
-   "google-cellgemma-cancer": 0.7,
+   "fortune-nec-agent-division": 3.2,
+   "ft-china-robot-intimacy": 1.1,
+   "ft-flock-cuts-28": 0.2,
+   "ft-openai-20bn-stall": -4.5,
+   "google-cellgemma-cancer": 0.5,
    "grayswan-agents-cheat": -1.2,
-   "guardian-china-ai-microdramas": -0.7,
-   "guardian-dwp-uc-back": -0.2,
-   "kh-claude-bomb-threat-police": -4.1,
-   "kh-tax-exam-ai-cheat": 0.6,
-   "kpop-ai-song-inkigayo": -0.9,
-   "nm-sues-musk-grok": -1.3,
+   "guardian-china-ai-microdramas": -0.5,
+   "guardian-dwp-uc-back": 0.9,
+   "kh-claude-bomb-threat-police": -3.5,
+   "kh-tax-exam-ai-cheat": 0.4,
+   "kpop-ai-song-inkigayo": -0.8,
+   "nm-sues-musk-grok": -1.1,
    "nvidia-kyber-galaxy-space": -0.1,
    "nyt-agents-black-friday": -0.1,
+   "nyt-eu-meta-ai-scams": -0.8,
    "nyt-openai-foundation-167bn": -0.1,
-   "openai-joint-pq-statement": 1.2,
-   "record-nsa-ai-crypto": 6.7,
-   "reg-ai-agents-card-theft": 2.1,
+   "openai-joint-pq-statement": 0.4,
+   "record-nsa-ai-crypto": 5.4,
+   "reg-ai-agents-card-theft": 1.6,
    "reg-huawei-ascend-rent": -0.1,
-   "reg-ms-isp-13-minutes": 0.5,
+   "reg-ms-isp-13-minutes": 0.4,
    "reuters-china-giants-nvidia-budgets": -0.6,
    "reuters-megaspeed-13bn": -0.1,
    "reuters-nsa-significant-threat": 0.3,
    "semafor-baidu-bootleg-models": -0.5,
-   "semafor-insilico-self-test": -7.2,
-   "semafor-mexico-ai-servers": -5.1,
-   "tc-openai-cursor-spacex": 0.5,
-   "tc-perplexity-ai-hacker": 0.2,
+   "semafor-insilico-self-test": -7.1,
+   "semafor-mexico-ai-servers": -4.5,
+   "tc-openai-cursor-spacex": 0.3,
+   "tc-perplexity-ai-hacker": 0.1,
    "theblock-musk-btc-safe-for-now": 0.1,
-   "theblock-og-miners-wake": 0.3,
-   "wireguard-v2-pq": 0.4
+   "theblock-og-miners-wake": 0.2,
+   "wireguard-v2-pq": 0.3
   }
  },
  "state": {
@@ -2541,5 +2598,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T13:18:00Z"
+ "next": "2026-12-03T14:18:00Z"
 }

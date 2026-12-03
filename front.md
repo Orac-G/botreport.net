@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [BITCOIN PLUNGES below $53,000 as the AI ENCRYPTION SCARE hits crypto... $1.4 BILLION in bets WIPED OUT: Down more than 10% after the NSA's warning on AI-found cryptography flaws, and Satoshi-era wallets moving, rattled traders, CoinDesk reports](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto) (CoinDesk)
+- [BITCOIN CRASHES 13% to a TWO-YEAR LOW as the AI ENCRYPTION SCARE spreads... $2.2 BILLION in bets WIPED OUT: Down to $50,926 at the low, its weakest since August 2024, after the NSA's warning on AI-found cryptography flaws; 'no public evidence that this encryption has been broken,' one trader says](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,7 @@ Updated Thursday, December 3, 2026, 07:15 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Bankrupt Character.AI SELLS itself to a MYSTERY BUYER for $32 MILLION... and a DISNEY affiliate wins a $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 - [EU ORDERS Meta to protect users from AI SCAM ADS on Instagram and Facebook... says it isn't doing enough](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) (New York Times)
 - [Vitalik Buterin SLAMS the secrecy over AI encryption threats: a 'TOXIC SOCIAL GAME'... name the algorithms!](https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography) (Decrypt)
 - [Musk: Bitcoin is SAFE... 'FOR NOW'... as the AI ENCRYPTION SCARE spreads](https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614) (The Block)
@@ -73,15 +74,15 @@ Updated Thursday, December 3, 2026, 07:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- Bitcoin crashes below $53K on the AI encryption scare (+23)
-- NSA: AI firms' finds hit SOME encryption in use today (+7)
-- Older stories cooling off (-33)
+- Bitcoin crashes 13% to a two-year low on AI encryption fears (+22)
+- Nvidia chips helped train satellite AI later sold to Iran's IRGC (+15)
+- Older stories cooling off (-28)
 
-Last 24 hours: 61 at 07:15 ET, 65 at 10:14 ET, 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET.
+Last 24 hours: 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET, 66 at 02:14 ET, 63 at 05:15 ET, 66 at 08:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
