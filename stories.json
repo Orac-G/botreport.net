@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:15:00Z",
+ "updated": "2026-12-03T11:13:48Z",
  "stories": [
   {
    "id": "coindesk-btc-quantum-plunge",
@@ -58,6 +58,19 @@
    },
    "card": "Macron rallies 8 European giants to 'win' the AI race",
    "added": "2026-12-03T10:15:10Z"
+  },
+  {
+   "id": "theblock-musk-btc-safe-for-now",
+   "cat": "business",
+   "group": "pq-crypto",
+   "saga": "pq-crypto",
+   "h": "Musk: Bitcoin is SAFE... 'FOR NOW'... as the AI ENCRYPTION SCARE spreads",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
+   "t": "2026-12-03T11:12:14Z",
+   "tldr": "Elon Musk said on X that bitcoin is \"safe for now,\" replying to a Grok post saying its signatures face no immediate threat from recent AI breakthroughs, The Block reports. It comes after U.S. agencies and eight tech giants urged a faster move to post-quantum cryptography, with bitcoin below $53,000.",
+   "col": 2,
+   "added": "2026-12-03T11:13:51Z"
   },
   {
    "id": "openai-joint-pq-statement",
@@ -492,18 +505,6 @@
    "added": "2026-12-02T15:14:25Z"
   },
   {
-   "id": "cnbc-huang-gtc-surprise",
-   "cat": "business",
-   "saga": "huang",
-   "h": "Huang CRASHES Nvidia's GTC stage a day after the grilling: 'I missed Nvidia for like two weeks... You might not have heard'",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-   "t": "2026-12-02T16:12:34Z",
-   "tldr": "Jensen Huang made an unannounced appearance at Nvidia's GTC conference in Washington on Wednesday, a day after testifying to House committees, joking that he had missed Nvidia for about two weeks. He stayed about 20 minutes, did not mention his affairs, and testifies to the Senate Thursday.",
-   "added": "2026-12-02T16:14:39Z",
-   "col": 0
-  },
-  {
    "id": "bbg-jeff-dean-1-2bn",
    "cat": "business",
    "h": "Google's former chief scientist Jeff Dean raises $1.2 BILLION for his own AI startup, FT says...",
@@ -732,65 +733,45 @@
  },
  "meter": {
   "level": 4,
-  "score": 63,
-  "delta": 2,
-  "moves": [
-   {
-    "d": 24,
-    "why": "BITCOIN PLUNGES below $53,000 as the AI ENCRYPTION SCARE hits crypt...",
-    "id": "coindesk-btc-quantum-plunge"
-   },
-   {
-    "d": -18,
-    "why": "8 TECH GIANTS: SWITCH NOW",
-    "id": "openai-joint-pq-statement"
-   },
-   {
-    "d": 2,
-    "why": "Macron enlists Mistral, ASML, Airbus and FIVE more giants to 'WIN'...",
-    "id": "euronews-macron-eight-ai"
-   }
-  ],
+  "score": 61,
+  "delta": -2,
+  "moves": [],
   "contrib": {
    "semafor-insilico-self-test": 0.5,
-   "404-apple-watch-recap": 0.8,
-   "google-cellgemma-cancer": 0.8,
-   "cbs-huang-senate-sorry": 3.5,
-   "cnbc-teter-contradicts-huang": 0.8,
+   "404-apple-watch-recap": 0.7,
+   "google-cellgemma-cancer": 0.7,
+   "cbs-huang-senate-sorry": 3.3,
+   "cnbc-teter-contradicts-huang": 0.7,
    "cnbc-nvidia-kyber-orbit": 0.2,
    "fortune-huang-missing-shares": 0.1,
    "bbg-chip-loan-stalls": 0.1,
-   "bbg-teter-reservations": 0.1,
    "cnbc-huang-deletes-texts": 0.1,
+   "bbg-teter-reservations": 0.1,
    "record-nsa-ai-crypto": 6.8,
    "wireguard-v2-pq": 0.5,
-   "reg-ai-agents-card-theft": 2.5,
+   "reg-ai-agents-card-theft": 2.3,
    "reg-ms-isp-13-minutes": 0.5,
    "tc-perplexity-ai-hacker": 0.2,
-   "guardian-bi-cuts-quarter": 0.2,
    "fairplay-amazon-ai-toys": -0.5,
-   "ft-flock-cuts-28": 0.4,
-   "bbg-meta-crux-chips": 0.2,
+   "ft-flock-cuts-28": 0.3,
+   "bbg-meta-crux-chips": 0.1,
    "cnbc-salesforce-sinks-10": 0.2,
-   "tc-openai-cursor-spacex": 0.7,
-   "kh-tax-exam-ai-cheat": 0.9,
+   "tc-openai-cursor-spacex": 0.6,
+   "kh-tax-exam-ai-cheat": 0.8,
    "guardian-china-ai-microdramas": -0.7,
-   "coindesk-btc-quantum-plunge": 23.5,
-   "openai-joint-pq-statement": 1.4,
-   "theblock-og-miners-wake": 0.5,
+   "coindesk-btc-quantum-plunge": 23.4,
+   "openai-joint-pq-statement": 1.3,
+   "theblock-og-miners-wake": 0.4,
    "reuters-nsa-significant-threat": 0.4,
-   "fortune-nec-agent-division": 4.9,
-   "ft-china-robot-intimacy": 2.3,
-   "euronews-macron-eight-ai": 1.6,
+   "theblock-musk-btc-safe-for-now": 0.2,
+   "fortune-nec-agent-division": 4.6,
+   "ft-china-robot-intimacy": 1.9,
+   "euronews-macron-eight-ai": 1.3,
    "guardian-dwp-uc-back": -0.2,
    "euronews-nudify-dsa-probe": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-26T11:13:12Z",
-    "s": 54
-   },
    {
     "t": "2026-11-26T12:13:59Z",
     "s": 53
@@ -1458,19 +1439,19 @@
    {
     "t": "2026-12-03T10:15:00Z",
     "s": 63
+   },
+   {
+    "t": "2026-12-03T11:13:48Z",
+    "s": 61
    }
   ],
-  "at": "2026-12-03T10:15:00Z",
+  "at": "2026-12-03T11:13:48Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 6,
+   "delta": 0,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-26T11:13:12Z",
-     "s": 54
-    },
     {
      "t": "2026-11-26T12:13:59Z",
      "s": 53
@@ -2138,11 +2119,15 @@
     {
      "t": "2026-12-03T10:15:00Z",
      "s": 63
+    },
+    {
+     "t": "2026-12-03T11:13:48Z",
+     "s": 61
     }
    ],
    "drivers": [
     {
-     "d": 24,
+     "d": 23,
      "id": "coindesk-btc-quantum-plunge",
      "text": "Bitcoin crashes below $53K on the AI encryption scare"
     },
@@ -2152,110 +2137,97 @@
      "text": "NSA: AI firms' finds hit SOME encryption in use today"
     },
     {
-     "d": -25,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "404-apple-watch-recap": -0.1,
-   "bbg-chip-loan-stalls": -0.1,
-   "cbs-huang-senate-sorry": -0.6,
-   "cnbc-lutnick-closed-door": -0.1,
-   "cnbc-nvidia-kyber-orbit": -0.1,
-   "cnbc-salesforce-sinks-10": -0.1,
+   "bbg-meta-crux-chips": -0.1,
+   "cbs-huang-senate-sorry": -0.2,
    "cnbc-teter-contradicts-huang": -0.1,
-   "coindesk-btc-quantum-plunge": 23.5,
-   "euronews-macron-eight-ai": 1.6,
-   "euronews-nudify-dsa-probe": 0.1,
-   "fairplay-amazon-ai-toys": 0.1,
-   "fortune-huang-missing-shares": -0.1,
-   "fortune-nec-agent-division": -0.8,
-   "ft-china-robot-intimacy": -0.8,
+   "coindesk-btc-quantum-plunge": -0.1,
+   "euronews-macron-eight-ai": -0.3,
+   "fortune-nec-agent-division": -0.3,
+   "ft-china-robot-intimacy": -0.4,
    "ft-flock-cuts-28": -0.1,
    "google-cellgemma-cancer": -0.1,
-   "guardian-china-ai-microdramas": 0.1,
-   "guardian-sanders-emergency": -0.2,
-   "kh-tax-exam-ai-cheat": -0.3,
-   "openai-joint-pq-statement": -18.0,
-   "record-nsa-ai-crypto": -0.7,
-   "reg-ai-agents-card-theft": -0.4,
-   "reg-ms-isp-13-minutes": -0.1,
-   "reuters-nsa-significant-threat": -0.7,
-   "semafor-insilico-self-test": -0.1,
-   "tc-openai-cursor-spacex": -0.3,
-   "tc-perplexity-ai-hacker": -0.1,
-   "theblock-og-miners-wake": 0.5,
-   "wireguard-v2-pq": -0.1
+   "guardian-bi-cuts-quarter": -0.2,
+   "kh-tax-exam-ai-cheat": -0.1,
+   "openai-joint-pq-statement": -0.1,
+   "reg-ai-agents-card-theft": -0.2,
+   "tc-openai-cursor-spacex": -0.1,
+   "theblock-musk-btc-safe-for-now": 0.2,
+   "theblock-og-miners-wake": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 0.8,
+   "404-apple-watch-recap": 0.7,
    "ai-imports-record": -0.1,
-   "aisi-control-warning": -1.3,
-   "aisi-zero-energy": -2.7,
-   "amazon-13bn-convertible": -0.3,
-   "anthropic-pq-crack": -2.2,
+   "aisi-control-warning": -1.1,
+   "aisi-zero-energy": -2.2,
+   "amazon-13bn-convertible": -0.2,
+   "anthropic-pq-crack": -1.9,
    "ap-scott-compel-lutnick": -0.1,
-   "axios-sanders-ai-emergency": -5.7,
+   "axios-sanders-ai-emergency": -4.2,
    "baaja-permitting-law": -0.1,
-   "bbc-ai-minister-two-accounts": -5.7,
-   "bbc-clay-riemann-prize": -3.6,
+   "bbc-ai-minister-two-accounts": -4.2,
+   "bbc-clay-riemann-prize": -2.7,
    "bbg-chip-loan-stalls": 0.1,
    "bbg-doj-nvidia-subpoenas": -0.1,
-   "bbg-meta-crux-chips": 0.2,
+   "bbg-meta-crux-chips": 0.1,
    "bbg-teter-reservations": 0.1,
-   "caixin-deepseek-ascend-code": -2.8,
+   "caixin-deepseek-ascend-code": -2.1,
    "carlyle-ai-credit-devastated": -0.2,
-   "cbs-huang-senate-sorry": 3.5,
+   "cbs-huang-senate-sorry": 3.3,
    "cbs-mast-willful-blindness": -0.1,
-   "charai-mystery-buyer": -2.4,
-   "cisa-agentic-hacks": -0.7,
+   "charai-mystery-buyer": -2.0,
+   "cisa-agentic-hacks": -0.6,
    "cnbc-huang-deletes-texts": 0.1,
    "cnbc-nvidia-kyber-orbit": 0.2,
    "cnbc-salesforce-sinks-10": 0.2,
-   "cnbc-teter-contradicts-huang": 0.8,
-   "cnbc-vance-reinstate": -1.1,
-   "coindesk-btc-quantum-plunge": 23.5,
+   "cnbc-teter-contradicts-huang": 0.7,
+   "cnbc-vance-reinstate": -3.5,
+   "coindesk-btc-quantum-plunge": 23.4,
    "eu-nudify-ban": 0.1,
-   "euronews-macron-eight-ai": 1.6,
+   "euronews-macron-eight-ai": 1.3,
    "euronews-nudify-dsa-probe": -0.3,
-   "ex-anthropic-staffer-race": -0.6,
+   "ex-anthropic-staffer-race": -0.4,
    "fairplay-amazon-ai-toys": -0.5,
-   "fbi-countershift-artex": 0.4,
+   "fbi-countershift-artex": 0.3,
    "fortune-huang-missing-shares": 0.1,
-   "fortune-nec-agent-division": 4.9,
-   "ft-china-robot-intimacy": 2.3,
-   "ft-flock-cuts-28": 0.4,
-   "google-cellgemma-cancer": 0.8,
-   "google-parents-k12-suit": -0.2,
-   "grayswan-agents-cheat": -1.7,
-   "guardian-bi-cuts-quarter": 0.2,
+   "fortune-nec-agent-division": 4.6,
+   "ft-china-robot-intimacy": 1.9,
+   "ft-flock-cuts-28": 0.3,
+   "google-cellgemma-cancer": 0.7,
+   "grayswan-agents-cheat": -1.4,
    "guardian-china-ai-microdramas": -0.7,
    "guardian-dwp-uc-back": -0.2,
-   "kennedy-lutnick-subpoena": -0.1,
-   "kh-tax-exam-ai-cheat": 0.9,
-   "kpop-ai-song-inkigayo": -1.2,
+   "kh-claude-bomb-threat-police": -5.3,
+   "kh-tax-exam-ai-cheat": 0.8,
+   "kpop-ai-song-inkigayo": -1.0,
    "nbc-huang-eight-hours": -0.1,
-   "nm-sues-musk-grok": -2.3,
+   "nm-sues-musk-grok": -1.7,
    "nvidia-kyber-galaxy-space": -0.1,
    "nyt-agents-black-friday": -0.1,
-   "nyt-openai-foundation-167bn": -0.9,
-   "openai-joint-pq-statement": 1.4,
+   "nyt-openai-foundation-167bn": -0.7,
+   "openai-joint-pq-statement": 1.3,
    "record-nsa-ai-crypto": 6.8,
-   "reg-ai-agents-card-theft": 2.5,
+   "reg-ai-agents-card-theft": 2.3,
    "reg-huawei-ascend-rent": -0.1,
    "reg-ms-isp-13-minutes": 0.5,
-   "reuters-china-giants-nvidia-budgets": -4.5,
+   "reuters-china-giants-nvidia-budgets": -0.8,
    "reuters-megaspeed-13bn": -0.1,
    "reuters-nsa-significant-threat": 0.4,
-   "semafor-baidu-bootleg-models": -0.8,
-   "semafor-insilico-self-test": 0.5,
-   "spacex-starmind-fuel-cells": -0.3,
-   "tc-openai-cursor-spacex": 0.7,
+   "semafor-baidu-bootleg-models": -0.6,
+   "semafor-insilico-self-test": -8.4,
+   "spacex-starmind-fuel-cells": -0.2,
+   "tc-openai-cursor-spacex": 0.6,
    "tc-perplexity-ai-hacker": 0.2,
-   "theblock-og-miners-wake": 0.5,
+   "theblock-musk-btc-safe-for-now": 0.2,
+   "theblock-og-miners-wake": 0.4,
    "wireguard-v2-pq": 0.5
   }
  },
@@ -2575,5 +2547,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T11:18:00Z"
+ "next": "2026-12-03T12:18:00Z"
 }

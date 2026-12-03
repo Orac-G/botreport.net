@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 05:15 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 3, 2026, 05:15 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Musk: Bitcoin is SAFE... 'FOR NOW'... as the AI ENCRYPTION SCARE spreads](https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614) (The Block)
 - [Bitcoin mined in 2009 WAKES UP after 17 YEARS... analysts link it to AI-QUANTUM fears](https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608) (The Block)
 - [Macron enlists Mistral, ASML, Airbus and FIVE more giants to 'WIN' the AI RACE... Élysée touts up to €150 BILLION a year](https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race) (Euronews)
 - [EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, back the U.S. alarm: move to new encryption 'AS SOON AS POSSIBLE'...](https://openai.com/index/joint-statement-post-quantum-cryptography/) (OpenAI (joint statement))
@@ -48,7 +49,6 @@ Updated Thursday, December 3, 2026, 05:15 ET. Every headline links to the origin
 - [GOP Sen. Tillis: Lutnick should 'IMMEDIATELY RESIGN' if he 'can't handle' basic ACCOUNTABILITY and testify...](https://thehill.com/homenews/senate/6254410-tillis-lutnick-senate-banking-testimony/) (The Hill)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
 - [Google drops $17 BILLION on a new Georgia data center campus... and pays to help locals with their POWER BILLS](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/) (Google)
-- [Huang CRASHES Nvidia's GTC stage a day after the grilling: 'I missed Nvidia for like two weeks... You might not have heard'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html) (CNBC)
 - [Google's former chief scientist Jeff Dean raises $1.2 BILLION for his own AI startup, FT says...](https://www.bloomberg.com/news/articles/2026-12-02/former-google-ai-scientist-dean-raises-1-2-billion-ft-says) (Bloomberg)
 - [Huang points at his LAWYER... Nvidia's top counsel GRILLED as lawmakers say he was named the 'DECISION MAKER' on chip diversion](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html) (CNBC)
 - [Meeks: Huang said he regularly DELETES his texts... 'which likely included texts with the PRESIDENT'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html) (CNBC)
@@ -73,15 +73,15 @@ Updated Thursday, December 3, 2026, 05:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), unchanged in 24 hours.**
 
 What moved it:
 
-- Bitcoin crashes below $53K on the AI encryption scare (+24)
+- Bitcoin crashes below $53K on the AI encryption scare (+23)
 - NSA: AI firms' finds hit SOME encryption in use today (+7)
-- Older stories cooling off (-25)
+- Older stories cooling off (-30)
 
-Last 24 hours: 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET, 66 at 02:14 ET, 63 at 05:15 ET.
+Last 24 hours: 64 at 09:15 ET, 59 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 65 at 21:14 ET, 64 at 00:13 ET, 63 at 03:14 ET, 61 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
