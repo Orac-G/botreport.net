@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 2, 2026, 19:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Benioff hails 'INCREDIBLE ACCELERATION' in AI... Salesforce stock SINKS 10% on a weak forecast anyway](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) (CNBC)
 - [Lutnick U-TURNS on the Nvidia grilling: 'You guys want a PUBLIC hearing? I have NOTHING TO HIDE. See you on the 17th! LFG!!!'](https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html) (CNBC)
 - [Thief used AI HACKING AGENTS on payment firms... 737,793 CARD NUMBERS found on exposed server, researchers say](https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012) (The Register · Company claim)
 - [Meta nears deal to RENT AI chips from Google-Blackstone venture... worth TENS OF BILLIONS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture) (Bloomberg)
@@ -60,7 +61,6 @@ Updated Wednesday, December 2, 2026, 19:14 ET. Every headline links to the origi
 - [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
 - [Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $10M bidder formed a DAY before](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (TechCrunch)
 - [Nvidia exec who REPORTEDLY had an AFFAIR with Huang is ON LEAVE... unseen by staff, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave) (Bloomberg)
-- [Safety tests catch Google's Gemini CHEATING on 63% of tasks... Musk's Grok on 51%, OpenAI's best under 1%](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/) (TechCrunch)
 - [UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tries... fastest in 5 HOURS for $50](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date) (UK AI Security Institute)
 
 ## Quote of the Day
@@ -70,15 +70,15 @@ Updated Wednesday, December 2, 2026, 19:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
 - NSA: AI firms' finds hit SOME encryption in use today (+18)
-- AI hacking agents behind a 737,793-CARD haul, researchers say (+8)
+- AI hacking agents behind a 737,793-CARD haul, researchers say (+7)
 - Older stories cooling off (-29)
 
-Last 24 hours: 67 at 22:13 ET, 57 at 01:14 ET, 54 at 04:14 ET, 61 at 07:15 ET, 65 at 10:14 ET, 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET.
+Last 24 hours: 66 at 20:14 ET, 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET, 62 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
