@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:13:35Z",
+ "updated": "2026-12-03T02:14:20Z",
  "stories": [
   {
    "id": "cnbc-nvidia-kyber-orbit",
@@ -148,7 +148,7 @@
    "card": "ChatGPT tops 100 MILLION paying subscribers, OpenAI says",
    "tldr": "OpenAI says ChatGPT has more than 100 million paying subscribers and 1.2 billion weekly users, TechCrunch reports. Its Dots agent, which runs tasks on its own virtual computer, is now rolling out to Plus subscribers and to users in the UK and EEA.",
    "added": "2026-12-02T15:14:25Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "404-apple-watch-recap",
@@ -435,43 +435,6 @@
    "col": 2
   },
   {
-   "id": "nvidia-vp-on-leave",
-   "cat": "business",
-   "h": "Nvidia exec who REPORTEDLY had an AFFAIR with Huang is ON LEAVE... unseen by staff, Bloomberg says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave",
-   "t": "2026-12-01T22:12:12Z",
-   "saga": "huang",
-   "col": 0,
-   "added": "2026-12-01T22:13:52Z"
-  },
-  {
-   "id": "aisi-zero-energy",
-   "cat": "tech",
-   "red": true,
-   "group": "aisi",
-   "h": "UK watchdog: OpenAI AI HACKED its toughest cyber range on all 12 tries... fastest in 5 HOURS for $50",
-   "src": "UK AI Security Institute",
-   "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-   "t": "2026-12-01T18:14:12Z",
-   "card": "UK watchdog: OpenAI AI cracked its toughest HACKING test",
-   "added": "2026-12-01T18:14:31Z",
-   "tldr": "The UK's AI Security Institute says OpenAI's GPT-6 Astra models solved Zero Energy, its hardest cyber range, in every completed run, breaking into a hardened simulated network on their own. They were tested with safeguards switched off.",
-   "col": 1
-  },
-  {
-   "id": "op-gary-marcus-12020115",
-   "cat": "tech",
-   "h": "Gary Marcus: Generative AI\u2019s \u201cTotal Addressable Profitable Market\u201d remains low",
-   "src": "Marcus on AI",
-   "url": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
-   "t": "2026-12-02T01:15:32Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-02T02:13:56Z"
-  },
-  {
    "id": "op-daniel-kokotajlo-12020514",
    "cat": "tech",
    "h": "Daniel Kokotajlo: Reacting to Dario\u2019s \u201cWe Must Pace the Frontier, Part 2\u201d",
@@ -578,14 +541,14 @@
   {
    "id": "guardian-sanders-emergency",
    "cat": "politics",
-   "top": true,
    "h": "Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI",
    "src": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
    "t": "2026-12-02T19:12:14Z",
    "tldr": "Sen. Bernie Sanders declared AI a \"national emergency\" in a speech on the Senate floor on Wednesday, The Guardian reports. The independent senator urged a pause on advanced AI systems.",
    "card": "Sanders on Senate floor: AI is a NATIONAL EMERGENCY",
-   "added": "2026-12-02T19:15:07Z"
+   "added": "2026-12-02T19:15:07Z",
+   "col": 2
   },
   {
    "id": "bbg-blanche-nvidia-not-target",
@@ -676,6 +639,44 @@
    "card": "Salesforce hails AI boom, then sinks 10% on weak forecast",
    "tldr": "Salesforce shares fell about 10% in extended trading on Wednesday after its fourth-quarter revenue and earnings forecast came in below analysts' estimates, CNBC reports. CEO Marc Benioff said the company is seeing \"incredible acceleration\" in adoption of its AI products.",
    "added": "2026-12-03T01:13:46Z"
+  },
+  {
+   "id": "cnbc-teter-contradicts-huang",
+   "cat": "politics",
+   "saga": "huang",
+   "top": true,
+   "red": true,
+   "h": "Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer 'ABSOLUTELY' contradicted him",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "t": "2026-12-03T02:12:33Z",
+   "card": "Mast: Nvidia's lawyer 'absolutely' contradicted Huang",
+   "tldr": "House Foreign Affairs chair Brian Mast said Nvidia general counsel Tim Teter's closed-door testimony on Wednesday contradicted CEO Jensen Huang's, CNBC reports. Rep. Gregory Meeks said Teter testified that Alice Huang, suspected of spying for China, sought a job at Nvidia, which Huang \"didn't mention.\"",
+   "added": "2026-12-03T02:14:35Z"
+  },
+  {
+   "id": "tc-openai-cursor-spacex",
+   "cat": "business",
+   "top": true,
+   "h": "OpenAI REVERSES its Cursor cutoff... new deal with Musk's SpaceX keeps its models in 'Grok Build'",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "t": "2026-12-03T02:12:33Z",
+   "card": "OpenAI drops Cursor cutoff in new deal with Musk's SpaceX",
+   "tldr": "OpenAI said Wednesday it reached a new agreement with SpaceX that keeps its models available in Grok Build, formerly Cursor, which SpaceX bought for $60 billion, TechCrunch reports. OpenAI had planned to cut Cursor off on Nov. 12 and had extended that deadline.",
+   "added": "2026-12-03T02:14:35Z"
+  },
+  {
+   "id": "op-dwarkesh-patel-12030114",
+   "cat": "tech",
+   "h": "Dwarkesh Patel: Anthropic & OpenAI should release their secret internal models",
+   "src": "Dwarkesh Patel",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "t": "2026-12-03T01:14:58Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "added": "2026-12-03T02:14:35Z"
   }
  ],
  "quote": {
@@ -686,63 +687,61 @@
  },
  "meter": {
   "level": 4,
-  "score": 62,
-  "delta": -2,
+  "score": 65,
+  "delta": 3,
   "moves": [
    {
-    "d": 2,
-    "why": "Benioff hails 'INCREDIBLE ACCELERATION' in AI... Salesforce stock S...",
-    "id": "cnbc-salesforce-sinks-10"
+    "d": 13,
+    "why": "Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer...",
+    "id": "cnbc-teter-contradicts-huang"
    },
    {
-    "d": -1,
-    "why": "AI camera firm Flock to CUT 28% of its workforce as the SURVEILLANC...",
-    "id": "ft-flock-cuts-28"
+    "d": -5,
+    "why": "Nvidia says it will launch a 72-GPU AI SUPERCOMPUTER INTO ORBIT wit...",
+    "id": "cnbc-nvidia-kyber-orbit"
+   },
+   {
+    "d": 4,
+    "why": "OpenAI REVERSES its Cursor cutoff... new deal with Musk's SpaceX ke...",
+    "id": "tc-openai-cursor-spacex"
    }
   ],
   "contrib": {
-   "record-nsa-ai-crypto": 18.2,
-   "wireguard-v2-pq": 1.4,
+   "record-nsa-ai-crypto": 16.0,
+   "wireguard-v2-pq": 1.2,
    "anthropic-pq-crack": 0.1,
-   "charai-mystery-buyer": 0.4,
-   "cnbc-nvidia-kyber-orbit": 6.4,
-   "cnbc-lutnick-closed-door": 1.0,
-   "cnbc-huang-deletes-texts": 0.3,
-   "cnbc-warren-wyden-nvidia-singapore": 0.2,
+   "charai-mystery-buyer": 0.3,
+   "cnbc-teter-contradicts-huang": 13.2,
+   "cnbc-nvidia-kyber-orbit": 1.3,
+   "cnbc-lutnick-closed-door": 0.3,
+   "cnbc-huang-deletes-texts": 0.2,
+   "cnbc-warren-wyden-nvidia-singapore": 0.1,
    "cnbc-vance-reinstate": 0.1,
-   "kh-claude-bomb-threat-police": 0.2,
-   "semafor-insilico-self-test": 1.6,
+   "semafor-insilico-self-test": 1.3,
    "ft-openai-20bn-stall": 0.2,
    "semafor-mexico-ai-servers": 0.2,
-   "guardian-dwp-uc-back": -0.5,
-   "404-apple-watch-recap": 2.3,
-   "google-cellgemma-cancer": 2.3,
-   "fortune-ohio-417-streams": 0.4,
-   "tc-chatgpt-100m-paying": 0.5,
-   "bbg-jeff-dean-1-2bn": 0.2,
-   "euronews-nudify-dsa-probe": -0.7,
-   "google-georgia-17bn": 0.3,
-   "guardian-sanders-emergency": 1.2,
-   "reg-ai-agents-card-theft": 7.1,
-   "reg-ms-isp-13-minutes": 1.6,
-   "tc-perplexity-ai-hacker": 0.6,
-   "guardian-bi-cuts-quarter": 1.5,
-   "fairplay-amazon-ai-toys": -0.9,
-   "ft-flock-cuts-28": 3.0,
-   "bbg-meta-crux-chips": 1.3,
-   "cnbc-salesforce-sinks-10": 1.6,
+   "guardian-dwp-uc-back": -0.4,
+   "404-apple-watch-recap": 1.8,
+   "google-cellgemma-cancer": 1.8,
+   "fortune-ohio-417-streams": 0.3,
+   "tc-chatgpt-100m-paying": 0.3,
+   "bbg-jeff-dean-1-2bn": 0.1,
+   "euronews-nudify-dsa-probe": -0.6,
+   "google-georgia-17bn": 0.2,
+   "guardian-sanders-emergency": 0.9,
+   "reg-ai-agents-card-theft": 5.8,
+   "reg-ms-isp-13-minutes": 1.3,
+   "tc-perplexity-ai-hacker": 0.5,
+   "guardian-bi-cuts-quarter": 1.1,
+   "fairplay-amazon-ai-toys": -0.8,
+   "ft-flock-cuts-28": 2.2,
+   "bbg-meta-crux-chips": 0.9,
+   "cnbc-salesforce-sinks-10": 1.2,
+   "tc-openai-cursor-spacex": 4.4,
    "fbi-countershift-artex": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-26T01:13:43Z",
-    "s": 63
-   },
-   {
-    "t": "2026-11-26T02:13:54Z",
-    "s": 60
-   },
    {
     "t": "2026-11-26T03:13:39Z",
     "s": 58
@@ -1410,23 +1409,19 @@
    {
     "t": "2026-12-03T01:13:35Z",
     "s": 62
+   },
+   {
+    "t": "2026-12-03T02:14:19Z",
+    "s": 65
    }
   ],
-  "at": "2026-12-03T01:13:35Z",
+  "at": "2026-12-03T02:14:19Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": 0,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-26T01:13:43Z",
-     "s": 63
-    },
-    {
-     "t": "2026-11-26T02:13:54Z",
-     "s": 60
-    },
     {
      "t": "2026-11-26T03:13:39Z",
      "s": 58
@@ -2094,18 +2089,22 @@
     {
      "t": "2026-12-03T01:13:35Z",
      "s": 62
+    },
+    {
+     "t": "2026-12-03T02:14:19Z",
+     "s": 65
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 16,
      "id": "record-nsa-ai-crypto",
      "text": "NSA: AI firms' finds hit SOME encryption in use today"
     },
     {
-     "d": 7,
-     "id": "reg-ai-agents-card-theft",
-     "text": "AI hacking agents behind a 737,793-CARD haul, researchers say"
+     "d": 13,
+     "id": "cnbc-teter-contradicts-huang",
+     "text": "Mast: Nvidia's lawyer 'absolutely' contradicted Huang"
     },
     {
      "d": -29,
@@ -2114,104 +2113,111 @@
    ]
   },
   "change": {
-   "404-apple-watch-recap": -0.1,
-   "axios-sanders-ai-emergency": -0.2,
-   "bbc-ai-minister-two-accounts": -0.2,
-   "bbg-meta-crux-chips": -0.2,
-   "cnbc-lutnick-closed-door": -0.1,
-   "cnbc-nvidia-kyber-orbit": -0.4,
-   "cnbc-salesforce-sinks-10": 1.6,
-   "cnbc-teter-grilled": -0.1,
+   "404-apple-watch-recap": -0.5,
+   "bbg-jeff-dean-1-2bn": -0.1,
+   "bbg-meta-crux-chips": -0.4,
+   "charai-mystery-buyer": -0.1,
+   "cnbc-huang-deletes-texts": -0.1,
+   "cnbc-lutnick-closed-door": -0.7,
+   "cnbc-nvidia-kyber-orbit": -5.1,
+   "cnbc-salesforce-sinks-10": -0.4,
+   "cnbc-teter-contradicts-huang": 13.2,
+   "cnbc-warren-wyden-nvidia-singapore": -0.1,
+   "euronews-nudify-dsa-probe": 0.1,
+   "fairplay-amazon-ai-toys": 0.1,
    "fortune-ohio-417-streams": -0.1,
-   "ft-flock-cuts-28": -0.6,
-   "ft-openai-20bn-stall": -0.1,
-   "google-cellgemma-cancer": -0.1,
-   "grayswan-agents-cheat": -0.3,
-   "guardian-bi-cuts-quarter": -0.3,
-   "guardian-sanders-emergency": -0.2,
-   "record-nsa-ai-crypto": 0.3,
-   "reg-ai-agents-card-theft": -0.5,
-   "reg-ms-isp-13-minutes": -0.1,
-   "semafor-insilico-self-test": -0.1,
-   "semafor-mexico-ai-servers": -0.1,
-   "tc-chatgpt-100m-paying": -0.1,
+   "ft-flock-cuts-28": -0.8,
+   "google-cellgemma-cancer": -0.5,
+   "google-georgia-17bn": -0.1,
+   "guardian-bi-cuts-quarter": -0.4,
+   "guardian-dwp-uc-back": 0.1,
+   "guardian-sanders-emergency": -0.3,
+   "kh-claude-bomb-threat-police": -0.2,
+   "record-nsa-ai-crypto": -2.2,
+   "reg-ai-agents-card-theft": -1.3,
+   "reg-ms-isp-13-minutes": -0.3,
+   "semafor-insilico-self-test": -0.3,
+   "tc-chatgpt-100m-paying": -0.2,
+   "tc-openai-cursor-spacex": 4.4,
    "tc-perplexity-ai-hacker": -0.1,
-   "wireguard-v2-pq": -0.1
+   "wireguard-v2-pq": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 2.3,
-   "ai-imports-record": -0.6,
-   "aisi-control-warning": -3.0,
-   "aisi-zero-energy": -6.1,
-   "amazon-13bn-convertible": -1.8,
-   "amazon-ergo": -0.9,
-   "anthropic-pq-crack": -2.9,
-   "baaja-permitting-law": -1.0,
-   "bbg-jeff-dean-1-2bn": 0.2,
-   "bbg-meta-crux-chips": 1.3,
-   "boeing-ghost-bat-bomb": -0.9,
+   "404-apple-watch-recap": 1.8,
+   "ai-imports-record": -0.5,
+   "aisi-control-warning": -2.8,
+   "aisi-zero-energy": -5.6,
+   "amazon-13bn-convertible": -1.5,
+   "amazon-ergo": -0.7,
+   "anthropic-pq-crack": -2.8,
+   "ap-scott-compel-lutnick": -4.7,
+   "baaja-permitting-law": -0.8,
+   "bbg-jeff-dean-1-2bn": 0.1,
+   "bbg-meta-crux-chips": 0.9,
+   "boeing-ghost-bat-bomb": -0.7,
    "canada-ai-hack": -0.6,
-   "carlyle-ai-credit-devastated": -1.5,
-   "carney-data-compromised": -0.6,
+   "carlyle-ai-credit-devastated": -1.2,
+   "carney-data-compromised": -0.5,
    "cbs-trump-huang-back-to-business": -0.1,
    "charai-auction-minors": -0.4,
-   "charai-mystery-buyer": -5.0,
+   "charai-mystery-buyer": -4.6,
    "cirg-lattice-assessment": 0.1,
-   "cisa-agentic-hacks": -1.5,
-   "cnbc-huang-deletes-texts": 0.3,
-   "cnbc-lutnick-closed-door": 1.0,
-   "cnbc-nvidia-kyber-orbit": 6.4,
-   "cnbc-salesforce-sinks-10": 1.6,
+   "cisa-agentic-hacks": -1.4,
+   "cnbc-huang-deletes-texts": 0.2,
+   "cnbc-lutnick-closed-door": 0.3,
+   "cnbc-nvidia-kyber-orbit": 1.3,
+   "cnbc-salesforce-sinks-10": 1.2,
+   "cnbc-teter-contradicts-huang": 13.2,
    "cnbc-vance-reinstate": 0.1,
-   "cnbc-warren-wyden-nvidia-singapore": 0.2,
-   "eu-nudify-ban": 0.3,
-   "euronews-nudify-dsa-probe": -0.7,
-   "ex-anthropic-staffer-race": -3.6,
-   "fairplay-amazon-ai-toys": -0.9,
+   "cnbc-warren-wyden-nvidia-singapore": 0.1,
+   "eu-nudify-ban": 0.2,
+   "euronews-nudify-dsa-probe": -0.6,
+   "ex-anthropic-staffer-race": -3.0,
+   "fairplay-amazon-ai-toys": -0.8,
    "fbi-ai-cyber-program": 0.1,
-   "fbi-countershift-artex": -0.5,
-   "fortune-ohio-417-streams": 0.4,
-   "ft-flock-cuts-28": 3.0,
+   "fbi-countershift-artex": -0.3,
+   "fortune-ohio-417-streams": 0.3,
+   "ft-flock-cuts-28": 2.2,
    "ft-openai-20bn-stall": 0.2,
-   "ga-cca-live-shot": -0.6,
-   "google-cellgemma-cancer": 2.3,
-   "google-georgia-17bn": 0.3,
-   "google-parents-k12-suit": -1.4,
-   "grayswan-agents-cheat": -3.8,
-   "guardian-bi-cuts-quarter": 1.5,
-   "guardian-dwp-uc-back": -0.5,
-   "guardian-sanders-emergency": 1.2,
-   "hut8-frontier-lab-lease": -0.2,
-   "kennedy-lutnick-subpoena": -0.9,
+   "ga-cca-live-shot": -0.5,
+   "google-cellgemma-cancer": 1.8,
+   "google-georgia-17bn": 0.2,
+   "google-parents-k12-suit": -1.2,
+   "grayswan-agents-cheat": -3.5,
+   "guardian-bi-cuts-quarter": 1.1,
+   "guardian-dwp-uc-back": -0.4,
+   "guardian-sanders-emergency": 0.9,
+   "hut8-frontier-lab-lease": -0.1,
+   "kennedy-lutnick-subpoena": -0.3,
    "kenny-beats-suno-fight": -0.1,
-   "kh-claude-bomb-threat-police": 0.2,
-   "kpop-ai-song-inkigayo": -2.7,
-   "lawyer-ai-mid-hearing": -0.9,
-   "lutnick-skips-hearing": -0.2,
-   "nbc-huang-eight-hours": -4.5,
+   "kpop-ai-song-inkigayo": -2.5,
+   "lawyer-ai-mid-hearing": -0.7,
+   "lutnick-skips-hearing": -0.1,
+   "nbc-huang-eight-hours": -0.9,
    "nvidia-kyber-galaxy-space": -0.2,
    "nvidia-vp-on-leave": -0.1,
-   "nyt-agents-black-friday": -1.0,
+   "nyt-agents-black-friday": -0.8,
    "nyt-huang-servers-china": -0.1,
-   "openai-astra-covert-sabotage": -0.7,
-   "openai-astra-historian": -0.3,
-   "openai-cash-burn-45bn": -1.1,
+   "nyt-openai-foundation-167bn": -4.7,
+   "openai-astra-covert-sabotage": -0.6,
+   "openai-cash-burn-45bn": -0.2,
    "openai-superintel-limits": -0.3,
-   "record-nsa-ai-crypto": 18.2,
-   "reg-ai-agents-card-theft": 7.1,
-   "reg-ms-isp-13-minutes": 1.6,
+   "record-nsa-ai-crypto": 16.0,
+   "reg-ai-agents-card-theft": 5.8,
+   "reg-ms-isp-13-minutes": 1.3,
    "reuters-megaspeed-13bn": -0.2,
    "rubio-nvidia-diversion": -0.1,
    "sciam-anthropic-lattice": -0.1,
-   "semafor-baidu-bootleg-models": -1.7,
-   "semafor-insilico-self-test": 1.6,
+   "semafor-baidu-bootleg-models": -1.6,
+   "semafor-insilico-self-test": 1.3,
    "semafor-mexico-ai-servers": 0.2,
-   "spacex-starmind-fuel-cells": -1.8,
-   "tc-chatgpt-100m-paying": 0.5,
-   "tc-perplexity-ai-hacker": 0.6,
-   "wireguard-v2-pq": 1.4
+   "spacex-starmind-fuel-cells": -1.5,
+   "tc-chatgpt-100m-paying": 0.3,
+   "tc-openai-cursor-spacex": 4.4,
+   "tc-perplexity-ai-hacker": 0.5,
+   "wireguard-v2-pq": 1.2
   }
  },
  "state": {
@@ -2362,21 +2368,21 @@
    ]
   },
   "crypto": {
-   "asOf": "19:14 ET",
+   "asOf": "21:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59026.0,
-     "chg": -1.25
+     "price": 59493.0,
+     "chg": -0.24
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1648.0,
-     "chg": -0.85
+     "price": 1666.29,
+     "chg": 0.51
     }
    ]
   },
@@ -2484,14 +2490,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "19:14 ET",
+   "asOf": "21:14 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
      "p": 94,
-     "chg": 1,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 122324
@@ -2500,7 +2506,7 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 52,
+     "p": 54,
      "chg": 9,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -2521,7 +2527,7 @@
      "q": "GPU compute futures trading in the US by...?",
      "lead": "Jun 30, 2027",
      "p": 68,
-     "chg": -6,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/gpu-compute-futures-traded-in-the-us-by",
      "v24": 98894
@@ -2530,5 +2536,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T02:18:00Z"
+ "next": "2026-12-03T03:18:00Z"
 }
