@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 21:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 2, 2026, 22:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,17 @@ Updated Wednesday, December 2, 2026, 21:14 ET. Every headline links to the origi
 
 ## Top stories
 
-- [Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer 'ABSOLUTELY' contradicted him](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
+- [Huang to tell Senate: 'I made SERIOUS MISTAKES in my personal life... I am DEEPLY SORRY'](https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/) (CBS News)
 - [OpenAI REVERSES its Cursor cutoff... new deal with Musk's SpaceX keeps its models in 'Grok Build'](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/) (TechCrunch)
 - [Amazon PULLS most AI CHATBOT TOYS for kids after safety tests... sellers now need PRE-APPROVAL](https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/) (Fairplay)
 - [AUTONOMOUS AI HACKER tried to hijack Perplexity's Bedrock account... Perplexity: we FOUGHT IT OFF](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/) (TechCrunch · Company claim)
 
 ## All stories (newest first)
 
+- [Nvidia's own top lawyer had RESERVATIONS about Huang's RETURN as CEO, Democratic lawmaker says...](https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says) (Bloomberg)
+- [Korea's TOP SCORER on the tax accountant exam admitted CHEATING with a HIDDEN CAMERA and AI... now faces ARREST hearing](https://www.koreaherald.com/article/10957923) (Korea Herald)
+- [China CRACKS DOWN on a flood of 'VULGAR' and 'HOMOGENEOUS' AI MICRODRAMAS... hundreds of thousands launched in under a year](https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas) (The Guardian)
+- [Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer 'ABSOLUTELY' contradicted him](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
 - [Dwarkesh Patel: Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) (Dwarkesh Patel · Opinion)
 - [Benioff hails 'INCREDIBLE ACCELERATION' in AI... Salesforce stock SINKS 10% on a weak forecast anyway](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) (CNBC)
 - [Lutnick U-TURNS on the Nvidia grilling: 'You guys want a PUBLIC hearing? I have NOTHING TO HIDE. See you on the 17th! LFG!!!'](https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html) (CNBC)
@@ -57,11 +61,7 @@ Updated Wednesday, December 2, 2026, 21:14 ET. Every headline links to the origi
 - [Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION'](https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html) (CNBC)
 - [DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING suspect Megaspeed... Nvidia a WITNESS, not the target, source says](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280) (NBC News)
 - [Huawei starts RENTING its flagship Ascend 950 AI clusters... superpods of up to 8,192 chips, while Nvidia's can't (officially) get in](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893) (The Register)
-- [OpenAI's NONPROFIT is now the LARGEST U.S. CHARITY... worth $167 BILLION, tax filing shows](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html) (New York Times)
-- [Senate Banking chair Tim Scott 'PREPARED TO COMPEL' Lutnick to testify... 'The American people DESERVE ANSWERS'](https://abcnews.com/Business/wireStory/gop-senate-chair-floats-subpoena-after-lutnick-backs-138585554) (AP (ABC News))
-- [HUANG GRILLED FOR 8+ HOURS... Jeffries: he 'has not been as FORTHCOMING as I think we would have liked'](https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061) (NBC News)
 - [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
-- [Bankrupt Character.AI picks MYSTERY BUYER for 21M users' chats... $10M bidder formed a DAY before](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) (TechCrunch)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Wednesday, December 2, 2026, 21:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- NSA: AI firms' finds hit SOME encryption in use today (+16)
-- Mast: Nvidia's lawyer 'absolutely' contradicted Huang (+13)
+- NSA: AI firms' finds hit SOME encryption in use today (+15)
+- Huang to senators: 'I am deeply sorry' (+13)
 - Older stories cooling off (-29)
 
-Last 24 hours: 62 at 00:13 ET, 56 at 03:13 ET, 61 at 06:13 ET, 64 at 09:15 ET, 59 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 65 at 21:14 ET.
+Last 24 hours: 57 at 01:14 ET, 54 at 04:14 ET, 61 at 07:15 ET, 65 at 10:14 ET, 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET, 66 at 22:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
