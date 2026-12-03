@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-03T22:13:28Z",
+ "updated": "2026-12-03T23:14:08Z",
  "stories": [
+  {
+   "id": "cnbc-warren-doj-referral",
+   "cat": "politics",
+   "h": "Warren moves toward a CRIMINAL REFERRAL of Huang: he 'DEMONSTRABLY LIED to Congress'... calls it 'a FELONY'",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "t": "2026-12-03T23:11:47Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "shout": "WARREN: 'A FELONY'",
+   "card": "Warren: Huang 'demonstrably lied to Congress', a felony",
+   "added": "2026-12-03T15:14:50Z"
+  },
+  {
+   "id": "tc-trump-backs-huang-probe",
+   "cat": "politics",
+   "h": "Trump now backs a 'STRONG, TOUGH' probe of Huang... 'I want the TOTAL TRUTH to come out'",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+   "t": "2026-12-03T23:11:47Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "col": 0,
+   "added": "2026-12-03T23:14:21Z"
+  },
+  {
+   "id": "cnbc-tesla-spacex-christmas",
+   "cat": "business",
+   "h": "Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by CHRISTMAS, sources tell CNBC...",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "t": "2026-12-03T23:11:47Z",
+   "top": true,
+   "card": "Sources: Tesla and SpaceX racing to merge by Christmas",
+   "tldr": "Tesla and SpaceX are rushing to agree terms for a merger before Christmas, in \"heated negotiations\", people close to the situation told CNBC. SpaceX, which merged with Musk's xAI about four months ago, is valued at $1.9 trillion and Tesla at $1.7 trillion.",
+   "added": "2026-12-03T23:14:21Z"
+  },
   {
    "id": "ft-labs-triggered-encryption-alarm",
    "cat": "tech",
@@ -49,9 +86,9 @@
    "group": "huang-hearing",
    "saga": "huang",
    "stack": [
+    "cnbc-warren-doj-referral",
     "wapo-gallego-sold-out",
-    "cbs-commerce-cases-died",
-    "semafor-nvidia-board-subpoenas"
+    "cbs-commerce-cases-died"
    ],
    "img": {
     "src": "img/jensen-huang.jpg",
@@ -213,9 +250,9 @@
    "t": "2026-12-03T18:11:53Z",
    "group": "huang-hearing",
    "saga": "huang",
-   "shout": "BOARD SUBPOENAS NEXT?",
    "tldr": "Senate Banking Chair Tim Scott said he and ranking Democrat Elizabeth Warren are aligned on considering subpoenas for Nvidia's full board after Jensen Huang's testimony, Semafor reports. Scott suggested board testimony could be compelled in 2027 and said they would settle a path forward in the next few weeks.",
-   "added": "2026-12-03T18:14:19Z"
+   "added": "2026-12-03T18:14:19Z",
+   "col": 0
   },
   {
    "id": "bbg-cognition-78bn",
@@ -283,7 +320,7 @@
    "card": "DeepSeek may stop open-sourcing its most dangerous AI",
    "tldr": "DeepSeek published a policy saying it may withhold its most advanced models from public download unless a \"red-line\" risk assessment shows a documented \"margin of safety,\" Reuters reports. The red lines cover cyberattacks, chemical and biological threats, harmful manipulation and AI escaping human control.",
    "added": "2026-12-03T16:16:48Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "ap-prosecutors-chatbot-guns",
@@ -466,17 +503,6 @@
    "col": 2
   },
   {
-   "id": "bbg-chip-loan-stalls",
-   "cat": "business",
-   "h": "$3.1 BILLION AI chip loan STALLS with lenders... despite an Nvidia BACKSTOP",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
-   "t": "2026-12-03T04:12:22Z",
-   "notldr": "Bloomberg page blocked (403); ran from the feed headline and summary under the blocked-page rule",
-   "col": 1,
-   "added": "2026-12-03T04:13:45Z"
-  },
-  {
    "id": "cbs-huang-senate-sorry",
    "cat": "politics",
    "saga": "huang",
@@ -520,31 +546,6 @@
    "added": "2026-12-02T23:13:41Z"
   },
   {
-   "id": "reg-ms-isp-13-minutes",
-   "cat": "tech",
-   "group": "ai-hacks",
-   "h": "Hackers using AI AGENTS spread across an ISP's servers in 13 MINUTES, Microsoft says... SEVEN more victims suspected",
-   "src": "The Register",
-   "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
-   "t": "2026-12-02T23:13:15Z",
-   "tldr": "Microsoft says intruders using the CyberStrikeAI agentic framework broke into an unnamed internet provider, queried subscriber records within about seven minutes and planted web shells on three more servers within 13. It suspects AI tools in seven other intrusions, including a government body and a rail operator, The Register reports.",
-   "col": 1,
-   "card": "AI-armed hackers spread through an ISP in 13 MINUTES",
-   "added": "2026-12-02T23:13:41Z"
-  },
-  {
-   "id": "ft-flock-cuts-28",
-   "cat": "business",
-   "h": "AI camera firm Flock to CUT 28% of its workforce as the SURVEILLANCE BACKLASH takes its toll...",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
-   "t": "2026-12-02T23:13:15Z",
-   "notldr": "FT page paywalled and Guardian page blocked to our tools; ran from the FT and Guardian feed headlines and summaries",
-   "col": 2,
-   "card": "AI camera firm Flock to CUT 28% of staff, FT says",
-   "added": "2026-12-02T23:13:41Z"
-  },
-  {
    "id": "bbc-clay-riemann-prize",
    "cat": "tech",
    "h": "Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize",
@@ -554,7 +555,7 @@
    "card": "Clay Institute unsure Claude-aided Riemann crack wins $1M",
    "notldr": "BBC page blocked to our tools; ran from the BBC feed headline and summary",
    "added": "2026-12-02T08:14:04Z",
-   "col": 0
+   "col": 1
   },
   {
    "id": "nm-sues-musk-grok",
@@ -733,44 +734,45 @@
  },
  "meter": {
   "level": 4,
-  "score": 70,
-  "delta": -1,
+  "score": 68,
+  "delta": -2,
   "moves": [
    {
-    "d": 6,
-    "why": "American Bar Association's website DOWN for over a WEEK... blames '...",
-    "id": "bleeping-aba-ai-attack"
+    "d": -2,
+    "why": "Huang now BELIEVES 'computers are being SMUGGLED with our chips in...",
+    "id": "pbs-huang-smuggled"
    },
    {
-    "d": -4,
-    "why": "AI AGENT hit an Amazon decoy server: 94 ACTIONS in 12.7 MINUTES......",
-    "id": "reg-aws-agent-honeypot"
+    "d": 1,
+    "why": "Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by...",
+    "id": "cnbc-tesla-spacex-christmas"
    },
    {
-    "d": -1,
-    "why": "OpenAI and Anthropic's PRIVATE DISCLOSURES set off the U.S. encrypt...",
-    "id": "ft-labs-triggered-encryption-alarm"
+    "d": 1,
+    "why": "WARREN: 'A FELONY'",
+    "id": "cnbc-warren-doj-referral"
    }
   ],
   "contrib": {
    "record-nsa-ai-crypto": 2.8,
    "wireguard-v2-pq": 0.1,
-   "bleeping-aba-ai-attack": 6.5,
-   "reg-aws-agent-honeypot": 1.3,
-   "reg-ai-agents-card-theft": 0.1,
-   "cnbc-huang-employee-affair": 13.5,
-   "pbs-huang-smuggled": 1.8,
-   "reg-nvidia-inc-ransom": 0.4,
-   "nbc-huang-affair-timeline": 0.4,
+   "bleeping-aba-ai-attack": 6.0,
+   "reg-aws-agent-honeypot": 1.2,
+   "cnbc-huang-employee-affair": 13.4,
+   "cnbc-warren-doj-referral": 1.0,
+   "nbc-huang-affair-timeline": 0.3,
+   "reg-nvidia-inc-ransom": 0.3,
    "cnbc-nvidia-iran-satellite": 0.3,
-   "semafor-nvidia-board-subpoenas": 0.2,
+   "pbs-huang-smuggled": 0.2,
+   "tc-trump-backs-huang-probe": 0.1,
+   "semafor-nvidia-board-subpoenas": 0.1,
    "cbs-commerce-cases-died": 0.1,
    "cnbc-trump-babe-ruth": 0.1,
    "cbs-huang-senate-sorry": 0.1,
+   "cnbc-teter-contradicts-huang": 0.1,
    "bbg-lutnick-subpoena": 0.1,
    "fortune-kennedy-elvis": 0.1,
    "wapo-gallego-sold-out": 0.1,
-   "cnbc-teter-contradicts-huang": 0.1,
    "unchained-drake-ai-ecdlp": 18.0,
    "ft-labs-triggered-encryption-alarm": -1.0,
    "ncsc-new-encryption-threat": 0.3,
@@ -782,27 +784,19 @@
    "fortune-nec-agent-division": 1.0,
    "euronews-macron-eight-ai": 0.1,
    "nyt-eu-meta-ai-scams": -0.5,
-   "engadget-charai-sold-32m": 0.2,
-   "reuters-deepseek-open-limits": 4.6,
-   "ap-prosecutors-chatbot-guns": 1.0,
-   "bbg-cognition-78bn": 0.5,
-   "bbg-waymo-140bn": 0.8,
-   "bbg-bukele-robot-dog-haiti": 5.2,
-   "pbs-trump-permitting-datacenters": 1.0,
-   "euronews-nudify-dsa-probe": -0.1,
+   "engadget-charai-sold-32m": 0.1,
+   "reuters-deepseek-open-limits": 4.2,
+   "ap-prosecutors-chatbot-guns": 0.8,
+   "bbg-cognition-78bn": 0.4,
+   "bbg-waymo-140bn": 0.7,
+   "bbg-bukele-robot-dog-haiti": 4.8,
+   "pbs-trump-permitting-datacenters": 0.8,
+   "cnbc-tesla-spacex-christmas": 1.3,
    "fairplay-amazon-ai-toys": -0.1,
    "guardian-china-ai-microdramas": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-26T22:14:16Z",
-    "s": 45
-   },
-   {
-    "t": "2026-11-26T23:13:59Z",
-    "s": 41
-   },
    {
     "t": "2026-11-27T00:14:29Z",
     "s": 46
@@ -1470,23 +1464,19 @@
    {
     "t": "2026-12-03T22:13:28Z",
     "s": 70
+   },
+   {
+    "t": "2026-12-03T23:14:08Z",
+    "s": 68
    }
   ],
-  "at": "2026-12-03T22:13:28Z",
+  "at": "2026-12-03T23:14:08Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 7,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-26T22:14:16Z",
-     "s": 45
-    },
-    {
-     "t": "2026-11-26T23:13:59Z",
-     "s": 41
-    },
     {
      "t": "2026-11-27T00:14:29Z",
      "s": 46
@@ -2154,6 +2144,10 @@
     {
      "t": "2026-12-03T22:13:28Z",
      "s": 70
+    },
+    {
+     "t": "2026-12-03T23:14:08Z",
+     "s": 68
     }
    ],
    "drivers": [
@@ -2163,12 +2157,12 @@
      "text": "Claim: AI found a no-quantum attack on Bitcoin's curve"
     },
     {
-     "d": 14,
+     "d": 13,
      "id": "cnbc-huang-employee-affair",
      "text": "Huang admits another affair, with a senior Nvidia employee"
     },
     {
-     "d": -25,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
@@ -2177,90 +2171,96 @@
    "ap-prosecutors-chatbot-guns": -0.2,
    "bbg-bukele-robot-dog-haiti": -0.4,
    "bbg-cognition-78bn": -0.1,
-   "bbg-waymo-140bn": -0.2,
-   "bleeping-aba-ai-attack": 6.5,
-   "cnbc-huang-employee-affair": -0.2,
-   "fortune-nec-agent-division": -0.1,
-   "ft-china-robot-intimacy": -0.1,
-   "ft-labs-triggered-encryption-alarm": -1.0,
-   "ncsc-new-encryption-threat": -0.6,
+   "bbg-waymo-140bn": -0.1,
+   "bleeping-aba-ai-attack": -0.5,
+   "cnbc-huang-employee-affair": -0.1,
+   "cnbc-tesla-spacex-christmas": 1.3,
+   "cnbc-warren-doj-referral": 1.0,
+   "engadget-charai-sold-32m": -0.1,
+   "euronews-nudify-dsa-probe": 0.1,
+   "nbc-huang-affair-timeline": -0.1,
+   "pbs-huang-smuggled": -1.6,
    "pbs-trump-permitting-datacenters": -0.2,
-   "record-nsa-ai-crypto": -0.1,
-   "reg-aws-agent-honeypot": -4.2,
-   "reg-nvidia-inc-ransom": 0.4,
-   "reuters-deepseek-open-limits": -0.3
+   "reg-ai-agents-card-theft": -0.1,
+   "reg-aws-agent-honeypot": -0.1,
+   "reg-nvidia-inc-ransom": -0.1,
+   "reuters-deepseek-open-limits": -0.4,
+   "semafor-nvidia-board-subpoenas": -0.1,
+   "tc-trump-backs-huang-probe": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": -3.3,
-   "aisi-zero-energy": -0.6,
-   "anthropic-pq-crack": -0.2,
-   "ap-prosecutors-chatbot-guns": 1.0,
-   "axios-sanders-ai-emergency": -0.3,
-   "bbc-ai-minister-two-accounts": -0.3,
-   "bbc-clay-riemann-prize": -0.2,
+   "404-apple-watch-recap": -2.8,
+   "aisi-zero-energy": -0.5,
+   "anthropic-pq-crack": -0.1,
+   "ap-prosecutors-chatbot-guns": 0.8,
+   "axios-sanders-ai-emergency": -0.2,
+   "bbc-ai-minister-two-accounts": -0.2,
    "bbg-blanche-nvidia-not-target": -0.1,
-   "bbg-bukele-robot-dog-haiti": 5.2,
-   "bbg-cognition-78bn": 0.5,
-   "bbg-jeff-dean-1-2bn": -0.4,
+   "bbg-bukele-robot-dog-haiti": 4.8,
+   "bbg-cognition-78bn": 0.4,
+   "bbg-jeff-dean-1-2bn": -0.3,
    "bbg-lutnick-subpoena": 0.1,
-   "bbg-waymo-140bn": 0.8,
-   "bleeping-aba-ai-attack": 6.5,
+   "bbg-waymo-140bn": 0.7,
+   "bleeping-aba-ai-attack": 6.0,
    "cbs-commerce-cases-died": 0.1,
    "cbs-huang-senate-sorry": 0.1,
-   "charai-mystery-buyer": -0.5,
+   "charai-mystery-buyer": -0.4,
    "cnbc-btc-two-year-low": 0.3,
    "cnbc-cyber-stocks-pq-surge": 0.1,
-   "cnbc-huang-deletes-texts": -0.9,
-   "cnbc-huang-employee-affair": 13.5,
+   "cnbc-huang-deletes-texts": -0.8,
+   "cnbc-huang-employee-affair": 13.4,
    "cnbc-nvidia-iran-satellite": 0.3,
+   "cnbc-nvidia-kyber-orbit": -7.9,
+   "cnbc-tesla-spacex-christmas": 1.3,
    "cnbc-teter-contradicts-huang": 0.1,
    "cnbc-teter-grilled": -0.1,
    "cnbc-trump-babe-ruth": 0.1,
    "cnbc-vance-reinstate": -0.1,
-   "cnbc-warren-wyden-nvidia-singapore": -4.0,
+   "cnbc-warren-doj-referral": 1.0,
+   "cnbc-warren-wyden-nvidia-singapore": -0.3,
    "coindesk-btc-quantum-plunge": 0.2,
-   "engadget-charai-sold-32m": 0.2,
+   "engadget-charai-sold-32m": 0.1,
    "euronews-macron-eight-ai": 0.1,
    "euronews-nudify-dsa-probe": 0.8,
-   "fairplay-amazon-ai-toys": -0.1,
+   "fairplay-amazon-ai-toys": 0.8,
    "fbi-countershift-artex": 0.1,
    "fortune-kennedy-elvis": 0.1,
    "fortune-nec-agent-division": 1.0,
-   "fortune-ohio-417-streams": -0.8,
+   "fortune-ohio-417-streams": -0.6,
+   "ft-flock-cuts-28": -4.7,
    "ft-labs-triggered-encryption-alarm": -1.0,
-   "ft-openai-20bn-stall": -0.5,
-   "google-cellgemma-cancer": -3.3,
-   "google-georgia-17bn": -0.5,
-   "grayswan-agents-cheat": -0.4,
-   "guardian-bi-cuts-quarter": -3.2,
+   "ft-openai-20bn-stall": -0.4,
+   "google-cellgemma-cancer": -2.8,
+   "google-georgia-17bn": -0.4,
+   "grayswan-agents-cheat": -0.3,
+   "guardian-bi-cuts-quarter": -2.3,
    "guardian-china-ai-microdramas": -0.2,
-   "guardian-dwp-uc-back": 0.7,
-   "guardian-sanders-emergency": -2.5,
-   "hill-tillis-lutnick-resign": -0.1,
-   "kh-claude-bomb-threat-police": -0.4,
-   "kpop-ai-song-inkigayo": -0.3,
-   "nbc-huang-affair-timeline": 0.4,
+   "guardian-dwp-uc-back": 0.6,
+   "guardian-sanders-emergency": -1.9,
+   "kh-claude-bomb-threat-police": -0.3,
+   "nbc-huang-affair-timeline": 0.3,
    "ncsc-new-encryption-threat": 0.3,
    "nyt-eu-meta-ai-scams": -0.5,
    "openai-joint-pq-statement": 0.1,
-   "pbs-huang-smuggled": 1.8,
-   "pbs-trump-permitting-datacenters": 1.0,
-   "record-nsa-ai-crypto": -11.9,
-   "reg-ai-agents-card-theft": 0.1,
-   "reg-aws-agent-honeypot": 1.3,
-   "reg-nvidia-inc-ransom": 0.4,
-   "reuters-deepseek-open-limits": 4.6,
+   "pbs-huang-smuggled": 0.2,
+   "pbs-trump-permitting-datacenters": 0.8,
+   "record-nsa-ai-crypto": -10.1,
+   "reg-aws-agent-honeypot": 1.2,
+   "reg-ms-isp-13-minutes": -7.9,
+   "reg-nvidia-inc-ransom": 0.3,
+   "reuters-deepseek-open-limits": 4.2,
    "reuters-nsa-significant-threat": 0.1,
-   "semafor-insilico-self-test": -2.4,
-   "semafor-mexico-ai-servers": -0.5,
-   "semafor-nvidia-board-subpoenas": 0.2,
-   "tc-chatgpt-100m-paying": -1.0,
-   "tc-perplexity-ai-hacker": -9.3,
+   "semafor-insilico-self-test": -2.0,
+   "semafor-mexico-ai-servers": -0.4,
+   "semafor-nvidia-board-subpoenas": 0.1,
+   "tc-chatgpt-100m-paying": -0.7,
+   "tc-perplexity-ai-hacker": -1.9,
+   "tc-trump-backs-huang-probe": 0.1,
    "unchained-drake-ai-ecdlp": 18.0,
    "wapo-gallego-sold-out": 0.1,
-   "wireguard-v2-pq": 0.1
+   "wireguard-v2-pq": -1.7
   }
  },
  "state": {
@@ -2579,5 +2579,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T23:18:00Z"
+ "next": "2026-12-04T00:18:00Z"
 }
