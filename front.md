@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,11 @@ Updated Thursday, December 3, 2026, 13:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Senate panel votes to SUBPOENA Lutnick if he BACKS OUT of his Dec. 17 Nvidia testimony...](https://www.bloomberg.com/news/articles/2026-12-03/lawmakers-vow-to-subpoena-lutnick-if-he-backs-out-of-testimony) (Bloomberg)
+- ['Do you think ELVIS is still alive?': Sen. Kennedy MOCKS Huang's claim the suspected spy 'did not raise a RED FLAG'...](https://fortune.com/2026/12/03/jensen-huang-senate-hearing-kennedy-elvis-alice-huang-nvidia/) (Fortune)
+- [Huang now BELIEVES 'computers are being SMUGGLED with our chips in it'... a SHIFT from earlier in his own testimony](https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled) (PBS NewsHour)
+- [Gallego to Huang: 'You SOLD OUT your country'... and warns of PROSECUTION if his testimony proves UNTRUE](https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/) (Washington Post)
+- [Jordan Schneider: If US AI slows down, what happens to Chinese AI?](https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens) (ChinaTalk · Opinion)
 - [Senate eyes SUBPOENAS for Nvidia's ENTIRE BOARD... GOP chair Scott says he and Warren are ALIGNED](https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members) (Semafor)
 - [AI coder Cognition valued at $78 BILLION... raises more than $3 BILLION, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round) (Bloomberg)
 - [AI AGENT hit an Amazon decoy server: 94 ACTIONS in 12.7 MINUTES... hunting for CREDENTIALS and a Bedrock key, AWS says](https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115) (The Register · Company claim)
@@ -55,32 +60,27 @@ Updated Thursday, December 3, 2026, 13:14 ET. Every headline links to the origin
 - [Amazon PULLS most AI CHATBOT TOYS for kids after safety tests... sellers now need PRE-APPROVAL](https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/) (Fairplay)
 - [Warren, Wyden ask: did Nvidia change its accounting to CONCEAL sales to a suspected chip SMUGGLER?...](https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html) (CNBC)
 - [AUTONOMOUS AI HACKER tried to hijack Perplexity's Bedrock account... Perplexity: we FOUGHT IT OFF](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/) (TechCrunch · Company claim)
-- [Business Insider to cut a QUARTER of its staff as AI disrupts web traffic... its THIRD round of cuts this year](https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai) (The Guardian)
 - [Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI](https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech) (The Guardian)
-- [AG Blanche: Nvidia is NOT the TARGET of any DOJ probe into illegal chip sales...](https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says) (Bloomberg)
-- [Scott Aaronson: Two podcasts about the quasi-cryptocalypse!](https://scottaaronson.blog/?p=10425) (Shtetl-Optimized · Opinion)
-- [U.S. spy agencies: AI firms disclosed 'DISCOVERIES' that hit the security of SOME ENCRYPTION in use TODAY... NSA says 'IMMEDIATELY ACCELERATE' the switch](https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance) (The Record)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
-- [Google drops $17 BILLION on a new Georgia data center campus... and pays to help locals with their POWER BILLS](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/) (Google)
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
 
 ## Quote of the Day
 
-> “Artificial intelligence poses an unprecedented threat to our economy, our society and the future of humanity. It is a national emergency.”
-> — Sen. Bernie Sanders (I-Vt.), announcing his Senate floor speech demanding a pause on advanced AI ([source](https://www.upi.com/Top_News/US/2026/12/02/Sanders-call-national-emergency-over-rapid-AI-development/1781796231060))
+> “I don't mean any disrespect, but do you think Elvis is still alive?”
+> — Sen. John Kennedy (R-La.), to Nvidia CEO Jensen Huang, after Huang said his relationship with a suspected Chinese spy never raised a red flag ([source](https://fortune.com/2026/12/03/jensen-huang-senate-hearing-kennedy-elvis-alice-huang-nvidia/))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- Huang: affair with suspected spy ran into 2026, never disclosed (+17)
-- UK confirms new threat to encryption in use today (+11)
-- Older stories cooling off (-26)
+- Huang: affair with suspected spy ran into 2026, never disclosed (+18)
+- AI agent ran 94 hacking moves in 12.7 minutes, AWS says (+8)
+- Older stories cooling off (-28)
 
-Last 24 hours: 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET, 69 at 13:14 ET.
+Last 24 hours: 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET, 66 at 02:14 ET, 63 at 05:15 ET, 66 at 08:14 ET, 65 at 11:14 ET, 65 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
