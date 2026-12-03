@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Thursday, December 3, 2026, 12:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Senate eyes SUBPOENAS for Nvidia's ENTIRE BOARD... GOP chair Scott says he and Warren are ALIGNED](https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members) (Semafor)
+- [AI coder Cognition valued at $78 BILLION... raises more than $3 BILLION, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round) (Bloomberg)
 - [AI AGENT hit an Amazon decoy server: 94 ACTIONS in 12.7 MINUTES... hunting for CREDENTIALS and a Bedrock key, AWS says](https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115) (The Register · Company claim)
 - [Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research](https://therecord.media/uk-cryptography-cyber-encryption) (The Record)
 - ['CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) (CBS News)
@@ -58,7 +60,6 @@ Updated Thursday, December 3, 2026, 12:14 ET. Every headline links to the origin
 - [AG Blanche: Nvidia is NOT the TARGET of any DOJ probe into illegal chip sales...](https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says) (Bloomberg)
 - [Scott Aaronson: Two podcasts about the quasi-cryptocalypse!](https://scottaaronson.blog/?p=10425) (Shtetl-Optimized · Opinion)
 - [U.S. spy agencies: AI firms disclosed 'DISCOVERIES' that hit the security of SOME ENCRYPTION in use TODAY... NSA says 'IMMEDIATELY ACCELERATE' the switch](https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance) (The Record)
-- [GOP Sen. Tillis: Lutnick should 'IMMEDIATELY RESIGN' if he 'can't handle' basic ACCOUNTABILITY and testify...](https://thehill.com/homenews/senate/6254410-tillis-lutnick-senate-banking-testimony/) (The Hill)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
 - [Google drops $17 BILLION on a new Georgia data center campus... and pays to help locals with their POWER BILLS](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/) (Google)
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
@@ -71,15 +72,15 @@ Updated Thursday, December 3, 2026, 12:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 11 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
 - Huang: affair with suspected spy ran into 2026, never disclosed (+17)
 - UK confirms new threat to encryption in use today (+11)
-- Older stories cooling off (-17)
+- Older stories cooling off (-26)
 
-Last 24 hours: 59 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 65 at 21:14 ET, 64 at 00:13 ET, 63 at 03:14 ET, 61 at 06:13 ET, 64 at 09:14 ET, 70 at 12:14 ET.
+Last 24 hours: 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET, 69 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

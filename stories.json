@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:14:26Z",
+ "updated": "2026-12-03T18:14:10Z",
  "stories": [
   {
    "id": "nbc-huang-affair-timeline",
@@ -15,7 +15,8 @@
    "saga": "huang",
    "stack": [
     "cnbc-warren-huang-bambi",
-    "cbs-commerce-cases-died"
+    "cbs-commerce-cases-died",
+    "semafor-nvidia-board-subpoenas"
    ],
    "img": {
     "src": "img/jensen-huang.jpg",
@@ -26,6 +27,31 @@
    "card": "Huang: affair with suspected spy ran into 2026, never disclosed",
    "tldr": "Jensen Huang told the Senate Banking Committee his sexual relationship with Alice Huang, whom U.S. intelligence believes is a Chinese asset, ran from late 2024 until earlier this year, NBC News reports. He said he did not disclose it to the government, saying \"My attorneys gave me that advice.\"",
    "added": "2026-12-03T17:14:30Z"
+  },
+  {
+   "id": "semafor-nvidia-board-subpoenas",
+   "cat": "politics",
+   "h": "Senate eyes SUBPOENAS for Nvidia's ENTIRE BOARD... GOP chair Scott says he and Warren are ALIGNED",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members",
+   "t": "2026-12-03T18:11:53Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "shout": "BOARD SUBPOENAS NEXT?",
+   "tldr": "Senate Banking Chair Tim Scott said he and ranking Democrat Elizabeth Warren are aligned on considering subpoenas for Nvidia's full board after Jensen Huang's testimony, Semafor reports. Scott suggested board testimony could be compelled in 2027 and said they would settle a path forward in the next few weeks.",
+   "added": "2026-12-03T18:14:19Z"
+  },
+  {
+   "id": "bbg-cognition-78bn",
+   "cat": "business",
+   "h": "AI coder Cognition valued at $78 BILLION... raises more than $3 BILLION, Bloomberg says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round",
+   "t": "2026-12-03T18:11:53Z",
+   "notldr": "Bloomberg page blocked; ran from Bloomberg's own feed headline and summary under the blocked-page rule",
+   "col": 2,
+   "card": "Bloomberg: AI coder Cognition now worth $78 billion",
+   "added": "2026-12-03T18:14:19Z"
   },
   {
    "id": "reg-aws-agent-honeypot",
@@ -421,19 +447,6 @@
    "col": 2
   },
   {
-   "id": "hill-tillis-lutnick-resign",
-   "cat": "politics",
-   "group": "lutnick",
-   "saga": "huang",
-   "h": "GOP Sen. Tillis: Lutnick should 'IMMEDIATELY RESIGN' if he 'can't handle' basic ACCOUNTABILITY and testify...",
-   "src": "The Hill",
-   "url": "https://thehill.com/homenews/senate/6254410-tillis-lutnick-senate-banking-testimony/",
-   "t": "2026-12-02T18:12:13Z",
-   "notldr": "The Hill page refused our fetcher (403); story run from The Hill's own feed summary under the blocked-page rule",
-   "col": 1,
-   "added": "2026-12-02T18:20:51Z"
-  },
-  {
    "id": "bbc-clay-riemann-prize",
    "cat": "tech",
    "h": "Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize",
@@ -704,60 +717,61 @@
  },
  "meter": {
   "level": 4,
-  "score": 70,
-  "delta": 5,
+  "score": 69,
+  "delta": -1,
   "moves": [
    {
-    "d": 17,
-    "why": "Huang TELLS SENATORS his affair with the suspected Chinese spy ran...",
-    "id": "nbc-huang-affair-timeline"
+    "d": 1,
+    "why": "AI coder Cognition valued at $78 BILLION... raises more than $3 BIL...",
+    "id": "bbg-cognition-78bn"
    },
    {
-    "d": 9,
+    "d": -1,
+    "why": "21 prosecutors DEMAND chatbots stop helping plan GUN VIOLENCE... ci...",
+    "id": "ap-prosecutors-chatbot-guns"
+   },
+   {
+    "d": -1,
     "why": "AI AGENT hit an Amazon decoy server: 94 ACTIONS in 12.7 MINUTES......",
     "id": "reg-aws-agent-honeypot"
-   },
-   {
-    "d": -8,
-    "why": "'CASES DIED' AT COMMERCE",
-    "id": "cbs-commerce-cases-died"
    }
   ],
   "contrib": {
    "404-apple-watch-recap": 0.3,
    "google-cellgemma-cancer": 0.3,
-   "nbc-huang-affair-timeline": 16.8,
-   "cbs-commerce-cases-died": 2.1,
+   "nbc-huang-affair-timeline": 16.7,
+   "cbs-commerce-cases-died": 2.0,
    "cnbc-nvidia-iran-satellite": 0.5,
+   "semafor-nvidia-board-subpoenas": 0.4,
    "cbs-huang-senate-sorry": 0.1,
    "cnbc-teter-contradicts-huang": 0.1,
-   "cnbc-warren-huang-bambi": 0.1,
    "cnbc-nvidia-kyber-orbit": 0.1,
+   "cnbc-warren-huang-bambi": 0.1,
    "record-nsa-ai-crypto": 3.7,
    "wireguard-v2-pq": 0.2,
-   "reg-aws-agent-honeypot": 9.0,
+   "reg-aws-agent-honeypot": 8.4,
    "reg-ai-agents-card-theft": 0.2,
    "reg-ms-isp-13-minutes": 0.1,
    "tc-perplexity-ai-hacker": 0.1,
-   "kh-tax-exam-ai-cheat": 0.2,
-   "guardian-china-ai-microdramas": -0.3,
-   "ncsc-new-encryption-threat": 10.9,
-   "cnbc-btc-two-year-low": 1.4,
+   "ncsc-new-encryption-threat": 10.7,
+   "cnbc-btc-two-year-low": 1.3,
    "coindesk-btc-quantum-plunge": 0.4,
    "openai-joint-pq-statement": 0.2,
    "cnbc-cyber-stocks-pq-surge": 0.2,
    "reuters-nsa-significant-threat": 0.1,
    "theblock-og-miners-wake": 0.1,
-   "fortune-nec-agent-division": 1.8,
-   "ft-china-robot-intimacy": 0.4,
-   "euronews-macron-eight-ai": 0.3,
+   "fortune-nec-agent-division": 1.7,
+   "ft-china-robot-intimacy": 0.3,
+   "euronews-macron-eight-ai": 0.2,
    "nyt-eu-meta-ai-scams": -0.7,
-   "engadget-charai-sold-32m": 0.5,
-   "reuters-deepseek-open-limits": 8.0,
-   "ap-prosecutors-chatbot-guns": 3.1,
+   "engadget-charai-sold-32m": 0.4,
+   "reuters-deepseek-open-limits": 7.5,
+   "ap-prosecutors-chatbot-guns": 2.5,
+   "bbg-cognition-78bn": 1.3,
    "guardian-dwp-uc-back": -0.1,
    "euronews-nudify-dsa-probe": -0.1,
-   "fairplay-amazon-ai-toys": -0.2
+   "fairplay-amazon-ai-toys": -0.2,
+   "guardian-china-ai-microdramas": -0.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1432,13 +1446,17 @@
    {
     "t": "2026-12-03T17:14:18Z",
     "s": 70
+   },
+   {
+    "t": "2026-12-03T18:14:10Z",
+    "s": 69
    }
   ],
-  "at": "2026-12-03T17:14:18Z",
+  "at": "2026-12-03T18:14:10Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 11,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
     {
@@ -2112,6 +2130,10 @@
     {
      "t": "2026-12-03T17:14:18Z",
      "s": 70
+    },
+    {
+     "t": "2026-12-03T18:14:10Z",
+     "s": 69
     }
    ],
    "drivers": [
@@ -2126,102 +2148,90 @@
      "text": "UK confirms new threat to encryption in use today"
     },
     {
-     "d": -17,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-apple-watch-recap": -0.1,
-   "ap-prosecutors-chatbot-guns": -1.3,
-   "cbs-commerce-cases-died": -8.2,
-   "cbs-huang-senate-sorry": -0.1,
-   "cnbc-btc-two-year-low": -1.9,
-   "cnbc-cyber-stocks-pq-surge": -0.1,
-   "cnbc-nvidia-iran-satellite": -1.1,
-   "coindesk-btc-quantum-plunge": -0.1,
-   "decrypt-vitalik-vagueposting": -0.1,
-   "engadget-charai-sold-32m": -0.2,
+   "ap-prosecutors-chatbot-guns": -0.6,
+   "bbg-cognition-78bn": 1.3,
+   "cbs-commerce-cases-died": -0.1,
+   "cnbc-btc-two-year-low": -0.1,
+   "engadget-charai-sold-32m": -0.1,
    "euronews-macron-eight-ai": -0.1,
-   "euronews-nudify-dsa-probe": 0.1,
-   "fairplay-amazon-ai-toys": 0.1,
-   "fortune-nec-agent-division": -0.5,
+   "fortune-nec-agent-division": -0.1,
    "ft-china-robot-intimacy": -0.1,
-   "google-cellgemma-cancer": -0.1,
-   "guardian-china-ai-microdramas": 0.1,
-   "nbc-huang-affair-timeline": 16.8,
-   "ncsc-new-encryption-threat": -2.4,
-   "nyt-eu-meta-ai-scams": 0.1,
-   "openai-joint-pq-statement": -0.1,
-   "record-nsa-ai-crypto": -0.8,
-   "reg-ai-agents-card-theft": -1.0,
-   "reg-aws-agent-honeypot": 9.0,
-   "reg-ms-isp-13-minutes": -0.2,
-   "reuters-deepseek-open-limits": -2.3,
-   "reuters-nsa-significant-threat": -0.1,
-   "semafor-insilico-self-test": -0.3,
-   "tc-openai-cursor-spacex": -0.2
+   "guardian-china-ai-microdramas": -0.1,
+   "kh-tax-exam-ai-cheat": -0.2,
+   "nbc-huang-affair-timeline": -0.1,
+   "ncsc-new-encryption-threat": -0.2,
+   "reg-aws-agent-honeypot": -0.6,
+   "reuters-deepseek-open-limits": -0.5,
+   "semafor-nvidia-board-subpoenas": 0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": -6.0,
-   "aisi-control-warning": -0.6,
-   "aisi-zero-energy": -1.1,
-   "anthropic-pq-crack": -1.4,
-   "ap-prosecutors-chatbot-guns": 3.1,
-   "axios-sanders-ai-emergency": -1.1,
-   "bbc-ai-minister-two-accounts": -1.1,
-   "bbc-clay-riemann-prize": -0.7,
-   "bbg-jeff-dean-1-2bn": -1.4,
-   "caixin-deepseek-ascend-code": -0.5,
-   "cbs-commerce-cases-died": 2.1,
+   "404-apple-watch-recap": -4.7,
+   "aisi-control-warning": -0.4,
+   "aisi-zero-energy": -0.9,
+   "anthropic-pq-crack": -0.3,
+   "ap-prosecutors-chatbot-guns": 2.5,
+   "axios-sanders-ai-emergency": -0.7,
+   "bbc-ai-minister-two-accounts": -0.7,
+   "bbc-clay-riemann-prize": -0.5,
+   "bbg-cognition-78bn": 1.3,
+   "bbg-jeff-dean-1-2bn": -1.0,
+   "caixin-deepseek-ascend-code": -0.4,
+   "cbs-commerce-cases-died": 2.0,
    "cbs-huang-senate-sorry": 0.1,
-   "charai-mystery-buyer": -1.0,
-   "cnbc-btc-two-year-low": 1.4,
+   "charai-mystery-buyer": -0.8,
+   "cnbc-btc-two-year-low": 1.3,
    "cnbc-cyber-stocks-pq-surge": 0.2,
-   "cnbc-huang-deletes-texts": -7.0,
+   "cnbc-huang-deletes-texts": -5.6,
    "cnbc-huang-gtc-surprise": -0.1,
    "cnbc-nvidia-iran-satellite": 0.5,
    "cnbc-nvidia-kyber-orbit": 0.1,
    "cnbc-teter-contradicts-huang": 0.1,
-   "cnbc-teter-grilled": -0.8,
-   "cnbc-vance-reinstate": -0.2,
+   "cnbc-teter-grilled": -0.6,
+   "cnbc-vance-reinstate": -0.1,
    "cnbc-warren-huang-bambi": 0.1,
    "coindesk-btc-quantum-plunge": 0.4,
-   "engadget-charai-sold-32m": 0.5,
-   "euronews-macron-eight-ai": 0.3,
+   "engadget-charai-sold-32m": 0.4,
+   "euronews-macron-eight-ai": 0.2,
    "euronews-nudify-dsa-probe": 0.8,
    "fairplay-amazon-ai-toys": -0.2,
-   "fbi-countershift-artex": 0.3,
-   "fortune-nec-agent-division": 1.8,
-   "fortune-ohio-417-streams": -2.7,
-   "ft-china-robot-intimacy": 0.4,
-   "ft-openai-20bn-stall": -1.7,
-   "google-cellgemma-cancer": -6.0,
-   "google-georgia-17bn": -1.8,
-   "grayswan-agents-cheat": -0.7,
-   "guardian-china-ai-microdramas": -0.3,
-   "guardian-dwp-uc-back": 0.9,
-   "kh-claude-bomb-threat-police": -1.3,
-   "kh-tax-exam-ai-cheat": 0.2,
-   "kpop-ai-song-inkigayo": -0.5,
-   "nbc-huang-affair-timeline": 16.8,
-   "ncsc-new-encryption-threat": 10.9,
-   "nm-sues-musk-grok": -0.4,
+   "fbi-countershift-artex": 0.2,
+   "fortune-nec-agent-division": 1.7,
+   "fortune-ohio-417-streams": -1.9,
+   "ft-china-robot-intimacy": 0.3,
+   "ft-openai-20bn-stall": -1.2,
+   "google-cellgemma-cancer": -4.7,
+   "google-georgia-17bn": -1.3,
+   "grayswan-agents-cheat": -0.6,
+   "guardian-china-ai-microdramas": -0.4,
+   "guardian-dwp-uc-back": 0.7,
+   "hill-tillis-lutnick-resign": -0.2,
+   "kh-claude-bomb-threat-police": -0.9,
+   "kpop-ai-song-inkigayo": -0.4,
+   "nbc-huang-affair-timeline": 16.7,
+   "ncsc-new-encryption-threat": 10.7,
+   "nm-sues-musk-grok": -0.3,
    "nyt-eu-meta-ai-scams": -0.7,
    "openai-joint-pq-statement": 0.2,
-   "record-nsa-ai-crypto": 3.7,
+   "record-nsa-ai-crypto": -13.8,
    "reg-ai-agents-card-theft": 0.2,
-   "reg-aws-agent-honeypot": 9.0,
+   "reg-aws-agent-honeypot": 8.4,
    "reg-ms-isp-13-minutes": 0.1,
    "reuters-china-giants-nvidia-budgets": -0.1,
-   "reuters-deepseek-open-limits": 8.0,
+   "reuters-deepseek-open-limits": 7.5,
    "reuters-nsa-significant-threat": 0.1,
-   "semafor-baidu-bootleg-models": -0.3,
-   "semafor-insilico-self-test": -4.4,
-   "semafor-mexico-ai-servers": -1.7,
-   "tc-chatgpt-100m-paying": -3.3,
+   "semafor-baidu-bootleg-models": -0.2,
+   "semafor-insilico-self-test": -3.5,
+   "semafor-mexico-ai-servers": -1.2,
+   "semafor-nvidia-board-subpoenas": 0.4,
+   "tc-chatgpt-100m-paying": -2.4,
    "tc-perplexity-ai-hacker": 0.1,
    "theblock-og-miners-wake": 0.1,
    "wireguard-v2-pq": 0.2
@@ -2261,51 +2271,51 @@
    ]
   },
   "stocks": {
-   "asOf": "11:17 ET",
+   "asOf": "13:14 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 149.88,
-     "chg": -1.22
+     "price": 150.45,
+     "chg": -0.84
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 122.5,
-     "chg": 9.59
+     "price": 119.68,
+     "chg": 7.07
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 128.23,
-     "chg": 4.86
+     "price": 130.13,
+     "chg": 6.41
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 55.09,
-     "chg": 5.72
+     "price": 55.71,
+     "chg": 6.91
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 113.16,
-     "chg": 10.59
+     "price": 114.31,
+     "chg": 11.72
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 183.13,
-     "chg": -0.39
+     "price": 182.5,
+     "chg": -0.73
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24768.4,
-     "chg": 0.32
+     "price": 24785.64,
+     "chg": 0.39
     }
    ]
   },
@@ -2375,21 +2385,21 @@
    ]
   },
   "crypto": {
-   "asOf": "11:14 ET",
+   "asOf": "13:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 54351.0,
-     "chg": -8.95
+     "price": 52172.0,
+     "chg": -12.22
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1612.29,
-     "chg": -3.38
+     "price": 1588.22,
+     "chg": -4.64
     }
    ]
   },
@@ -2497,14 +2507,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "11:17 ET",
+   "asOf": "13:14 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
-     "p": 30,
-     "chg": 5,
+     "p": 32,
+     "chg": 6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 345656
@@ -2513,8 +2523,8 @@
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 94,
-     "chg": 1,
+     "p": 95,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 132794
@@ -2533,8 +2543,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 52,
-     "chg": 5,
+     "p": 50,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 58255
@@ -2543,5 +2553,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T18:18:00Z"
+ "next": "2026-12-03T19:18:00Z"
 }
