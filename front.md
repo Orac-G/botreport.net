@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 3, 2026, 08:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [CYBERSECURITY STOCKS SOAR on the AI encryption warning... Cloudflare UP 11% as Coinbase and Strategy SINK](https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Bankrupt Character.AI SELLS itself to a MYSTERY BUYER for $32 MILLION... and a DISNEY affiliate wins a $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 - [EU ORDERS Meta to protect users from AI SCAM ADS on Instagram and Facebook... says it isn't doing enough](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) (New York Times)
 - [Vitalik Buterin SLAMS the secrecy over AI encryption threats: a 'TOXIC SOCIAL GAME'... name the algorithms!](https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography) (Decrypt)
@@ -63,9 +64,7 @@ Updated Thursday, December 3, 2026, 08:14 ET. Every headline links to the origin
 - [Man threatened to BLOW UP Anthropic HQ in a Claude chat... Anthropic tipped FBI, Korean POLICE came](https://www.koreaherald.com/article/10957249) (Korea Herald)
 - [Tencent, Alibaba, ByteDance SHIFT 2027 Nvidia budgets to CHINESE chips after US curbs, sources say... Tencent mulls moving up to HALF](https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources) (South China Morning Post)
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
-- [DeepSeek OPEN-SOURCES the code to run its AI on HUAWEI chips... says it's already carrying V4.1 Flash's 'large-scale user traffic'](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html) (Caixin Global)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
-- [Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION'](https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html) (CNBC)
 
 ## Quote of the Day
 
@@ -74,15 +73,15 @@ Updated Thursday, December 3, 2026, 08:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 9 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), unchanged in 24 hours.**
 
 What moved it:
 
 - Bitcoin crashes 13% to a two-year low on AI encryption fears (+22)
 - Nvidia chips helped train satellite AI later sold to Iran's IRGC (+15)
-- Older stories cooling off (-28)
+- Older stories cooling off (-37)
 
-Last 24 hours: 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET, 66 at 02:14 ET, 63 at 05:15 ET, 66 at 08:14 ET.
+Last 24 hours: 64 at 09:15 ET, 59 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 65 at 21:14 ET, 64 at 00:13 ET, 63 at 03:14 ET, 61 at 06:13 ET, 64 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
