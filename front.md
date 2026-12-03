@@ -2,18 +2,18 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Huang TELLS SENATORS his affair with the suspected Chinese spy ran from 2024 into THIS YEAR... and he didn't DISCLOSE it: 'My attorneys gave me that advice': Sen. Kennedy: 'You want us to believe you're this naive?' Trump says if nothing is found, the probe 'should be ended'](https://nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436) (NBC News)
+- [Huang ADMITS ANOTHER AFFAIR... with a SENIOR NVIDIA EMPLOYEE he says STILL WORKS THERE: First public admission, under questioning by Sen. Kennedy... Huang says he BROKE Nvidia's code of conduct](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 
 ## Top stories
 
+- [Trump SIGNS law making new AI DATA CENTERS pay for the extra POWER... says bills drop '$400 a year'](https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department) (PBS NewsHour)
 - [AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/) (Unchained · Not yet verified)
 - [DeepSeek may STOP giving away its top AI... red lines include AI ESCAPING HUMAN CONTROL](https://kfgo.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/) (Reuters (via KFGO))
 - [Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
-- [EU ORDERS Meta to shield users from AI SCAM ADS on Instagram, Facebook... says it isn't doing enough](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) (New York Times)
 
 ## All stories (newest first)
 
@@ -27,15 +27,17 @@ Updated Thursday, December 3, 2026, 15:14 ET. Every headline links to the origin
 - [Jordan Schneider: If US AI slows down, what happens to Chinese AI?](https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens) (ChinaTalk · Opinion)
 - [Senate eyes SUBPOENAS for Nvidia's ENTIRE BOARD... GOP chair Scott says he and Warren are ALIGNED](https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members) (Semafor)
 - [AI coder Cognition valued at $78 BILLION... raises more than $3 BILLION, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round) (Bloomberg)
+- [Huang TELLS SENATORS his affair with the suspected Chinese spy ran into THIS YEAR... and he never DISCLOSED it](https://nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436) (NBC News)
 - [AI AGENT hit an Amazon decoy server: 94 ACTIONS in 12.7 MINUTES... hunting for CREDENTIALS and a Bedrock key, AWS says](https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115) (The Register · Company claim)
 - [Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research](https://therecord.media/uk-cryptography-cyber-encryption) (The Record)
 - ['CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) (CBS News)
 - [21 prosecutors DEMAND chatbots stop helping plan GUN VIOLENCE... cite a massacre authorities say was PLANNED WITH ChatGPT](https://abcnews.com/Technology/wireStory/prosecutors-safeguards-stop-ai-chatbots-encouraging-gun-violence-138634592) (ABC News (AP))
 - [Warren to Huang: 'You LIED to the public'... Huang names a 'SYSTEM MAKER' tied to chips DIVERTED to China](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [Zvi Mowshowitz: On Dario’s Second Pacing the Frontier Essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) (Zvi Mowshowitz · Opinion)
-- [CYBERSECURITY STOCKS SOAR on the AI encryption warning... Cloudflare UP 11% as Coinbase and Strategy SINK](https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html) (CNBC)
+- [Morning surge: CYBERSECURITY STOCKS SOARED on the AI encryption warning... Cloudflare UP 11% as Coinbase and Strategy SANK](https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Morning crash: BITCOIN plunged 13% to a TWO-YEAR LOW on the AI ENCRYPTION SCARE...](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html) (CNBC)
 - [Nvidia chips helped train a Chinese SATELLITE's AI... then it was SOLD to Iran's Revolutionary Guard](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) (CNBC)
+- [EU ORDERS Meta to shield users from AI SCAM ADS on Instagram, Facebook... says it isn't doing enough](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) (New York Times)
 - [Vitalik Buterin SLAMS the secrecy over AI encryption threats: a 'TOXIC SOCIAL GAME'... name the algorithms!](https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography) (Decrypt)
 - [Musk: Bitcoin is SAFE... 'FOR NOW'... as the AI ENCRYPTION SCARE spreads](https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614) (The Block)
 - [Macron enlists Mistral, ASML, Airbus and FIVE more giants to 'WIN' the AI RACE... Élysée touts up to €150 BILLION a year](https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race) (Euronews)
@@ -43,7 +45,6 @@ Updated Thursday, December 3, 2026, 15:14 ET. Every headline links to the origin
 - [Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact](https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b) (Financial Times)
 - [NEC creates a unit of 'ONLY AI AGENTS, NOT PEOPLE'... exec heard finance work fell to ONE-SEVENTH](https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/) (Fortune)
 - [Gary Marcus: Something appears to be rotten in the state of Nvidia](https://garymarcus.substack.com/p/something-appears-to-be-rotten-in) (Marcus on AI · Opinion)
-- [Huang holds 345,748 FEWER Nvidia shares than in September... $52.5 MILLION worth, and his filings DON'T EXPLAIN WHY](https://fortune.com/2026/12/02/jensen-huang-nvidia-less-stock-testimony/) (Fortune)
 - [NSA: AI firms' discoveries pose a 'SIGNIFICANT THREAT' to encryption... Reuters can't say WHICH labs](https://www.koreaherald.com/article/10958104) (Reuters (via Korea Herald))
 - [$3.1 BILLION AI chip loan STALLS with lenders... despite an Nvidia BACKSTOP](https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop) (Bloomberg)
 - [Huang to tell Senate: 'I made SERIOUS MISTAKES in my personal life... I am DEEPLY SORRY'](https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/) (CBS News)
@@ -51,7 +52,6 @@ Updated Thursday, December 3, 2026, 15:14 ET. Every headline links to the origin
 - [Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer 'ABSOLUTELY' contradicted him](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
 - [OpenAI REVERSES its Cursor cutoff... new deal with Musk's SpaceX keeps its models in 'Grok Build'](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/) (TechCrunch)
 - [Dwarkesh Patel: Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) (Dwarkesh Patel · Opinion)
-- [Benioff hails 'INCREDIBLE ACCELERATION' in AI... Salesforce stock SINKS 10% on weak forecast anyway](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) (CNBC)
 - [Lutnick U-TURNS on the Nvidia grilling: 'You guys want a PUBLIC hearing? I have NOTHING TO HIDE. See you on the 17th! LFG!!!'](https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html) (CNBC)
 - [Thief used AI HACKING AGENTS on payment firms... 737,793 CARD NUMBERS found on exposed server, researchers say](https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012) (The Register · Company claim)
 - [Meta nears deal to RENT AI chips from Google-Blackstone venture... worth TENS OF BILLIONS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture) (Bloomberg)
@@ -59,7 +59,6 @@ Updated Thursday, December 3, 2026, 15:14 ET. Every headline links to the origin
 - [Hackers using AI AGENTS spread across an ISP's servers in 13 MINUTES, Microsoft says... SEVEN more victims suspected](https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087) (The Register)
 - [AI camera firm Flock to CUT 28% of its workforce as the SURVEILLANCE BACKLASH takes its toll...](https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98) (Financial Times)
 - [WireGuard creator 'already begun investigating' a V2... over 'MATHEMATICAL ADVANCES VIA AI that might impact cryptographic security'](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) (WireGuard mailing list)
-- [Warren, Wyden ask: did Nvidia change its accounting to CONCEAL sales to a suspected chip SMUGGLER?...](https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html) (CNBC)
 - [AUTONOMOUS AI HACKER tried to hijack Perplexity's Bedrock account... Perplexity: we FOUGHT IT OFF](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/) (TechCrunch · Company claim)
 - [Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI](https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech) (The Guardian)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
@@ -73,15 +72,15 @@ Updated Thursday, December 3, 2026, 15:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- Claim: AI found a no-quantum attack on Bitcoin's curve (+19)
-- Huang: affair with suspected spy ran into 2026, never disclosed (+10)
-- Older stories cooling off (-29)
+- Claim: AI found a no-quantum attack on Bitcoin's curve (+18)
+- Huang admits another affair, with a senior Nvidia employee (+14)
+- Older stories cooling off (-27)
 
-Last 24 hours: 65 at 18:13 ET, 65 at 21:14 ET, 64 at 00:13 ET, 63 at 03:14 ET, 61 at 06:13 ET, 64 at 09:14 ET, 70 at 12:14 ET, 70 at 15:14 ET.
+Last 24 hours: 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET, 69 at 13:14 ET, 71 at 16:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

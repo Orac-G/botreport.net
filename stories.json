@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-03T20:14:41Z",
+ "updated": "2026-12-03T21:14:29Z",
  "stories": [
+  {
+   "id": "cnbc-huang-employee-affair",
+   "cat": "politics",
+   "lead": true,
+   "red": true,
+   "h": "Huang ADMITS ANOTHER AFFAIR... with a SENIOR NVIDIA EMPLOYEE he says STILL WORKS THERE",
+   "sub": "First public admission, under questioning by Sen. Kennedy... Huang says he BROKE Nvidia's code of conduct",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "t": "2026-12-03T21:11:38Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "stack": [
+    "wapo-gallego-sold-out",
+    "cbs-commerce-cases-died",
+    "semafor-nvidia-board-subpoenas"
+   ],
+   "img": {
+    "src": "img/jensen-huang.jpg",
+    "alt": "Nvidia CEO Jensen Huang",
+    "credit": "Anders Eidesvik / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "card": "Huang admits another affair, with a senior Nvidia employee",
+   "tldr": "Jensen Huang publicly admitted for the first time to an affair with a senior Nvidia employee, CNBC reports; Sen. John Kennedy said she had left, but Huang said she still works there. Huang said he broke Nvidia's code of conduct, which is why he resigned last month.",
+   "added": "2026-12-03T15:14:50Z"
+  },
+  {
+   "id": "pbs-trump-permitting-datacenters",
+   "cat": "politics",
+   "h": "Trump SIGNS law making new AI DATA CENTERS pay for the extra POWER... says bills drop '$400 a year'",
+   "src": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
+   "t": "2026-12-03T21:11:38Z",
+   "top": true,
+   "card": "Trump signs law: new AI data centers must pay for their power",
+   "tldr": "President Trump signed a bipartisan permitting reform bill on Thursday that requires new data centers to show plans to pay for the extra electricity demand they create or build their own power, PBS NewsHour reports. Trump claimed it would cut a typical household's bill by at least $400 a year.",
+   "added": "2026-12-03T21:14:44Z"
+  },
   {
    "id": "unchained-drake-ai-ecdlp",
    "cat": "tech",
@@ -63,29 +102,18 @@
   {
    "id": "nbc-huang-affair-timeline",
    "cat": "politics",
-   "lead": true,
    "red": true,
-   "h": "Huang TELLS SENATORS his affair with the suspected Chinese spy ran from 2024 into THIS YEAR... and he didn't DISCLOSE it: 'My attorneys gave me that advice'",
+   "h": "Huang TELLS SENATORS his affair with the suspected Chinese spy ran into THIS YEAR... and he never DISCLOSED it",
    "sub": "Sen. Kennedy: 'You want us to believe you're this naive?' Trump says if nothing is found, the probe 'should be ended'",
    "src": "NBC News",
    "url": "https://nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436",
    "t": "2026-12-03T17:14:13Z",
    "group": "huang-hearing",
    "saga": "huang",
-   "stack": [
-    "wapo-gallego-sold-out",
-    "cbs-commerce-cases-died",
-    "semafor-nvidia-board-subpoenas"
-   ],
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
    "card": "Huang: affair with suspected spy ran into 2026, never disclosed",
    "tldr": "Jensen Huang told the Senate Banking Committee his sexual relationship with Alice Huang, whom U.S. intelligence believes is a Chinese asset, ran from late 2024 until earlier this year, NBC News reports. He said he did not disclose it to the government, saying \"My attorneys gave me that advice.\"",
-   "added": "2026-12-03T17:14:30Z"
+   "added": "2026-12-03T17:14:30Z",
+   "col": 0
   },
   {
    "id": "bbg-lutnick-subpoena",
@@ -269,7 +297,7 @@
    "t": "2026-12-03T12:20:00Z",
    "notldr": "NYT and Bloomberg pages blocked to our tools; run from the feed headline and summary under the blocked-page rule",
    "added": "2026-12-03T12:15:33Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "decrypt-vitalik-vagueposting",
@@ -304,7 +332,7 @@
    "cat": "business",
    "group": "pq-crypto",
    "saga": "pq-crypto",
-   "h": "CYBERSECURITY STOCKS SOAR on the AI encryption warning... Cloudflare UP 11% as Coinbase and Strategy SINK",
+   "h": "Morning surge: CYBERSECURITY STOCKS SOARED on the AI encryption warning... Cloudflare UP 11% as Coinbase and Strategy SANK",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
    "t": "2026-12-03T14:12:40Z",
@@ -387,18 +415,6 @@
    "card": "NEC builds a division with NO HUMANS, just AI agents",
    "added": "2026-12-03T06:13:17Z",
    "col": 0
-  },
-  {
-   "id": "fortune-huang-missing-shares",
-   "cat": "business",
-   "saga": "huang",
-   "h": "Huang holds 345,748 FEWER Nvidia shares than in September... $52.5 MILLION worth, and his filings DON'T EXPLAIN WHY",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/02/jensen-huang-nvidia-less-stock-testimony/",
-   "t": "2026-12-03T05:12:04Z",
-   "tldr": "Fortune reports Jensen Huang's direct holdings fell by 345,748 Nvidia shares, worth about $52.5 million, between his September and December filings, and the filings don't say why. Nvidia did not immediately respond to a request for comment.",
-   "col": 0,
-   "added": "2026-12-03T05:13:23Z"
   },
   {
    "id": "reuters-nsa-significant-threat",
@@ -593,25 +609,6 @@
    "col": 1
   },
   {
-   "id": "cnbc-warren-wyden-nvidia-singapore",
-   "cat": "politics",
-   "group": "nvda-china",
-   "h": "Warren, Wyden ask: did Nvidia change its accounting to CONCEAL sales to a suspected chip SMUGGLER?...",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-   "t": "2026-12-02T21:12:13Z",
-   "tldr": "Senators Elizabeth Warren and Ron Wyden asked Nvidia why it stopped separately reporting billions in Singapore-billed sales after federal investigators began probing its dealings with suspected chip smuggler Megaspeed. They say the timing raises questions about concealment, and Huang has until December 14 to respond, CNBC reports.",
-   "card": "Senators ask: did Nvidia's books HIDE suspect chip sales?",
-   "col": 0,
-   "added": "2026-12-02T21:13:58Z",
-   "img": {
-    "src": "img/elizabeth-warren.jpg",
-    "alt": "Sen. Elizabeth Warren",
-    "credit": "Gage Skidmore / CC BY-SA 3.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_by_Gage_Skidmore.jpg"
-   }
-  },
-  {
    "id": "reg-ai-agents-card-theft",
    "cat": "tech",
    "group": "ai-hacks",
@@ -636,18 +633,6 @@
    "col": 2,
    "card": "Meta nears a TENS-OF-BILLIONS chip rental deal",
    "added": "2026-12-03T00:14:33Z"
-  },
-  {
-   "id": "cnbc-salesforce-sinks-10",
-   "cat": "business",
-   "h": "Benioff hails 'INCREDIBLE ACCELERATION' in AI... Salesforce stock SINKS 10% on weak forecast anyway",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "t": "2026-12-03T01:13:35Z",
-   "card": "Salesforce hails AI boom, then sinks 10% on weak forecast",
-   "tldr": "Salesforce shares fell about 10% in extended trading on Wednesday after its fourth-quarter revenue and earnings forecast came in below analysts' estimates, CNBC reports. CEO Marc Benioff said the company is seeing \"incredible acceleration\" in adoption of its AI products.",
-   "added": "2026-12-03T01:13:46Z",
-   "col": 1
   },
   {
    "id": "cnbc-teter-contradicts-huang",
@@ -744,71 +729,66 @@
  },
  "meter": {
   "level": 4,
-  "score": 70,
-  "delta": 5,
+  "score": 71,
+  "delta": 1,
   "moves": [
    {
-    "d": 19,
-    "why": "AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER neede...",
-    "id": "unchained-drake-ai-ecdlp"
+    "d": 14,
+    "why": "Huang ADMITS ANOTHER AFFAIR... with a SENIOR NVIDIA EMPLOYEE he say...",
+    "id": "cnbc-huang-employee-affair"
    },
    {
-    "d": -8,
+    "d": -9,
     "why": "Huang TELLS SENATORS his affair with the suspected Chinese spy ran...",
     "id": "nbc-huang-affair-timeline"
    },
    {
-    "d": 6,
-    "why": "Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power...",
-    "id": "bbg-bukele-robot-dog-haiti"
+    "d": 1,
+    "why": "Trump SIGNS law making new AI DATA CENTERS pay for the extra POWER....",
+    "id": "pbs-trump-permitting-datacenters"
    }
   ],
   "contrib": {
-   "nbc-huang-affair-timeline": 9.6,
-   "pbs-huang-smuggled": 2.0,
-   "cnbc-nvidia-iran-satellite": 0.4,
+   "record-nsa-ai-crypto": 2.9,
+   "wireguard-v2-pq": 0.1,
+   "reg-aws-agent-honeypot": 5.5,
+   "reg-ai-agents-card-theft": 0.1,
+   "cnbc-huang-employee-affair": 13.7,
+   "pbs-huang-smuggled": 1.8,
+   "nbc-huang-affair-timeline": 0.4,
+   "cnbc-nvidia-iran-satellite": 0.3,
    "semafor-nvidia-board-subpoenas": 0.2,
-   "cbs-commerce-cases-died": 0.2,
+   "cbs-commerce-cases-died": 0.1,
    "cnbc-trump-babe-ruth": 0.1,
    "bbg-lutnick-subpoena": 0.1,
    "fortune-kennedy-elvis": 0.1,
    "wapo-gallego-sold-out": 0.1,
    "cbs-huang-senate-sorry": 0.1,
    "cnbc-teter-contradicts-huang": 0.1,
-   "cnbc-nvidia-kyber-orbit": 0.1,
-   "record-nsa-ai-crypto": 3.1,
-   "wireguard-v2-pq": 0.1,
-   "reg-aws-agent-honeypot": 6.3,
-   "reg-ai-agents-card-theft": 0.2,
-   "reg-ms-isp-13-minutes": 0.1,
-   "tc-perplexity-ai-hacker": 0.1,
-   "unchained-drake-ai-ecdlp": 19.1,
-   "ncsc-new-encryption-threat": 1.0,
-   "cnbc-btc-two-year-low": 0.4,
-   "coindesk-btc-quantum-plunge": 0.3,
+   "unchained-drake-ai-ecdlp": 18.0,
+   "ncsc-new-encryption-threat": 0.9,
+   "cnbc-btc-two-year-low": 0.3,
+   "coindesk-btc-quantum-plunge": 0.2,
    "openai-joint-pq-statement": 0.1,
    "reuters-nsa-significant-threat": 0.1,
    "cnbc-cyber-stocks-pq-surge": 0.1,
-   "fortune-nec-agent-division": 1.3,
-   "ft-china-robot-intimacy": 0.2,
+   "fortune-nec-agent-division": 1.1,
+   "ft-china-robot-intimacy": 0.1,
    "euronews-macron-eight-ai": 0.1,
-   "nyt-eu-meta-ai-scams": -0.6,
-   "engadget-charai-sold-32m": 0.3,
-   "reuters-deepseek-open-limits": 5.6,
-   "ap-prosecutors-chatbot-guns": 1.5,
-   "bbg-cognition-78bn": 0.8,
-   "bbg-waymo-140bn": 1.3,
-   "bbg-bukele-robot-dog-haiti": 6.4,
+   "nyt-eu-meta-ai-scams": -0.5,
+   "engadget-charai-sold-32m": 0.2,
+   "reuters-deepseek-open-limits": 4.9,
+   "ap-prosecutors-chatbot-guns": 1.2,
+   "bbg-cognition-78bn": 0.6,
+   "bbg-waymo-140bn": 1.0,
+   "bbg-bukele-robot-dog-haiti": 5.6,
+   "pbs-trump-permitting-datacenters": 1.2,
    "euronews-nudify-dsa-probe": -0.1,
    "fairplay-amazon-ai-toys": -0.1,
-   "guardian-china-ai-microdramas": -0.3
+   "guardian-china-ai-microdramas": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-26T21:13:10Z",
-    "s": 53
-   },
    {
     "t": "2026-11-26T22:14:16Z",
     "s": 45
@@ -1476,19 +1456,19 @@
    {
     "t": "2026-12-03T20:14:41Z",
     "s": 70
+   },
+   {
+    "t": "2026-12-03T21:14:29Z",
+    "s": 71
    }
   ],
-  "at": "2026-12-03T20:14:41Z",
+  "at": "2026-12-03T21:14:29Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 0,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-26T21:13:10Z",
-     "s": 53
-    },
     {
      "t": "2026-11-26T22:14:16Z",
      "s": 45
@@ -2156,126 +2136,125 @@
     {
      "t": "2026-12-03T20:14:41Z",
      "s": 70
+    },
+    {
+     "t": "2026-12-03T21:14:29Z",
+     "s": 71
     }
    ],
    "drivers": [
     {
-     "d": 19,
+     "d": 18,
      "id": "unchained-drake-ai-ecdlp",
      "text": "Claim: AI found a no-quantum attack on Bitcoin's curve"
     },
     {
-     "d": 10,
-     "id": "nbc-huang-affair-timeline",
-     "text": "Huang: affair with suspected spy ran into 2026, never disclosed"
+     "d": 14,
+     "id": "cnbc-huang-employee-affair",
+     "text": "Huang admits another affair, with a senior Nvidia employee"
     },
     {
-     "d": -29,
+     "d": -27,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-apple-watch-recap": -0.3,
-   "ap-prosecutors-chatbot-guns": -0.7,
-   "bbg-bukele-robot-dog-haiti": 6.4,
-   "bbg-cognition-78bn": -0.4,
-   "bbg-waymo-140bn": 1.3,
-   "cnbc-btc-two-year-low": -0.9,
+   "ap-prosecutors-chatbot-guns": -0.3,
+   "bbg-bukele-robot-dog-haiti": -0.8,
+   "bbg-cognition-78bn": -0.2,
+   "bbg-waymo-140bn": -0.3,
+   "cbs-commerce-cases-died": -0.1,
+   "cnbc-btc-two-year-low": -0.1,
+   "cnbc-huang-employee-affair": 13.7,
    "cnbc-nvidia-iran-satellite": -0.1,
-   "cnbc-trump-babe-ruth": 0.1,
-   "cnbc-warren-huang-bambi": -0.1,
+   "cnbc-nvidia-kyber-orbit": -0.1,
    "coindesk-btc-quantum-plunge": -0.1,
    "engadget-charai-sold-32m": -0.1,
-   "euronews-macron-eight-ai": -0.1,
-   "fairplay-amazon-ai-toys": 0.1,
-   "fortune-nec-agent-division": -0.3,
+   "fortune-nec-agent-division": -0.2,
    "ft-china-robot-intimacy": -0.1,
-   "google-cellgemma-cancer": -0.3,
    "guardian-china-ai-microdramas": 0.1,
-   "nbc-huang-affair-timeline": -8.2,
-   "ncsc-new-encryption-threat": -4.3,
+   "nbc-huang-affair-timeline": -9.2,
+   "ncsc-new-encryption-threat": -0.1,
    "nyt-eu-meta-ai-scams": 0.1,
-   "openai-joint-pq-statement": -0.1,
-   "pbs-huang-smuggled": -0.6,
-   "record-nsa-ai-crypto": -0.8,
-   "reg-aws-agent-honeypot": -2.0,
-   "reuters-deepseek-open-limits": -1.8,
-   "semafor-nvidia-board-subpoenas": -0.2,
-   "theblock-og-miners-wake": -0.1,
-   "unchained-drake-ai-ecdlp": 19.1,
-   "wireguard-v2-pq": -0.1
+   "pbs-huang-smuggled": -0.2,
+   "pbs-trump-permitting-datacenters": 1.2,
+   "record-nsa-ai-crypto": -0.2,
+   "reg-ai-agents-card-theft": -0.1,
+   "reg-aws-agent-honeypot": -0.8,
+   "reg-ms-isp-13-minutes": -0.1,
+   "reuters-deepseek-open-limits": -0.7,
+   "tc-perplexity-ai-hacker": -0.1,
+   "unchained-drake-ai-ecdlp": -1.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": -3.7,
-   "aisi-control-warning": -0.3,
-   "aisi-zero-energy": -0.7,
+   "404-apple-watch-recap": -3.5,
+   "aisi-zero-energy": -0.6,
    "anthropic-pq-crack": -0.2,
-   "ap-prosecutors-chatbot-guns": 1.5,
+   "ap-prosecutors-chatbot-guns": 1.2,
    "axios-sanders-ai-emergency": -0.4,
    "bbc-ai-minister-two-accounts": -0.4,
-   "bbc-clay-riemann-prize": -0.3,
+   "bbc-clay-riemann-prize": -0.2,
    "bbg-blanche-nvidia-not-target": -0.1,
-   "bbg-bukele-robot-dog-haiti": 6.4,
-   "bbg-cognition-78bn": 0.8,
-   "bbg-jeff-dean-1-2bn": -0.6,
+   "bbg-bukele-robot-dog-haiti": 5.6,
+   "bbg-cognition-78bn": 0.6,
+   "bbg-jeff-dean-1-2bn": -0.5,
    "bbg-lutnick-subpoena": 0.1,
-   "bbg-waymo-140bn": 1.3,
+   "bbg-waymo-140bn": 1.0,
    "caixin-deepseek-ascend-code": -0.2,
-   "cbs-commerce-cases-died": 0.2,
+   "cbs-commerce-cases-died": 0.1,
    "cbs-huang-senate-sorry": 0.1,
-   "charai-mystery-buyer": -0.6,
-   "cnbc-btc-two-year-low": 0.4,
+   "charai-mystery-buyer": -0.5,
+   "cnbc-btc-two-year-low": 0.3,
    "cnbc-cyber-stocks-pq-surge": 0.1,
-   "cnbc-huang-deletes-texts": -4.1,
-   "cnbc-huang-gtc-surprise": -0.1,
-   "cnbc-nvidia-iran-satellite": 0.4,
-   "cnbc-nvidia-kyber-orbit": 0.1,
+   "cnbc-huang-deletes-texts": -1.0,
+   "cnbc-huang-employee-affair": 13.7,
+   "cnbc-nvidia-iran-satellite": 0.3,
    "cnbc-teter-contradicts-huang": 0.1,
-   "cnbc-teter-grilled": -0.3,
+   "cnbc-teter-grilled": -0.1,
    "cnbc-trump-babe-ruth": 0.1,
    "cnbc-vance-reinstate": -0.1,
-   "coindesk-btc-quantum-plunge": 0.3,
-   "engadget-charai-sold-32m": 0.3,
+   "cnbc-warren-wyden-nvidia-singapore": -4.7,
+   "coindesk-btc-quantum-plunge": 0.2,
+   "engadget-charai-sold-32m": 0.2,
    "euronews-macron-eight-ai": 0.1,
-   "euronews-nudify-dsa-probe": 0.7,
+   "euronews-nudify-dsa-probe": 0.8,
    "fairplay-amazon-ai-toys": -0.1,
-   "fbi-countershift-artex": 0.2,
+   "fbi-countershift-artex": 0.1,
    "fortune-kennedy-elvis": 0.1,
-   "fortune-nec-agent-division": 1.3,
-   "fortune-ohio-417-streams": -1.1,
-   "ft-china-robot-intimacy": 0.2,
-   "ft-openai-20bn-stall": -0.7,
-   "google-cellgemma-cancer": -3.7,
-   "google-georgia-17bn": -0.7,
+   "fortune-nec-agent-division": 1.1,
+   "fortune-ohio-417-streams": -0.9,
+   "ft-china-robot-intimacy": 0.1,
+   "ft-openai-20bn-stall": -0.6,
+   "google-cellgemma-cancer": -3.5,
+   "google-georgia-17bn": -0.6,
    "grayswan-agents-cheat": -0.4,
-   "guardian-bi-cuts-quarter": -4.4,
-   "guardian-china-ai-microdramas": -0.3,
+   "guardian-bi-cuts-quarter": -3.7,
+   "guardian-china-ai-microdramas": -0.2,
    "guardian-dwp-uc-back": 0.7,
-   "guardian-sanders-emergency": -3.5,
+   "guardian-sanders-emergency": -2.9,
    "hill-tillis-lutnick-resign": -0.1,
    "kh-claude-bomb-threat-police": -0.5,
    "kpop-ai-song-inkigayo": -0.3,
-   "nbc-huang-affair-timeline": 9.6,
-   "ncsc-new-encryption-threat": 1.0,
-   "nm-sues-musk-grok": -0.2,
-   "nyt-eu-meta-ai-scams": -0.6,
+   "nbc-huang-affair-timeline": 0.4,
+   "ncsc-new-encryption-threat": 0.9,
+   "nyt-eu-meta-ai-scams": -0.5,
    "openai-joint-pq-statement": 0.1,
-   "pbs-huang-smuggled": 2.0,
-   "record-nsa-ai-crypto": -11.3,
-   "reg-ai-agents-card-theft": 0.2,
-   "reg-aws-agent-honeypot": 6.3,
-   "reg-ms-isp-13-minutes": 0.1,
-   "reuters-deepseek-open-limits": 5.6,
+   "pbs-huang-smuggled": 1.8,
+   "pbs-trump-permitting-datacenters": 1.2,
+   "record-nsa-ai-crypto": -11.6,
+   "reg-ai-agents-card-theft": 0.1,
+   "reg-aws-agent-honeypot": 5.5,
+   "reuters-deepseek-open-limits": 4.9,
    "reuters-nsa-significant-threat": 0.1,
-   "semafor-insilico-self-test": -2.6,
-   "semafor-mexico-ai-servers": -0.7,
+   "semafor-insilico-self-test": -2.5,
+   "semafor-mexico-ai-servers": -0.6,
    "semafor-nvidia-board-subpoenas": 0.2,
-   "tc-chatgpt-100m-paying": -1.4,
-   "tc-perplexity-ai-hacker": -10.2,
-   "unchained-drake-ai-ecdlp": 19.1,
+   "tc-chatgpt-100m-paying": -1.2,
+   "tc-perplexity-ai-hacker": -9.7,
+   "unchained-drake-ai-ecdlp": 18.0,
    "wapo-gallego-sold-out": 0.1,
    "wireguard-v2-pq": 0.1
   }
@@ -2596,5 +2575,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T21:18:00Z"
+ "next": "2026-12-03T22:18:00Z"
 }
