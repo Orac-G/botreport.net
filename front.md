@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 2, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 2, 2026, 23:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Huang holds 345,748 FEWER Nvidia shares than in September... $52.5 MILLION worth, and his filings DON'T EXPLAIN WHY](https://fortune.com/2026/12/02/jensen-huang-nvidia-less-stock-testimony/) (Fortune)
 - [NSA: AI firms' discoveries pose a 'SIGNIFICANT THREAT' to encryption... Reuters can't say WHICH labs](https://www.koreaherald.com/article/10958104) (Reuters (via Korea Herald))
 - [$3.1 BILLION AI chip loan STALLS with lenders... despite an Nvidia BACKSTOP](https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop) (Bloomberg)
 - [Nvidia's own top lawyer had RESERVATIONS about Huang's RETURN as CEO, Democratic lawmaker says...](https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says) (Bloomberg)
@@ -62,7 +63,6 @@ Updated Wednesday, December 2, 2026, 23:13 ET. Every headline links to the origi
 - [GOP chair: Huang showed 'WILLFUL BLINDNESS'... top Democrat Meeks says he 'ADMITTED that there was' chip SMUGGLING](https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/) (CBS News)
 - [Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION'](https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html) (CNBC)
 - [DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING suspect Megaspeed... Nvidia a WITNESS, not the target, source says](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280) (NBC News)
-- [Huawei starts RENTING its flagship Ascend 950 AI clusters... superpods of up to 8,192 chips, while Nvidia's can't (officially) get in](https://www.theregister.com/off-prem/2026/12/02/huawei-cloud-starts-renting-its-flagship-gpu-clusters-to-the-world/5313893) (The Register)
 - [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
 
 ## Quote of the Day
@@ -72,15 +72,15 @@ Updated Wednesday, December 2, 2026, 23:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- NSA: AI firms' finds hit SOME encryption in use today (+14)
+- NSA: AI firms' finds hit SOME encryption in use today (+15)
 - Huang to senators: 'I am deeply sorry' (+12)
-- Older stories cooling off (-24)
+- Older stories cooling off (-25)
 
-Last 24 hours: 65 at 23:13 ET, 57 at 02:13 ET, 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET.
+Last 24 hours: 62 at 00:13 ET, 56 at 03:13 ET, 61 at 06:13 ET, 64 at 09:15 ET, 59 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 65 at 21:14 ET, 64 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
