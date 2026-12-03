@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03T05:13:22Z",
+ "updated": "2026-12-03T06:13:05Z",
  "stories": [
+  {
+   "id": "fortune-nec-agent-division",
+   "cat": "business",
+   "h": "NEC creates a division of 'ONLY AI AGENTS, NOT PEOPLE'... tech chief says he's heard finance work fell to ONE-SEVENTH",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/",
+   "t": "2026-12-03T06:11:51Z",
+   "tldr": "NEC chief technology fellow Motoo Nishihara told Fortune's Brainstorm Tech International conference that the company created a division of 70 to 80 AI agents and no people to support finance and corporate management. He said he had heard the finance division's workload fell to one-seventh of its previous level.",
+   "col": 2,
+   "card": "NEC builds a division with NO HUMANS, just AI agents",
+   "added": "2026-12-03T06:13:17Z"
+  },
   {
    "id": "fortune-huang-missing-shares",
    "cat": "business",
@@ -423,18 +435,6 @@
    "added": "2026-12-02T06:14:28Z"
   },
   {
-   "id": "cbs-mast-willful-blindness",
-   "cat": "politics",
-   "saga": "huang",
-   "h": "GOP chair: Huang showed 'WILLFUL BLINDNESS'... top Democrat Meeks says he 'ADMITTED that there was' chip SMUGGLING",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
-   "t": "2026-12-02T04:12:18Z",
-   "tldr": "House Foreign Affairs chair Brian Mast said Jensen Huang's closed-door testimony showed \"willful blindness\" on national security, citing repeated \"I do not recall\" answers. Rep. Gregory Meeks said Huang admitted there was some chip smuggling; Huang testifies publicly to the Senate Banking Committee on Thursday.",
-   "added": "2026-12-02T04:14:11Z",
-   "col": 2
-  },
-  {
    "id": "bbg-doj-nvidia-subpoenas",
    "cat": "politics",
    "red": true,
@@ -458,18 +458,6 @@
    "col": 2,
    "card": "Ex-Anthropic staffer: it's ACCELERATING a DANGEROUS race",
    "added": "2026-12-02T00:14:21Z"
-  },
-  {
-   "id": "op-daniel-kokotajlo-12020514",
-   "cat": "tech",
-   "h": "Daniel Kokotajlo: Reacting to Dario\u2019s \u201cWe Must Pace the Frontier, Part 2\u201d",
-   "src": "AI Futures Project",
-   "url": "https://blog.aifutures.org/p/reacting-to-darios-we-must-pace-the",
-   "t": "2026-12-02T05:14:52Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "added": "2026-12-02T06:14:28Z"
   },
   {
    "id": "op-jordan-schneider-12021416",
@@ -702,6 +690,18 @@
    "opinion": true,
    "col": 0,
    "added": "2026-12-03T02:14:35Z"
+  },
+  {
+   "id": "op-gary-marcus-12030514",
+   "cat": "tech",
+   "h": "Gary Marcus: Something appears to be rotten in the state of Nvidia",
+   "src": "Marcus on AI",
+   "url": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
+   "t": "2026-12-03T05:14:42Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-03T06:13:17Z"
   }
  ],
  "quote": {
@@ -712,62 +712,57 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": -3,
+  "score": 62,
+  "delta": -2,
   "moves": [
    {
-    "d": -2,
-    "why": "Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer...",
-    "id": "cnbc-teter-contradicts-huang"
+    "d": 8,
+    "why": "NEC creates a division of 'ONLY AI AGENTS, NOT PEOPLE'... tech chie...",
+    "id": "fortune-nec-agent-division"
    },
    {
-    "d": 1,
-    "why": "U.S. spy agencies: AI firms disclosed 'DISCOVERIES' that hit the se...",
-    "id": "record-nsa-ai-crypto"
+    "d": -7,
+    "why": "Huang to tell Senate: 'I made SERIOUS MISTAKES in my personal life....",
+    "id": "cbs-huang-senate-sorry"
    }
   ],
   "contrib": {
-   "record-nsa-ai-crypto": 15.0,
-   "wireguard-v2-pq": 0.9,
+   "record-nsa-ai-crypto": 15.1,
+   "wireguard-v2-pq": 0.8,
    "anthropic-pq-crack": 0.1,
-   "cbs-huang-senate-sorry": 12.2,
+   "cbs-huang-senate-sorry": 5.6,
    "cnbc-teter-contradicts-huang": 1.3,
-   "fortune-huang-missing-shares": 0.5,
+   "fortune-huang-missing-shares": 0.4,
    "cnbc-nvidia-kyber-orbit": 0.4,
-   "bbg-chip-loan-stalls": 0.4,
-   "bbg-teter-reservations": 0.3,
-   "cnbc-huang-deletes-texts": 0.2,
+   "bbg-chip-loan-stalls": 0.3,
+   "bbg-teter-reservations": 0.2,
+   "cnbc-huang-deletes-texts": 0.1,
    "cnbc-lutnick-closed-door": 0.1,
    "cnbc-warren-wyden-nvidia-singapore": 0.1,
-   "semafor-insilico-self-test": 1.0,
-   "404-apple-watch-recap": 1.4,
-   "google-cellgemma-cancer": 1.4,
-   "fortune-ohio-417-streams": 0.1,
-   "tc-chatgpt-100m-paying": 0.2,
+   "semafor-insilico-self-test": 0.9,
+   "404-apple-watch-recap": 1.3,
+   "google-cellgemma-cancer": 1.3,
    "bbg-jeff-dean-1-2bn": 0.1,
    "euronews-nudify-dsa-probe": -0.5,
    "google-georgia-17bn": 0.1,
-   "guardian-sanders-emergency": 0.5,
-   "reg-ai-agents-card-theft": 4.3,
-   "reg-ms-isp-13-minutes": 1.0,
+   "guardian-sanders-emergency": 0.4,
+   "reg-ai-agents-card-theft": 4.0,
+   "reg-ms-isp-13-minutes": 0.9,
    "tc-perplexity-ai-hacker": 0.4,
-   "guardian-bi-cuts-quarter": 0.6,
+   "guardian-bi-cuts-quarter": 0.5,
    "fairplay-amazon-ai-toys": -0.7,
-   "ft-flock-cuts-28": 1.1,
-   "bbg-meta-crux-chips": 0.5,
-   "cnbc-salesforce-sinks-10": 0.6,
-   "tc-openai-cursor-spacex": 2.3,
-   "kh-tax-exam-ai-cheat": 2.9,
+   "ft-flock-cuts-28": 0.9,
+   "bbg-meta-crux-chips": 0.4,
+   "cnbc-salesforce-sinks-10": 0.5,
+   "tc-openai-cursor-spacex": 1.9,
+   "kh-tax-exam-ai-cheat": 2.4,
    "guardian-china-ai-microdramas": -0.9,
-   "reuters-nsa-significant-threat": 6.8,
-   "guardian-dwp-uc-back": -0.4
+   "reuters-nsa-significant-threat": 6.3,
+   "fortune-nec-agent-division": 7.9,
+   "guardian-dwp-uc-back": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-26T05:14:45Z",
-    "s": 57
-   },
    {
     "t": "2026-11-26T06:13:29Z",
     "s": 61
@@ -1439,19 +1434,19 @@
    {
     "t": "2026-12-03T05:13:18Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-03T06:13:05Z",
+    "s": 62
    }
   ],
-  "at": "2026-12-03T05:13:18Z",
+  "at": "2026-12-03T06:13:05Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-26T05:14:45Z",
-     "s": 57
-    },
     {
      "t": "2026-11-26T06:13:29Z",
      "s": 61
@@ -2123,6 +2118,10 @@
     {
      "t": "2026-12-03T05:13:18Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-03T06:13:05Z",
+     "s": 62
     }
    ],
    "drivers": [
@@ -2132,114 +2131,117 @@
      "text": "NSA: AI firms' finds hit SOME encryption in use today"
     },
     {
-     "d": 12,
-     "id": "cbs-huang-senate-sorry",
-     "text": "Huang to senators: 'I am deeply sorry'"
+     "d": 8,
+     "id": "fortune-nec-agent-division",
+     "text": "NEC builds a division with NO HUMANS, just AI agents"
     },
     {
-     "d": -25,
+     "d": -18,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
+   "404-apple-watch-recap": -0.1,
+   "bbg-chip-loan-stalls": -0.1,
    "bbg-meta-crux-chips": -0.1,
-   "cbs-huang-senate-sorry": 0.2,
-   "cnbc-lutnick-closed-door": -0.1,
+   "bbg-teter-reservations": -0.1,
+   "cbs-huang-senate-sorry": -6.6,
+   "cnbc-huang-deletes-texts": -0.1,
    "cnbc-salesforce-sinks-10": -0.1,
-   "cnbc-teter-contradicts-huang": -1.5,
-   "fortune-huang-missing-shares": 0.5,
+   "fortune-huang-missing-shares": -0.1,
+   "fortune-nec-agent-division": 7.9,
    "fortune-ohio-417-streams": -0.1,
    "ft-flock-cuts-28": -0.2,
+   "google-cellgemma-cancer": -0.1,
    "guardian-bi-cuts-quarter": -0.1,
-   "guardian-china-ai-microdramas": -0.1,
+   "guardian-dwp-uc-back": 0.1,
+   "guardian-sanders-emergency": -0.1,
    "kh-tax-exam-ai-cheat": -0.5,
-   "record-nsa-ai-crypto": 0.6,
-   "reg-ai-agents-card-theft": -0.2,
-   "reuters-nsa-significant-threat": -0.3,
-   "tc-openai-cursor-spacex": -0.4
+   "record-nsa-ai-crypto": 0.1,
+   "reg-ai-agents-card-theft": -0.3,
+   "reg-ms-isp-13-minutes": -0.1,
+   "reuters-nsa-significant-threat": -0.5,
+   "semafor-insilico-self-test": -0.1,
+   "tc-chatgpt-100m-paying": -0.2,
+   "tc-openai-cursor-spacex": -0.4,
+   "wireguard-v2-pq": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 1.4,
-   "ai-imports-record": -0.3,
-   "aisi-control-warning": -2.3,
-   "aisi-zero-energy": -4.7,
-   "amazon-13bn-convertible": -0.9,
+   "404-apple-watch-recap": 1.3,
+   "ai-imports-record": -0.2,
+   "aisi-control-warning": -2.1,
+   "aisi-zero-energy": -4.2,
+   "amazon-13bn-convertible": -0.7,
    "amazon-ergo": -0.4,
-   "anthropic-pq-crack": -2.8,
-   "ap-scott-compel-lutnick": -0.3,
-   "baaja-permitting-law": -0.5,
-   "bbg-chip-loan-stalls": 0.4,
+   "anthropic-pq-crack": -2.6,
+   "ap-scott-compel-lutnick": -0.2,
+   "baaja-permitting-law": -0.4,
+   "bbg-chip-loan-stalls": 0.3,
    "bbg-doj-nvidia-subpoenas": -0.3,
    "bbg-jeff-dean-1-2bn": 0.1,
-   "bbg-meta-crux-chips": 0.5,
-   "bbg-teter-reservations": 0.3,
+   "bbg-meta-crux-chips": 0.4,
+   "bbg-teter-reservations": 0.2,
    "boeing-ghost-bat-bomb": -0.4,
-   "canada-ai-hack": -0.5,
-   "carlyle-ai-credit-devastated": -0.7,
-   "carney-data-compromised": -0.3,
-   "cbs-huang-senate-sorry": 12.2,
-   "cbs-mast-willful-blindness": -1.1,
-   "charai-auction-minors": -0.3,
-   "charai-mystery-buyer": -4.1,
-   "cirg-lattice-assessment": 0.1,
-   "cisa-agentic-hacks": -1.2,
-   "cnbc-huang-deletes-texts": 0.2,
+   "canada-ai-hack": -0.4,
+   "carlyle-ai-credit-devastated": -0.6,
+   "carney-data-compromised": -0.2,
+   "cbs-huang-senate-sorry": 5.6,
+   "cbs-mast-willful-blindness": -0.9,
+   "charai-mystery-buyer": -3.7,
+   "cisa-agentic-hacks": -1.0,
+   "cnbc-huang-deletes-texts": 0.1,
    "cnbc-lutnick-closed-door": 0.1,
    "cnbc-nvidia-kyber-orbit": 0.4,
-   "cnbc-salesforce-sinks-10": 0.6,
+   "cnbc-salesforce-sinks-10": 0.5,
    "cnbc-teter-contradicts-huang": 1.3,
-   "cnbc-vance-reinstate": -7.4,
+   "cnbc-vance-reinstate": -6.6,
    "cnbc-warren-wyden-nvidia-singapore": 0.1,
    "eu-nudify-ban": 0.2,
    "euronews-nudify-dsa-probe": -0.5,
-   "ex-anthropic-staffer-race": -1.7,
+   "ex-anthropic-staffer-race": -1.4,
    "fairplay-amazon-ai-toys": -0.7,
-   "fbi-ai-cyber-program": 0.1,
-   "fbi-countershift-artex": 0.2,
-   "fortune-huang-missing-shares": 0.5,
-   "fortune-ohio-417-streams": 0.1,
-   "ft-flock-cuts-28": 1.1,
-   "ga-cca-live-shot": -0.3,
-   "google-cellgemma-cancer": 1.4,
+   "fbi-countershift-artex": 0.3,
+   "fortune-huang-missing-shares": 0.4,
+   "fortune-nec-agent-division": 7.9,
+   "ft-flock-cuts-28": 0.9,
+   "ga-cca-live-shot": -0.2,
+   "google-cellgemma-cancer": 1.3,
    "google-georgia-17bn": 0.1,
-   "google-parents-k12-suit": -0.7,
-   "grayswan-agents-cheat": -2.9,
-   "guardian-bi-cuts-quarter": 0.6,
+   "google-parents-k12-suit": -0.6,
+   "grayswan-agents-cheat": -2.6,
+   "guardian-bi-cuts-quarter": 0.5,
    "guardian-china-ai-microdramas": -0.9,
-   "guardian-dwp-uc-back": -0.4,
-   "guardian-sanders-emergency": 0.5,
+   "guardian-dwp-uc-back": -0.3,
+   "guardian-sanders-emergency": 0.4,
    "hut8-frontier-lab-lease": -0.1,
-   "kennedy-lutnick-subpoena": -0.2,
-   "kenny-beats-suno-fight": -0.1,
-   "kh-tax-exam-ai-cheat": 2.9,
-   "kpop-ai-song-inkigayo": -2.1,
+   "kennedy-lutnick-subpoena": -0.1,
+   "kh-tax-exam-ai-cheat": 2.4,
+   "kpop-ai-song-inkigayo": -1.9,
    "lawyer-ai-mid-hearing": -0.4,
    "lutnick-skips-hearing": -0.1,
    "nbc-huang-eight-hours": -0.2,
+   "nm-sues-musk-grok": -5.6,
    "nvidia-kyber-galaxy-space": -0.1,
-   "nyt-agents-black-friday": -0.5,
-   "nyt-huang-servers-china": -0.1,
-   "nyt-openai-foundation-167bn": -2.8,
+   "nyt-agents-black-friday": -0.4,
+   "nyt-openai-foundation-167bn": -2.2,
    "openai-astra-covert-sabotage": -0.5,
    "openai-cash-burn-45bn": -0.1,
-   "record-nsa-ai-crypto": 15.0,
-   "reg-ai-agents-card-theft": 4.3,
+   "record-nsa-ai-crypto": 15.1,
+   "reg-ai-agents-card-theft": 4.0,
    "reg-huawei-ascend-rent": -0.3,
-   "reg-ms-isp-13-minutes": 1.0,
+   "reg-ms-isp-13-minutes": 0.9,
    "reuters-megaspeed-13bn": -0.1,
-   "reuters-nsa-significant-threat": 6.8,
+   "reuters-nsa-significant-threat": 6.3,
    "rubio-nvidia-diversion": -0.1,
-   "sciam-anthropic-lattice": -0.1,
-   "semafor-baidu-bootleg-models": -1.3,
-   "semafor-insilico-self-test": 1.0,
-   "spacex-starmind-fuel-cells": -0.9,
-   "tc-chatgpt-100m-paying": 0.2,
-   "tc-openai-cursor-spacex": 2.3,
+   "semafor-baidu-bootleg-models": -1.2,
+   "semafor-insilico-self-test": 0.9,
+   "spacex-starmind-fuel-cells": -0.7,
+   "tc-openai-cursor-spacex": 1.9,
    "tc-perplexity-ai-hacker": 0.4,
-   "wireguard-v2-pq": 0.9
+   "wireguard-v2-pq": 0.8
   }
  },
  "state": {
@@ -2390,21 +2392,21 @@
    ]
   },
   "crypto": {
-   "asOf": "23:13 ET",
+   "asOf": "01:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 59224.0,
-     "chg": -1.23
+     "price": 56358.0,
+     "chg": -5.85
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1660.15,
-     "chg": -0.49
+     "price": 1579.84,
+     "chg": -5.31
     }
    ]
   },
@@ -2512,7 +2514,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "23:13 ET",
+   "asOf": "01:13 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2538,8 +2540,8 @@
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
-     "p": 86,
-     "chg": -1,
+     "p": 87,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 101103
@@ -2558,5 +2560,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T06:18:00Z"
+ "next": "2026-12-03T07:18:00Z"
 }
