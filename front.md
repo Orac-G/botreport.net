@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,7 +17,11 @@ Updated Thursday, December 3, 2026, 10:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
-- [Warren: Huang came to Capitol Hill to do his 'IMITATION OF BAMBI'... floats BREAKING UP Nvidia as Senate grilling begins](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
+- [Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research](https://therecord.media/uk-cryptography-cyber-encryption) (The Record)
+- ['CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) (CBS News)
+- [DeepSeek may STOP giving away its most powerful AI... red lines include CYBERATTACKS and AI ESCAPING HUMAN CONTROL](https://kfgo.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/) (Reuters (via KFGO))
+- [21 prosecutors DEMAND chatbots stop helping plan GUN VIOLENCE... cite a massacre authorities say was PLANNED WITH ChatGPT](https://abcnews.com/Technology/wireStory/prosecutors-safeguards-stop-ai-chatbots-encouraging-gun-violence-138634592) (ABC News (AP))
+- [Warren to Huang: 'You LIED to the public'... Huang names a 'SYSTEM MAKER' tied to chips DIVERTED to China](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [Zvi Mowshowitz: On Dario’s Second Pacing the Frontier Essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) (Zvi Mowshowitz · Opinion)
 - [CYBERSECURITY STOCKS SOAR on the AI encryption warning... Cloudflare UP 11% as Coinbase and Strategy SINK](https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Vitalik Buterin SLAMS the secrecy over AI encryption threats: a 'TOXIC SOCIAL GAME'... name the algorithms!](https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography) (Decrypt)
@@ -56,13 +60,8 @@ Updated Thursday, December 3, 2026, 10:14 ET. Every headline links to the origin
 - [GOP Sen. Tillis: Lutnick should 'IMMEDIATELY RESIGN' if he 'can't handle' basic ACCOUNTABILITY and testify...](https://thehill.com/homenews/senate/6254410-tillis-lutnick-senate-banking-testimony/) (The Hill)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
 - [Google drops $17 BILLION on a new Georgia data center campus... and pays to help locals with their POWER BILLS](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/) (Google)
-- [Huang points at his LAWYER... Nvidia's top counsel GRILLED as lawmakers say he was named the 'DECISION MAKER' on chip diversion](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html) (CNBC)
-- [Meeks: Huang said he regularly DELETES his texts... 'which likely included texts with the PRESIDENT'](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html) (CNBC)
-- [ChatGPT has MORE THAN 100 MILLION paying subscribers, OpenAI says... Dots AGENT comes to $20 Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) (TechCrunch · Company claim)
 - [Google DeepMind's open AI CellGemma ran a MILLION virtual drug tests... its picks made THYROID CANCER cells killable by CAR T](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) (Google · Company claim)
 - [OpenAI STILL can't close its $20 BILLION round... investors BALK at $1.25 TRILLION valuation, FT reports](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (Financial Times)
-- [Man threatened to BLOW UP Anthropic HQ in a Claude chat... Anthropic tipped FBI, Korean POLICE came](https://www.koreaherald.com/article/10957249) (Korea Herald)
-- [Tencent, Alibaba, ByteDance SHIFT 2027 Nvidia budgets to CHINESE chips after US curbs, sources say... Tencent mulls moving up to HALF](https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources) (South China Morning Post)
 - [Riemann cracked WITH CLAUDE... Clay Institute UNSURE the mathematician can claim $1 MILLION prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo) (BBC)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
 
@@ -73,15 +72,15 @@ Updated Thursday, December 3, 2026, 10:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Bitcoin crashes 13% to a two-year low on AI encryption fears (+22)
-- Nvidia chips helped train satellite AI later sold to Iran's IRGC (+14)
-- Older stories cooling off (-39)
+- UK confirms new threat to encryption in use today (+13)
+- Sources: dozens of Nvidia smuggling probes killed at Commerce (+10)
+- Older stories cooling off (-20)
 
-Last 24 hours: 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET.
+Last 24 hours: 67 at 14:15 ET, 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET, 66 at 02:14 ET, 63 at 05:15 ET, 66 at 08:14 ET, 65 at 11:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
