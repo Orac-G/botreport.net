@@ -6,7 +6,7 @@ Updated Thursday, December 3, 2026, 11:14 ET. Every headline links to the origin
 
 ## Lead
 
-- [BITCOIN CRASHES 13% to a TWO-YEAR LOW as the AI ENCRYPTION SCARE spreads... $2.2 BILLION in bets WIPED OUT: Down to $50,910 at the low, its weakest since August 2024, after the NSA's warning on AI-found cryptography flaws; 'no public evidence that this encryption has been broken,' one trader says](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html) (CNBC)
+- [Morning crash: BITCOIN plunged 13% to a TWO-YEAR LOW as the AI ENCRYPTION SCARE spread... $2.2 BILLION in bets WIPED OUT: It hit $50,910 at the low, its weakest since August 2024, after the NSA's warning on AI-found cryptography flaws; 'no public evidence that this encryption has been broken,' one trader says](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html) (CNBC)
 
 ## Top stories
 
