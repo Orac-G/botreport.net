@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-03T06:13:05Z",
+ "updated": "2026-12-03T07:14:15Z",
  "stories": [
+  {
+   "id": "openai-joint-pq-statement",
+   "cat": "tech",
+   "lead": true,
+   "red": true,
+   "h": "EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, back the U.S. alarm: move to new encryption 'AS SOON AS POSSIBLE'...",
+   "sub": "Joint statement backs NSA guidance on post-quantum standards, a day after spy agencies said AI firms' 'discoveries' hit some encryption in use today",
+   "src": "OpenAI (joint statement)",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "t": "2026-12-03T07:12:10Z",
+   "img": {
+    "src": "img/nsa-headquarters.jpg",
+    "alt": "National Security Agency headquarters at Fort Meade, Maryland",
+    "credit": "National Security Agency / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
+   },
+   "saga": "pq-crypto",
+   "group": "pq-crypto",
+   "stack": [
+    "record-nsa-ai-crypto",
+    "reuters-nsa-significant-threat",
+    "wireguard-v2-pq"
+   ],
+   "card": "8 tech giants back U.S.: switch encryption ASAP",
+   "tldr": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement on December 2 backing US government guidance to adopt NIST's post-quantum cryptography standards and \"accelerate the migration as soon as possible.\" The companies say they are helping organizations and governments make the change.",
+   "added": "2026-12-03T07:14:25Z"
+  },
+  {
+   "id": "ft-china-robot-intimacy",
+   "cat": "quirky",
+   "h": "Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b",
+   "t": "2026-12-03T07:12:10Z",
+   "col": 2,
+   "card": "China moves to stop people falling for robots",
+   "notldr": "FT article not readable (paywall); ran from the FT feed summary",
+   "added": "2026-12-03T07:14:25Z"
+  },
   {
    "id": "fortune-nec-agent-division",
    "cat": "business",
@@ -172,27 +211,17 @@
   {
    "id": "record-nsa-ai-crypto",
    "cat": "tech",
-   "lead": true,
-   "red": true,
    "h": "U.S. spy agencies: AI firms disclosed 'DISCOVERIES' that hit the security of SOME ENCRYPTION in use TODAY... NSA says 'IMMEDIATELY ACCELERATE' the switch",
    "sub": "NSA, CISA and the White House cyber office say it's not 'an immediate and widespread threat'... but adversaries are 'already collecting' data to decrypt later",
    "src": "The Record",
    "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
    "t": "2026-12-02T18:12:13Z",
-   "img": {
-    "src": "img/nsa-headquarters.jpg",
-    "alt": "National Security Agency headquarters at Fort Meade, Maryland",
-    "credit": "National Security Agency / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
-   },
    "tldr": "The NSA, CISA and the White House cyber office said several AI companies disclosed discoveries that impact the security of some cryptographic systems in use, but not as an immediate and widespread threat. The NSA urged classified and military networks to immediately accelerate their move to quantum-resistant encryption.",
    "card": "NSA: AI firms' finds hit SOME encryption in use today",
    "added": "2026-12-02T18:20:51Z",
    "saga": "pq-crypto",
-   "stack": [
-    "reuters-nsa-significant-threat",
-    "wireguard-v2-pq"
-   ]
+   "shout": "NSA: 'IMMEDIATELY ACCELERATE'",
+   "group": "pq-crypto"
   },
   {
    "id": "hill-tillis-lutnick-resign",
@@ -433,20 +462,6 @@
    "col": 0,
    "card": "New Mexico sues MUSK over Grok's sexualized images of kids",
    "added": "2026-12-02T06:14:28Z"
-  },
-  {
-   "id": "bbg-doj-nvidia-subpoenas",
-   "cat": "politics",
-   "red": true,
-   "group": "nvda-china",
-   "h": "DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING suspect Megaspeed... Nvidia a WITNESS, not the target, source says",
-   "src": "NBC News",
-   "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
-   "t": "2026-12-02T03:11:48Z",
-   "col": 2,
-   "card": "DOJ subpoenas Nvidia in Megaspeed chip-smuggling probe",
-   "added": "2026-12-02T03:14:04Z",
-   "tldr": "The Justice Department served Nvidia with subpoenas in the past two to three weeks in a probe of alleged criminal export-control violations by Megaspeed, Alice Huang's former employer, NBC News reports, citing a person familiar. Nvidia received them as a witness and says it cooperates with all government requests."
   },
   {
    "id": "ex-anthropic-staffer-race",
@@ -712,65 +727,61 @@
  },
  "meter": {
   "level": 4,
-  "score": 62,
-  "delta": -2,
+  "score": 66,
+  "delta": 4,
   "moves": [
    {
-    "d": 8,
-    "why": "NEC creates a division of 'ONLY AI AGENTS, NOT PEOPLE'... tech chie...",
-    "id": "fortune-nec-agent-division"
+    "d": 19,
+    "why": "EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, b...",
+    "id": "openai-joint-pq-statement"
    },
    {
-    "d": -7,
-    "why": "Huang to tell Senate: 'I made SERIOUS MISTAKES in my personal life....",
-    "id": "cbs-huang-senate-sorry"
+    "d": -8,
+    "why": "NSA: 'IMMEDIATELY ACCELERATE'",
+    "id": "record-nsa-ai-crypto"
+   },
+   {
+    "d": -5,
+    "why": "'SIGNIFICANT THREAT'",
+    "id": "reuters-nsa-significant-threat"
    }
   ],
   "contrib": {
-   "record-nsa-ai-crypto": 15.1,
-   "wireguard-v2-pq": 0.8,
-   "anthropic-pq-crack": 0.1,
-   "cbs-huang-senate-sorry": 5.6,
-   "cnbc-teter-contradicts-huang": 1.3,
-   "fortune-huang-missing-shares": 0.4,
-   "cnbc-nvidia-kyber-orbit": 0.4,
-   "bbg-chip-loan-stalls": 0.3,
+   "record-nsa-ai-crypto": 7.5,
+   "wireguard-v2-pq": 0.6,
+   "cbs-huang-senate-sorry": 4.6,
+   "cnbc-teter-contradicts-huang": 1.0,
+   "cnbc-nvidia-kyber-orbit": 0.3,
+   "fortune-huang-missing-shares": 0.3,
+   "bbg-chip-loan-stalls": 0.2,
    "bbg-teter-reservations": 0.2,
    "cnbc-huang-deletes-texts": 0.1,
    "cnbc-lutnick-closed-door": 0.1,
-   "cnbc-warren-wyden-nvidia-singapore": 0.1,
-   "semafor-insilico-self-test": 0.9,
-   "404-apple-watch-recap": 1.3,
-   "google-cellgemma-cancer": 1.3,
-   "bbg-jeff-dean-1-2bn": 0.1,
-   "euronews-nudify-dsa-probe": -0.5,
+   "semafor-insilico-self-test": 0.7,
+   "404-apple-watch-recap": 1.0,
+   "google-cellgemma-cancer": 1.0,
+   "euronews-nudify-dsa-probe": -0.4,
    "google-georgia-17bn": 0.1,
-   "guardian-sanders-emergency": 0.4,
-   "reg-ai-agents-card-theft": 4.0,
-   "reg-ms-isp-13-minutes": 0.9,
-   "tc-perplexity-ai-hacker": 0.4,
-   "guardian-bi-cuts-quarter": 0.5,
-   "fairplay-amazon-ai-toys": -0.7,
-   "ft-flock-cuts-28": 0.9,
-   "bbg-meta-crux-chips": 0.4,
-   "cnbc-salesforce-sinks-10": 0.5,
-   "tc-openai-cursor-spacex": 1.9,
-   "kh-tax-exam-ai-cheat": 2.4,
-   "guardian-china-ai-microdramas": -0.9,
-   "reuters-nsa-significant-threat": 6.3,
-   "fortune-nec-agent-division": 7.9,
+   "guardian-sanders-emergency": 0.3,
+   "reg-ai-agents-card-theft": 3.2,
+   "reg-ms-isp-13-minutes": 0.7,
+   "tc-perplexity-ai-hacker": 0.3,
+   "guardian-bi-cuts-quarter": 0.3,
+   "fairplay-amazon-ai-toys": -0.6,
+   "ft-flock-cuts-28": 0.7,
+   "bbg-meta-crux-chips": 0.3,
+   "cnbc-salesforce-sinks-10": 0.4,
+   "tc-openai-cursor-spacex": 1.4,
+   "kh-tax-exam-ai-cheat": 1.7,
+   "guardian-china-ai-microdramas": -0.8,
+   "openai-joint-pq-statement": 18.8,
+   "reuters-nsa-significant-threat": 1.3,
+   "fortune-nec-agent-division": 6.4,
+   "ft-china-robot-intimacy": 4.3,
    "guardian-dwp-uc-back": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-26T06:13:29Z",
-    "s": 61
-   },
-   {
-    "t": "2026-11-26T07:13:31Z",
-    "s": 63
-   },
    {
     "t": "2026-11-26T08:13:23Z",
     "s": 61
@@ -1438,23 +1449,19 @@
    {
     "t": "2026-12-03T06:13:05Z",
     "s": 62
+   },
+   {
+    "t": "2026-12-03T07:14:15Z",
+    "s": 66
    }
   ],
-  "at": "2026-12-03T06:13:05Z",
+  "at": "2026-12-03T07:14:15Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 5,
+   "delta": 9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-26T06:13:29Z",
-     "s": 61
-    },
-    {
-     "t": "2026-11-26T07:13:31Z",
-     "s": 63
-    },
     {
      "t": "2026-11-26T08:13:23Z",
      "s": 61
@@ -2122,18 +2129,22 @@
     {
      "t": "2026-12-03T06:13:05Z",
      "s": 62
+    },
+    {
+     "t": "2026-12-03T07:14:15Z",
+     "s": 66
     }
    ],
    "drivers": [
     {
-     "d": 15,
-     "id": "record-nsa-ai-crypto",
-     "text": "NSA: AI firms' finds hit SOME encryption in use today"
+     "d": 19,
+     "id": "openai-joint-pq-statement",
+     "text": "8 tech giants back U.S.: switch encryption ASAP"
     },
     {
      "d": 8,
-     "id": "fortune-nec-agent-division",
-     "text": "NEC builds a division with NO HUMANS, just AI agents"
+     "id": "record-nsa-ai-crypto",
+     "text": "NSA: AI firms' finds hit SOME encryption in use today"
     },
     {
      "d": -18,
@@ -2142,106 +2153,108 @@
    ]
   },
   "change": {
-   "404-apple-watch-recap": -0.1,
+   "404-apple-watch-recap": -0.3,
+   "anthropic-pq-crack": -0.1,
    "bbg-chip-loan-stalls": -0.1,
+   "bbg-jeff-dean-1-2bn": -0.1,
    "bbg-meta-crux-chips": -0.1,
-   "bbg-teter-reservations": -0.1,
-   "cbs-huang-senate-sorry": -6.6,
-   "cnbc-huang-deletes-texts": -0.1,
+   "cbs-huang-senate-sorry": -1.0,
+   "cnbc-nvidia-kyber-orbit": -0.1,
    "cnbc-salesforce-sinks-10": -0.1,
+   "cnbc-teter-contradicts-huang": -0.3,
+   "cnbc-warren-wyden-nvidia-singapore": -0.1,
+   "euronews-nudify-dsa-probe": 0.1,
+   "fairplay-amazon-ai-toys": 0.1,
    "fortune-huang-missing-shares": -0.1,
-   "fortune-nec-agent-division": 7.9,
-   "fortune-ohio-417-streams": -0.1,
+   "fortune-nec-agent-division": -1.5,
+   "ft-china-robot-intimacy": 4.3,
    "ft-flock-cuts-28": -0.2,
-   "google-cellgemma-cancer": -0.1,
-   "guardian-bi-cuts-quarter": -0.1,
-   "guardian-dwp-uc-back": 0.1,
+   "google-cellgemma-cancer": -0.3,
+   "guardian-bi-cuts-quarter": -0.2,
+   "guardian-china-ai-microdramas": 0.1,
    "guardian-sanders-emergency": -0.1,
-   "kh-tax-exam-ai-cheat": -0.5,
-   "record-nsa-ai-crypto": 0.1,
-   "reg-ai-agents-card-theft": -0.3,
-   "reg-ms-isp-13-minutes": -0.1,
-   "reuters-nsa-significant-threat": -0.5,
-   "semafor-insilico-self-test": -0.1,
-   "tc-chatgpt-100m-paying": -0.2,
-   "tc-openai-cursor-spacex": -0.4,
-   "wireguard-v2-pq": -0.1
+   "kh-tax-exam-ai-cheat": -0.7,
+   "openai-joint-pq-statement": 18.8,
+   "record-nsa-ai-crypto": -7.6,
+   "reg-ai-agents-card-theft": -0.8,
+   "reg-ms-isp-13-minutes": -0.2,
+   "reuters-nsa-significant-threat": -5.0,
+   "semafor-insilico-self-test": -0.2,
+   "tc-openai-cursor-spacex": -0.5,
+   "tc-perplexity-ai-hacker": -0.1,
+   "wireguard-v2-pq": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": 1.3,
+   "404-apple-watch-recap": 1.0,
    "ai-imports-record": -0.2,
-   "aisi-control-warning": -2.1,
-   "aisi-zero-energy": -4.2,
-   "amazon-13bn-convertible": -0.7,
-   "amazon-ergo": -0.4,
+   "aisi-control-warning": -1.9,
+   "aisi-zero-energy": -3.8,
+   "amazon-13bn-convertible": -0.6,
+   "amazon-ergo": -0.3,
    "anthropic-pq-crack": -2.6,
    "ap-scott-compel-lutnick": -0.2,
-   "baaja-permitting-law": -0.4,
-   "bbg-chip-loan-stalls": 0.3,
-   "bbg-doj-nvidia-subpoenas": -0.3,
-   "bbg-jeff-dean-1-2bn": 0.1,
-   "bbg-meta-crux-chips": 0.4,
+   "baaja-permitting-law": -0.3,
+   "bbg-chip-loan-stalls": 0.2,
+   "bbg-doj-nvidia-subpoenas": -0.2,
+   "bbg-meta-crux-chips": 0.3,
    "bbg-teter-reservations": 0.2,
-   "boeing-ghost-bat-bomb": -0.4,
+   "boeing-ghost-bat-bomb": -0.3,
+   "caixin-deepseek-ascend-code": -5.7,
    "canada-ai-hack": -0.4,
-   "carlyle-ai-credit-devastated": -0.6,
-   "carney-data-compromised": -0.2,
-   "cbs-huang-senate-sorry": 5.6,
-   "cbs-mast-willful-blindness": -0.9,
-   "charai-mystery-buyer": -3.7,
-   "cisa-agentic-hacks": -1.0,
+   "carlyle-ai-credit-devastated": -0.5,
+   "cbs-huang-senate-sorry": 4.6,
+   "cbs-mast-willful-blindness": -0.7,
+   "charai-mystery-buyer": -3.3,
+   "cisa-agentic-hacks": -0.9,
    "cnbc-huang-deletes-texts": 0.1,
    "cnbc-lutnick-closed-door": 0.1,
-   "cnbc-nvidia-kyber-orbit": 0.4,
-   "cnbc-salesforce-sinks-10": 0.5,
-   "cnbc-teter-contradicts-huang": 1.3,
-   "cnbc-vance-reinstate": -6.6,
-   "cnbc-warren-wyden-nvidia-singapore": 0.1,
+   "cnbc-nvidia-kyber-orbit": 0.3,
+   "cnbc-salesforce-sinks-10": 0.4,
+   "cnbc-teter-contradicts-huang": 1.0,
+   "cnbc-vance-reinstate": -6.0,
    "eu-nudify-ban": 0.2,
-   "euronews-nudify-dsa-probe": -0.5,
-   "ex-anthropic-staffer-race": -1.4,
-   "fairplay-amazon-ai-toys": -0.7,
+   "euronews-nudify-dsa-probe": -0.4,
+   "ex-anthropic-staffer-race": -1.1,
+   "fairplay-amazon-ai-toys": -0.6,
    "fbi-countershift-artex": 0.3,
-   "fortune-huang-missing-shares": 0.4,
-   "fortune-nec-agent-division": 7.9,
-   "ft-flock-cuts-28": 0.9,
-   "ga-cca-live-shot": -0.2,
-   "google-cellgemma-cancer": 1.3,
+   "fortune-huang-missing-shares": 0.3,
+   "fortune-nec-agent-division": 6.4,
+   "ft-china-robot-intimacy": 4.3,
+   "ft-flock-cuts-28": 0.7,
+   "google-cellgemma-cancer": 1.0,
    "google-georgia-17bn": 0.1,
-   "google-parents-k12-suit": -0.6,
-   "grayswan-agents-cheat": -2.6,
-   "guardian-bi-cuts-quarter": 0.5,
-   "guardian-china-ai-microdramas": -0.9,
+   "google-parents-k12-suit": -0.4,
+   "grayswan-agents-cheat": -2.4,
+   "guardian-bi-cuts-quarter": 0.3,
+   "guardian-china-ai-microdramas": -0.8,
    "guardian-dwp-uc-back": -0.3,
-   "guardian-sanders-emergency": 0.4,
-   "hut8-frontier-lab-lease": -0.1,
+   "guardian-sanders-emergency": 0.3,
    "kennedy-lutnick-subpoena": -0.1,
-   "kh-tax-exam-ai-cheat": 2.4,
-   "kpop-ai-song-inkigayo": -1.9,
-   "lawyer-ai-mid-hearing": -0.4,
+   "kh-tax-exam-ai-cheat": 1.7,
+   "kpop-ai-song-inkigayo": -1.7,
+   "lawyer-ai-mid-hearing": -0.3,
    "lutnick-skips-hearing": -0.1,
-   "nbc-huang-eight-hours": -0.2,
-   "nm-sues-musk-grok": -5.6,
+   "nbc-huang-eight-hours": -0.1,
+   "nm-sues-musk-grok": -4.5,
    "nvidia-kyber-galaxy-space": -0.1,
-   "nyt-agents-black-friday": -0.4,
-   "nyt-openai-foundation-167bn": -2.2,
-   "openai-astra-covert-sabotage": -0.5,
+   "nyt-agents-black-friday": -0.3,
+   "nyt-openai-foundation-167bn": -1.8,
    "openai-cash-burn-45bn": -0.1,
-   "record-nsa-ai-crypto": 15.1,
-   "reg-ai-agents-card-theft": 4.0,
-   "reg-huawei-ascend-rent": -0.3,
-   "reg-ms-isp-13-minutes": 0.9,
+   "openai-joint-pq-statement": 18.8,
+   "record-nsa-ai-crypto": 7.5,
+   "reg-ai-agents-card-theft": 3.2,
+   "reg-huawei-ascend-rent": -0.2,
+   "reg-ms-isp-13-minutes": 0.7,
    "reuters-megaspeed-13bn": -0.1,
-   "reuters-nsa-significant-threat": 6.3,
-   "rubio-nvidia-diversion": -0.1,
-   "semafor-baidu-bootleg-models": -1.2,
-   "semafor-insilico-self-test": 0.9,
-   "spacex-starmind-fuel-cells": -0.7,
-   "tc-openai-cursor-spacex": 1.9,
-   "tc-perplexity-ai-hacker": 0.4,
-   "wireguard-v2-pq": 0.8
+   "reuters-nsa-significant-threat": 1.3,
+   "semafor-baidu-bootleg-models": -1.1,
+   "semafor-insilico-self-test": 0.7,
+   "spacex-starmind-fuel-cells": -0.6,
+   "tc-openai-cursor-spacex": 1.4,
+   "tc-perplexity-ai-hacker": 0.3,
+   "wireguard-v2-pq": 0.6
   }
  },
  "state": {
@@ -2560,5 +2573,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-03T07:18:00Z"
+ "next": "2026-12-03T08:18:00Z"
 }

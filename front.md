@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [U.S. spy agencies: AI firms disclosed 'DISCOVERIES' that hit the security of SOME ENCRYPTION in use TODAY... NSA says 'IMMEDIATELY ACCELERATE' the switch: NSA, CISA and the White House cyber office say it's not 'an immediate and widespread threat'... but adversaries are 'already collecting' data to decrypt later](https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance) (The Record)
+- [EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, back the U.S. alarm: move to new encryption 'AS SOON AS POSSIBLE'...: Joint statement backs NSA guidance on post-quantum standards, a day after spy agencies said AI firms' 'discoveries' hit some encryption in use today](https://openai.com/index/joint-statement-post-quantum-cryptography/) (OpenAI (joint statement))
 
 ## Top stories
 
@@ -17,6 +17,7 @@ Updated Thursday, December 3, 2026, 01:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact](https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b) (Financial Times)
 - [NEC creates a division of 'ONLY AI AGENTS, NOT PEOPLE'... tech chief says he's heard finance work fell to ONE-SEVENTH](https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/) (Fortune)
 - [Gary Marcus: Something appears to be rotten in the state of Nvidia](https://garymarcus.substack.com/p/something-appears-to-be-rotten-in) (Marcus on AI · Opinion)
 - [Huang holds 345,748 FEWER Nvidia shares than in September... $52.5 MILLION worth, and his filings DON'T EXPLAIN WHY](https://fortune.com/2026/12/02/jensen-huang-nvidia-less-stock-testimony/) (Fortune)
@@ -40,6 +41,7 @@ Updated Thursday, December 3, 2026, 01:13 ET. Every headline links to the origin
 - [Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI](https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech) (The Guardian)
 - [AG Blanche: Nvidia is NOT the TARGET of any DOJ probe into illegal chip sales...](https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says) (Bloomberg)
 - [Scott Aaronson: Two podcasts about the quasi-cryptocalypse!](https://scottaaronson.blog/?p=10425) (Shtetl-Optimized · Opinion)
+- [U.S. spy agencies: AI firms disclosed 'DISCOVERIES' that hit the security of SOME ENCRYPTION in use TODAY... NSA says 'IMMEDIATELY ACCELERATE' the switch](https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance) (The Record)
 - [GOP Sen. Tillis: Lutnick should 'IMMEDIATELY RESIGN' if he 'can't handle' basic ACCOUNTABILITY and testify...](https://thehill.com/homenews/senate/6254410-tillis-lutnick-senate-banking-testimony/) (The Hill)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
 - [Google drops $17 BILLION on a new Georgia data center campus... and pays to help locals with their POWER BILLS](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/) (Google)
@@ -62,7 +64,6 @@ Updated Thursday, December 3, 2026, 01:13 ET. Every headline links to the origin
 - [DeepSeek OPEN-SOURCES the code to run its AI on HUAWEI chips... says it's already carrying V4.1 Flash's 'large-scale user traffic'](https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html) (Caixin Global)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
 - [Khanna: Huang told Congress VANCE called Nvidia's board to REINSTATE him... and a White House official ASKED for a 'CONTRIBUTION'](https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html) (CNBC)
-- [DOJ served Nvidia SUBPOENAS in CRIMINAL probe of chip-SMUGGLING suspect Megaspeed... Nvidia a WITNESS, not the target, source says](https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280) (NBC News)
 - [Ex-Anthropic staffer says he QUIT because the company is ACCELERATING an AI race that could prove DANGEROUS...](https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race) (Bloomberg)
 
 ## Quote of the Day
@@ -72,15 +73,15 @@ Updated Thursday, December 3, 2026, 01:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- NSA: AI firms' finds hit SOME encryption in use today (+15)
-- NEC builds a division with NO HUMANS, just AI agents (+8)
+- 8 tech giants back U.S.: switch encryption ASAP (+19)
+- NSA: AI firms' finds hit SOME encryption in use today (+8)
 - Older stories cooling off (-18)
 
-Last 24 hours: 57 at 01:14 ET, 54 at 04:14 ET, 61 at 07:15 ET, 65 at 10:14 ET, 67 at 13:16 ET, 66 at 16:13 ET, 64 at 19:14 ET, 66 at 22:15 ET, 62 at 01:13 ET.
+Last 24 hours: 57 at 05:13 ET, 57 at 08:14 ET, 62 at 11:14 ET, 67 at 14:15 ET, 63 at 17:14 ET, 62 at 20:13 ET, 67 at 23:13 ET, 66 at 02:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
