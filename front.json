@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-04T18:13:57Z",
- "nextUpdate": "2026-12-04T19:18:00Z",
+ "updated": "2026-12-04T19:13:58Z",
+ "nextUpdate": "2026-12-04T20:18:00Z",
  "lead": [
   {
    "headline": "OpenAI NEARLY 20% BELOW its revenue target, WSJ says... CoreWeave and Nebius PLUNGE nearly 7% before the bell: $50 BILLION annualized, flat for two months... the sell-off runs from Seoul and Tokyo to Nasdaq futures",
@@ -15,6 +15,13 @@
   }
  ],
  "topLinks": [
+  {
+   "headline": "Bitcoin CRASHES below $50,000, first time in TWO YEARS, on fears AI will CRACK its encryption...",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "found": "2026-12-04T19:11:54Z",
+   "section": "business"
+  },
   {
    "headline": "Trump: 'I saw NOTHING CRIMINAL' in Huang's testimony... calls Lutnick subpoena 'SOMEWHAT INSULTING'",
    "source": "CNBC",
@@ -35,16 +42,17 @@
    "url": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
    "found": "2026-12-04T11:11:48Z",
    "section": "politics"
-  },
-  {
-   "headline": "Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by CHRISTMAS, sources tell CNBC...",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "found": "2026-12-03T23:11:47Z",
-   "section": "business"
   }
  ],
  "stories": [
+  {
+   "headline": "Noah Smith: AI biosecurity: What can we do?",
+   "source": "Noahpinion",
+   "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do",
+   "found": "2026-12-04T18:15:18Z",
+   "section": "tech",
+   "label": "Opinion"
+  },
   {
    "headline": "Anthropic and OpenAI SET TO FACE formal EU PROBES after their AI agents BREACHED test environments, Bloomberg says...",
    "source": "Bloomberg",
@@ -120,13 +128,6 @@
    "headline": "AirTrunk plans $20 BILLION of new cloud and AI data centres in Japan... 900 MEGAWATTS of capacity",
    "source": "AirTrunk",
    "url": "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
-   "found": "2026-12-04T12:13:36Z",
-   "section": "business"
-  },
-  {
-   "headline": "Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI selloff spreads... a record-tying NINTH weekly loss looms",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
    "found": "2026-12-04T12:13:36Z",
    "section": "business"
   },
@@ -252,6 +253,13 @@
    "section": "politics"
   },
   {
+   "headline": "Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by CHRISTMAS, sources tell CNBC...",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "found": "2026-12-03T23:11:47Z",
+   "section": "business"
+  },
+  {
    "headline": "OpenAI and Anthropic's PRIVATE DISCLOSURES set off the U.S. encryption ALARM... but RSA-2048 is NOT BROKEN, sources tell FT",
    "source": "Financial Times",
    "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39",
@@ -324,14 +332,6 @@
    "section": "politics"
   },
   {
-   "headline": "Jordan Schneider: If US AI slows down, what happens to Chinese AI?",
-   "source": "ChinaTalk",
-   "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
-   "found": "2026-12-03T18:15:30Z",
-   "section": "tech",
-   "label": "Opinion"
-  },
-  {
    "headline": "Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research",
    "source": "The Record",
    "url": "https://therecord.media/uk-cryptography-cyber-encryption",
@@ -389,67 +389,67 @@
   }
  ],
  "quoteOfTheDay": {
-  "text": "I don't mean any disrespect, but do you think Elvis is still alive?",
-  "who": "Sen. John Kennedy (R-La.), to Nvidia CEO Jensen Huang, after Huang said his relationship with a suspected Chinese spy never raised a red flag",
-  "url": "https://fortune.com/2026/12/03/jensen-huang-senate-hearing-kennedy-elvis-alice-huang-nvidia/"
+  "text": "The most powerful weapon in the world today is a chip, and we have the master.",
+  "who": "President Donald Trump, outside the White House, defending Nvidia CEO Jensen Huang after his Senate grilling",
+  "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
  },
  "skynetOMeter": {
-  "score": 63,
+  "score": 66,
   "outOf": 100,
   "level": 4,
   "levelName": "Feverish",
-  "change": -6,
+  "change": 1,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 14,
+    "points": 16,
+    "story": "Bitcoin breaks below $50,000 on fears AI cracks its encryption"
+   },
+   {
+    "points": 12,
     "story": "Bloomberg: EU set to probe Anthropic, OpenAI over agent breaches"
    },
    {
-    "points": 9,
-    "story": "WSJ: OpenAI 20% short of target; neoclouds plunge 7%"
-   },
-   {
-    "points": -29,
+    "points": -27,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-03T18:14:10Z",
-    "score": 69
-   },
-   {
-    "t": "2026-12-03T21:14:29Z",
-    "score": 71
-   },
-   {
-    "t": "2026-12-04T00:13:40Z",
-    "score": 61
-   },
-   {
-    "t": "2026-12-04T03:13:34Z",
+    "t": "2026-12-03T19:15:27Z",
     "score": 65
    },
    {
-    "t": "2026-12-04T06:12:41Z",
-    "score": 60
+    "t": "2026-12-03T22:13:28Z",
+    "score": 70
    },
    {
-    "t": "2026-12-04T09:13:05Z",
-    "score": 56
+    "t": "2026-12-04T01:13:45Z",
+    "score": 68
    },
    {
-    "t": "2026-12-04T12:13:45Z",
-    "score": 64
+    "t": "2026-12-04T04:13:08Z",
+    "score": 68
    },
    {
-    "t": "2026-12-04T15:14:12Z",
+    "t": "2026-12-04T07:13:13Z",
+    "score": 57
+   },
+   {
+    "t": "2026-12-04T10:13:45Z",
     "score": 59
    },
    {
-    "t": "2026-12-04T18:13:57Z",
-    "score": 63
+    "t": "2026-12-04T13:13:29Z",
+    "score": 61
+   },
+   {
+    "t": "2026-12-04T16:13:58Z",
+    "score": 57
+   },
+   {
+    "t": "2026-12-04T19:13:58Z",
+    "score": 66
    }
   ],
   "question": "How nervous should humanity be about AI today?",

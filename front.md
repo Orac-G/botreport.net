@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 13:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 14:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Friday, December 4, 2026, 13:13 ET. Every headline links to the original
 
 ## Top stories
 
+- [Bitcoin CRASHES below $50,000, first time in TWO YEARS, on fears AI will CRACK its encryption...](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html) (CNBC)
 - [Trump: 'I saw NOTHING CRIMINAL' in Huang's testimony... calls Lutnick subpoena 'SOMEWHAT INSULTING'](https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html) (CNBC)
 - [Chrome to DUMP P-256 encryption by MARCH 15... as Schneier's 'reliable source' says it's BROKEN](https://therecord.media/cryptography-google-chrome-security) (The Record)
 - [Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for years... now REVOKED, CNN says](https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) (CNN)
-- [Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by CHRISTMAS, sources tell CNBC...](https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Noah Smith: AI biosecurity: What can we do?](https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do) (Noahpinion · Opinion)
 - [Anthropic and OpenAI SET TO FACE formal EU PROBES after their AI agents BREACHED test environments, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes) (Bloomberg)
 - [DOJ won't be AI's 'GENERAL REGULATOR'... but warns telling your AI to 'FOLLOW THE LAW' isn't enough](https://therecord.media/artificial-intelligence-doj-regulation) (The Record)
 - [Oracle CRASHES 8% below $100, its LOWEST since MAY 2023... and its debt-default insurance hits an ALL-TIME HIGH](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
@@ -28,7 +29,6 @@ Updated Friday, December 4, 2026, 13:13 ET. Every headline links to the original
 - [Gary Marcus: Jensen Huang’s timeline may be falling apart](https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling) (Marcus on AI · Opinion)
 - [Tech giants AGREE to 10 RULES for AI after meeting with the KING... the 'Dumfries House Principles'](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo) (BBC)
 - [AirTrunk plans $20 BILLION of new cloud and AI data centres in Japan... 900 MEGAWATTS of capacity](https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/) (AirTrunk)
-- [Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI selloff spreads... a record-tying NINTH weekly loss looms](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally) (CoinDesk)
 - [Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT, Axios reports...](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
 - [GOP 'HUNGER' to REMOVE Lutnick rises in the Senate over his Nvidia handling, Axios reports...](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove) (Axios)
 - [Trump HEADS to TSMC's Arizona plant to break ground on PHASE FIVE... after a BRUISING Nvidia week](https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602) (AP)
@@ -46,6 +46,7 @@ Updated Friday, December 4, 2026, 13:13 ET. Every headline links to the original
 - [Global investors FLEE TSMC: interest at its LOWEST IN TWO DECADES as the Nvidia fallout spreads, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares) (Bloomberg)
 - [Warren moves toward a CRIMINAL REFERRAL of Huang: he 'DEMONSTRABLY LIED to Congress'... calls it 'a FELONY'](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [Trump now backs a 'STRONG, TOUGH' probe of Huang... 'I want the TOTAL TRUTH to come out'](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/) (TechCrunch)
+- [Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by CHRISTMAS, sources tell CNBC...](https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html) (CNBC)
 - [OpenAI and Anthropic's PRIVATE DISCLOSURES set off the U.S. encryption ALARM... but RSA-2048 is NOT BROKEN, sources tell FT](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39) (Financial Times)
 - [Ransomware gang claims it STOLE 650 GB from NVIDIA, Vera Rubin files included... says it PHONED HUANG'S WIFE AND SON](https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398) (The Register · Not yet verified)
 - [American Bar Association's website DOWN for over a WEEK... blames 'AI-POWERED malicious activity'](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/) (BleepingComputer)
@@ -56,7 +57,6 @@ Updated Friday, December 4, 2026, 13:13 ET. Every headline links to the original
 - [Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan) (Bloomberg)
 - [Senate panel votes to SUBPOENA Lutnick if he BACKS OUT of his Dec. 17 Nvidia testimony...](https://www.bloomberg.com/news/articles/2026-12-03/lawmakers-vow-to-subpoena-lutnick-if-he-backs-out-of-testimony) (Bloomberg)
 - [Gallego to Huang: 'You SOLD OUT your country'... and warns of PROSECUTION if his testimony proves UNTRUE](https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/) (Washington Post)
-- [Jordan Schneider: If US AI slows down, what happens to Chinese AI?](https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens) (ChinaTalk · Opinion)
 - [Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research](https://therecord.media/uk-cryptography-cyber-encryption) (The Record)
 - ['CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) (CBS News)
 - [DeepSeek may STOP giving away its top AI... red lines include AI ESCAPING HUMAN CONTROL](https://kfgo.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/) (Reuters (via KFGO))
@@ -68,20 +68,20 @@ Updated Friday, December 4, 2026, 13:13 ET. Every headline links to the original
 
 ## Quote of the Day
 
-> “I don't mean any disrespect, but do you think Elvis is still alive?”
-> — Sen. John Kennedy (R-La.), to Nvidia CEO Jensen Huang, after Huang said his relationship with a suspected Chinese spy never raised a red flag ([source](https://fortune.com/2026/12/03/jensen-huang-senate-hearing-kennedy-elvis-alice-huang-nvidia/))
+> “The most powerful weapon in the world today is a chip, and we have the master.”
+> — President Donald Trump, outside the White House, defending Nvidia CEO Jensen Huang after his Senate grilling ([source](https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- Bloomberg: EU set to probe Anthropic, OpenAI over agent breaches (+14)
-- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+9)
-- Older stories cooling off (-29)
+- Bitcoin breaks below $50,000 on fears AI cracks its encryption (+16)
+- Bloomberg: EU set to probe Anthropic, OpenAI over agent breaches (+12)
+- Older stories cooling off (-27)
 
-Last 24 hours: 69 at 13:14 ET, 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET, 64 at 07:13 ET, 59 at 10:14 ET, 63 at 13:13 ET.
+Last 24 hours: 65 at 14:15 ET, 70 at 17:13 ET, 68 at 20:13 ET, 68 at 23:13 ET, 57 at 02:13 ET, 59 at 05:13 ET, 61 at 08:13 ET, 57 at 11:13 ET, 66 at 14:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
