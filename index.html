@@ -1210,7 +1210,9 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
   setInterval(() => { tickNext(); if (data) renderCols(); }, 60 * 1000);
 })();
 </script>
-<script>document.querySelectorAll('form.bb-form').forEach(f=>f.addEventListener('submit',async e=>{
+<script>(function(){const q=new URLSearchParams(location.search),c=v=>(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
+const src=c(q.get('utm_source'));if(src)document.querySelectorAll('form.bb-form input[name^="fields["]').forEach(i=>{i.value=[i.value,src,c(q.get('utm_content'))].filter(Boolean).join(':')})})();
+document.querySelectorAll('form.bb-form').forEach(f=>f.addEventListener('submit',async e=>{
 e.preventDefault();const b=f.querySelector('button');b.disabled=true;
 try{const r=await fetch(f.action,{method:'POST',body:new URLSearchParams(new FormData(f)),headers:{Accept:'application/json'}});
 let j={};try{j=await r.json()}catch(_){}
