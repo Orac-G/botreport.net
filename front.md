@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 4, 2026, 02:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Trump HEADS to TSMC's Arizona plant to break ground on PHASE FIVE... after a BRUISING Nvidia week](https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602) (AP)
+- [AI eats China's showbiz: studio churning out 6,000 AI SONGS a month LAID OFF HALF its staff...](https://abcnews.com/Technology/wireStory/stand-virtual-singers-ai-reshaping-entertainment-china-138653017) (AP)
 - [OpenAI revenue report SINKS Seoul: KOSPI TUMBLES 5%... Samsung and SK hynix each DOWN 6%](https://www.koreaherald.com/article/10959575) (Korea Herald)
 - [Miles Brundage: We’re Making Frontier AI Auditing Unnecessarily Complicated By Not Having Standards to Check Against](https://milesbrundage.substack.com/p/were-making-frontier-ai-auditing) (Miles Brundage · Opinion)
 - [OpenAI FALLING BEHIND its revenue targets, report says... SoftBank shares WIPE OUT a 15% jump](https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry) (Bloomberg)
@@ -61,8 +63,6 @@ Updated Friday, December 4, 2026, 02:13 ET. Every headline links to the original
 - [Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact](https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b) (Financial Times)
 - [NEC creates a unit of 'ONLY AI AGENTS, NOT PEOPLE'... exec heard finance work fell to ONE-SEVENTH](https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/) (Fortune)
 - [NSA: AI firms' discoveries pose a 'SIGNIFICANT THREAT' to encryption... Reuters can't say WHICH labs](https://www.koreaherald.com/article/10958104) (Reuters (via Korea Herald))
-- [Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer 'ABSOLUTELY' contradicted him](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
-- [OpenAI REVERSES its Cursor cutoff... new deal with Musk's SpaceX keeps its models in 'Grok Build'](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/) (TechCrunch)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
 
@@ -73,15 +73,15 @@ Updated Friday, December 4, 2026, 02:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
 
 What moved it:
 
 - Claim: AI found a no-quantum attack on Bitcoin's curve (+10)
-- Huang admits another affair, with a senior Nvidia employee (+8)
-- Older stories cooling off (-27)
+- Huang admits another affair, with a senior Nvidia employee (+7)
+- Older stories cooling off (-23)
 
-Last 24 hours: 66 at 02:14 ET, 63 at 05:15 ET, 66 at 08:14 ET, 65 at 11:14 ET, 65 at 14:15 ET, 70 at 17:13 ET, 68 at 20:13 ET, 68 at 23:13 ET, 57 at 02:13 ET.
+Last 24 hours: 63 at 03:14 ET, 61 at 06:13 ET, 64 at 09:14 ET, 70 at 12:14 ET, 70 at 15:14 ET, 68 at 18:14 ET, 67 at 21:13 ET, 62 at 00:13 ET, 57 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
