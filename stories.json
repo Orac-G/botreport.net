@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-04T00:13:40Z",
+ "updated": "2026-12-04T01:13:45Z",
  "stories": [
+  {
+   "id": "bleeping-doordash-ai-breach",
+   "cat": "tech",
+   "red": true,
+   "top": true,
+   "h": "DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, phones and ADDRESSES stolen",
+   "src": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "t": "2026-12-04T01:13:20Z",
+   "group": "ai-hacks",
+   "card": "DoorDash hacked by attackers using 'automated AI tools'",
+   "tldr": "DoorDash says attackers \"used automated AI tools to exploit a vulnerability\" and stole user contact details, including names, emails, phone numbers and delivery addresses, between October 22 and November 25, BleepingComputer reports. It says passwords and payment cards were not exposed and has not said how many users were hit.",
+   "added": "2026-12-04T01:13:52Z"
+  },
+  {
+   "id": "nyt-nsa-pause-crypto",
+   "cat": "tech",
+   "red": true,
+   "h": "NSA asked OpenAI and Anthropic to PAUSE their CRYPTOGRAPHY research, NYT reports... and keep future work to SMALL TEAMS working with the agency",
+   "src": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+   "t": "2026-12-04T01:13:20Z",
+   "group": "pq-crypto",
+   "saga": "pq-crypto",
+   "img": {
+    "src": "img/nsa-headquarters.jpg",
+    "alt": "National Security Agency headquarters at Fort Meade, Maryland",
+    "credit": "National Security Agency / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
+   },
+   "card": "NSA asked OpenAI and Anthropic to pause crypto research: NYT",
+   "tldr": "The NSA asked OpenAI and Anthropic in recent weeks to pause their cryptography research and limit future work on the topic to small teams coordinating with the agency, The New York Times reports, citing people familiar with the matter. None of the three has confirmed it publicly.",
+   "added": "2026-12-04T01:13:52Z",
+   "col": 2
+  },
+  {
+   "id": "semafor-director-urged-huang-quit",
+   "cat": "politics",
+   "h": "An Nvidia DIRECTOR URGED Huang to RESIGN before the board met, Semafor's sources say... he told senators 'The board did NOT ASK ME to leave'",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
+   "t": "2026-12-04T01:13:20Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "shout": "DIRECTOR: QUIT OR BE FIRED",
+   "card": "Nvidia director urged Huang to resign, Semafor sources say",
+   "tldr": "At least one Nvidia director urged Jensen Huang to resign before a pivotal November board meeting, warning him he risked being fired, Semafor reports, citing people familiar with the matter. Huang told senators he resigned voluntarily and that \"The board did not ask me to leave\"; Nvidia didn't comment.",
+   "added": "2026-12-04T01:13:52Z"
+  },
   {
    "id": "semafor-task-force-deadlines",
    "cat": "politics",
@@ -110,9 +159,9 @@
    "group": "huang-hearing",
    "saga": "huang",
    "stack": [
+    "semafor-director-urged-huang-quit",
     "cnbc-warren-doj-referral",
-    "wapo-gallego-sold-out",
-    "cbs-commerce-cases-died"
+    "wapo-gallego-sold-out"
    ],
    "img": {
     "src": "img/jensen-huang.jpg",
@@ -332,7 +381,7 @@
    "card": "Sources: dozens of Nvidia smuggling probes killed at Commerce",
    "tldr": "Four anonymous insiders told CBS News that dozens of Commerce Department probes into Nvidia chip transfers to China stalled in 2025, with one saying \"Cases died inside Commerce,\" and that frustrated investigators turned to the FBI. A Lutnick spokesman called the interference allegations \"completely false.\"",
    "added": "2026-12-03T16:16:48Z",
-   "shout": "'CASES DIED' AT COMMERCE"
+   "col": 1
   },
   {
    "id": "reuters-deepseek-open-limits",
@@ -527,32 +576,6 @@
    "col": 2
   },
   {
-   "id": "cbs-huang-senate-sorry",
-   "cat": "politics",
-   "saga": "huang",
-   "red": true,
-   "h": "Huang to tell Senate: 'I made SERIOUS MISTAKES in my personal life... I am DEEPLY SORRY'",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
-   "t": "2026-12-03T03:12:16Z",
-   "card": "Huang to senators: 'I am deeply sorry'",
-   "tldr": "Nvidia CEO Jensen Huang plans to tell the Senate Banking Committee on Thursday that Nvidia did not knowingly sell restricted chips to customers diverting them to China, and that \"I want to get to the bottom of this,\" CBS News reports. He is also expected to apologize for his affairs.",
-   "added": "2026-12-03T03:15:15Z",
-   "col": 1
-  },
-  {
-   "id": "bbg-teter-reservations",
-   "cat": "politics",
-   "saga": "huang",
-   "h": "Nvidia's own top lawyer had RESERVATIONS about Huang's RETURN as CEO, Democratic lawmaker says...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says",
-   "t": "2026-12-03T03:12:16Z",
-   "notldr": "Bloomberg page not opened (paywall); run from its feed summary under the blocked-page rule",
-   "col": 2,
-   "added": "2026-12-03T03:15:15Z"
-  },
-  {
    "id": "nm-sues-musk-grok",
    "cat": "politics",
    "h": "New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults",
@@ -560,29 +583,9 @@
    "url": "https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html",
    "t": "2026-12-02T06:12:23Z",
    "tldr": "New Mexico Attorney General Ra\u00fal Torrez sued Elon Musk, xAI, X and SpaceX, alleging Grok generated dozens of sexualized images of real adult and underage New Mexicans without consent. The suit seeks civil penalties of $5,000 per willful violation of the state's Unfair Practices Act and a jury trial.",
-   "col": 2,
+   "col": 1,
    "card": "New Mexico sues MUSK over Grok's sexualized images of kids",
    "added": "2026-12-02T06:14:28Z"
-  },
-  {
-   "id": "cnbc-lutnick-closed-door",
-   "cat": "politics",
-   "h": "Lutnick U-TURNS on the Nvidia grilling: 'You guys want a PUBLIC hearing? I have NOTHING TO HIDE. See you on the 17th! LFG!!!'",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "t": "2026-12-03T00:14:19Z",
-   "group": "lutnick",
-   "saga": "huang",
-   "col": 1,
-   "img": {
-    "src": "img/howard-lutnick.jpg",
-    "alt": "Commerce Secretary Howard Lutnick",
-    "credit": "Daniel Torok / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
-   },
-   "tldr": "Commerce Secretary Howard Lutnick now plans to testify publicly before the Senate Banking Committee on Dec. 17 about Nvidia chip exports, the Commerce Department confirmed, after the committee had said he would give a closed-door, sworn interview instead. \"I have nothing to hide,\" he posted on X, CNBC reports.",
-   "added": "2026-12-02T17:14:33Z",
-   "card": "Lutnick: 'I have NOTHING TO HIDE... LFG!!!'"
   },
   {
    "id": "euronews-nudify-dsa-probe",
@@ -630,7 +633,7 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
    "t": "2026-12-03T00:14:19Z",
    "notldr": "Bloomberg page not read (paywall); run from Bloomberg's headline and search summary under the blocked-page rule",
-   "col": 2,
+   "col": 1,
    "card": "Meta nears a TENS-OF-BILLIONS chip rental deal",
    "added": "2026-12-03T00:14:33Z"
   },
@@ -694,7 +697,7 @@
    "tldr": "Bankrupt Character.AI agreed to sell itself to Smirks and Pangs Acquisition LLC for just over $32 million, Engadget reports, while a Disney affiliate won a $20 million licence to some of its IP. Data of users under 18 won't transfer; the sale needs court approval.",
    "card": "Bankrupt Character.AI sold for $32M; Disney arm buys IP licence",
    "added": "2026-12-03T13:14:49Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "op-zvi-mowshowitz-12031415",
@@ -729,79 +732,67 @@
  },
  "meter": {
   "level": 4,
-  "score": 61,
-  "delta": -7,
+  "score": 68,
+  "delta": 7,
   "moves": [
    {
-    "d": -4,
-    "why": "Huang ADMITS ANOTHER AFFAIR... with a SENIOR NVIDIA EMPLOYEE he say...",
-    "id": "cnbc-huang-employee-affair"
+    "d": 18,
+    "why": "NSA asked OpenAI and Anthropic to PAUSE their CRYPTOGRAPHY research...",
+    "id": "nyt-nsa-pause-crypto"
    },
    {
-    "d": -4,
+    "d": 15,
+    "why": "DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, p...",
+    "id": "bleeping-doordash-ai-breach"
+   },
+   {
+    "d": -12,
     "why": "AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER neede...",
     "id": "unchained-drake-ai-ecdlp"
-   },
-   {
-    "d": 1,
-    "why": "Global investors FLEE TSMC: interest at its LOWEST IN TWO DECADES a...",
-    "id": "bbg-tsmc-investor-exodus"
    }
   ],
   "contrib": {
-   "record-nsa-ai-crypto": 3.2,
+   "record-nsa-ai-crypto": 2.5,
    "wireguard-v2-pq": 0.1,
-   "bleeping-aba-ai-attack": 6.4,
-   "reg-aws-agent-honeypot": 1.3,
-   "reg-ai-agents-card-theft": 0.1,
-   "cnbc-huang-employee-affair": 9.0,
-   "bbg-tsmc-investor-exodus": 1.2,
-   "cnbc-warren-doj-referral": 0.4,
-   "nbc-huang-affair-timeline": 0.4,
-   "reg-nvidia-inc-ransom": 0.3,
-   "cnbc-nvidia-iran-satellite": 0.3,
-   "pbs-huang-smuggled": 0.2,
+   "bleeping-doordash-ai-breach": 14.9,
+   "bleeping-aba-ai-attack": 1.2,
+   "reg-aws-agent-honeypot": 0.4,
+   "cnbc-huang-employee-affair": 7.0,
+   "semafor-director-urged-huang-quit": 1.0,
+   "bbg-tsmc-investor-exodus": 0.3,
+   "nbc-huang-affair-timeline": 0.3,
+   "cnbc-warren-doj-referral": 0.3,
+   "cnbc-nvidia-iran-satellite": 0.2,
+   "reg-nvidia-inc-ransom": 0.2,
+   "pbs-huang-smuggled": 0.1,
    "tc-trump-backs-huang-probe": 0.1,
    "semafor-nvidia-board-subpoenas": 0.1,
-   "cbs-commerce-cases-died": 0.1,
    "cbs-huang-senate-sorry": 0.1,
-   "cnbc-trump-babe-ruth": 0.1,
-   "cnbc-teter-contradicts-huang": 0.1,
-   "bbg-lutnick-subpoena": 0.1,
-   "fortune-kennedy-elvis": 0.1,
-   "wapo-gallego-sold-out": 0.1,
-   "unchained-drake-ai-ecdlp": 14.3,
-   "ncsc-new-encryption-threat": 0.8,
-   "cnbc-btc-two-year-low": 0.3,
-   "ft-labs-triggered-encryption-alarm": -1.6,
+   "cbs-commerce-cases-died": 0.1,
+   "nyt-nsa-pause-crypto": 17.6,
+   "unchained-drake-ai-ecdlp": 2.8,
+   "ncsc-new-encryption-threat": 0.2,
+   "cnbc-btc-two-year-low": 0.2,
+   "ft-labs-triggered-encryption-alarm": -1.2,
    "coindesk-btc-quantum-plunge": 0.2,
    "openai-joint-pq-statement": 0.1,
    "reuters-nsa-significant-threat": 0.1,
-   "fortune-nec-agent-division": 1.0,
-   "euronews-macron-eight-ai": 0.1,
-   "nyt-eu-meta-ai-scams": -0.5,
+   "fortune-nec-agent-division": 0.8,
+   "nyt-eu-meta-ai-scams": -0.4,
    "engadget-charai-sold-32m": 0.1,
-   "reuters-deepseek-open-limits": 4.5,
-   "ap-prosecutors-chatbot-guns": 0.8,
-   "bbg-cognition-78bn": 0.4,
-   "bbg-waymo-140bn": 0.6,
-   "bbg-bukele-robot-dog-haiti": 5.1,
-   "pbs-trump-permitting-datacenters": 0.8,
-   "cnbc-tesla-spacex-christmas": 1.3,
-   "semafor-task-force-deadlines": -0.8,
+   "reuters-deepseek-open-limits": 3.4,
+   "ap-prosecutors-chatbot-guns": 0.5,
+   "bbg-cognition-78bn": 0.3,
+   "bbg-waymo-140bn": 0.4,
+   "bbg-bukele-robot-dog-haiti": 3.8,
+   "pbs-trump-permitting-datacenters": 0.5,
+   "cnbc-tesla-spacex-christmas": 0.8,
+   "semafor-task-force-deadlines": -0.7,
    "fairplay-amazon-ai-toys": -0.1,
    "guardian-china-ai-microdramas": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-27T00:14:29Z",
-    "s": 46
-   },
-   {
-    "t": "2026-11-27T01:13:36Z",
-    "s": 42
-   },
    {
     "t": "2026-11-27T02:13:32Z",
     "s": 40
@@ -1469,23 +1460,19 @@
    {
     "t": "2026-12-04T00:13:40Z",
     "s": 61
+   },
+   {
+    "t": "2026-12-04T01:13:45Z",
+    "s": 68
    }
   ],
-  "at": "2026-12-04T00:13:40Z",
+  "at": "2026-12-04T01:13:45Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-27T00:14:29Z",
-     "s": 46
-    },
-    {
-     "t": "2026-11-27T01:13:36Z",
-     "s": 42
-    },
     {
      "t": "2026-11-27T02:13:32Z",
      "s": 40
@@ -2153,118 +2140,135 @@
     {
      "t": "2026-12-04T00:13:40Z",
      "s": 61
+    },
+    {
+     "t": "2026-12-04T01:13:45Z",
+     "s": 68
     }
    ],
    "drivers": [
     {
-     "d": 14,
-     "id": "unchained-drake-ai-ecdlp",
-     "text": "Claim: AI found a no-quantum attack on Bitcoin's curve"
+     "d": 18,
+     "id": "nyt-nsa-pause-crypto",
+     "text": "NSA asked OpenAI and Anthropic to pause crypto research: NYT"
     },
     {
-     "d": 9,
-     "id": "cnbc-huang-employee-affair",
-     "text": "Huang admits another affair, with a senior Nvidia employee"
+     "d": 15,
+     "id": "bleeping-doordash-ai-breach",
+     "text": "DoorDash hacked by attackers using 'automated AI tools'"
     },
     {
-     "d": -26,
+     "d": -27,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-bukele-robot-dog-haiti": 0.3,
-   "bbg-tsmc-investor-exodus": 1.2,
-   "bbg-waymo-140bn": -0.1,
-   "bleeping-aba-ai-attack": 0.4,
-   "cnbc-cyber-stocks-pq-surge": -0.1,
-   "cnbc-huang-employee-affair": -4.4,
-   "cnbc-warren-doj-referral": -0.6,
-   "ft-labs-triggered-encryption-alarm": -0.6,
-   "nbc-huang-affair-timeline": 0.1,
-   "ncsc-new-encryption-threat": 0.5,
-   "record-nsa-ai-crypto": 0.4,
-   "reg-ai-agents-card-theft": 0.1,
-   "reg-aws-agent-honeypot": 0.1,
-   "reuters-deepseek-open-limits": 0.3,
-   "semafor-task-force-deadlines": -0.8,
-   "unchained-drake-ai-ecdlp": -3.7
+   "ap-prosecutors-chatbot-guns": -0.3,
+   "bbg-bukele-robot-dog-haiti": -1.3,
+   "bbg-cognition-78bn": -0.1,
+   "bbg-lutnick-subpoena": -0.1,
+   "bbg-tsmc-investor-exodus": -0.9,
+   "bbg-waymo-140bn": -0.2,
+   "bleeping-aba-ai-attack": -5.2,
+   "bleeping-doordash-ai-breach": 14.9,
+   "cnbc-btc-two-year-low": -0.1,
+   "cnbc-huang-employee-affair": -2.0,
+   "cnbc-nvidia-iran-satellite": -0.1,
+   "cnbc-tesla-spacex-christmas": -0.5,
+   "cnbc-teter-contradicts-huang": -0.1,
+   "cnbc-trump-babe-ruth": -0.1,
+   "cnbc-warren-doj-referral": -0.1,
+   "euronews-macron-eight-ai": -0.1,
+   "fortune-kennedy-elvis": -0.1,
+   "fortune-nec-agent-division": -0.2,
+   "ft-labs-triggered-encryption-alarm": 0.4,
+   "nbc-huang-affair-timeline": -0.1,
+   "ncsc-new-encryption-threat": -0.6,
+   "nyt-eu-meta-ai-scams": 0.1,
+   "nyt-nsa-pause-crypto": 17.6,
+   "pbs-huang-smuggled": -0.1,
+   "pbs-trump-permitting-datacenters": -0.3,
+   "record-nsa-ai-crypto": -0.7,
+   "reg-ai-agents-card-theft": -0.1,
+   "reg-aws-agent-honeypot": -0.9,
+   "reg-nvidia-inc-ransom": -0.1,
+   "reuters-deepseek-open-limits": -1.1,
+   "semafor-director-urged-huang-quit": 1.0,
+   "semafor-task-force-deadlines": 0.1,
+   "unchained-drake-ai-ecdlp": -11.5,
+   "wapo-gallego-sold-out": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": -2.7,
-   "aisi-zero-energy": -0.5,
+   "404-apple-watch-recap": -2.4,
    "anthropic-pq-crack": -0.1,
-   "ap-prosecutors-chatbot-guns": 0.8,
-   "axios-sanders-ai-emergency": -0.2,
-   "bbc-ai-minister-two-accounts": -0.2,
-   "bbg-blanche-nvidia-not-target": -0.1,
-   "bbg-bukele-robot-dog-haiti": 5.1,
-   "bbg-cognition-78bn": 0.4,
-   "bbg-jeff-dean-1-2bn": -0.3,
-   "bbg-lutnick-subpoena": 0.1,
-   "bbg-tsmc-investor-exodus": 1.2,
-   "bbg-waymo-140bn": 0.6,
-   "bleeping-aba-ai-attack": 6.4,
+   "ap-prosecutors-chatbot-guns": 0.5,
+   "bbg-bukele-robot-dog-haiti": 3.8,
+   "bbg-cognition-78bn": 0.3,
+   "bbg-jeff-dean-1-2bn": -0.2,
+   "bbg-meta-crux-chips": -1.4,
+   "bbg-tsmc-investor-exodus": 0.3,
+   "bbg-waymo-140bn": 0.4,
+   "bleeping-aba-ai-attack": 1.2,
+   "bleeping-doordash-ai-breach": 14.9,
    "cbs-commerce-cases-died": 0.1,
    "cbs-huang-senate-sorry": 0.1,
    "charai-mystery-buyer": -0.4,
-   "cnbc-btc-two-year-low": 0.3,
-   "cnbc-huang-deletes-texts": -0.7,
-   "cnbc-huang-employee-affair": 9.0,
-   "cnbc-nvidia-iran-satellite": 0.3,
-   "cnbc-nvidia-kyber-orbit": -7.5,
-   "cnbc-tesla-spacex-christmas": 1.3,
-   "cnbc-teter-contradicts-huang": 0.1,
+   "cnbc-btc-two-year-low": 0.2,
+   "cnbc-huang-deletes-texts": -0.3,
+   "cnbc-huang-employee-affair": 7.0,
+   "cnbc-lutnick-closed-door": -1.0,
+   "cnbc-nvidia-iran-satellite": 0.2,
+   "cnbc-nvidia-kyber-orbit": -6.8,
+   "cnbc-salesforce-sinks-10": -1.7,
+   "cnbc-tesla-spacex-christmas": 0.8,
    "cnbc-teter-grilled": -0.1,
-   "cnbc-trump-babe-ruth": 0.1,
    "cnbc-vance-reinstate": -0.1,
-   "cnbc-warren-doj-referral": 0.4,
-   "cnbc-warren-wyden-nvidia-singapore": -0.3,
+   "cnbc-warren-doj-referral": 0.3,
+   "cnbc-warren-wyden-nvidia-singapore": -0.2,
    "coindesk-btc-quantum-plunge": 0.2,
    "engadget-charai-sold-32m": 0.1,
-   "euronews-macron-eight-ai": 0.1,
    "euronews-nudify-dsa-probe": 0.8,
-   "fairplay-amazon-ai-toys": 0.8,
+   "fairplay-amazon-ai-toys": 0.9,
    "fbi-countershift-artex": 0.1,
-   "fortune-kennedy-elvis": 0.1,
-   "fortune-nec-agent-division": 1.0,
-   "fortune-ohio-417-streams": -0.5,
-   "ft-flock-cuts-28": -4.0,
-   "ft-labs-triggered-encryption-alarm": -1.6,
+   "fortune-nec-agent-division": 0.8,
+   "fortune-ohio-417-streams": -0.4,
+   "ft-flock-cuts-28": -3.2,
+   "ft-labs-triggered-encryption-alarm": -1.2,
    "ft-openai-20bn-stall": -0.3,
-   "google-cellgemma-cancer": -2.7,
+   "google-cellgemma-cancer": -2.4,
    "google-georgia-17bn": -0.3,
-   "grayswan-agents-cheat": -0.3,
-   "guardian-bi-cuts-quarter": -2.0,
+   "guardian-bi-cuts-quarter": -1.6,
    "guardian-china-ai-microdramas": -0.2,
-   "guardian-dwp-uc-back": 0.6,
-   "guardian-sanders-emergency": -1.6,
+   "guardian-dwp-uc-back": 0.5,
+   "guardian-sanders-emergency": -1.3,
    "kh-claude-bomb-threat-police": -0.2,
-   "nbc-huang-affair-timeline": 0.4,
-   "ncsc-new-encryption-threat": 0.8,
-   "nyt-eu-meta-ai-scams": -0.5,
+   "nbc-huang-affair-timeline": 0.3,
+   "ncsc-new-encryption-threat": 0.2,
+   "nyt-eu-meta-ai-scams": -0.4,
+   "nyt-nsa-pause-crypto": 17.6,
    "openai-joint-pq-statement": 0.1,
-   "pbs-huang-smuggled": 0.2,
-   "pbs-trump-permitting-datacenters": 0.8,
-   "record-nsa-ai-crypto": -9.9,
-   "reg-ai-agents-card-theft": 0.1,
-   "reg-aws-agent-honeypot": 1.3,
-   "reg-ms-isp-13-minutes": -7.5,
-   "reg-nvidia-inc-ransom": 0.3,
-   "reuters-deepseek-open-limits": 4.5,
+   "pbs-huang-smuggled": 0.1,
+   "pbs-trump-permitting-datacenters": 0.5,
+   "record-nsa-ai-crypto": -10.1,
+   "reg-ai-agents-card-theft": -7.6,
+   "reg-aws-agent-honeypot": 0.4,
+   "reg-ms-isp-13-minutes": -1.7,
+   "reg-nvidia-inc-ransom": 0.2,
+   "reuters-deepseek-open-limits": 3.4,
    "reuters-nsa-significant-threat": 0.1,
-   "semafor-insilico-self-test": -1.9,
+   "semafor-director-urged-huang-quit": 1.0,
+   "semafor-insilico-self-test": -1.7,
    "semafor-mexico-ai-servers": -0.3,
    "semafor-nvidia-board-subpoenas": 0.1,
-   "semafor-task-force-deadlines": -0.8,
-   "tc-chatgpt-100m-paying": -0.6,
-   "tc-perplexity-ai-hacker": -1.8,
+   "semafor-task-force-deadlines": -0.7,
+   "tc-chatgpt-100m-paying": -0.5,
+   "tc-perplexity-ai-hacker": -0.7,
    "tc-trump-backs-huang-probe": 0.1,
-   "unchained-drake-ai-ecdlp": 14.3,
-   "wapo-gallego-sold-out": 0.1,
-   "wireguard-v2-pq": -1.6
+   "unchained-drake-ai-ecdlp": 2.8,
+   "wireguard-v2-pq": -1.4
   }
  },
  "state": {
@@ -2583,5 +2587,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-04T01:18:00Z"
+ "next": "2026-12-04T02:18:00Z"
 }
