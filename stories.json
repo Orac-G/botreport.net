@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T10:13:50Z",
+ "updated": "2026-12-04T12:13:45Z",
  "stories": [
+  {
+   "id": "airtrunk-japan-20bn",
+   "cat": "business",
+   "h": "AirTrunk plans $20 BILLION of new cloud and AI data centres in Japan... 900 MEGAWATTS of capacity",
+   "src": "AirTrunk",
+   "url": "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/",
+   "t": "2026-12-04T12:13:36Z",
+   "tldr": "AirTrunk says it plans about US$20 billion of new data centre developments in Japan, adding around 900MW of capacity across Greater Tokyo, Osaka and a regional cluster. Initial capacity at the Tokyo and Osaka campuses is expected from 2029, taking its Japan investment above US$29 billion.",
+   "col": 1,
+   "card": "AirTrunk plans $20 BILLION of Japan data centres",
+   "added": "2026-12-04T12:14:21Z"
+  },
+  {
+   "id": "coindesk-btc-tests-50k",
+   "cat": "business",
+   "h": "Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI selloff spreads... a record-tying NINTH weekly loss looms",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+   "t": "2026-12-04T12:13:36Z",
+   "tldr": "Bitcoin fell to around $50,400 on Friday, its lowest since August 2024, as an AI stock selloff added to pressure after the NSA's cryptography warning, CoinDesk reports. It is down about 15% this week and on track for a ninth straight weekly loss, matching the record streak.",
+   "col": 1,
+   "card": "Bitcoin tests $50,000, lowest since 2024, as AI selloff spreads",
+   "added": "2026-12-04T12:14:21Z"
+  },
   {
    "id": "cnn-huang-q-clearance",
    "cat": "politics",
@@ -697,56 +721,56 @@
  },
  "meter": {
   "level": 4,
-  "score": 63,
-  "delta": 4,
+  "score": 64,
+  "delta": 1,
   "moves": [
    {
-    "d": 14,
-    "why": "Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for y...",
-    "id": "cnn-huang-q-clearance"
+    "d": 5,
+    "why": "Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI sell...",
+    "id": "coindesk-btc-tests-50k"
    },
    {
-    "d": -5,
-    "why": "GOP 'HUNGER' to REMOVE Lutnick rises in the Senate over his Nvidia...",
-    "id": "axios-gop-hunger-remove-lutnick"
+    "d": 2,
+    "why": "AirTrunk plans $20 BILLION of new cloud and AI data centres in Japa...",
+    "id": "airtrunk-japan-20bn"
    },
    {
-    "d": -2,
+    "d": -1,
     "why": "OpenAI NEARLY 20% BELOW its revenue target, WSJ says... CoreWeave a...",
     "id": "cnbc-neoclouds-openai-20pct"
    }
   ],
   "contrib": {
-   "record-nsa-ai-crypto": 1.6,
-   "fortune-nec-agent-division": 0.3,
-   "unchained-drake-ai-ecdlp": 7.2,
-   "nyt-nsa-pause-crypto": 1.1,
+   "record-nsa-ai-crypto": 1.5,
+   "unchained-drake-ai-ecdlp": 6.7,
+   "nyt-nsa-pause-crypto": 1.0,
    "ncsc-new-encryption-threat": 0.1,
    "cnbc-btc-two-year-low": 0.1,
    "coindesk-btc-quantum-plunge": 0.1,
-   "ft-labs-triggered-encryption-alarm": -0.5,
-   "cnn-huang-q-clearance": 14.0,
-   "axios-gop-impeachment-fear": 1.9,
-   "axios-gop-hunger-remove-lutnick": 0.4,
+   "ft-labs-triggered-encryption-alarm": -0.4,
+   "cnn-huang-q-clearance": 13.0,
+   "axios-gop-impeachment-fear": 1.7,
+   "axios-gop-hunger-remove-lutnick": 0.3,
    "nbc-huang-affair-timeline": 0.1,
    "cnbc-nvidia-iran-satellite": 0.1,
    "ap-trump-tsmc-arizona": 0.1,
    "newsweek-khanna-impeach-lutnick": 0.1,
-   "reuters-deepseek-open-limits": 1.2,
-   "bleeping-doordash-ai-breach": 3.4,
+   "reuters-deepseek-open-limits": 1.1,
+   "bleeping-doordash-ai-breach": 3.0,
    "bleeping-aba-ai-attack": 0.4,
    "reg-aws-agent-honeypot": 0.1,
-   "bbg-bukele-robot-dog-haiti": 1.4,
-   "pbs-trump-permitting-datacenters": 0.1,
+   "bbg-bukele-robot-dog-haiti": 1.2,
    "cnbc-tesla-spacex-christmas": 0.1,
    "semafor-task-force-deadlines": -0.5,
    "cnbc-anthropic-nasdaq100": 0.2,
-   "bbg-softbank-openai-targets": 3.5,
-   "cnbc-neoclouds-openai-20pct": 13.2,
-   "cnbc-nasdaq-futures-openai": 0.7,
-   "kh-kospi-openai-plunge": 0.2,
-   "ap-china-ai-entertainment": 2.3,
-   "nyt-eu-meta-ai-scams": -0.2
+   "bbg-softbank-openai-targets": 3.0,
+   "cnbc-neoclouds-openai-20pct": 12.2,
+   "cnbc-nasdaq-futures-openai": 0.6,
+   "kh-kospi-openai-plunge": 0.1,
+   "ap-china-ai-entertainment": 1.8,
+   "airtrunk-japan-20bn": 1.5,
+   "coindesk-btc-tests-50k": 4.6,
+   "nyt-eu-meta-ai-scams": -0.1
   },
   "lastAdjust": 0,
   "history": [
@@ -1421,13 +1445,17 @@
    {
     "t": "2026-12-04T11:13:24Z",
     "s": 63
+   },
+   {
+    "t": "2026-12-04T12:13:45Z",
+    "s": 64
    }
   ],
-  "at": "2026-12-04T11:13:24Z",
+  "at": "2026-12-04T12:13:45Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
     {
@@ -2101,111 +2129,113 @@
     {
      "t": "2026-12-04T11:13:24Z",
      "s": 63
+    },
+    {
+     "t": "2026-12-04T12:13:45Z",
+     "s": 64
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 13,
      "id": "cnn-huang-q-clearance",
      "text": "CNN: Huang held a nuclear 'Q' clearance, now revoked"
     },
     {
-     "d": 13,
+     "d": 12,
      "id": "cnbc-neoclouds-openai-20pct",
      "text": "WSJ: OpenAI 20% short of target; neoclouds plunge 7%"
     },
     {
-     "d": -25,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-china-ai-entertainment": -0.9,
-   "axios-gop-hunger-remove-lutnick": -4.6,
-   "axios-gop-impeachment-fear": 1.9,
-   "bbg-bukele-robot-dog-haiti": -0.3,
-   "bbg-softbank-openai-targets": -0.7,
-   "bbg-tsmc-investor-exodus": -0.1,
-   "bbg-waymo-140bn": -0.1,
-   "bleeping-aba-ai-attack": -0.1,
-   "bleeping-doordash-ai-breach": -0.8,
-   "cnbc-anthropic-nasdaq100": -0.1,
-   "cnbc-nasdaq-futures-openai": -0.3,
-   "cnbc-neoclouds-openai-20pct": -2.0,
-   "cnn-huang-q-clearance": 14.0,
+   "airtrunk-japan-20bn": 1.5,
+   "ap-china-ai-entertainment": -0.5,
+   "axios-gop-hunger-remove-lutnick": -0.1,
+   "axios-gop-impeachment-fear": -0.2,
+   "bbg-bukele-robot-dog-haiti": -0.2,
+   "bbg-softbank-openai-targets": -0.5,
+   "bleeping-doordash-ai-breach": -0.4,
+   "cnbc-nasdaq-futures-openai": -0.1,
+   "cnbc-neoclouds-openai-20pct": -1.0,
+   "cnn-huang-q-clearance": -1.0,
+   "coindesk-btc-tests-50k": 4.6,
+   "fortune-nec-agent-division": -0.3,
    "ft-labs-triggered-encryption-alarm": 0.1,
    "kh-kospi-openai-plunge": -0.1,
-   "nbc-huang-affair-timeline": -0.2,
-   "nyt-nsa-pause-crypto": -0.2,
-   "record-nsa-ai-crypto": -0.2,
-   "reg-aws-agent-honeypot": -0.1,
-   "reuters-deepseek-open-limits": -0.3,
-   "semafor-director-urged-huang-quit": -0.1,
-   "semafor-task-force-deadlines": 0.1,
-   "unchained-drake-ai-ecdlp": -1.1
+   "nyt-eu-meta-ai-scams": 0.1,
+   "nyt-nsa-pause-crypto": -0.1,
+   "pbs-trump-permitting-datacenters": -0.1,
+   "record-nsa-ai-crypto": -0.1,
+   "reuters-deepseek-open-limits": -0.1,
+   "unchained-drake-ai-ecdlp": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-apple-watch-recap": -0.8,
-   "ap-china-ai-entertainment": 2.3,
+   "airtrunk-japan-20bn": 1.5,
+   "ap-china-ai-entertainment": 1.8,
    "ap-trump-tsmc-arizona": 0.1,
-   "axios-gop-hunger-remove-lutnick": 0.4,
-   "axios-gop-impeachment-fear": 1.9,
-   "bbg-bukele-robot-dog-haiti": 1.4,
+   "axios-gop-hunger-remove-lutnick": 0.3,
+   "axios-gop-impeachment-fear": 1.7,
+   "bbg-bukele-robot-dog-haiti": 1.2,
    "bbg-chip-loan-stalls": -0.1,
    "bbg-meta-crux-chips": -0.1,
-   "bbg-softbank-openai-targets": 3.5,
+   "bbg-softbank-openai-targets": 3.0,
    "bbg-teter-reservations": -0.1,
    "bleeping-aba-ai-attack": 0.4,
-   "bleeping-doordash-ai-breach": 3.4,
-   "cbs-huang-senate-sorry": -3.7,
+   "bleeping-doordash-ai-breach": 3.0,
+   "cbs-huang-senate-sorry": -3.5,
    "cnbc-anthropic-nasdaq100": 0.2,
    "cnbc-btc-two-year-low": 0.1,
    "cnbc-huang-deletes-texts": -0.1,
-   "cnbc-nasdaq-futures-openai": 0.7,
-   "cnbc-neoclouds-openai-20pct": 13.2,
+   "cnbc-nasdaq-futures-openai": 0.6,
+   "cnbc-neoclouds-openai-20pct": 12.2,
    "cnbc-nvidia-iran-satellite": 0.1,
    "cnbc-nvidia-kyber-orbit": -0.2,
    "cnbc-salesforce-sinks-10": -0.2,
    "cnbc-tesla-spacex-christmas": 0.1,
    "cnbc-teter-contradicts-huang": -0.8,
-   "cnn-huang-q-clearance": 14.0,
-   "coindesk-btc-quantum-plunge": -11.7,
-   "euronews-macron-eight-ai": -1.5,
-   "euronews-nudify-dsa-probe": 0.4,
+   "cnn-huang-q-clearance": 13.0,
+   "coindesk-btc-quantum-plunge": -10.9,
+   "coindesk-btc-tests-50k": 4.6,
+   "euronews-macron-eight-ai": -1.2,
+   "euronews-nudify-dsa-probe": 0.3,
    "fairplay-amazon-ai-toys": 0.5,
    "fortune-huang-missing-shares": -0.1,
-   "fortune-nec-agent-division": -5.0,
-   "ft-china-robot-intimacy": -2.2,
-   "ft-flock-cuts-28": -0.4,
-   "ft-labs-triggered-encryption-alarm": -0.5,
+   "fortune-nec-agent-division": -4.9,
+   "ft-china-robot-intimacy": -1.9,
+   "ft-flock-cuts-28": -0.3,
+   "ft-labs-triggered-encryption-alarm": -0.4,
    "google-cellgemma-cancer": -0.8,
    "guardian-china-ai-microdramas": 0.8,
    "guardian-dwp-uc-back": 0.2,
-   "kh-kospi-openai-plunge": 0.2,
-   "kh-tax-exam-ai-cheat": -0.9,
+   "kh-kospi-openai-plunge": 0.1,
+   "kh-tax-exam-ai-cheat": -0.7,
    "nbc-huang-affair-timeline": 0.1,
    "ncsc-new-encryption-threat": 0.1,
    "newsweek-khanna-impeach-lutnick": 0.1,
-   "nyt-eu-meta-ai-scams": -0.2,
-   "nyt-nsa-pause-crypto": 1.1,
-   "openai-joint-pq-statement": -1.5,
-   "pbs-trump-permitting-datacenters": 0.1,
-   "record-nsa-ai-crypto": -6.1,
-   "reg-ai-agents-card-theft": -2.6,
+   "nyt-eu-meta-ai-scams": -0.1,
+   "nyt-nsa-pause-crypto": 1.0,
+   "openai-joint-pq-statement": -1.4,
+   "record-nsa-ai-crypto": -6.2,
+   "reg-ai-agents-card-theft": -2.5,
    "reg-aws-agent-honeypot": 0.1,
-   "reg-ms-isp-13-minutes": -0.6,
-   "reuters-deepseek-open-limits": 1.2,
+   "reg-ms-isp-13-minutes": -0.5,
+   "reuters-deepseek-open-limits": 1.1,
    "reuters-nsa-significant-threat": -0.4,
-   "semafor-insilico-self-test": -0.6,
+   "semafor-insilico-self-test": -0.5,
    "semafor-task-force-deadlines": -0.5,
-   "tc-openai-cursor-spacex": -0.7,
+   "tc-openai-cursor-spacex": -0.6,
    "tc-perplexity-ai-hacker": -0.2,
    "theblock-musk-btc-safe-for-now": -0.2,
-   "theblock-og-miners-wake": -0.5,
-   "unchained-drake-ai-ecdlp": 7.2,
+   "theblock-og-miners-wake": -0.4,
+   "unchained-drake-ai-ecdlp": 6.7,
    "wireguard-v2-pq": -0.5
   }
  },
@@ -2357,31 +2387,39 @@
    ]
   },
   "crypto": {
-   "asOf": "05:13 ET",
+   "asOf": "06:18 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50382.0,
-     "chg": -6.06
+     "price": 51271.0,
+     "chg": -2.98
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1545.99,
-     "chg": 0.72
+     "price": 1569.73,
+     "chg": 3.14
     }
    ]
   },
   "deals": {
    "asOf": "Dec 4",
-   "total": "$1.30 trillion",
-   "count": 25,
+   "total": "$1.32 trillion",
+   "count": 26,
    "since": "Jan 6",
-   "line": "$1.30 trillion in 25 deals since Jan 1",
+   "line": "$1.32 trillion in 26 deals since Jan 1",
    "items": [
+    {
+     "who": "AirTrunk (Japan data centres)",
+     "amt": "$20B",
+     "type": "data centre",
+     "date": "Dec 4",
+     "note": "about US$20B for ~900MW across Greater Tokyo, Osaka and a regional cluster; first capacity from 2029 (AirTrunk)",
+     "url": "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/"
+    },
     {
      "who": "Google (Georgia data centre)",
      "amt": "$17B",
@@ -2421,14 +2459,6 @@
      "date": "Nov 2",
      "note": "all-stock, enterprise value; AI data-centre optics bet",
      "url": "https://www.cnbc.com/2026/11/02/marvell-to-buy-lumentum-in-115-billion-deal-in-ai-data-center-bet-.html"
-    },
-    {
-     "who": "SpaceX \u2190 Apollo",
-     "amt": "$40B",
-     "type": "chips",
-     "date": "Oct 25",
-     "note": "about $40B in debt financing to buy GPUs (SpaceX filing)",
-     "url": "https://www.cnbc.com/2026/10/26/spacex-closes-40-billion-debt-deal-for-ai-chips-elon-musk-.html"
     }
    ],
    "src": "Original reports and company announcements"
@@ -2479,14 +2509,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:13 ET",
+   "asOf": "06:18 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 24,
-     "chg": -21,
+     "chg": -9,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 345656
@@ -2515,8 +2545,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 45,
-     "chg": -12,
+     "p": 46,
+     "chg": -11,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 58255
@@ -2525,5 +2555,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-04T11:18:00Z"
+ "next": "2026-12-04T13:18:00Z"
 }

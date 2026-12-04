@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 07:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 4, 2026, 05:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [AirTrunk plans $20 BILLION of new cloud and AI data centres in Japan... 900 MEGAWATTS of capacity](https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/) (AirTrunk)
+- [Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI selloff spreads... a record-tying NINTH weekly loss looms](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally) (CoinDesk)
 - [GOP 'HUNGER' to REMOVE Lutnick rises in the Senate over his Nvidia handling, Axios reports...](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove) (Axios)
 - [Nasdaq-100 futures SINK more than 2% on report OpenAI is MISSING its revenue targets...](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) (CNBC)
 - [Trump HEADS to TSMC's Arizona plant to break ground on PHASE FIVE... after a BRUISING Nvidia week](https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602) (AP)
@@ -70,15 +72,15 @@ Updated Friday, December 4, 2026, 05:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 6 in 24 hours.**
 
 What moved it:
 
-- CNN: Huang held a nuclear 'Q' clearance, now revoked (+14)
-- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+13)
-- Older stories cooling off (-25)
+- CNN: Huang held a nuclear 'Q' clearance, now revoked (+13)
+- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+12)
+- Older stories cooling off (-19)
 
-Last 24 hours: 61 at 06:13 ET, 64 at 09:14 ET, 70 at 12:14 ET, 70 at 15:14 ET, 68 at 18:14 ET, 67 at 21:13 ET, 62 at 00:13 ET, 57 at 03:13 ET, 63 at 06:13 ET.
+Last 24 hours: 58 at 07:15 ET, 62 at 10:14 ET, 69 at 13:14 ET, 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET, 64 at 07:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
