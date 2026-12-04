@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,16 +10,20 @@ Updated Friday, December 4, 2026, 09:13 ET. Every headline links to the original
 
 ## Top stories
 
+- [Trump: 'I saw NOTHING CRIMINAL' in Huang's testimony... calls Lutnick subpoena 'SOMEWHAT INSULTING'](https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html) (CNBC)
 - [Chrome to DUMP P-256 encryption by MARCH 15... as Schneier's 'reliable source' says it's BROKEN](https://therecord.media/cryptography-google-chrome-security) (The Record)
 - [Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for years... now REVOKED, CNN says](https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) (CNN)
-- [Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT, Axios reports...](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
 - [Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by CHRISTMAS, sources tell CNBC...](https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Nvidia SLIDES more than 6% on a report it will DELAY its quarterly SEC filing...](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
+- [Ethereum SHELVES the centerpiece of its 2027 upgrade... citing 'new classical attacks on cryptography from FRONTIER AI LABS'](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade) (CoinDesk)
+- [Gary Marcus: Jensen Huang’s timeline may be falling apart](https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling) (Marcus on AI · Opinion)
 - [Tech giants AGREE to 10 RULES for AI after meeting with the KING... the 'Dumfries House Principles'](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo) (BBC)
 - [AirTrunk plans $20 BILLION of new cloud and AI data centres in Japan... 900 MEGAWATTS of capacity](https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/) (AirTrunk)
 - [Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI selloff spreads... a record-tying NINTH weekly loss looms](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally) (CoinDesk)
+- [Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT, Axios reports...](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
 - [GOP 'HUNGER' to REMOVE Lutnick rises in the Senate over his Nvidia handling, Axios reports...](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove) (Axios)
 - [OpenAI revenue report SINKS Nasdaq-100 futures... down 1.4% after a SURPRISE JOBS LOSS piles on](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) (CNBC)
 - [Trump HEADS to TSMC's Arizona plant to break ground on PHASE FIVE... after a BRUISING Nvidia week](https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602) (AP)
@@ -47,17 +51,14 @@ Updated Friday, December 4, 2026, 09:13 ET. Every headline links to the original
 - [Waymo in talks to sell staff shares at a $140 BILLION valuation, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer) (Bloomberg)
 - [Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan) (Bloomberg)
 - [Senate panel votes to SUBPOENA Lutnick if he BACKS OUT of his Dec. 17 Nvidia testimony...](https://www.bloomberg.com/news/articles/2026-12-03/lawmakers-vow-to-subpoena-lutnick-if-he-backs-out-of-testimony) (Bloomberg)
-- [Huang now BELIEVES 'computers are being SMUGGLED with our chips in it'... a SHIFT from earlier in his own testimony](https://www.pbs.org/newshour/politics/watch-jensen-huang-admits-he-now-believes-computers-with-nvidia-chips-are-being-smuggled) (PBS NewsHour)
 - [Gallego to Huang: 'You SOLD OUT your country'... and warns of PROSECUTION if his testimony proves UNTRUE](https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/) (Washington Post)
 - [Jordan Schneider: If US AI slows down, what happens to Chinese AI?](https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens) (ChinaTalk · Opinion)
 - [Senate eyes SUBPOENAS for Nvidia's ENTIRE BOARD... GOP chair Scott says he and Warren are ALIGNED](https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members) (Semafor)
 - [AI coder Cognition valued at $78 BILLION... raises more than $3 BILLION, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round) (Bloomberg)
-- [Huang TELLS SENATORS his affair with the suspected Chinese spy ran into THIS YEAR... and he never DISCLOSED it](https://nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436) (NBC News)
 - [AI AGENT hit an Amazon decoy server: 94 ACTIONS in 12.7 MINUTES... hunting for CREDENTIALS and a Bedrock key, AWS says](https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115) (The Register · Company claim)
 - [Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research](https://therecord.media/uk-cryptography-cyber-encryption) (The Record)
 - ['CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) (CBS News)
 - [DeepSeek may STOP giving away its top AI... red lines include AI ESCAPING HUMAN CONTROL](https://kfgo.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/) (Reuters (via KFGO))
-- [Zvi Mowshowitz: On Dario’s Second Pacing the Frontier Essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) (Zvi Mowshowitz · Opinion)
 - [Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 - [Nvidia chips helped train a Chinese SATELLITE's AI... then it was SOLD to Iran's Revolutionary Guard](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) (CNBC)
 - [Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact](https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b) (Financial Times)
@@ -71,15 +72,15 @@ Updated Friday, December 4, 2026, 09:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+13)
-- Claim: AI found a no-quantum attack on Bitcoin's curve (+7)
-- Older stories cooling off (-29)
+- Chrome to distrust P-256 by March 15 amid 'break' rumors (+15)
+- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+12)
+- Older stories cooling off (-30)
 
-Last 24 hours: 64 at 09:14 ET, 70 at 12:14 ET, 70 at 15:14 ET, 68 at 18:14 ET, 67 at 21:13 ET, 62 at 00:13 ET, 57 at 03:13 ET, 63 at 06:13 ET, 55 at 09:13 ET.
+Last 24 hours: 62 at 10:14 ET, 69 at 13:14 ET, 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET, 64 at 07:13 ET, 59 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
