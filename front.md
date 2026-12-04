@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Friday, December 4, 2026, 03:13 ET. Every headline links to the original
 
 ## Top stories
 
+- [Nasdaq-100 futures SINK 2.5% on report OpenAI is MISSING its revenue targets...](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) (CNBC)
 - [DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, phones and ADDRESSES stolen](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) (BleepingComputer)
 - [Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by CHRISTMAS, sources tell CNBC...](https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html) (CNBC)
 - [Trump SIGNS law making new AI DATA CENTERS pay for the extra POWER... says bills drop '$400 a year'](https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department) (PBS NewsHour)
-- [AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/) (Unchained · Not yet verified)
 
 ## All stories (newest first)
 
@@ -34,6 +34,7 @@ Updated Friday, December 4, 2026, 03:13 ET. Every headline links to the original
 - [OpenAI and Anthropic's PRIVATE DISCLOSURES set off the U.S. encryption ALARM... but RSA-2048 is NOT BROKEN, sources tell FT](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39) (Financial Times)
 - [Ransomware gang claims it STOLE 650 GB from NVIDIA, Vera Rubin files included... says it PHONED HUANG'S WIFE AND SON](https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398) (The Register · Not yet verified)
 - [American Bar Association's website DOWN for over a WEEK... blames 'AI-POWERED malicious activity'](https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/) (BleepingComputer)
+- [AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/) (Unchained · Not yet verified)
 - [Trump hails Huang as the 'BABE RUTH' of chips as senators grill him... 'I refuse to be the Late, Great, President Herbert Hoover!'](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [Waymo in talks to sell staff shares at a $140 BILLION valuation, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer) (Bloomberg)
 - [Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan) (Bloomberg)
@@ -56,7 +57,6 @@ Updated Friday, December 4, 2026, 03:13 ET. Every headline links to the original
 - [Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 - [Nvidia chips helped train a Chinese SATELLITE's AI... then it was SOLD to Iran's Revolutionary Guard](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) (CNBC)
 - [EU ORDERS Meta to shield users from AI SCAM ADS on Instagram, Facebook... says it isn't doing enough](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) (New York Times)
-- [Vitalik Buterin SLAMS the secrecy over AI encryption threats: a 'TOXIC SOCIAL GAME'... name the algorithms!](https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography) (Decrypt)
 - [Musk: Bitcoin is SAFE... 'FOR NOW'... as the AI ENCRYPTION SCARE spreads](https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614) (The Block)
 - [Macron enlists Mistral, ASML, Airbus and FIVE more giants to 'WIN' the AI RACE... Élysée touts up to €150 BILLION a year](https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race) (Euronews)
 - [EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, back the U.S. alarm: move to new encryption 'AS SOON AS POSSIBLE'...](https://openai.com/index/joint-statement-post-quantum-cryptography/) (OpenAI (joint statement))
@@ -73,15 +73,15 @@ Updated Friday, December 4, 2026, 03:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **56/100, Uneasy (level 3 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- Claim: AI found a no-quantum attack on Bitcoin's curve (+10)
-- Huang admits another affair, with a senior Nvidia employee (+7)
-- Older stories cooling off (-23)
+- Claim: AI found a no-quantum attack on Bitcoin's curve (+9)
+- Huang admits another affair, with a senior Nvidia employee (+8)
+- Older stories cooling off (-22)
 
-Last 24 hours: 63 at 03:14 ET, 61 at 06:13 ET, 64 at 09:14 ET, 70 at 12:14 ET, 70 at 15:14 ET, 68 at 18:14 ET, 67 at 21:13 ET, 62 at 00:13 ET, 57 at 03:13 ET.
+Last 24 hours: 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET, 69 at 13:14 ET, 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

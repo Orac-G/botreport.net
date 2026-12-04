@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-04T08:13:09Z",
+ "updated": "2026-12-04T09:13:05Z",
  "stories": [
+  {
+   "id": "cnbc-nasdaq-futures-openai",
+   "cat": "business",
+   "top": true,
+   "h": "Nasdaq-100 futures SINK 2.5% on report OpenAI is MISSING its revenue targets...",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "t": "2026-12-04T09:11:43Z",
+   "group": "openai-revenue",
+   "tldr": "Nasdaq-100 futures fell 2.5% early Friday and S&P 500 futures 1.16% after a Wall Street Journal report that OpenAI was falling short of its internal fourth-quarter revenue targets, CNBC reports. SoftBank fell more than 7% in Tokyo; November payrolls are due Friday morning.",
+   "card": "Report OpenAI is missing targets sinks Nasdaq futures 2.5%",
+   "added": "2026-12-04T09:13:12Z"
+  },
   {
    "id": "ap-trump-tsmc-arizona",
    "cat": "business",
@@ -277,7 +290,6 @@
    "id": "unchained-drake-ai-ecdlp",
    "cat": "tech",
    "red": true,
-   "top": true,
    "h": "AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...",
    "src": "Unchained",
    "url": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/",
@@ -287,7 +299,8 @@
    "saga": "pq-crypto",
    "tldr": "Ethereum Foundation researcher Justin Drake posted that \"frontier mathematical superintelligence\" found a faster classical attack on elliptic curve discrete log, saying Bitcoin's secp256k1 \"can no longer be considered unconditionally safe,\" Unchained reports. No AI lab or agency has confirmed it; he urged Binance to \"migrate ASAP.\"",
    "card": "Claim: AI found a no-quantum attack on Bitcoin's curve",
-   "added": "2026-12-03T20:15:00Z"
+   "added": "2026-12-03T20:15:00Z",
+   "col": 2
   },
   {
    "id": "cnbc-trump-babe-ruth",
@@ -533,19 +546,6 @@
    "col": 0
   },
   {
-   "id": "decrypt-vitalik-vagueposting",
-   "cat": "business",
-   "group": "pq-crypto",
-   "saga": "pq-crypto",
-   "h": "Vitalik Buterin SLAMS the secrecy over AI encryption threats: a 'TOXIC SOCIAL GAME'... name the algorithms!",
-   "src": "Decrypt",
-   "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-   "t": "2026-12-03T12:20:00Z",
-   "tldr": "Ethereum co-founder Vitalik Buterin called the secrecy around claimed AI threats to cryptography a toxic social game, Decrypt reports, urging researchers to publish openly or say which algorithms are affected and by how much. It follows the NSA's call for faster post-quantum migration and bitcoin's double-digit fall.",
-   "col": 2,
-   "added": "2026-12-03T12:15:33Z"
-  },
-  {
    "id": "cnbc-btc-two-year-low",
    "cat": "business",
    "red": true,
@@ -743,66 +743,60 @@
  },
  "meter": {
   "level": 3,
-  "score": 57,
-  "delta": 0,
+  "score": 56,
+  "delta": -1,
   "moves": [
    {
     "d": 5,
-    "why": "AI eats China's showbiz: studio churning out 6,000 AI SONGS a month...",
-    "id": "ap-china-ai-entertainment"
+    "why": "Nasdaq-100 futures SINK 2.5% on report OpenAI is MISSING its revenu...",
+    "id": "cnbc-nasdaq-futures-openai"
    },
    {
-    "d": -1,
+    "d": -3,
     "why": "OpenAI revenue report SINKS Seoul: KOSPI TUMBLES 5%... Samsung and...",
     "id": "kh-kospi-openai-plunge"
    },
    {
     "d": -1,
-    "why": "DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, p...",
-    "id": "bleeping-doordash-ai-breach"
+    "why": "AI eats China's showbiz: studio churning out 6,000 AI SONGS a month...",
+    "id": "ap-china-ai-entertainment"
    }
   ],
   "contrib": {
    "record-nsa-ai-crypto": 2.1,
-   "cnbc-huang-employee-affair": 7.4,
+   "unchained-drake-ai-ecdlp": 9.3,
+   "nyt-nsa-pause-crypto": 1.6,
+   "ncsc-new-encryption-threat": 0.1,
+   "cnbc-btc-two-year-low": 0.1,
+   "coindesk-btc-quantum-plunge": 0.1,
+   "ft-labs-triggered-encryption-alarm": -0.7,
+   "fortune-nec-agent-division": 0.4,
+   "cnbc-huang-employee-affair": 7.5,
    "ap-trump-tsmc-arizona": 0.4,
-   "newsweek-khanna-impeach-lutnick": 0.2,
-   "nbc-huang-affair-timeline": 0.2,
+   "nbc-huang-affair-timeline": 0.1,
+   "newsweek-khanna-impeach-lutnick": 0.1,
    "cnbc-nvidia-iran-satellite": 0.1,
    "semafor-director-urged-huang-quit": 0.1,
    "bbg-tsmc-investor-exodus": 0.1,
    "cnbc-warren-doj-referral": 0.1,
-   "reg-nvidia-inc-ransom": 0.1,
-   "unchained-drake-ai-ecdlp": 9.6,
-   "nyt-nsa-pause-crypto": 1.7,
-   "ncsc-new-encryption-threat": 0.1,
-   "cnbc-btc-two-year-low": 0.1,
-   "coindesk-btc-quantum-plunge": 0.1,
-   "ft-labs-triggered-encryption-alarm": -0.8,
-   "fortune-nec-agent-division": 0.4,
-   "reuters-deepseek-open-limits": 1.9,
-   "bleeping-doordash-ai-breach": 5.4,
-   "bleeping-aba-ai-attack": 0.7,
+   "reuters-deepseek-open-limits": 1.8,
+   "bleeping-doordash-ai-breach": 5.0,
+   "bleeping-aba-ai-attack": 0.6,
    "reg-aws-agent-honeypot": 0.2,
-   "bbg-cognition-78bn": 0.1,
    "bbg-waymo-140bn": 0.1,
-   "bbg-bukele-robot-dog-haiti": 2.2,
+   "bbg-bukele-robot-dog-haiti": 2.0,
    "pbs-trump-permitting-datacenters": 0.1,
    "cnbc-tesla-spacex-christmas": 0.2,
-   "semafor-task-force-deadlines": -0.8,
+   "semafor-task-force-deadlines": -0.7,
    "cnbc-anthropic-nasdaq100": 0.4,
-   "bbg-softbank-openai-targets": 5.5,
-   "kh-kospi-openai-plunge": 4.1,
-   "ap-china-ai-entertainment": 5.2,
-   "guardian-china-ai-microdramas": -0.1,
-   "nyt-eu-meta-ai-scams": -0.3
+   "bbg-softbank-openai-targets": 5.0,
+   "cnbc-nasdaq-futures-openai": 5.3,
+   "kh-kospi-openai-plunge": 0.8,
+   "ap-china-ai-entertainment": 4.2,
+   "nyt-eu-meta-ai-scams": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-27T08:14:16Z",
-    "s": 47
-   },
    {
     "t": "2026-11-27T09:13:30Z",
     "s": 45
@@ -1474,19 +1468,19 @@
    {
     "t": "2026-12-04T08:13:06Z",
     "s": 57
+   },
+   {
+    "t": "2026-12-04T09:13:05Z",
+    "s": 56
    }
   ],
-  "at": "2026-12-04T08:13:06Z",
+  "at": "2026-12-04T09:13:05Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -6,
+   "delta": -5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-27T08:14:16Z",
-     "s": 47
-    },
     {
      "t": "2026-11-27T09:13:30Z",
      "s": 45
@@ -2158,113 +2152,112 @@
     {
      "t": "2026-12-04T08:13:06Z",
      "s": 57
+    },
+    {
+     "t": "2026-12-04T09:13:05Z",
+     "s": 56
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 9,
      "id": "unchained-drake-ai-ecdlp",
      "text": "Claim: AI found a no-quantum attack on Bitcoin's curve"
     },
     {
-     "d": 7,
+     "d": 8,
      "id": "cnbc-huang-employee-affair",
      "text": "Huang admits another affair, with a senior Nvidia employee"
     },
     {
-     "d": -23,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-china-ai-entertainment": 5.2,
-   "ap-prosecutors-chatbot-guns": -0.2,
-   "ap-trump-tsmc-arizona": 0.4,
-   "bbg-bukele-robot-dog-haiti": -0.3,
-   "bbg-softbank-openai-targets": -0.7,
+   "ap-china-ai-entertainment": -1.0,
+   "bbg-bukele-robot-dog-haiti": -0.2,
+   "bbg-cognition-78bn": -0.1,
+   "bbg-softbank-openai-targets": -0.5,
    "bleeping-aba-ai-attack": -0.1,
-   "bleeping-doordash-ai-breach": -0.8,
-   "cnbc-anthropic-nasdaq100": -0.2,
-   "cnbc-btc-two-year-low": -0.1,
-   "cnbc-huang-employee-affair": -0.1,
-   "cnbc-tesla-spacex-christmas": -0.1,
-   "fortune-nec-agent-division": -0.1,
+   "bleeping-doordash-ai-breach": -0.4,
+   "cnbc-huang-employee-affair": 0.1,
+   "cnbc-nasdaq-futures-openai": 5.3,
    "ft-labs-triggered-encryption-alarm": 0.1,
-   "kh-kospi-openai-plunge": -1.1,
-   "ncsc-new-encryption-threat": -0.1,
-   "newsweek-khanna-impeach-lutnick": -0.3,
-   "nyt-nsa-pause-crypto": -0.3,
-   "openai-joint-pq-statement": -0.1,
-   "pbs-trump-permitting-datacenters": -0.1,
-   "record-nsa-ai-crypto": -0.2,
-   "reuters-deepseek-open-limits": -0.3,
-   "unchained-drake-ai-ecdlp": -0.7
+   "guardian-china-ai-microdramas": 0.1,
+   "kh-kospi-openai-plunge": -3.3,
+   "nbc-huang-affair-timeline": -0.1,
+   "newsweek-khanna-impeach-lutnick": -0.1,
+   "nyt-eu-meta-ai-scams": 0.1,
+   "nyt-nsa-pause-crypto": -0.1,
+   "reg-nvidia-inc-ransom": -0.1,
+   "reuters-deepseek-open-limits": -0.1,
+   "semafor-task-force-deadlines": 0.1,
+   "unchained-drake-ai-ecdlp": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": -1.1,
-   "ap-china-ai-entertainment": 5.2,
+   "404-apple-watch-recap": -1.0,
+   "ap-china-ai-entertainment": 4.2,
    "ap-trump-tsmc-arizona": 0.4,
-   "bbg-bukele-robot-dog-haiti": 2.2,
+   "bbg-bukele-robot-dog-haiti": 2.0,
    "bbg-chip-loan-stalls": -0.2,
-   "bbg-cognition-78bn": 0.1,
-   "bbg-meta-crux-chips": -0.3,
-   "bbg-softbank-openai-targets": 5.5,
-   "bbg-teter-reservations": -0.2,
+   "bbg-meta-crux-chips": -0.2,
+   "bbg-softbank-openai-targets": 5.0,
+   "bbg-teter-reservations": -0.1,
    "bbg-tsmc-investor-exodus": 0.1,
    "bbg-waymo-140bn": 0.1,
-   "bleeping-aba-ai-attack": 0.7,
-   "bleeping-doordash-ai-breach": 5.4,
-   "cbs-huang-senate-sorry": -4.9,
+   "bleeping-aba-ai-attack": 0.6,
+   "bleeping-doordash-ai-breach": 5.0,
+   "cbs-huang-senate-sorry": -4.6,
    "cnbc-anthropic-nasdaq100": 0.4,
    "cnbc-btc-two-year-low": 0.1,
    "cnbc-huang-deletes-texts": -0.1,
-   "cnbc-huang-employee-affair": 7.4,
+   "cnbc-huang-employee-affair": 7.5,
    "cnbc-lutnick-closed-door": -0.1,
+   "cnbc-nasdaq-futures-openai": 5.3,
    "cnbc-nvidia-iran-satellite": 0.1,
    "cnbc-nvidia-kyber-orbit": -0.3,
    "cnbc-salesforce-sinks-10": -0.3,
    "cnbc-tesla-spacex-christmas": 0.2,
-   "cnbc-teter-contradicts-huang": -1.1,
+   "cnbc-teter-contradicts-huang": -1.0,
    "cnbc-warren-doj-referral": 0.1,
    "coindesk-btc-quantum-plunge": 0.1,
    "euronews-nudify-dsa-probe": 0.4,
-   "fairplay-amazon-ai-toys": 0.7,
-   "fortune-huang-missing-shares": -0.3,
-   "fortune-nec-agent-division": -6.6,
-   "ft-china-robot-intimacy": -4.2,
-   "ft-flock-cuts-28": -0.7,
-   "ft-labs-triggered-encryption-alarm": -0.8,
-   "google-cellgemma-cancer": -1.1,
-   "google-georgia-17bn": -0.1,
+   "fairplay-amazon-ai-toys": 0.6,
+   "fortune-huang-missing-shares": -0.2,
+   "fortune-nec-agent-division": -6.2,
+   "ft-china-robot-intimacy": -3.5,
+   "ft-flock-cuts-28": -0.6,
+   "ft-labs-triggered-encryption-alarm": -0.7,
+   "google-cellgemma-cancer": -1.0,
    "guardian-bi-cuts-quarter": -0.3,
-   "guardian-china-ai-microdramas": 0.8,
+   "guardian-china-ai-microdramas": 0.9,
    "guardian-dwp-uc-back": 0.3,
-   "guardian-sanders-emergency": -0.3,
-   "kh-kospi-openai-plunge": 4.1,
-   "kh-tax-exam-ai-cheat": -1.7,
-   "nbc-huang-affair-timeline": 0.2,
+   "guardian-sanders-emergency": -0.2,
+   "kh-kospi-openai-plunge": 0.8,
+   "kh-tax-exam-ai-cheat": -1.4,
+   "nbc-huang-affair-timeline": 0.1,
    "ncsc-new-encryption-threat": 0.1,
-   "newsweek-khanna-impeach-lutnick": 0.2,
-   "nyt-eu-meta-ai-scams": -0.3,
-   "nyt-nsa-pause-crypto": 1.7,
-   "openai-joint-pq-statement": -7.8,
+   "newsweek-khanna-impeach-lutnick": 0.1,
+   "nyt-eu-meta-ai-scams": -0.2,
+   "nyt-nsa-pause-crypto": 1.6,
+   "openai-joint-pq-statement": -7.4,
    "pbs-trump-permitting-datacenters": 0.1,
    "record-nsa-ai-crypto": -6.5,
-   "reg-ai-agents-card-theft": -3.5,
+   "reg-ai-agents-card-theft": -3.3,
    "reg-aws-agent-honeypot": 0.2,
-   "reg-ms-isp-13-minutes": -0.8,
-   "reg-nvidia-inc-ransom": 0.1,
-   "reuters-deepseek-open-limits": 1.9,
-   "reuters-nsa-significant-threat": -1.4,
+   "reg-ms-isp-13-minutes": -0.7,
+   "reuters-deepseek-open-limits": 1.8,
+   "reuters-nsa-significant-threat": -1.3,
    "semafor-director-urged-huang-quit": 0.1,
-   "semafor-insilico-self-test": -0.8,
-   "semafor-task-force-deadlines": -0.8,
-   "tc-openai-cursor-spacex": -1.3,
+   "semafor-insilico-self-test": -0.7,
+   "semafor-task-force-deadlines": -0.7,
+   "tc-openai-cursor-spacex": -1.1,
    "tc-perplexity-ai-hacker": -0.3,
-   "unchained-drake-ai-ecdlp": 9.6,
+   "unchained-drake-ai-ecdlp": 9.3,
    "wireguard-v2-pq": -0.7
   }
  },
@@ -2584,5 +2577,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-04T09:18:00Z"
+ "next": "2026-12-04T10:18:00Z"
 }
