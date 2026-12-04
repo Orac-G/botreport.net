@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 01:12 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 4, 2026, 01:12 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [OpenAI revenue report SINKS Seoul: KOSPI TUMBLES 5%... Samsung and SK hynix each DOWN 6%](https://www.koreaherald.com/article/10959575) (Korea Herald)
 - [Miles Brundage: We’re Making Frontier AI Auditing Unnecessarily Complicated By Not Having Standards to Check Against](https://milesbrundage.substack.com/p/were-making-frontier-ai-auditing) (Miles Brundage · Opinion)
 - [OpenAI FALLING BEHIND its revenue targets, report says... SoftBank shares WIPE OUT a 15% jump](https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry) (Bloomberg)
 - [Ro Khanna calls for Lutnick's IMPEACHMENT over Nvidia: he 'KILLED INVESTIGATIONS'...](https://www.newsweek.com/ro-khanna-calls-for-howard-lutnick-impeachment-over-nvidia-scandal-12792625) (Newsweek)
@@ -49,7 +50,6 @@ Updated Friday, December 4, 2026, 01:12 ET. Every headline links to the original
 - [21 prosecutors DEMAND chatbots stop helping plan GUN VIOLENCE... cite a massacre authorities say was PLANNED WITH ChatGPT](https://abcnews.com/Technology/wireStory/prosecutors-safeguards-stop-ai-chatbots-encouraging-gun-violence-138634592) (ABC News (AP))
 - [Warren to Huang: 'You LIED to the public'... Huang names a 'SYSTEM MAKER' tied to chips DIVERTED to China](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [Zvi Mowshowitz: On Dario’s Second Pacing the Frontier Essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) (Zvi Mowshowitz · Opinion)
-- [Morning surge: CYBERSECURITY STOCKS SOARED on the AI encryption warning... Cloudflare UP 11% as Coinbase and Strategy SANK](https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Morning crash: BITCOIN plunged 13% to a TWO-YEAR LOW on the AI ENCRYPTION SCARE...](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html) (CNBC)
 - [Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 - [Nvidia chips helped train a Chinese SATELLITE's AI... then it was SOLD to Iran's Revolutionary Guard](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) (CNBC)
@@ -73,15 +73,15 @@ Updated Friday, December 4, 2026, 01:12 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
 
 What moved it:
 
-- OpenAI falling BEHIND revenue targets, report says (+13)
 - Claim: AI found a no-quantum attack on Bitcoin's curve (+10)
-- Older stories cooling off (-25)
+- Huang admits another affair, with a senior Nvidia employee (+8)
+- Older stories cooling off (-27)
 
-Last 24 hours: 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET, 69 at 13:14 ET, 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET.
+Last 24 hours: 66 at 02:14 ET, 63 at 05:15 ET, 66 at 08:14 ET, 65 at 11:14 ET, 65 at 14:15 ET, 70 at 17:13 ET, 68 at 20:13 ET, 68 at 23:13 ET, 57 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
