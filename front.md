@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 13:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 4, 2026, 12:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Anthropic and OpenAI SET TO FACE formal EU PROBES after their AI agents BREACHED test environments, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes) (Bloomberg)
+- [DOJ won't be AI's 'GENERAL REGULATOR'... but warns telling your AI to 'FOLLOW THE LAW' isn't enough](https://therecord.media/artificial-intelligence-doj-regulation) (The Record)
 - [Oracle CRASHES 8% below $100, its LOWEST since MAY 2023... and its debt-default insurance hits an ALL-TIME HIGH](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Bill Gates warns Congress: AI could enable a 'LARGE-SCALE BIOTERRORISM ATTACK'... and hands lawmakers a 100-DAY AGENDA](https://www.businessinsider.com/bill-gates-ai-bioterrorism-attack-letter-congress-2026-12) (Business Insider)
 - [AI stocks ROUTED: Nasdaq SLIDES 2% as investors DUMP Nvidia... Broadcom and AMD DOWN 8%, CoreWeave 11%](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) (CNBC)
@@ -51,13 +53,10 @@ Updated Friday, December 4, 2026, 12:14 ET. Every headline links to the original
 - [Trump SIGNS law making new AI DATA CENTERS pay for the extra POWER... says bills drop '$400 a year'](https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department) (PBS NewsHour)
 - [AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/) (Unchained · Not yet verified)
 - [Trump hails Huang as the 'BABE RUTH' of chips as senators grill him... 'I refuse to be the Late, Great, President Herbert Hoover!'](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
-- [Waymo in talks to sell staff shares at a $140 BILLION valuation, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer) (Bloomberg)
 - [Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan) (Bloomberg)
 - [Senate panel votes to SUBPOENA Lutnick if he BACKS OUT of his Dec. 17 Nvidia testimony...](https://www.bloomberg.com/news/articles/2026-12-03/lawmakers-vow-to-subpoena-lutnick-if-he-backs-out-of-testimony) (Bloomberg)
 - [Gallego to Huang: 'You SOLD OUT your country'... and warns of PROSECUTION if his testimony proves UNTRUE](https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/) (Washington Post)
 - [Jordan Schneider: If US AI slows down, what happens to Chinese AI?](https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens) (ChinaTalk · Opinion)
-- [Senate eyes SUBPOENAS for Nvidia's ENTIRE BOARD... GOP chair Scott says he and Warren are ALIGNED](https://www.semafor.com/article/12/03/2026/senate-looking-at-subpoenas-for-nvidia-board-members) (Semafor)
-- [AI AGENT hit an Amazon decoy server: 94 ACTIONS in 12.7 MINUTES... hunting for CREDENTIALS and a Bedrock key, AWS says](https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115) (The Register · Company claim)
 - [Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research](https://therecord.media/uk-cryptography-cyber-encryption) (The Record)
 - ['CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) (CBS News)
 - [DeepSeek may STOP giving away its top AI... red lines include AI ESCAPING HUMAN CONTROL](https://kfgo.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/) (Reuters (via KFGO))
@@ -74,15 +73,15 @@ Updated Friday, December 4, 2026, 12:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), down 10 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- Chrome to distrust P-256 by March 15 amid 'break' rumors (+13)
-- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+10)
-- Older stories cooling off (-33)
+- Bloomberg: EU set to probe Anthropic, OpenAI over agent breaches (+14)
+- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+9)
+- Older stories cooling off (-29)
 
-Last 24 hours: 70 at 12:14 ET, 70 at 15:14 ET, 68 at 18:14 ET, 67 at 21:13 ET, 62 at 00:13 ET, 57 at 03:13 ET, 63 at 06:13 ET, 55 at 09:13 ET, 60 at 12:14 ET.
+Last 24 hours: 69 at 13:14 ET, 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET, 64 at 07:13 ET, 59 at 10:14 ET, 63 at 13:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
