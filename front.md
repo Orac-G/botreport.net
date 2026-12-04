@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 00:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 01:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -73,15 +73,15 @@ Updated Friday, December 4, 2026, 00:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- OpenAI falling BEHIND revenue targets, report says (+14)
+- OpenAI falling BEHIND revenue targets, report says (+13)
 - Claim: AI found a no-quantum attack on Bitcoin's curve (+10)
-- Older stories cooling off (-26)
+- Older stories cooling off (-25)
 
-Last 24 hours: 64 at 00:13 ET, 63 at 03:14 ET, 61 at 06:13 ET, 64 at 09:14 ET, 70 at 12:14 ET, 70 at 15:14 ET, 68 at 18:14 ET, 67 at 21:13 ET, 62 at 00:13 ET.
+Last 24 hours: 62 at 01:13 ET, 61 at 04:13 ET, 58 at 07:15 ET, 62 at 10:14 ET, 69 at 13:14 ET, 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
