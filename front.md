@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 4, 2026, 10:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [AI stocks ROUTED: Nasdaq SLIDES 2% as investors DUMP Nvidia... Broadcom and AMD DOWN 8%, CoreWeave 11%](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) (CNBC)
+- [Standard Chartered HALVES its Bitcoin forecasts over AI and QUANTUM risks... '$60,000' by year-end](https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks) (Decrypt)
 - [Nvidia SLIDES more than 6% on a report it will DELAY its quarterly SEC filing...](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Ethereum SHELVES the centerpiece of its 2027 upgrade... citing 'new classical attacks on cryptography from FRONTIER AI LABS'](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade) (CoinDesk)
 - [Gary Marcus: Jensen Huang’s timeline may be falling apart](https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling) (Marcus on AI · Opinion)
@@ -25,7 +27,6 @@ Updated Friday, December 4, 2026, 10:14 ET. Every headline links to the original
 - [Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI selloff spreads... a record-tying NINTH weekly loss looms](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally) (CoinDesk)
 - [Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT, Axios reports...](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
 - [GOP 'HUNGER' to REMOVE Lutnick rises in the Senate over his Nvidia handling, Axios reports...](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove) (Axios)
-- [OpenAI revenue report SINKS Nasdaq-100 futures... down 1.4% after a SURPRISE JOBS LOSS piles on](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) (CNBC)
 - [Trump HEADS to TSMC's Arizona plant to break ground on PHASE FIVE... after a BRUISING Nvidia week](https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602) (AP)
 - [AI eats China's showbiz: studio churning out 6,000 AI SONGS a month LAID OFF HALF its staff...](https://abcnews.com/Technology/wireStory/stand-virtual-singers-ai-reshaping-entertainment-china-138653017) (AP)
 - [OpenAI revenue report SINKS Seoul: KOSPI TUMBLES 5%... Samsung and SK hynix each DOWN 6%](https://www.koreaherald.com/article/10959575) (Korea Herald)
@@ -72,15 +73,15 @@ Updated Friday, December 4, 2026, 10:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 8 in 24 hours.**
 
 What moved it:
 
-- Chrome to distrust P-256 by March 15 amid 'break' rumors (+15)
-- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+12)
-- Older stories cooling off (-30)
+- Chrome to distrust P-256 by March 15 amid 'break' rumors (+14)
+- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+11)
+- Older stories cooling off (-33)
 
-Last 24 hours: 62 at 10:14 ET, 69 at 13:14 ET, 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET, 64 at 07:13 ET, 59 at 10:14 ET.
+Last 24 hours: 65 at 11:14 ET, 65 at 14:15 ET, 70 at 17:13 ET, 68 at 20:13 ET, 68 at 23:13 ET, 57 at 02:13 ET, 59 at 05:13 ET, 61 at 08:13 ET, 57 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

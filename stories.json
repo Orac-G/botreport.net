@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-04T15:14:12Z",
+ "updated": "2026-12-04T16:13:58Z",
  "stories": [
+  {
+   "id": "cnbc-ai-rout-nasdaq-dec4",
+   "cat": "business",
+   "h": "AI stocks ROUTED: Nasdaq SLIDES 2% as investors DUMP Nvidia... Broadcom and AMD DOWN 8%, CoreWeave 11%",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "t": "2026-12-04T16:11:46Z",
+   "shout": "NASDAQ DOWN 2%, NVIDIA DOWN 8%",
+   "group": "openai-revenue",
+   "card": "AI rout: Nasdaq down 2%, Nvidia 8%, CoreWeave 11%",
+   "tldr": "The Nasdaq slid 2.2% and the S&P 500 fell 1% Friday morning as investors moved out of AI stocks, CNBC reports. Nvidia dropped 8% on a report it will delay its 10-Q; Broadcom and AMD fell 8% and CoreWeave 11% after a WSJ report on OpenAI's revenue.",
+   "added": "2026-12-04T09:13:12Z"
+  },
+  {
+   "id": "decrypt-stanchart-btc-halved",
+   "cat": "business",
+   "h": "Standard Chartered HALVES its Bitcoin forecasts over AI and QUANTUM risks... '$60,000' by year-end",
+   "src": "Decrypt",
+   "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+   "t": "2026-12-04T16:11:46Z",
+   "group": "btc-slide",
+   "saga": "pq-crypto",
+   "card": "StanChart halves Bitcoin forecasts over AI and quantum risk",
+   "tldr": "Standard Chartered cut its Bitcoin forecasts, now seeing $60,000 at the end of 2026 instead of $100,000 and $250,000 in 2030 instead of $500,000, Decrypt reports. Analyst Geoffrey Kendrick wrote that the perceived risks from quantum computing and AI to Bitcoin \"have increased dramatically in recent weeks.\"",
+   "col": 1,
+   "img": {
+    "src": "img/bitcoin-golden-coin.jpg",
+    "alt": "Illustration of a gold Bitcoin coin",
+    "credit": "Satheesh Sankaran / CC BY-SA 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
+   },
+   "added": "2026-12-04T16:14:03Z"
+  },
   {
    "id": "cnbc-trump-nothing-criminal",
    "cat": "politics",
@@ -90,7 +123,9 @@
    "tldr": "Bitcoin fell to around $50,400 on Friday, its lowest since August 2024, as an AI stock selloff added to pressure after the NSA's cryptography warning, CoinDesk reports. It is down about 15% this week and on track for a ninth straight weekly loss, matching the record streak.",
    "col": 1,
    "card": "Bitcoin tests $50,000, lowest since 2024, as AI selloff spreads",
-   "added": "2026-12-04T12:14:21Z"
+   "added": "2026-12-04T12:14:21Z",
+   "group": "btc-slide",
+   "saga": "pq-crypto"
   },
   {
    "id": "cnn-huang-q-clearance",
@@ -138,8 +173,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
    },
    "stack": [
-    "kh-kospi-openai-plunge",
-    "cnbc-nasdaq-futures-openai"
+    "cnbc-ai-rout-nasdaq-dec4",
+    "kh-kospi-openai-plunge"
    ],
    "card": "WSJ: OpenAI 20% short of target; neoclouds plunge 7%",
    "tldr": "OpenAI ended November with about $50 billion in annualized revenue, roughly flat for two months and almost 20% below its internal target, the Wall Street Journal reports, according to CNBC. CoreWeave fell 7.5% and Nebius 7% in premarket trading Friday; OpenAI did not immediately respond to CNBC.",
@@ -158,19 +193,6 @@
    "added": "2026-12-04T10:13:52Z",
    "saga": "huang",
    "col": 1
-  },
-  {
-   "id": "cnbc-nasdaq-futures-openai",
-   "cat": "business",
-   "h": "OpenAI revenue report SINKS Nasdaq-100 futures... down 1.4% after a SURPRISE JOBS LOSS piles on",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "t": "2026-12-04T09:11:43Z",
-   "group": "openai-revenue",
-   "tldr": "Nasdaq-100 futures were down 1.4% and S&P 500 futures 0.4% on Friday morning after a Wall Street Journal report that OpenAI is struggling to meet its fourth-quarter revenue targets, CNBC reports. November payrolls unexpectedly fell by 6,000; CoreWeave and Nebius were 6.7% lower premarket.",
-   "card": "OpenAI report and surprise job loss sink Nasdaq futures",
-   "added": "2026-12-04T09:13:12Z",
-   "shout": "NASDAQ FUTURES SINK 2%"
   },
   {
    "id": "ap-trump-tsmc-arizona",
@@ -475,7 +497,7 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer",
    "t": "2026-12-03T20:14:24Z",
    "notldr": "Bloomberg page blocked to our tools; run from the feed headline and summary under the blocked-page rule",
-   "col": 1,
+   "col": 2,
    "card": "Waymo eyes $140B valuation in staff share sale, Bloomberg says",
    "added": "2026-12-03T20:15:00Z"
   },
@@ -487,7 +509,7 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan",
    "t": "2026-12-03T20:14:24Z",
    "notldr": "Bloomberg page blocked to our tools; run from the feed headline and summary under the blocked-page rule",
-   "col": 1,
+   "col": 0,
    "card": "Armed robot dog backs troops storming a Haiti power plant",
    "added": "2026-12-03T20:15:00Z"
   },
@@ -596,7 +618,7 @@
    "card": "DeepSeek may stop open-sourcing its most dangerous AI",
    "tldr": "DeepSeek published a policy saying it may withhold its most advanced models from public download unless a \"red-line\" risk assessment shows a documented \"margin of safety,\" Reuters reports. The red lines cover cyberattacks, chemical and biological threats, harmful manipulation and AI escaping human control.",
    "added": "2026-12-03T16:16:48Z",
-   "col": 1
+   "col": 0
   },
   {
    "id": "cnbc-nvidia-iran-satellite",
@@ -716,64 +738,61 @@
  },
  "meter": {
   "level": 3,
-  "score": 59,
-  "delta": 4,
+  "score": 57,
+  "delta": -2,
   "moves": [
    {
-    "d": 15,
-    "why": "Chrome to DUMP P-256 encryption by MARCH 15... as Schneier's 'relia...",
-    "id": "record-chrome-p256-distrust"
+    "d": 5,
+    "why": "NASDAQ DOWN 2%, NVIDIA DOWN 8%",
+    "id": "cnbc-ai-rout-nasdaq-dec4"
    },
    {
-    "d": -6,
-    "why": "AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER neede...",
-    "id": "unchained-drake-ai-ecdlp"
+    "d": -4,
+    "why": "Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT...",
+    "id": "axios-gop-impeachment-fear"
    },
    {
     "d": 2,
-    "why": "Ethereum SHELVES the centerpiece of its 2027 upgrade... citing 'new...",
-    "id": "coindesk-eth-drops-focil"
+    "why": "Standard Chartered HALVES its Bitcoin forecasts over AI and QUANTUM...",
+    "id": "decrypt-stanchart-btc-halved"
    }
   ],
   "contrib": {
    "record-nsa-ai-crypto": 1.4,
-   "record-chrome-p256-distrust": 14.6,
-   "coindesk-eth-drops-focil": 2.1,
+   "record-chrome-p256-distrust": 14.1,
+   "decrypt-stanchart-btc-halved": 2.2,
+   "coindesk-eth-drops-focil": 0.8,
    "unchained-drake-ai-ecdlp": 0.6,
    "nyt-nsa-pause-crypto": 0.3,
    "ncsc-new-encryption-threat": 0.1,
    "cnbc-btc-two-year-low": 0.1,
-   "axios-gop-impeachment-fear": 5.4,
-   "cnn-huang-q-clearance": 1.3,
-   "cnbc-nvidia-10q-delay": 0.5,
-   "cnbc-trump-nothing-criminal": 0.2,
-   "axios-gop-hunger-remove-lutnick": 0.2,
+   "cnbc-ai-rout-nasdaq-dec4": 5.2,
+   "axios-gop-impeachment-fear": 1.2,
+   "cnn-huang-q-clearance": 0.5,
+   "cnbc-nvidia-10q-delay": 0.4,
+   "cnbc-trump-nothing-criminal": 0.1,
+   "axios-gop-hunger-remove-lutnick": 0.1,
    "nbc-huang-affair-timeline": 0.1,
-   "cnbc-nvidia-iran-satellite": 0.1,
    "reuters-deepseek-open-limits": 0.8,
-   "bleeping-doordash-ai-breach": 2.4,
+   "bleeping-doordash-ai-breach": 2.2,
    "bleeping-aba-ai-attack": 0.3,
    "reg-aws-agent-honeypot": 0.1,
-   "bbg-bukele-robot-dog-haiti": 1.0,
+   "bbg-bukele-robot-dog-haiti": 0.9,
    "cnbc-anthropic-nasdaq100": 0.1,
-   "bbg-softbank-openai-targets": 2.4,
-   "cnbc-neoclouds-openai-20pct": 11.6,
+   "bbg-softbank-openai-targets": 2.2,
+   "cnbc-neoclouds-openai-20pct": 11.4,
    "cnbc-nasdaq-futures-openai": 0.3,
    "kh-kospi-openai-plunge": 0.1,
-   "ap-china-ai-entertainment": 1.0,
-   "airtrunk-japan-20bn": 0.9,
-   "coindesk-btc-tests-50k": 2.6,
+   "ap-china-ai-entertainment": 0.8,
+   "airtrunk-japan-20bn": 0.7,
+   "coindesk-btc-tests-50k": 2.1,
    "bbc-king-ai-ten-rules": -1.0,
    "nyt-eu-meta-ai-scams": -0.1,
-   "ft-labs-triggered-encryption-alarm": -0.4,
-   "semafor-task-force-deadlines": -0.5
+   "ft-labs-triggered-encryption-alarm": -0.3,
+   "semafor-task-force-deadlines": -0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-27T16:13:56Z",
-    "s": 42
-   },
    {
     "t": "2026-11-27T17:14:56Z",
     "s": 42
@@ -1441,19 +1460,19 @@
    {
     "t": "2026-12-04T15:14:12Z",
     "s": 59
+   },
+   {
+    "t": "2026-12-04T16:13:58Z",
+    "s": 57
    }
   ],
-  "at": "2026-12-04T15:14:12Z",
+  "at": "2026-12-04T16:13:58Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-27T16:13:56Z",
-     "s": 42
-    },
     {
      "t": "2026-11-27T17:14:56Z",
      "s": 42
@@ -2121,108 +2140,111 @@
     {
      "t": "2026-12-04T15:14:12Z",
      "s": 59
+    },
+    {
+     "t": "2026-12-04T16:13:58Z",
+     "s": 57
     }
    ],
    "drivers": [
     {
-     "d": 15,
+     "d": 14,
      "id": "record-chrome-p256-distrust",
      "text": "Chrome to distrust P-256 by March 15 amid 'break' rumors"
     },
     {
-     "d": 12,
+     "d": 11,
      "id": "cnbc-neoclouds-openai-20pct",
      "text": "WSJ: OpenAI 20% short of target; neoclouds plunge 7%"
     },
     {
-     "d": -30,
+     "d": -33,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "airtrunk-japan-20bn": -0.3,
-   "ap-china-ai-entertainment": -0.4,
-   "axios-gop-impeachment-fear": -1.1,
+   "airtrunk-japan-20bn": -0.2,
+   "ap-china-ai-entertainment": -0.2,
+   "axios-gop-hunger-remove-lutnick": -0.1,
+   "axios-gop-impeachment-fear": -4.2,
    "bbg-bukele-robot-dog-haiti": -0.1,
-   "bbg-softbank-openai-targets": -0.5,
-   "bleeping-aba-ai-attack": -0.1,
-   "bleeping-doordash-ai-breach": -0.5,
-   "cnbc-nasdaq-futures-openai": -0.1,
-   "cnbc-neoclouds-openai-20pct": -1.5,
-   "cnbc-nvidia-10q-delay": 0.5,
-   "cnbc-trump-nothing-criminal": 0.2,
-   "cnn-huang-q-clearance": -0.3,
-   "coindesk-btc-quantum-plunge": -0.1,
-   "coindesk-btc-tests-50k": -0.9,
-   "coindesk-eth-drops-focil": 2.1,
-   "nyt-nsa-pause-crypto": -0.6,
-   "record-chrome-p256-distrust": 14.6,
-   "record-nsa-ai-crypto": -0.2,
-   "reuters-deepseek-open-limits": -0.2,
-   "unchained-drake-ai-ecdlp": -6.5
+   "bbg-softbank-openai-targets": -0.2,
+   "bleeping-doordash-ai-breach": -0.2,
+   "cnbc-ai-rout-nasdaq-dec4": 5.2,
+   "cnbc-neoclouds-openai-20pct": -0.2,
+   "cnbc-nvidia-10q-delay": -0.1,
+   "cnbc-nvidia-iran-satellite": -0.1,
+   "cnbc-trump-nothing-criminal": -0.1,
+   "cnn-huang-q-clearance": -0.8,
+   "coindesk-btc-tests-50k": -0.5,
+   "coindesk-eth-drops-focil": -1.3,
+   "decrypt-stanchart-btc-halved": 2.2,
+   "ft-labs-triggered-encryption-alarm": 0.1,
+   "record-chrome-p256-distrust": -0.5,
+   "semafor-task-force-deadlines": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-apple-watch-recap": -0.5,
-   "airtrunk-japan-20bn": 0.9,
-   "ap-china-ai-entertainment": 1.0,
-   "axios-gop-hunger-remove-lutnick": 0.2,
-   "axios-gop-impeachment-fear": 5.4,
+   "airtrunk-japan-20bn": 0.7,
+   "ap-china-ai-entertainment": 0.8,
+   "axios-gop-hunger-remove-lutnick": 0.1,
+   "axios-gop-impeachment-fear": 1.2,
    "bbc-king-ai-ten-rules": -1.0,
-   "bbg-bukele-robot-dog-haiti": 1.0,
-   "bbg-meta-crux-chips": -0.1,
-   "bbg-softbank-openai-targets": 2.4,
+   "bbg-bukele-robot-dog-haiti": 0.9,
+   "bbg-softbank-openai-targets": 2.2,
    "bleeping-aba-ai-attack": 0.3,
-   "bleeping-doordash-ai-breach": 2.4,
+   "bleeping-doordash-ai-breach": 2.2,
    "cbs-huang-senate-sorry": -0.6,
+   "cnbc-ai-rout-nasdaq-dec4": 5.2,
    "cnbc-anthropic-nasdaq100": 0.1,
-   "cnbc-btc-two-year-low": -10.8,
-   "cnbc-cyber-stocks-pq-surge": -0.5,
+   "cnbc-btc-two-year-low": -10.0,
+   "cnbc-cyber-stocks-pq-surge": -0.4,
    "cnbc-huang-deletes-texts": -0.1,
    "cnbc-nasdaq-futures-openai": 0.3,
-   "cnbc-neoclouds-openai-20pct": 11.6,
-   "cnbc-nvidia-10q-delay": 0.5,
-   "cnbc-nvidia-iran-satellite": -9.7,
-   "cnbc-nvidia-kyber-orbit": -0.2,
-   "cnbc-salesforce-sinks-10": -0.1,
+   "cnbc-neoclouds-openai-20pct": 11.4,
+   "cnbc-nvidia-10q-delay": 0.4,
+   "cnbc-nvidia-iran-satellite": -9.1,
+   "cnbc-nvidia-kyber-orbit": -0.1,
    "cnbc-teter-contradicts-huang": -0.2,
-   "cnbc-trump-nothing-criminal": 0.2,
-   "cnn-huang-q-clearance": 1.3,
-   "coindesk-btc-quantum-plunge": -1.9,
-   "coindesk-btc-tests-50k": 2.6,
-   "coindesk-eth-drops-focil": 2.1,
+   "cnbc-trump-nothing-criminal": 0.1,
+   "cnbc-warren-huang-bambi": -0.2,
+   "cnn-huang-q-clearance": 0.5,
+   "coindesk-btc-quantum-plunge": -1.8,
+   "coindesk-btc-tests-50k": 2.1,
+   "coindesk-eth-drops-focil": 0.8,
+   "decrypt-stanchart-btc-halved": 2.2,
    "decrypt-vitalik-vagueposting": -0.1,
-   "engadget-charai-sold-32m": -1.2,
-   "euronews-macron-eight-ai": -0.6,
+   "engadget-charai-sold-32m": -1.0,
+   "euronews-macron-eight-ai": -0.5,
    "euronews-nudify-dsa-probe": 0.2,
    "fairplay-amazon-ai-toys": 0.4,
-   "fortune-huang-missing-shares": -0.1,
-   "fortune-nec-agent-division": -3.4,
-   "ft-china-robot-intimacy": -0.9,
-   "ft-labs-triggered-encryption-alarm": -0.4,
+   "fortune-nec-agent-division": -3.2,
+   "ft-china-robot-intimacy": -0.8,
+   "ft-labs-triggered-encryption-alarm": -0.3,
    "google-cellgemma-cancer": -0.5,
    "guardian-china-ai-microdramas": 0.6,
    "guardian-dwp-uc-back": 0.1,
    "kh-kospi-openai-plunge": 0.1,
-   "kh-tax-exam-ai-cheat": -0.4,
+   "kh-tax-exam-ai-cheat": -0.3,
    "nbc-huang-affair-timeline": 0.1,
    "ncsc-new-encryption-threat": 0.1,
    "nyt-eu-meta-ai-scams": 1.0,
    "nyt-nsa-pause-crypto": 0.3,
    "openai-joint-pq-statement": -0.4,
-   "record-chrome-p256-distrust": 14.6,
-   "record-nsa-ai-crypto": -5.0,
-   "reg-ai-agents-card-theft": -1.7,
+   "record-chrome-p256-distrust": 14.1,
+   "record-nsa-ai-crypto": -4.9,
+   "reg-ai-agents-card-theft": -1.6,
    "reg-aws-agent-honeypot": 0.1,
    "reg-ms-isp-13-minutes": -0.4,
    "reuters-deepseek-open-limits": 0.8,
    "reuters-nsa-significant-threat": -0.3,
    "semafor-insilico-self-test": -0.4,
-   "semafor-task-force-deadlines": -0.5,
-   "tc-openai-cursor-spacex": -0.3,
-   "tc-perplexity-ai-hacker": -0.2,
+   "semafor-task-force-deadlines": -0.4,
+   "tc-openai-cursor-spacex": -0.2,
+   "tc-perplexity-ai-hacker": -0.1,
    "theblock-musk-btc-safe-for-now": -0.1,
    "theblock-og-miners-wake": -0.2,
    "unchained-drake-ai-ecdlp": 0.6,
@@ -2545,5 +2567,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-04T16:18:00Z"
+ "next": "2026-12-04T17:18:00Z"
 }
