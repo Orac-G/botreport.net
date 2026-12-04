@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 00:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 4, 2026, 00:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Miles Brundage: We’re Making Frontier AI Auditing Unnecessarily Complicated By Not Having Standards to Check Against](https://milesbrundage.substack.com/p/were-making-frontier-ai-auditing) (Miles Brundage · Opinion)
 - [OpenAI FALLING BEHIND its revenue targets, report says... SoftBank shares WIPE OUT a 15% jump](https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry) (Bloomberg)
 - [Ro Khanna calls for Lutnick's IMPEACHMENT over Nvidia: he 'KILLED INVESTIGATIONS'...](https://www.newsweek.com/ro-khanna-calls-for-howard-lutnick-impeachment-over-nvidia-scandal-12792625) (Newsweek)
 - [Anthropic FAST-TRACKED into the NASDAQ-100 just two weeks after its IPO... index funds with $800 BILLION track it](https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html) (CNBC)
@@ -59,7 +60,6 @@ Updated Friday, December 4, 2026, 00:13 ET. Every headline links to the original
 - [EIGHT TECH GIANTS, from OpenAI and Anthropic to Apple and Google, back the U.S. alarm: move to new encryption 'AS SOON AS POSSIBLE'...](https://openai.com/index/joint-statement-post-quantum-cryptography/) (OpenAI (joint statement))
 - [Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact](https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b) (Financial Times)
 - [NEC creates a unit of 'ONLY AI AGENTS, NOT PEOPLE'... exec heard finance work fell to ONE-SEVENTH](https://fortune.com/2026/12/03/nec-div-run-by-ai-agents/) (Fortune)
-- [Gary Marcus: Something appears to be rotten in the state of Nvidia](https://garymarcus.substack.com/p/something-appears-to-be-rotten-in) (Marcus on AI · Opinion)
 - [NSA: AI firms' discoveries pose a 'SIGNIFICANT THREAT' to encryption... Reuters can't say WHICH labs](https://www.koreaherald.com/article/10958104) (Reuters (via Korea Herald))
 - [Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer 'ABSOLUTELY' contradicted him](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
 - [OpenAI REVERSES its Cursor cutoff... new deal with Musk's SpaceX keeps its models in 'Grok Build'](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/) (TechCrunch)
