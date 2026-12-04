@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 3, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 3, 2026, 20:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 3, 2026, 20:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Scott Alexander: Real Americans On AI](https://www.astralcodexten.com/p/real-americans-on-ai) (Astral Codex Ten · Opinion)
 - [NSA asked OpenAI and Anthropic to PAUSE their CRYPTOGRAPHY research, NYT reports... and keep future work to SMALL TEAMS working with the agency](https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) (New York Times)
 - [An Nvidia DIRECTOR URGED Huang to RESIGN before the board met, Semafor's sources say... he told senators 'The board did NOT ASK ME to leave'](https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign) (Semafor)
 - [Trump AI task force sets DEC. 31 DEADLINE: frontier labs must stand up SAFETY TEAMS and hire OUTSIDE AUDITORS...](https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs) (Semafor)
@@ -59,7 +60,6 @@ Updated Thursday, December 3, 2026, 20:13 ET. Every headline links to the origin
 - [NSA: AI firms' discoveries pose a 'SIGNIFICANT THREAT' to encryption... Reuters can't say WHICH labs](https://www.koreaherald.com/article/10958104) (Reuters (via Korea Herald))
 - [Meeks: suspected spy asked Huang for a JOB... GOP chair: his lawyer 'ABSOLUTELY' contradicted him](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
 - [OpenAI REVERSES its Cursor cutoff... new deal with Musk's SpaceX keeps its models in 'Grok Build'](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/) (TechCrunch)
-- [Dwarkesh Patel: Anthropic & OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) (Dwarkesh Patel · Opinion)
 - [Thief used AI HACKING AGENTS on payment firms... 737,793 CARD NUMBERS found on exposed server, researchers say](https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012) (The Register · Company claim)
 - [Meta nears deal to RENT AI chips from Google-Blackstone venture... worth TENS OF BILLIONS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture) (Bloomberg)
 - [Bernie Sanders DECLARES AI a 'NATIONAL EMERGENCY' on the Senate floor... urges PAUSE on advanced AI](https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech) (The Guardian)
