@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04T12:13:45Z",
+ "updated": "2026-12-04T13:13:29Z",
  "stories": [
+  {
+   "id": "bbc-king-ai-ten-rules",
+   "cat": "politics",
+   "h": "Tech giants AGREE to 10 RULES for AI after meeting with the KING... the 'Dumfries House Principles'",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+   "t": "2026-12-04T13:12:06Z",
+   "tldr": "Tech giants have agreed to 10 rules for AI development after meeting King Charles, the BBC reports. The Dumfries House Principles focus on responsibility and human-centred AI.",
+   "col": 2,
+   "added": "2026-12-04T13:15:31Z"
+  },
   {
    "id": "airtrunk-japan-20bn",
    "cat": "business",
@@ -599,24 +610,6 @@
    "col": 2
   },
   {
-   "id": "euronews-macron-eight-ai",
-   "cat": "business",
-   "h": "Macron enlists Mistral, ASML, Airbus and FIVE more giants to 'WIN' the AI RACE... \u00c9lys\u00e9e touts up to \u20ac150 BILLION a year",
-   "src": "Euronews",
-   "url": "https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race",
-   "t": "2026-12-03T10:14:38Z",
-   "tldr": "Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP and Siemens agreed at the \u00c9lys\u00e9e Palace to joint AI projects, including European computing capacity and AI chip design centres, Euronews reports. The \u00c9lys\u00e9e says they could add up to 150 billion euros a year to European GDP by 2030-2035.",
-   "col": 2,
-   "img": {
-    "src": "img/emmanuel-macron.jpg",
-    "alt": "French President Emmanuel Macron",
-    "credit": "Neboj\u0161a Teji\u0107 / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
-   },
-   "card": "Macron rallies 8 European giants to 'win' the AI race",
-   "added": "2026-12-03T10:15:10Z"
-  },
-  {
    "id": "ft-china-robot-intimacy",
    "cat": "quirky",
    "h": "Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact",
@@ -636,7 +629,7 @@
    "url": "https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html",
    "t": "2026-12-02T06:12:23Z",
    "tldr": "New Mexico Attorney General Ra\u00fal Torrez sued Elon Musk, xAI, X and SpaceX, alleging Grok generated dozens of sexualized images of real adult and underage New Mexicans without consent. The suit seeks civil penalties of $5,000 per willful violation of the state's Unfair Practices Act and a jury trial.",
-   "col": 1,
+   "col": 2,
    "card": "New Mexico sues MUSK over Grok's sexualized images of kids",
    "added": "2026-12-02T06:14:28Z"
   },
@@ -721,63 +714,54 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": 1,
+  "score": 61,
+  "delta": -3,
   "moves": [
    {
-    "d": 5,
-    "why": "Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI sell...",
-    "id": "coindesk-btc-tests-50k"
-   },
-   {
-    "d": 2,
-    "why": "AirTrunk plans $20 BILLION of new cloud and AI data centres in Japa...",
-    "id": "airtrunk-japan-20bn"
+    "d": -1,
+    "why": "Tech giants AGREE to 10 RULES for AI after meeting with the KING......",
+    "id": "bbc-king-ai-ten-rules"
    },
    {
     "d": -1,
-    "why": "OpenAI NEARLY 20% BELOW its revenue target, WSJ says... CoreWeave a...",
-    "id": "cnbc-neoclouds-openai-20pct"
+    "why": "Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI sell...",
+    "id": "coindesk-btc-tests-50k"
    }
   ],
   "contrib": {
    "record-nsa-ai-crypto": 1.5,
    "unchained-drake-ai-ecdlp": 6.7,
-   "nyt-nsa-pause-crypto": 1.0,
+   "nyt-nsa-pause-crypto": 0.9,
    "ncsc-new-encryption-threat": 0.1,
    "cnbc-btc-two-year-low": 0.1,
    "coindesk-btc-quantum-plunge": 0.1,
-   "ft-labs-triggered-encryption-alarm": -0.4,
    "cnn-huang-q-clearance": 13.0,
-   "axios-gop-impeachment-fear": 1.7,
-   "axios-gop-hunger-remove-lutnick": 0.3,
+   "axios-gop-impeachment-fear": 1.6,
+   "axios-gop-hunger-remove-lutnick": 0.2,
    "nbc-huang-affair-timeline": 0.1,
    "cnbc-nvidia-iran-satellite": 0.1,
    "ap-trump-tsmc-arizona": 0.1,
-   "newsweek-khanna-impeach-lutnick": 0.1,
-   "reuters-deepseek-open-limits": 1.1,
-   "bleeping-doordash-ai-breach": 3.0,
+   "reuters-deepseek-open-limits": 1.0,
+   "bleeping-doordash-ai-breach": 2.9,
    "bleeping-aba-ai-attack": 0.4,
    "reg-aws-agent-honeypot": 0.1,
-   "bbg-bukele-robot-dog-haiti": 1.2,
+   "bbg-bukele-robot-dog-haiti": 1.1,
    "cnbc-tesla-spacex-christmas": 0.1,
    "semafor-task-force-deadlines": -0.5,
-   "cnbc-anthropic-nasdaq100": 0.2,
-   "bbg-softbank-openai-targets": 3.0,
-   "cnbc-neoclouds-openai-20pct": 12.2,
-   "cnbc-nasdaq-futures-openai": 0.6,
+   "cnbc-anthropic-nasdaq100": 0.1,
+   "bbg-softbank-openai-targets": 2.9,
+   "cnbc-neoclouds-openai-20pct": 12.3,
+   "cnbc-nasdaq-futures-openai": 0.5,
    "kh-kospi-openai-plunge": 0.1,
-   "ap-china-ai-entertainment": 1.8,
-   "airtrunk-japan-20bn": 1.5,
-   "coindesk-btc-tests-50k": 4.6,
-   "nyt-eu-meta-ai-scams": -0.1
+   "ap-china-ai-entertainment": 1.5,
+   "airtrunk-japan-20bn": 1.3,
+   "coindesk-btc-tests-50k": 3.9,
+   "bbc-king-ai-ten-rules": -0.8,
+   "nyt-eu-meta-ai-scams": -0.1,
+   "ft-labs-triggered-encryption-alarm": -0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-27T12:14:49Z",
-    "s": 54
-   },
    {
     "t": "2026-11-27T13:16:36Z",
     "s": 50
@@ -1449,19 +1433,19 @@
    {
     "t": "2026-12-04T12:13:45Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-04T13:13:29Z",
+    "s": 61
    }
   ],
-  "at": "2026-12-04T12:13:45Z",
+  "at": "2026-12-04T13:13:29Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 6,
+   "delta": -5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-27T12:14:49Z",
-     "s": 54
-    },
     {
      "t": "2026-11-27T13:16:36Z",
      "s": 50
@@ -2133,6 +2117,10 @@
     {
      "t": "2026-12-04T12:13:45Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-04T13:13:29Z",
+     "s": 61
     }
    ],
    "drivers": [
@@ -2147,96 +2135,93 @@
      "text": "WSJ: OpenAI 20% short of target; neoclouds plunge 7%"
     },
     {
-     "d": -19,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "airtrunk-japan-20bn": 1.5,
-   "ap-china-ai-entertainment": -0.5,
+   "airtrunk-japan-20bn": -0.2,
+   "ap-china-ai-entertainment": -0.3,
    "axios-gop-hunger-remove-lutnick": -0.1,
-   "axios-gop-impeachment-fear": -0.2,
-   "bbg-bukele-robot-dog-haiti": -0.2,
-   "bbg-softbank-openai-targets": -0.5,
-   "bleeping-doordash-ai-breach": -0.4,
+   "axios-gop-impeachment-fear": -0.1,
+   "bbc-king-ai-ten-rules": -0.8,
+   "bbg-bukele-robot-dog-haiti": -0.1,
+   "bbg-softbank-openai-targets": -0.1,
+   "bleeping-doordash-ai-breach": -0.1,
+   "cnbc-anthropic-nasdaq100": -0.1,
    "cnbc-nasdaq-futures-openai": -0.1,
-   "cnbc-neoclouds-openai-20pct": -1.0,
-   "cnn-huang-q-clearance": -1.0,
-   "coindesk-btc-tests-50k": 4.6,
-   "fortune-nec-agent-division": -0.3,
-   "ft-labs-triggered-encryption-alarm": 0.1,
-   "kh-kospi-openai-plunge": -0.1,
-   "nyt-eu-meta-ai-scams": 0.1,
+   "cnbc-neoclouds-openai-20pct": 0.1,
+   "coindesk-btc-tests-50k": -0.7,
+   "newsweek-khanna-impeach-lutnick": -0.1,
    "nyt-nsa-pause-crypto": -0.1,
-   "pbs-trump-permitting-datacenters": -0.1,
-   "record-nsa-ai-crypto": -0.1,
-   "reuters-deepseek-open-limits": -0.1,
-   "unchained-drake-ai-ecdlp": -0.5
+   "reuters-deepseek-open-limits": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-apple-watch-recap": -0.8,
-   "airtrunk-japan-20bn": 1.5,
-   "ap-china-ai-entertainment": 1.8,
+   "404-apple-watch-recap": -0.6,
+   "airtrunk-japan-20bn": 1.3,
+   "ap-china-ai-entertainment": 1.5,
    "ap-trump-tsmc-arizona": 0.1,
-   "axios-gop-hunger-remove-lutnick": 0.3,
-   "axios-gop-impeachment-fear": 1.7,
-   "bbg-bukele-robot-dog-haiti": 1.2,
+   "axios-gop-hunger-remove-lutnick": 0.2,
+   "axios-gop-impeachment-fear": 1.6,
+   "bbc-king-ai-ten-rules": -0.8,
+   "bbg-bukele-robot-dog-haiti": 1.1,
    "bbg-chip-loan-stalls": -0.1,
    "bbg-meta-crux-chips": -0.1,
-   "bbg-softbank-openai-targets": 3.0,
+   "bbg-softbank-openai-targets": 2.9,
    "bbg-teter-reservations": -0.1,
    "bleeping-aba-ai-attack": 0.4,
-   "bleeping-doordash-ai-breach": 3.0,
-   "cbs-huang-senate-sorry": -3.5,
-   "cnbc-anthropic-nasdaq100": 0.2,
-   "cnbc-btc-two-year-low": 0.1,
+   "bleeping-doordash-ai-breach": 2.9,
+   "cbs-huang-senate-sorry": -0.7,
+   "cnbc-anthropic-nasdaq100": 0.1,
+   "cnbc-btc-two-year-low": -12.3,
    "cnbc-huang-deletes-texts": -0.1,
-   "cnbc-nasdaq-futures-openai": 0.6,
-   "cnbc-neoclouds-openai-20pct": 12.2,
-   "cnbc-nvidia-iran-satellite": 0.1,
+   "cnbc-nasdaq-futures-openai": 0.5,
+   "cnbc-neoclouds-openai-20pct": 12.3,
+   "cnbc-nvidia-iran-satellite": -11.1,
    "cnbc-nvidia-kyber-orbit": -0.2,
-   "cnbc-salesforce-sinks-10": -0.2,
+   "cnbc-salesforce-sinks-10": -0.1,
    "cnbc-tesla-spacex-christmas": 0.1,
-   "cnbc-teter-contradicts-huang": -0.8,
+   "cnbc-teter-contradicts-huang": -0.2,
    "cnn-huang-q-clearance": 13.0,
-   "coindesk-btc-quantum-plunge": -10.9,
-   "coindesk-btc-tests-50k": 4.6,
-   "euronews-macron-eight-ai": -1.2,
+   "coindesk-btc-quantum-plunge": -2.1,
+   "coindesk-btc-tests-50k": 3.9,
+   "decrypt-vitalik-vagueposting": -0.1,
+   "engadget-charai-sold-32m": -1.8,
+   "euronews-macron-eight-ai": -0.9,
    "euronews-nudify-dsa-probe": 0.3,
-   "fairplay-amazon-ai-toys": 0.5,
+   "fairplay-amazon-ai-toys": 0.4,
    "fortune-huang-missing-shares": -0.1,
-   "fortune-nec-agent-division": -4.9,
-   "ft-china-robot-intimacy": -1.9,
-   "ft-flock-cuts-28": -0.3,
+   "fortune-nec-agent-division": -3.9,
+   "ft-china-robot-intimacy": -1.3,
+   "ft-flock-cuts-28": -0.2,
    "ft-labs-triggered-encryption-alarm": -0.4,
-   "google-cellgemma-cancer": -0.8,
-   "guardian-china-ai-microdramas": 0.8,
+   "google-cellgemma-cancer": -0.6,
+   "guardian-china-ai-microdramas": 0.7,
    "guardian-dwp-uc-back": 0.2,
    "kh-kospi-openai-plunge": 0.1,
-   "kh-tax-exam-ai-cheat": -0.7,
+   "kh-tax-exam-ai-cheat": -0.5,
    "nbc-huang-affair-timeline": 0.1,
    "ncsc-new-encryption-threat": 0.1,
-   "newsweek-khanna-impeach-lutnick": 0.1,
-   "nyt-eu-meta-ai-scams": -0.1,
-   "nyt-nsa-pause-crypto": 1.0,
-   "openai-joint-pq-statement": -1.4,
-   "record-nsa-ai-crypto": -6.2,
-   "reg-ai-agents-card-theft": -2.5,
+   "nyt-eu-meta-ai-scams": 0.9,
+   "nyt-nsa-pause-crypto": 0.9,
+   "openai-joint-pq-statement": -0.4,
+   "record-nsa-ai-crypto": -5.0,
+   "reg-ai-agents-card-theft": -2.0,
    "reg-aws-agent-honeypot": 0.1,
-   "reg-ms-isp-13-minutes": -0.5,
-   "reuters-deepseek-open-limits": 1.1,
-   "reuters-nsa-significant-threat": -0.4,
-   "semafor-insilico-self-test": -0.5,
+   "reg-ms-isp-13-minutes": -0.4,
+   "reuters-deepseek-open-limits": 1.0,
+   "reuters-nsa-significant-threat": -0.3,
+   "semafor-insilico-self-test": -0.4,
    "semafor-task-force-deadlines": -0.5,
-   "tc-openai-cursor-spacex": -0.6,
+   "tc-openai-cursor-spacex": -0.4,
    "tc-perplexity-ai-hacker": -0.2,
-   "theblock-musk-btc-safe-for-now": -0.2,
-   "theblock-og-miners-wake": -0.4,
+   "theblock-musk-btc-safe-for-now": -0.1,
+   "theblock-og-miners-wake": -0.3,
    "unchained-drake-ai-ecdlp": 6.7,
-   "wireguard-v2-pq": -0.5
+   "wireguard-v2-pq": -0.4
   }
  },
  "state": {
@@ -2387,21 +2372,21 @@
    ]
   },
   "crypto": {
-   "asOf": "06:18 ET",
+   "asOf": "08:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 51271.0,
-     "chg": -2.98
+     "price": 51859.0,
+     "chg": -0.32
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1569.73,
-     "chg": 3.14
+     "price": 1574.63,
+     "chg": 3.12
     }
    ]
   },
@@ -2509,27 +2494,37 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "06:18 ET",
+   "asOf": "08:13 ET",
    "items": [
     {
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
-     "p": 24,
-     "chg": -9,
+     "p": 28,
+     "chg": -7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-     "v24": 345656
+     "v24": 164868
+    },
+    {
+     "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
+     "q": "Cloudflare CEO's encryption warning: what was found?",
+     "lead": "Elliptic-curve weakness",
+     "p": 36,
+     "chg": null,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
+     "v24": 102336
     },
     {
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 96,
-     "chg": 2,
+     "p": 95,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-     "v24": 132794
+     "v24": 83981
     },
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
@@ -2539,21 +2534,11 @@
      "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-     "v24": 66823
-    },
-    {
-     "key": "pm:which-math-problems-will-ai-solve-in-2026",
-     "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Riemann Hypothesis",
-     "p": 46,
-     "chg": -11,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-     "v24": 58255
+     "v24": 46017
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-04T13:18:00Z"
+ "next": "2026-12-04T14:18:00Z"
 }
