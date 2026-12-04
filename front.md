@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 17:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 4, 2026, 16:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [YouTube to DEMONETIZE AI-generated music across much of its platform, Variety says... and add a tool to catch VOCAL DEEPFAKES](https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/) (Variety)
+- [Appeals court sides with Raw Story and AlterNet vs. OpenAI: REMOVING their copyright info COULD VIOLATE the DMCA...](https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/) (Courthouse News)
 - [Anthropic and OpenAI VULNERABLE to CHINESE STATE HACKERS, FT says... reviews found they LACK protection against MODEL-WEIGHT theft](https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3) (Financial Times)
 - [OpenAI's own chosen safety tester cries foul: its review was cut to 'ONE PART OF ONE MODEL'S TRAINING,' Apollo exec says...](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) (TechCrunch)
 - ['AI-POWERED MALICIOUS ACTIVITY' knocks the American Bar Association offline for 10 DAYS... and there's NO DATE for its return](https://therecord.media/american-bar-extended-website-outage-ai-attacks) (The Record)
@@ -70,15 +72,15 @@ Updated Friday, December 4, 2026, 16:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- Bitcoin breaks below $50,000 on fears AI cracks its encryption (+12)
 - FT: Anthropic, OpenAI vulnerable to Chinese state hackers (+12)
-- Older stories cooling off (-25)
+- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+7)
+- Older stories cooling off (-22)
 
-Last 24 hours: 71 at 16:14 ET, 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET, 64 at 07:13 ET, 59 at 10:14 ET, 63 at 13:13 ET, 70 at 16:14 ET.
+Last 24 hours: 68 at 20:13 ET, 68 at 23:13 ET, 57 at 02:13 ET, 59 at 05:13 ET, 61 at 08:13 ET, 57 at 11:13 ET, 66 at 14:13 ET, 67 at 17:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
