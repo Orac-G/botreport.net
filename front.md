@@ -2,17 +2,17 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [OpenAI NEARLY 20% BELOW its revenue target, WSJ says... CoreWeave and Nebius PLUNGE 7% before the bell: $50 BILLION annualized, flat for two months... the sell-off runs from Seoul and Tokyo to Nasdaq futures](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) (CNBC)
+- [OpenAI NEARLY 20% BELOW its revenue target, WSJ says... CoreWeave and Nebius PLUNGE nearly 7% before the bell: $50 BILLION annualized, flat for two months... the sell-off runs from Seoul and Tokyo to Nasdaq futures](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) (CNBC)
 
 ## Top stories
 
+- [Chrome to DUMP P-256 encryption by MARCH 15... as Schneier's 'reliable source' says it's BROKEN](https://therecord.media/cryptography-google-chrome-security) (The Record)
 - [Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for years... now REVOKED, CNN says](https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) (CNN)
 - [Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT, Axios reports...](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
-- [DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, phones and ADDRESSES stolen](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) (BleepingComputer)
 - [Tesla and SpaceX, home of Musk's xAI, RACE to seal a MEGAMERGER by CHRISTMAS, sources tell CNBC...](https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html) (CNBC)
 
 ## All stories (newest first)
@@ -21,7 +21,7 @@ Updated Friday, December 4, 2026, 08:13 ET. Every headline links to the original
 - [AirTrunk plans $20 BILLION of new cloud and AI data centres in Japan... 900 MEGAWATTS of capacity](https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/) (AirTrunk)
 - [Bitcoin TESTS $50,000, its LOWEST since AUGUST 2024, as the AI selloff spreads... a record-tying NINTH weekly loss looms](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally) (CoinDesk)
 - [GOP 'HUNGER' to REMOVE Lutnick rises in the Senate over his Nvidia handling, Axios reports...](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove) (Axios)
-- [Nasdaq-100 futures SINK more than 2% on report OpenAI is MISSING its revenue targets...](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) (CNBC)
+- [OpenAI revenue report SINKS Nasdaq-100 futures... down 1.4% after a SURPRISE JOBS LOSS piles on](https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html) (CNBC)
 - [Trump HEADS to TSMC's Arizona plant to break ground on PHASE FIVE... after a BRUISING Nvidia week](https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602) (AP)
 - [AI eats China's showbiz: studio churning out 6,000 AI SONGS a month LAID OFF HALF its staff...](https://abcnews.com/Technology/wireStory/stand-virtual-singers-ai-reshaping-entertainment-china-138653017) (AP)
 - [OpenAI revenue report SINKS Seoul: KOSPI TUMBLES 5%... Samsung and SK hynix each DOWN 6%](https://www.koreaherald.com/article/10959575) (Korea Herald)
@@ -30,6 +30,7 @@ Updated Friday, December 4, 2026, 08:13 ET. Every headline links to the original
 - [Ro Khanna calls for Lutnick's IMPEACHMENT over Nvidia: he 'KILLED INVESTIGATIONS'...](https://www.newsweek.com/ro-khanna-calls-for-howard-lutnick-impeachment-over-nvidia-scandal-12792625) (Newsweek)
 - [Anthropic FAST-TRACKED into the NASDAQ-100 just two weeks after its IPO... index funds with $800 BILLION track it](https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html) (CNBC)
 - [Scott Alexander: Real Americans On AI](https://www.astralcodexten.com/p/real-americans-on-ai) (Astral Codex Ten · Opinion)
+- [DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, phones and ADDRESSES stolen](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) (BleepingComputer)
 - [NSA asked OpenAI and Anthropic to PAUSE their CRYPTOGRAPHY research, NYT reports... and keep future work to SMALL TEAMS working with the agency](https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) (New York Times)
 - [An Nvidia DIRECTOR URGED Huang to RESIGN before the board met, Semafor's sources say... he told senators 'The board did NOT ASK ME to leave'](https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign) (Semafor)
 - [Trump AI task force sets DEC. 31 DEADLINE: frontier labs must stand up SAFETY TEAMS and hire OUTSIDE AUDITORS...](https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs) (Semafor)
@@ -56,11 +57,9 @@ Updated Friday, December 4, 2026, 08:13 ET. Every headline links to the original
 - [Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research](https://therecord.media/uk-cryptography-cyber-encryption) (The Record)
 - ['CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) (CBS News)
 - [DeepSeek may STOP giving away its top AI... red lines include AI ESCAPING HUMAN CONTROL](https://kfgo.com/2026/12/03/chinas-deepseek-sets-limits-on-open-source-models-as-global-ai-safety-fears-mount/) (Reuters (via KFGO))
-- [21 prosecutors DEMAND chatbots stop helping plan GUN VIOLENCE... cite a massacre authorities say was PLANNED WITH ChatGPT](https://abcnews.com/Technology/wireStory/prosecutors-safeguards-stop-ai-chatbots-encouraging-gun-violence-138634592) (ABC News (AP))
 - [Zvi Mowshowitz: On Dario’s Second Pacing the Frontier Essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) (Zvi Mowshowitz · Opinion)
 - [Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 - [Nvidia chips helped train a Chinese SATELLITE's AI... then it was SOLD to Iran's Revolutionary Guard](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html) (CNBC)
-- [EU ORDERS Meta to shield users from AI SCAM ADS on Instagram, Facebook... says it isn't doing enough](https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html) (New York Times)
 - [Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact](https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b) (Financial Times)
 - [EU GRILLS Apple, Google and Meta over AI NUDIFY apps as ban kicks in... how are you stopping them?](https://www.euronews.com/2026/12/02/eu-ban-on-sexualised-ai-deepfake-apps-takes-effect) (Euronews)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
@@ -72,15 +71,15 @@ Updated Friday, December 4, 2026, 08:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 5 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
 
 What moved it:
 
-- CNN: Huang held a nuclear 'Q' clearance, now revoked (+13)
-- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+12)
-- Older stories cooling off (-30)
+- WSJ: OpenAI 20% short of target; neoclouds plunge 7% (+13)
+- Claim: AI found a no-quantum attack on Bitcoin's curve (+7)
+- Older stories cooling off (-29)
 
-Last 24 hours: 66 at 08:14 ET, 65 at 11:14 ET, 65 at 14:15 ET, 70 at 17:13 ET, 68 at 20:13 ET, 68 at 23:13 ET, 57 at 02:13 ET, 59 at 05:13 ET, 61 at 08:13 ET.
+Last 24 hours: 64 at 09:14 ET, 70 at 12:14 ET, 70 at 15:14 ET, 68 at 18:14 ET, 67 at 21:13 ET, 62 at 00:13 ET, 57 at 03:13 ET, 63 at 06:13 ET, 55 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
