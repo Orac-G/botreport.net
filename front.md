@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 4, 2026, 18:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Huang said 'I DO NOT RECALL' or 'I DON'T KNOW' 122 TIMES in his closed-door testimony, House committee says...](https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897) (NBC News)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
 - [Bettors now give Huang a 1-IN-3 chance of being OUT as Nvidia CEO by MARCH, up from 20%, on Kalshi...](https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html) (CNBC)
 - [Anthropic and OpenAI VULNERABLE to CHINESE STATE HACKERS, FT says... reviews found they LACK protection against MODEL-WEIGHT theft](https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3) (Financial Times)
@@ -72,15 +73,15 @@ Updated Friday, December 4, 2026, 18:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 5 in 24 hours.**
 
 What moved it:
 
 - Nvidia misses its SEC filing, admits material weaknesses (+18)
 - FT: Anthropic, OpenAI vulnerable to Chinese state hackers (+11)
-- Older stories cooling off (-28)
+- Older stories cooling off (-24)
 
-Last 24 hours: 68 at 18:14 ET, 67 at 21:13 ET, 62 at 00:13 ET, 57 at 03:13 ET, 63 at 06:13 ET, 55 at 09:13 ET, 60 at 12:14 ET, 66 at 15:13 ET, 69 at 18:13 ET.
+Last 24 hours: 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET, 64 at 07:13 ET, 59 at 10:14 ET, 63 at 13:13 ET, 70 at 16:14 ET, 66 at 19:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
