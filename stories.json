@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-05T17:14:24Z",
+ "updated": "2026-12-05T18:14:24Z",
  "stories": [
+  {
+   "id": "anthropic-openai-crypto-statement",
+   "cat": "tech",
+   "lead": true,
+   "red": true,
+   "h": "IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...",
+   "sub": "'Not an immediate threat to the public'... both labs RUSH their own post-quantum switch to the FIRST HALF of 2027",
+   "src": "Anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "t": "2026-12-05T18:11:33Z",
+   "label": "Company claim",
+   "stack": [
+    "coindesk-btc-rebound-44600",
+    "axios-world-not-ending"
+   ],
+   "saga": "pq-crypto",
+   "img": {
+    "src": "img/nsa-headquarters.jpg",
+    "alt": "NSA headquarters at Fort Meade; the agency's Dec. 2 warning referred to the labs' findings",
+    "credit": "National Security Agency / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
+   },
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50775641",
+    "comments": 94
+   },
+   "card": "Anthropic and OpenAI: our AIs found the encryption flaws",
+   "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
+   "added": "2026-12-05T18:14:34Z"
+  },
+  {
+   "id": "coindesk-btc-rebound-44600",
+   "cat": "business",
+   "shout": "BITCOIN BOUNCES BACK",
+   "h": "Bitcoin BOUNCES to $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAY the encryption threat...",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+   "t": "2026-12-05T18:11:33Z",
+   "group": "btc-slide",
+   "saga": "pq-crypto",
+   "tldr": "Bitcoin rebounded to about $44,600 from a low near $41,400 after OpenAI and Anthropic said the newly found weaknesses in internet encryption are not an immediate threat, CoinDesk reports. It is still down roughly 25% for the week, with more than $4.48 billion in crypto positions liquidated over 24 hours.",
+   "added": "2026-12-05T18:14:34Z"
+  },
+  {
+   "id": "axios-world-not-ending",
+   "cat": "politics",
+   "shout": "'THE WORLD IS NOT ENDING'",
+   "h": "'The world is not ending': U.S. and AI labs COORDINATE to quell encryption fears, Axios reports...",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+   "t": "2026-12-05T18:11:33Z",
+   "saga": "pq-crypto",
+   "notldr": "Axios page blocked (403); story run from the feed headline and summary under the blocked-page rule",
+   "added": "2026-12-05T18:14:34Z"
+  },
+  {
+   "id": "abc-norinco-robot-soldier",
+   "cat": "military",
+   "top": true,
+   "h": "Chinese arms giant's HUMANOID ROBOT SOLDIER crawls under BARBED WIRE beside 'ROBOT WOLVES'...",
+   "src": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+   "t": "2026-12-05T18:11:33Z",
+   "card": "China's Norinco shows a humanoid robot soldier",
+   "tldr": "Footage shows a humanoid robot made by Chinese state-backed arms maker Norinco crawling under barbed wire and dropping a mock charge alongside quadruped 'robot wolves', ABC News reports. It emerged days after China announced export controls on heavy-duty robots and the software used to develop them.",
+   "added": "2026-12-05T18:14:34Z"
+  },
   {
    "id": "nbcba-polybuzz-google-suit",
    "cat": "quirky",
@@ -58,10 +125,7 @@
   {
    "id": "openai-smooth-poincare-false",
    "cat": "tech",
-   "lead": true,
-   "red": true,
    "h": "OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCAR\u00c9 CONJECTURE... EXOTIC four-spheres EXIST, preprint says, backed by a LEAN proof",
-   "sub": "Six manuscripts 'produced by an unnamed internal OpenAI model'... the repo warns some unformalized results 'could have issues'",
    "src": "OpenAI",
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "t": "2026-12-05T02:11:34Z",
@@ -79,20 +143,21 @@
    "card": "OpenAI AI claims to disprove the smooth 4D Poincar\u00e9 conjecture",
    "tldr": "OpenAI posted six manuscripts on Dec. 4 that it says an unreleased internal model produced, constructing exotic four-spheres that disprove the smooth four-dimensional Poincar\u00e9 conjecture. OpenAI says an accompanying Lean proof establishes such a manifold exists; the papers have not been peer reviewed.",
    "added": "2026-12-05T02:13:56Z",
-   "saga": "poincare"
+   "saga": "poincare",
+   "col": 2
   },
   {
    "id": "tc-openai-50b-flat",
    "cat": "business",
-   "h": "OpenAI revenue STUCK near $50 BILLION for two months, WSJ says... and its '$3 BILLION' ad run rate came from ONE DAY: Cyber Monday",
+   "h": "OpenAI revenue STUCK near $50 BILLION for months, WSJ says... '$3 BILLION' ad run rate was ONE DAY",
    "src": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
    "t": "2026-12-05T01:11:45Z",
    "group": "openai-revenue",
    "tldr": "OpenAI's annualized revenue was about $50 billion at the end of November, roughly unchanged from two months earlier, according to Wall Street Journal sources cited by TechCrunch. CFO Sarah Friar's $3 billion ad run rate was extrapolated from a single day, Cyber Monday, TechCrunch notes.",
-   "col": 0,
    "card": "WSJ: OpenAI revenue stuck near $50B for two months",
-   "added": "2026-12-05T01:13:43Z"
+   "added": "2026-12-05T01:13:43Z",
+   "top": true
   },
   {
    "id": "nbc-huang-transcript-122",
@@ -439,20 +504,6 @@
    }
   },
   {
-   "id": "axios-gop-hunger-remove-lutnick",
-   "cat": "politics",
-   "h": "GOP 'HUNGER' to REMOVE Lutnick rises in the Senate over his Nvidia handling, Axios reports...",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove",
-   "t": "2026-12-04T10:11:41Z",
-   "group": "lutnick",
-   "card": "Axios: GOP 'hunger' to remove Lutnick rises in the Senate",
-   "notldr": "Axios page not read (403); run from Axios's feed headline and summary under the blocked-page rule",
-   "added": "2026-12-04T10:13:52Z",
-   "saga": "huang",
-   "col": 1
-  },
-  {
    "id": "ap-china-ai-entertainment",
    "cat": "quirky",
    "h": "AI eats China's showbiz: studio churning out 6,000 AI SONGS a month LAID OFF HALF its staff...",
@@ -506,30 +557,10 @@
    "t": "2026-12-04T01:13:20Z",
    "group": "pq-crypto",
    "saga": "pq-crypto",
-   "img": {
-    "src": "img/nsa-headquarters.jpg",
-    "alt": "National Security Agency headquarters at Fort Meade, Maryland",
-    "credit": "National Security Agency / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
-   },
    "card": "NSA asked OpenAI and Anthropic to pause crypto research: NYT",
    "tldr": "The NSA asked OpenAI and Anthropic in recent weeks to pause their cryptography research and limit future work on the topic to small teams coordinating with the agency, The New York Times reports, citing people familiar with the matter. None of the three has confirmed it publicly.",
    "added": "2026-12-04T01:13:52Z",
    "col": 2
-  },
-  {
-   "id": "semafor-director-urged-huang-quit",
-   "cat": "politics",
-   "h": "An Nvidia DIRECTOR URGED Huang to RESIGN before the board met, Semafor's sources say... he told senators 'The board did NOT ASK ME to leave'",
-   "src": "Semafor",
-   "url": "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
-   "t": "2026-12-04T01:13:20Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "Nvidia director urged Huang to resign, Semafor sources say",
-   "tldr": "At least one Nvidia director urged Jensen Huang to resign before a pivotal November board meeting, warning him he risked being fired, Semafor reports, citing people familiar with the matter. Huang told senators he resigned voluntarily and that \"The board did not ask me to leave\"; Nvidia didn't comment.",
-   "added": "2026-12-04T01:13:52Z",
-   "col": 0
   },
   {
    "id": "semafor-task-force-deadlines",
@@ -542,18 +573,6 @@
    "tldr": "The Trump administration's AI task force set its first deadlines for the White House's nonbinding pledge with frontier labs, Semafor reports: internal safety teams and outside auditors by December 31, independent compliance committees by January 31. The accord still has no clear consequences for missing them.",
    "col": 1,
    "added": "2026-12-04T00:13:50Z"
-  },
-  {
-   "id": "ft-labs-triggered-encryption-alarm",
-   "cat": "tech",
-   "group": "pq-crypto",
-   "saga": "pq-crypto",
-   "h": "OpenAI and Anthropic's PRIVATE DISCLOSURES set off the U.S. encryption ALARM... but RSA-2048 is NOT BROKEN, sources tell FT",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39",
-   "t": "2026-12-03T22:11:44Z",
-   "col": 2,
-   "added": "2026-12-03T22:13:37Z"
   },
   {
    "id": "cnbc-huang-employee-affair",
@@ -605,13 +624,12 @@
    "card": "China-linked hackers suspected in AI breach of CIA, FBI networks",
    "tldr": "Hackers tied to China are suspected of using an AI-powered hacking tool called Artex to breach sensitive CIA and FBI networks and several other American agencies, the New York Times reports, citing American officials. Reuters could not verify the report; Beijing routinely denies such allegations.",
    "added": "2026-12-05T05:13:29Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "coindesk-btc-42k-cascade",
    "cat": "business",
    "red": true,
-   "top": true,
    "h": "Bitcoin CRASHES below $42,000 in HALF AN HOUR... as OpenAI DENIES Shkreli's P=BQP rumor",
    "src": "CoinDesk",
    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
@@ -620,7 +638,8 @@
    "saga": "pq-crypto",
    "card": "Bitcoin crashes below $42,000 in half an hour",
    "tldr": "Bitcoin plunged from near $47,500 to about $41,700 in roughly half an hour late Friday before recovering to around $44,600, CoinDesk reports, in a liquidation cascade after the NSA's encryption warning. OpenAI scientist Dan Roberts denied Martin Shkreli's unproven claim that OpenAI has a P = BQP result.",
-   "added": "2026-12-05T06:14:16Z"
+   "added": "2026-12-05T06:14:16Z",
+   "col": 1
   },
   {
    "id": "bbc-anthropic-investor-extinction",
@@ -718,56 +737,52 @@
   "day": "2026-12-04"
  },
  "meter": {
-  "level": 3,
-  "score": 57,
-  "delta": 2,
+  "level": 4,
+  "score": 60,
+  "delta": 3,
   "moves": [
    {
-    "d": 9,
-    "why": "Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincar...",
-    "id": "nature-anthropic-alpoge-poincare"
+    "d": 19,
+    "why": "IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found th...",
+    "id": "anthropic-openai-crypto-statement"
    },
    {
-    "d": -1,
-    "why": "Bitcoin's OLDEST wallets move $1.2 BILLION... rattling a market alr...",
-    "id": "bbg-old-btc-wallets-1-2b"
+    "d": 8,
+    "why": "Chinese arms giant's HUMANOID ROBOT SOLDIER crawls under BARBED WIR...",
+    "id": "abc-norinco-robot-soldier"
    },
    {
-    "d": -1,
-    "why": "Protesters MARCH through London demanding AI REGULATION... 'Unified...",
-    "id": "guardian-london-ai-march"
+    "d": -8,
+    "why": "OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCAR\u00c9 C...",
+    "id": "openai-smooth-poincare-false"
    }
   ],
   "contrib": {
-   "bbg-old-btc-wallets-1-2b": 7.8,
-   "coindesk-btc-42k-cascade": 0.9,
+   "anthropic-openai-crypto-statement": 19.1,
+   "bbg-old-btc-wallets-1-2b": 1.6,
+   "coindesk-btc-42k-cascade": 0.3,
+   "axios-world-not-ending": -2.3,
+   "coindesk-btc-rebound-44600": -2.3,
    "unchained-drake-ai-ecdlp": 0.1,
    "cnbc-btc-below-50k": 0.1,
-   "bbg-eu-probes-agent-escapes": 0.6,
-   "ft-labs-china-hackers": 0.9,
-   "cnbc-huang-uyghur-dont-know": 2.6,
-   "cnbc-huang-alice-beijing-may": 0.5,
+   "bbg-eu-probes-agent-escapes": 0.5,
+   "ft-labs-china-hackers": 0.7,
+   "cnbc-huang-uyghur-dont-know": 2.0,
+   "cnbc-huang-alice-beijing-may": 0.4,
    "cnbc-nvidia-misses-10q": 0.1,
-   "openai-smooth-poincare-false": 9.8,
-   "nyt-china-artex-cia-fbi": 3.1,
-   "bbc-anthropic-investor-extinction": 2.5,
-   "bbg-mi6-ai-crisis-hotlines": 3.5,
-   "nbcba-polybuzz-google-suit": 3.3,
-   "f24-eu-nudifier-ban": -1.8,
-   "guardian-london-ai-march": 4.2,
-   "nature-anthropic-alpoge-poincare": 8.8,
+   "openai-smooth-poincare-false": 2.3,
+   "nyt-china-artex-cia-fbi": 2.6,
+   "bbc-anthropic-investor-extinction": 2.1,
+   "bbg-mi6-ai-crisis-hotlines": 2.9,
+   "nbcba-polybuzz-google-suit": 2.5,
+   "f24-eu-nudifier-ban": -1.6,
+   "guardian-london-ai-march": 3.1,
+   "nature-anthropic-alpoge-poincare": 7.4,
+   "abc-norinco-robot-soldier": 8.3,
    "bbc-king-ai-ten-rules": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-28T17:14:57Z",
-    "s": 57
-   },
-   {
-    "t": "2026-11-28T18:13:24Z",
-    "s": 54
-   },
    {
     "t": "2026-11-28T19:15:31Z",
     "s": 55
@@ -1435,23 +1450,19 @@
    {
     "t": "2026-12-05T17:14:24Z",
     "s": 57
+   },
+   {
+    "t": "2026-12-05T18:14:23Z",
+    "s": 60
    }
   ],
-  "at": "2026-12-05T17:14:24Z",
+  "at": "2026-12-05T18:14:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-28T17:14:57Z",
-     "s": 57
-    },
-    {
-     "t": "2026-11-28T18:13:24Z",
-     "s": 54
-    },
     {
      "t": "2026-11-28T19:15:31Z",
      "s": 55
@@ -2119,95 +2130,101 @@
     {
      "t": "2026-12-05T17:14:24Z",
      "s": 57
+    },
+    {
+     "t": "2026-12-05T18:14:23Z",
+     "s": 60
     }
    ],
    "drivers": [
     {
-     "d": 10,
-     "id": "openai-smooth-poincare-false",
-     "text": "OpenAI AI claims to disprove the smooth 4D Poincar\u00e9 conjecture"
+     "d": 19,
+     "id": "anthropic-openai-crypto-statement",
+     "text": "Anthropic and OpenAI: our AIs found the encryption flaws"
     },
     {
-     "d": 9,
-     "id": "nature-anthropic-alpoge-poincare",
-     "text": "Anthropic mathematician held back similar Poincar\u00e9 results"
+     "d": 8,
+     "id": "abc-norinco-robot-soldier",
+     "text": "China's Norinco shows a humanoid robot soldier"
     },
     {
-     "d": -22,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
+   "abc-norinco-robot-soldier": 8.3,
+   "anthropic-openai-crypto-statement": 19.1,
+   "axios-world-not-ending": -2.3,
    "bbc-anthropic-investor-extinction": -0.4,
    "bbg-eu-probes-agent-escapes": -0.1,
-   "bbg-mi6-ai-crisis-hotlines": -0.5,
-   "bbg-old-btc-wallets-1-2b": -1.3,
+   "bbg-mi6-ai-crisis-hotlines": -0.6,
+   "bbg-old-btc-wallets-1-2b": -6.2,
    "cnbc-huang-alice-beijing-may": -0.1,
-   "cnbc-huang-uyghur-dont-know": -0.8,
-   "coindesk-btc-42k-cascade": -0.1,
-   "coindesk-eth-drops-focil": -0.1,
-   "decrypt-stanchart-btc-halved": -0.1,
-   "f24-eu-nudifier-ban": 0.3,
-   "ft-labs-china-hackers": -0.1,
-   "guardian-london-ai-march": -1.2,
-   "nature-anthropic-alpoge-poincare": 8.8,
-   "nbcba-polybuzz-google-suit": -1.1,
+   "cnbc-huang-uyghur-dont-know": -0.6,
+   "coindesk-btc-42k-cascade": -0.6,
+   "coindesk-btc-rebound-44600": -2.3,
+   "f24-eu-nudifier-ban": 0.2,
+   "ft-labs-china-hackers": -0.2,
+   "guardian-london-ai-march": -1.1,
+   "nature-anthropic-alpoge-poincare": -1.4,
+   "nbcba-polybuzz-google-suit": -0.8,
    "nyt-china-artex-cia-fbi": -0.5,
-   "openai-smooth-poincare-false": -0.7,
-   "unchained-drake-ai-ecdlp": -0.1
+   "openai-smooth-poincare-false": -7.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "airtrunk-japan-20bn": -0.6,
-   "ap-china-ai-entertainment": -0.7,
+   "abc-norinco-robot-soldier": 8.3,
+   "airtrunk-japan-20bn": -0.4,
+   "anthropic-openai-crypto-statement": 19.1,
+   "ap-china-ai-entertainment": -0.5,
    "axios-gop-hunger-remove-lutnick": -0.1,
-   "axios-gop-impeachment-fear": -4.7,
-   "bbc-anthropic-investor-extinction": 2.5,
-   "bbc-king-ai-ten-rules": 0.9,
-   "bbg-bukele-robot-dog-haiti": -0.8,
-   "bbg-eu-probes-agent-escapes": 0.6,
-   "bbg-mi6-ai-crisis-hotlines": 3.5,
-   "bbg-old-btc-wallets-1-2b": 7.8,
-   "bbg-softbank-openai-targets": -2.1,
-   "bi-gates-bioterror-letter": -5.6,
-   "bleeping-aba-ai-attack": -0.3,
-   "bleeping-doordash-ai-breach": -2.1,
-   "cnbc-ai-rout-nasdaq-dec4": -0.4,
+   "axios-gop-impeachment-fear": -4.0,
+   "axios-world-not-ending": -2.3,
+   "bbc-anthropic-investor-extinction": 2.1,
+   "bbc-king-ai-ten-rules": 0.8,
+   "bbg-bukele-robot-dog-haiti": -0.7,
+   "bbg-eu-probes-agent-escapes": -8.5,
+   "bbg-mi6-ai-crisis-hotlines": 2.9,
+   "bbg-old-btc-wallets-1-2b": 1.6,
+   "bbg-softbank-openai-targets": -1.8,
+   "bi-gates-bioterror-letter": -4.2,
+   "bleeping-aba-ai-attack": -0.2,
+   "bleeping-doordash-ai-breach": -1.8,
+   "cnbc-ai-rout-nasdaq-dec4": -0.3,
    "cnbc-btc-below-50k": 0.1,
-   "cnbc-btc-two-year-low": -0.1,
-   "cnbc-huang-alice-beijing-may": 0.5,
-   "cnbc-huang-uyghur-dont-know": 2.6,
+   "cnbc-huang-alice-beijing-may": 0.4,
+   "cnbc-huang-uyghur-dont-know": 2.0,
    "cnbc-nasdaq-futures-openai": -0.2,
-   "cnbc-neoclouds-openai-20pct": -4.2,
-   "cnbc-nvidia-10q-delay": -0.4,
+   "cnbc-neoclouds-openai-20pct": -3.5,
+   "cnbc-nvidia-10q-delay": -0.3,
    "cnbc-nvidia-misses-10q": 0.1,
-   "cnbc-oracle-below-100": -5.6,
+   "cnbc-oracle-below-100": -4.2,
    "cnbc-trump-nothing-criminal": -0.1,
-   "cnn-huang-q-clearance": -1.2,
-   "coindesk-btc-42k-cascade": 0.9,
-   "coindesk-btc-tests-50k": -1.8,
-   "coindesk-eth-drops-focil": -1.9,
-   "decrypt-stanchart-btc-halved": -8.3,
-   "f24-eu-nudifier-ban": -1.8,
-   "ft-labs-china-hackers": 0.9,
+   "cnn-huang-q-clearance": -1.0,
+   "coindesk-btc-42k-cascade": 0.3,
+   "coindesk-btc-rebound-44600": -2.3,
+   "coindesk-btc-tests-50k": -1.3,
+   "coindesk-eth-drops-focil": -1.6,
+   "decrypt-stanchart-btc-halved": -7.1,
+   "f24-eu-nudifier-ban": -1.6,
+   "ft-labs-china-hackers": 0.7,
    "ft-labs-triggered-encryption-alarm": 0.3,
-   "guardian-london-ai-march": 4.2,
-   "kh-kospi-openai-plunge": -0.1,
-   "nature-anthropic-alpoge-poincare": 8.8,
-   "nbc-huang-affair-timeline": -0.1,
-   "nbcba-polybuzz-google-suit": 3.3,
-   "ncsc-new-encryption-threat": -0.1,
-   "nyt-china-artex-cia-fbi": 3.1,
+   "guardian-london-ai-march": 3.1,
+   "nature-anthropic-alpoge-poincare": 7.4,
+   "nbcba-polybuzz-google-suit": 2.5,
+   "nyt-china-artex-cia-fbi": 2.6,
    "nyt-eu-meta-ai-scams": 0.1,
-   "nyt-nsa-pause-crypto": -0.3,
-   "openai-smooth-poincare-false": 9.8,
-   "record-chrome-p256-distrust": -0.7,
-   "record-nsa-ai-crypto": -1.4,
+   "nyt-nsa-pause-crypto": -0.2,
+   "openai-smooth-poincare-false": 2.3,
+   "record-chrome-p256-distrust": -0.6,
+   "record-doj-ai-guidance": -1.8,
+   "record-nsa-ai-crypto": -1.2,
    "reg-aws-agent-honeypot": -0.1,
-   "reuters-deepseek-open-limits": -0.7,
-   "semafor-task-force-deadlines": 0.4,
+   "reuters-deepseek-open-limits": -0.6,
+   "semafor-task-force-deadlines": 0.3,
    "unchained-drake-ai-ecdlp": -0.5
   }
  },
@@ -2527,5 +2544,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-05T18:18:00Z"
+ "next": "2026-12-05T19:18:00Z"
 }
