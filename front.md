@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 5, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 5, 2026, 01:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,20 +10,21 @@ Updated Saturday, December 5, 2026, 00:13 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Bitcoin CRASHES below $42,000 in HALF AN HOUR... as OpenAI DENIES Shkreli's P=BQP rumor](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed) (CoinDesk)
 - [Huang met alleged spy Alice Huang in Beijing AFTER Trump's China trip... 'a SHORT CELEBRATION'](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html#alice) (CNBC)
 - [YouTube to DEMONETIZE AI-generated music, Variety says... and add a VOCAL DEEPFAKE catcher](https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/) (Variety)
 - ['AI-POWERED MALICIOUS ACTIVITY' knocks the American Bar Association offline for 10 DAYS...](https://therecord.media/american-bar-extended-website-outage-ai-attacks) (The Record)
-- [Bitcoin PLUNGES below $46,000, lowest in nearly THREE YEARS, on fears AI could CRACK encryption...](https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years) (CoinDesk)
 
 ## All stories (newest first)
 
+- [Billionaire Anthropic investor tells BBC he expects 'HUMAN EXTINCTION in the next few years'... unless governments act](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o) (BBC)
+- [Scott Aaronson: Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman](https://scottaaronson.blog/?p=10448) (Shtetl-Optimized · Opinion)
 - [China-linked hackers SUSPECTED of using AI tool ARTEX to breach CIA and FBI networks, NYT says...](https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports) (Korea Times (Reuters))
 - [Dylan Patel: No Red Flags: Jensen Is Back, But Things Have Changed](https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things) (SemiAnalysis · Opinion)
 - [OpenAI revenue STUCK near $50 BILLION for two months, WSJ says... and its '$3 BILLION' ad run rate came from ONE DAY: Cyber Monday](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) (TechCrunch)
 - [Huang said 'I DO NOT RECALL' 138 TIMES and 'I DON'T KNOW' 122 TIMES in his closed-door testimony, transcript shows...](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html) (CNBC · Corrected: An earlier headline, citing NBC News's report of a House committee release, said Huang said 'I do not recall' or 'I don't know' 122 times in all; the transcript shows 138 'I do not recall' and 122 'I don't know' (CNBC).)
 - [Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) (CNBC)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
-- [Bettors now give Huang a 1-IN-3 chance of being OUT as Nvidia CEO by MARCH, up from 20%, on Kalshi...](https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html) (CNBC)
 - [Appeals court sides with Raw Story vs. OpenAI: STRIPPING copyright info COULD VIOLATE the DMCA...](https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/) (Courthouse News)
 - [Anthropic and OpenAI VULNERABLE to CHINESE STATE HACKERS, FT says... reviews found they LACK protection against MODEL-WEIGHT theft](https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3) (Financial Times)
 - [OpenAI's own chosen safety tester cries foul: its review was cut to 'ONE PART OF ONE MODEL'S TRAINING,' Apollo exec says...](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) (TechCrunch)
@@ -42,21 +43,18 @@ Updated Saturday, December 5, 2026, 00:13 ET. Every headline links to the origin
 - [Chrome to DUMP P-256 encryption by MARCH 15... as Schneier's 'reliable source' says it's BROKEN](https://therecord.media/cryptography-google-chrome-security) (The Record)
 - [Gary Marcus: Jensen Huang’s timeline may be falling apart](https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling) (Marcus on AI · Opinion)
 - [Tech giants AGREE to 10 RULES for AI after meeting with the KING... the 'Dumfries House Principles'](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo) (BBC)
-- [AirTrunk plans $20 BILLION of new cloud and AI data centres in Japan... 900 MEGAWATTS of capacity](https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/) (AirTrunk)
 - [Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for years... now REVOKED, CNN says](https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) (CNN)
 - [Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT, Axios reports...](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
 - [OpenAI NEARLY 20% BELOW its revenue target, WSJ says... CoreWeave and Nebius PLUNGED nearly 7% before the bell](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) (CNBC)
 - [GOP 'HUNGER' to REMOVE Lutnick rises in the Senate over his Nvidia handling, Axios reports...](https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove) (Axios)
 - [AI eats China's showbiz: studio churning out 6,000 AI SONGS a month LAID OFF HALF its staff...](https://abcnews.com/Technology/wireStory/stand-virtual-singers-ai-reshaping-entertainment-china-138653017) (AP)
 - [OpenAI revenue report SINKS Seoul: KOSPI TUMBLES 5%... Samsung and SK hynix each DOWN 6%](https://www.koreaherald.com/article/10959575) (Korea Herald)
-- [Miles Brundage: We’re Making Frontier AI Auditing Unnecessarily Complicated By Not Having Standards to Check Against](https://milesbrundage.substack.com/p/were-making-frontier-ai-auditing) (Miles Brundage · Opinion)
 - [OpenAI FALLING BEHIND its revenue targets, report says... SoftBank shares WIPE OUT a 15% jump](https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry) (Bloomberg)
 - [Anthropic FAST-TRACKED into the NASDAQ-100 just two weeks after its IPO... index funds with $800 BILLION track it](https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html) (CNBC)
 - [DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, phones and ADDRESSES stolen](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) (BleepingComputer)
 - [NSA asked OpenAI and Anthropic to PAUSE their CRYPTOGRAPHY research, NYT reports... and keep future work to SMALL TEAMS working with the agency](https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) (New York Times)
 - [An Nvidia DIRECTOR URGED Huang to RESIGN before the board met, Semafor's sources say... he told senators 'The board did NOT ASK ME to leave'](https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign) (Semafor)
 - [Trump AI task force sets DEC. 31 DEADLINE: frontier labs must stand up SAFETY TEAMS and hire OUTSIDE AUDITORS...](https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs) (Semafor)
-- [Warren moves toward a CRIMINAL REFERRAL of Huang: he 'DEMONSTRABLY LIED to Congress'... calls it 'a FELONY'](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [OpenAI and Anthropic's PRIVATE DISCLOSURES set off the U.S. encryption ALARM... but RSA-2048 is NOT BROKEN, sources tell FT](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39) (Financial Times)
 - [Huang ADMITS ANOTHER AFFAIR... with a SENIOR NVIDIA EMPLOYEE he says STILL WORKS THERE](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/) (Unchained · Not yet verified)
@@ -72,15 +70,15 @@ Updated Saturday, December 5, 2026, 00:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 10 in 24 hours.**
 
 What moved it:
 
-- OpenAI AI claims to disprove the smooth 4D Poincaré conjecture (+16)
-- Huang met alleged spy at Beijing hotel after Trump trip (+13)
-- Older stories cooling off (-26)
+- Bitcoin crashes below $42,000 in half an hour (+14)
+- OpenAI AI claims to disprove the smooth 4D Poincaré conjecture (+12)
+- Older stories cooling off (-16)
 
-Last 24 hours: 57 at 03:13 ET, 63 at 06:13 ET, 55 at 09:13 ET, 60 at 12:14 ET, 66 at 15:13 ET, 69 at 18:13 ET, 65 at 21:13 ET, 65 at 00:13 ET.
+Last 24 hours: 56 at 04:13 ET, 64 at 07:13 ET, 59 at 10:14 ET, 63 at 13:13 ET, 70 at 16:14 ET, 66 at 19:13 ET, 62 at 22:15 ET, 70 at 01:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
