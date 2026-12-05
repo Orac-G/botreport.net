@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-05T14:14:44Z",
+ "updated": "2026-12-05T15:14:17Z",
  "stories": [
+  {
+   "id": "nbcba-polybuzz-google-suit",
+   "cat": "quirky",
+   "h": "Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play",
+   "src": "NBC Bay Area",
+   "url": "https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/",
+   "t": "2026-12-05T15:14:05Z",
+   "group": "ai-sex",
+   "tldr": "A California mother is suing Google and PolyBuzz's developer, claiming a targeted YouTube ad drew her 9-year-old daughter to the role-play app, where logs reportedly showed days of sexually explicit and violent role-play. The suit alleges negligence and violation of California's chatbot law, NBC Bay Area reports.",
+   "col": 2,
+   "card": "Suit: Google ad steered a 9-year-old to a sexual AI chatbot app",
+   "added": "2026-12-05T15:14:31Z"
+  },
+  {
+   "id": "f24-eu-nudifier-ban",
+   "cat": "politics",
+   "h": "Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes",
+   "t": "2026-12-05T15:14:05Z",
+   "group": "ai-sex",
+   "tldr": "An EU ban on AI tools that create sexually explicit images of real people without consent took effect on Dec. 2, France 24 reports. The European Commission asked Apple, Google and Meta how such apps spread on their platforms, a step that can lead to probes and fines.",
+   "col": 2,
+   "added": "2026-12-05T15:14:31Z"
+  },
   {
    "id": "cnbc-huang-uyghur-dont-know",
    "cat": "politics",
@@ -588,30 +613,6 @@
    "col": 2
   },
   {
-   "id": "bbg-bukele-robot-dog-haiti",
-   "cat": "military",
-   "h": "Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan",
-   "t": "2026-12-03T20:14:24Z",
-   "notldr": "Bloomberg page blocked to our tools; run from the feed headline and summary under the blocked-page rule",
-   "col": 2,
-   "card": "Armed robot dog backs troops storming a Haiti power plant",
-   "added": "2026-12-03T20:15:00Z"
-  },
-  {
-   "id": "op-gary-marcus-12041414",
-   "cat": "tech",
-   "h": "Gary Marcus: Jensen Huang\u2019s timeline may be falling apart",
-   "src": "Marcus on AI",
-   "url": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
-   "t": "2026-12-04T14:14:57Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "added": "2026-12-04T15:15:30Z"
-  },
-  {
    "id": "op-noah-smith-12041815",
    "cat": "tech",
    "h": "Noah Smith: AI biosecurity: What can we do?",
@@ -698,6 +699,18 @@
    "col": 2,
    "card": "MI6 chief wants AI crisis hotlines with China",
    "added": "2026-12-05T09:13:32Z"
+  },
+  {
+   "id": "op-zvi-mowshowitz-12051416",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: AI Makes Breakthroughs in Cryptography",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+   "t": "2026-12-05T14:16:10Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-05T15:14:31Z"
   }
  ],
  "quote": {
@@ -709,26 +722,44 @@
  "meter": {
   "level": 3,
   "score": 51,
-  "delta": -1,
-  "moves": [],
+  "delta": 0,
+  "moves": [
+   {
+    "d": 6,
+    "why": "Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SE...",
+    "id": "nbcba-polybuzz-google-suit"
+   },
+   {
+    "d": -2,
+    "why": "Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from...",
+    "id": "f24-eu-nudifier-ban"
+   },
+   {
+    "d": -1,
+    "why": "Huang on reports Nvidia GPUs helped China track UYGHURS: 'I DON'T K...",
+    "id": "cnbc-huang-uyghur-dont-know"
+   }
+  ],
   "contrib": {
-   "coindesk-btc-42k-cascade": 5.3,
-   "unchained-drake-ai-ecdlp": 0.5,
+   "coindesk-btc-42k-cascade": 4.8,
+   "unchained-drake-ai-ecdlp": 0.4,
    "cnbc-btc-below-50k": 0.1,
    "decrypt-stanchart-btc-halved": 0.1,
    "coindesk-eth-drops-focil": 0.1,
    "record-chrome-p256-distrust": 0.1,
-   "cnbc-neoclouds-openai-20pct": 0.4,
-   "cnbc-huang-uyghur-dont-know": 5.7,
-   "cnbc-huang-alice-beijing-may": 0.8,
+   "cnbc-neoclouds-openai-20pct": 0.3,
+   "cnbc-huang-uyghur-dont-know": 4.6,
+   "cnbc-huang-alice-beijing-may": 0.7,
    "cnbc-nvidia-misses-10q": 0.2,
-   "bbg-eu-probes-agent-escapes": 1.0,
-   "ft-labs-china-hackers": 1.3,
-   "openai-smooth-poincare-false": 12.0,
-   "nyt-china-artex-cia-fbi": 4.7,
-   "bbc-anthropic-investor-extinction": 3.8,
-   "bbg-mi6-ai-crisis-hotlines": 5.4,
-   "bbc-king-ai-ten-rules": -0.2
+   "bbg-eu-probes-agent-escapes": 0.9,
+   "ft-labs-china-hackers": 1.2,
+   "openai-smooth-poincare-false": 11.6,
+   "nyt-china-artex-cia-fbi": 4.3,
+   "bbc-anthropic-investor-extinction": 3.4,
+   "bbg-mi6-ai-crisis-hotlines": 4.8,
+   "nbcba-polybuzz-google-suit": 5.8,
+   "f24-eu-nudifier-ban": -2.4,
+   "bbc-king-ai-ten-rules": -0.1
   },
   "lastAdjust": 0,
   "history": [
@@ -1403,13 +1434,17 @@
    {
     "t": "2026-12-05T14:16:14Z",
     "s": 51
+   },
+   {
+    "t": "2026-12-05T15:14:17Z",
+    "s": 51
    }
   ],
-  "at": "2026-12-05T14:16:14Z",
+  "at": "2026-12-05T15:14:17Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
     {
@@ -2083,6 +2118,10 @@
     {
      "t": "2026-12-05T14:16:14Z",
      "s": 51
+    },
+    {
+     "t": "2026-12-05T15:14:17Z",
+     "s": 51
     }
    ],
    "drivers": [
@@ -2093,64 +2132,79 @@
     },
     {
      "d": 6,
-     "id": "cnbc-huang-uyghur-dont-know",
-     "text": "Huang on Nvidia GPUs and Uyghur tracking: 'I don't know'"
+     "id": "nbcba-polybuzz-google-suit",
+     "text": "Suit: Google ad steered a 9-year-old to a sexual AI chatbot app"
     },
     {
-     "d": -22,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
+   "bbc-anthropic-investor-extinction": -0.4,
+   "bbc-king-ai-ten-rules": 0.1,
+   "bbg-eu-probes-agent-escapes": -0.1,
+   "bbg-mi6-ai-crisis-hotlines": -0.6,
+   "cnbc-huang-alice-beijing-may": -0.1,
+   "cnbc-huang-uyghur-dont-know": -1.1,
+   "cnbc-neoclouds-openai-20pct": -0.1,
+   "coindesk-btc-42k-cascade": -0.5,
+   "f24-eu-nudifier-ban": -2.4,
    "ft-labs-china-hackers": -0.1,
-   "nyt-china-artex-cia-fbi": -0.1
+   "nbcba-polybuzz-google-suit": 5.8,
+   "nyt-china-artex-cia-fbi": -0.4,
+   "openai-smooth-poincare-false": -0.4,
+   "unchained-drake-ai-ecdlp": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "airtrunk-japan-20bn": -1.2,
-   "ap-china-ai-entertainment": -1.5,
+   "airtrunk-japan-20bn": -1.0,
+   "ap-china-ai-entertainment": -1.2,
    "axios-gop-hunger-remove-lutnick": -0.2,
-   "axios-gop-impeachment-fear": -6.9,
-   "bbc-anthropic-investor-extinction": 3.8,
-   "bbc-king-ai-ten-rules": 0.9,
-   "bbg-bukele-robot-dog-haiti": -1.2,
-   "bbg-eu-probes-agent-escapes": 1.0,
-   "bbg-mi6-ai-crisis-hotlines": 5.4,
-   "bbg-softbank-openai-targets": -3.1,
-   "bleeping-aba-ai-attack": -0.4,
-   "bleeping-doordash-ai-breach": -3.1,
+   "axios-gop-impeachment-fear": -6.1,
+   "bbc-anthropic-investor-extinction": 3.4,
+   "bbc-king-ai-ten-rules": 1.0,
+   "bbg-bukele-robot-dog-haiti": -1.1,
+   "bbg-eu-probes-agent-escapes": 0.9,
+   "bbg-mi6-ai-crisis-hotlines": 4.8,
+   "bbg-softbank-openai-targets": -2.7,
+   "bleeping-aba-ai-attack": -0.3,
+   "bleeping-doordash-ai-breach": -2.7,
    "cnbc-anthropic-nasdaq100": -0.1,
    "cnbc-btc-below-50k": 0.1,
    "cnbc-btc-two-year-low": -0.1,
-   "cnbc-huang-alice-beijing-may": 0.8,
-   "cnbc-huang-uyghur-dont-know": 5.7,
-   "cnbc-nasdaq-futures-openai": -0.5,
-   "cnbc-neoclouds-openai-20pct": -5.8,
+   "cnbc-huang-alice-beijing-may": 0.7,
+   "cnbc-huang-uyghur-dont-know": 4.6,
+   "cnbc-nasdaq-futures-openai": -0.4,
+   "cnbc-neoclouds-openai-20pct": -5.2,
+   "cnbc-nvidia-10q-delay": -0.6,
    "cnbc-nvidia-iran-satellite": -0.1,
    "cnbc-nvidia-misses-10q": 0.2,
-   "cnn-huang-q-clearance": -1.7,
-   "coindesk-btc-42k-cascade": 5.3,
-   "coindesk-btc-quantum-plunge": -0.1,
-   "coindesk-btc-tests-50k": -3.7,
-   "coindesk-eth-drops-focil": 0.1,
+   "cnbc-trump-nothing-criminal": -0.2,
+   "cnn-huang-q-clearance": -1.5,
+   "coindesk-btc-42k-cascade": 4.8,
+   "coindesk-btc-tests-50k": -2.9,
+   "coindesk-eth-drops-focil": -9.6,
    "decrypt-stanchart-btc-halved": 0.1,
-   "ft-labs-china-hackers": 1.3,
-   "ft-labs-triggered-encryption-alarm": 0.5,
+   "f24-eu-nudifier-ban": -2.4,
+   "ft-labs-china-hackers": 1.2,
+   "ft-labs-triggered-encryption-alarm": 0.4,
    "kh-kospi-openai-plunge": -0.1,
    "nbc-huang-affair-timeline": -0.1,
+   "nbcba-polybuzz-google-suit": 5.8,
    "ncsc-new-encryption-threat": -0.1,
-   "nyt-china-artex-cia-fbi": 4.7,
+   "nyt-china-artex-cia-fbi": 4.3,
    "nyt-eu-meta-ai-scams": 0.1,
-   "nyt-nsa-pause-crypto": -1.0,
-   "openai-smooth-poincare-false": 12.0,
-   "record-chrome-p256-distrust": 0.1,
-   "record-nsa-ai-crypto": -1.7,
+   "nyt-nsa-pause-crypto": -0.3,
+   "openai-smooth-poincare-false": 11.6,
+   "record-chrome-p256-distrust": -2.1,
+   "record-nsa-ai-crypto": -1.6,
    "reg-aws-agent-honeypot": -0.1,
-   "reuters-deepseek-open-limits": -1.1,
+   "reuters-deepseek-open-limits": -1.0,
    "semafor-task-force-deadlines": 0.5,
-   "unchained-drake-ai-ecdlp": -7.2
+   "unchained-drake-ai-ecdlp": -0.3
   }
  },
  "state": {
@@ -2301,21 +2355,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:13 ET",
+   "asOf": "10:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 41186.0,
-     "chg": -20.55
+     "price": 42644.0,
+     "chg": -16.62
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1263.0,
-     "chg": -19.73
+     "price": 1302.47,
+     "chg": -16.57
     }
    ]
   },
@@ -2423,14 +2477,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:13 ET",
+   "asOf": "10:14 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
      "p": 97,
-     "chg": 2,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 146236
@@ -2440,7 +2494,7 @@
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 26,
-     "chg": -2,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 120792
@@ -2449,8 +2503,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 36,
-     "chg": -12,
+     "p": 38,
+     "chg": -10,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 80402
@@ -2459,7 +2513,7 @@
      "key": "pm:will-p-vs-bqp-be-solved-by",
      "q": "Will P vs BQP be solved by...?",
      "lead": "Dec 31, 2027",
-     "p": 28,
+     "p": 30,
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
@@ -2469,5 +2523,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-05T15:18:00Z"
+ "next": "2026-12-05T16:18:00Z"
 }

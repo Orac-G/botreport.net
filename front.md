@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 5, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 5, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Saturday, December 5, 2026, 09:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
+- [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
+- [Zvi Mowshowitz: AI Makes Breakthroughs in Cryptography](https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography) (Zvi Mowshowitz · Opinion)
 - [Huang on reports Nvidia GPUs helped China track UYGHURS: 'I DON'T KNOW'... and on Megaspeed's ban: 'NOBODY ASKED ME'](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html) (CNBC)
 - [MI6 chief urges AI CRISIS HOTLINES with China over 'UNPRECEDENTED DANGER'...](https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger) (Bloomberg)
 - [Billionaire Anthropic investor tells BBC he expects 'HUMAN EXTINCTION in the next few years'... unless governments act](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o) (BBC)
@@ -43,7 +46,6 @@ Updated Saturday, December 5, 2026, 09:14 ET. Every headline links to the origin
 - [Trump: 'I saw NOTHING CRIMINAL' in Huang's testimony... calls Lutnick subpoena 'SOMEWHAT INSULTING'](https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html) (CNBC)
 - [Ethereum SHELVES the centerpiece of its 2027 upgrade... citing 'new classical attacks on cryptography from FRONTIER AI LABS'](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade) (CoinDesk)
 - [Chrome to DUMP P-256 encryption by MARCH 15... as Schneier's 'reliable source' says it's BROKEN](https://therecord.media/cryptography-google-chrome-security) (The Record)
-- [Gary Marcus: Jensen Huang’s timeline may be falling apart](https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling) (Marcus on AI · Opinion)
 - [Tech giants AGREE to 10 RULES for AI after meeting with the KING... the 'Dumfries House Principles'](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo) (BBC)
 - [Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for years... now REVOKED, CNN says](https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) (CNN)
 - [Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT, Axios reports...](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
@@ -60,7 +62,6 @@ Updated Saturday, December 5, 2026, 09:14 ET. Every headline links to the origin
 - [OpenAI and Anthropic's PRIVATE DISCLOSURES set off the U.S. encryption ALARM... but RSA-2048 is NOT BROKEN, sources tell FT](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39) (Financial Times)
 - [Huang ADMITS ANOTHER AFFAIR... with a SENIOR NVIDIA EMPLOYEE he says STILL WORKS THERE](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/) (Unchained · Not yet verified)
-- [Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan) (Bloomberg)
 
 ## Quote of the Day
 
@@ -69,15 +70,15 @@ Updated Saturday, December 5, 2026, 09:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **51/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **51/100, Uneasy (level 3 of 5), down 8 in 24 hours.**
 
 What moved it:
 
 - OpenAI AI claims to disprove the smooth 4D Poincaré conjecture (+12)
-- Huang on Nvidia GPUs and Uyghur tracking: 'I don't know' (+6)
-- Older stories cooling off (-22)
+- Suit: Google ad steered a 9-year-old to a sexual AI chatbot app (+6)
+- Older stories cooling off (-26)
 
-Last 24 hours: 60 at 12:14 ET, 66 at 15:13 ET, 69 at 18:13 ET, 65 at 21:13 ET, 65 at 00:13 ET, 64 at 03:12 ET, 57 at 06:13 ET, 51 at 09:16 ET.
+Last 24 hours: 63 at 13:13 ET, 70 at 16:14 ET, 66 at 19:13 ET, 62 at 22:15 ET, 70 at 01:14 ET, 62 at 04:13 ET, 55 at 07:13 ET, 51 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
