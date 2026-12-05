@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:13:09Z",
+ "updated": "2026-12-05T17:14:24Z",
  "stories": [
   {
    "id": "nbcba-polybuzz-google-suit",
@@ -29,22 +29,21 @@
   {
    "id": "cnbc-huang-uyghur-dont-know",
    "cat": "politics",
-   "h": "Huang on reports Nvidia GPUs helped China track UYGHURS: 'I DON'T KNOW'... and on Megaspeed's ban: 'NOBODY ASKED ME'",
+   "h": "Huang on reports Nvidia GPUs helped track UYGHURS: 'I DON'T KNOW'... Megaspeed? 'NOBODY ASKED ME'",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
    "t": "2026-12-05T14:11:47Z",
    "group": "huang-hearing",
    "saga": "huang",
    "tldr": "Asked whether he knew of reports that China used Nvidia GPUs to train facial recognition software to identify Uyghurs, Jensen Huang said \"I don't know,\" according to the House transcript CNBC reviewed. He also could not say why Nvidia put Megaspeed on its no-sell list: \"nobody asked me.\"",
-   "col": 0,
    "card": "Huang on Nvidia GPUs and Uyghur tracking: 'I don't know'",
-   "added": "2026-12-05T14:14:54Z"
+   "added": "2026-12-05T14:14:54Z",
+   "top": true
   },
   {
    "id": "cnbc-huang-alice-beijing-may",
    "cat": "politics",
    "red": true,
-   "top": true,
    "h": "Huang met alleged spy Alice Huang in Beijing AFTER Trump's China trip... 'a SHORT CELEBRATION'",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html#alice",
@@ -53,7 +52,8 @@
    "saga": "huang",
    "card": "Huang met alleged spy at Beijing hotel after Trump trip",
    "tldr": "Jensen Huang told House investigators he met Alice Huang, whom US officials allege is a Chinese intelligence asset, at Beijing's Mandarin Oriental after Trump's May China trip, calling it \"a short celebration,\" according to the transcript CNBC reports. He said they did not discuss the president.",
-   "added": "2026-12-05T04:13:59Z"
+   "added": "2026-12-05T04:13:59Z",
+   "col": 0
   },
   {
    "id": "openai-smooth-poincare-false",
@@ -78,7 +78,8 @@
    },
    "card": "OpenAI AI claims to disprove the smooth 4D Poincar\u00e9 conjecture",
    "tldr": "OpenAI posted six manuscripts on Dec. 4 that it says an unreleased internal model produced, constructing exotic four-spheres that disprove the smooth four-dimensional Poincar\u00e9 conjecture. OpenAI says an accompanying Lean proof establishes such a manifold exists; the papers have not been peer reviewed.",
-   "added": "2026-12-05T02:13:56Z"
+   "added": "2026-12-05T02:13:56Z",
+   "saga": "poincare"
   },
   {
    "id": "tc-openai-50b-flat",
@@ -496,20 +497,6 @@
    "added": "2026-12-04T02:13:40Z"
   },
   {
-   "id": "bleeping-doordash-ai-breach",
-   "cat": "tech",
-   "red": true,
-   "h": "DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, phones and ADDRESSES stolen",
-   "src": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "t": "2026-12-04T01:13:20Z",
-   "group": "ai-hacks",
-   "card": "DoorDash hacked by attackers using 'automated AI tools'",
-   "tldr": "DoorDash says attackers \"used automated AI tools to exploit a vulnerability\" and stole user contact details, including names, emails, phone numbers and delivery addresses, between October 22 and November 25, BleepingComputer reports. It says passwords and payment cards were not exposed and has not said how many users were hit.",
-   "added": "2026-12-04T01:13:52Z",
-   "col": 1
-  },
-  {
    "id": "nyt-nsa-pause-crypto",
    "cat": "tech",
    "red": true,
@@ -708,6 +695,20 @@
    "col": 2,
    "card": "Londoners march to demand AI regulation",
    "added": "2026-12-05T16:13:20Z"
+  },
+  {
+   "id": "nature-anthropic-alpoge-poincare",
+   "cat": "tech",
+   "h": "Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincar\u00e9... but 'OPTED NOT TO POST THEM'",
+   "src": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-03994-0",
+   "t": "2026-12-05T17:13:46Z",
+   "label": "Not yet verified",
+   "group": "poincare",
+   "tldr": "Nature reports that Levent Alp\u00f6ge, a mathematician at Anthropic, obtained similar results on the Poincar\u00e9 conjecture but opted not to post them online. OpenAI's Dec. 4 claim to have disproved the conjecture is yet to be independently verified; Hamburg's Paul Wedrich says mathematicians have just started looking at the details.",
+   "col": 0,
+   "card": "Anthropic mathematician held back similar Poincar\u00e9 results",
+   "added": "2026-12-05T17:14:36Z"
   }
  ],
  "quote": {
@@ -718,52 +719,47 @@
  },
  "meter": {
   "level": 3,
-  "score": 55,
-  "delta": 4,
+  "score": 57,
+  "delta": 2,
   "moves": [
    {
     "d": 9,
+    "why": "Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincar...",
+    "id": "nature-anthropic-alpoge-poincare"
+   },
+   {
+    "d": -1,
     "why": "Bitcoin's OLDEST wallets move $1.2 BILLION... rattling a market alr...",
     "id": "bbg-old-btc-wallets-1-2b"
    },
    {
-    "d": 5,
+    "d": -1,
     "why": "Protesters MARCH through London demanding AI REGULATION... 'Unified...",
     "id": "guardian-london-ai-march"
-   },
-   {
-    "d": -4,
-    "why": "Bitcoin CRASHES below $42,000 in HALF AN HOUR... as OpenAI DENIES S...",
-    "id": "coindesk-btc-42k-cascade"
    }
   ],
   "contrib": {
-   "bbg-old-btc-wallets-1-2b": 9.1,
-   "coindesk-btc-42k-cascade": 1.0,
-   "unchained-drake-ai-ecdlp": 0.2,
+   "bbg-old-btc-wallets-1-2b": 7.8,
+   "coindesk-btc-42k-cascade": 0.9,
+   "unchained-drake-ai-ecdlp": 0.1,
    "cnbc-btc-below-50k": 0.1,
-   "decrypt-stanchart-btc-halved": 0.1,
-   "coindesk-eth-drops-focil": 0.1,
-   "cnbc-huang-uyghur-dont-know": 3.4,
-   "cnbc-huang-alice-beijing-may": 0.6,
+   "bbg-eu-probes-agent-escapes": 0.6,
+   "ft-labs-china-hackers": 0.9,
+   "cnbc-huang-uyghur-dont-know": 2.6,
+   "cnbc-huang-alice-beijing-may": 0.5,
    "cnbc-nvidia-misses-10q": 0.1,
-   "bbg-eu-probes-agent-escapes": 0.7,
-   "ft-labs-china-hackers": 1.0,
-   "openai-smooth-poincare-false": 10.5,
-   "nyt-china-artex-cia-fbi": 3.6,
-   "bbc-anthropic-investor-extinction": 2.9,
-   "bbg-mi6-ai-crisis-hotlines": 4.0,
-   "nbcba-polybuzz-google-suit": 4.4,
-   "f24-eu-nudifier-ban": -2.1,
-   "guardian-london-ai-march": 5.4,
+   "openai-smooth-poincare-false": 9.8,
+   "nyt-china-artex-cia-fbi": 3.1,
+   "bbc-anthropic-investor-extinction": 2.5,
+   "bbg-mi6-ai-crisis-hotlines": 3.5,
+   "nbcba-polybuzz-google-suit": 3.3,
+   "f24-eu-nudifier-ban": -1.8,
+   "guardian-london-ai-march": 4.2,
+   "nature-anthropic-alpoge-poincare": 8.8,
    "bbc-king-ai-ten-rules": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-28T16:15:02Z",
-    "s": 50
-   },
    {
     "t": "2026-11-28T17:14:57Z",
     "s": 57
@@ -1435,19 +1431,19 @@
    {
     "t": "2026-12-05T16:13:09Z",
     "s": 55
+   },
+   {
+    "t": "2026-12-05T17:14:24Z",
+    "s": 57
    }
   ],
-  "at": "2026-12-05T16:13:09Z",
+  "at": "2026-12-05T17:14:24Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -2,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-28T16:15:02Z",
-     "s": 50
-    },
     {
      "t": "2026-11-28T17:14:57Z",
      "s": 57
@@ -2119,6 +2115,10 @@
     {
      "t": "2026-12-05T16:13:09Z",
      "s": 55
+    },
+    {
+     "t": "2026-12-05T17:14:24Z",
+     "s": 57
     }
    ],
    "drivers": [
@@ -2129,84 +2129,85 @@
     },
     {
      "d": 9,
-     "id": "bbg-old-btc-wallets-1-2b",
-     "text": "Oldest Bitcoin wallets move $1.2 billion, Bloomberg says"
+     "id": "nature-anthropic-alpoge-poincare",
+     "text": "Anthropic mathematician held back similar Poincar\u00e9 results"
     },
     {
-     "d": -21,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbc-anthropic-investor-extinction": -0.5,
-   "bbg-eu-probes-agent-escapes": -0.2,
-   "bbg-mi6-ai-crisis-hotlines": -0.8,
-   "bbg-old-btc-wallets-1-2b": 9.1,
+   "bbc-anthropic-investor-extinction": -0.4,
+   "bbg-eu-probes-agent-escapes": -0.1,
+   "bbg-mi6-ai-crisis-hotlines": -0.5,
+   "bbg-old-btc-wallets-1-2b": -1.3,
    "cnbc-huang-alice-beijing-may": -0.1,
-   "cnbc-huang-uyghur-dont-know": -1.2,
-   "cnbc-neoclouds-openai-20pct": -0.3,
-   "cnbc-nvidia-misses-10q": -0.1,
-   "coindesk-btc-42k-cascade": -3.8,
+   "cnbc-huang-uyghur-dont-know": -0.8,
+   "coindesk-btc-42k-cascade": -0.1,
+   "coindesk-eth-drops-focil": -0.1,
+   "decrypt-stanchart-btc-halved": -0.1,
    "f24-eu-nudifier-ban": 0.3,
-   "ft-labs-china-hackers": -0.2,
-   "guardian-london-ai-march": 5.4,
-   "nbcba-polybuzz-google-suit": -1.4,
-   "nyt-china-artex-cia-fbi": -0.7,
-   "openai-smooth-poincare-false": -1.1,
-   "record-chrome-p256-distrust": -0.1,
-   "unchained-drake-ai-ecdlp": -0.2
+   "ft-labs-china-hackers": -0.1,
+   "guardian-london-ai-march": -1.2,
+   "nature-anthropic-alpoge-poincare": 8.8,
+   "nbcba-polybuzz-google-suit": -1.1,
+   "nyt-china-artex-cia-fbi": -0.5,
+   "openai-smooth-poincare-false": -0.7,
+   "unchained-drake-ai-ecdlp": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "airtrunk-japan-20bn": -0.8,
-   "ap-china-ai-entertainment": -0.9,
+   "airtrunk-japan-20bn": -0.6,
+   "ap-china-ai-entertainment": -0.7,
    "axios-gop-hunger-remove-lutnick": -0.1,
-   "axios-gop-impeachment-fear": -1.4,
-   "bbc-anthropic-investor-extinction": 2.9,
-   "bbc-king-ai-ten-rules": 1.0,
-   "bbg-bukele-robot-dog-haiti": -1.0,
-   "bbg-eu-probes-agent-escapes": 0.7,
-   "bbg-mi6-ai-crisis-hotlines": 4.0,
-   "bbg-old-btc-wallets-1-2b": 9.1,
-   "bbg-softbank-openai-targets": -2.5,
+   "axios-gop-impeachment-fear": -4.7,
+   "bbc-anthropic-investor-extinction": 2.5,
+   "bbc-king-ai-ten-rules": 0.9,
+   "bbg-bukele-robot-dog-haiti": -0.8,
+   "bbg-eu-probes-agent-escapes": 0.6,
+   "bbg-mi6-ai-crisis-hotlines": 3.5,
+   "bbg-old-btc-wallets-1-2b": 7.8,
+   "bbg-softbank-openai-targets": -2.1,
+   "bi-gates-bioterror-letter": -5.6,
    "bleeping-aba-ai-attack": -0.3,
-   "bleeping-doordash-ai-breach": -2.5,
-   "cnbc-ai-rout-nasdaq-dec4": -5.9,
-   "cnbc-anthropic-nasdaq100": -0.1,
+   "bleeping-doordash-ai-breach": -2.1,
+   "cnbc-ai-rout-nasdaq-dec4": -0.4,
    "cnbc-btc-below-50k": 0.1,
    "cnbc-btc-two-year-low": -0.1,
-   "cnbc-huang-alice-beijing-may": 0.6,
-   "cnbc-huang-uyghur-dont-know": 3.4,
-   "cnbc-nasdaq-futures-openai": -0.3,
-   "cnbc-neoclouds-openai-20pct": -5.0,
-   "cnbc-nvidia-10q-delay": -0.5,
-   "cnbc-nvidia-iran-satellite": -0.1,
+   "cnbc-huang-alice-beijing-may": 0.5,
+   "cnbc-huang-uyghur-dont-know": 2.6,
+   "cnbc-nasdaq-futures-openai": -0.2,
+   "cnbc-neoclouds-openai-20pct": -4.2,
+   "cnbc-nvidia-10q-delay": -0.4,
    "cnbc-nvidia-misses-10q": 0.1,
-   "cnbc-trump-nothing-criminal": -0.2,
-   "cnn-huang-q-clearance": -0.6,
-   "coindesk-btc-42k-cascade": 1.0,
-   "coindesk-btc-tests-50k": -2.4,
-   "coindesk-eth-drops-focil": -2.1,
-   "decrypt-stanchart-btc-halved": -9.8,
-   "f24-eu-nudifier-ban": -2.1,
-   "ft-labs-china-hackers": 1.0,
-   "ft-labs-triggered-encryption-alarm": 0.4,
-   "guardian-london-ai-march": 5.4,
+   "cnbc-oracle-below-100": -5.6,
+   "cnbc-trump-nothing-criminal": -0.1,
+   "cnn-huang-q-clearance": -1.2,
+   "coindesk-btc-42k-cascade": 0.9,
+   "coindesk-btc-tests-50k": -1.8,
+   "coindesk-eth-drops-focil": -1.9,
+   "decrypt-stanchart-btc-halved": -8.3,
+   "f24-eu-nudifier-ban": -1.8,
+   "ft-labs-china-hackers": 0.9,
+   "ft-labs-triggered-encryption-alarm": 0.3,
+   "guardian-london-ai-march": 4.2,
    "kh-kospi-openai-plunge": -0.1,
+   "nature-anthropic-alpoge-poincare": 8.8,
    "nbc-huang-affair-timeline": -0.1,
-   "nbcba-polybuzz-google-suit": 4.4,
+   "nbcba-polybuzz-google-suit": 3.3,
    "ncsc-new-encryption-threat": -0.1,
-   "nyt-china-artex-cia-fbi": 3.6,
+   "nyt-china-artex-cia-fbi": 3.1,
    "nyt-eu-meta-ai-scams": 0.1,
    "nyt-nsa-pause-crypto": -0.3,
-   "openai-smooth-poincare-false": 10.5,
-   "record-chrome-p256-distrust": -0.8,
-   "record-nsa-ai-crypto": -1.5,
+   "openai-smooth-poincare-false": 9.8,
+   "record-chrome-p256-distrust": -0.7,
+   "record-nsa-ai-crypto": -1.4,
    "reg-aws-agent-honeypot": -0.1,
-   "reuters-deepseek-open-limits": -0.9,
-   "semafor-task-force-deadlines": 0.5,
+   "reuters-deepseek-open-limits": -0.7,
+   "semafor-task-force-deadlines": 0.4,
    "unchained-drake-ai-ecdlp": -0.5
   }
  },
@@ -2358,21 +2359,21 @@
    ]
   },
   "crypto": {
-   "asOf": "10:14 ET",
+   "asOf": "12:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 42644.0,
-     "chg": -16.62
+     "price": 43088.0,
+     "chg": -15.01
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1302.47,
-     "chg": -16.57
+     "price": 1311.96,
+     "chg": -15.53
     }
    ]
   },
@@ -2480,7 +2481,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "10:14 ET",
+   "asOf": "12:14 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2497,7 +2498,7 @@
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 26,
-     "chg": 0,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 120792
@@ -2507,7 +2508,7 @@
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 38,
-     "chg": -10,
+     "chg": -9,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 80402
@@ -2526,5 +2527,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-05T17:18:00Z"
+ "next": "2026-12-05T18:18:00Z"
 }

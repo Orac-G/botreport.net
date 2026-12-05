@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 5, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 5, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -11,20 +11,21 @@ Updated Saturday, December 5, 2026, 11:13 ET. Every headline links to the origin
 ## Top stories
 
 - [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
+- [Huang on reports Nvidia GPUs helped track UYGHURS: 'I DON'T KNOW'... Megaspeed? 'NOBODY ASKED ME'](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html) (CNBC)
 - [Bitcoin CRASHES below $42,000 in HALF AN HOUR... as OpenAI DENIES Shkreli's P=BQP rumor](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed) (CoinDesk)
 - [China-linked hackers SUSPECTED of using AI tool ARTEX to breach CIA and FBI networks, NYT says...](https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports) (Korea Times (Reuters))
-- [Huang met alleged spy Alice Huang in Beijing AFTER Trump's China trip... 'a SHORT CELEBRATION'](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html#alice) (CNBC)
 
 ## All stories (newest first)
 
+- [Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincaré... but 'OPTED NOT TO POST THEM'](https://www.nature.com/articles/d41586-026-03994-0) (Nature · Not yet verified)
 - [Bitcoin's OLDEST wallets move $1.2 BILLION... rattling a market already 'WALLOPED' by AI threats, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market) (Bloomberg)
 - [Protesters MARCH through London demanding AI REGULATION... 'Unified across the political spectrum'](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation) (The Guardian)
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
 - [Zvi Mowshowitz: AI Makes Breakthroughs in Cryptography](https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography) (Zvi Mowshowitz · Opinion)
-- [Huang on reports Nvidia GPUs helped China track UYGHURS: 'I DON'T KNOW'... and on Megaspeed's ban: 'NOBODY ASKED ME'](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html) (CNBC)
 - [MI6 chief urges AI CRISIS HOTLINES with China over 'UNPRECEDENTED DANGER'...](https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger) (Bloomberg)
 - [Billionaire Anthropic investor tells BBC he expects 'HUMAN EXTINCTION in the next few years'... unless governments act](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o) (BBC)
 - [Scott Aaronson: Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman](https://scottaaronson.blog/?p=10448) (Shtetl-Optimized · Opinion)
+- [Huang met alleged spy Alice Huang in Beijing AFTER Trump's China trip... 'a SHORT CELEBRATION'](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html#alice) (CNBC)
 - [Dylan Patel: No Red Flags: Jensen Is Back, But Things Have Changed](https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things) (SemiAnalysis · Opinion)
 - [OpenAI revenue STUCK near $50 BILLION for two months, WSJ says... and its '$3 BILLION' ad run rate came from ONE DAY: Cyber Monday](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) (TechCrunch)
 - [Huang said 'I DO NOT RECALL' 138 TIMES and 'I DON'T KNOW' 122 TIMES in his closed-door testimony, transcript shows...](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html) (CNBC · Corrected: An earlier headline, citing NBC News's report of a House committee release, said Huang said 'I do not recall' or 'I don't know' 122 times in all; the transcript shows 138 'I do not recall' and 122 'I don't know' (CNBC).)
@@ -56,7 +57,6 @@ Updated Saturday, December 5, 2026, 11:13 ET. Every headline links to the origin
 - [AI eats China's showbiz: studio churning out 6,000 AI SONGS a month LAID OFF HALF its staff...](https://abcnews.com/Technology/wireStory/stand-virtual-singers-ai-reshaping-entertainment-china-138653017) (AP)
 - [OpenAI FALLING BEHIND its revenue targets, report says... SoftBank shares WIPE OUT a 15% jump](https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry) (Bloomberg)
 - [Anthropic FAST-TRACKED into the NASDAQ-100 just two weeks after its IPO... index funds with $800 BILLION track it](https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html) (CNBC)
-- [DoorDash HACKED by attackers using 'AUTOMATED AI TOOLS'... names, phones and ADDRESSES stolen](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/) (BleepingComputer)
 - [NSA asked OpenAI and Anthropic to PAUSE their CRYPTOGRAPHY research, NYT reports... and keep future work to SMALL TEAMS working with the agency](https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html) (New York Times)
 - [An Nvidia DIRECTOR URGED Huang to RESIGN before the board met, Semafor's sources say... he told senators 'The board did NOT ASK ME to leave'](https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign) (Semafor)
 - [Trump AI task force sets DEC. 31 DEADLINE: frontier labs must stand up SAFETY TEAMS and hire OUTSIDE AUDITORS...](https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs) (Semafor)
@@ -70,15 +70,15 @@ Updated Saturday, December 5, 2026, 11:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - OpenAI AI claims to disprove the smooth 4D Poincaré conjecture (+10)
-- Oldest Bitcoin wallets move $1.2 billion, Bloomberg says (+9)
-- Older stories cooling off (-21)
+- Anthropic mathematician held back similar Poincaré results (+9)
+- Older stories cooling off (-22)
 
-Last 24 hours: 57 at 11:13 ET, 66 at 14:13 ET, 67 at 17:15 ET, 61 at 20:13 ET, 65 at 23:13 ET, 68 at 02:13 ET, 60 at 05:13 ET, 52 at 08:13 ET, 55 at 11:13 ET.
+Last 24 hours: 66 at 15:13 ET, 69 at 18:13 ET, 65 at 21:13 ET, 65 at 00:13 ET, 64 at 03:12 ET, 57 at 06:13 ET, 51 at 09:16 ET, 57 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
