@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-05T00:13:30Z",
+ "updated": "2026-12-05T01:13:34Z",
  "stories": [
+  {
+   "id": "tc-openai-50b-flat",
+   "cat": "business",
+   "h": "OpenAI revenue STUCK near $50 BILLION for two months, WSJ says... and its '$3 BILLION' ad run rate came from ONE DAY: Cyber Monday",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "t": "2026-12-05T01:11:45Z",
+   "group": "openai-revenue",
+   "tldr": "OpenAI's annualized revenue was about $50 billion at the end of November, roughly unchanged from two months earlier, according to Wall Street Journal sources cited by TechCrunch. CFO Sarah Friar's $3 billion ad run rate was extrapolated from a single day, Cyber Monday, TechCrunch notes.",
+   "col": 0,
+   "card": "WSJ: OpenAI revenue stuck near $50B for two months",
+   "added": "2026-12-05T01:13:43Z"
+  },
   {
    "id": "nbc-huang-transcript-122",
    "cat": "politics",
@@ -165,7 +178,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50764475",
-    "comments": 58
+    "comments": 167
    },
    "col": 1,
    "card": "Researcher: Claude still falls for 'resolved' jailbreaks",
@@ -582,7 +595,7 @@
    "src": "The Register",
    "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
    "t": "2026-12-03T22:11:44Z",
-   "col": 0,
+   "col": 1,
    "added": "2026-12-03T22:13:37Z"
   },
   {
@@ -642,21 +655,6 @@
    "tldr": "Britain's National Cyber Security Centre said a newly disclosed threat affects encryption algorithms \"currently in use\" and is independent of Anthropic's research, The Record reports. Its CTO Ollie Whitehouse said \"there is no immediate threat\" and that the NCSC learned of it from US partners through classified channels.",
    "added": "2026-12-03T16:16:48Z",
    "col": 2
-  },
-  {
-   "id": "cbs-commerce-cases-died",
-   "cat": "politics",
-   "h": "'CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/",
-   "t": "2026-12-03T16:14:25Z",
-   "red": true,
-   "group": "lutnick",
-   "saga": "huang",
-   "card": "Sources: dozens of Nvidia smuggling probes killed at Commerce",
-   "tldr": "Four anonymous insiders told CBS News that dozens of Commerce Department probes into Nvidia chip transfers to China stalled in 2025, with one saying \"Cases died inside Commerce,\" and that frustrated investigators turned to the FBI. A Lutnick spokesman called the interference allegations \"completely false.\"",
-   "added": "2026-12-03T16:16:48Z",
-   "col": 1
   },
   {
    "id": "ft-china-robot-intimacy",
@@ -751,18 +749,23 @@
  },
  "meter": {
   "level": 4,
-  "score": 66,
-  "delta": -3,
+  "score": 61,
+  "delta": -5,
   "moves": [
    {
-    "d": 1,
-    "why": "'I DO NOT RECALL' x 122",
-    "id": "nbc-huang-transcript-122"
+    "d": -6,
+    "why": "Anthropic and OpenAI VULNERABLE to CHINESE STATE HACKERS, FT says.....",
+    "id": "ft-labs-china-hackers"
    },
    {
-    "d": -1,
-    "why": "CLASSIFIED GRILLING DEC. 10",
-    "id": "cnbc-huang-house-intel-dec10"
+    "d": 2,
+    "why": "OpenAI revenue STUCK near $50 BILLION for two months, WSJ says... a...",
+    "id": "tc-openai-50b-flat"
+   },
+   {
+    "d": 2,
+    "why": "Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admit...",
+    "id": "cnbc-nvidia-misses-10q"
    }
   ],
   "contrib": {
@@ -774,41 +777,37 @@
    "record-chrome-p256-distrust": 0.2,
    "nyt-nsa-pause-crypto": 0.1,
    "bbg-bukele-robot-dog-haiti": 0.3,
-   "record-aba-ai-attack": 2.2,
+   "record-aba-ai-attack": 1.9,
    "bleeping-doordash-ai-breach": 0.2,
    "bbg-softbank-openai-targets": 0.7,
-   "cnbc-neoclouds-openai-20pct": 1.4,
+   "tc-openai-50b-flat": 1.6,
+   "cnbc-neoclouds-openai-20pct": 0.4,
    "bbg-openai-revenue-north-star": 0.1,
-   "cnbc-nvidia-misses-10q": 17.8,
-   "nbc-huang-transcript-122": 1.1,
+   "cnbc-nvidia-misses-10q": 19.3,
+   "nbc-huang-transcript-122": 1.0,
    "cnbc-huang-house-intel-dec10": 0.3,
    "bbg-huang-clearance-november": 0.2,
    "axios-gop-impeachment-fear": 0.2,
    "cnn-huang-q-clearance": 0.2,
    "cnbc-kalshi-huang-odds": 0.1,
    "cnbc-ai-rout-nasdaq-dec4": 0.1,
-   "cnbc-nvidia-10q-delay": 0.1,
    "airtrunk-japan-20bn": 0.1,
-   "coindesk-btc-tests-50k": 0.3,
+   "coindesk-btc-tests-50k": 0.2,
    "bbc-king-ai-ten-rules": -0.5,
    "cnbc-oracle-below-100": 0.8,
    "bi-gates-bioterror-letter": 0.8,
    "bbg-eu-probes-agent-escapes": 3.6,
-   "record-doj-ai-guidance": 0.4,
-   "ieee-claude-old-jailbreaks": 1.7,
-   "ft-labs-china-hackers": 10.8,
-   "tc-openai-restricts-evaluators": 2.2,
-   "variety-youtube-demonetize-ai-music": 0.9,
-   "chn-2nd-circuit-openai-dmca": 2.7,
+   "record-doj-ai-guidance": 0.3,
+   "ieee-claude-old-jailbreaks": 1.5,
+   "ft-labs-china-hackers": 5.1,
+   "tc-openai-restricts-evaluators": 1.9,
+   "variety-youtube-demonetize-ai-music": 0.8,
+   "chn-2nd-circuit-openai-dmca": 2.4,
    "ft-labs-triggered-encryption-alarm": -0.1,
    "semafor-task-force-deadlines": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-28T00:14:01Z",
-    "s": 35
-   },
    {
     "t": "2026-11-28T01:13:41Z",
     "s": 32
@@ -1480,19 +1479,19 @@
    {
     "t": "2026-12-05T00:13:27Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-05T01:13:34Z",
+    "s": 61
    }
   ],
-  "at": "2026-12-05T00:13:27Z",
+  "at": "2026-12-05T01:13:34Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 5,
+   "delta": -7,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-28T00:14:01Z",
-     "s": 35
-    },
     {
      "t": "2026-11-28T01:13:41Z",
      "s": 32
@@ -2164,119 +2163,116 @@
     {
      "t": "2026-12-05T00:13:27Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-05T01:13:34Z",
+     "s": 61
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 19,
      "id": "cnbc-nvidia-misses-10q",
      "text": "Nvidia misses its SEC filing, admits material weaknesses"
     },
     {
-     "d": 11,
-     "id": "ft-labs-china-hackers",
-     "text": "FT: Anthropic, OpenAI vulnerable to Chinese state hackers"
+     "d": 6,
+     "id": "cnbc-btc-below-50k",
+     "text": "Bitcoin breaks below $50,000 on fears AI cracks its encryption"
     },
     {
-     "d": -24,
+     "d": -32,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-eu-probes-agent-escapes": -0.2,
-   "bbg-huang-clearance-november": -0.1,
-   "bbg-openai-revenue-north-star": -0.1,
-   "bi-gates-bioterror-letter": -0.2,
-   "chn-2nd-circuit-openai-dmca": -0.5,
-   "cnbc-btc-below-50k": -0.3,
-   "cnbc-huang-house-intel-dec10": -0.7,
-   "cnbc-neoclouds-openai-20pct": -0.1,
-   "cnbc-nvidia-misses-10q": 0.3,
-   "cnbc-oracle-below-100": -0.2,
-   "ft-labs-china-hackers": 0.1,
-   "ieee-claude-old-jailbreaks": -0.3,
-   "nbc-huang-transcript-122": 1.1,
+   "chn-2nd-circuit-openai-dmca": -0.3,
+   "cnbc-neoclouds-openai-20pct": -1.0,
+   "cnbc-nvidia-10q-delay": -0.1,
+   "cnbc-nvidia-misses-10q": 1.5,
+   "coindesk-btc-tests-50k": -0.1,
+   "ft-labs-china-hackers": -5.7,
+   "ieee-claude-old-jailbreaks": -0.2,
+   "nbc-huang-transcript-122": -0.1,
    "record-aba-ai-attack": -0.3,
+   "record-doj-ai-guidance": -0.1,
+   "tc-openai-50b-flat": 1.6,
    "tc-openai-restricts-evaluators": -0.3,
-   "variety-youtube-demonetize-ai-music": -0.2
+   "variety-youtube-demonetize-ai-music": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "airtrunk-japan-20bn": 0.1,
-   "ap-prosecutors-chatbot-guns": -0.8,
+   "ap-prosecutors-chatbot-guns": -0.6,
    "axios-gop-impeachment-fear": 0.2,
    "bbc-king-ai-ten-rules": -0.5,
-   "bbg-bukele-robot-dog-haiti": -5.1,
-   "bbg-cognition-78bn": -0.4,
+   "bbg-bukele-robot-dog-haiti": -4.2,
+   "bbg-cognition-78bn": -0.3,
    "bbg-eu-probes-agent-escapes": 3.6,
    "bbg-huang-clearance-november": 0.2,
-   "bbg-lutnick-subpoena": -0.1,
    "bbg-openai-revenue-north-star": 0.1,
    "bbg-softbank-openai-targets": 0.7,
-   "bbg-tsmc-investor-exodus": -5.1,
-   "bbg-waymo-140bn": -0.7,
+   "bbg-tsmc-investor-exodus": -0.9,
+   "bbg-waymo-140bn": -0.5,
    "bi-gates-bioterror-letter": 0.8,
-   "bleeping-aba-ai-attack": -6.8,
-   "bleeping-doordash-ai-breach": 0.2,
+   "bleeping-aba-ai-attack": -1.4,
+   "bleeping-doordash-ai-breach": -11.0,
    "cbs-commerce-cases-died": -0.1,
    "cbs-huang-senate-sorry": -0.1,
-   "chn-2nd-circuit-openai-dmca": 2.7,
+   "chn-2nd-circuit-openai-dmca": 2.4,
    "cnbc-ai-rout-nasdaq-dec4": 0.1,
    "cnbc-btc-below-50k": 5.6,
    "cnbc-btc-two-year-low": -0.3,
-   "cnbc-cyber-stocks-pq-surge": -0.1,
-   "cnbc-huang-employee-affair": -0.3,
+   "cnbc-huang-employee-affair": -0.2,
    "cnbc-huang-house-intel-dec10": 0.3,
    "cnbc-kalshi-huang-odds": 0.1,
-   "cnbc-neoclouds-openai-20pct": 1.4,
-   "cnbc-nvidia-10q-delay": 0.1,
+   "cnbc-neoclouds-openai-20pct": 0.4,
    "cnbc-nvidia-iran-satellite": -0.3,
-   "cnbc-nvidia-misses-10q": 17.8,
+   "cnbc-nvidia-misses-10q": 19.3,
    "cnbc-oracle-below-100": 0.8,
-   "cnbc-tesla-spacex-christmas": -1.3,
+   "cnbc-tesla-spacex-christmas": -1.0,
    "cnbc-teter-contradicts-huang": -0.1,
    "cnbc-trump-babe-ruth": -0.1,
-   "cnbc-warren-doj-referral": -1.0,
+   "cnbc-warren-doj-referral": -0.3,
    "cnn-huang-q-clearance": 0.2,
    "coindesk-btc-quantum-plunge": -0.2,
-   "coindesk-btc-tests-50k": 0.3,
+   "coindesk-btc-tests-50k": 0.2,
    "coindesk-eth-drops-focil": 0.3,
    "decrypt-stanchart-btc-halved": 0.3,
    "engadget-charai-sold-32m": -0.1,
    "euronews-macron-eight-ai": -0.1,
    "fairplay-amazon-ai-toys": 0.1,
-   "fortune-kennedy-elvis": -0.1,
-   "fortune-nec-agent-division": -1.1,
-   "ft-labs-china-hackers": 10.8,
-   "ft-labs-triggered-encryption-alarm": 1.6,
+   "fortune-nec-agent-division": -0.9,
+   "ft-labs-china-hackers": 5.1,
+   "ft-labs-triggered-encryption-alarm": 1.3,
    "guardian-china-ai-microdramas": 0.2,
-   "ieee-claude-old-jailbreaks": 1.7,
-   "nbc-huang-affair-timeline": -0.4,
-   "nbc-huang-transcript-122": 1.1,
-   "ncsc-new-encryption-threat": -0.8,
+   "ieee-claude-old-jailbreaks": 1.5,
+   "nbc-huang-affair-timeline": -0.3,
+   "nbc-huang-transcript-122": 1.0,
+   "ncsc-new-encryption-threat": -0.3,
    "nyt-eu-meta-ai-scams": 0.5,
-   "nyt-nsa-pause-crypto": 0.1,
+   "nyt-nsa-pause-crypto": -14.3,
    "openai-joint-pq-statement": -0.1,
-   "pbs-huang-smuggled": -0.2,
-   "pbs-trump-permitting-datacenters": -0.8,
-   "record-aba-ai-attack": 2.2,
+   "pbs-huang-smuggled": -0.1,
+   "pbs-trump-permitting-datacenters": -0.6,
+   "record-aba-ai-attack": 1.9,
    "record-chrome-p256-distrust": 0.2,
-   "record-doj-ai-guidance": 0.4,
-   "record-nsa-ai-crypto": -2.6,
-   "reg-ai-agents-card-theft": -0.1,
-   "reg-aws-agent-honeypot": -1.3,
-   "reg-nvidia-inc-ransom": -0.3,
-   "reuters-deepseek-open-limits": -4.8,
+   "record-doj-ai-guidance": 0.3,
+   "record-nsa-ai-crypto": -2.2,
+   "reg-aws-agent-honeypot": -0.4,
+   "reg-nvidia-inc-ransom": -0.2,
+   "reuters-deepseek-open-limits": -4.0,
    "reuters-nsa-significant-threat": -0.1,
+   "semafor-director-urged-huang-quit": -4.8,
    "semafor-nvidia-board-subpoenas": -0.1,
    "semafor-task-force-deadlines": 0.8,
-   "tc-openai-restricts-evaluators": 2.2,
+   "tc-openai-50b-flat": 1.6,
+   "tc-openai-restricts-evaluators": 1.9,
    "tc-trump-backs-huang-probe": -0.1,
-   "unchained-drake-ai-ecdlp": -14.1,
-   "variety-youtube-demonetize-ai-music": 0.9,
-   "wapo-gallego-sold-out": -0.1,
+   "unchained-drake-ai-ecdlp": -2.5,
+   "variety-youtube-demonetize-ai-music": 0.8,
    "wireguard-v2-pq": -0.1
   }
  },
@@ -2596,5 +2592,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-05T01:18:00Z"
+ "next": "2026-12-05T02:18:00Z"
 }

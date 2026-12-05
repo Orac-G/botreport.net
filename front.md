@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 4, 2026, 19:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [OpenAI revenue STUCK near $50 BILLION for two months, WSJ says... and its '$3 BILLION' ad run rate came from ONE DAY: Cyber Monday](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) (TechCrunch)
 - [Huang said 'I DO NOT RECALL' or 'I DON'T KNOW' 122 TIMES in his closed-door testimony, House committee says...](https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897) (NBC News)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
 - [Bettors now give Huang a 1-IN-3 chance of being OUT as Nvidia CEO by MARCH, up from 20%, on Kalshi...](https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html) (CNBC)
@@ -61,7 +62,6 @@ Updated Friday, December 4, 2026, 19:13 ET. Every headline links to the original
 - [AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/) (Unchained · Not yet verified)
 - [Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan) (Bloomberg)
 - [Britain's cyber agency CONFIRMS a NEW THREAT to encryption 'CURRENTLY IN USE'... and it's SEPARATE from Anthropic's research](https://therecord.media/uk-cryptography-cyber-encryption) (The Record)
-- ['CASES DIED inside Commerce': '50 or 60' Nvidia smuggling probes 'MACHETED DOWN,' sources tell CBS...](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/) (CBS News)
 - [Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 - [Beijing wants to stop people FALLING FOR ROBOTS... plans to curb 'EXCESSIVE emotional companionship' and require CONSENT for 'INTIMATE' contact](https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b) (Financial Times)
 - [New Mexico SUES ELON MUSK over Grok... suit claims the AI made SEXUALIZED images of real New Mexico CHILDREN and adults](https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html) (Santa Fe New Mexican)
@@ -73,15 +73,15 @@ Updated Friday, December 4, 2026, 19:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
-- Nvidia misses its SEC filing, admits material weaknesses (+18)
-- FT: Anthropic, OpenAI vulnerable to Chinese state hackers (+11)
-- Older stories cooling off (-24)
+- Nvidia misses its SEC filing, admits material weaknesses (+19)
+- Bitcoin breaks below $50,000 on fears AI cracks its encryption (+6)
+- Older stories cooling off (-32)
 
-Last 24 hours: 61 at 19:13 ET, 65 at 22:13 ET, 60 at 01:12 ET, 56 at 04:13 ET, 64 at 07:13 ET, 59 at 10:14 ET, 63 at 13:13 ET, 70 at 16:14 ET, 66 at 19:13 ET.
+Last 24 hours: 68 at 20:13 ET, 68 at 23:13 ET, 57 at 02:13 ET, 59 at 05:13 ET, 61 at 08:13 ET, 57 at 11:13 ET, 66 at 14:13 ET, 67 at 17:15 ET, 61 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
