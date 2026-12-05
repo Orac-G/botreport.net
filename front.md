@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 5, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 5, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, December 5, 2026, 08:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Huang on reports Nvidia GPUs helped China track UYGHURS: 'I DON'T KNOW'... and on Megaspeed's ban: 'NOBODY ASKED ME'](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html) (CNBC)
 - [MI6 chief urges AI CRISIS HOTLINES with China over 'UNPRECEDENTED DANGER'...](https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger) (Bloomberg)
 - [Billionaire Anthropic investor tells BBC he expects 'HUMAN EXTINCTION in the next few years'... unless governments act](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o) (BBC)
 - [Scott Aaronson: Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman](https://scottaaronson.blog/?p=10448) (Shtetl-Optimized · Opinion)
@@ -60,7 +61,6 @@ Updated Saturday, December 5, 2026, 08:13 ET. Every headline links to the origin
 - [Huang ADMITS ANOTHER AFFAIR... with a SENIOR NVIDIA EMPLOYEE he says STILL WORKS THERE](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html) (CNBC)
 - [AI found a NEW ATTACK on Bitcoin's curve, NO QUANTUM COMPUTER needed, Ethereum researcher claims...](https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-bitcoins-curve-tells-binance-to-migrate-asap/) (Unchained · Not yet verified)
 - [Salvadoran troops backed by an ARMED ROBOT DOG storm a Haiti power plant, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-03/bukele-escalates-haiti-gang-crackdown-with-no-clear-exit-plan) (Bloomberg)
-- [Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence](https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/) (Engadget)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Saturday, December 5, 2026, 08:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **52/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **51/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
 - OpenAI AI claims to disprove the smooth 4D Poincaré conjecture (+12)
-- MI6 chief wants AI crisis hotlines with China (+6)
-- Older stories cooling off (-27)
+- Huang on Nvidia GPUs and Uyghur tracking: 'I don't know' (+6)
+- Older stories cooling off (-22)
 
-Last 24 hours: 61 at 08:13 ET, 57 at 11:13 ET, 66 at 14:13 ET, 67 at 17:15 ET, 61 at 20:13 ET, 65 at 23:13 ET, 68 at 02:13 ET, 60 at 05:13 ET, 52 at 08:13 ET.
+Last 24 hours: 60 at 12:14 ET, 66 at 15:13 ET, 69 at 18:13 ET, 65 at 21:13 ET, 65 at 00:13 ET, 64 at 03:12 ET, 57 at 06:13 ET, 51 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-05T13:13:14Z",
+ "updated": "2026-12-05T14:14:44Z",
  "stories": [
+  {
+   "id": "cnbc-huang-uyghur-dont-know",
+   "cat": "politics",
+   "h": "Huang on reports Nvidia GPUs helped China track UYGHURS: 'I DON'T KNOW'... and on Megaspeed's ban: 'NOBODY ASKED ME'",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "t": "2026-12-05T14:11:47Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "tldr": "Asked whether he knew of reports that China used Nvidia GPUs to train facial recognition software to identify Uyghurs, Jensen Huang said \"I don't know,\" according to the House transcript CNBC reviewed. He also could not say why Nvidia put Megaspeed on its no-sell list: \"nobody asked me.\"",
+   "col": 0,
+   "card": "Huang on Nvidia GPUs and Uyghur tracking: 'I don't know'",
+   "added": "2026-12-05T14:14:54Z"
+  },
   {
    "id": "cnbc-huang-alice-beijing-may",
    "cat": "politics",
@@ -586,18 +600,6 @@
    "added": "2026-12-03T20:15:00Z"
   },
   {
-   "id": "engadget-charai-sold-32m",
-   "cat": "quirky",
-   "h": "Bankrupt Character.AI SOLD to a MYSTERY BUYER for $32 MILLION... Disney affiliate wins $20M licence",
-   "src": "Engadget",
-   "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
-   "t": "2026-12-03T13:12:58Z",
-   "tldr": "Bankrupt Character.AI agreed to sell itself to Smirks and Pangs Acquisition LLC for just over $32 million, Engadget reports, while a Disney affiliate won a $20 million licence to some of its IP. Data of users under 18 won't transfer; the sale needs court approval.",
-   "card": "Bankrupt Character.AI sold for $32M; Disney arm buys IP licence",
-   "added": "2026-12-03T13:14:49Z",
-   "col": 2
-  },
-  {
    "id": "op-gary-marcus-12041414",
    "cat": "tech",
    "h": "Gary Marcus: Jensen Huang\u2019s timeline may be falling apart",
@@ -706,39 +708,46 @@
  },
  "meter": {
   "level": 3,
-  "score": 52,
-  "delta": -3,
-  "moves": [],
+  "score": 51,
+  "delta": -1,
+  "moves": [
+   {
+    "d": 6,
+    "why": "Huang on reports Nvidia GPUs helped China track UYGHURS: 'I DON'T K...",
+    "id": "cnbc-huang-uyghur-dont-know"
+   },
+   {
+    "d": -3,
+    "why": "Huang met alleged spy Alice Huang in Beijing AFTER Trump's China tr...",
+    "id": "cnbc-huang-alice-beijing-may"
+   },
+   {
+    "d": -1,
+    "why": "MI6 chief urges AI CRISIS HOTLINES with China over 'UNPRECEDENTED D...",
+    "id": "bbg-mi6-ai-crisis-hotlines"
+   }
+  ],
   "contrib": {
-   "coindesk-btc-42k-cascade": 5.9,
+   "coindesk-btc-42k-cascade": 5.3,
    "unchained-drake-ai-ecdlp": 0.5,
-   "cnbc-btc-below-50k": 0.2,
+   "cnbc-btc-below-50k": 0.1,
    "decrypt-stanchart-btc-halved": 0.1,
    "coindesk-eth-drops-focil": 0.1,
    "record-chrome-p256-distrust": 0.1,
    "cnbc-neoclouds-openai-20pct": 0.4,
-   "cnbc-huang-alice-beijing-may": 3.4,
-   "cnbc-nvidia-misses-10q": 0.5,
-   "bbg-eu-probes-agent-escapes": 1.1,
-   "ft-labs-china-hackers": 1.5,
-   "variety-youtube-demonetize-ai-music": 0.1,
-   "chn-2nd-circuit-openai-dmca": 0.2,
-   "openai-smooth-poincare-false": 12.5,
-   "nyt-china-artex-cia-fbi": 5.3,
-   "bbc-anthropic-investor-extinction": 4.2,
-   "bbg-mi6-ai-crisis-hotlines": 6.0,
+   "cnbc-huang-uyghur-dont-know": 5.7,
+   "cnbc-huang-alice-beijing-may": 0.8,
+   "cnbc-nvidia-misses-10q": 0.2,
+   "bbg-eu-probes-agent-escapes": 1.0,
+   "ft-labs-china-hackers": 1.4,
+   "openai-smooth-poincare-false": 12.0,
+   "nyt-china-artex-cia-fbi": 4.8,
+   "bbc-anthropic-investor-extinction": 3.8,
+   "bbg-mi6-ai-crisis-hotlines": 5.4,
    "bbc-king-ai-ten-rules": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-28T13:15:05Z",
-    "s": 35
-   },
-   {
-    "t": "2026-11-28T14:14:30Z",
-    "s": 42
-   },
    {
     "t": "2026-11-28T15:15:00Z",
     "s": 53
@@ -1406,23 +1415,19 @@
    {
     "t": "2026-12-05T13:13:14Z",
     "s": 52
+   },
+   {
+    "t": "2026-12-05T14:14:44Z",
+    "s": 51
    }
   ],
-  "at": "2026-12-05T13:13:14Z",
+  "at": "2026-12-05T14:14:44Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-28T13:15:05Z",
-     "s": 35
-    },
-    {
-     "t": "2026-11-28T14:14:30Z",
-     "s": 42
-    },
     {
      "t": "2026-11-28T15:15:00Z",
      "s": 53
@@ -2090,6 +2095,10 @@
     {
      "t": "2026-12-05T13:13:14Z",
      "s": 52
+    },
+    {
+     "t": "2026-12-05T14:14:44Z",
+     "s": 51
     }
    ],
    "drivers": [
@@ -2100,81 +2109,80 @@
     },
     {
      "d": 6,
-     "id": "bbg-mi6-ai-crisis-hotlines",
-     "text": "MI6 chief wants AI crisis hotlines with China"
+     "id": "cnbc-huang-uyghur-dont-know",
+     "text": "Huang on Nvidia GPUs and Uyghur tracking: 'I don't know'"
     },
     {
-     "d": -27,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-gop-impeachment-fear": -0.1,
    "bbc-anthropic-investor-extinction": -0.4,
-   "bbg-mi6-ai-crisis-hotlines": -0.5,
-   "cnbc-huang-alice-beijing-may": -0.2,
-   "cnbc-neoclouds-openai-20pct": -0.1,
-   "cnn-huang-q-clearance": -0.1,
-   "coindesk-btc-42k-cascade": -0.5,
+   "bbg-eu-probes-agent-escapes": -0.1,
+   "bbg-mi6-ai-crisis-hotlines": -0.6,
+   "chn-2nd-circuit-openai-dmca": -0.2,
+   "cnbc-btc-below-50k": -0.1,
+   "cnbc-huang-alice-beijing-may": -2.6,
+   "cnbc-huang-uyghur-dont-know": 5.7,
+   "cnbc-nvidia-misses-10q": -0.3,
+   "coindesk-btc-42k-cascade": -0.6,
    "ft-labs-china-hackers": -0.1,
-   "nyt-china-artex-cia-fbi": -0.4,
-   "tc-openai-restricts-evaluators": -0.2
+   "nyt-china-artex-cia-fbi": -0.5,
+   "openai-smooth-poincare-false": -0.5,
+   "variety-youtube-demonetize-ai-music": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "airtrunk-japan-20bn": -1.5,
-   "ap-china-ai-entertainment": -1.8,
-   "ap-trump-tsmc-arizona": -0.1,
-   "axios-gop-hunger-remove-lutnick": -0.3,
-   "axios-gop-impeachment-fear": -7.4,
-   "bbc-anthropic-investor-extinction": 4.2,
-   "bbc-king-ai-ten-rules": 0.7,
-   "bbg-bukele-robot-dog-haiti": -1.3,
-   "bbg-eu-probes-agent-escapes": 1.1,
-   "bbg-mi6-ai-crisis-hotlines": 6.0,
-   "bbg-softbank-openai-targets": -3.3,
+   "airtrunk-japan-20bn": -1.2,
+   "ap-china-ai-entertainment": -1.5,
+   "axios-gop-hunger-remove-lutnick": -0.2,
+   "axios-gop-impeachment-fear": -6.9,
+   "bbc-anthropic-investor-extinction": 3.8,
+   "bbc-king-ai-ten-rules": 0.9,
+   "bbg-bukele-robot-dog-haiti": -1.2,
+   "bbg-eu-probes-agent-escapes": 1.0,
+   "bbg-mi6-ai-crisis-hotlines": 5.4,
+   "bbg-softbank-openai-targets": -3.1,
    "bleeping-aba-ai-attack": -0.4,
-   "bleeping-doordash-ai-breach": -3.3,
-   "chn-2nd-circuit-openai-dmca": 0.2,
+   "bleeping-doordash-ai-breach": -3.1,
    "cnbc-anthropic-nasdaq100": -0.1,
-   "cnbc-btc-below-50k": 0.2,
+   "cnbc-btc-below-50k": 0.1,
    "cnbc-btc-two-year-low": -0.1,
-   "cnbc-huang-alice-beijing-may": 3.4,
-   "cnbc-nasdaq-futures-openai": -0.6,
-   "cnbc-neoclouds-openai-20pct": -6.2,
+   "cnbc-huang-alice-beijing-may": 0.8,
+   "cnbc-huang-uyghur-dont-know": 5.7,
+   "cnbc-nasdaq-futures-openai": -0.5,
+   "cnbc-neoclouds-openai-20pct": -5.8,
    "cnbc-nvidia-iran-satellite": -0.1,
-   "cnbc-nvidia-misses-10q": 0.5,
-   "cnbc-tesla-spacex-christmas": -0.1,
-   "cnn-huang-q-clearance": -1.9,
-   "coindesk-btc-42k-cascade": 5.9,
+   "cnbc-nvidia-misses-10q": 0.2,
+   "cnn-huang-q-clearance": -1.7,
+   "coindesk-btc-42k-cascade": 5.3,
    "coindesk-btc-quantum-plunge": -0.1,
-   "coindesk-btc-tests-50k": -4.5,
+   "coindesk-btc-tests-50k": -3.7,
    "coindesk-eth-drops-focil": 0.1,
    "decrypt-stanchart-btc-halved": 0.1,
-   "ft-labs-china-hackers": 1.5,
+   "ft-labs-china-hackers": 1.4,
    "ft-labs-triggered-encryption-alarm": 0.5,
    "kh-kospi-openai-plunge": -0.1,
    "nbc-huang-affair-timeline": -0.1,
    "ncsc-new-encryption-threat": -0.1,
-   "newsweek-khanna-impeach-lutnick": -0.1,
-   "nyt-china-artex-cia-fbi": 5.3,
-   "nyt-eu-meta-ai-scams": 0.2,
-   "nyt-nsa-pause-crypto": -1.1,
-   "openai-smooth-poincare-false": 12.5,
+   "nyt-china-artex-cia-fbi": 4.8,
+   "nyt-eu-meta-ai-scams": 0.1,
+   "nyt-nsa-pause-crypto": -1.0,
+   "openai-smooth-poincare-false": 12.0,
    "record-chrome-p256-distrust": 0.1,
    "record-nsa-ai-crypto": -1.7,
    "reg-aws-agent-honeypot": -0.1,
-   "reuters-deepseek-open-limits": -1.2,
+   "reuters-deepseek-open-limits": -1.1,
    "semafor-task-force-deadlines": 0.5,
-   "unchained-drake-ai-ecdlp": -7.2,
-   "variety-youtube-demonetize-ai-music": 0.1
+   "unchained-drake-ai-ecdlp": -7.2
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 3",
+   "asOf": "Dec 5",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2488,5 +2496,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-05T14:18:00Z"
+ "next": "2026-12-05T15:18:00Z"
 }
