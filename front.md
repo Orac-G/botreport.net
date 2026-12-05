@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 23:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 5, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 4, 2026, 23:15 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [China-linked hackers SUSPECTED of using AI tool ARTEX to breach CIA and FBI networks, NYT says...](https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports) (Korea Times (Reuters))
 - [Dylan Patel: No Red Flags: Jensen Is Back, But Things Have Changed](https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things) (SemiAnalysis · Opinion)
 - [OpenAI revenue STUCK near $50 BILLION for two months, WSJ says... and its '$3 BILLION' ad run rate came from ONE DAY: Cyber Monday](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) (TechCrunch)
 - [Huang said 'I DO NOT RECALL' 138 TIMES and 'I DON'T KNOW' 122 TIMES in his closed-door testimony, transcript shows...](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html) (CNBC · Corrected: An earlier headline, citing NBC News's report of a House committee release, said Huang said 'I do not recall' or 'I don't know' 122 times in all; the transcript shows 138 'I do not recall' and 122 'I don't know' (CNBC).)
@@ -71,15 +72,15 @@ Updated Friday, December 4, 2026, 23:15 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- OpenAI AI claims to disprove the smooth 4D Poincaré conjecture (+22)
+- OpenAI AI claims to disprove the smooth 4D Poincaré conjecture (+16)
 - Huang met alleged spy at Beijing hotel after Trump trip (+13)
-- Older stories cooling off (-38)
+- Older stories cooling off (-26)
 
-Last 24 hours: 57 at 02:13 ET, 59 at 05:13 ET, 61 at 08:13 ET, 57 at 11:13 ET, 66 at 14:13 ET, 67 at 17:15 ET, 61 at 20:13 ET, 65 at 23:13 ET.
+Last 24 hours: 57 at 03:13 ET, 63 at 06:13 ET, 55 at 09:13 ET, 60 at 12:14 ET, 66 at 15:13 ET, 69 at 18:13 ET, 65 at 21:13 ET, 65 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
