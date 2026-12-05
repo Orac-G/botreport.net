@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:13:14Z",
+ "updated": "2026-12-05T21:13:41Z",
  "stories": [
   {
    "id": "anthropic-openai-crypto-statement",
@@ -69,6 +69,19 @@
    "tldr": "Footage shows a humanoid robot made by Chinese state-backed arms maker Norinco crawling under barbed wire and dropping a mock charge alongside quadruped 'robot wolves', ABC News reports. It emerged days after China announced export controls on heavy-duty robots and the software used to develop them.",
    "added": "2026-12-05T18:14:34Z",
    "ig": "Chinese arms giant shows a robot soldier"
+  },
+  {
+   "id": "fbi-psa-super-intelligence-attacks",
+   "cat": "tech",
+   "group": "ai-hacks",
+   "h": "FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attacks on the U.S. GOVERNMENT...",
+   "src": "FBI",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "t": "2026-12-05T21:11:40Z",
+   "card": "FBI: hackers using 'super intelligence' to automate attacks",
+   "tldr": "The FBI says that since at least October 2026, malicious cyber actors have run what it calls super intelligence-enabled campaigns against critical infrastructure sectors, including government and law enforcement. It names the ARTEX framework as one example of largely automated attacks and lists 102 IP addresses to check.",
+   "top": true,
+   "added": "2026-12-05T21:13:46Z"
   },
   {
    "id": "nbcba-polybuzz-google-suit",
@@ -159,7 +172,7 @@
    "tldr": "OpenAI's annualized revenue was about $50 billion at the end of November, roughly unchanged from two months earlier, according to Wall Street Journal sources cited by TechCrunch. CFO Sarah Friar's $3 billion ad run rate was extrapolated from a single day, Cyber Monday, TechCrunch notes.",
    "card": "WSJ: OpenAI revenue stuck near $50B for two months",
    "added": "2026-12-05T01:13:43Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "nbc-huang-transcript-122",
@@ -578,21 +591,6 @@
    "added": "2026-12-04T00:13:50Z"
   },
   {
-   "id": "cnbc-huang-employee-affair",
-   "cat": "politics",
-   "red": true,
-   "h": "Huang ADMITS ANOTHER AFFAIR... with a SENIOR NVIDIA EMPLOYEE he says STILL WORKS THERE",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-   "t": "2026-12-03T21:11:38Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "Huang admits another affair, with a senior Nvidia employee",
-   "tldr": "Jensen Huang publicly admitted for the first time to an affair with a senior Nvidia employee, CNBC reports; Sen. John Kennedy said she had left, but Huang said she still works there. Huang said he broke Nvidia's code of conduct, which is why he resigned last month.",
-   "added": "2026-12-03T15:14:50Z",
-   "col": 0
-  },
-  {
    "id": "op-dylan-patel-12050114",
    "cat": "tech",
    "h": "Dylan Patel: No Red Flags: Jensen Is Back, But Things Have Changed",
@@ -741,49 +739,51 @@
  },
  "meter": {
   "level": 3,
-  "score": 55,
+  "score": 53,
   "delta": -2,
   "moves": [
    {
-    "d": -1,
-    "why": "Huang on reports Nvidia GPUs helped track UYGHURS: 'I DON'T KNOW'.....",
-    "id": "cnbc-huang-uyghur-dont-know"
+    "d": 9,
+    "why": "FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attack...",
+    "id": "fbi-psa-super-intelligence-attacks"
    },
    {
-    "d": 1,
-    "why": "Huang met alleged spy Alice Huang in Beijing AFTER Trump's China tr...",
-    "id": "cnbc-huang-alice-beijing-may"
+    "d": -7,
+    "why": "IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found th...",
+    "id": "anthropic-openai-crypto-statement"
+   },
+   {
+    "d": -2,
+    "why": "China-linked hackers SUSPECTED of using AI tool ARTEX to breach CIA...",
+    "id": "nyt-china-artex-cia-fbi"
    }
   ],
   "contrib": {
-   "anthropic-openai-crypto-statement": 19.6,
-   "bbg-old-btc-wallets-1-2b": 1.4,
-   "coindesk-btc-42k-cascade": 0.3,
+   "anthropic-openai-crypto-statement": 12.2,
+   "bbg-old-btc-wallets-1-2b": 1.3,
+   "coindesk-btc-42k-cascade": 0.2,
    "unchained-drake-ai-ecdlp": 0.1,
-   "axios-world-not-ending": -2.0,
-   "coindesk-btc-rebound-44600": -2.0,
+   "axios-world-not-ending": -1.9,
+   "coindesk-btc-rebound-44600": -1.9,
    "cnbc-btc-below-50k": 0.1,
-   "bbg-eu-probes-agent-escapes": 0.5,
+   "bbg-eu-probes-agent-escapes": 0.4,
    "ft-labs-china-hackers": 0.6,
-   "cnbc-huang-alice-beijing-may": 1.4,
+   "cnbc-huang-alice-beijing-may": 1.3,
    "cnbc-huang-uyghur-dont-know": 0.3,
    "cnbc-nvidia-misses-10q": 0.1,
-   "openai-smooth-poincare-false": 2.0,
-   "nyt-china-artex-cia-fbi": 2.2,
-   "bbc-anthropic-investor-extinction": 1.8,
-   "bbg-mi6-ai-crisis-hotlines": 2.5,
-   "nbcba-polybuzz-google-suit": 1.7,
-   "f24-eu-nudifier-ban": -1.4,
-   "guardian-london-ai-march": 2.2,
-   "nature-anthropic-alpoge-poincare": 6.4,
-   "abc-norinco-robot-soldier": 7.2
+   "openai-smooth-poincare-false": 1.9,
+   "fbi-psa-super-intelligence-attacks": 9.4,
+   "nyt-china-artex-cia-fbi": 0.5,
+   "bbc-anthropic-investor-extinction": 1.7,
+   "bbg-mi6-ai-crisis-hotlines": 2.3,
+   "nbcba-polybuzz-google-suit": 1.4,
+   "f24-eu-nudifier-ban": -1.3,
+   "guardian-london-ai-march": 1.8,
+   "nature-anthropic-alpoge-poincare": 5.9,
+   "abc-norinco-robot-soldier": 6.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-28T20:17:11Z",
-    "s": 55
-   },
    {
     "t": "2026-11-28T21:14:26Z",
     "s": 57
@@ -1455,19 +1455,19 @@
    {
     "t": "2026-12-05T20:13:14Z",
     "s": 55
+   },
+   {
+    "t": "2026-12-05T21:13:41Z",
+    "s": 53
    }
   ],
-  "at": "2026-12-05T20:13:14Z",
+  "at": "2026-12-05T21:13:41Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -11,
+   "delta": -17,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-28T20:17:11Z",
-     "s": 55
-    },
     {
      "t": "2026-11-28T21:14:26Z",
      "s": 57
@@ -2139,18 +2139,22 @@
     {
      "t": "2026-12-05T20:13:14Z",
      "s": 55
+    },
+    {
+     "t": "2026-12-05T21:13:41Z",
+     "s": 53
     }
    ],
    "drivers": [
     {
-     "d": 20,
+     "d": 12,
      "id": "anthropic-openai-crypto-statement",
      "text": "Anthropic and OpenAI: our AIs found the encryption flaws"
     },
     {
-     "d": 7,
-     "id": "abc-norinco-robot-soldier",
-     "text": "China's Norinco shows a humanoid robot soldier"
+     "d": 9,
+     "id": "fbi-psa-super-intelligence-attacks",
+     "text": "FBI: hackers using 'super intelligence' to automate attacks"
     },
     {
      "d": -38,
@@ -2159,71 +2163,72 @@
    ]
   },
   "change": {
-   "abc-norinco-robot-soldier": -0.5,
-   "anthropic-openai-crypto-statement": 0.2,
-   "axios-world-not-ending": 0.2,
+   "abc-norinco-robot-soldier": -0.6,
+   "anthropic-openai-crypto-statement": -7.4,
+   "axios-world-not-ending": 0.1,
    "bbc-anthropic-investor-extinction": -0.1,
+   "bbg-eu-probes-agent-escapes": -0.1,
    "bbg-mi6-ai-crisis-hotlines": -0.2,
    "bbg-old-btc-wallets-1-2b": -0.1,
-   "cnbc-huang-alice-beijing-may": 1.0,
-   "cnbc-huang-uyghur-dont-know": -1.3,
-   "coindesk-btc-rebound-44600": 0.2,
+   "cnbc-huang-alice-beijing-may": -0.1,
+   "coindesk-btc-42k-cascade": -0.1,
+   "coindesk-btc-rebound-44600": 0.1,
    "f24-eu-nudifier-ban": 0.1,
-   "ft-labs-china-hackers": -0.1,
+   "fbi-psa-super-intelligence-attacks": 9.4,
    "guardian-london-ai-march": -0.4,
    "nature-anthropic-alpoge-poincare": -0.5,
-   "nbcba-polybuzz-google-suit": -0.4,
-   "nyt-china-artex-cia-fbi": -0.2,
-   "openai-smooth-poincare-false": -0.2
+   "nbcba-polybuzz-google-suit": -0.3,
+   "nyt-china-artex-cia-fbi": -1.7,
+   "openai-smooth-poincare-false": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": 7.2,
-   "airtrunk-japan-20bn": -0.3,
-   "anthropic-openai-crypto-statement": 19.6,
-   "ap-china-ai-entertainment": -0.4,
-   "axios-gop-hunger-remove-lutnick": -0.1,
-   "axios-gop-impeachment-fear": -3.3,
-   "axios-world-not-ending": -2.0,
-   "bbc-anthropic-investor-extinction": 1.8,
-   "bbc-king-ai-ten-rules": 0.9,
-   "bbg-bukele-robot-dog-haiti": -0.6,
-   "bbg-eu-probes-agent-escapes": -7.0,
-   "bbg-mi6-ai-crisis-hotlines": 2.5,
-   "bbg-old-btc-wallets-1-2b": 1.4,
-   "bbg-softbank-openai-targets": -1.5,
-   "bi-gates-bioterror-letter": -2.8,
+   "abc-norinco-robot-soldier": 6.6,
+   "airtrunk-japan-20bn": -0.2,
+   "anthropic-openai-crypto-statement": 12.2,
+   "ap-china-ai-entertainment": -0.3,
+   "axios-gop-impeachment-fear": -3.0,
+   "axios-world-not-ending": -1.9,
+   "bbc-anthropic-investor-extinction": 1.7,
+   "bbc-king-ai-ten-rules": 0.8,
+   "bbg-bukele-robot-dog-haiti": -0.5,
+   "bbg-eu-probes-agent-escapes": -6.3,
+   "bbg-mi6-ai-crisis-hotlines": 2.3,
+   "bbg-old-btc-wallets-1-2b": 1.3,
+   "bbg-openai-revenue-north-star": -0.4,
+   "bbg-softbank-openai-targets": -1.3,
+   "bi-gates-bioterror-letter": -2.2,
    "bleeping-aba-ai-attack": -0.2,
-   "bleeping-doordash-ai-breach": -1.5,
+   "bleeping-doordash-ai-breach": -1.3,
    "cnbc-ai-rout-nasdaq-dec4": -0.2,
-   "cnbc-btc-below-50k": -11.6,
-   "cnbc-huang-alice-beijing-may": 1.4,
+   "cnbc-btc-below-50k": -10.4,
+   "cnbc-huang-alice-beijing-may": 1.3,
    "cnbc-huang-uyghur-dont-know": 0.3,
-   "cnbc-nasdaq-futures-openai": -0.1,
-   "cnbc-neoclouds-openai-20pct": -3.0,
-   "cnbc-nvidia-10q-delay": -0.2,
+   "cnbc-neoclouds-openai-20pct": -2.7,
+   "cnbc-nvidia-10q-delay": -0.1,
    "cnbc-nvidia-misses-10q": 0.1,
-   "cnbc-oracle-below-100": -2.8,
-   "cnbc-trump-nothing-criminal": -0.1,
-   "cnn-huang-q-clearance": -0.8,
-   "coindesk-btc-42k-cascade": 0.3,
-   "coindesk-btc-rebound-44600": -2.0,
-   "coindesk-btc-tests-50k": -0.9,
+   "cnbc-oracle-below-100": -2.2,
+   "cnn-huang-q-clearance": -0.7,
+   "coindesk-btc-42k-cascade": 0.2,
+   "coindesk-btc-rebound-44600": -1.9,
+   "coindesk-btc-tests-50k": -0.7,
    "coindesk-eth-drops-focil": -0.5,
-   "decrypt-stanchart-btc-halved": -1.5,
-   "f24-eu-nudifier-ban": -1.4,
+   "decrypt-stanchart-btc-halved": -1.3,
+   "f24-eu-nudifier-ban": -1.3,
+   "fbi-psa-super-intelligence-attacks": 9.4,
    "ft-labs-china-hackers": 0.6,
    "ft-labs-triggered-encryption-alarm": 0.2,
-   "guardian-london-ai-march": 2.2,
-   "nature-anthropic-alpoge-poincare": 6.4,
-   "nbcba-polybuzz-google-suit": 1.7,
-   "nyt-china-artex-cia-fbi": 2.2,
+   "guardian-london-ai-march": 1.8,
+   "ieee-claude-old-jailbreaks": -4.5,
+   "nature-anthropic-alpoge-poincare": 5.9,
+   "nbcba-polybuzz-google-suit": 1.4,
+   "nyt-china-artex-cia-fbi": 0.5,
    "nyt-nsa-pause-crypto": -0.2,
-   "openai-smooth-poincare-false": 2.0,
-   "record-chrome-p256-distrust": -0.5,
-   "record-doj-ai-guidance": -1.2,
-   "record-nsa-ai-crypto": -1.2,
+   "openai-smooth-poincare-false": 1.9,
+   "record-chrome-p256-distrust": -0.4,
+   "record-doj-ai-guidance": -1.0,
+   "record-nsa-ai-crypto": -1.1,
    "reg-aws-agent-honeypot": -0.1,
    "reuters-deepseek-open-limits": -0.5,
    "semafor-task-force-deadlines": 0.3,
@@ -2378,21 +2383,21 @@
    ]
   },
   "crypto": {
-   "asOf": "14:32 ET",
+   "asOf": "16:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 43206.0,
-     "chg": -12.4
+     "price": 43269.0,
+     "chg": -10.6
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1313.79,
-     "chg": -15.43
+     "price": 1325.0,
+     "chg": -13.11
     }
    ]
   },
@@ -2500,14 +2505,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "14:32 ET",
+   "asOf": "16:13 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
      "p": 97,
-     "chg": 1,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 146236
@@ -2526,7 +2531,7 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 43,
+     "p": 36,
      "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -2546,5 +2551,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-05T21:18:00Z"
+ "next": "2026-12-05T22:18:00Z"
 }
