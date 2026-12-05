@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 4, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 4, 2026, 23:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -13,7 +13,7 @@ Updated Friday, December 4, 2026, 23:13 ET. Every headline links to the original
 - [Huang met alleged spy Alice Huang in Beijing AFTER Trump's China trip... 'a SHORT CELEBRATION'](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html#alice) (CNBC)
 - [YouTube to DEMONETIZE AI-generated music, Variety says... and add a VOCAL DEEPFAKE catcher](https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/) (Variety)
 - ['AI-POWERED MALICIOUS ACTIVITY' knocks the American Bar Association offline for 10 DAYS...](https://therecord.media/american-bar-extended-website-outage-ai-attacks) (The Record)
-- [Bitcoin CRASHES below $50,000, first time in TWO YEARS, on fears AI will CRACK its encryption...](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html) (CNBC)
+- [Bitcoin PLUNGES below $46,000, lowest in nearly THREE YEARS, on fears AI could CRACK its encryption...](https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years) (CoinDesk)
 
 ## All stories (newest first)
 
