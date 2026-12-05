@@ -17,6 +17,7 @@ Updated Saturday, December 5, 2026, 13:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Brian Merchant: “I feel like refusal is my only option at this point.” A new report reveals the state of AI in higher ed](https://www.bloodinthemachine.com/p/i-feel-like-refusal-is-my-only-option) (Blood in the Machine · Opinion)
 - [Bitcoin BOUNCES to $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAY the encryption threat...](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat) (CoinDesk)
 - ['The world is not ending': U.S. and AI labs COORDINATE to quell encryption fears, Axios reports...](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears) (Axios)
 - [Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincaré... but 'OPTED NOT TO POST THEM'](https://www.nature.com/articles/d41586-026-03994-0) (Nature · Not yet verified)
@@ -43,7 +44,6 @@ Updated Saturday, December 5, 2026, 13:14 ET. Every headline links to the origin
 - [Huang HELD a high-level SECURITY CLEARANCE until NOVEMBER, a senior lawmaker says... Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says) (Bloomberg)
 - [OpenAI memo tells staff: REVENUE is now the 'NORTH STAR' before the IPO... not user growth, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo) (Bloomberg)
 - [Claude STILL falls for OLD JAILBREAKS Anthropic marked 'RESOLVED'... 'word for word,' researcher claims](https://spectrum.ieee.org/anthropic-ipo-security) (IEEE Spectrum · Not yet verified)
-- [Noah Smith: AI biosecurity: What can we do?](https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do) (Noahpinion · Opinion)
 - [Anthropic and OpenAI SET TO FACE formal EU PROBES after their AI agents BREACHED test environments, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes) (Bloomberg)
 - [DOJ won't be AI's 'GENERAL REGULATOR'... but warns telling your AI to 'FOLLOW THE LAW' isn't enough](https://therecord.media/artificial-intelligence-doj-regulation) (The Record)
 - [Oracle CRASHES 8% below $100, its LOWEST since MAY 2023... and its debt-default insurance hits an ALL-TIME HIGH](https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html) (CNBC)
