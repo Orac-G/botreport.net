@@ -77,7 +77,7 @@ What moved it:
 - Huang on Nvidia GPUs and Uyghur tracking: 'I don't know' (+6)
 - Older stories cooling off (-22)
 
-Last 24 hours: 60 at 12:14 ET, 66 at 15:13 ET, 69 at 18:13 ET, 65 at 21:13 ET, 65 at 00:13 ET, 64 at 03:12 ET, 57 at 06:13 ET, 51 at 09:14 ET.
+Last 24 hours: 60 at 12:14 ET, 66 at 15:13 ET, 69 at 18:13 ET, 65 at 21:13 ET, 65 at 00:13 ET, 64 at 03:12 ET, 57 at 06:13 ET, 51 at 09:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
