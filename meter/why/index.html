@@ -51,10 +51,10 @@ footer .signature{font-family:'Old Standard TT',Georgia,serif;font-size:15px;col
 .hero{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:center;padding:10px 0 6px}.hero .trend{grid-column:span 2}
 .gauge{text-align:center}.gauge .dial-svg{width:100%;height:auto;display:block}
 .num{font:700 96px/1 'Courier Prime',monospace;margin-top:-6px}.lvn{font:700 24px 'Courier Prime',monospace;letter-spacing:.14em;text-transform:uppercase}
-.chg{font-size:17px;margin:4px 0 0}.meta{font-size:12px;color:#5a5e65;margin:4px 0 0}.meta.center{text-align:center;margin:0 0 14px}
-.trend .meta{text-align:right}.meta.mob{display:none}.wk-left{display:none}
+.chg{font-size:17px;margin:4px 0 0}.meta{font-size:12px;color:#5a5e65;margin:4px 0 0}
+.trend .meta{text-align:center;margin-top:6px}.wk-left{display:none}
 .up{color:#c8102e}.dn{color:#1f7a3a}.fd{color:#5a5e65}
-.assess{border-top:2px solid #111214;padding-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.assess>div:first-child{grid-column:span 2}
+.assess{border-top:2px solid #111214;padding-top:16px;display:grid;grid-template-columns:3fr 2fr;gap:26px}   /* founder, Dec. 5, 2026: 60/40 */
 .kick{font:700 12px 'Courier Prime',monospace;letter-spacing:.16em;text-transform:uppercase;margin:0}
 .assess h2{font:700 38px/1.12 'Old Standard TT',Georgia,serif;border:0;margin:6px 0 12px;padding:0}
 .assess .lede{font:italic 400 20px/1.5 'Old Standard TT',Georgia,serif;margin:0}
@@ -62,6 +62,7 @@ footer .signature{font-family:'Old Standard TT',Georgia,serif;font-size:15px;col
 .sbox{background:#f4f5f7;padding:16px;align-self:start}.sbox h3{font:700 22px 'Old Standard TT',Georgia,serif;margin:0 0 6px}
 .sbox p{font-size:14px;margin:0 0 10px}.sbox .fine{font-size:12px;color:#5a5e65;margin:8px 0 0}
 .bb-form{display:flex;flex-direction:column;gap:8px}.bb-form input[type=email]{font:inherit;padding:10px;border:2px solid #111214;background:#fff}
+.sbox .bb-form{flex-direction:row}.sbox .bb-form input[type=email]{flex:1 1 auto;min-width:0}.sbox .bb-form button{flex:0 0 auto;padding:11px 18px}
 .bb-form button{font:700 15px 'Courier Prime',monospace;padding:11px;background:#111214;color:#fff;border:0;cursor:pointer}
 h2.rule{font:700 13px 'Courier Prime',monospace;letter-spacing:.16em;text-transform:uppercase;border-bottom:2px solid #111214;padding-bottom:4px;margin:26px 0 12px;display:flex;justify-content:space-between;align-items:end;gap:10px}
 h2.rule small{font-weight:400;letter-spacing:0;text-transform:none;font-size:12px}
@@ -87,14 +88,14 @@ h2.rule small{font-weight:400;letter-spacing:0;text-transform:none;font-size:12p
 .lph figcaption a,.ph figcaption a{color:#5a5e65;text-decoration:none}
 .quote small{display:block;font:12px 'Courier Prime',monospace;margin-top:4px}
 .wire{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.wire ul{list-style:none;padding:0;margin:0}
-.wire li{border-bottom:1px solid #e3e5ea;padding:7px 0;margin:0;font-size:13.5px;font-weight:700;line-height:1.35}
-.wire li small{font-weight:400}.tag{font-size:11px;border:1px solid currentColor;padding:0 4px;white-space:nowrap}
+.wire li{border-bottom:1px solid #e3e5ea;padding:8px 0;margin:0;font-size:15px;font-weight:700;line-height:1.28}
+.wire li small{font-weight:400;font-size:12px}.tag{font-size:11px;border:1px solid currentColor;padding:0 4px;white-space:nowrap}
 .sm-foot{border-top:2px solid #111214;margin:30px 0 0;padding:14px 0 0;font-size:12px;color:#5a5e65;text-align:center;line-height:1.8}
 .sm-foot a{color:#5a5e65}
-@media(max-width:700px){.sm-mast .sub{justify-content:center;font-size:10px}.sm-mast .sub span:not(:nth-child(2)){display:none}
+@media(max-width:700px){.sm-mast .sub{justify-content:center;font-size:10px}.sm-mast .sub{flex-direction:column;align-items:center;gap:2px}.sm-mast .sub span:first-child{display:none}
 .hero{grid-template-columns:1fr;gap:8px;padding:6px 0}.hero .trend,.assess>div:first-child,.lead-x.has-ph>div{grid-column:auto}.gauge .dial-svg{width:220px;margin:0 auto}.q{font-size:19px}
-.num{font-size:80px}.lvn{font-size:20px}.trend .meta{text-align:center}
-.week-svg text{font-size:14px;letter-spacing:0}.lead-x.has-ph{grid-template-columns:1fr;gap:12px}.wk-left{display:block}.wk-right{display:none}.lph img{max-height:180px}.wire{gap:0}.meta.wide{display:none}.meta.mob{display:block}.chg{font-size:15px}.assess,.three,.traj,.wire{grid-template-columns:1fr}
+.num{font-size:80px}.lvn{font-size:20px}
+.week-svg text{font-size:14px;letter-spacing:0}.lead-x.has-ph{grid-template-columns:1fr;gap:12px}.wk-left{display:block}.wk-right{display:none}.wire li{font-size:16px}.lph img{max-height:180px}.wire{gap:0}.chg{font-size:15px}.assess,.three,.traj,.wire{grid-template-columns:1fr}
 .assess h2{font-size:29px}.assess .lede{font-size:18px}.stats{display:none}.tally .eq{margin-left:0}h2.rule{flex-direction:column;align-items:flex-start}}.wb h2.big{font:700 34px/1.15 'Old Standard TT',Georgia,serif;border:0;margin:18px 0 6px;padding:0}
 .wb .back{font-size:13px;margin:14px 0 0}.wb p.ex{max-width:760px;font-size:14.5px;margin:8px 0}.wb .three{margin-top:10px}
 .wb dl{margin:10px 0 0;font-size:14px}.wb dt{font-weight:700;margin-top:10px}.wb dd{margin:2px 0 0 0;color:#333}
