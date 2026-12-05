@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 5, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 5, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -18,7 +18,7 @@ Updated Saturday, December 5, 2026, 13:14 ET. Every headline links to the origin
 ## All stories (newest first)
 
 - [Brian Merchant: “I feel like refusal is my only option at this point.” A new report reveals the state of AI in higher ed](https://www.bloodinthemachine.com/p/i-feel-like-refusal-is-my-only-option) (Blood in the Machine · Opinion)
-- [Bitcoin BOUNCES to $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAY the encryption threat...](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat) (CoinDesk)
+- [Midday bounce: Bitcoin hit $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAYED the encryption threat...](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat) (CoinDesk)
 - ['The world is not ending': U.S. and AI labs COORDINATE to quell encryption fears, Axios reports...](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears) (Axios)
 - [Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincaré... but 'OPTED NOT TO POST THEM'](https://www.nature.com/articles/d41586-026-03994-0) (Nature · Not yet verified)
 - [Bitcoin's OLDEST wallets move $1.2 BILLION... rattling a market already 'WALLOPED' by AI threats, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market) (Bloomberg)
@@ -36,7 +36,7 @@ Updated Saturday, December 5, 2026, 13:14 ET. Every headline links to the origin
 - [Huang said 'I DO NOT RECALL' 138 TIMES and 'I DON'T KNOW' 122 TIMES in his closed-door testimony, transcript shows...](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html) (CNBC · Corrected: An earlier headline, citing NBC News's report of a House committee release, said Huang said 'I do not recall' or 'I don't know' 122 times in all; the transcript shows 138 'I do not recall' and 122 'I don't know' (CNBC).)
 - [Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) (CNBC)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
-- [YouTube to DEMONETIZE AI-generated music, Variety says... and add a VOCAL DEEPFAKE catcher](https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/) (Variety)
+- [YouTube CUTS 'fully AI' music out of SUBSCRIPTION PAYOUTS... and lets artists hunt VOCAL DEEPFAKES](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) (TechCrunch · Corrected: An earlier headline, based on Variety's summary, said YouTube would demonetize AI-generated music; YouTube's announcement excludes only fully AI-generated tracks from subscription payouts and does not cut ad revenue.)
 - [Appeals court sides with Raw Story vs. OpenAI: STRIPPING copyright info COULD VIOLATE the DMCA...](https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/) (Courthouse News)
 - [Anthropic and OpenAI VULNERABLE to CHINESE STATE HACKERS, FT says... reviews found they LACK protection against MODEL-WEIGHT theft](https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3) (Financial Times)
 - [OpenAI's own chosen safety tester cries foul: its review was cut to 'ONE PART OF ONE MODEL'S TRAINING,' Apollo exec says...](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) (TechCrunch)
@@ -66,20 +66,20 @@ Updated Saturday, December 5, 2026, 13:14 ET. Every headline links to the origin
 
 ## Quote of the Day
 
-> “The most powerful weapon in the world today is a chip, and we have the master.”
-> — President Donald Trump, outside the White House, defending Nvidia CEO Jensen Huang after his Senate grilling ([source](https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html))
+> “I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it.”
+> — Jaan Tallinn, Skype co-founder and Anthropic investor, telling the BBC he expects human extinction without action to keep AI under human control ([source](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
 
 What moved it:
 
 - Anthropic and OpenAI: our AIs found the encryption flaws (+19)
 - China's Norinco shows a humanoid robot soldier (+8)
-- Older stories cooling off (-30)
+- Older stories cooling off (-36)
 
-Last 24 hours: 70 at 16:14 ET, 66 at 19:13 ET, 62 at 22:15 ET, 70 at 01:14 ET, 62 at 04:13 ET, 55 at 07:13 ET, 51 at 10:14 ET, 60 at 13:14 ET.
+Last 24 hours: 67 at 17:15 ET, 61 at 20:13 ET, 65 at 23:13 ET, 68 at 02:13 ET, 60 at 05:13 ET, 52 at 08:13 ET, 55 at 11:13 ET, 57 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

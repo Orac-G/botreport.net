@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:14:24Z",
+ "updated": "2026-12-05T19:15:03Z",
  "stories": [
   {
    "id": "anthropic-openai-crypto-statement",
@@ -29,13 +29,14 @@
    },
    "card": "Anthropic and OpenAI: our AIs found the encryption flaws",
    "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
-   "added": "2026-12-05T18:14:34Z"
+   "added": "2026-12-05T18:14:34Z",
+   "ig": "Labs say their AIs found the crypto flaws"
   },
   {
    "id": "coindesk-btc-rebound-44600",
    "cat": "business",
-   "shout": "BITCOIN BOUNCES BACK",
-   "h": "Bitcoin BOUNCES to $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAY the encryption threat...",
+   "shout": "MIDDAY BITCOIN BOUNCE",
+   "h": "Midday bounce: Bitcoin hit $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAYED the encryption threat...",
    "src": "CoinDesk",
    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
    "t": "2026-12-05T18:11:33Z",
@@ -66,7 +67,8 @@
    "t": "2026-12-05T18:11:33Z",
    "card": "China's Norinco shows a humanoid robot soldier",
    "tldr": "Footage shows a humanoid robot made by Chinese state-backed arms maker Norinco crawling under barbed wire and dropping a mock charge alongside quadruped 'robot wolves', ABC News reports. It emerged days after China announced export controls on heavy-duty robots and the software used to develop them.",
-   "added": "2026-12-05T18:14:34Z"
+   "added": "2026-12-05T18:14:34Z",
+   "ig": "Chinese arms giant shows a robot soldier"
   },
   {
    "id": "nbcba-polybuzz-google-suit",
@@ -211,14 +213,15 @@
   {
    "id": "variety-youtube-demonetize-ai-music",
    "cat": "quirky",
-   "h": "YouTube to DEMONETIZE AI-generated music, Variety says... and add a VOCAL DEEPFAKE catcher",
-   "src": "Variety",
-   "url": "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009/",
+   "h": "YouTube CUTS 'fully AI' music out of SUBSCRIPTION PAYOUTS... and lets artists hunt VOCAL DEEPFAKES",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
    "t": "2026-12-04T22:15:22Z",
-   "card": "YouTube to stop paying for AI music, Variety says",
-   "notldr": "Variety page blocked to our tools; ran from its feed summary (blocked-page rule)",
+   "card": "YouTube cuts 'fully AI' songs from subscription payouts",
    "added": "2026-12-04T22:15:34Z",
-   "col": 2
+   "col": 2,
+   "tldr": "YouTube says it will exclude music that is \"fully AI\" from artist subscription-revenue payouts, TechCrunch reports, but it is not removing AI music or cutting its ad revenue. It is also giving artists a tool to find songs that simulate their voice with AI and request removal.",
+   "correction": "An earlier headline, based on Variety's summary, said YouTube would demonetize AI-generated music; YouTube's announcement excludes only fully AI-generated tracks from subscription payouts and does not cut ad revenue."
   },
   {
    "id": "chn-2nd-circuit-openai-dmca",
@@ -731,55 +734,44 @@
   }
  ],
  "quote": {
-  "text": "The most powerful weapon in the world today is a chip, and we have the master.",
-  "who": "President Donald Trump, outside the White House, defending Nvidia CEO Jensen Huang after his Senate grilling",
-  "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-  "day": "2026-12-04"
+  "text": "I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it.",
+  "who": "Jaan Tallinn, Skype co-founder and Anthropic investor, telling the BBC he expects human extinction without action to keep AI under human control",
+  "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+  "day": "2026-12-05"
  },
  "meter": {
-  "level": 4,
-  "score": 60,
-  "delta": 3,
+  "level": 3,
+  "score": 57,
+  "delta": -3,
   "moves": [
    {
-    "d": 19,
-    "why": "IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found th...",
-    "id": "anthropic-openai-crypto-statement"
-   },
-   {
-    "d": 8,
+    "d": -1,
     "why": "Chinese arms giant's HUMANOID ROBOT SOLDIER crawls under BARBED WIR...",
     "id": "abc-norinco-robot-soldier"
-   },
-   {
-    "d": -8,
-    "why": "OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCAR\u00c9 C...",
-    "id": "openai-smooth-poincare-false"
    }
   ],
   "contrib": {
-   "anthropic-openai-crypto-statement": 19.1,
-   "bbg-old-btc-wallets-1-2b": 1.6,
+   "anthropic-openai-crypto-statement": 19.4,
+   "bbg-old-btc-wallets-1-2b": 1.5,
    "coindesk-btc-42k-cascade": 0.3,
-   "axios-world-not-ending": -2.3,
-   "coindesk-btc-rebound-44600": -2.3,
+   "axios-world-not-ending": -2.2,
+   "coindesk-btc-rebound-44600": -2.2,
    "unchained-drake-ai-ecdlp": 0.1,
    "cnbc-btc-below-50k": 0.1,
    "bbg-eu-probes-agent-escapes": 0.5,
    "ft-labs-china-hackers": 0.7,
-   "cnbc-huang-uyghur-dont-know": 2.0,
+   "cnbc-huang-uyghur-dont-know": 1.6,
    "cnbc-huang-alice-beijing-may": 0.4,
    "cnbc-nvidia-misses-10q": 0.1,
-   "openai-smooth-poincare-false": 2.3,
-   "nyt-china-artex-cia-fbi": 2.6,
-   "bbc-anthropic-investor-extinction": 2.1,
-   "bbg-mi6-ai-crisis-hotlines": 2.9,
-   "nbcba-polybuzz-google-suit": 2.5,
-   "f24-eu-nudifier-ban": -1.6,
-   "guardian-london-ai-march": 3.1,
-   "nature-anthropic-alpoge-poincare": 7.4,
-   "abc-norinco-robot-soldier": 8.3,
-   "bbc-king-ai-ten-rules": -0.1
+   "openai-smooth-poincare-false": 2.2,
+   "nyt-china-artex-cia-fbi": 2.4,
+   "bbc-anthropic-investor-extinction": 1.9,
+   "bbg-mi6-ai-crisis-hotlines": 2.7,
+   "nbcba-polybuzz-google-suit": 2.1,
+   "f24-eu-nudifier-ban": -1.5,
+   "guardian-london-ai-march": 2.6,
+   "nature-anthropic-alpoge-poincare": 6.9,
+   "abc-norinco-robot-soldier": 7.7
   },
   "lastAdjust": 0,
   "history": [
@@ -1454,13 +1446,17 @@
    {
     "t": "2026-12-05T18:14:23Z",
     "s": 60
+   },
+   {
+    "t": "2026-12-05T19:15:02Z",
+    "s": 57
    }
   ],
-  "at": "2026-12-05T18:14:23Z",
+  "at": "2026-12-05T19:15:02Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
     {
@@ -2134,6 +2130,10 @@
     {
      "t": "2026-12-05T18:14:23Z",
      "s": 60
+    },
+    {
+     "t": "2026-12-05T19:15:02Z",
+     "s": 57
     }
    ],
    "drivers": [
@@ -2148,84 +2148,80 @@
      "text": "China's Norinco shows a humanoid robot soldier"
     },
     {
-     "d": -30,
+     "d": -36,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-norinco-robot-soldier": 8.3,
-   "anthropic-openai-crypto-statement": 19.1,
-   "axios-world-not-ending": -2.3,
-   "bbc-anthropic-investor-extinction": -0.4,
-   "bbg-eu-probes-agent-escapes": -0.1,
-   "bbg-mi6-ai-crisis-hotlines": -0.6,
-   "bbg-old-btc-wallets-1-2b": -6.2,
-   "cnbc-huang-alice-beijing-may": -0.1,
-   "cnbc-huang-uyghur-dont-know": -0.6,
-   "coindesk-btc-42k-cascade": -0.6,
-   "coindesk-btc-rebound-44600": -2.3,
-   "f24-eu-nudifier-ban": 0.2,
-   "ft-labs-china-hackers": -0.2,
-   "guardian-london-ai-march": -1.1,
-   "nature-anthropic-alpoge-poincare": -1.4,
-   "nbcba-polybuzz-google-suit": -0.8,
-   "nyt-china-artex-cia-fbi": -0.5,
-   "openai-smooth-poincare-false": -7.5
+   "abc-norinco-robot-soldier": -0.6,
+   "anthropic-openai-crypto-statement": 0.3,
+   "axios-world-not-ending": 0.1,
+   "bbc-anthropic-investor-extinction": -0.2,
+   "bbc-king-ai-ten-rules": 0.1,
+   "bbg-mi6-ai-crisis-hotlines": -0.2,
+   "bbg-old-btc-wallets-1-2b": -0.1,
+   "cnbc-huang-uyghur-dont-know": -0.4,
+   "coindesk-btc-rebound-44600": 0.1,
+   "f24-eu-nudifier-ban": 0.1,
+   "guardian-london-ai-march": -0.5,
+   "nature-anthropic-alpoge-poincare": -0.5,
+   "nbcba-polybuzz-google-suit": -0.4,
+   "nyt-china-artex-cia-fbi": -0.2,
+   "openai-smooth-poincare-false": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": 8.3,
+   "abc-norinco-robot-soldier": 7.7,
    "airtrunk-japan-20bn": -0.4,
-   "anthropic-openai-crypto-statement": 19.1,
-   "ap-china-ai-entertainment": -0.5,
+   "anthropic-openai-crypto-statement": 19.4,
+   "ap-china-ai-entertainment": -0.4,
    "axios-gop-hunger-remove-lutnick": -0.1,
-   "axios-gop-impeachment-fear": -4.0,
-   "axios-world-not-ending": -2.3,
-   "bbc-anthropic-investor-extinction": 2.1,
-   "bbc-king-ai-ten-rules": 0.8,
-   "bbg-bukele-robot-dog-haiti": -0.7,
-   "bbg-eu-probes-agent-escapes": -8.5,
-   "bbg-mi6-ai-crisis-hotlines": 2.9,
-   "bbg-old-btc-wallets-1-2b": 1.6,
-   "bbg-softbank-openai-targets": -1.8,
-   "bi-gates-bioterror-letter": -4.2,
+   "axios-gop-impeachment-fear": -3.5,
+   "axios-world-not-ending": -2.2,
+   "bbc-anthropic-investor-extinction": 1.9,
+   "bbc-king-ai-ten-rules": 0.9,
+   "bbg-bukele-robot-dog-haiti": -0.6,
+   "bbg-eu-probes-agent-escapes": -7.4,
+   "bbg-mi6-ai-crisis-hotlines": 2.7,
+   "bbg-old-btc-wallets-1-2b": 1.5,
+   "bbg-softbank-openai-targets": -1.6,
+   "bi-gates-bioterror-letter": -3.3,
    "bleeping-aba-ai-attack": -0.2,
-   "bleeping-doordash-ai-breach": -1.8,
+   "bleeping-doordash-ai-breach": -1.6,
    "cnbc-ai-rout-nasdaq-dec4": -0.3,
-   "cnbc-btc-below-50k": 0.1,
+   "cnbc-btc-below-50k": -12.3,
    "cnbc-huang-alice-beijing-may": 0.4,
-   "cnbc-huang-uyghur-dont-know": 2.0,
-   "cnbc-nasdaq-futures-openai": -0.2,
-   "cnbc-neoclouds-openai-20pct": -3.5,
-   "cnbc-nvidia-10q-delay": -0.3,
+   "cnbc-huang-uyghur-dont-know": 1.6,
+   "cnbc-nasdaq-futures-openai": -0.1,
+   "cnbc-neoclouds-openai-20pct": -3.1,
+   "cnbc-nvidia-10q-delay": -0.2,
    "cnbc-nvidia-misses-10q": 0.1,
-   "cnbc-oracle-below-100": -4.2,
+   "cnbc-oracle-below-100": -3.3,
    "cnbc-trump-nothing-criminal": -0.1,
-   "cnn-huang-q-clearance": -1.0,
+   "cnn-huang-q-clearance": -0.9,
    "coindesk-btc-42k-cascade": 0.3,
-   "coindesk-btc-rebound-44600": -2.3,
-   "coindesk-btc-tests-50k": -1.3,
-   "coindesk-eth-drops-focil": -1.6,
-   "decrypt-stanchart-btc-halved": -7.1,
-   "f24-eu-nudifier-ban": -1.6,
+   "coindesk-btc-rebound-44600": -2.2,
+   "coindesk-btc-tests-50k": -1.1,
+   "coindesk-eth-drops-focil": -0.6,
+   "decrypt-stanchart-btc-halved": -1.6,
+   "f24-eu-nudifier-ban": -1.5,
    "ft-labs-china-hackers": 0.7,
-   "ft-labs-triggered-encryption-alarm": 0.3,
-   "guardian-london-ai-march": 3.1,
-   "nature-anthropic-alpoge-poincare": 7.4,
-   "nbcba-polybuzz-google-suit": 2.5,
-   "nyt-china-artex-cia-fbi": 2.6,
-   "nyt-eu-meta-ai-scams": 0.1,
+   "ft-labs-triggered-encryption-alarm": 0.2,
+   "guardian-london-ai-march": 2.6,
+   "nature-anthropic-alpoge-poincare": 6.9,
+   "nbcba-polybuzz-google-suit": 2.1,
+   "nyt-china-artex-cia-fbi": 2.4,
    "nyt-nsa-pause-crypto": -0.2,
-   "openai-smooth-poincare-false": 2.3,
-   "record-chrome-p256-distrust": -0.6,
-   "record-doj-ai-guidance": -1.8,
+   "openai-smooth-poincare-false": 2.2,
+   "record-chrome-p256-distrust": -0.5,
+   "record-doj-ai-guidance": -1.4,
    "record-nsa-ai-crypto": -1.2,
    "reg-aws-agent-honeypot": -0.1,
    "reuters-deepseek-open-limits": -0.6,
    "semafor-task-force-deadlines": 0.3,
-   "unchained-drake-ai-ecdlp": -0.5
+   "unchained-drake-ai-ecdlp": -0.4
   }
  },
  "state": {
@@ -2376,21 +2372,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:14 ET",
+   "asOf": "14:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 43088.0,
-     "chg": -15.01
+     "price": 43295.0,
+     "chg": -12.55
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1311.96,
-     "chg": -15.53
+     "price": 1325.1,
+     "chg": -15.0
     }
    ]
   },
@@ -2498,7 +2494,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:14 ET",
+   "asOf": "14:15 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2524,8 +2520,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 38,
-     "chg": -9,
+     "p": 42,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 80402
@@ -2544,5 +2540,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-05T19:18:00Z"
+ "next": "2026-12-05T20:18:00Z"
 }
