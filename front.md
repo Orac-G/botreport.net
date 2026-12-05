@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 5, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 5, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -71,15 +71,15 @@ Updated Saturday, December 5, 2026, 14:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 11 in 24 hours.**
 
 What moved it:
 
-- Anthropic and OpenAI: our AIs found the encryption flaws (+19)
-- China's Norinco shows a humanoid robot soldier (+8)
-- Older stories cooling off (-36)
+- Anthropic and OpenAI: our AIs found the encryption flaws (+20)
+- China's Norinco shows a humanoid robot soldier (+7)
+- Older stories cooling off (-38)
 
-Last 24 hours: 67 at 17:15 ET, 61 at 20:13 ET, 65 at 23:13 ET, 68 at 02:13 ET, 60 at 05:13 ET, 52 at 08:13 ET, 55 at 11:13 ET, 57 at 14:15 ET.
+Last 24 hours: 66 at 15:13 ET, 69 at 18:13 ET, 65 at 21:13 ET, 65 at 00:13 ET, 64 at 03:12 ET, 57 at 06:13 ET, 51 at 09:16 ET, 57 at 12:14 ET, 55 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
