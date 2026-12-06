@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:12:32Z",
+ "updated": "2026-12-06T06:13:05Z",
  "stories": [
   {
    "id": "anthropic-openai-crypto-statement",
@@ -25,7 +25,7 @@
    },
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50775641",
-    "comments": 678
+    "comments": 709
    },
    "card": "Anthropic and OpenAI: our AIs found the encryption flaws",
    "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
@@ -472,21 +472,6 @@
    "added": "2026-12-04T13:15:31Z"
   },
   {
-   "id": "cnn-huang-q-clearance",
-   "cat": "politics",
-   "red": true,
-   "h": "Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for years... now REVOKED, CNN says",
-   "src": "CNN",
-   "url": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
-   "t": "2026-12-04T11:11:48Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "CNN: Huang held a nuclear 'Q' clearance, now revoked",
-   "tldr": "Nvidia CEO Jensen Huang held a highly restricted Q-level Energy Department clearance, granted through Los Alamos National Laboratory, from 2019 to 2025, CNN reports, citing two people familiar with the matter. It was recently revoked; Huang told lawmakers it let him visit national laboratories.",
-   "added": "2026-12-04T11:13:29Z",
-   "col": 0
-  },
-  {
    "id": "nyt-china-artex-cia-fbi",
    "cat": "tech",
    "group": "ai-hacks",
@@ -524,18 +509,6 @@
    "col": 2,
    "card": "Anthropic backer foresees 'human extinction' without regulation",
    "notldr": "BBC article blocked to our tools; ran from the BBC feed headline and summary only",
-   "added": "2026-12-05T06:14:16Z"
-  },
-  {
-   "id": "op-scott-aaronson-12050514",
-   "cat": "tech",
-   "h": "Scott Aaronson: Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman",
-   "src": "Shtetl-Optimized",
-   "url": "https://scottaaronson.blog/?p=10448",
-   "t": "2026-12-05T05:14:19Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
    "added": "2026-12-05T06:14:16Z"
   },
   {
@@ -639,6 +612,18 @@
    "opinion": true,
    "col": 1,
    "added": "2026-12-06T02:13:35Z"
+  },
+  {
+   "id": "op-scott-aaronson-12060513",
+   "cat": "tech",
+   "h": "Scott Aaronson: BQP lives another day!",
+   "src": "Shtetl-Optimized",
+   "url": "https://scottaaronson.blog/?p=10454",
+   "t": "2026-12-06T05:13:26Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-06T06:13:11Z"
   }
  ],
  "quote": {
@@ -649,39 +634,31 @@
  },
  "meter": {
   "level": 2,
-  "score": 35,
-  "delta": -2,
+  "score": 34,
+  "delta": -1,
   "moves": [],
   "contrib": {
-   "anthropic-openai-crypto-statement": 11.7,
-   "bbg-old-btc-wallets-1-2b": 0.7,
+   "anthropic-openai-crypto-statement": 11.6,
+   "bbg-old-btc-wallets-1-2b": 0.6,
    "theblock-binance-river-move-coins": 0.1,
    "coindesk-btc-42k-cascade": 0.1,
    "unchained-drake-ai-ecdlp": 0.1,
-   "axios-world-not-ending": -1.0,
-   "coindesk-btc-rebound-44600": -1.0,
-   "openai-smooth-poincare-false": 0.9,
-   "cnbc-huang-alice-beijing-may": 0.7,
-   "fbi-psa-super-intelligence-attacks": 4.7,
-   "nyt-china-artex-cia-fbi": 0.3,
-   "bbc-anthropic-investor-extinction": 0.8,
-   "bbg-mi6-ai-crisis-hotlines": 1.2,
-   "nbcba-polybuzz-google-suit": 0.3,
-   "f24-eu-nudifier-ban": -0.7,
+   "axios-world-not-ending": -0.9,
+   "coindesk-btc-rebound-44600": -0.9,
+   "openai-smooth-poincare-false": 0.8,
+   "cnbc-huang-alice-beijing-may": 0.6,
+   "fbi-psa-super-intelligence-attacks": 4.2,
+   "nyt-china-artex-cia-fbi": 0.2,
+   "bbc-anthropic-investor-extinction": 0.7,
+   "bbg-mi6-ai-crisis-hotlines": 1.1,
+   "nbcba-polybuzz-google-suit": 0.2,
+   "f24-eu-nudifier-ban": -0.6,
    "guardian-london-ai-march": 0.3,
-   "nature-anthropic-alpoge-poincare": 2.9,
-   "abc-norinco-robot-soldier": 3.3
+   "nature-anthropic-alpoge-poincare": 2.7,
+   "abc-norinco-robot-soldier": 3.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T05:13:08Z",
-    "s": 49
-   },
-   {
-    "t": "2026-11-29T06:13:00Z",
-    "s": 46
-   },
    {
     "t": "2026-11-29T07:13:43Z",
     "s": 43
@@ -1349,23 +1326,19 @@
    {
     "t": "2026-12-06T05:12:32Z",
     "s": 35
+   },
+   {
+    "t": "2026-12-06T06:13:05Z",
+    "s": 34
    }
   ],
-  "at": "2026-12-06T05:12:32Z",
+  "at": "2026-12-06T06:13:05Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -30,
+   "delta": -36,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T05:13:08Z",
-     "s": 49
-    },
-    {
-     "t": "2026-11-29T06:13:00Z",
-     "s": 46
-    },
     {
      "t": "2026-11-29T07:13:43Z",
      "s": 43
@@ -2033,6 +2006,10 @@
     {
      "t": "2026-12-06T05:12:32Z",
      "s": 35
+    },
+    {
+     "t": "2026-12-06T06:13:05Z",
+     "s": 34
     }
    ],
    "drivers": [
@@ -2042,12 +2019,12 @@
      "text": "Anthropic and OpenAI: our AIs found the encryption flaws"
     },
     {
-     "d": 5,
+     "d": 4,
      "id": "fbi-psa-super-intelligence-attacks",
      "text": "FBI: hackers using 'super intelligence' to automate attacks"
     },
     {
-     "d": -47,
+     "d": -52,
      "text": "Older stories cooling off"
     }
    ]
@@ -2058,63 +2035,61 @@
    "axios-world-not-ending": 0.1,
    "bbc-anthropic-investor-extinction": -0.1,
    "bbg-mi6-ai-crisis-hotlines": -0.1,
-   "cnbc-nvidia-misses-10q": -0.1,
+   "bbg-old-btc-wallets-1-2b": -0.1,
+   "cnbc-huang-alice-beijing-may": -0.1,
    "coindesk-btc-rebound-44600": 0.1,
-   "fbi-psa-super-intelligence-attacks": -0.4,
-   "guardian-london-ai-march": -0.1,
-   "nature-anthropic-alpoge-poincare": -0.3,
-   "openai-smooth-poincare-false": -0.1,
-   "theblock-binance-river-move-coins": -0.1
+   "f24-eu-nudifier-ban": 0.1,
+   "fbi-psa-super-intelligence-attacks": -0.5,
+   "nature-anthropic-alpoge-poincare": -0.2,
+   "nbcba-polybuzz-google-suit": -0.1,
+   "nyt-china-artex-cia-fbi": -0.1,
+   "openai-smooth-poincare-false": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": 3.3,
-   "anthropic-openai-crypto-statement": 11.7,
+   "abc-norinco-robot-soldier": 3.0,
+   "anthropic-openai-crypto-statement": 11.6,
    "axios-gop-impeachment-fear": -0.1,
-   "axios-world-not-ending": -1.0,
-   "bbc-anthropic-investor-extinction": 0.8,
-   "bbc-king-ai-ten-rules": 0.5,
-   "bbg-eu-probes-agent-escapes": -2.7,
+   "axios-world-not-ending": -0.9,
+   "bbc-anthropic-investor-extinction": -6.9,
+   "bbc-king-ai-ten-rules": 0.3,
+   "bbg-eu-probes-agent-escapes": -1.9,
    "bbg-huang-clearance-november": -0.1,
-   "bbg-mi6-ai-crisis-hotlines": 1.2,
-   "bbg-old-btc-wallets-1-2b": 0.7,
-   "bbg-softbank-openai-targets": -0.5,
-   "bi-gates-bioterror-letter": -0.4,
-   "bleeping-doordash-ai-breach": -0.1,
-   "chn-2nd-circuit-openai-dmca": -1.2,
-   "cnbc-btc-below-50k": -4.2,
-   "cnbc-huang-alice-beijing-may": -7.8,
+   "bbg-mi6-ai-crisis-hotlines": 1.1,
+   "bbg-old-btc-wallets-1-2b": 0.6,
+   "bbg-softbank-openai-targets": -0.4,
+   "bi-gates-bioterror-letter": -0.2,
+   "chn-2nd-circuit-openai-dmca": -0.7,
+   "cnbc-btc-below-50k": -0.8,
+   "cnbc-huang-alice-beijing-may": -5.5,
    "cnbc-huang-house-intel-dec10": -0.1,
-   "cnbc-neoclouds-openai-20pct": -1.1,
-   "cnbc-nvidia-misses-10q": -1.2,
-   "cnbc-oracle-below-100": -0.4,
+   "cnbc-neoclouds-openai-20pct": -0.8,
+   "cnbc-nvidia-misses-10q": -0.9,
+   "cnbc-oracle-below-100": -0.2,
    "cnn-huang-q-clearance": -0.1,
-   "coindesk-btc-42k-cascade": 0.1,
-   "coindesk-btc-rebound-44600": -1.0,
-   "coindesk-eth-drops-focil": -0.2,
+   "coindesk-btc-42k-cascade": -10.6,
+   "coindesk-btc-rebound-44600": -0.9,
+   "coindesk-eth-drops-focil": -0.1,
    "decrypt-stanchart-btc-halved": -0.2,
-   "f24-eu-nudifier-ban": -0.7,
-   "fbi-psa-super-intelligence-attacks": 4.7,
-   "ft-labs-china-hackers": -3.8,
+   "f24-eu-nudifier-ban": -0.6,
+   "fbi-psa-super-intelligence-attacks": 4.2,
+   "ft-labs-china-hackers": -2.7,
    "guardian-london-ai-march": 0.3,
-   "ieee-claude-old-jailbreaks": -0.7,
-   "nature-anthropic-alpoge-poincare": 2.9,
-   "nbc-huang-transcript-122": -0.2,
-   "nbcba-polybuzz-google-suit": 0.3,
-   "nyt-china-artex-cia-fbi": 0.3,
-   "nyt-nsa-pause-crypto": -0.1,
-   "openai-smooth-poincare-false": -11.3,
-   "record-aba-ai-attack": -0.9,
-   "record-chrome-p256-distrust": -0.2,
-   "record-doj-ai-guidance": -0.2,
-   "record-nsa-ai-crypto": -0.7,
-   "semafor-task-force-deadlines": 0.1,
-   "tc-openai-50b-flat": -0.2,
-   "tc-openai-restricts-evaluators": -0.9,
+   "ieee-claude-old-jailbreaks": -0.5,
+   "nature-anthropic-alpoge-poincare": 2.7,
+   "nbc-huang-transcript-122": -0.1,
+   "nbcba-polybuzz-google-suit": 0.2,
+   "nyt-china-artex-cia-fbi": -9.4,
+   "openai-smooth-poincare-false": -7.9,
+   "record-aba-ai-attack": -0.1,
+   "record-chrome-p256-distrust": -0.1,
+   "record-doj-ai-guidance": -0.1,
+   "tc-openai-50b-flat": -0.1,
+   "tc-openai-restricts-evaluators": -0.6,
    "theblock-binance-river-move-coins": 0.1,
-   "unchained-drake-ai-ecdlp": -0.7,
-   "variety-youtube-demonetize-ai-music": -0.4
+   "unchained-drake-ai-ecdlp": -0.1,
+   "variety-youtube-demonetize-ai-music": -0.2
   }
  },
  "state": {
@@ -2433,5 +2408,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T06:18:00Z"
+ "next": "2026-12-06T07:18:00Z"
 }

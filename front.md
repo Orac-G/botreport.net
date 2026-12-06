@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 00:12 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 6, 2026, 00:12 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Scott Aaronson: BQP lives another day!](https://scottaaronson.blog/?p=10454) (Shtetl-Optimized · Opinion)
 - [Scott Alexander: How Could AI Kill All Humans?](https://www.astralcodexten.com/p/how-could-ai-kill-all-humans) (Astral Codex Ten · Opinion)
 - [River MOVES 32,231 BITCOIN out of exposed cold storage... BINANCE shifts its wallets too](https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786) (The Block)
 - [Brian Merchant: “I feel like refusal is my only option at this point.” A new report reveals the state of AI in higher ed](https://www.bloodinthemachine.com/p/i-feel-like-refusal-is-my-only-option) (Blood in the Machine · Opinion)
@@ -30,7 +31,6 @@ Updated Sunday, December 6, 2026, 00:12 ET. Every headline links to the original
 - [MI6 chief urges AI CRISIS HOTLINES with China over 'UNPRECEDENTED DANGER'...](https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger) (Bloomberg)
 - [Bitcoin CRASHES below $42,000 in HALF AN HOUR... as OpenAI DENIES Shkreli's P=BQP rumor](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed) (CoinDesk)
 - [Billionaire Anthropic investor tells BBC he expects 'HUMAN EXTINCTION in the next few years'... unless governments act](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o) (BBC)
-- [Scott Aaronson: Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman](https://scottaaronson.blog/?p=10448) (Shtetl-Optimized · Opinion)
 - [China-linked hackers SUSPECTED of using AI tool ARTEX to breach CIA and FBI networks, NYT says...](https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports) (Korea Times (Reuters))
 - [Huang met alleged spy Alice Huang in Beijing AFTER Trump's China trip... 'a SHORT CELEBRATION'](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html#alice) (CNBC)
 - [OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCARÉ CONJECTURE... EXOTIC four-spheres EXIST, preprint says, backed by a LEAN proof](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) (OpenAI · Preprint)
@@ -56,7 +56,6 @@ Updated Sunday, December 6, 2026, 00:12 ET. Every headline links to the original
 - [Ethereum SHELVES the centerpiece of its 2027 upgrade... citing 'new classical attacks on cryptography from FRONTIER AI LABS'](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade) (CoinDesk)
 - [Chrome to DUMP P-256 encryption by MARCH 15... as Schneier's 'reliable source' says it's BROKEN](https://therecord.media/cryptography-google-chrome-security) (The Record)
 - [Tech giants AGREE to 10 RULES for AI after meeting with the KING... the 'Dumfries House Principles'](https://www.bbc.co.uk/news/articles/cq4gnw481y3mo) (BBC)
-- [Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for years... now REVOKED, CNN says](https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) (CNN)
 
 ## Quote of the Day
 
@@ -65,15 +64,15 @@ Updated Sunday, December 6, 2026, 00:12 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **35/100, Restless (level 2 of 5), down 30 in 24 hours.**
+How nervous should humanity be about AI today? **34/100, Restless (level 2 of 5), down 36 in 24 hours.**
 
 What moved it:
 
 - Anthropic and OpenAI: our AIs found the encryption flaws (+12)
-- FBI: hackers using 'super intelligence' to automate attacks (+5)
-- Older stories cooling off (-47)
+- FBI: hackers using 'super intelligence' to automate attacks (+4)
+- Older stories cooling off (-52)
 
-Last 24 hours: 65 at 00:13 ET, 64 at 03:12 ET, 57 at 06:13 ET, 51 at 09:16 ET, 57 at 12:14 ET, 55 at 15:13 ET, 48 at 18:13 ET, 41 at 21:13 ET, 35 at 00:12 ET.
+Last 24 hours: 70 at 01:14 ET, 62 at 04:13 ET, 55 at 07:13 ET, 51 at 10:14 ET, 60 at 13:14 ET, 53 at 16:13 ET, 46 at 19:12 ET, 39 at 22:13 ET, 34 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
