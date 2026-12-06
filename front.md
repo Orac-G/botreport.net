@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 5, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 5, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -59,7 +59,6 @@ Updated Saturday, December 5, 2026, 21:13 ET. Every headline links to the origin
 - [Huang reportedly held a 'Q' CLEARANCE to U.S. NUCLEAR SECRETS for years... now REVOKED, CNN says](https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019) (CNN)
 - [Trump's Nvidia defense has GOP allies PRIVATELY FEARING IMPEACHMENT, Axios reports...](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
 - [OpenAI NEARLY 20% BELOW its revenue target, WSJ says... CoreWeave and Nebius PLUNGED nearly 7% before the bell](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) (CNBC)
-- [AI eats China's showbiz: studio churning out 6,000 AI SONGS a month LAID OFF HALF its staff...](https://abcnews.com/Technology/wireStory/stand-virtual-singers-ai-reshaping-entertainment-china-138653017) (AP)
 
 ## Quote of the Day
 
@@ -68,15 +67,15 @@ Updated Saturday, December 5, 2026, 21:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 24 in 24 hours.**
+How nervous should humanity be about AI today? **39/100, Restless (level 2 of 5), down 23 in 24 hours.**
 
 What moved it:
 
 - Anthropic and OpenAI: our AIs found the encryption flaws (+12)
 - FBI: hackers using 'super intelligence' to automate attacks (+6)
-- Older stories cooling off (-42)
+- Older stories cooling off (-41)
 
-Last 24 hours: 65 at 21:13 ET, 65 at 00:13 ET, 64 at 03:12 ET, 57 at 06:13 ET, 51 at 09:16 ET, 57 at 12:14 ET, 55 at 15:13 ET, 48 at 18:13 ET, 41 at 21:13 ET.
+Last 24 hours: 62 at 22:15 ET, 70 at 01:14 ET, 62 at 04:13 ET, 55 at 07:13 ET, 51 at 10:14 ET, 60 at 13:14 ET, 53 at 16:13 ET, 46 at 19:12 ET, 39 at 22:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
