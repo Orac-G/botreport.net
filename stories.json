@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-06T19:14:37Z",
+ "updated": "2026-12-06T20:14:21Z",
  "stories": [
+  {
+   "id": "nbc-mtp-warren-huang-lying",
+   "cat": "politics",
+   "h": "Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
+   "t": "2026-12-06T20:11:46Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "card": "Warren: Huang 'pretty clearly' lying to the American people",
+   "tldr": "Sen. Elizabeth Warren told NBC's \"Meet the Press\" that Jensen Huang's claim he knew where every Nvidia chip was is \"pretty clearly\" lying to the American people, and suggests he is lying to investors. She said he should not be Nvidia's CEO and urged passing three bipartisan chip-export bills.",
+   "col": 0,
+   "img": {
+    "src": "img/elizabeth-warren.jpg",
+    "alt": "Sen. Elizabeth Warren (2019 file photo)",
+    "credit": "Gage Skidmore / CC BY-SA 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_by_Gage_Skidmore.jpg"
+   },
+   "added": "2026-12-06T20:14:37Z"
+  },
   {
    "id": "theblock-ef-bn254-tornado",
    "cat": "tech",
@@ -125,12 +145,6 @@
    "t": "2026-12-06T15:14:50Z",
    "group": "huang-hearing",
    "saga": "huang",
-   "img": {
-    "src": "img/howard-lutnick.jpg",
-    "alt": "Commerce Secretary Howard Lutnick, whose handling of the Nvidia chips scandal Van Hollen criticised",
-    "credit": "Daniel Torok / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
-   },
    "tldr": "Sen. Chris Van Hollen told NBC's \"Meet the Press\" he is \"absolutely\" prepared to withhold funding from the Commerce Department over Secretary Howard Lutnick's handling of the Nvidia chips scandal. He is set to chair the subcommittee overseeing Commerce funding when Democrats take the Senate majority in January.",
    "col": 0,
    "added": "2026-12-06T15:15:28Z"
@@ -614,50 +628,48 @@
  },
  "meter": {
   "level": 3,
-  "score": 41,
-  "delta": -2,
+  "score": 43,
+  "delta": 2,
   "moves": [
    {
-    "d": -1,
-    "why": "Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL...",
-    "id": "nyt-ai-toys-still-sold"
+    "d": 6,
+    "why": "Warren: Huang saying he knew where every chip was is 'PRETTY CLEARL...",
+    "id": "nbc-mtp-warren-huang-lying"
+   },
+   {
+    "d": -2,
+    "why": "BN254 'CAN NO LONGER BE TRUSTED'",
+    "id": "theblock-ef-bn254-tornado"
    },
    {
     "d": -1,
-    "why": "BN254 'CAN NO LONGER BE TRUSTED'",
-    "id": "theblock-ef-bn254-tornado"
+    "why": "Blanche on Face the Nation: if anyone at Nvidia committed a crime,...",
+    "id": "cbs-blanche-ftn-ceo-charged"
    }
   ],
   "contrib": {
-   "theblock-ef-bn254-tornado": 18.8,
-   "axios-nsa-slow-down-ai": 4.0,
-   "coindesk-bviv-record-fear": 0.5,
+   "theblock-ef-bn254-tornado": 17.3,
+   "axios-nsa-slow-down-ai": 3.7,
+   "coindesk-bviv-record-fear": 0.4,
    "anthropic-openai-crypto-statement": -0.1,
    "nature-anthropic-alpoge-poincare": 0.5,
-   "abc-norinco-robot-soldier": 0.6,
-   "fbi-psa-super-intelligence-attacks": 0.9,
-   "bbg-china-police-ai-data-60pct": 0.4,
-   "cbs-blanche-ftn-ceo-charged": 1.4,
-   "hill-kennedy-commerce-sieve": 0.3,
+   "abc-norinco-robot-soldier": 0.5,
+   "fbi-psa-super-intelligence-attacks": 0.8,
+   "bbg-china-police-ai-data-60pct": 0.3,
+   "nbc-mtp-warren-huang-lying": 6.4,
+   "cbs-blanche-ftn-ceo-charged": 0.3,
+   "hill-kennedy-commerce-sieve": 0.1,
    "snl-huang-no-idea": 0.1,
    "abc-blanche-absolutely-no-evidence": 0.1,
    "nbc-van-hollen-commerce-funds": 0.1,
-   "ft-uk-reynolds-no-frontier-tests": 0.9,
-   "nyt-ai-toys-still-sold": 2.6,
+   "ft-uk-reynolds-no-frontier-tests": 0.7,
+   "nyt-ai-toys-still-sold": 2.0,
    "f24-eu-nudifier-ban": -0.1,
    "coindesk-btc-rebound-44600": -0.2,
    "axios-world-not-ending": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T19:14:50Z",
-    "s": 37
-   },
-   {
-    "t": "2026-11-29T20:13:58Z",
-    "s": 39
-   },
    {
     "t": "2026-11-29T21:22:12Z",
     "s": 41
@@ -1325,23 +1337,19 @@
    {
     "t": "2026-12-06T19:14:37Z",
     "s": 41
+   },
+   {
+    "t": "2026-12-06T20:14:21Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-06T19:14:37Z",
+  "at": "2026-12-06T20:14:21Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -16,
+   "delta": -12,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T19:14:50Z",
-     "s": 37
-    },
-    {
-     "t": "2026-11-29T20:13:58Z",
-     "s": 39
-    },
     {
      "t": "2026-11-29T21:22:12Z",
      "s": 41
@@ -2009,72 +2017,78 @@
     {
      "t": "2026-12-06T19:14:37Z",
      "s": 41
+    },
+    {
+     "t": "2026-12-06T20:14:21Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
-     "d": 19,
+     "d": 17,
      "id": "theblock-ef-bn254-tornado",
      "text": "Ethereum Foundation: treat BN254 curve as insecure"
     },
     {
-     "d": 4,
-     "id": "axios-nsa-slow-down-ai",
-     "text": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI"
+     "d": 6,
+     "id": "nbc-mtp-warren-huang-lying",
+     "text": "Warren: Huang 'pretty clearly' lying to the American people"
     },
     {
-     "d": -39,
+     "d": -35,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-norinco-robot-soldier": -0.1,
-   "axios-nsa-slow-down-ai": -0.1,
+   "axios-nsa-slow-down-ai": -0.3,
    "bbg-china-police-ai-data-60pct": -0.1,
-   "bbg-old-btc-wallets-1-2b": -0.1,
-   "cbs-blanche-ftn-ceo-charged": -0.3,
+   "cbs-blanche-ftn-ceo-charged": -1.1,
    "coindesk-bviv-record-fear": -0.1,
+   "fbi-psa-super-intelligence-attacks": -0.1,
    "ft-uk-reynolds-no-frontier-tests": -0.2,
-   "nature-anthropic-alpoge-poincare": -0.1,
+   "hill-kennedy-commerce-sieve": -0.2,
+   "nbc-mtp-warren-huang-lying": 6.4,
    "nyt-ai-toys-still-sold": -0.6,
-   "theblock-ef-bn254-tornado": -0.6
+   "theblock-ef-bn254-tornado": -1.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "abc-blanche-absolutely-no-evidence": 0.1,
-   "abc-norinco-robot-soldier": -8.3,
-   "anthropic-openai-crypto-statement": -6.3,
-   "axios-nsa-slow-down-ai": 4.0,
-   "axios-world-not-ending": 2.3,
-   "bbc-anthropic-investor-extinction": -2.2,
-   "bbg-china-police-ai-data-60pct": 0.4,
-   "bbg-eu-probes-agent-escapes": -0.6,
-   "bbg-mi6-ai-crisis-hotlines": -3.1,
-   "bbg-old-btc-wallets-1-2b": -1.8,
-   "cbs-blanche-ftn-ceo-charged": 1.4,
+   "abc-norinco-robot-soldier": -7.8,
+   "anthropic-openai-crypto-statement": -5.9,
+   "axios-nsa-slow-down-ai": 3.7,
+   "axios-world-not-ending": 2.2,
+   "bbc-anthropic-investor-extinction": -2.1,
+   "bbg-china-police-ai-data-60pct": 0.3,
+   "bbg-eu-probes-agent-escapes": -0.5,
+   "bbg-mi6-ai-crisis-hotlines": -2.9,
+   "bbg-old-btc-wallets-1-2b": -1.6,
+   "cbs-blanche-ftn-ceo-charged": 0.3,
    "cnbc-btc-below-50k": -0.1,
-   "cnbc-huang-alice-beijing-may": -0.4,
-   "cnbc-huang-uyghur-dont-know": -1.9,
+   "cnbc-huang-alice-beijing-may": -1.6,
+   "cnbc-huang-uyghur-dont-know": -0.4,
    "cnbc-nvidia-misses-10q": -0.1,
    "coindesk-btc-42k-cascade": -0.3,
-   "coindesk-btc-rebound-44600": 2.3,
-   "coindesk-bviv-record-fear": 0.5,
-   "f24-eu-nudifier-ban": 1.6,
-   "fbi-psa-super-intelligence-attacks": 0.9,
-   "ft-labs-china-hackers": -0.8,
-   "ft-uk-reynolds-no-frontier-tests": 0.9,
-   "guardian-london-ai-march": -3.0,
-   "hill-kennedy-commerce-sieve": 0.3,
-   "nature-anthropic-alpoge-poincare": -7.5,
+   "coindesk-btc-rebound-44600": 2.2,
+   "coindesk-bviv-record-fear": 0.4,
+   "f24-eu-nudifier-ban": 1.5,
+   "fbi-psa-super-intelligence-attacks": 0.8,
+   "ft-labs-china-hackers": -0.7,
+   "ft-uk-reynolds-no-frontier-tests": 0.7,
+   "guardian-london-ai-march": -2.5,
+   "hill-kennedy-commerce-sieve": 0.1,
+   "nature-anthropic-alpoge-poincare": -6.9,
+   "nbc-mtp-warren-huang-lying": 6.4,
    "nbc-van-hollen-commerce-funds": 0.1,
-   "nbcba-polybuzz-google-suit": -2.4,
-   "nyt-ai-toys-still-sold": 2.6,
-   "nyt-china-artex-cia-fbi": -2.8,
-   "openai-smooth-poincare-false": -2.5,
+   "nbcba-polybuzz-google-suit": -2.0,
+   "nyt-ai-toys-still-sold": 2.0,
+   "nyt-china-artex-cia-fbi": -2.6,
+   "openai-smooth-poincare-false": -2.3,
    "snl-huang-no-idea": 0.1,
-   "theblock-ef-bn254-tornado": 18.8,
+   "theblock-ef-bn254-tornado": 17.3,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2226,21 +2240,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:18 ET",
+   "asOf": "15:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46357.0,
-     "chg": 5.11
+     "price": 46794.0,
+     "chg": 8.21
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1444.01,
-     "chg": 7.31
+     "price": 1452.38,
+     "chg": 10.58
     }
    ]
   },
@@ -2348,7 +2362,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:18 ET",
+   "asOf": "15:14 ET",
    "items": [
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2384,8 +2398,8 @@
      "key": "pm:will-p-vs-bqp-be-solved-by",
      "q": "Will P vs BQP be solved by...?",
      "lead": "Dec 31, 2027",
-     "p": 24,
-     "chg": -6,
+     "p": 22,
+     "chg": -8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
      "v24": 49337
@@ -2394,5 +2408,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T20:18:00Z"
+ "next": "2026-12-06T21:18:00Z"
 }

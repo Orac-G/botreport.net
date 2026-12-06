@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 6, 2026, 14:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
 - [Zvi Mowshowitz: Congress Roasts Jensen Huang](https://thezvi.substack.com/p/congress-roasts-jensen-huang) (Zvi Mowshowitz · Opinion)
 - [Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811) (The Block)
 - [Bitcoin's 'FEAR GAUGE' SMASHES its FTX-crash record... crash protection costs the MOST since 2022](https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week) (CoinDesk)
@@ -62,15 +63,15 @@ Updated Sunday, December 6, 2026, 14:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 16 in 24 hours.**
+How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), down 12 in 24 hours.**
 
 What moved it:
 
-- Ethereum Foundation: treat BN254 curve as insecure (+19)
-- Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI (+4)
-- Older stories cooling off (-39)
+- Ethereum Foundation: treat BN254 curve as insecure (+17)
+- Warren: Huang 'pretty clearly' lying to the American people (+6)
+- Older stories cooling off (-35)
 
-Last 24 hours: 57 at 14:15 ET, 51 at 17:12 ET, 43 at 20:13 ET, 37 at 23:12 ET, 38 at 02:12 ET, 32 at 05:12 ET, 27 at 08:12 ET, 47 at 11:13 ET, 41 at 14:14 ET.
+Last 24 hours: 48 at 18:13 ET, 41 at 21:13 ET, 35 at 00:12 ET, 35 at 03:12 ET, 30 at 06:12 ET, 26 at 09:12 ET, 46 at 12:14 ET, 43 at 15:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
