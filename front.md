@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...: The encryption firestorm has been 'brewing since SUMMER' in private talks, Axios reports](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models) (Axios)
+- [NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...: Google, OpenAI and Anthropic have ALREADY PAUSED the work at the agency's request, sources say](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 
 ## Top stories
 
@@ -23,6 +23,7 @@ Updated Sunday, December 6, 2026, 15:14 ET. Every headline links to the original
 - [Bitcoin's 'FEAR GAUGE' SMASHES its FTX-crash record... crash protection costs the MOST since 2022](https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week) (CoinDesk)
 - [Blanche on Face the Nation: if anyone at Nvidia committed a crime, 'whether it's their CEO or someone lower, they WILL BE CHARGED'... 17 already charged over exports](https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/) (CBS News)
 - [Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chips... floats handing EXPORT CONTROL to Bessent and Rubio](https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/) (The Hill)
+- [Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models) (Axios)
 - [Van Hollen 'ABSOLUTELY' ready to WITHHOLD Commerce funding over the Nvidia chip scandal... 'POLITICAL CORRUPTION in the White House'](https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074) (NBC News)
 - [UK business secretary REJECTS forcing AI labs to have models tested before release: 'COUNTER-PRODUCTIVE'...](https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116) (Financial Times)
 - [Azeem Azhar: 🔮 The internet under attack; the first month above 2°C & human-robot love++](https://www.exponentialview.co/p/ev-613) (Exponential View · Opinion)
@@ -63,15 +64,15 @@ Updated Sunday, December 6, 2026, 15:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), down 12 in 24 hours.**
+How nervous should humanity be about AI today? **49/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- Ethereum Foundation: treat BN254 curve as insecure (+17)
-- Warren: Huang 'pretty clearly' lying to the American people (+6)
+- NSA weighs clearances for AI crypto research, Reuters says (+26)
+- Warren: Huang 'pretty clearly' lying to the American people (+5)
 - Older stories cooling off (-35)
 
-Last 24 hours: 48 at 18:13 ET, 41 at 21:13 ET, 35 at 00:12 ET, 35 at 03:12 ET, 30 at 06:12 ET, 26 at 09:12 ET, 46 at 12:14 ET, 43 at 15:14 ET.
+Last 24 hours: 46 at 19:12 ET, 39 at 22:13 ET, 34 at 01:13 ET, 33 at 04:12 ET, 28 at 07:14 ET, 49 at 10:15 ET, 43 at 13:15 ET, 49 at 16:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
