@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-06T06:13:05Z",
+ "updated": "2026-12-06T07:12:53Z",
  "stories": [
+  {
+   "id": "bbg-china-police-ai-data-60pct",
+   "cat": "politics",
+   "h": "China's POLICE find AI training-data problems at OVER 60% of firms they inspected...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+   "t": "2026-12-06T07:11:48Z",
+   "card": "Chinese police: AI data problems at 60%+ of firms",
+   "notldr": "Bloomberg page blocked (403); run from the feed headline and summary under the blocked-page rule",
+   "col": 2,
+   "added": "2026-12-06T07:15:09Z"
+  },
   {
    "id": "anthropic-openai-crypto-statement",
    "cat": "tech",
@@ -25,7 +37,7 @@
    },
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50775641",
-    "comments": 709
+    "comments": 717
    },
    "card": "Anthropic and OpenAI: our AIs found the encryption flaws",
    "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
@@ -634,28 +646,43 @@
  },
  "meter": {
   "level": 2,
-  "score": 34,
-  "delta": -1,
-  "moves": [],
+  "score": 38,
+  "delta": 4,
+  "moves": [
+   {
+    "d": 7,
+    "why": "China's POLICE find AI training-data problems at OVER 60% of firms...",
+    "id": "bbg-china-police-ai-data-60pct"
+   },
+   {
+    "d": -1,
+    "why": "IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found th...",
+    "id": "anthropic-openai-crypto-statement"
+   },
+   {
+    "d": -1,
+    "why": "FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attack...",
+    "id": "fbi-psa-super-intelligence-attacks"
+   }
+  ],
   "contrib": {
-   "anthropic-openai-crypto-statement": 11.6,
-   "bbg-old-btc-wallets-1-2b": 0.6,
-   "theblock-binance-river-move-coins": 0.1,
+   "anthropic-openai-crypto-statement": 10.9,
+   "bbg-old-btc-wallets-1-2b": 0.5,
    "coindesk-btc-42k-cascade": 0.1,
+   "theblock-binance-river-move-coins": 0.1,
    "unchained-drake-ai-ecdlp": 0.1,
-   "axios-world-not-ending": -0.9,
-   "coindesk-btc-rebound-44600": -0.9,
-   "openai-smooth-poincare-false": 0.8,
-   "cnbc-huang-alice-beijing-may": 0.6,
-   "fbi-psa-super-intelligence-attacks": 4.2,
+   "axios-world-not-ending": -0.8,
+   "coindesk-btc-rebound-44600": -0.8,
+   "openai-smooth-poincare-false": 0.7,
+   "cnbc-huang-alice-beijing-may": 0.5,
+   "fbi-psa-super-intelligence-attacks": 3.6,
    "nyt-china-artex-cia-fbi": 0.2,
-   "bbc-anthropic-investor-extinction": 0.7,
-   "bbg-mi6-ai-crisis-hotlines": 1.1,
-   "nbcba-polybuzz-google-suit": 0.2,
-   "f24-eu-nudifier-ban": -0.6,
-   "guardian-london-ai-march": 0.3,
-   "nature-anthropic-alpoge-poincare": 2.7,
-   "abc-norinco-robot-soldier": 3.0
+   "bbc-anthropic-investor-extinction": 0.6,
+   "bbg-mi6-ai-crisis-hotlines": 0.9,
+   "nature-anthropic-alpoge-poincare": 2.3,
+   "abc-norinco-robot-soldier": 2.5,
+   "bbg-china-police-ai-data-60pct": 6.8,
+   "f24-eu-nudifier-ban": -0.5
   },
   "lastAdjust": 0,
   "history": [
@@ -1330,13 +1357,17 @@
    {
     "t": "2026-12-06T06:13:05Z",
     "s": 34
+   },
+   {
+    "t": "2026-12-06T07:12:53Z",
+    "s": 38
    }
   ],
-  "at": "2026-12-06T06:13:05Z",
+  "at": "2026-12-06T07:12:53Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -36,
+   "delta": -30,
    "period": "in 24 hours",
    "line": [
     {
@@ -2010,83 +2041,86 @@
     {
      "t": "2026-12-06T06:13:05Z",
      "s": 34
+    },
+    {
+     "t": "2026-12-06T07:12:53Z",
+     "s": 38
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
      "id": "anthropic-openai-crypto-statement",
      "text": "Anthropic and OpenAI: our AIs found the encryption flaws"
     },
     {
-     "d": 4,
-     "id": "fbi-psa-super-intelligence-attacks",
-     "text": "FBI: hackers using 'super intelligence' to automate attacks"
+     "d": 7,
+     "id": "bbg-china-police-ai-data-60pct",
+     "text": "Chinese police: AI data problems at 60%+ of firms"
     },
     {
-     "d": -52,
+     "d": -48,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-norinco-robot-soldier": -0.3,
-   "anthropic-openai-crypto-statement": -0.1,
+   "abc-norinco-robot-soldier": -0.5,
+   "anthropic-openai-crypto-statement": -0.7,
    "axios-world-not-ending": 0.1,
    "bbc-anthropic-investor-extinction": -0.1,
-   "bbg-mi6-ai-crisis-hotlines": -0.1,
+   "bbg-china-police-ai-data-60pct": 6.8,
+   "bbg-mi6-ai-crisis-hotlines": -0.2,
    "bbg-old-btc-wallets-1-2b": -0.1,
    "cnbc-huang-alice-beijing-may": -0.1,
    "coindesk-btc-rebound-44600": 0.1,
    "f24-eu-nudifier-ban": 0.1,
-   "fbi-psa-super-intelligence-attacks": -0.5,
-   "nature-anthropic-alpoge-poincare": -0.2,
-   "nbcba-polybuzz-google-suit": -0.1,
-   "nyt-china-artex-cia-fbi": -0.1,
+   "fbi-psa-super-intelligence-attacks": -0.6,
+   "guardian-london-ai-march": -0.3,
+   "nature-anthropic-alpoge-poincare": -0.4,
+   "nbcba-polybuzz-google-suit": -0.2,
    "openai-smooth-poincare-false": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": 3.0,
-   "anthropic-openai-crypto-statement": 11.6,
+   "abc-norinco-robot-soldier": 2.5,
+   "anthropic-openai-crypto-statement": 10.9,
    "axios-gop-impeachment-fear": -0.1,
-   "axios-world-not-ending": -0.9,
-   "bbc-anthropic-investor-extinction": -6.9,
+   "axios-world-not-ending": -0.8,
+   "bbc-anthropic-investor-extinction": -6.7,
    "bbc-king-ai-ten-rules": 0.3,
-   "bbg-eu-probes-agent-escapes": -1.9,
-   "bbg-huang-clearance-november": -0.1,
-   "bbg-mi6-ai-crisis-hotlines": 1.1,
-   "bbg-old-btc-wallets-1-2b": 0.6,
+   "bbg-china-police-ai-data-60pct": 6.8,
+   "bbg-eu-probes-agent-escapes": -1.8,
+   "bbg-mi6-ai-crisis-hotlines": 0.9,
+   "bbg-old-btc-wallets-1-2b": 0.5,
    "bbg-softbank-openai-targets": -0.4,
    "bi-gates-bioterror-letter": -0.2,
-   "chn-2nd-circuit-openai-dmca": -0.7,
-   "cnbc-btc-below-50k": -0.8,
-   "cnbc-huang-alice-beijing-may": -5.5,
+   "chn-2nd-circuit-openai-dmca": -0.6,
+   "cnbc-btc-below-50k": -0.7,
+   "cnbc-huang-alice-beijing-may": -5.3,
    "cnbc-huang-house-intel-dec10": -0.1,
-   "cnbc-neoclouds-openai-20pct": -0.8,
-   "cnbc-nvidia-misses-10q": -0.9,
+   "cnbc-neoclouds-openai-20pct": -0.7,
+   "cnbc-nvidia-misses-10q": -0.8,
    "cnbc-oracle-below-100": -0.2,
    "cnn-huang-q-clearance": -0.1,
-   "coindesk-btc-42k-cascade": -10.6,
-   "coindesk-btc-rebound-44600": -0.9,
+   "coindesk-btc-42k-cascade": -10.1,
+   "coindesk-btc-rebound-44600": -0.8,
    "coindesk-eth-drops-focil": -0.1,
-   "decrypt-stanchart-btc-halved": -0.2,
-   "f24-eu-nudifier-ban": -0.6,
-   "fbi-psa-super-intelligence-attacks": 4.2,
-   "ft-labs-china-hackers": -2.7,
-   "guardian-london-ai-march": 0.3,
-   "ieee-claude-old-jailbreaks": -0.5,
-   "nature-anthropic-alpoge-poincare": 2.7,
+   "decrypt-stanchart-btc-halved": -0.1,
+   "f24-eu-nudifier-ban": -0.5,
+   "fbi-psa-super-intelligence-attacks": 3.6,
+   "ft-labs-china-hackers": -2.6,
+   "ieee-claude-old-jailbreaks": -0.4,
+   "nature-anthropic-alpoge-poincare": 2.3,
    "nbc-huang-transcript-122": -0.1,
-   "nbcba-polybuzz-google-suit": 0.2,
-   "nyt-china-artex-cia-fbi": -9.4,
-   "openai-smooth-poincare-false": -7.9,
+   "nyt-china-artex-cia-fbi": -8.9,
+   "openai-smooth-poincare-false": -7.5,
    "record-aba-ai-attack": -0.1,
    "record-chrome-p256-distrust": -0.1,
    "record-doj-ai-guidance": -0.1,
    "tc-openai-50b-flat": -0.1,
-   "tc-openai-restricts-evaluators": -0.6,
+   "tc-openai-restricts-evaluators": -0.5,
    "theblock-binance-river-move-coins": 0.1,
    "unchained-drake-ai-ecdlp": -0.1,
    "variety-youtube-demonetize-ai-music": -0.2
@@ -2240,21 +2274,21 @@
    ]
   },
   "crypto": {
-   "asOf": "00:12 ET",
+   "asOf": "02:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 43880.0,
-     "chg": -1.86
+     "price": 43488.0,
+     "chg": -3.02
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1383.81,
-     "chg": -1.66
+     "price": 1385.69,
+     "chg": -1.21
     }
    ]
   },
@@ -2362,17 +2396,27 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "00:12 ET",
+   "asOf": "02:13 ET",
    "items": [
     {
-     "key": "pm:largest-company-end-of-december-2026",
-     "q": "Largest Company end of December 2026?",
-     "lead": "Apple",
-     "p": 97,
-     "chg": 0,
+     "key": "pm:anthropic-announces-bankruptcy-by",
+     "q": "Anthropic announces bankruptcy by...?",
+     "lead": "Dec 31, 2029",
+     "p": 20,
+     "chg": null,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-     "v24": 146236
+     "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
+     "v24": 133290
+    },
+    {
+     "key": "pm:p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
+     "q": "P vs BQP proven equal or unequal by end of 2027?",
+     "lead": "Not solved by Dec 31, 2027",
+     "p": 72,
+     "chg": 8,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
+     "v24": 99536
     },
     {
      "key": "pm:will-rsa-2048-be-factored-by",
@@ -2382,31 +2426,21 @@
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-     "v24": 120792
-    },
-    {
-     "key": "pm:which-math-problems-will-ai-solve-in-2026",
-     "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Riemann Hypothesis",
-     "p": 32,
-     "chg": -6,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-     "v24": 80402
+     "v24": 54912
     },
     {
      "key": "pm:will-p-vs-bqp-be-solved-by",
      "q": "Will P vs BQP be solved by...?",
      "lead": "Dec 31, 2027",
      "p": 30,
-     "chg": -8,
+     "chg": -6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
-     "v24": 71145
+     "v24": 49337
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T07:18:00Z"
+ "next": "2026-12-06T08:18:00Z"
 }
