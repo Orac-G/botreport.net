@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:13:58Z",
+ "updated": "2026-12-06T02:13:28Z",
  "stories": [
   {
    "id": "anthropic-openai-crypto-statement",
@@ -25,7 +25,7 @@
    },
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50775641",
-    "comments": 644
+    "comments": 665
    },
    "card": "Anthropic and OpenAI: our AIs found the encryption flaws",
    "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
@@ -532,18 +532,6 @@
    "added": "2026-12-04T08:13:13Z"
   },
   {
-   "id": "op-dylan-patel-12050114",
-   "cat": "tech",
-   "h": "Dylan Patel: No Red Flags: Jensen Is Back, But Things Have Changed",
-   "src": "SemiAnalysis",
-   "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
-   "t": "2026-12-05T01:14:58Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "added": "2026-12-05T02:13:56Z"
-  },
-  {
    "id": "nyt-china-artex-cia-fbi",
    "cat": "tech",
    "group": "ai-hacks",
@@ -684,6 +672,18 @@
    "col": 1,
    "card": "River moves 32,231 bitcoin out of exposed cold storage",
    "added": "2026-12-05T22:13:09Z"
+  },
+  {
+   "id": "op-scott-alexander-12060115",
+   "cat": "tech",
+   "h": "Scott Alexander: How Could AI Kill All Humans?",
+   "src": "Astral Codex Ten",
+   "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+   "t": "2026-12-06T01:15:05Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "added": "2026-12-06T02:13:35Z"
   }
  ],
  "quote": {
@@ -694,8 +694,8 @@
  },
  "meter": {
   "level": 3,
-  "score": 43,
-  "delta": -3,
+  "score": 41,
+  "delta": -2,
   "moves": [
    {
     "d": -1,
@@ -704,27 +704,26 @@
    }
   ],
   "contrib": {
-   "anthropic-openai-crypto-statement": 12.0,
+   "anthropic-openai-crypto-statement": 11.9,
    "bbg-old-btc-wallets-1-2b": 0.9,
    "theblock-binance-river-move-coins": 0.3,
    "coindesk-btc-42k-cascade": 0.2,
    "unchained-drake-ai-ecdlp": 0.1,
-   "axios-world-not-ending": -1.4,
-   "coindesk-btc-rebound-44600": -1.4,
+   "axios-world-not-ending": -1.3,
+   "coindesk-btc-rebound-44600": -1.3,
    "ft-labs-china-hackers": 0.4,
-   "cnbc-huang-alice-beijing-may": 1.0,
+   "cnbc-huang-alice-beijing-may": 0.9,
    "cnbc-nvidia-misses-10q": 0.1,
-   "cnbc-huang-uyghur-dont-know": 0.1,
-   "openai-smooth-poincare-false": 1.4,
-   "fbi-psa-super-intelligence-attacks": 6.8,
-   "nyt-china-artex-cia-fbi": 0.4,
-   "bbc-anthropic-investor-extinction": 1.2,
-   "bbg-mi6-ai-crisis-hotlines": 1.7,
-   "nbcba-polybuzz-google-suit": 0.6,
-   "f24-eu-nudifier-ban": -1.0,
-   "guardian-london-ai-march": 0.8,
-   "nature-anthropic-alpoge-poincare": 4.3,
-   "abc-norinco-robot-soldier": 4.8
+   "openai-smooth-poincare-false": 1.2,
+   "fbi-psa-super-intelligence-attacks": 6.2,
+   "nyt-china-artex-cia-fbi": 0.3,
+   "bbc-anthropic-investor-extinction": 1.1,
+   "bbg-mi6-ai-crisis-hotlines": 1.5,
+   "nbcba-polybuzz-google-suit": 0.5,
+   "f24-eu-nudifier-ban": -0.9,
+   "guardian-london-ai-march": 0.7,
+   "nature-anthropic-alpoge-poincare": 3.9,
+   "abc-norinco-robot-soldier": 4.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1399,13 +1398,17 @@
    {
     "t": "2026-12-06T01:13:55Z",
     "s": 43
+   },
+   {
+    "t": "2026-12-06T02:13:28Z",
+    "s": 41
    }
   ],
-  "at": "2026-12-06T01:13:55Z",
+  "at": "2026-12-06T02:13:28Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -18,
+   "delta": -24,
    "period": "in 24 hours",
    "line": [
     {
@@ -2079,6 +2082,10 @@
     {
      "t": "2026-12-06T01:13:55Z",
      "s": 43
+    },
+    {
+     "t": "2026-12-06T02:13:28Z",
+     "s": 41
     }
    ],
    "drivers": [
@@ -2088,92 +2095,87 @@
      "text": "Anthropic and OpenAI: our AIs found the encryption flaws"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "fbi-psa-super-intelligence-attacks",
      "text": "FBI: hackers using 'super intelligence' to automate attacks"
     },
     {
-     "d": -37,
+     "d": -42,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-norinco-robot-soldier": -0.4,
+   "anthropic-openai-crypto-statement": -0.1,
    "axios-world-not-ending": 0.1,
    "bbc-anthropic-investor-extinction": -0.1,
-   "bbg-eu-probes-agent-escapes": -0.3,
-   "bbg-mi6-ai-crisis-hotlines": -0.1,
-   "bbg-old-btc-wallets-1-2b": -0.1,
-   "cnbc-btc-below-50k": -0.1,
+   "bbg-mi6-ai-crisis-hotlines": -0.2,
+   "cnbc-huang-alice-beijing-may": -0.1,
    "cnbc-huang-uyghur-dont-know": -0.1,
    "coindesk-btc-rebound-44600": 0.1,
+   "f24-eu-nudifier-ban": 0.1,
    "fbi-psa-super-intelligence-attacks": -0.6,
-   "ft-labs-china-hackers": -0.1,
-   "guardian-london-ai-march": -0.2,
+   "guardian-london-ai-march": -0.1,
    "nature-anthropic-alpoge-poincare": -0.4,
-   "nbcba-polybuzz-google-suit": -0.2,
-   "openai-smooth-poincare-false": -0.1,
-   "theblock-binance-river-move-coins": -0.1
+   "nbcba-polybuzz-google-suit": -0.1,
+   "nyt-china-artex-cia-fbi": -0.1,
+   "openai-smooth-poincare-false": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": 4.8,
+   "abc-norinco-robot-soldier": 4.4,
    "airtrunk-japan-20bn": -0.1,
-   "anthropic-openai-crypto-statement": 12.0,
-   "axios-gop-impeachment-fear": -0.2,
-   "axios-world-not-ending": -1.4,
-   "bbc-anthropic-investor-extinction": 1.2,
-   "bbc-king-ai-ten-rules": 0.6,
+   "anthropic-openai-crypto-statement": 11.9,
+   "axios-gop-impeachment-fear": -0.1,
+   "axios-world-not-ending": -1.3,
+   "bbc-anthropic-investor-extinction": 1.1,
+   "bbc-king-ai-ten-rules": 0.5,
    "bbg-bukele-robot-dog-haiti": -0.3,
-   "bbg-eu-probes-agent-escapes": -4.1,
+   "bbg-eu-probes-agent-escapes": -3.3,
    "bbg-huang-clearance-november": -0.2,
-   "bbg-mi6-ai-crisis-hotlines": 1.7,
+   "bbg-mi6-ai-crisis-hotlines": 1.5,
    "bbg-old-btc-wallets-1-2b": 0.9,
-   "bbg-openai-revenue-north-star": -0.1,
-   "bbg-softbank-openai-targets": -0.8,
-   "bi-gates-bioterror-letter": -0.9,
+   "bbg-softbank-openai-targets": -0.7,
+   "bi-gates-bioterror-letter": -0.6,
    "bleeping-doordash-ai-breach": -0.2,
-   "chn-2nd-circuit-openai-dmca": -2.8,
-   "cnbc-ai-rout-nasdaq-dec4": -0.1,
-   "cnbc-btc-below-50k": -6.5,
-   "cnbc-huang-alice-beijing-may": 1.0,
+   "chn-2nd-circuit-openai-dmca": -2.0,
+   "cnbc-btc-below-50k": -5.2,
+   "cnbc-huang-alice-beijing-may": 0.9,
    "cnbc-huang-house-intel-dec10": -0.3,
-   "cnbc-huang-uyghur-dont-know": 0.1,
    "cnbc-kalshi-huang-odds": -0.1,
-   "cnbc-neoclouds-openai-20pct": -0.4,
-   "cnbc-nvidia-10q-delay": -0.1,
-   "cnbc-nvidia-misses-10q": -7.2,
-   "cnbc-oracle-below-100": -0.9,
-   "cnn-huang-q-clearance": -0.2,
+   "cnbc-neoclouds-openai-20pct": -0.3,
+   "cnbc-nvidia-misses-10q": -5.8,
+   "cnbc-oracle-below-100": -0.6,
+   "cnn-huang-q-clearance": -0.1,
    "coindesk-btc-42k-cascade": 0.2,
-   "coindesk-btc-rebound-44600": -1.4,
-   "coindesk-btc-tests-50k": -0.3,
-   "coindesk-eth-drops-focil": -0.3,
+   "coindesk-btc-rebound-44600": -1.3,
+   "coindesk-btc-tests-50k": -0.2,
+   "coindesk-eth-drops-focil": -0.2,
    "decrypt-stanchart-btc-halved": -0.3,
-   "f24-eu-nudifier-ban": -1.0,
-   "fbi-psa-super-intelligence-attacks": 6.8,
-   "ft-labs-china-hackers": -5.4,
+   "f24-eu-nudifier-ban": -0.9,
+   "fbi-psa-super-intelligence-attacks": 6.2,
+   "ft-labs-china-hackers": -4.3,
    "ft-labs-triggered-encryption-alarm": 0.1,
-   "guardian-london-ai-march": 0.8,
-   "ieee-claude-old-jailbreaks": -1.7,
-   "nature-anthropic-alpoge-poincare": 4.3,
-   "nbc-huang-transcript-122": -1.1,
-   "nbcba-polybuzz-google-suit": 0.6,
-   "nyt-china-artex-cia-fbi": 0.4,
+   "guardian-london-ai-march": 0.7,
+   "ieee-claude-old-jailbreaks": -1.3,
+   "nature-anthropic-alpoge-poincare": 3.9,
+   "nbc-huang-transcript-122": -0.8,
+   "nbcba-polybuzz-google-suit": 0.5,
+   "nyt-china-artex-cia-fbi": 0.3,
    "nyt-nsa-pause-crypto": -0.1,
-   "openai-smooth-poincare-false": 1.4,
-   "record-aba-ai-attack": -2.2,
-   "record-chrome-p256-distrust": -0.3,
-   "record-doj-ai-guidance": -0.4,
-   "record-nsa-ai-crypto": -0.8,
-   "semafor-task-force-deadlines": 0.2,
-   "tc-openai-50b-flat": -1.8,
-   "tc-openai-restricts-evaluators": -2.2,
+   "openai-smooth-poincare-false": -13.9,
+   "record-aba-ai-attack": -1.6,
+   "record-chrome-p256-distrust": -0.2,
+   "record-doj-ai-guidance": -0.3,
+   "record-nsa-ai-crypto": -0.7,
+   "semafor-task-force-deadlines": 0.1,
+   "tc-openai-50b-flat": -1.3,
+   "tc-openai-restricts-evaluators": -1.6,
    "theblock-binance-river-move-coins": 0.3,
-   "unchained-drake-ai-ecdlp": -0.9,
-   "variety-youtube-demonetize-ai-music": -0.9
+   "unchained-drake-ai-ecdlp": -0.7,
+   "variety-youtube-demonetize-ai-music": -0.7
   }
  },
  "state": {
@@ -2324,21 +2326,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:14 ET",
+   "asOf": "20:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 43170.0,
-     "chg": -3.2
+     "price": 43192.0,
+     "chg": -2.97
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1337.97,
-     "chg": -3.99
+     "price": 1337.36,
+     "chg": -3.69
     }
    ]
   },
@@ -2446,7 +2448,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:14 ET",
+   "asOf": "20:16 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2492,5 +2494,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T02:18:00Z"
+ "next": "2026-12-06T03:18:00Z"
 }
