@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-06T14:12:50Z",
+ "updated": "2026-12-06T15:15:23Z",
  "stories": [
+  {
+   "id": "axios-nsa-slow-down-ai",
+   "cat": "politics",
+   "lead": true,
+   "red": true,
+   "h": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...",
+   "sub": "The encryption firestorm has been 'brewing since SUMMER' in private talks, Axios reports",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+   "t": "2026-12-06T15:14:50Z",
+   "stack": [
+    "anthropic-openai-crypto-statement",
+    "axios-world-not-ending"
+   ],
+   "saga": "pq-crypto",
+   "img": {
+    "src": "img/nsa-headquarters.jpg",
+    "alt": "NSA headquarters at Fort Meade, Maryland",
+    "credit": "National Security Agency / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
+   },
+   "notldr": "Axios page blocked (403); story run from the feed headline and summary under the blocked-page rule",
+   "added": "2026-12-06T15:15:28Z"
+  },
+  {
+   "id": "abc-blanche-absolutely-no-evidence",
+   "cat": "politics",
+   "top": true,
+   "h": "AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia committed a crime...",
+   "src": "ABC News",
+   "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
+   "t": "2026-12-06T15:14:50Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "tldr": "Attorney General Todd Blanche told ABC's \"This Week\" that the Justice Department has no evidence Nvidia or CEO Jensen Huang committed a crime: \"absolutely not. We don't.\" ABC reports he said the department has multiple investigations into companies that might be violating export laws.",
+   "card": "Blanche: no evidence Huang or Nvidia committed a crime",
+   "added": "2026-12-06T15:15:28Z"
+  },
+  {
+   "id": "nbc-van-hollen-commerce-funds",
+   "cat": "politics",
+   "h": "Van Hollen 'ABSOLUTELY' ready to WITHHOLD Commerce funding over the Nvidia chip scandal... 'POLITICAL CORRUPTION in the White House'",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
+   "t": "2026-12-06T15:14:50Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "img": {
+    "src": "img/howard-lutnick.jpg",
+    "alt": "Commerce Secretary Howard Lutnick, whose handling of the Nvidia chips scandal Van Hollen criticised",
+    "credit": "Daniel Torok / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
+   },
+   "tldr": "Sen. Chris Van Hollen told NBC's \"Meet the Press\" he is \"absolutely\" prepared to withhold funding from the Commerce Department over Secretary Howard Lutnick's handling of the Nvidia chips scandal. He is set to chair the subcommittee overseeing Commerce funding when Democrats take the Senate majority in January.",
+   "col": 0,
+   "added": "2026-12-06T15:15:28Z"
+  },
+  {
+   "id": "ft-uk-reynolds-no-frontier-tests",
+   "cat": "politics",
+   "h": "UK business secretary REJECTS forcing AI labs to have models tested before release: 'COUNTER-PRODUCTIVE'...",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116",
+   "t": "2026-12-06T15:14:50Z",
+   "notldr": "FT page not opened (hard paywall); story run from the feed headline and summary under the blocked-page rule",
+   "col": 1,
+   "card": "UK minister rejects mandatory pre-release AI tests",
+   "added": "2026-12-06T15:15:28Z"
+  },
+  {
+   "id": "nyt-ai-toys-still-sold",
+   "cat": "quirky",
+   "h": "Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL them to keep them from kids, NYT finds",
+   "src": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
+   "t": "2026-12-06T15:14:50Z",
+   "notldr": "NYT page blocked; story run from the feed headline and summary under the blocked-page rule",
+   "col": 2,
+   "card": "AI plush toys still easy to buy, NYT finds",
+   "added": "2026-12-06T15:15:28Z"
+  },
   {
    "id": "bbg-china-police-ai-data-60pct",
    "cat": "politics",
@@ -16,38 +97,26 @@
   {
    "id": "anthropic-openai-crypto-statement",
    "cat": "tech",
-   "lead": true,
    "red": true,
    "h": "IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...",
-   "sub": "'Not an immediate threat to the public'... both labs RUSH their own post-quantum switch to the FIRST HALF of 2027",
    "src": "Anthropic",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "t": "2026-12-05T18:11:33Z",
    "label": "Company claim",
-   "stack": [
-    "coindesk-btc-rebound-44600",
-    "axios-world-not-ending"
-   ],
    "saga": "pq-crypto",
-   "img": {
-    "src": "img/nsa-headquarters.jpg",
-    "alt": "NSA headquarters at Fort Meade; the agency's Dec. 2 warning referred to the labs' findings",
-    "credit": "National Security Agency / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
-   },
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50775641",
-    "comments": 749
+    "comments": 782
    },
    "card": "Anthropic and OpenAI: our AIs found the encryption flaws",
    "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
    "added": "2026-12-05T18:14:34Z",
-   "ig": "Labs say their AIs found the crypto flaws"
+   "ig": "Labs say their AIs found the crypto flaws",
+   "shout": "LABS: OUR UNRELEASED AIs FOUND THE FLAWS"
   },
   {
    "id": "coindesk-btc-rebound-44600",
    "cat": "business",
-   "shout": "MIDDAY BITCOIN BOUNCE",
    "h": "Midday bounce: Bitcoin hit $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAYED the encryption threat...",
    "src": "CoinDesk",
    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
@@ -55,7 +124,8 @@
    "group": "btc-slide",
    "saga": "pq-crypto",
    "tldr": "Bitcoin rebounded to about $44,600 from a low near $41,400 after OpenAI and Anthropic said the newly found weaknesses in internet encryption are not an immediate threat, CoinDesk reports. It is still down roughly 25% for the week, with more than $4.48 billion in crypto positions liquidated over 24 hours.",
-   "added": "2026-12-05T18:14:34Z"
+   "added": "2026-12-05T18:14:34Z",
+   "col": 1
   },
   {
    "id": "axios-world-not-ending",
@@ -132,7 +202,7 @@
    "tldr": "Asked whether he knew of reports that China used Nvidia GPUs to train facial recognition software to identify Uyghurs, Jensen Huang said \"I don't know,\" according to the House transcript CNBC reviewed. He also could not say why Nvidia put Megaspeed on its no-sell list: \"nobody asked me.\"",
    "card": "Huang on Nvidia GPUs and Uyghur tracking: 'I don't know'",
    "added": "2026-12-05T14:14:54Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "cnbc-huang-alice-beijing-may",
@@ -397,19 +467,6 @@
    "added": "2026-12-04T17:14:17Z"
   },
   {
-   "id": "cnbc-ai-rout-nasdaq-dec4",
-   "cat": "business",
-   "h": "AI stocks ROUTED: Nasdaq SLIDES 2% as investors DUMP Nvidia... Broadcom and AMD DOWN 8%, CoreWeave 11%",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "t": "2026-12-04T16:11:46Z",
-   "group": "openai-revenue",
-   "card": "AI rout: Nasdaq down 2%, Nvidia 8%, CoreWeave 11%",
-   "tldr": "The Nasdaq slid 2.2% and the S&P 500 fell 1% Friday morning as investors moved out of AI stocks, CNBC reports. Nvidia dropped 8% on a report it will delay its 10-Q; Broadcom and AMD fell 8% and CoreWeave 11% after a WSJ report on OpenAI's revenue.",
-   "added": "2026-12-04T09:13:12Z",
-   "col": 0
-  },
-  {
    "id": "decrypt-stanchart-btc-halved",
    "cat": "business",
    "h": "Standard Chartered HALVES its Bitcoin forecasts over AI and QUANTUM risks... '$60,000' by year-end",
@@ -428,49 +485,6 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
    },
    "added": "2026-12-04T16:14:03Z"
-  },
-  {
-   "id": "cnbc-trump-nothing-criminal",
-   "cat": "politics",
-   "h": "Trump: 'I saw NOTHING CRIMINAL' in Huang's testimony... calls Lutnick subpoena 'SOMEWHAT INSULTING'",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-   "t": "2026-12-04T15:11:37Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "Trump: 'nothing criminal' in Huang testimony; end the hearings",
-   "tldr": "President Trump said Friday outside the White House that he \"saw nothing criminal, certainly\" in Nvidia CEO Jensen Huang's Senate testimony and wants the hearings to end so he can get back to work, CNBC reports. He called the Senate's Lutnick subpoena \"somewhat insulting\" before heading to TSMC's Arizona plant.",
-   "added": "2026-12-04T15:15:30Z",
-   "col": 0
-  },
-  {
-   "id": "coindesk-eth-drops-focil",
-   "cat": "tech",
-   "h": "Ethereum SHELVES the centerpiece of its 2027 upgrade... citing 'new classical attacks on cryptography from FRONTIER AI LABS'",
-   "src": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-   "t": "2026-12-04T15:11:37Z",
-   "group": "pq-crypto",
-   "saga": "pq-crypto",
-   "card": "Ethereum drops upgrade centerpiece over AI crypto-attack fears",
-   "tldr": "Ethereum developers agreed to drop FOCIL, an anti-censorship feature planned for the Hegot\u00e1 upgrade, after its proposers cited \"new classical attacks on cryptography from frontier AI labs,\" CoinDesk reports. Formal sign-off is expected next week; no agency or AI lab has named an affected algorithm.",
-   "col": 0,
-   "added": "2026-12-04T15:15:30Z"
-  },
-  {
-   "id": "record-chrome-p256-distrust",
-   "cat": "tech",
-   "red": true,
-   "h": "Chrome to DUMP P-256 encryption by MARCH 15... as Schneier's 'reliable source' says it's BROKEN",
-   "src": "The Record",
-   "url": "https://therecord.media/cryptography-google-chrome-security",
-   "t": "2026-12-04T14:20:00Z",
-   "group": "pq-crypto",
-   "saga": "pq-crypto",
-   "card": "Chrome to distrust P-256 by March 15 amid 'break' rumors",
-   "tldr": "Chrome will stop trusting certificate chains whose authorities sign with the P-256 elliptic curve from March 15, showing full-page warnings, The Record reports. Google cited the NSA's call for urgency; Bruce Schneier says a reliable source told him P-256 was broken, which is unconfirmed.",
-   "added": "2026-12-04T14:13:48Z",
-   "col": 0
   },
   {
    "id": "nyt-china-artex-cia-fbi",
@@ -523,18 +537,6 @@
    "col": 2,
    "card": "MI6 chief wants AI crisis hotlines with China",
    "added": "2026-12-05T09:13:32Z"
-  },
-  {
-   "id": "op-zvi-mowshowitz-12051416",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: AI Makes Breakthroughs in Cryptography",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
-   "t": "2026-12-05T14:16:10Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-05T15:14:31Z"
   },
   {
    "id": "bbg-old-btc-wallets-1-2b",
@@ -625,6 +627,18 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-06T06:13:11Z"
+  },
+  {
+   "id": "op-azeem-azhar-12061413",
+   "cat": "tech",
+   "h": "Azeem Azhar: \ud83d\udd2e The internet under attack; the first month above 2\u00b0C & human-robot love++",
+   "src": "Exponential View",
+   "url": "https://www.exponentialview.co/p/ev-613",
+   "t": "2026-12-06T14:13:58Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-06T15:15:28Z"
   }
  ],
  "quote": {
@@ -634,32 +648,43 @@
   "day": "2026-12-05"
  },
  "meter": {
-  "level": 2,
-  "score": 26,
-  "delta": -1,
-  "moves": [],
+  "level": 3,
+  "score": 49,
+  "delta": 23,
+  "moves": [
+   {
+    "d": 26,
+    "why": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...",
+    "id": "axios-nsa-slow-down-ai"
+   },
+   {
+    "d": -11,
+    "why": "LABS: OUR UNRELEASED AIs FOUND THE FLAWS",
+    "id": "anthropic-openai-crypto-statement"
+   },
+   {
+    "d": 6,
+    "why": "Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL...",
+    "id": "nyt-ai-toys-still-sold"
+   }
+  ],
   "contrib": {
-   "bbg-mi6-ai-crisis-hotlines": 0.4,
-   "anthropic-openai-crypto-statement": 11.1,
-   "bbg-old-btc-wallets-1-2b": 0.3,
-   "nature-anthropic-alpoge-poincare": 1.1,
-   "abc-norinco-robot-soldier": 1.3,
-   "fbi-psa-super-intelligence-attacks": 1.8,
-   "bbg-china-police-ai-data-60pct": 1.5,
-   "f24-eu-nudifier-ban": -0.3,
-   "coindesk-btc-rebound-44600": -0.4,
-   "axios-world-not-ending": -0.4
+   "axios-nsa-slow-down-ai": 25.8,
+   "bbg-old-btc-wallets-1-2b": 0.1,
+   "nature-anthropic-alpoge-poincare": 0.8,
+   "abc-norinco-robot-soldier": 0.9,
+   "fbi-psa-super-intelligence-attacks": 1.2,
+   "bbg-china-police-ai-data-60pct": 0.9,
+   "abc-blanche-absolutely-no-evidence": 2.0,
+   "nbc-van-hollen-commerce-funds": 0.5,
+   "ft-uk-reynolds-no-frontier-tests": 2.0,
+   "nyt-ai-toys-still-sold": 5.9,
+   "f24-eu-nudifier-ban": -0.2,
+   "coindesk-btc-rebound-44600": -0.3,
+   "axios-world-not-ending": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T14:14:15Z",
-    "s": 43
-   },
-   {
-    "t": "2026-11-29T15:14:42Z",
-    "s": 41
-   },
    {
     "t": "2026-11-29T16:13:14Z",
     "s": 40
@@ -1327,23 +1352,19 @@
    {
     "t": "2026-12-06T14:12:50Z",
     "s": 26
+   },
+   {
+    "t": "2026-12-06T15:15:14Z",
+    "s": 49
    }
   ],
-  "at": "2026-12-06T14:12:50Z",
+  "at": "2026-12-06T15:15:14Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -25,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T14:14:15Z",
-     "s": 43
-    },
-    {
-     "t": "2026-11-29T15:14:42Z",
-     "s": 41
-    },
     {
      "t": "2026-11-29T16:13:14Z",
      "s": 40
@@ -2011,59 +2032,78 @@
     {
      "t": "2026-12-06T14:12:50Z",
      "s": 26
+    },
+    {
+     "t": "2026-12-06T15:15:14Z",
+     "s": 49
     }
    ],
    "drivers": [
     {
-     "d": 11,
-     "id": "anthropic-openai-crypto-statement",
-     "text": "Anthropic and OpenAI: our AIs found the encryption flaws"
+     "d": 26,
+     "id": "axios-nsa-slow-down-ai",
+     "text": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI"
     },
     {
-     "d": 2,
-     "id": "fbi-psa-super-intelligence-attacks",
-     "text": "FBI: hackers using 'super intelligence' to automate attacks"
+     "d": 6,
+     "id": "nyt-ai-toys-still-sold",
+     "text": "AI plush toys still easy to buy, NYT finds"
     },
     {
-     "d": -38,
+     "d": -34,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-norinco-robot-soldier": -0.1,
-   "bbg-china-police-ai-data-60pct": -0.4,
-   "bbg-mi6-ai-crisis-hotlines": -0.1,
-   "fbi-psa-super-intelligence-attacks": -0.2,
-   "nature-anthropic-alpoge-poincare": -0.2
+   "abc-blanche-absolutely-no-evidence": 2.0,
+   "abc-norinco-robot-soldier": -0.4,
+   "anthropic-openai-crypto-statement": -11.1,
+   "axios-nsa-slow-down-ai": 25.8,
+   "axios-world-not-ending": 0.1,
+   "bbg-china-police-ai-data-60pct": -0.6,
+   "bbg-mi6-ai-crisis-hotlines": -0.4,
+   "bbg-old-btc-wallets-1-2b": -0.2,
+   "coindesk-btc-rebound-44600": 0.1,
+   "f24-eu-nudifier-ban": 0.1,
+   "fbi-psa-super-intelligence-attacks": -0.6,
+   "ft-uk-reynolds-no-frontier-tests": 2.0,
+   "nature-anthropic-alpoge-poincare": -0.3,
+   "nbc-van-hollen-commerce-funds": 0.5,
+   "nyt-ai-toys-still-sold": 5.9
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": 1.3,
-   "anthropic-openai-crypto-statement": 11.1,
-   "axios-world-not-ending": -0.4,
-   "bbc-anthropic-investor-extinction": -4.1,
+   "abc-blanche-absolutely-no-evidence": 2.0,
+   "abc-norinco-robot-soldier": 0.9,
+   "axios-nsa-slow-down-ai": 25.8,
+   "axios-world-not-ending": -0.3,
+   "bbc-anthropic-investor-extinction": -3.7,
    "bbc-king-ai-ten-rules": 0.2,
-   "bbg-china-police-ai-data-60pct": 1.5,
-   "bbg-eu-probes-agent-escapes": -1.0,
-   "bbg-mi6-ai-crisis-hotlines": -5.4,
-   "bbg-old-btc-wallets-1-2b": 0.3,
-   "cnbc-btc-below-50k": -0.2,
-   "cnbc-huang-alice-beijing-may": -0.8,
-   "cnbc-huang-uyghur-dont-know": -6.2,
+   "bbg-china-police-ai-data-60pct": 0.9,
+   "bbg-eu-probes-agent-escapes": -0.9,
+   "bbg-mi6-ai-crisis-hotlines": -5.2,
+   "bbg-old-btc-wallets-1-2b": 0.1,
+   "cnbc-btc-below-50k": -0.1,
+   "cnbc-huang-alice-beijing-may": -0.7,
+   "cnbc-huang-uyghur-dont-know": -4.9,
    "cnbc-neoclouds-openai-20pct": -0.4,
    "cnbc-nvidia-misses-10q": -0.2,
-   "coindesk-btc-42k-cascade": -5.7,
-   "coindesk-btc-rebound-44600": -0.4,
+   "coindesk-btc-42k-cascade": -5.1,
+   "coindesk-btc-rebound-44600": -0.3,
    "coindesk-eth-drops-focil": -0.1,
    "decrypt-stanchart-btc-halved": -0.1,
-   "f24-eu-nudifier-ban": -0.3,
-   "fbi-psa-super-intelligence-attacks": 1.8,
-   "ft-labs-china-hackers": -1.5,
-   "nature-anthropic-alpoge-poincare": 1.1,
-   "nyt-china-artex-cia-fbi": -5.1,
-   "openai-smooth-poincare-false": -4.6,
+   "f24-eu-nudifier-ban": 2.4,
+   "fbi-psa-super-intelligence-attacks": 1.2,
+   "ft-labs-china-hackers": -1.3,
+   "ft-uk-reynolds-no-frontier-tests": 2.0,
+   "nature-anthropic-alpoge-poincare": 0.8,
+   "nbc-van-hollen-commerce-funds": 0.5,
+   "nbcba-polybuzz-google-suit": -6.2,
+   "nyt-ai-toys-still-sold": 5.9,
+   "nyt-china-artex-cia-fbi": -4.6,
+   "openai-smooth-poincare-false": -4.2,
    "record-chrome-p256-distrust": -0.1,
    "unchained-drake-ai-ecdlp": -0.5
   }
@@ -2216,21 +2256,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:13 ET",
+   "asOf": "10:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46606.0,
-     "chg": 13.07
+     "price": 46056.0,
+     "chg": 8.59
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1431.95,
-     "chg": 13.36
+     "price": 1428.23,
+     "chg": 10.14
     }
    ]
   },
@@ -2338,7 +2378,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:13 ET",
+   "asOf": "10:15 ET",
    "items": [
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2375,7 +2415,7 @@
      "q": "Will P vs BQP be solved by...?",
      "lead": "Dec 31, 2027",
      "p": 30,
-     "chg": 0,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
      "v24": 49337
@@ -2384,5 +2424,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T15:18:00Z"
+ "next": "2026-12-06T16:18:00Z"
 }
