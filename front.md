@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 13:15 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 6, 2026, 13:15 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: Congress Roasts Jensen Huang](https://thezvi.substack.com/p/congress-roasts-jensen-huang) (Zvi Mowshowitz · Opinion)
 - [Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811) (The Block)
 - [Bitcoin's 'FEAR GAUGE' SMASHES its FTX-crash record... crash protection costs the MOST since 2022](https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week) (CoinDesk)
 - [Blanche on Face the Nation: if anyone at Nvidia committed a crime, 'whether it's their CEO or someone lower, they WILL BE CHARGED'... 17 already charged over exports](https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/) (CBS News)
@@ -28,7 +29,6 @@ Updated Sunday, December 6, 2026, 13:15 ET. Every headline links to the original
 - [Scott Aaronson: BQP lives another day!](https://scottaaronson.blog/?p=10454) (Shtetl-Optimized · Opinion)
 - [Scott Alexander: How Could AI Kill All Humans?](https://www.astralcodexten.com/p/how-could-ai-kill-all-humans) (Astral Codex Ten · Opinion)
 - [River MOVES 32,231 BITCOIN out of exposed cold storage... BINANCE shifts its wallets too](https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786) (The Block)
-- [Brian Merchant: “I feel like refusal is my only option at this point.” A new report reveals the state of AI in higher ed](https://www.bloodinthemachine.com/p/i-feel-like-refusal-is-my-only-option) (Blood in the Machine · Opinion)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
 - [Midday bounce: Bitcoin hit $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAYED the encryption threat...](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat) (CoinDesk)
 - ['The world is not ending': U.S. and AI labs COORDINATE to quell encryption fears, Axios reports...](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears) (Axios)
@@ -54,26 +54,23 @@ Updated Sunday, December 6, 2026, 13:15 ET. Every headline links to the original
 - [Anthropic and OpenAI VULNERABLE to CHINESE STATE HACKERS, FT says... reviews found they LACK protection against MODEL-WEIGHT theft](https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3) (Financial Times)
 - [OpenAI's own chosen safety tester cries foul: its review was cut to 'ONE PART OF ONE MODEL'S TRAINING,' Apollo exec says...](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) (TechCrunch)
 - ['AI-POWERED MALICIOUS ACTIVITY' knocks the American Bar Association offline for 10 DAYS...](https://therecord.media/american-bar-extended-website-outage-ai-attacks) (The Record)
-- [Huang HELD a high-level SECURITY CLEARANCE until NOVEMBER, a senior lawmaker says... Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says) (Bloomberg)
-- [OpenAI memo tells staff: REVENUE is now the 'NORTH STAR' before the IPO... not user growth, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo) (Bloomberg)
-- [Claude STILL falls for OLD JAILBREAKS Anthropic marked 'RESOLVED'... 'word for word,' researcher claims](https://spectrum.ieee.org/anthropic-ipo-security) (IEEE Spectrum · Not yet verified)
 
 ## Quote of the Day
 
-> “I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it.”
-> — Jaan Tallinn, Skype co-founder and Anthropic investor, telling the BBC he expects human extinction without action to keep AI under human control ([source](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o))
+> “If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged.”
+> — Attorney General Todd Blanche, on CBS's "Face the Nation," on whether Jensen Huang or Nvidia could face charges over chips reaching China ([source](https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), down 17 in 24 hours.**
+How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 16 in 24 hours.**
 
 What moved it:
 
 - Ethereum Foundation: treat BN254 curve as insecure (+19)
 - Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI (+4)
-- Older stories cooling off (-40)
+- Older stories cooling off (-39)
 
-Last 24 hours: 53 at 16:13 ET, 46 at 19:12 ET, 39 at 22:13 ET, 34 at 01:13 ET, 33 at 04:12 ET, 28 at 07:14 ET, 49 at 10:15 ET, 43 at 13:15 ET.
+Last 24 hours: 57 at 14:15 ET, 51 at 17:12 ET, 43 at 20:13 ET, 37 at 23:12 ET, 38 at 02:12 ET, 32 at 05:12 ET, 27 at 08:12 ET, 47 at 11:13 ET, 41 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
