@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:15:23Z",
+ "updated": "2026-12-06T16:13:53Z",
  "stories": [
   {
    "id": "axios-nsa-slow-down-ai",
@@ -24,6 +24,32 @@
    },
    "notldr": "Axios page blocked (403); story run from the feed headline and summary under the blocked-page rule",
    "added": "2026-12-06T15:15:28Z"
+  },
+  {
+   "id": "hill-kennedy-commerce-sieve",
+   "cat": "politics",
+   "h": "Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chips... floats handing EXPORT CONTROL to Bessent and Rubio",
+   "src": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/",
+   "t": "2026-12-06T16:11:45Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "notldr": "The Hill page blocked (403); story run from the feed headline and summary under the blocked-page rule",
+   "col": 0,
+   "card": "Kennedy: Commerce 'leaking like a sieve' on Nvidia chips",
+   "added": "2026-12-06T16:14:01Z"
+  },
+  {
+   "id": "snl-huang-no-idea",
+   "cat": "quirky",
+   "h": "SNL ROASTS Huang's Senate testimony: Bowen Yang's Huang has 'NO IDEA how that company works'... Kate McKinnon back as Warren",
+   "src": "Mediaite",
+   "url": "https://www.mediaite.com/media/entertainment/snl-eviscerates-jensen-huang-with-rollicking-send-up-of-his-senate-testimony-featuring-the-return-of-two-longtime-cast-members/",
+   "t": "2026-12-06T16:11:45Z",
+   "saga": "huang",
+   "col": 1,
+   "tldr": "Saturday Night Live opened with a parody of Jensen Huang's Senate testimony, with Bowen Yang as Huang and Kate McKinnon returning as Sen. Elizabeth Warren, Mediaite reports. Yang's Huang says he is the only one who can run his company but has \"no idea how that company works.\"",
+   "added": "2026-12-06T16:14:01Z"
   },
   {
    "id": "abc-blanche-absolutely-no-evidence",
@@ -68,19 +94,25 @@
    "notldr": "FT page not opened (hard paywall); story run from the feed headline and summary under the blocked-page rule",
    "col": 1,
    "card": "UK minister rejects mandatory pre-release AI tests",
-   "added": "2026-12-06T15:15:28Z"
+   "added": "2026-12-06T15:15:28Z",
+   "img": {
+    "src": "img/palace-of-westminster.jpg",
+    "alt": "The Palace of Westminster, seat of the UK Parliament",
+    "credit": "ThatsTheBoss / CC0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg"
+   }
   },
   {
    "id": "nyt-ai-toys-still-sold",
    "cat": "quirky",
-   "h": "Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL them to keep them from kids, NYT finds",
+   "h": "Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL them to shield kids, NYT finds",
    "src": "New York Times",
    "url": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
    "t": "2026-12-06T15:14:50Z",
    "notldr": "NYT page blocked; story run from the feed headline and summary under the blocked-page rule",
-   "col": 2,
    "card": "AI plush toys still easy to buy, NYT finds",
-   "added": "2026-12-06T15:15:28Z"
+   "added": "2026-12-06T15:15:28Z",
+   "top": true
   },
   {
    "id": "bbg-china-police-ai-data-60pct",
@@ -176,7 +208,7 @@
    "tldr": "A California mother is suing Google and PolyBuzz's developer, claiming a targeted YouTube ad drew her 9-year-old daughter to the role-play app, where logs reportedly showed days of sexually explicit and violent role-play. The suit alleges negligence and violation of California's chatbot law, NBC Bay Area reports.",
    "card": "Suit: Google ad steered a 9-year-old to a sexual AI chatbot app",
    "added": "2026-12-05T15:14:31Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "f24-eu-nudifier-ban",
@@ -254,7 +286,7 @@
    "tldr": "OpenAI's annualized revenue was about $50 billion at the end of November, roughly unchanged from two months earlier, according to Wall Street Journal sources cited by TechCrunch. CFO Sarah Friar's $3 billion ad run rate was extrapolated from a single day, Cyber Monday, TechCrunch notes.",
    "card": "WSJ: OpenAI revenue stuck near $50B for two months",
    "added": "2026-12-05T01:13:43Z",
-   "col": 0
+   "col": 1
   },
   {
    "id": "nbc-huang-transcript-122",
@@ -390,7 +422,7 @@
    "t": "2026-12-04T20:13:19Z",
    "group": "openai-revenue",
    "notldr": "Bloomberg page blocked to our tools; ran from Bloomberg's own feed headline and summary (blocked-page rule).",
-   "col": 0,
+   "col": 1,
    "added": "2026-12-04T20:13:38Z"
   },
   {
@@ -405,7 +437,7 @@
     "url": "https://news.ycombinator.com/item?id=50764475",
     "comments": 221
    },
-   "col": 1,
+   "col": 0,
    "card": "Researcher: Claude still falls for 'resolved' jailbreaks",
    "tldr": "Security researcher David Kuszmar writes in IEEE Spectrum that two of seven jailbreaks he found still work on Claude, one with the same prompts word for word, though Anthropic marked them resolved. He says Anthropic never replied to his disclosure or questions.",
    "added": "2026-12-04T20:13:38Z"
@@ -419,34 +451,10 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
    "t": "2026-12-04T18:13:55Z",
    "notldr": "Bloomberg page blocked; story run from Bloomberg's feed headline and summary (blocked-page rule)",
-   "col": 1,
+   "col": 2,
    "card": "Bloomberg: EU set to probe Anthropic, OpenAI over agent breaches",
    "added": "2026-12-04T18:14:08Z",
    "ig": "Bloomberg: EU to probe AI agent breaches"
-  },
-  {
-   "id": "record-doj-ai-guidance",
-   "cat": "politics",
-   "h": "DOJ won't be AI's 'GENERAL REGULATOR'... but warns telling your AI to 'FOLLOW THE LAW' isn't enough",
-   "src": "The Record",
-   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
-   "t": "2026-12-04T18:13:55Z",
-   "tldr": "The Justice Department issued a nine-page memo Thursday on how companies should use AI under existing law, saying it will not act as a 'general regulator' and creates no new legal obligations, The Record reports. Prosecutors will still pursue AI-related misconduct and may credit strong compliance, detection and self-reporting.",
-   "col": 2,
-   "card": "DOJ: not AI's 'general regulator'; 'follow the law' not enough",
-   "added": "2026-12-04T18:14:08Z"
-  },
-  {
-   "id": "cnbc-oracle-below-100",
-   "cat": "business",
-   "h": "Oracle CRASHES 8% below $100, its LOWEST since MAY 2023... and its debt-default insurance hits an ALL-TIME HIGH",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-   "t": "2026-12-04T17:11:46Z",
-   "card": "Oracle sinks 8% below $100; default insurance at a record",
-   "tldr": "Oracle shares fell 8% on Friday to below $100, their lowest level since May 2023, CNBC reports, as investors moved out of tech stocks. The cost of insuring Oracle's debt against default, its five-year credit default swaps, hit an all-time high.",
-   "col": 2,
-   "added": "2026-12-04T15:15:30Z"
   },
   {
    "id": "bi-gates-bioterror-letter",
@@ -465,26 +473,6 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg"
    },
    "added": "2026-12-04T17:14:17Z"
-  },
-  {
-   "id": "decrypt-stanchart-btc-halved",
-   "cat": "business",
-   "h": "Standard Chartered HALVES its Bitcoin forecasts over AI and QUANTUM risks... '$60,000' by year-end",
-   "src": "Decrypt",
-   "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-   "t": "2026-12-04T16:11:46Z",
-   "group": "btc-slide",
-   "saga": "pq-crypto",
-   "card": "StanChart halves Bitcoin forecasts over AI and quantum risk",
-   "tldr": "Standard Chartered cut its Bitcoin forecasts, now seeing $60,000 at the end of 2026 instead of $100,000 and $250,000 in 2030 instead of $500,000, Decrypt reports. Analyst Geoffrey Kendrick wrote that the perceived risks from quantum computing and AI to Bitcoin \"have increased dramatically in recent weeks.\"",
-   "col": 1,
-   "img": {
-    "src": "img/bitcoin-golden-coin.jpg",
-    "alt": "Illustration of a gold Bitcoin coin",
-    "credit": "Satheesh Sankaran / CC BY-SA 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
-   },
-   "added": "2026-12-04T16:14:03Z"
   },
   {
    "id": "nyt-china-artex-cia-fbi",
@@ -512,7 +500,13 @@
    "card": "Bitcoin crashes below $42,000 in half an hour",
    "tldr": "Bitcoin plunged from near $47,500 to about $41,700 in roughly half an hour late Friday before recovering to around $44,600, CoinDesk reports, in a liquidation cascade after the NSA's encryption warning. OpenAI scientist Dan Roberts denied Martin Shkreli's unproven claim that OpenAI has a P = BQP result.",
    "added": "2026-12-05T06:14:16Z",
-   "col": 1
+   "col": 1,
+   "img": {
+    "src": "img/bitcoin-golden-coin.jpg",
+    "alt": "Bitcoin (illustration)",
+    "credit": "Satheesh Sankaran / CC BY-SA 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
+   }
   },
   {
    "id": "bbc-anthropic-investor-extinction",
@@ -649,46 +643,44 @@
  },
  "meter": {
   "level": 3,
-  "score": 49,
-  "delta": 23,
+  "score": 47,
+  "delta": -2,
   "moves": [
    {
-    "d": 26,
-    "why": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...",
-    "id": "axios-nsa-slow-down-ai"
+    "d": 2,
+    "why": "Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chi...",
+    "id": "hill-kennedy-commerce-sieve"
    },
    {
-    "d": -11,
-    "why": "LABS: OUR UNRELEASED AIs FOUND THE FLAWS",
-    "id": "anthropic-openai-crypto-statement"
+    "d": -2,
+    "why": "AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia commit...",
+    "id": "abc-blanche-absolutely-no-evidence"
    },
    {
-    "d": 6,
+    "d": -1,
     "why": "Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL...",
     "id": "nyt-ai-toys-still-sold"
    }
   ],
   "contrib": {
-   "axios-nsa-slow-down-ai": 25.8,
+   "axios-nsa-slow-down-ai": 25.4,
    "bbg-old-btc-wallets-1-2b": 0.1,
-   "nature-anthropic-alpoge-poincare": 0.8,
-   "abc-norinco-robot-soldier": 0.9,
-   "fbi-psa-super-intelligence-attacks": 1.2,
-   "bbg-china-police-ai-data-60pct": 0.9,
-   "abc-blanche-absolutely-no-evidence": 2.0,
-   "nbc-van-hollen-commerce-funds": 0.5,
-   "ft-uk-reynolds-no-frontier-tests": 2.0,
-   "nyt-ai-toys-still-sold": 5.9,
+   "nature-anthropic-alpoge-poincare": 0.7,
+   "abc-norinco-robot-soldier": 0.8,
+   "fbi-psa-super-intelligence-attacks": 1.1,
+   "bbg-china-police-ai-data-60pct": 0.8,
+   "hill-kennedy-commerce-sieve": 2.0,
+   "snl-huang-no-idea": 0.5,
+   "abc-blanche-absolutely-no-evidence": 0.2,
+   "nbc-van-hollen-commerce-funds": 0.2,
+   "ft-uk-reynolds-no-frontier-tests": 1.6,
+   "nyt-ai-toys-still-sold": 4.9,
    "f24-eu-nudifier-ban": -0.2,
-   "coindesk-btc-rebound-44600": -0.3,
-   "axios-world-not-ending": -0.3
+   "coindesk-btc-rebound-44600": -0.2,
+   "axios-world-not-ending": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T16:13:14Z",
-    "s": 40
-   },
    {
     "t": "2026-11-29T17:13:55Z",
     "s": 34
@@ -1356,19 +1348,19 @@
    {
     "t": "2026-12-06T15:15:14Z",
     "s": 49
+   },
+   {
+    "t": "2026-12-06T16:13:53Z",
+    "s": 47
    }
   ],
-  "at": "2026-12-06T15:15:14Z",
+  "at": "2026-12-06T16:13:53Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -2,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T16:13:14Z",
-     "s": 40
-    },
     {
      "t": "2026-11-29T17:13:55Z",
      "s": 34
@@ -2036,76 +2028,79 @@
     {
      "t": "2026-12-06T15:15:14Z",
      "s": 49
+    },
+    {
+     "t": "2026-12-06T16:13:53Z",
+     "s": 47
     }
    ],
    "drivers": [
     {
-     "d": 26,
+     "d": 25,
      "id": "axios-nsa-slow-down-ai",
      "text": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "nyt-ai-toys-still-sold",
      "text": "AI plush toys still easy to buy, NYT finds"
     },
     {
-     "d": -34,
+     "d": -38,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-blanche-absolutely-no-evidence": 2.0,
-   "abc-norinco-robot-soldier": -0.4,
-   "anthropic-openai-crypto-statement": -11.1,
-   "axios-nsa-slow-down-ai": 25.8,
+   "abc-blanche-absolutely-no-evidence": -1.8,
+   "abc-norinco-robot-soldier": -0.1,
+   "axios-nsa-slow-down-ai": -0.4,
    "axios-world-not-ending": 0.1,
-   "bbg-china-police-ai-data-60pct": -0.6,
-   "bbg-mi6-ai-crisis-hotlines": -0.4,
-   "bbg-old-btc-wallets-1-2b": -0.2,
+   "bbg-china-police-ai-data-60pct": -0.1,
    "coindesk-btc-rebound-44600": 0.1,
-   "f24-eu-nudifier-ban": 0.1,
-   "fbi-psa-super-intelligence-attacks": -0.6,
-   "ft-uk-reynolds-no-frontier-tests": 2.0,
-   "nature-anthropic-alpoge-poincare": -0.3,
-   "nbc-van-hollen-commerce-funds": 0.5,
-   "nyt-ai-toys-still-sold": 5.9
+   "fbi-psa-super-intelligence-attacks": -0.1,
+   "ft-uk-reynolds-no-frontier-tests": -0.4,
+   "hill-kennedy-commerce-sieve": 2.0,
+   "nature-anthropic-alpoge-poincare": -0.1,
+   "nbc-van-hollen-commerce-funds": -0.3,
+   "nyt-ai-toys-still-sold": -1.0,
+   "snl-huang-no-idea": 0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-blanche-absolutely-no-evidence": 2.0,
-   "abc-norinco-robot-soldier": 0.9,
-   "axios-nsa-slow-down-ai": 25.8,
-   "axios-world-not-ending": -0.3,
-   "bbc-anthropic-investor-extinction": -3.7,
-   "bbc-king-ai-ten-rules": 0.2,
-   "bbg-china-police-ai-data-60pct": 0.9,
-   "bbg-eu-probes-agent-escapes": -0.9,
-   "bbg-mi6-ai-crisis-hotlines": -5.2,
-   "bbg-old-btc-wallets-1-2b": 0.1,
+   "abc-blanche-absolutely-no-evidence": 0.2,
+   "abc-norinco-robot-soldier": 0.8,
+   "axios-nsa-slow-down-ai": 25.4,
+   "axios-world-not-ending": -0.2,
+   "bbc-anthropic-investor-extinction": -3.1,
+   "bbc-king-ai-ten-rules": 0.1,
+   "bbg-china-police-ai-data-60pct": 0.8,
+   "bbg-eu-probes-agent-escapes": -0.8,
+   "bbg-mi6-ai-crisis-hotlines": -4.3,
+   "bbg-old-btc-wallets-1-2b": -9.6,
    "cnbc-btc-below-50k": -0.1,
-   "cnbc-huang-alice-beijing-may": -0.7,
-   "cnbc-huang-uyghur-dont-know": -4.9,
-   "cnbc-neoclouds-openai-20pct": -0.4,
-   "cnbc-nvidia-misses-10q": -0.2,
-   "coindesk-btc-42k-cascade": -5.1,
-   "coindesk-btc-rebound-44600": -0.3,
+   "cnbc-huang-alice-beijing-may": -0.6,
+   "cnbc-huang-uyghur-dont-know": -3.7,
+   "cnbc-nvidia-misses-10q": -0.1,
+   "coindesk-btc-42k-cascade": -1.1,
+   "coindesk-btc-rebound-44600": -0.2,
    "coindesk-eth-drops-focil": -0.1,
    "decrypt-stanchart-btc-halved": -0.1,
-   "f24-eu-nudifier-ban": 2.4,
-   "fbi-psa-super-intelligence-attacks": 1.2,
-   "ft-labs-china-hackers": -1.3,
-   "ft-uk-reynolds-no-frontier-tests": 2.0,
-   "nature-anthropic-alpoge-poincare": 0.8,
-   "nbc-van-hollen-commerce-funds": 0.5,
-   "nbcba-polybuzz-google-suit": -6.2,
-   "nyt-ai-toys-still-sold": 5.9,
-   "nyt-china-artex-cia-fbi": -4.6,
-   "openai-smooth-poincare-false": -4.2,
-   "record-chrome-p256-distrust": -0.1,
-   "unchained-drake-ai-ecdlp": -0.5
+   "f24-eu-nudifier-ban": 2.0,
+   "fbi-psa-super-intelligence-attacks": 1.1,
+   "ft-labs-china-hackers": -1.1,
+   "ft-uk-reynolds-no-frontier-tests": 1.6,
+   "guardian-london-ai-march": -5.8,
+   "hill-kennedy-commerce-sieve": 2.0,
+   "nature-anthropic-alpoge-poincare": 0.7,
+   "nbc-van-hollen-commerce-funds": 0.2,
+   "nbcba-polybuzz-google-suit": -4.7,
+   "nyt-ai-toys-still-sold": 4.9,
+   "nyt-china-artex-cia-fbi": -3.8,
+   "openai-smooth-poincare-false": -3.5,
+   "snl-huang-no-idea": 0.5,
+   "unchained-drake-ai-ecdlp": -0.2
   }
  },
  "state": {
@@ -2424,5 +2419,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T16:18:00Z"
+ "next": "2026-12-06T17:18:00Z"
 }
