@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:14:06Z",
+ "updated": "2026-12-06T22:13:42Z",
  "stories": [
   {
    "id": "reuters-nsa-crypto-clearances",
@@ -73,8 +73,8 @@
    "saga": "pq-crypto",
    "card": "Bitcoin's fear gauge smashes its FTX-crash record",
    "tldr": "Bitcoin's implied volatility index, BVIV, hit a record 146.56% on Saturday, above the 112% peak during the FTX collapse in 2022, CoinDesk reports, amid encryption security fears. Bitcoin hit about $41,000 Saturday and traded near $44,900 on Sunday.",
-   "col": 1,
-   "added": "2026-12-06T18:15:30Z"
+   "added": "2026-12-06T18:15:30Z",
+   "top": true
   },
   {
    "id": "axios-nsa-slow-down-ai",
@@ -273,8 +273,8 @@
    "t": "2026-12-05T21:11:40Z",
    "card": "FBI: hackers using 'super intelligence' to automate attacks",
    "tldr": "The FBI says that since at least October 2026, malicious cyber actors have run what it calls super intelligence-enabled campaigns against critical infrastructure sectors, including government and law enforcement. It names the ARTEX framework as one example of largely automated attacks and lists 102 IP addresses to check.",
-   "top": true,
-   "added": "2026-12-05T21:13:46Z"
+   "added": "2026-12-05T21:13:46Z",
+   "col": 1
   },
   {
    "id": "nbcba-polybuzz-google-suit",
@@ -449,31 +449,6 @@
    "added": "2026-12-04T21:14:34Z"
   },
   {
-   "id": "tc-openai-restricts-evaluators",
-   "cat": "tech",
-   "h": "OpenAI's own chosen safety tester cries foul: its review was cut to 'ONE PART OF ONE MODEL'S TRAINING,' Apollo exec says...",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "t": "2026-12-04T21:14:09Z",
-   "tldr": "Apollo Research, one of the outside evaluators OpenAI invited to test whether its models secretly work against their developers, says OpenAI has limited its assessment to \"one part of one model's training,\" TechCrunch reports. Safety group Nightingale says Apollo will probably be unable to reach a conclusion.",
-   "col": 2,
-   "card": "OpenAI's safety tester says its review was boxed in",
-   "added": "2026-12-04T21:14:34Z"
-  },
-  {
-   "id": "record-aba-ai-attack",
-   "cat": "tech",
-   "group": "ai-hacks",
-   "h": "'AI-POWERED MALICIOUS ACTIVITY' knocks the American Bar Association offline for 10 DAYS...",
-   "src": "The Record",
-   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-   "t": "2026-12-04T21:14:09Z",
-   "tldr": "The American Bar Association's website has been down since November 24 because of \"a high volume of AI-powered malicious activity,\" The Record reports, and the ABA has no time frame for restoring it. The group, with 150,000 paying members, would not say whether data was breached or a ransom demanded.",
-   "card": "'AI-powered' attack keeps US bar group offline 10 days",
-   "added": "2026-12-04T21:14:34Z",
-   "col": 1
-  },
-  {
    "id": "nyt-china-artex-cia-fbi",
    "cat": "tech",
    "group": "ai-hacks",
@@ -642,56 +617,40 @@
  },
  "meter": {
   "level": 3,
-  "score": 49,
-  "delta": 6,
+  "score": 45,
+  "delta": -4,
   "moves": [
    {
-    "d": 26,
-    "why": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuter...",
-    "id": "reuters-nsa-crypto-clearances"
-   },
-   {
-    "d": -14,
+    "d": -2,
     "why": "BN254 'CAN NO LONGER BE TRUSTED'",
     "id": "theblock-ef-bn254-tornado"
    },
    {
-    "d": -3,
-    "why": "'BREWING SINCE SUMMER'",
-    "id": "axios-nsa-slow-down-ai"
+    "d": -1,
+    "why": "Warren: Huang saying he knew where every chip was is 'PRETTY CLEARL...",
+    "id": "nbc-mtp-warren-huang-lying"
    }
   ],
   "contrib": {
-   "reuters-nsa-crypto-clearances": 25.9,
-   "theblock-ef-bn254-tornado": 3.8,
+   "nature-anthropic-alpoge-poincare": 0.4,
+   "reuters-nsa-crypto-clearances": 26.0,
+   "theblock-ef-bn254-tornado": 1.7,
    "axios-nsa-slow-down-ai": 0.5,
    "coindesk-bviv-record-fear": 0.3,
    "anthropic-openai-crypto-statement": -0.1,
-   "nature-anthropic-alpoge-poincare": 0.4,
    "abc-norinco-robot-soldier": 0.4,
    "fbi-psa-super-intelligence-attacks": 0.6,
-   "bbg-china-police-ai-data-60pct": 0.2,
-   "nbc-mtp-warren-huang-lying": 4.7,
+   "nbc-mtp-warren-huang-lying": 3.9,
    "cbs-blanche-ftn-ceo-charged": 0.2,
    "hill-kennedy-commerce-sieve": 0.1,
    "snl-huang-no-idea": 0.1,
-   "abc-blanche-absolutely-no-evidence": 0.1,
-   "nbc-van-hollen-commerce-funds": 0.1,
-   "ft-uk-reynolds-no-frontier-tests": 0.5,
-   "nyt-ai-toys-still-sold": 1.5,
+   "ft-uk-reynolds-no-frontier-tests": 0.4,
+   "nyt-ai-toys-still-sold": 1.3,
    "coindesk-btc-rebound-44600": -0.1,
    "axios-world-not-ending": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T21:22:12Z",
-    "s": 41
-   },
-   {
-    "t": "2026-11-29T22:13:29Z",
-    "s": 30
-   },
    {
     "t": "2026-11-29T23:14:36Z",
     "s": 41
@@ -1359,23 +1318,19 @@
    {
     "t": "2026-12-06T21:14:06Z",
     "s": 49
+   },
+   {
+    "t": "2026-12-06T22:13:42Z",
+    "s": 45
    }
   ],
-  "at": "2026-12-06T21:14:06Z",
+  "at": "2026-12-06T22:13:42Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": -6,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T21:22:12Z",
-     "s": 41
-    },
-    {
-     "t": "2026-11-29T22:13:29Z",
-     "s": 30
-    },
     {
      "t": "2026-11-29T23:14:36Z",
      "s": 41
@@ -2043,6 +1998,10 @@
     {
      "t": "2026-12-06T21:14:06Z",
      "s": 49
+    },
+    {
+     "t": "2026-12-06T22:13:42Z",
+     "s": 45
     }
    ],
    "drivers": [
@@ -2052,70 +2011,61 @@
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": 5,
+     "d": 4,
      "id": "nbc-mtp-warren-huang-lying",
      "text": "Warren: Huang 'pretty clearly' lying to the American people"
     },
     {
-     "d": -35,
+     "d": -36,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-norinco-robot-soldier": -0.1,
-   "axios-nsa-slow-down-ai": -3.2,
-   "axios-world-not-ending": 0.1,
-   "bbg-china-police-ai-data-60pct": -0.1,
-   "cbs-blanche-ftn-ceo-charged": -0.1,
-   "coindesk-btc-rebound-44600": 0.1,
-   "coindesk-bviv-record-fear": -0.1,
-   "f24-eu-nudifier-ban": 0.1,
-   "fbi-psa-super-intelligence-attacks": -0.2,
-   "ft-uk-reynolds-no-frontier-tests": -0.2,
-   "nature-anthropic-alpoge-poincare": -0.1,
-   "nbc-mtp-warren-huang-lying": -1.7,
-   "nyt-ai-toys-still-sold": -0.5,
-   "reuters-nsa-crypto-clearances": 25.9,
-   "theblock-ef-bn254-tornado": -13.5
+   "abc-blanche-absolutely-no-evidence": -0.1,
+   "bbg-china-police-ai-data-60pct": -0.2,
+   "ft-uk-reynolds-no-frontier-tests": -0.1,
+   "nbc-mtp-warren-huang-lying": -0.8,
+   "nbc-van-hollen-commerce-funds": -0.1,
+   "nyt-ai-toys-still-sold": -0.2,
+   "reuters-nsa-crypto-clearances": 0.1,
+   "theblock-ef-bn254-tornado": -2.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-blanche-absolutely-no-evidence": 0.1,
-   "abc-norinco-robot-soldier": -6.7,
-   "anthropic-openai-crypto-statement": -5.1,
+   "abc-norinco-robot-soldier": -6.2,
+   "anthropic-openai-crypto-statement": -4.7,
    "axios-nsa-slow-down-ai": 0.5,
-   "axios-world-not-ending": 1.9,
-   "bbc-anthropic-investor-extinction": -1.8,
-   "bbg-china-police-ai-data-60pct": 0.2,
+   "axios-world-not-ending": 1.8,
+   "bbc-anthropic-investor-extinction": -1.6,
    "bbg-eu-probes-agent-escapes": -0.4,
-   "bbg-mi6-ai-crisis-hotlines": -2.5,
-   "bbg-old-btc-wallets-1-2b": -1.4,
+   "bbg-mi6-ai-crisis-hotlines": -2.3,
+   "bbg-old-btc-wallets-1-2b": -0.5,
    "cbs-blanche-ftn-ceo-charged": 0.2,
    "cnbc-btc-below-50k": -0.1,
-   "cnbc-huang-alice-beijing-may": -1.4,
-   "cnbc-huang-uyghur-dont-know": -0.3,
+   "cnbc-huang-alice-beijing-may": -1.3,
+   "cnbc-huang-uyghur-dont-know": -0.2,
    "cnbc-nvidia-misses-10q": -0.1,
    "coindesk-btc-42k-cascade": -0.2,
-   "coindesk-btc-rebound-44600": 1.9,
+   "coindesk-btc-rebound-44600": 1.8,
    "coindesk-bviv-record-fear": 0.3,
-   "f24-eu-nudifier-ban": 1.4,
-   "fbi-psa-super-intelligence-attacks": -9.5,
+   "f24-eu-nudifier-ban": 1.3,
+   "fbi-psa-super-intelligence-attacks": -8.7,
    "ft-labs-china-hackers": -0.6,
-   "ft-uk-reynolds-no-frontier-tests": 0.5,
-   "guardian-london-ai-march": -1.9,
+   "ft-uk-reynolds-no-frontier-tests": 0.4,
+   "guardian-london-ai-march": -1.6,
    "hill-kennedy-commerce-sieve": 0.1,
-   "nature-anthropic-alpoge-poincare": -6.0,
-   "nbc-mtp-warren-huang-lying": 4.7,
-   "nbc-van-hollen-commerce-funds": 0.1,
-   "nbcba-polybuzz-google-suit": -1.5,
-   "nyt-ai-toys-still-sold": 1.5,
-   "nyt-china-artex-cia-fbi": -0.6,
-   "openai-smooth-poincare-false": -2.0,
-   "reuters-nsa-crypto-clearances": 25.9,
+   "nature-anthropic-alpoge-poincare": -5.5,
+   "nbc-mtp-warren-huang-lying": 3.9,
+   "nbcba-polybuzz-google-suit": -1.2,
+   "nyt-ai-toys-still-sold": 1.3,
+   "nyt-china-artex-cia-fbi": -0.5,
+   "openai-smooth-poincare-false": -1.9,
+   "reuters-nsa-crypto-clearances": 26.0,
    "snl-huang-no-idea": 0.1,
-   "theblock-ef-bn254-tornado": 3.8,
+   "theblock-binance-river-move-coins": -1.6,
+   "theblock-ef-bn254-tornado": 1.7,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2267,21 +2217,21 @@
    ]
   },
   "crypto": {
-   "asOf": "15:14 ET",
+   "asOf": "17:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46794.0,
-     "chg": 8.21
+     "price": 46293.0,
+     "chg": 5.98
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1452.38,
-     "chg": 10.58
+     "price": 1437.32,
+     "chg": 7.11
     }
    ]
   },
@@ -2389,7 +2339,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "15:14 ET",
+   "asOf": "17:13 ET",
    "items": [
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2425,8 +2375,8 @@
      "key": "pm:will-p-vs-bqp-be-solved-by",
      "q": "Will P vs BQP be solved by...?",
      "lead": "Dec 31, 2027",
-     "p": 22,
-     "chg": -8,
+     "p": 28,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
      "v24": 49337
@@ -2435,5 +2385,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T22:18:00Z"
+ "next": "2026-12-06T23:18:00Z"
 }
