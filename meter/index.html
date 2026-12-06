@@ -185,7 +185,7 @@ n.innerHTML=m.length+' '+names[cur]+' '+(m.length===1?'story':'stories')+' of '+
 document.getElementById('wire-all').onclick=e=>{e.preventDefault();show(null,true)}}else n.innerHTML=base;
 try{history.replaceState(null,'',cur?'#'+names[cur].toLowerCase():location.pathname+location.search)}catch(e){}
 if(scroll)document.querySelector('.wire-h').scrollIntoView({behavior:'smooth',block:'start'})}
-document.addEventListener('click',e=>{if(e.target.closest('[data-beat-all]')){e.preventDefault();show(null,false);return}const b=e.target.closest('[data-beat]');if(!b)return;e.preventDefault();show(cur===b.dataset.beat?null:b.dataset.beat,!b.closest('.beats'))});
+document.addEventListener('click',e=>{if(e.target.closest('[data-beat-all]')){e.preventDefault();show(null,false);return}const b=e.target.closest('button[data-beat]');if(!b)return;e.preventDefault();show(cur===b.dataset.beat?null:b.dataset.beat,!b.closest('.beats'))});
 const h=keys[(location.hash||'').slice(1).toLowerCase()];if(h)show(h,false)})();</script><script>(function(){const q=new URLSearchParams(location.search),c=v=>(v||'').toLowerCase().replace(/[^a-z0-9_-]/g,'').slice(0,40);
 const src=c(q.get('utm_source'));if(src)document.querySelectorAll('form.bb-form input[name^="fields["]').forEach(i=>{i.value=[i.value,src,c(q.get('utm_content'))].filter(Boolean).join(':')})})();
 document.querySelectorAll('form.bb-form').forEach(f=>f.addEventListener('submit',async e=>{
