@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:13:42Z",
+ "updated": "2026-12-06T23:13:31Z",
  "stories": [
   {
    "id": "reuters-nsa-crypto-clearances",
@@ -411,44 +411,6 @@
    "col": 0
   },
   {
-   "id": "variety-youtube-demonetize-ai-music",
-   "cat": "quirky",
-   "h": "YouTube CUTS 'fully AI' music out of SUBSCRIPTION PAYOUTS... and lets artists hunt VOCAL DEEPFAKES",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "t": "2026-12-04T22:15:22Z",
-   "card": "YouTube cuts 'fully AI' songs from subscription payouts",
-   "added": "2026-12-04T22:15:34Z",
-   "col": 2,
-   "tldr": "YouTube says it will exclude music that is \"fully AI\" from artist subscription-revenue payouts, TechCrunch reports, but it is not removing AI music or cutting its ad revenue. It is also giving artists a tool to find songs that simulate their voice with AI and request removal.",
-   "correction": "An earlier headline, based on Variety's summary, said YouTube would demonetize AI-generated music; YouTube's announcement excludes only fully AI-generated tracks from subscription payouts and does not cut ad revenue."
-  },
-  {
-   "id": "chn-2nd-circuit-openai-dmca",
-   "cat": "politics",
-   "h": "Appeals court sides with Raw Story vs. OpenAI: STRIPPING copyright info COULD VIOLATE the DMCA...",
-   "src": "Courthouse News",
-   "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/",
-   "t": "2026-12-04T22:15:22Z",
-   "card": "Appeals court sides with news sites against OpenAI",
-   "notldr": "Courthouse News page blocked to our tools; ran from its feed summary (blocked-page rule)",
-   "added": "2026-12-04T22:15:34Z",
-   "col": 1
-  },
-  {
-   "id": "ft-labs-china-hackers",
-   "cat": "tech",
-   "red": true,
-   "h": "Anthropic and OpenAI VULNERABLE to CHINESE STATE HACKERS, FT says... reviews found they LACK protection against MODEL-WEIGHT theft",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
-   "t": "2026-12-04T21:14:09Z",
-   "notldr": "FT page blocked to our tools; story run from the FT's own feed headline and summary",
-   "col": 2,
-   "card": "FT: Anthropic, OpenAI vulnerable to Chinese state hackers",
-   "added": "2026-12-04T21:14:34Z"
-  },
-  {
    "id": "nyt-china-artex-cia-fbi",
    "cat": "tech",
    "group": "ai-hacks",
@@ -542,7 +504,7 @@
    "label": "Not yet verified",
    "group": "poincare",
    "tldr": "Nature reports that Levent Alp\u00f6ge, a mathematician at Anthropic, obtained similar results on the Poincar\u00e9 conjecture but opted not to post them online. OpenAI's Dec. 4 claim to have disproved the conjecture is yet to be independently verified; Hamburg's Paul Wedrich says mathematicians have just started looking at the details.",
-   "col": 0,
+   "col": 2,
    "card": "Anthropic mathematician held back similar Poincar\u00e9 results",
    "added": "2026-12-05T17:14:36Z"
   },
@@ -617,14 +579,9 @@
  },
  "meter": {
   "level": 3,
-  "score": 45,
-  "delta": -4,
+  "score": 44,
+  "delta": -1,
   "moves": [
-   {
-    "d": -2,
-    "why": "BN254 'CAN NO LONGER BE TRUSTED'",
-    "id": "theblock-ef-bn254-tornado"
-   },
    {
     "d": -1,
     "why": "Warren: Huang saying he knew where every chip was is 'PRETTY CLEARL...",
@@ -632,20 +589,18 @@
    }
   ],
   "contrib": {
-   "nature-anthropic-alpoge-poincare": 0.4,
-   "reuters-nsa-crypto-clearances": 26.0,
-   "theblock-ef-bn254-tornado": 1.7,
-   "axios-nsa-slow-down-ai": 0.5,
-   "coindesk-bviv-record-fear": 0.3,
+   "nature-anthropic-alpoge-poincare": 0.3,
+   "reuters-nsa-crypto-clearances": 25.6,
+   "theblock-ef-bn254-tornado": 1.5,
+   "axios-nsa-slow-down-ai": 0.4,
+   "coindesk-bviv-record-fear": 0.2,
    "anthropic-openai-crypto-statement": -0.1,
    "abc-norinco-robot-soldier": 0.4,
-   "fbi-psa-super-intelligence-attacks": 0.6,
-   "nbc-mtp-warren-huang-lying": 3.9,
-   "cbs-blanche-ftn-ceo-charged": 0.2,
-   "hill-kennedy-commerce-sieve": 0.1,
-   "snl-huang-no-idea": 0.1,
-   "ft-uk-reynolds-no-frontier-tests": 0.4,
-   "nyt-ai-toys-still-sold": 1.3,
+   "fbi-psa-super-intelligence-attacks": 0.5,
+   "nbc-mtp-warren-huang-lying": 3.2,
+   "cbs-blanche-ftn-ceo-charged": 0.1,
+   "ft-uk-reynolds-no-frontier-tests": 0.3,
+   "nyt-ai-toys-still-sold": 1.0,
    "coindesk-btc-rebound-44600": -0.1,
    "axios-world-not-ending": -0.1
   },
@@ -1322,13 +1277,17 @@
    {
     "t": "2026-12-06T22:13:42Z",
     "s": 45
+   },
+   {
+    "t": "2026-12-06T23:13:31Z",
+    "s": 44
    }
   ],
-  "at": "2026-12-06T22:13:42Z",
+  "at": "2026-12-06T23:13:31Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -6,
+   "delta": -4,
    "period": "in 24 hours",
    "line": [
     {
@@ -2002,6 +1961,10 @@
     {
      "t": "2026-12-06T22:13:42Z",
      "s": 45
+    },
+    {
+     "t": "2026-12-06T23:13:31Z",
+     "s": 44
     }
    ],
    "drivers": [
@@ -2011,61 +1974,63 @@
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": 4,
+     "d": 3,
      "id": "nbc-mtp-warren-huang-lying",
      "text": "Warren: Huang 'pretty clearly' lying to the American people"
     },
     {
-     "d": -36,
+     "d": -33,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-blanche-absolutely-no-evidence": -0.1,
-   "bbg-china-police-ai-data-60pct": -0.2,
+   "axios-nsa-slow-down-ai": -0.1,
+   "cbs-blanche-ftn-ceo-charged": -0.1,
+   "coindesk-bviv-record-fear": -0.1,
+   "fbi-psa-super-intelligence-attacks": -0.1,
    "ft-uk-reynolds-no-frontier-tests": -0.1,
-   "nbc-mtp-warren-huang-lying": -0.8,
-   "nbc-van-hollen-commerce-funds": -0.1,
-   "nyt-ai-toys-still-sold": -0.2,
-   "reuters-nsa-crypto-clearances": 0.1,
-   "theblock-ef-bn254-tornado": -2.1
+   "hill-kennedy-commerce-sieve": -0.1,
+   "nature-anthropic-alpoge-poincare": -0.1,
+   "nbc-mtp-warren-huang-lying": -0.7,
+   "nyt-ai-toys-still-sold": -0.3,
+   "reuters-nsa-crypto-clearances": -0.4,
+   "snl-huang-no-idea": -0.1,
+   "theblock-ef-bn254-tornado": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -6.2,
-   "anthropic-openai-crypto-statement": -4.7,
-   "axios-nsa-slow-down-ai": 0.5,
-   "axios-world-not-ending": 1.8,
-   "bbc-anthropic-investor-extinction": -1.6,
+   "abc-norinco-robot-soldier": -5.7,
+   "anthropic-openai-crypto-statement": -4.4,
+   "axios-nsa-slow-down-ai": 0.4,
+   "axios-world-not-ending": 1.7,
+   "bbc-anthropic-investor-extinction": -1.5,
    "bbg-eu-probes-agent-escapes": -0.4,
-   "bbg-mi6-ai-crisis-hotlines": -2.3,
+   "bbg-mi6-ai-crisis-hotlines": -2.1,
    "bbg-old-btc-wallets-1-2b": -0.5,
-   "cbs-blanche-ftn-ceo-charged": 0.2,
+   "cbs-blanche-ftn-ceo-charged": 0.1,
    "cnbc-btc-below-50k": -0.1,
-   "cnbc-huang-alice-beijing-may": -1.3,
+   "cnbc-huang-alice-beijing-may": -1.2,
    "cnbc-huang-uyghur-dont-know": -0.2,
    "cnbc-nvidia-misses-10q": -0.1,
    "coindesk-btc-42k-cascade": -0.2,
-   "coindesk-btc-rebound-44600": 1.8,
-   "coindesk-bviv-record-fear": 0.3,
-   "f24-eu-nudifier-ban": 1.3,
-   "fbi-psa-super-intelligence-attacks": -8.7,
-   "ft-labs-china-hackers": -0.6,
-   "ft-uk-reynolds-no-frontier-tests": 0.4,
-   "guardian-london-ai-march": -1.6,
-   "hill-kennedy-commerce-sieve": 0.1,
-   "nature-anthropic-alpoge-poincare": -5.5,
-   "nbc-mtp-warren-huang-lying": 3.9,
-   "nbcba-polybuzz-google-suit": -1.2,
-   "nyt-ai-toys-still-sold": 1.3,
+   "coindesk-btc-rebound-44600": 1.7,
+   "coindesk-bviv-record-fear": 0.2,
+   "f24-eu-nudifier-ban": 1.2,
+   "fbi-psa-super-intelligence-attacks": -8.1,
+   "ft-labs-china-hackers": -0.5,
+   "ft-uk-reynolds-no-frontier-tests": 0.3,
+   "guardian-london-ai-march": -1.3,
+   "nature-anthropic-alpoge-poincare": -5.1,
+   "nbc-mtp-warren-huang-lying": 3.2,
+   "nbcba-polybuzz-google-suit": -1.0,
+   "nyt-ai-toys-still-sold": 1.0,
    "nyt-china-artex-cia-fbi": -0.5,
-   "openai-smooth-poincare-false": -1.9,
-   "reuters-nsa-crypto-clearances": 26.0,
-   "snl-huang-no-idea": 0.1,
-   "theblock-binance-river-move-coins": -1.6,
-   "theblock-ef-bn254-tornado": 1.7,
+   "openai-smooth-poincare-false": -1.7,
+   "reuters-nsa-crypto-clearances": 25.6,
+   "theblock-binance-river-move-coins": -1.3,
+   "theblock-ef-bn254-tornado": 1.5,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2385,5 +2350,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T23:18:00Z"
+ "next": "2026-12-07T00:18:00Z"
 }

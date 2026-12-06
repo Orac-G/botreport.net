@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -51,9 +51,6 @@ Updated Sunday, December 6, 2026, 17:13 ET. Every headline links to the original
 - [Huang said 'I DO NOT RECALL' 138 TIMES and 'I DON'T KNOW' 122 TIMES in his closed-door testimony, transcript shows...](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html) (CNBC · Corrected: An earlier headline, citing NBC News's report of a House committee release, said Huang said 'I do not recall' or 'I don't know' 122 times in all; the transcript shows 138 'I do not recall' and 122 'I don't know' (CNBC).)
 - [Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) (CNBC)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
-- [YouTube CUTS 'fully AI' music out of SUBSCRIPTION PAYOUTS... and lets artists hunt VOCAL DEEPFAKES](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) (TechCrunch · Corrected: An earlier headline, based on Variety's summary, said YouTube would demonetize AI-generated music; YouTube's announcement excludes only fully AI-generated tracks from subscription payouts and does not cut ad revenue.)
-- [Appeals court sides with Raw Story vs. OpenAI: STRIPPING copyright info COULD VIOLATE the DMCA...](https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/) (Courthouse News)
-- [Anthropic and OpenAI VULNERABLE to CHINESE STATE HACKERS, FT says... reviews found they LACK protection against MODEL-WEIGHT theft](https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3) (Financial Times)
 
 ## Quote of the Day
 
@@ -62,15 +59,15 @@ Updated Sunday, December 6, 2026, 17:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **45/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **44/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
 - NSA weighs clearances for AI crypto research, Reuters says (+26)
-- Warren: Huang 'pretty clearly' lying to the American people (+4)
-- Older stories cooling off (-36)
+- Warren: Huang 'pretty clearly' lying to the American people (+3)
+- Older stories cooling off (-33)
 
-Last 24 hours: 43 at 20:13 ET, 37 at 23:12 ET, 38 at 02:12 ET, 32 at 05:12 ET, 27 at 08:12 ET, 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET.
+Last 24 hours: 41 at 21:13 ET, 35 at 00:12 ET, 35 at 03:12 ET, 30 at 06:12 ET, 26 at 09:12 ET, 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
