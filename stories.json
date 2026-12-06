@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:12:48Z",
+ "updated": "2026-12-06T10:12:45Z",
  "stories": [
   {
    "id": "bbg-china-police-ai-data-60pct",
@@ -646,8 +646,8 @@
  },
  "meter": {
   "level": 2,
-  "score": 33,
-  "delta": -2,
+  "score": 32,
+  "delta": -1,
   "moves": [
    {
     "d": -1,
@@ -657,27 +657,22 @@
   ],
   "contrib": {
    "cnbc-huang-alice-beijing-may": 0.4,
-   "fbi-psa-super-intelligence-attacks": 3.0,
-   "nyt-china-artex-cia-fbi": 0.2,
+   "fbi-psa-super-intelligence-attacks": 2.7,
+   "nyt-china-artex-cia-fbi": 0.1,
    "anthropic-openai-crypto-statement": 11.1,
    "bbg-old-btc-wallets-1-2b": 0.4,
    "coindesk-btc-42k-cascade": 0.1,
-   "theblock-binance-river-move-coins": 0.1,
    "bbc-anthropic-investor-extinction": 0.5,
    "bbg-mi6-ai-crisis-hotlines": 0.7,
-   "nature-anthropic-alpoge-poincare": 1.9,
-   "abc-norinco-robot-soldier": 2.1,
-   "bbg-china-police-ai-data-60pct": 4.5,
-   "f24-eu-nudifier-ban": -0.5,
+   "nature-anthropic-alpoge-poincare": 1.7,
+   "abc-norinco-robot-soldier": 1.9,
+   "bbg-china-police-ai-data-60pct": 3.6,
+   "f24-eu-nudifier-ban": -0.4,
    "coindesk-btc-rebound-44600": -0.6,
    "axios-world-not-ending": -0.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T09:14:13Z",
-    "s": 45
-   },
    {
     "t": "2026-11-29T10:13:16Z",
     "s": 42
@@ -1349,19 +1344,19 @@
    {
     "t": "2026-12-06T09:12:47Z",
     "s": 33
+   },
+   {
+    "t": "2026-12-06T10:12:45Z",
+    "s": 32
    }
   ],
-  "at": "2026-12-06T09:12:47Z",
+  "at": "2026-12-06T10:12:45Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -29,
+   "delta": -28,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T09:14:13Z",
-     "s": 45
-    },
     {
      "t": "2026-11-29T10:13:16Z",
      "s": 42
@@ -2033,6 +2028,10 @@
     {
      "t": "2026-12-06T09:12:47Z",
      "s": 33
+    },
+    {
+     "t": "2026-12-06T10:12:45Z",
+     "s": 32
     }
    ],
    "drivers": [
@@ -2047,64 +2046,56 @@
      "text": "Chinese police: AI data problems at 60%+ of firms"
     },
     {
-     "d": -44,
+     "d": -43,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-norinco-robot-soldier": -0.2,
-   "anthropic-openai-crypto-statement": 0.1,
-   "axios-world-not-ending": 0.1,
-   "bbc-anthropic-investor-extinction": -0.1,
-   "bbg-china-police-ai-data-60pct": -1.1,
-   "bbg-mi6-ai-crisis-hotlines": -0.1,
-   "bbg-old-btc-wallets-1-2b": -0.1,
-   "cnbc-huang-alice-beijing-may": -0.1,
-   "coindesk-btc-rebound-44600": 0.1,
+   "bbg-china-police-ai-data-60pct": -0.9,
+   "f24-eu-nudifier-ban": 0.1,
    "fbi-psa-super-intelligence-attacks": -0.3,
    "nature-anthropic-alpoge-poincare": -0.2,
-   "unchained-drake-ai-ecdlp": -0.1
+   "nyt-china-artex-cia-fbi": -0.1,
+   "theblock-binance-river-move-coins": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": 2.1,
+   "abc-norinco-robot-soldier": 1.9,
    "anthropic-openai-crypto-statement": 11.1,
    "axios-gop-impeachment-fear": -0.1,
    "axios-world-not-ending": -0.6,
-   "bbc-anthropic-investor-extinction": -5.5,
-   "bbc-king-ai-ten-rules": 0.3,
-   "bbg-china-police-ai-data-60pct": 4.5,
-   "bbg-eu-probes-agent-escapes": -1.5,
-   "bbg-mi6-ai-crisis-hotlines": -7.7,
+   "bbc-anthropic-investor-extinction": -5.1,
+   "bbc-king-ai-ten-rules": 0.2,
+   "bbg-china-police-ai-data-60pct": 3.6,
+   "bbg-eu-probes-agent-escapes": -1.4,
+   "bbg-mi6-ai-crisis-hotlines": -7.2,
    "bbg-old-btc-wallets-1-2b": 0.4,
    "bbg-softbank-openai-targets": -0.3,
-   "chn-2nd-circuit-openai-dmca": -0.4,
+   "chn-2nd-circuit-openai-dmca": -0.3,
    "cnbc-btc-below-50k": -0.6,
-   "cnbc-huang-alice-beijing-may": -4.3,
-   "cnbc-huang-house-intel-dec10": -0.1,
+   "cnbc-huang-alice-beijing-may": -4.1,
    "cnbc-neoclouds-openai-20pct": -0.6,
-   "cnbc-nvidia-misses-10q": -0.7,
+   "cnbc-nvidia-misses-10q": -0.6,
    "cnn-huang-q-clearance": -0.1,
-   "coindesk-btc-42k-cascade": -8.2,
+   "coindesk-btc-42k-cascade": -7.7,
    "coindesk-btc-rebound-44600": -0.6,
    "coindesk-eth-drops-focil": -0.1,
    "decrypt-stanchart-btc-halved": -0.1,
-   "f24-eu-nudifier-ban": -0.5,
-   "fbi-psa-super-intelligence-attacks": 3.0,
-   "ft-labs-china-hackers": -2.1,
-   "ieee-claude-old-jailbreaks": -0.3,
-   "nature-anthropic-alpoge-poincare": 1.9,
+   "f24-eu-nudifier-ban": -0.4,
+   "fbi-psa-super-intelligence-attacks": 2.7,
+   "ft-labs-china-hackers": -2.0,
+   "ieee-claude-old-jailbreaks": -0.2,
+   "nature-anthropic-alpoge-poincare": 1.7,
    "nbc-huang-transcript-122": -0.1,
-   "nyt-china-artex-cia-fbi": -7.2,
-   "openai-smooth-poincare-false": -6.7,
+   "nyt-china-artex-cia-fbi": -6.9,
+   "openai-smooth-poincare-false": -6.4,
    "record-aba-ai-attack": -0.1,
    "record-chrome-p256-distrust": -0.1,
-   "record-doj-ai-guidance": -0.1,
    "tc-openai-50b-flat": -0.1,
    "tc-openai-restricts-evaluators": -0.3,
-   "theblock-binance-river-move-coins": 0.1,
    "unchained-drake-ai-ecdlp": -0.2,
    "variety-youtube-demonetize-ai-music": -0.1
   }
@@ -2257,21 +2248,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:12 ET",
+   "asOf": "04:29 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 43903.0,
-     "chg": -2.53
+     "price": 44016.0,
+     "chg": -1.19
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1394.84,
-     "chg": -0.84
+     "price": 1396.67,
+     "chg": 0.33
     }
    ]
   },
@@ -2379,7 +2370,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:12 ET",
+   "asOf": "04:29 ET",
    "items": [
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2405,8 +2396,8 @@
      "key": "pm:will-rsa-2048-be-factored-by",
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
-     "p": 26,
-     "chg": null,
+     "p": 22,
+     "chg": -5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 54912
@@ -2425,5 +2416,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T10:18:00Z"
+ "next": "2026-12-06T11:18:00Z"
 }
