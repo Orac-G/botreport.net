@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-06T17:14:12Z",
+ "updated": "2026-12-06T18:15:25Z",
  "stories": [
+  {
+   "id": "theblock-ef-bn254-tornado",
+   "cat": "tech",
+   "red": true,
+   "h": "Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool",
+   "shout": "BN254 'CAN NO LONGER BE TRUSTED'",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+   "t": "2026-12-06T18:15:07Z",
+   "saga": "pq-crypto",
+   "card": "Ethereum Foundation: treat BN254 curve as insecure",
+   "tldr": "The Ethereum Foundation says the BN254 curve used by Tornado Cash should be treated as insecure even against classical computers, and urged users to calmly withdraw funds, The Block reports. Tornado Cash held about 306,483 ETH, roughly $444 million; Ethereum itself is not at risk.",
+   "added": "2026-12-06T18:15:30Z"
+  },
+  {
+   "id": "coindesk-bviv-record-fear",
+   "cat": "business",
+   "h": "Bitcoin's 'FEAR GAUGE' SMASHES its FTX-crash record... crash protection costs the MOST since 2022",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "t": "2026-12-06T18:15:07Z",
+   "group": "btc-slide",
+   "saga": "pq-crypto",
+   "card": "Bitcoin's fear gauge smashes its FTX-crash record",
+   "tldr": "Bitcoin's implied volatility index, BVIV, hit a record 146.56% on Saturday, above the 112% peak during the FTX collapse in 2022, CoinDesk reports, amid encryption security fears. Bitcoin hit about $41,000 Saturday and traded near $44,900 on Sunday.",
+   "col": 1,
+   "added": "2026-12-06T18:15:30Z"
+  },
   {
    "id": "axios-nsa-slow-down-ai",
    "cat": "politics",
@@ -13,7 +41,8 @@
    "t": "2026-12-06T15:14:50Z",
    "stack": [
     "anthropic-openai-crypto-statement",
-    "axios-world-not-ending"
+    "axios-world-not-ending",
+    "theblock-ef-bn254-tornado"
    ],
    "saga": "pq-crypto",
    "img": {
@@ -62,14 +91,14 @@
   {
    "id": "snl-huang-no-idea",
    "cat": "quirky",
-   "h": "SNL ROASTS Huang's Senate testimony: Bowen Yang's Huang has 'NO IDEA how that company works'... Kate McKinnon back as Warren",
+   "h": "SNL ROASTS Huang's testimony: Bowen Yang's Huang has 'NO IDEA how that company works'...",
    "src": "Mediaite",
    "url": "https://www.mediaite.com/media/entertainment/snl-eviscerates-jensen-huang-with-rollicking-send-up-of-his-senate-testimony-featuring-the-return-of-two-longtime-cast-members/",
    "t": "2026-12-06T16:11:45Z",
    "saga": "huang",
-   "col": 1,
    "tldr": "Saturday Night Live opened with a parody of Jensen Huang's Senate testimony, with Bowen Yang as Huang and Kate McKinnon returning as Sen. Elizabeth Warren, Mediaite reports. Yang's Huang says he is the only one who can run his company but has \"no idea how that company works.\"",
-   "added": "2026-12-06T16:14:01Z"
+   "added": "2026-12-06T16:14:01Z",
+   "top": true
   },
   {
    "id": "abc-blanche-absolutely-no-evidence",
@@ -194,7 +223,6 @@
   {
    "id": "abc-norinco-robot-soldier",
    "cat": "military",
-   "top": true,
    "h": "Chinese arms giant's HUMANOID ROBOT SOLDIER crawls under BARBED WIRE beside 'ROBOT WOLVES'...",
    "src": "ABC News (Australia)",
    "url": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
@@ -202,7 +230,8 @@
    "card": "China's Norinco shows a humanoid robot soldier",
    "tldr": "Footage shows a humanoid robot made by Chinese state-backed arms maker Norinco crawling under barbed wire and dropping a mock charge alongside quadruped 'robot wolves', ABC News reports. It emerged days after China announced export controls on heavy-duty robots and the software used to develop them.",
    "added": "2026-12-05T18:14:34Z",
-   "ig": "Chinese arms giant shows a robot soldier"
+   "ig": "Chinese arms giant shows a robot soldier",
+   "col": 2
   },
   {
    "id": "fbi-psa-super-intelligence-attacks",
@@ -451,24 +480,10 @@
     "url": "https://news.ycombinator.com/item?id=50764475",
     "comments": 221
    },
-   "col": 0,
+   "col": 2,
    "card": "Researcher: Claude still falls for 'resolved' jailbreaks",
    "tldr": "Security researcher David Kuszmar writes in IEEE Spectrum that two of seven jailbreaks he found still work on Claude, one with the same prompts word for word, though Anthropic marked them resolved. He says Anthropic never replied to his disclosure or questions.",
    "added": "2026-12-04T20:13:38Z"
-  },
-  {
-   "id": "bbg-eu-probes-agent-escapes",
-   "cat": "politics",
-   "red": true,
-   "h": "Anthropic and OpenAI SET TO FACE formal EU PROBES after their AI agents BREACHED test environments, Bloomberg says...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-   "t": "2026-12-04T18:13:55Z",
-   "notldr": "Bloomberg page blocked; story run from Bloomberg's feed headline and summary (blocked-page rule)",
-   "col": 2,
-   "card": "Bloomberg: EU set to probe Anthropic, OpenAI over agent breaches",
-   "added": "2026-12-04T18:14:08Z",
-   "ig": "Bloomberg: EU to probe AI agent breaches"
   },
   {
    "id": "nyt-china-artex-cia-fbi",
@@ -639,18 +654,18 @@
  },
  "meter": {
   "level": 3,
-  "score": 46,
-  "delta": -1,
+  "score": 43,
+  "delta": -3,
   "moves": [
    {
-    "d": 2,
-    "why": "Blanche on Face the Nation: if anyone at Nvidia committed a crime,...",
-    "id": "cbs-blanche-ftn-ceo-charged"
+    "d": -21,
+    "why": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...",
+    "id": "axios-nsa-slow-down-ai"
    },
    {
-    "d": -2,
-    "why": "Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chi...",
-    "id": "hill-kennedy-commerce-sieve"
+    "d": 19,
+    "why": "BN254 'CAN NO LONGER BE TRUSTED'",
+    "id": "theblock-ef-bn254-tornado"
    },
    {
     "d": -1,
@@ -659,29 +674,28 @@
    }
   ],
   "contrib": {
-   "axios-nsa-slow-down-ai": 25.0,
+   "theblock-ef-bn254-tornado": 19.4,
+   "axios-nsa-slow-down-ai": 4.1,
+   "coindesk-bviv-record-fear": 0.6,
+   "anthropic-openai-crypto-statement": -0.1,
    "bbg-old-btc-wallets-1-2b": 0.1,
-   "nature-anthropic-alpoge-poincare": 0.7,
+   "nature-anthropic-alpoge-poincare": 0.6,
    "abc-norinco-robot-soldier": 0.7,
-   "fbi-psa-super-intelligence-attacks": 1.0,
-   "bbg-china-police-ai-data-60pct": 0.6,
-   "cbs-blanche-ftn-ceo-charged": 2.1,
-   "hill-kennedy-commerce-sieve": 0.4,
-   "snl-huang-no-idea": 0.2,
+   "fbi-psa-super-intelligence-attacks": 0.9,
+   "bbg-china-police-ai-data-60pct": 0.5,
+   "cbs-blanche-ftn-ceo-charged": 1.7,
+   "hill-kennedy-commerce-sieve": 0.3,
+   "snl-huang-no-idea": 0.1,
    "abc-blanche-absolutely-no-evidence": 0.1,
    "nbc-van-hollen-commerce-funds": 0.1,
-   "ft-uk-reynolds-no-frontier-tests": 1.3,
-   "nyt-ai-toys-still-sold": 4.0,
-   "f24-eu-nudifier-ban": -0.2,
+   "ft-uk-reynolds-no-frontier-tests": 1.1,
+   "nyt-ai-toys-still-sold": 3.2,
+   "f24-eu-nudifier-ban": -0.1,
    "coindesk-btc-rebound-44600": -0.2,
    "axios-world-not-ending": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T18:14:21Z",
-    "s": 34
-   },
    {
     "t": "2026-11-29T19:14:50Z",
     "s": 37
@@ -1349,19 +1363,19 @@
    {
     "t": "2026-12-06T17:14:12Z",
     "s": 46
+   },
+   {
+    "t": "2026-12-06T18:15:25Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-06T17:14:12Z",
+  "at": "2026-12-06T18:15:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -11,
+   "delta": -17,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T18:14:21Z",
-     "s": 34
-    },
     {
      "t": "2026-11-29T19:14:50Z",
      "s": 37
@@ -2029,18 +2043,22 @@
     {
      "t": "2026-12-06T17:14:12Z",
      "s": 46
+    },
+    {
+     "t": "2026-12-06T18:15:25Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
-     "d": 25,
-     "id": "axios-nsa-slow-down-ai",
-     "text": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI"
+     "d": 19,
+     "id": "theblock-ef-bn254-tornado",
+     "text": "Ethereum Foundation: treat BN254 curve as insecure"
     },
     {
      "d": 4,
-     "id": "nyt-ai-toys-still-sold",
-     "text": "AI plush toys still easy to buy, NYT finds"
+     "id": "axios-nsa-slow-down-ai",
+     "text": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI"
     },
     {
      "d": -40,
@@ -2049,53 +2067,57 @@
    ]
   },
   "change": {
-   "abc-blanche-absolutely-no-evidence": -0.1,
-   "abc-norinco-robot-soldier": -0.1,
-   "axios-nsa-slow-down-ai": -0.4,
-   "bbg-china-police-ai-data-60pct": -0.2,
-   "cbs-blanche-ftn-ceo-charged": 2.1,
+   "anthropic-openai-crypto-statement": -0.1,
+   "axios-nsa-slow-down-ai": -20.9,
+   "bbg-china-police-ai-data-60pct": -0.1,
+   "cbs-blanche-ftn-ceo-charged": -0.4,
+   "coindesk-bviv-record-fear": 0.6,
+   "f24-eu-nudifier-ban": 0.1,
    "fbi-psa-super-intelligence-attacks": -0.1,
-   "ft-uk-reynolds-no-frontier-tests": -0.3,
-   "hill-kennedy-commerce-sieve": -1.6,
-   "nbc-van-hollen-commerce-funds": -0.1,
-   "nyt-ai-toys-still-sold": -0.9,
-   "snl-huang-no-idea": -0.3
+   "ft-uk-reynolds-no-frontier-tests": -0.2,
+   "hill-kennedy-commerce-sieve": -0.1,
+   "nature-anthropic-alpoge-poincare": -0.1,
+   "nyt-ai-toys-still-sold": -0.8,
+   "snl-huang-no-idea": -0.1,
+   "theblock-ef-bn254-tornado": 19.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "abc-blanche-absolutely-no-evidence": 0.1,
-   "abc-norinco-robot-soldier": 0.7,
-   "axios-nsa-slow-down-ai": 25.0,
-   "axios-world-not-ending": -0.2,
-   "bbc-anthropic-investor-extinction": -2.6,
+   "abc-norinco-robot-soldier": -8.8,
+   "anthropic-openai-crypto-statement": -6.7,
+   "axios-nsa-slow-down-ai": 4.1,
+   "axios-world-not-ending": 2.5,
+   "bbc-anthropic-investor-extinction": -2.4,
    "bbc-king-ai-ten-rules": 0.1,
-   "bbg-china-police-ai-data-60pct": 0.6,
-   "bbg-eu-probes-agent-escapes": -0.7,
-   "bbg-mi6-ai-crisis-hotlines": -3.7,
-   "bbg-old-btc-wallets-1-2b": -8.3,
-   "cbs-blanche-ftn-ceo-charged": 2.1,
+   "bbg-china-police-ai-data-60pct": 0.5,
+   "bbg-eu-probes-agent-escapes": -0.6,
+   "bbg-mi6-ai-crisis-hotlines": -3.4,
+   "bbg-old-btc-wallets-1-2b": -1.8,
+   "cbs-blanche-ftn-ceo-charged": 1.7,
    "cnbc-btc-below-50k": -0.1,
    "cnbc-huang-alice-beijing-may": -0.5,
-   "cnbc-huang-uyghur-dont-know": -2.8,
+   "cnbc-huang-uyghur-dont-know": -2.2,
    "cnbc-nvidia-misses-10q": -0.1,
-   "coindesk-btc-42k-cascade": -0.9,
-   "coindesk-btc-rebound-44600": -0.2,
-   "decrypt-stanchart-btc-halved": -0.1,
+   "coindesk-btc-42k-cascade": -0.3,
+   "coindesk-btc-rebound-44600": 2.5,
+   "coindesk-bviv-record-fear": 0.6,
    "f24-eu-nudifier-ban": 1.7,
-   "fbi-psa-super-intelligence-attacks": 1.0,
-   "ft-labs-china-hackers": -0.9,
-   "ft-uk-reynolds-no-frontier-tests": 1.3,
-   "guardian-london-ai-march": -4.5,
-   "hill-kennedy-commerce-sieve": 0.4,
-   "nature-anthropic-alpoge-poincare": -8.7,
+   "fbi-psa-super-intelligence-attacks": 0.9,
+   "ft-labs-china-hackers": -0.8,
+   "ft-uk-reynolds-no-frontier-tests": 1.1,
+   "guardian-london-ai-march": -3.6,
+   "hill-kennedy-commerce-sieve": 0.3,
+   "nature-anthropic-alpoge-poincare": -7.9,
    "nbc-van-hollen-commerce-funds": 0.1,
-   "nbcba-polybuzz-google-suit": -3.6,
-   "nyt-ai-toys-still-sold": 4.0,
-   "nyt-china-artex-cia-fbi": -3.3,
-   "openai-smooth-poincare-false": -3.0,
-   "snl-huang-no-idea": 0.2,
-   "unchained-drake-ai-ecdlp": -0.2
+   "nbcba-polybuzz-google-suit": -2.8,
+   "nyt-ai-toys-still-sold": 3.2,
+   "nyt-china-artex-cia-fbi": -3.0,
+   "openai-smooth-poincare-false": -2.7,
+   "snl-huang-no-idea": 0.1,
+   "theblock-ef-bn254-tornado": 19.4,
+   "unchained-drake-ai-ecdlp": -0.1
   }
  },
  "state": {
@@ -2414,5 +2436,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T18:18:00Z"
+ "next": "2026-12-06T19:18:00Z"
 }
