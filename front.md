@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 6, 2026, 11:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Blanche on Face the Nation: if anyone at Nvidia committed a crime, 'whether it's their CEO or someone lower, they WILL BE CHARGED'... 17 already charged over exports](https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/) (CBS News)
 - [Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chips... floats handing EXPORT CONTROL to Bessent and Rubio](https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/) (The Hill)
 - [SNL ROASTS Huang's Senate testimony: Bowen Yang's Huang has 'NO IDEA how that company works'... Kate McKinnon back as Warren](https://www.mediaite.com/media/entertainment/snl-eviscerates-jensen-huang-with-rollicking-send-up-of-his-senate-testimony-featuring-the-return-of-two-longtime-cast-members/) (Mediaite)
 - [Van Hollen 'ABSOLUTELY' ready to WITHHOLD Commerce funding over the Nvidia chip scandal... 'POLITICAL CORRUPTION in the White House'](https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074) (NBC News)
@@ -55,7 +56,6 @@ Updated Sunday, December 6, 2026, 11:13 ET. Every headline links to the original
 - [OpenAI memo tells staff: REVENUE is now the 'NORTH STAR' before the IPO... not user growth, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo) (Bloomberg)
 - [Claude STILL falls for OLD JAILBREAKS Anthropic marked 'RESOLVED'... 'word for word,' researcher claims](https://spectrum.ieee.org/anthropic-ipo-security) (IEEE Spectrum · Not yet verified)
 - [Anthropic and OpenAI SET TO FACE formal EU PROBES after their AI agents BREACHED test environments, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes) (Bloomberg)
-- [Bill Gates warns Congress: AI could enable a 'LARGE-SCALE BIOTERRORISM ATTACK'... and hands lawmakers a 100-DAY AGENDA](https://www.businessinsider.com/bill-gates-ai-bioterrorism-attack-letter-congress-2026-12) (Business Insider)
 
 ## Quote of the Day
 
@@ -64,15 +64,15 @@ Updated Sunday, December 6, 2026, 11:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **47/100, Uneasy (level 3 of 5), down 8 in 24 hours.**
+How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), down 11 in 24 hours.**
 
 What moved it:
 
 - Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI (+25)
-- AI plush toys still easy to buy, NYT finds (+5)
-- Older stories cooling off (-38)
+- AI plush toys still easy to buy, NYT finds (+4)
+- Older stories cooling off (-40)
 
-Last 24 hours: 57 at 14:15 ET, 51 at 17:12 ET, 43 at 20:13 ET, 37 at 23:12 ET, 38 at 02:12 ET, 32 at 05:12 ET, 27 at 08:12 ET, 47 at 11:13 ET.
+Last 24 hours: 57 at 12:14 ET, 55 at 15:13 ET, 48 at 18:13 ET, 41 at 21:13 ET, 35 at 00:12 ET, 35 at 03:12 ET, 30 at 06:12 ET, 26 at 09:12 ET, 46 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:13:53Z",
+ "updated": "2026-12-06T17:14:12Z",
  "stories": [
   {
    "id": "axios-nsa-slow-down-ai",
@@ -24,6 +24,26 @@
    },
    "notldr": "Axios page blocked (403); story run from the feed headline and summary under the blocked-page rule",
    "added": "2026-12-06T15:15:28Z"
+  },
+  {
+   "id": "cbs-blanche-ftn-ceo-charged",
+   "cat": "politics",
+   "h": "Blanche on Face the Nation: if anyone at Nvidia committed a crime, 'whether it's their CEO or someone lower, they WILL BE CHARGED'... 17 already charged over exports",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/",
+   "t": "2026-12-06T17:11:44Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "tldr": "AG Todd Blanche told CBS's \"Face the Nation\" the Justice Department has charged 17 people for violating export laws tied to servers reaching China. He called Nvidia \"a good corporate citizen\" but said anyone there who committed a crime, \"whether it's their CEO or someone lower,\" will be charged.",
+   "card": "Blanche: anyone at Nvidia who broke the law 'will be charged'",
+   "col": 0,
+   "img": {
+    "src": "img/todd-blanche.jpg",
+    "alt": "Attorney General Todd Blanche, official portrait",
+    "credit": "Ryan M. Biller / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:AG_Todd_Blanche_Official_Portrait.jpg"
+   },
+   "added": "2026-12-06T17:14:26Z"
   },
   {
    "id": "hill-kennedy-commerce-sieve",
@@ -299,12 +319,6 @@
    "tldr": "The transcript of Jensen Huang's 11-hour closed-door House interview shows he said \"I do not recall\" 138 times and \"I don't know\" 122 times, CNBC reports. He said he \"routinely\" removes messages; he faces a classified House Intelligence hearing on Dec. 10.",
    "card": "Huang: 'I do not recall' 138 times, 'I don't know' 122",
    "added": "2026-12-05T00:13:34Z",
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
    "col": 0,
    "correction": "An earlier headline, citing NBC News's report of a House committee release, said Huang said 'I do not recall' or 'I don't know' 122 times in all; the transcript shows 138 'I do not recall' and 122 'I don't know' (CNBC)."
   },
@@ -371,7 +385,7 @@
    "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3",
    "t": "2026-12-04T21:14:09Z",
    "notldr": "FT page blocked to our tools; story run from the FT's own feed headline and summary",
-   "col": 1,
+   "col": 2,
    "card": "FT: Anthropic, OpenAI vulnerable to Chinese state hackers",
    "added": "2026-12-04T21:14:34Z"
   },
@@ -383,7 +397,7 @@
    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "t": "2026-12-04T21:14:09Z",
    "tldr": "Apollo Research, one of the outside evaluators OpenAI invited to test whether its models secretly work against their developers, says OpenAI has limited its assessment to \"one part of one model's training,\" TechCrunch reports. Safety group Nightingale says Apollo will probably be unable to reach a conclusion.",
-   "col": 1,
+   "col": 2,
    "card": "OpenAI's safety tester says its review was boxed in",
    "added": "2026-12-04T21:14:34Z"
   },
@@ -455,24 +469,6 @@
    "card": "Bloomberg: EU set to probe Anthropic, OpenAI over agent breaches",
    "added": "2026-12-04T18:14:08Z",
    "ig": "Bloomberg: EU to probe AI agent breaches"
-  },
-  {
-   "id": "bi-gates-bioterror-letter",
-   "cat": "politics",
-   "h": "Bill Gates warns Congress: AI could enable a 'LARGE-SCALE BIOTERRORISM ATTACK'... and hands lawmakers a 100-DAY AGENDA",
-   "src": "Business Insider",
-   "url": "https://www.businessinsider.com/bill-gates-ai-bioterrorism-attack-letter-congress-2026-12",
-   "t": "2026-12-04T17:11:46Z",
-   "card": "Gates to Congress: AI could enable 'bioterrorism attack'",
-   "tldr": "In an open letter to Congress, Bill Gates set out a 'bipartisan AI agenda' for lawmakers' first 100 days of session, Business Insider reports. Gates warned that AI could enable a 'large-scale bioterrorism attack.'",
-   "col": 2,
-   "img": {
-    "src": "img/bill-gates.jpg",
-    "alt": "Bill Gates",
-    "credit": "Bogdan Hoyaux / European Union / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg"
-   },
-   "added": "2026-12-04T17:14:17Z"
   },
   {
    "id": "nyt-china-artex-cia-fbi",
@@ -643,18 +639,18 @@
  },
  "meter": {
   "level": 3,
-  "score": 47,
-  "delta": -2,
+  "score": 46,
+  "delta": -1,
   "moves": [
    {
     "d": 2,
-    "why": "Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chi...",
-    "id": "hill-kennedy-commerce-sieve"
+    "why": "Blanche on Face the Nation: if anyone at Nvidia committed a crime,...",
+    "id": "cbs-blanche-ftn-ceo-charged"
    },
    {
     "d": -2,
-    "why": "AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia commit...",
-    "id": "abc-blanche-absolutely-no-evidence"
+    "why": "Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chi...",
+    "id": "hill-kennedy-commerce-sieve"
    },
    {
     "d": -1,
@@ -663,28 +659,25 @@
    }
   ],
   "contrib": {
-   "axios-nsa-slow-down-ai": 25.4,
+   "axios-nsa-slow-down-ai": 25.0,
    "bbg-old-btc-wallets-1-2b": 0.1,
    "nature-anthropic-alpoge-poincare": 0.7,
-   "abc-norinco-robot-soldier": 0.8,
-   "fbi-psa-super-intelligence-attacks": 1.1,
-   "bbg-china-police-ai-data-60pct": 0.8,
-   "hill-kennedy-commerce-sieve": 2.0,
-   "snl-huang-no-idea": 0.5,
-   "abc-blanche-absolutely-no-evidence": 0.2,
-   "nbc-van-hollen-commerce-funds": 0.2,
-   "ft-uk-reynolds-no-frontier-tests": 1.6,
-   "nyt-ai-toys-still-sold": 4.9,
+   "abc-norinco-robot-soldier": 0.7,
+   "fbi-psa-super-intelligence-attacks": 1.0,
+   "bbg-china-police-ai-data-60pct": 0.6,
+   "cbs-blanche-ftn-ceo-charged": 2.1,
+   "hill-kennedy-commerce-sieve": 0.4,
+   "snl-huang-no-idea": 0.2,
+   "abc-blanche-absolutely-no-evidence": 0.1,
+   "nbc-van-hollen-commerce-funds": 0.1,
+   "ft-uk-reynolds-no-frontier-tests": 1.3,
+   "nyt-ai-toys-still-sold": 4.0,
    "f24-eu-nudifier-ban": -0.2,
    "coindesk-btc-rebound-44600": -0.2,
    "axios-world-not-ending": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T17:13:55Z",
-    "s": 34
-   },
    {
     "t": "2026-11-29T18:14:21Z",
     "s": 34
@@ -1352,19 +1345,19 @@
    {
     "t": "2026-12-06T16:13:53Z",
     "s": 47
+   },
+   {
+    "t": "2026-12-06T17:14:12Z",
+    "s": 46
    }
   ],
-  "at": "2026-12-06T16:13:53Z",
+  "at": "2026-12-06T17:14:12Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T17:13:55Z",
-     "s": 34
-    },
     {
      "t": "2026-11-29T18:14:21Z",
      "s": 34
@@ -2032,6 +2025,10 @@
     {
      "t": "2026-12-06T16:13:53Z",
      "s": 47
+    },
+    {
+     "t": "2026-12-06T17:14:12Z",
+     "s": 46
     }
    ],
    "drivers": [
@@ -2041,65 +2038,63 @@
      "text": "Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI"
     },
     {
-     "d": 5,
+     "d": 4,
      "id": "nyt-ai-toys-still-sold",
      "text": "AI plush toys still easy to buy, NYT finds"
     },
     {
-     "d": -38,
+     "d": -40,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-blanche-absolutely-no-evidence": -1.8,
+   "abc-blanche-absolutely-no-evidence": -0.1,
    "abc-norinco-robot-soldier": -0.1,
    "axios-nsa-slow-down-ai": -0.4,
-   "axios-world-not-ending": 0.1,
-   "bbg-china-police-ai-data-60pct": -0.1,
-   "coindesk-btc-rebound-44600": 0.1,
+   "bbg-china-police-ai-data-60pct": -0.2,
+   "cbs-blanche-ftn-ceo-charged": 2.1,
    "fbi-psa-super-intelligence-attacks": -0.1,
-   "ft-uk-reynolds-no-frontier-tests": -0.4,
-   "hill-kennedy-commerce-sieve": 2.0,
-   "nature-anthropic-alpoge-poincare": -0.1,
-   "nbc-van-hollen-commerce-funds": -0.3,
-   "nyt-ai-toys-still-sold": -1.0,
-   "snl-huang-no-idea": 0.5
+   "ft-uk-reynolds-no-frontier-tests": -0.3,
+   "hill-kennedy-commerce-sieve": -1.6,
+   "nbc-van-hollen-commerce-funds": -0.1,
+   "nyt-ai-toys-still-sold": -0.9,
+   "snl-huang-no-idea": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-blanche-absolutely-no-evidence": 0.2,
-   "abc-norinco-robot-soldier": 0.8,
-   "axios-nsa-slow-down-ai": 25.4,
+   "abc-blanche-absolutely-no-evidence": 0.1,
+   "abc-norinco-robot-soldier": 0.7,
+   "axios-nsa-slow-down-ai": 25.0,
    "axios-world-not-ending": -0.2,
-   "bbc-anthropic-investor-extinction": -3.1,
+   "bbc-anthropic-investor-extinction": -2.6,
    "bbc-king-ai-ten-rules": 0.1,
-   "bbg-china-police-ai-data-60pct": 0.8,
-   "bbg-eu-probes-agent-escapes": -0.8,
-   "bbg-mi6-ai-crisis-hotlines": -4.3,
-   "bbg-old-btc-wallets-1-2b": -9.6,
+   "bbg-china-police-ai-data-60pct": 0.6,
+   "bbg-eu-probes-agent-escapes": -0.7,
+   "bbg-mi6-ai-crisis-hotlines": -3.7,
+   "bbg-old-btc-wallets-1-2b": -8.3,
+   "cbs-blanche-ftn-ceo-charged": 2.1,
    "cnbc-btc-below-50k": -0.1,
-   "cnbc-huang-alice-beijing-may": -0.6,
-   "cnbc-huang-uyghur-dont-know": -3.7,
+   "cnbc-huang-alice-beijing-may": -0.5,
+   "cnbc-huang-uyghur-dont-know": -2.8,
    "cnbc-nvidia-misses-10q": -0.1,
-   "coindesk-btc-42k-cascade": -1.1,
+   "coindesk-btc-42k-cascade": -0.9,
    "coindesk-btc-rebound-44600": -0.2,
-   "coindesk-eth-drops-focil": -0.1,
    "decrypt-stanchart-btc-halved": -0.1,
-   "f24-eu-nudifier-ban": 2.0,
-   "fbi-psa-super-intelligence-attacks": 1.1,
-   "ft-labs-china-hackers": -1.1,
-   "ft-uk-reynolds-no-frontier-tests": 1.6,
-   "guardian-london-ai-march": -5.8,
-   "hill-kennedy-commerce-sieve": 2.0,
-   "nature-anthropic-alpoge-poincare": 0.7,
-   "nbc-van-hollen-commerce-funds": 0.2,
-   "nbcba-polybuzz-google-suit": -4.7,
-   "nyt-ai-toys-still-sold": 4.9,
-   "nyt-china-artex-cia-fbi": -3.8,
-   "openai-smooth-poincare-false": -3.5,
-   "snl-huang-no-idea": 0.5,
+   "f24-eu-nudifier-ban": 1.7,
+   "fbi-psa-super-intelligence-attacks": 1.0,
+   "ft-labs-china-hackers": -0.9,
+   "ft-uk-reynolds-no-frontier-tests": 1.3,
+   "guardian-london-ai-march": -4.5,
+   "hill-kennedy-commerce-sieve": 0.4,
+   "nature-anthropic-alpoge-poincare": -8.7,
+   "nbc-van-hollen-commerce-funds": 0.1,
+   "nbcba-polybuzz-google-suit": -3.6,
+   "nyt-ai-toys-still-sold": 4.0,
+   "nyt-china-artex-cia-fbi": -3.3,
+   "openai-smooth-poincare-false": -3.0,
+   "snl-huang-no-idea": 0.2,
    "unchained-drake-ai-ecdlp": -0.2
   }
  },
@@ -2251,21 +2246,21 @@
    ]
   },
   "crypto": {
-   "asOf": "10:15 ET",
+   "asOf": "12:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46056.0,
-     "chg": 8.59
+     "price": 46721.0,
+     "chg": 8.47
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1428.23,
-     "chg": 10.14
+     "price": 1449.27,
+     "chg": 10.51
     }
    ]
   },
@@ -2373,7 +2368,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "10:15 ET",
+   "asOf": "12:14 ET",
    "items": [
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2419,5 +2414,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T17:18:00Z"
+ "next": "2026-12-06T18:18:00Z"
 }
