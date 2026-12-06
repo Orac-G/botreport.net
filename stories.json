@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:12:41Z",
+ "updated": "2026-12-06T12:14:35Z",
  "stories": [
   {
    "id": "bbg-china-police-ai-data-60pct",
@@ -473,17 +473,6 @@
    "col": 0
   },
   {
-   "id": "bbc-king-ai-ten-rules",
-   "cat": "politics",
-   "h": "Tech giants AGREE to 10 RULES for AI after meeting with the KING... the 'Dumfries House Principles'",
-   "src": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
-   "t": "2026-12-04T13:12:06Z",
-   "tldr": "Tech giants have agreed to 10 rules for AI development after meeting King Charles, the BBC reports. The Dumfries House Principles focus on responsibility and human-centred AI.",
-   "col": 1,
-   "added": "2026-12-04T13:15:31Z"
-  },
-  {
    "id": "nyt-china-artex-cia-fbi",
    "cat": "tech",
    "group": "ai-hacks",
@@ -646,40 +635,23 @@
  },
  "meter": {
   "level": 2,
-  "score": 30,
+  "score": 28,
   "delta": -2,
-  "moves": [
-   {
-    "d": -1,
-    "why": "China's POLICE find AI training-data problems at OVER 60% of firms...",
-    "id": "bbg-china-police-ai-data-60pct"
-   }
-  ],
+  "moves": [],
   "contrib": {
-   "fbi-psa-super-intelligence-attacks": 2.5,
-   "nyt-china-artex-cia-fbi": 0.1,
-   "anthropic-openai-crypto-statement": 11.1,
-   "bbg-old-btc-wallets-1-2b": 0.3,
-   "coindesk-btc-42k-cascade": 0.1,
-   "bbc-anthropic-investor-extinction": 0.4,
    "bbg-mi6-ai-crisis-hotlines": 0.6,
-   "nature-anthropic-alpoge-poincare": 1.6,
-   "abc-norinco-robot-soldier": 1.7,
-   "bbg-china-police-ai-data-60pct": 2.9,
-   "f24-eu-nudifier-ban": -0.4,
+   "anthropic-openai-crypto-statement": 11.2,
+   "bbg-old-btc-wallets-1-2b": 0.3,
+   "nature-anthropic-alpoge-poincare": 1.4,
+   "abc-norinco-robot-soldier": 1.6,
+   "fbi-psa-super-intelligence-attacks": 2.2,
+   "bbg-china-police-ai-data-60pct": 2.4,
+   "f24-eu-nudifier-ban": -0.3,
    "coindesk-btc-rebound-44600": -0.5,
    "axios-world-not-ending": -0.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T11:13:36Z",
-    "s": 51
-   },
-   {
-    "t": "2026-11-29T12:13:51Z",
-    "s": 49
-   },
    {
     "t": "2026-11-29T13:13:54Z",
     "s": 46
@@ -1347,23 +1319,19 @@
    {
     "t": "2026-12-06T11:12:41Z",
     "s": 30
+   },
+   {
+    "t": "2026-12-06T12:14:35Z",
+    "s": 28
    }
   ],
-  "at": "2026-12-06T11:12:41Z",
+  "at": "2026-12-06T12:14:35Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -27,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T11:13:36Z",
-     "s": 51
-    },
-    {
-     "t": "2026-11-29T12:13:51Z",
-     "s": 49
-    },
     {
      "t": "2026-11-29T13:13:54Z",
      "s": 46
@@ -2031,6 +1999,10 @@
     {
      "t": "2026-12-06T11:12:41Z",
      "s": 30
+    },
+    {
+     "t": "2026-12-06T12:14:35Z",
+     "s": 28
     }
    ],
    "drivers": [
@@ -2040,61 +2012,57 @@
      "text": "Anthropic and OpenAI: our AIs found the encryption flaws"
     },
     {
-     "d": 3,
+     "d": 2,
      "id": "bbg-china-police-ai-data-60pct",
      "text": "Chinese police: AI data problems at 60%+ of firms"
     },
     {
-     "d": -41,
+     "d": -40,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-norinco-robot-soldier": -0.2,
-   "axios-world-not-ending": 0.1,
-   "bbc-anthropic-investor-extinction": -0.1,
-   "bbg-china-police-ai-data-60pct": -0.7,
-   "bbg-mi6-ai-crisis-hotlines": -0.1,
-   "bbg-old-btc-wallets-1-2b": -0.1,
-   "cnbc-huang-alice-beijing-may": -0.4,
-   "coindesk-btc-rebound-44600": 0.1,
-   "fbi-psa-super-intelligence-attacks": -0.2,
-   "nature-anthropic-alpoge-poincare": -0.1
+   "abc-norinco-robot-soldier": -0.1,
+   "anthropic-openai-crypto-statement": 0.1,
+   "bbc-anthropic-investor-extinction": -0.4,
+   "bbg-china-police-ai-data-60pct": -0.5,
+   "coindesk-btc-42k-cascade": -0.1,
+   "f24-eu-nudifier-ban": 0.1,
+   "fbi-psa-super-intelligence-attacks": -0.3,
+   "nature-anthropic-alpoge-poincare": -0.2,
+   "nyt-china-artex-cia-fbi": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": 1.7,
-   "anthropic-openai-crypto-statement": 11.1,
+   "abc-norinco-robot-soldier": 1.6,
+   "anthropic-openai-crypto-statement": 11.2,
    "axios-gop-impeachment-fear": -0.1,
    "axios-world-not-ending": -0.5,
    "bbc-anthropic-investor-extinction": -4.9,
    "bbc-king-ai-ten-rules": 0.2,
-   "bbg-china-police-ai-data-60pct": 2.9,
-   "bbg-eu-probes-agent-escapes": -1.3,
-   "bbg-mi6-ai-crisis-hotlines": -6.8,
+   "bbg-china-police-ai-data-60pct": 2.4,
+   "bbg-eu-probes-agent-escapes": -1.2,
+   "bbg-mi6-ai-crisis-hotlines": -6.3,
    "bbg-old-btc-wallets-1-2b": 0.3,
-   "chn-2nd-circuit-openai-dmca": -0.3,
+   "chn-2nd-circuit-openai-dmca": -0.2,
    "cnbc-btc-below-50k": -0.2,
-   "cnbc-huang-alice-beijing-may": -4.2,
+   "cnbc-huang-alice-beijing-may": -3.9,
    "cnbc-neoclouds-openai-20pct": -0.5,
-   "cnbc-nvidia-misses-10q": -0.6,
+   "cnbc-nvidia-misses-10q": -0.5,
    "cnn-huang-q-clearance": -0.1,
-   "coindesk-btc-42k-cascade": -7.3,
+   "coindesk-btc-42k-cascade": -6.9,
    "coindesk-btc-rebound-44600": -0.5,
    "coindesk-eth-drops-focil": -0.1,
    "decrypt-stanchart-btc-halved": -0.1,
-   "f24-eu-nudifier-ban": -0.4,
-   "fbi-psa-super-intelligence-attacks": 2.5,
-   "ft-labs-china-hackers": -1.9,
-   "ieee-claude-old-jailbreaks": -0.2,
-   "nature-anthropic-alpoge-poincare": 1.6,
-   "nyt-china-artex-cia-fbi": -6.5,
-   "openai-smooth-poincare-false": -6.0,
-   "record-aba-ai-attack": -0.1,
+   "f24-eu-nudifier-ban": -0.3,
+   "fbi-psa-super-intelligence-attacks": 2.2,
+   "ft-labs-china-hackers": -1.7,
+   "nature-anthropic-alpoge-poincare": 1.4,
+   "nyt-china-artex-cia-fbi": -6.1,
+   "openai-smooth-poincare-false": -5.6,
    "record-chrome-p256-distrust": -0.1,
-   "tc-openai-restricts-evaluators": -0.2,
    "unchained-drake-ai-ecdlp": -0.5,
    "variety-youtube-demonetize-ai-music": -0.1
   }
@@ -2415,5 +2383,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-06T12:18:00Z"
+ "next": "2026-12-06T13:18:00Z"
 }
