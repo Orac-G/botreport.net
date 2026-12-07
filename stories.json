@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-07T03:13:42Z",
+ "updated": "2026-12-07T04:13:41Z",
  "stories": [
+  {
+   "id": "cbs-doj-alice-huang-fara",
+   "cat": "politics",
+   "red": true,
+   "top": true,
+   "h": "FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AGENT, CBS says...",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+   "t": "2026-12-07T04:11:48Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "card": "FBI probes Alice Huang as possible foreign agent, CBS says",
+   "tldr": "The Justice Department, through the FBI, is investigating whether Alice Huang, a Chinese national and former Megaspeed executive, violated foreign-agent laws, CBS News reports, citing sources familiar with the matter. She has not been charged, and the probe is separate from an export-control investigation.",
+   "added": "2026-12-07T04:16:41Z"
+  },
   {
    "id": "politico-msft-dutch-dc-palestinians",
    "cat": "politics",
@@ -151,7 +166,6 @@
   {
    "id": "abc-blanche-absolutely-no-evidence",
    "cat": "politics",
-   "top": true,
    "h": "AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia committed a crime...",
    "src": "ABC News",
    "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
@@ -160,7 +174,8 @@
    "saga": "huang",
    "tldr": "Attorney General Todd Blanche told ABC's \"This Week\" that the Justice Department has no evidence Nvidia or CEO Jensen Huang committed a crime: \"absolutely not. We don't.\" ABC reports he said the department has multiple investigations into companies that might be violating export laws.",
    "card": "Blanche: no evidence Huang or Nvidia committed a crime",
-   "added": "2026-12-06T15:15:28Z"
+   "added": "2026-12-06T15:15:28Z",
+   "col": 0
   },
   {
    "id": "nbc-van-hollen-commerce-funds",
@@ -573,16 +588,16 @@
    "id": "bbg-taiex-tumbles-nvidia-review",
    "cat": "business",
    "red": true,
-   "h": "Taiwan stocks TUMBLE 5% after Nvidia says it's REVIEWING chip shipments there for U.S. law compliance...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+   "h": "Taiwan stocks PLUNGE 2,000 POINTS at the low... as Nvidia REVIEWS AI servers exported from Taiwan",
+   "src": "Focus Taiwan",
+   "url": "https://focustaiwan.tw/business/202612070006",
    "t": "2026-12-07T02:13:44Z",
    "group": "huang-hearing",
    "saga": "huang",
    "col": 0,
-   "card": "Taiwan stocks tumble 5% as Nvidia reviews chip shipments",
-   "notldr": "Bloomberg page blocked (403); ran from its feed headline and summary",
-   "added": "2026-12-07T02:14:11Z"
+   "card": "Taiwan stocks plunge 2,000 points as Nvidia reviews servers",
+   "added": "2026-12-07T02:14:11Z",
+   "tldr": "Taiwan's Taiex fell 2,057.81 points to 38,905.65 on Monday morning and was down 4.06% at 10:47 a.m., Focus Taiwan reports. It cites Nvidia's delayed SEC filing, its board's probe of CEO Jensen Huang and its re-evaluation of AI servers exported from Taiwan."
   },
   {
    "id": "bbg-softbank-credit-risk-2009",
@@ -619,48 +634,41 @@
  "meter": {
   "level": 3,
   "score": 56,
-  "delta": 1,
+  "delta": 0,
   "moves": [
    {
-    "d": 5,
-    "why": "Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a...",
-    "id": "politico-msft-dutch-dc-palestinians"
+    "d": 16,
+    "why": "FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AG...",
+    "id": "cbs-doj-alice-huang-fara"
    },
    {
-    "d": -1,
-    "why": "Taiwan stocks TUMBLE 5% after Nvidia says it's REVIEWING chip shipm...",
+    "d": -12,
+    "why": "Taiwan stocks PLUNGE 2,000 POINTS at the low... as Nvidia REVIEWS A...",
     "id": "bbg-taiex-tumbles-nvidia-review"
    },
    {
     "d": -1,
-    "why": "SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over Ope...",
-    "id": "bbg-softbank-credit-risk-2009"
+    "why": "Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a...",
+    "id": "politico-msft-dutch-dc-palestinians"
    }
   ],
   "contrib": {
-   "reuters-nsa-crypto-clearances": 11.6,
-   "theblock-ef-bn254-tornado": 0.8,
+   "reuters-nsa-crypto-clearances": 11.1,
+   "theblock-ef-bn254-tornado": 0.7,
    "axios-nsa-slow-down-ai": 0.2,
    "coindesk-bviv-record-fear": 0.1,
-   "bbg-taiex-tumbles-nvidia-review": 15.1,
-   "nbc-mtp-warren-huang-lying": 0.3,
+   "cbs-doj-alice-huang-fara": 16.0,
+   "bbg-taiex-tumbles-nvidia-review": 3.5,
+   "nbc-mtp-warren-huang-lying": 0.1,
    "ft-uk-reynolds-no-frontier-tests": 0.1,
    "nyt-ai-toys-still-sold": 0.3,
-   "bleeping-artexpot-hack-back": 6.3,
-   "bbg-softbank-credit-risk-2009": 4.3,
-   "semafor-alpert-pangram-columns": 1.4,
-   "politico-msft-dutch-dc-palestinians": 5.4
+   "bleeping-artexpot-hack-back": 5.6,
+   "bbg-softbank-credit-risk-2009": 3.4,
+   "semafor-alpert-pangram-columns": 1.1,
+   "politico-msft-dutch-dc-palestinians": 4.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T03:13:54Z",
-    "s": 40
-   },
-   {
-    "t": "2026-11-30T04:13:35Z",
-    "s": 31
-   },
    {
     "t": "2026-11-30T05:13:57Z",
     "s": 40
@@ -1328,23 +1336,19 @@
    {
     "t": "2026-12-07T03:13:42Z",
     "s": 56
+   },
+   {
+    "t": "2026-12-07T04:13:41Z",
+    "s": 56
    }
   ],
-  "at": "2026-12-07T03:13:42Z",
+  "at": "2026-12-07T04:13:41Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 17,
+   "delta": 19,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T03:13:54Z",
-     "s": 40
-    },
-    {
-     "t": "2026-11-30T04:13:35Z",
-     "s": 31
-    },
     {
      "t": "2026-11-30T05:13:57Z",
      "s": 40
@@ -2012,71 +2016,74 @@
     {
      "t": "2026-12-07T03:13:42Z",
      "s": 56
+    },
+    {
+     "t": "2026-12-07T04:13:41Z",
+     "s": 56
     }
    ],
    "drivers": [
     {
-     "d": 15,
-     "id": "bbg-taiex-tumbles-nvidia-review",
-     "text": "Taiwan stocks tumble 5% as Nvidia reviews chip shipments"
+     "d": 16,
+     "id": "cbs-doj-alice-huang-fara",
+     "text": "FBI probes Alice Huang as possible foreign agent, CBS says"
     },
     {
-     "d": 12,
+     "d": 11,
      "id": "reuters-nsa-crypto-clearances",
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": -10,
+     "d": -8,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-nsa-slow-down-ai": -0.1,
-   "bbg-softbank-credit-risk-2009": -1.1,
-   "bbg-taiex-tumbles-nvidia-review": -1.2,
-   "bleeping-artexpot-hack-back": -0.9,
-   "fbi-psa-super-intelligence-attacks": -0.1,
-   "nyt-ai-toys-still-sold": -0.1,
-   "politico-msft-dutch-dc-palestinians": 5.4,
-   "reuters-nsa-crypto-clearances": -0.7,
-   "semafor-alpert-pangram-columns": -0.4,
+   "bbg-softbank-credit-risk-2009": -0.9,
+   "bbg-taiex-tumbles-nvidia-review": -11.6,
+   "bleeping-artexpot-hack-back": -0.7,
+   "cbs-doj-alice-huang-fara": 16.0,
+   "nbc-mtp-warren-huang-lying": -0.2,
+   "politico-msft-dutch-dc-palestinians": -1.2,
+   "reuters-nsa-crypto-clearances": -0.5,
+   "semafor-alpert-pangram-columns": -0.3,
    "theblock-ef-bn254-tornado": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -4.3,
-   "anthropic-openai-crypto-statement": -3.0,
+   "abc-norinco-robot-soldier": -3.9,
+   "anthropic-openai-crypto-statement": -2.7,
    "axios-nsa-slow-down-ai": 0.2,
-   "axios-world-not-ending": 1.3,
-   "bbc-anthropic-investor-extinction": -1.1,
-   "bbg-mi6-ai-crisis-hotlines": -1.5,
-   "bbg-old-btc-wallets-1-2b": -0.9,
-   "bbg-softbank-credit-risk-2009": 4.3,
-   "bbg-taiex-tumbles-nvidia-review": 15.1,
-   "bleeping-artexpot-hack-back": 6.3,
-   "cnbc-huang-alice-beijing-may": -0.9,
+   "axios-world-not-ending": 1.1,
+   "bbc-anthropic-investor-extinction": -1.0,
+   "bbg-mi6-ai-crisis-hotlines": -1.4,
+   "bbg-old-btc-wallets-1-2b": -0.8,
+   "bbg-softbank-credit-risk-2009": 3.4,
+   "bbg-taiex-tumbles-nvidia-review": 3.5,
+   "bleeping-artexpot-hack-back": 5.6,
+   "cbs-doj-alice-huang-fara": 16.0,
+   "cnbc-huang-alice-beijing-may": -0.8,
    "cnbc-nvidia-misses-10q": -0.1,
-   "coindesk-btc-42k-cascade": -0.2,
-   "coindesk-btc-rebound-44600": 1.3,
+   "coindesk-btc-42k-cascade": -0.1,
+   "coindesk-btc-rebound-44600": 1.1,
    "coindesk-bviv-record-fear": 0.1,
-   "f24-eu-nudifier-ban": 0.9,
-   "fbi-psa-super-intelligence-attacks": -6.1,
-   "ft-labs-china-hackers": -0.4,
+   "f24-eu-nudifier-ban": 0.8,
+   "fbi-psa-super-intelligence-attacks": -5.5,
    "ft-uk-reynolds-no-frontier-tests": 0.1,
-   "guardian-london-ai-march": -0.6,
-   "nature-anthropic-alpoge-poincare": -3.8,
-   "nbc-mtp-warren-huang-lying": 0.3,
-   "nbcba-polybuzz-google-suit": -0.5,
+   "guardian-london-ai-march": -0.5,
+   "nature-anthropic-alpoge-poincare": -3.5,
+   "nbc-mtp-warren-huang-lying": 0.1,
+   "nbcba-polybuzz-google-suit": -0.4,
    "nyt-ai-toys-still-sold": 0.3,
    "nyt-china-artex-cia-fbi": -0.3,
-   "openai-smooth-poincare-false": -1.2,
-   "politico-msft-dutch-dc-palestinians": 5.4,
-   "reuters-nsa-crypto-clearances": 11.6,
-   "semafor-alpert-pangram-columns": 1.4,
+   "openai-smooth-poincare-false": -1.1,
+   "politico-msft-dutch-dc-palestinians": 4.2,
+   "reuters-nsa-crypto-clearances": 11.1,
+   "semafor-alpert-pangram-columns": 1.1,
    "theblock-binance-river-move-coins": -0.2,
-   "theblock-ef-bn254-tornado": 0.8,
+   "theblock-ef-bn254-tornado": 0.7,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2228,21 +2235,21 @@
    ]
   },
   "crypto": {
-   "asOf": "21:14 ET",
+   "asOf": "23:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46883.0,
-     "chg": 7.29
+     "price": 47146.0,
+     "chg": 6.88
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1452.75,
-     "chg": 6.65
+     "price": 1467.73,
+     "chg": 5.51
     }
    ]
   },
@@ -2350,27 +2357,37 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:14 ET",
+   "asOf": "23:13 ET",
    "items": [
     {
-     "key": "pm:anthropic-announces-bankruptcy-by",
-     "q": "Anthropic announces bankruptcy by...?",
-     "lead": "Dec 31, 2029",
-     "p": 20,
-     "chg": null,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-     "v24": 133290
-    },
-    {
-     "key": "pm:p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
-     "q": "P vs BQP proven equal or unequal by end of 2027?",
-     "lead": "Not solved by Dec 31, 2027",
-     "p": 72,
+     "key": "pm:which-math-problems-will-ai-solve-in-2026",
+     "q": "Which math problems will AI labs announce solving in 2026?",
+     "lead": "Riemann Hypothesis",
+     "p": 32,
      "chg": -1,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
-     "v24": 99536
+     "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+     "v24": 109267
+    },
+    {
+     "key": "pm:largest-company-end-of-december-2026",
+     "q": "Largest Company end of December 2026?",
+     "lead": "Apple",
+     "p": 96,
+     "chg": -1,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
+     "v24": 53708
+    },
+    {
+     "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
+     "q": "Cloudflare CEO's encryption warning: what was found?",
+     "lead": "Elliptic-curve weakness",
+     "p": 56,
+     "chg": 10,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
+     "v24": 48590
     },
     {
      "key": "pm:will-rsa-2048-be-factored-by",
@@ -2380,21 +2397,11 @@
      "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-     "v24": 54912
-    },
-    {
-     "key": "pm:will-p-vs-bqp-be-solved-by",
-     "q": "Will P vs BQP be solved by...?",
-     "lead": "Dec 31, 2027",
-     "p": 26,
-     "chg": -4,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
-     "v24": 49337
+     "v24": 45206
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T04:18:00Z"
+ "next": "2026-12-07T05:18:00Z"
 }
