@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-07T15:13:48Z",
+ "updated": "2026-12-07T16:13:45Z",
  "stories": [
+  {
+   "id": "tc-openai-tumbler-ridge-dismiss",
+   "cat": "politics",
+   "h": "OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "t": "2026-12-07T16:13:32Z",
+   "tldr": "OpenAI asked federal courts on Monday to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no legal duty to alert police about the shooter's ChatGPT use. Days earlier, Judge Jacqueline Corley rejected its bid to seal the ChatGPT logs in the suits, TechCrunch reports.",
+   "top": true,
+   "card": "OpenAI says it had no duty to warn police of a shooter",
+   "added": "2026-12-07T16:13:53Z"
+  },
+  {
+   "id": "404-ags-apple-watch-listening",
+   "cat": "tech",
+   "h": "State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire contacts Apple, Illinois invites COMPLAINTS",
+   "src": "404 Media",
+   "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+   "t": "2026-12-07T16:13:32Z",
+   "tldr": "New Hampshire's Justice Department is reviewing the Apple Watch's Live Rewind and Siri Recap features, which constantly listen and transcribe nearby speech, and has contacted Apple, 404 Media reports. Illinois's attorney general's office encouraged affected consumers to file complaints.",
+   "col": 1,
+   "card": "State AGs probe Apple Watch's always-listening AI",
+   "added": "2026-12-07T16:13:53Z"
+  },
   {
    "id": "f24-amodei-global-pause-china",
    "cat": "politics",
@@ -127,7 +151,7 @@
    "id": "nbc-tesla-spacex-merger-off",
    "cat": "business",
    "red": true,
-   "h": "Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla sinks 10%",
+   "h": "Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK",
    "src": "NBC News",
    "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
    "t": "2026-12-07T12:20:00Z",
@@ -233,7 +257,11 @@
    "card": "NSA weighs clearances for AI crypto research, Reuters says",
    "tldr": "Reuters reports, citing two people familiar with the matter, that the NSA is weighing sweeping limits on AI-powered cryptography research, including requiring government security clearances for sensitive work. Google, OpenAI and Anthropic have already paused such research at the agency's request, the sources said.",
    "added": "2026-12-06T21:14:14Z",
-   "col": 0
+   "col": 0,
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50787397",
+    "comments": 432
+   }
   },
   {
    "id": "nbc-mtp-warren-huang-lying",
@@ -387,7 +415,7 @@
    "notldr": "NYT page blocked; story run from the feed headline and summary under the blocked-page rule",
    "card": "AI plush toys still easy to buy, NYT finds",
    "added": "2026-12-06T15:15:28Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "bbg-china-police-ai-data-60pct",
@@ -538,32 +566,6 @@
    "col": 0
   },
   {
-   "id": "bbg-old-btc-wallets-1-2b",
-   "cat": "business",
-   "h": "Bitcoin's OLDEST wallets move $1.2 BILLION... rattling a market already 'WALLOPED' by AI threats, Bloomberg says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
-   "t": "2026-12-05T16:11:52Z",
-   "group": "btc-slide",
-   "saga": "pq-crypto",
-   "notldr": "Bloomberg page blocked to our tools; ran from its feed headline and summary (blocked-page rule)",
-   "col": 1,
-   "card": "Oldest Bitcoin wallets move $1.2 billion, Bloomberg says",
-   "added": "2026-12-05T16:13:20Z"
-  },
-  {
-   "id": "guardian-london-ai-march",
-   "cat": "politics",
-   "h": "Protesters MARCH through London demanding AI REGULATION... 'Unified across the political spectrum'",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-   "t": "2026-12-05T16:11:52Z",
-   "notldr": "Guardian page blocked to our tools; ran from its feed headline and summary (blocked-page rule)",
-   "col": 2,
-   "card": "Londoners march to demand AI regulation",
-   "added": "2026-12-05T16:13:20Z"
-  },
-  {
    "id": "nature-anthropic-alpoge-poincare",
    "cat": "tech",
    "h": "Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincar\u00e9... but 'OPTED NOT TO POST THEM'",
@@ -683,38 +685,51 @@
  "meter": {
   "level": 4,
   "score": 60,
-  "delta": -3,
-  "moves": [],
+  "delta": 0,
+  "moves": [
+   {
+    "d": -7,
+    "why": "Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REAC...",
+    "id": "nbc-tesla-spacex-merger-off"
+   },
+   {
+    "d": 5,
+    "why": "State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire...",
+    "id": "404-ags-apple-watch-listening"
+   },
+   {
+    "d": 5,
+    "why": "OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbl...",
+    "id": "tc-openai-tumbler-ridge-dismiss"
+   }
+  ],
   "contrib": {
-   "scmp-minimax-restricts-encryption": 6.6,
+   "scmp-minimax-restricts-encryption": 5.9,
    "coindesk-binance-248k-btc-move": 0.6,
    "reuters-nsa-crypto-clearances": 0.1,
    "theblock-ef-bn254-tornado": 0.1,
-   "axios-nsa-slow-down-ai": 0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 7.3,
-   "reuters-lg-energy-hack-asia": 1.0,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 6.6,
+   "reuters-lg-energy-hack-asia": 0.9,
    "bleeping-artexpot-hack-back": 0.1,
-   "cbs-doj-alice-huang-fara": 2.3,
-   "bbg-taiex-tumbles-nvidia-review": 0.5,
-   "cnbc-blue-origin-10b-openai-nvidia": 0.2,
-   "nyt-huang-estate-tax-shelter": 0.2,
+   "cbs-doj-alice-huang-fara": 2.1,
+   "bbg-taiex-tumbles-nvidia-review": 0.4,
+   "cnbc-blue-origin-10b-openai-nvidia": 0.1,
+   "nyt-huang-estate-tax-shelter": 0.1,
    "bbg-softbank-credit-risk-2009": 0.2,
    "semafor-alpert-pangram-columns": 0.1,
-   "politico-msft-dutch-dc-palestinians": 0.3,
-   "kh-samsung-modexus-15b": 0.3,
-   "f24-amodei-global-pause-china": 10.7,
-   "mitr-pachocki-stopping-point": 1.5,
-   "nyt-sea-datacenters-china-ties": 1.6,
-   "euronews-altman-gov-drive-crypto": 1.9,
-   "nbc-tesla-spacex-merger-off": 7.4,
-   "ap-sipri-anduril-palantir-top100": 7.3
+   "politico-msft-dutch-dc-palestinians": 0.2,
+   "kh-samsung-modexus-15b": 0.2,
+   "f24-amodei-global-pause-china": 10.4,
+   "mitr-pachocki-stopping-point": 1.3,
+   "nyt-sea-datacenters-china-ties": 1.3,
+   "euronews-altman-gov-drive-crypto": 1.6,
+   "nbc-tesla-spacex-merger-off": 0.7,
+   "ap-sipri-anduril-palantir-top100": 6.6,
+   "tc-openai-tumbler-ridge-dismiss": 5.0,
+   "404-ags-apple-watch-listening": 5.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T15:15:39Z",
-    "s": 71
-   },
    {
     "t": "2026-11-30T16:15:43Z",
     "s": 74
@@ -1386,19 +1401,19 @@
    {
     "t": "2026-12-07T15:13:35Z",
     "s": 60
+   },
+   {
+    "t": "2026-12-07T16:13:44Z",
+    "s": 60
    }
   ],
-  "at": "2026-12-07T15:13:35Z",
+  "at": "2026-12-07T16:13:44Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 11,
+   "delta": 13,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T15:15:39Z",
-     "s": 71
-    },
     {
      "t": "2026-11-30T16:15:43Z",
      "s": 74
@@ -2070,75 +2085,89 @@
     {
      "t": "2026-12-07T15:13:35Z",
      "s": 60
+    },
+    {
+     "t": "2026-12-07T16:13:44Z",
+     "s": 60
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 10,
      "id": "f24-amodei-global-pause-china",
      "text": "Amodei backs a global AI pause, but only if China joins"
     },
     {
      "d": 7,
-     "id": "nbc-tesla-spacex-merger-off",
-     "text": "Musk's Tesla-SpaceX megamerger collapses"
+     "id": "ap-sipri-anduril-palantir-top100",
+     "text": "Anduril and Palantir crack the top 100 arms makers, SIPRI says"
     },
     {
-     "d": -7,
+     "d": -4,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-sipri-anduril-palantir-top100": -0.5,
-   "bbg-softbank-credit-risk-2009": -0.1,
-   "bleeping-artexpot-hack-back": -0.1,
+   "404-ags-apple-watch-listening": 5.0,
+   "ap-sipri-anduril-palantir-top100": -0.7,
+   "axios-nsa-slow-down-ai": -0.1,
+   "bbg-taiex-tumbles-nvidia-review": -0.1,
    "cbs-doj-alice-huang-fara": -0.2,
-   "cnbc-blue-origin-10b-openai-nvidia": 0.2,
-   "coindesk-binance-248k-btc-move": -0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.5,
-   "euronews-altman-gov-drive-crypto": -0.4,
-   "mitr-pachocki-stopping-point": -0.1,
-   "nbc-tesla-spacex-merger-off": 0.1,
-   "nyt-huang-estate-tax-shelter": 0.2,
+   "cnbc-blue-origin-10b-openai-nvidia": -0.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.7,
+   "euronews-altman-gov-drive-crypto": -0.3,
+   "f24-amodei-global-pause-china": -0.3,
+   "kh-samsung-modexus-15b": -0.1,
+   "mitr-pachocki-stopping-point": -0.2,
+   "nbc-tesla-spacex-merger-off": -6.7,
+   "nyt-huang-estate-tax-shelter": -0.1,
    "nyt-sea-datacenters-china-ties": -0.3,
    "politico-msft-dutch-dc-palestinians": -0.1,
    "reuters-lg-energy-hack-asia": -0.1,
-   "scmp-minimax-restricts-encryption": -0.4
+   "scmp-minimax-restricts-encryption": -0.7,
+   "tc-openai-tumbler-ridge-dismiss": 5.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -1.2,
-   "anthropic-openai-crypto-statement": -0.9,
-   "ap-sipri-anduril-palantir-top100": 7.3,
-   "axios-nsa-slow-down-ai": 0.1,
-   "axios-world-not-ending": 0.4,
-   "bbg-china-police-ai-data-60pct": -1.3,
-   "bbg-old-btc-wallets-1-2b": -0.2,
+   "404-ags-apple-watch-listening": 5.0,
+   "abc-blanche-absolutely-no-evidence": -0.2,
+   "abc-norinco-robot-soldier": -0.9,
+   "ap-sipri-anduril-palantir-top100": 6.6,
+   "axios-nsa-slow-down-ai": -10.6,
+   "axios-world-not-ending": 0.3,
+   "bbg-china-police-ai-data-60pct": -0.9,
+   "bbg-old-btc-wallets-1-2b": -0.1,
    "bbg-softbank-credit-risk-2009": 0.2,
-   "bbg-taiex-tumbles-nvidia-review": 0.5,
+   "bbg-taiex-tumbles-nvidia-review": 0.4,
    "bleeping-artexpot-hack-back": 0.1,
-   "cbs-doj-alice-huang-fara": 2.3,
-   "cnbc-blue-origin-10b-openai-nvidia": 0.2,
+   "cbs-doj-alice-huang-fara": 2.1,
+   "cnbc-blue-origin-10b-openai-nvidia": 0.1,
    "coindesk-binance-248k-btc-move": 0.6,
-   "coindesk-btc-rebound-44600": 0.4,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 7.3,
-   "euronews-altman-gov-drive-crypto": 1.9,
-   "f24-amodei-global-pause-china": 10.7,
-   "f24-eu-nudifier-ban": 0.3,
-   "fbi-psa-super-intelligence-attacks": -1.7,
-   "kh-samsung-modexus-15b": 0.3,
-   "mitr-pachocki-stopping-point": 1.5,
-   "nature-anthropic-alpoge-poincare": -1.1,
-   "nbc-tesla-spacex-merger-off": 7.4,
-   "nyt-huang-estate-tax-shelter": 0.2,
-   "nyt-sea-datacenters-china-ties": 1.6,
-   "politico-msft-dutch-dc-palestinians": 0.3,
-   "reuters-lg-energy-hack-asia": 1.0,
+   "coindesk-btc-rebound-44600": 0.3,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 6.6,
+   "euronews-altman-gov-drive-crypto": 1.6,
+   "f24-amodei-global-pause-china": 10.4,
+   "f24-eu-nudifier-ban": 0.2,
+   "fbi-psa-super-intelligence-attacks": -1.3,
+   "ft-uk-reynolds-no-frontier-tests": -1.9,
+   "hill-kennedy-commerce-sieve": -2.3,
+   "kh-samsung-modexus-15b": 0.2,
+   "mitr-pachocki-stopping-point": 1.3,
+   "nature-anthropic-alpoge-poincare": -0.8,
+   "nbc-tesla-spacex-merger-off": 0.7,
+   "nbc-van-hollen-commerce-funds": -0.2,
+   "nyt-ai-toys-still-sold": -5.7,
+   "nyt-huang-estate-tax-shelter": 0.1,
+   "nyt-sea-datacenters-china-ties": 1.3,
+   "politico-msft-dutch-dc-palestinians": 0.2,
+   "reuters-lg-energy-hack-asia": 0.9,
    "reuters-nsa-crypto-clearances": 0.1,
-   "scmp-minimax-restricts-encryption": 6.6,
+   "scmp-minimax-restricts-encryption": 5.9,
    "semafor-alpert-pangram-columns": 0.1,
+   "snl-huang-no-idea": -0.6,
+   "tc-openai-tumbler-ridge-dismiss": 5.0,
    "theblock-ef-bn254-tornado": 0.1
   }
  },
@@ -2458,5 +2487,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T16:18:00Z"
+ "next": "2026-12-07T17:18:00Z"
 }

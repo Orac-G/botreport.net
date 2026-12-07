@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 10:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Monday, December 7, 2026, 10:13 ET. Every headline links to the original
 
 ## Top stories
 
-- [Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla sinks 10%](https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248) (NBC News)
+- [OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) (TechCrunch)
+- [Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK](https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248) (NBC News)
 - [FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AGENT, CBS says...](https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/) (CBS News)
 - [Complaint: Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a DUTCH data center...](https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/) (Politico Europe)
-- [Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL them to shield kids, NYT finds](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) (New York Times)
 
 ## All stories (newest first)
 
+- [State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire contacts Apple, Illinois invites COMPLAINTS](https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/) (404 Media)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
 - [NYT: Huang SHELTERED Nvidia shares worth TENS OF BILLIONS in vehicles designed to AVOID ESTATE TAXES...](https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html) (New York Times)
 - [Ben Thompson: Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization](https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/) (Stratechery · Opinion)
@@ -46,14 +47,13 @@ Updated Monday, December 7, 2026, 10:13 ET. Every headline links to the original
 - [AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia committed a crime...](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442) (ABC News)
 - [Van Hollen 'ABSOLUTELY' ready to WITHHOLD Commerce funding over the Nvidia chip scandal... 'POLITICAL CORRUPTION in the White House'](https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074) (NBC News)
 - [UK business secretary REJECTS forcing AI labs to have models tested before release: 'COUNTER-PRODUCTIVE'...](https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116) (Financial Times)
+- [Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL them to shield kids, NYT finds](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) (New York Times)
 - [China's POLICE find AI training-data problems at OVER 60% of firms they inspected...](https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected) (Bloomberg)
 - [FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attacks on the U.S. GOVERNMENT...](https://www.ic3.gov/PSA/2026/PSA261205) (FBI)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
 - ['The world is not ending': U.S. and AI labs COORDINATE to quell encryption fears, Axios reports...](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears) (Axios)
 - [Chinese arms giant's HUMANOID ROBOT SOLDIER crawls under BARBED WIRE beside 'ROBOT WOLVES'...](https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938) (ABC News (Australia))
 - [Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincaré... but 'OPTED NOT TO POST THEM'](https://www.nature.com/articles/d41586-026-03994-0) (Nature · Not yet verified)
-- [Bitcoin's OLDEST wallets move $1.2 BILLION... rattling a market already 'WALLOPED' by AI threats, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market) (Bloomberg)
-- [Protesters MARCH through London demanding AI REGULATION... 'Unified across the political spectrum'](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation) (The Guardian)
 - [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
 - [OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCARÉ CONJECTURE... EXOTIC four-spheres EXIST, preprint says, backed by a LEAN proof](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) (OpenAI · Preprint)
@@ -67,15 +67,15 @@ Updated Monday, December 7, 2026, 10:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 11 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 13 in 24 hours.**
 
 What moved it:
 
-- Amodei backs a global AI pause, but only if China joins (+11)
-- Musk's Tesla-SpaceX megamerger collapses (+7)
-- Older stories cooling off (-7)
+- Amodei backs a global AI pause, but only if China joins (+10)
+- Anduril and Palantir crack the top 100 arms makers, SIPRI says (+7)
+- Older stories cooling off (-4)
 
-Last 24 hours: 49 at 10:15 ET, 43 at 13:15 ET, 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET.
+Last 24 hours: 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET, 60 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
