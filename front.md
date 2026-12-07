@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, December 7, 2026, 17:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [NATO chief Rutte: the alliance's ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances](https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances) (Semafor)
+- [OpenAI says the Tumbler Ridge school shooter may have used GROK and other AI chatbots TOO... not just ChatGPT](https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots) (Bloomberg)
 - [DeepSeek's UNDER-$6 MILLION frontier model was wired with Nvidia gear covered by its SECRET BEIJING DEAL, TechCrunch says...](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) (TechCrunch · Analysis)
 - [Microsoft's AI boss: AI beats humans at 'MANY, IF NOT MOST' desk tasks 'CERTAINLY BY '28'... and 'RSI IS ALREADY HAPPENING'](https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/) (Fortune)
 - [Cerebras CEO: some in AI 'SHOULDN'T BE ALLOWED TO TALK IN PUBLIC'... blames their scare talk for the DATA-CENTER BACKLASH](https://fortune.com/2026/12/07/cerebras-ceo-andrew-feldman-jensen-huang-ai-doomers-data-centers-openai/) (Fortune)
@@ -63,7 +65,6 @@ Updated Monday, December 7, 2026, 17:13 ET. Every headline links to the original
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
 - [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
-- [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
 
 ## Quote of the Day
 
@@ -72,15 +73,15 @@ Updated Monday, December 7, 2026, 17:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), up 10 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 14 in 24 hours.**
 
 What moved it:
 
-- CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+14)
-- Microsoft AI chief: AI tops humans at most desk work by '28 (+5)
-- Older stories cooling off (-9)
+- CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+12)
+- NATO chief: AI could break our encryption sooner than expected (+9)
+- Older stories cooling off (-7)
 
-Last 24 hours: 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET, 60 at 11:13 ET, 61 at 14:15 ET, 55 at 17:13 ET.
+Last 24 hours: 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
