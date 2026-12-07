@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 05:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Altman: on AI codebreaking, Washington is 'GOING TO DRIVE THIS ONE'... government decides 'WHO SEES WHAT, WHEN'](https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security) (Euronews (AFP))
 - [Times analysis: DOZENS of Southeast Asian AI data centers have DEEP TIES to CHINA... many backed by BILLIONS in American money...](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) (New York Times · Analysis)
 - [Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED... as Asia Inc struggles against AI-ENABLED HACKS, Reuters says](https://whbl.com/2026/12/06/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans/) (Reuters (via WHBL))
 - [Samsung nears RECORD $15 BILLION all-cash deal for U.S. data-center COOLING firm Modexus, Bloomberg says...](https://www.koreaherald.com/article/10960428) (Korea Herald)
@@ -61,15 +62,15 @@ Updated Monday, December 7, 2026, 05:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), up 22 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), up 25 in 24 hours.**
 
 What moved it:
 
-- Amodei backs a global AI pause, but only if China joins (+16)
-- Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks (+8)
-- Older stories cooling off (-2)
+- Amodei backs a global AI pause, but only if China joins (+14)
+- Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks (+7)
+- Everything else (+4)
 
-Last 24 hours: 27 at 08:12 ET, 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET.
+Last 24 hours: 26 at 09:12 ET, 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
