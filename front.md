@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, December 7, 2026, 14:15 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Vance DEFENDS Huang assurance: told he's NOT under DOJ probe, 'AND HE HASN'T BEEN'... urges Congress to TIGHTEN chip export controls](https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html) (CNBC)
+- [Top House Judiciary Democrat PROBES Musk's SpaceX and Blackstone's QTS over their DATA CENTERS...](https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat) (Bloomberg)
 - [Bettor who won $927,000 betting on Huang's RETURN now wagers he SURVIVES the scandal: 'I think he's STAYING'...](https://www.cbsnews.com/news/edwin-dorsey-jensen-huang-nvidia-kalshi-bet/) (CBS News)
 - [Banks behind Oracle's $18 BILLION New Mexico data-center loan SOUND OUT BUYERS for pieces of it, Semafor says... as the AI DEBT DOUBT deepens](https://www.semafor.com/article/12/07/2026/the-ai-debt-doubt-deepens) (Semafor)
 - [Florida's $233 BILLION pension fund CUTS its stock holdings... over fears it's TOO HEAVILY tied to AI](https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk) (Bloomberg)
@@ -66,15 +68,15 @@ Updated Monday, December 7, 2026, 14:15 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), up 20 in 24 hours.**
+How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), up 16 in 24 hours.**
 
 What moved it:
 
 - CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+21)
-- Anduril and Palantir crack the top 100 arms makers, SIPRI says (+5)
-- Older stories cooling off (-6)
+- Anduril and Palantir crack the top 100 arms makers, SIPRI says (+4)
+- Older stories cooling off (-9)
 
-Last 24 hours: 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET, 60 at 11:13 ET, 61 at 14:15 ET.
+Last 24 hours: 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
