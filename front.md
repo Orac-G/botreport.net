@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, December 7, 2026, 08:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [ANDURIL and PALANTIR join the world's TOP 100 arms makers for the FIRST TIME... growing FASTEST, SIPRI says](https://abcnews.com/Business/wireStory/global-arms-industry-revenues-reach-record-high-military-138718070) (AP / ABC News)
+- [One hacker armed with OPEN-SOURCE AI breached THREE companies in FIVE DAYS, CrowdStrike says...](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/) (CyberScoop · Company claim)
 - [China's MiniMax CURBS its newest AI and DELAYS open-sourcing it amid ENCRYPTION fears... safety head says CLOSED models may be needed](https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head) (South China Morning Post)
 - [OpenAI's top scientist: 'We must establish a STOPPING POINT'... fears an AI 'ARMS RACE'](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
 - [Altman: on AI codebreaking, Washington is 'GOING TO DRIVE THIS ONE'... government decides 'WHO SEES WHAT, WHEN'](https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security) (Euronews (AFP))
@@ -52,7 +54,6 @@ Updated Monday, December 7, 2026, 08:14 ET. Every headline links to the original
 - [Protesters MARCH through London demanding AI REGULATION... 'Unified across the political spectrum'](https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation) (The Guardian)
 - [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
-- [Huang on reports Nvidia GPUs helped track UYGHURS: 'I DON'T KNOW'... Megaspeed? 'NOBODY ASKED ME'](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html) (CNBC)
 - [OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCARÉ CONJECTURE... EXOTIC four-spheres EXIST, preprint says, backed by a LEAN proof](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) (OpenAI · Preprint)
 - [Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) (CNBC)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
@@ -64,15 +65,15 @@ Updated Monday, December 7, 2026, 08:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), up 32 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 37 in 24 hours.**
 
 What moved it:
 
-- Amodei backs a global AI pause, but only if China joins (+12)
-- MiniMax curbs its new AI, delays open release over encryption (+8)
-- Everything else (+12)
+- Amodei backs a global AI pause, but only if China joins (+11)
+- Anduril and Palantir crack the top 100 arms makers, SIPRI says (+8)
+- Everything else (+18)
 
-Last 24 hours: 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET.
+Last 24 hours: 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
