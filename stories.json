@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:13:43Z",
+ "updated": "2026-12-07T06:12:29Z",
  "stories": [
   {
    "id": "coindesk-binance-248k-btc-move",
@@ -621,46 +621,32 @@
  },
  "meter": {
   "level": 3,
-  "score": 55,
-  "delta": -1,
+  "score": 52,
+  "delta": -3,
   "moves": [
    {
-    "d": 2,
-    "why": "Binance moves $11 BILLION in bitcoin to NEW WALLETS after AI encryp...",
-    "id": "coindesk-binance-248k-btc-move"
-   },
-   {
-    "d": -1,
-    "why": "Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a...",
-    "id": "politico-msft-dutch-dc-palestinians"
-   },
-   {
-    "d": -1,
-    "why": "SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over Ope...",
-    "id": "bbg-softbank-credit-risk-2009"
+    "d": -2,
+    "why": "Taiwan stocks PLUNGE 2,000 POINTS at the low... as Nvidia REVIEWS A...",
+    "id": "bbg-taiex-tumbles-nvidia-review"
    }
   ],
   "contrib": {
-   "reuters-nsa-crypto-clearances": 10.9,
-   "coindesk-binance-248k-btc-move": 2.3,
-   "theblock-ef-bn254-tornado": 0.3,
+   "reuters-nsa-crypto-clearances": 11.1,
+   "coindesk-binance-248k-btc-move": 2.1,
+   "theblock-ef-bn254-tornado": 0.2,
    "axios-nsa-slow-down-ai": 0.2,
-   "cbs-doj-alice-huang-fara": 15.4,
-   "bbg-taiex-tumbles-nvidia-review": 3.4,
+   "cbs-doj-alice-huang-fara": 15.3,
+   "bbg-taiex-tumbles-nvidia-review": 1.5,
    "nbc-mtp-warren-huang-lying": 0.1,
    "ft-uk-reynolds-no-frontier-tests": 0.1,
    "nyt-ai-toys-still-sold": 0.2,
-   "bleeping-artexpot-hack-back": 5.1,
-   "bbg-softbank-credit-risk-2009": 2.7,
-   "semafor-alpert-pangram-columns": 0.9,
-   "politico-msft-dutch-dc-palestinians": 3.4
+   "bleeping-artexpot-hack-back": 4.8,
+   "bbg-softbank-credit-risk-2009": 2.3,
+   "semafor-alpert-pangram-columns": 0.8,
+   "politico-msft-dutch-dc-palestinians": 2.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T05:13:57Z",
-    "s": 40
-   },
    {
     "t": "2026-11-30T06:13:10Z",
     "s": 42
@@ -1332,19 +1318,19 @@
    {
     "t": "2026-12-07T05:13:42Z",
     "s": 55
+   },
+   {
+    "t": "2026-12-07T06:12:29Z",
+    "s": 52
    }
   ],
-  "at": "2026-12-07T05:13:42Z",
+  "at": "2026-12-07T06:12:29Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 20,
+   "delta": 18,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T05:13:57Z",
-     "s": 40
-    },
     {
      "t": "2026-11-30T06:13:10Z",
      "s": 42
@@ -2016,6 +2002,10 @@
     {
      "t": "2026-12-07T05:13:42Z",
      "s": 55
+    },
+    {
+     "t": "2026-12-07T06:12:29Z",
+     "s": 52
     }
    ],
    "drivers": [
@@ -2030,57 +2020,55 @@
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": -6,
+     "d": -8,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-softbank-credit-risk-2009": -0.7,
-   "bbg-taiex-tumbles-nvidia-review": -0.1,
-   "bleeping-artexpot-hack-back": -0.5,
-   "cbs-doj-alice-huang-fara": -0.6,
-   "coindesk-binance-248k-btc-move": 2.3,
-   "coindesk-bviv-record-fear": -0.1,
-   "nyt-ai-toys-still-sold": -0.1,
-   "politico-msft-dutch-dc-palestinians": -0.8,
-   "reuters-nsa-crypto-clearances": -0.2,
-   "semafor-alpert-pangram-columns": -0.2,
-   "theblock-ef-bn254-tornado": -0.4
+   "bbg-softbank-credit-risk-2009": -0.4,
+   "bbg-taiex-tumbles-nvidia-review": -1.9,
+   "bleeping-artexpot-hack-back": -0.3,
+   "cbs-doj-alice-huang-fara": -0.1,
+   "coindesk-binance-248k-btc-move": -0.2,
+   "politico-msft-dutch-dc-palestinians": -0.5,
+   "reuters-nsa-crypto-clearances": 0.2,
+   "semafor-alpert-pangram-columns": -0.1,
+   "theblock-ef-bn254-tornado": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -3.5,
-   "anthropic-openai-crypto-statement": -2.5,
+   "abc-norinco-robot-soldier": -3.2,
+   "anthropic-openai-crypto-statement": -2.3,
    "axios-nsa-slow-down-ai": 0.2,
-   "axios-world-not-ending": 1.0,
-   "bbc-anthropic-investor-extinction": -0.9,
-   "bbg-mi6-ai-crisis-hotlines": -1.3,
-   "bbg-old-btc-wallets-1-2b": -0.7,
-   "bbg-softbank-credit-risk-2009": 2.7,
-   "bbg-taiex-tumbles-nvidia-review": 3.4,
-   "bleeping-artexpot-hack-back": 5.1,
-   "cbs-doj-alice-huang-fara": 15.4,
-   "cnbc-huang-alice-beijing-may": -0.7,
-   "coindesk-binance-248k-btc-move": 2.3,
+   "axios-world-not-ending": 0.9,
+   "bbc-anthropic-investor-extinction": -0.8,
+   "bbg-mi6-ai-crisis-hotlines": -1.1,
+   "bbg-old-btc-wallets-1-2b": -0.6,
+   "bbg-softbank-credit-risk-2009": 2.3,
+   "bbg-taiex-tumbles-nvidia-review": 1.5,
+   "bleeping-artexpot-hack-back": 4.8,
+   "cbs-doj-alice-huang-fara": 15.3,
+   "cnbc-huang-alice-beijing-may": -0.6,
+   "coindesk-binance-248k-btc-move": 2.1,
    "coindesk-btc-42k-cascade": -0.1,
-   "coindesk-btc-rebound-44600": 1.0,
+   "coindesk-btc-rebound-44600": 0.9,
    "f24-eu-nudifier-ban": 0.7,
-   "fbi-psa-super-intelligence-attacks": -5.0,
+   "fbi-psa-super-intelligence-attacks": -4.6,
    "ft-uk-reynolds-no-frontier-tests": 0.1,
-   "guardian-london-ai-march": -0.4,
-   "nature-anthropic-alpoge-poincare": -3.2,
+   "guardian-london-ai-march": -0.3,
+   "nature-anthropic-alpoge-poincare": -2.9,
    "nbc-mtp-warren-huang-lying": 0.1,
-   "nbcba-polybuzz-google-suit": -0.3,
+   "nbcba-polybuzz-google-suit": -0.2,
    "nyt-ai-toys-still-sold": 0.2,
    "nyt-china-artex-cia-fbi": -0.3,
-   "openai-smooth-poincare-false": -1.0,
-   "politico-msft-dutch-dc-palestinians": 3.4,
-   "reuters-nsa-crypto-clearances": 10.9,
-   "semafor-alpert-pangram-columns": 0.9,
-   "theblock-binance-river-move-coins": -0.2,
-   "theblock-ef-bn254-tornado": 0.3,
+   "openai-smooth-poincare-false": -0.9,
+   "politico-msft-dutch-dc-palestinians": 2.9,
+   "reuters-nsa-crypto-clearances": 11.1,
+   "semafor-alpert-pangram-columns": 0.8,
+   "theblock-binance-river-move-coins": -0.1,
+   "theblock-ef-bn254-tornado": 0.2,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2232,21 +2220,21 @@
    ]
   },
   "crypto": {
-   "asOf": "23:13 ET",
+   "asOf": "01:12 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47146.0,
-     "chg": 6.88
+     "price": 47933.0,
+     "chg": 8.92
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1467.73,
-     "chg": 5.51
+     "price": 1487.44,
+     "chg": 7.04
     }
    ]
   },
@@ -2354,14 +2342,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "23:13 ET",
+   "asOf": "01:12 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 32,
-     "chg": -1,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 109267
@@ -2371,7 +2359,7 @@
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
      "p": 96,
-     "chg": -1,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 53708
@@ -2380,8 +2368,8 @@
      "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
      "q": "Cloudflare CEO's encryption warning: what was found?",
      "lead": "Elliptic-curve weakness",
-     "p": 56,
-     "chg": 10,
+     "p": 57,
+     "chg": 12,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
      "v24": 48590
@@ -2400,5 +2388,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T06:18:00Z"
+ "next": "2026-12-07T07:18:00Z"
 }
