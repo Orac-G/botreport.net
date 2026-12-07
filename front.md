@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 12:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Bitcoin BOUNCES 7% off its AI-scare LOW of $40,900... its MOST OVERSOLD reading ON RECORD, strategist says](https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html) (CNBC)
 - [Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs) (Bloomberg)
 - [State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire contacts Apple, Illinois invites COMPLAINTS](https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/) (404 Media)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
@@ -50,8 +51,6 @@ Updated Monday, December 7, 2026, 12:13 ET. Every headline links to the original
 - [China's POLICE find AI training-data problems at OVER 60% of firms they inspected...](https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected) (Bloomberg)
 - [FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attacks on the U.S. GOVERNMENT...](https://www.ic3.gov/PSA/2026/PSA261205) (FBI)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
-- ['The world is not ending': U.S. and AI labs COORDINATE to quell encryption fears, Axios reports...](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears) (Axios)
-- [Chinese arms giant's HUMANOID ROBOT SOLDIER crawls under BARBED WIRE beside 'ROBOT WOLVES'...](https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938) (ABC News (Australia))
 - [Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincaré... but 'OPTED NOT TO POST THEM'](https://www.nature.com/articles/d41586-026-03994-0) (Nature · Not yet verified)
 - [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
@@ -66,15 +65,15 @@ Updated Monday, December 7, 2026, 12:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 12 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), up 11 in 24 hours.**
 
 What moved it:
 
-- Amodei backs a global AI pause, but only if China joins (+10)
+- Amodei backs a global AI pause, but only if China joins (+11)
 - Anduril and Palantir crack the top 100 arms makers, SIPRI says (+6)
-- Older stories cooling off (-4)
+- Older stories cooling off (-6)
 
-Last 24 hours: 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET.
+Last 24 hours: 43 at 13:15 ET, 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
