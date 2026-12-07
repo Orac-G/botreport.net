@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-07T21:14:07Z",
+ "updated": "2026-12-07T22:13:31Z",
  "stories": [
+  {
+   "id": "tc-deepseek-mellanox-secret-deal",
+   "cat": "politics",
+   "label": "Analysis",
+   "h": "DeepSeek's UNDER-$6 MILLION frontier model was wired with Nvidia gear covered by its SECRET BEIJING DEAL, TechCrunch says...",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "t": "2026-12-07T22:11:37Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "tldr": "DeepSeek's report on its V3 model describes using Mellanox InfiniBand networking to offset the H800 chips' bandwidth limits, TechCrunch notes. Nonpublic terms of Nvidia's 2019 Mellanox deal reportedly protected Chinese access to that technology; Nvidia did not respond to TechCrunch.",
+   "col": 0,
+   "added": "2026-12-07T22:13:51Z"
+  },
+  {
+   "id": "fortune-suleyman-2028-rsi",
+   "cat": "tech",
+   "h": "Microsoft's AI boss: AI beats humans at 'MANY, IF NOT MOST' desk tasks 'CERTAINLY BY '28'... and 'RSI IS ALREADY HAPPENING'",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/",
+   "t": "2026-12-07T22:11:37Z",
+   "tldr": "Microsoft AI chief Mustafa Suleyman told Fortune's Brainstorm AI that AI will exceed human-level performance on many, if not most, digital knowledge work tasks \"likely in '27, but certainly by '28.\" He said recursive self-improvement \"is already happening\" and that models cannot suffer.",
+   "col": 1,
+   "card": "Microsoft AI chief: AI tops humans at most desk work by '28",
+   "img": {
+    "src": "img/mustafa-suleyman.jpg",
+    "alt": "Microsoft AI CEO Mustafa Suleyman",
+    "credit": "Christopher Wilson / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Mustafa_Suleyman_photo_(cropped).jpg"
+   },
+   "added": "2026-12-07T22:13:51Z"
+  },
+  {
+   "id": "fortune-cerebras-feldman-doomers",
+   "cat": "business",
+   "h": "Cerebras CEO: some in AI 'SHOULDN'T BE ALLOWED TO TALK IN PUBLIC'... blames their scare talk for the DATA-CENTER BACKLASH",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/07/cerebras-ceo-andrew-feldman-jensen-huang-ai-doomers-data-centers-openai/",
+   "t": "2026-12-07T22:11:37Z",
+   "tldr": "Cerebras CEO Andrew Feldman said some in the industry, \"particularly on the model side, shouldn't be allowed to talk in public,\" blaming them for turning towns against data centers, Fortune reports. He said Cerebras is behind on capacity under its $20 billion OpenAI deal, with delays possibly into 2027.",
+   "col": 1,
+   "card": "Cerebras CEO blames AI scare talk for the data-center backlash",
+   "added": "2026-12-07T22:13:51Z"
+  },
   {
    "id": "cnbc-nvidia-sinks-nasdaq-dec7",
    "cat": "business",
@@ -17,15 +61,15 @@
   {
    "id": "bbg-teter-transcript-questions",
    "cat": "politics",
-   "h": "Nvidia's top lawyer LEFT CONGRESS WITH MORE QUESTIONS on export compliance and Huang's OUSTER, transcript shows...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+   "h": "Nvidia's top lawyer CONTRADICTS Huang: CEO 'DIDN'T RESIST' the Megaspeed block... committee chairs left with 'MORE QUESTIONS'",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
    "t": "2026-12-07T21:13:52Z",
    "group": "huang-hearing",
    "saga": "huang",
-   "notldr": "Bloomberg page not opened (403, hard paywall); ran from its feed headline and summary under the blocked-page rule",
    "col": 0,
-   "added": "2026-12-07T21:14:13Z"
+   "added": "2026-12-07T21:14:13Z",
+   "tldr": "Nvidia general counsel Tim Teter testified he told Jensen Huang \"right away\" about blocking chip sales to Megaspeed and that Huang \"didn't resist it at all,\" contradicting Huang's account, CNBC reports. House chairs Mast and Moolenaar said his answers left them with \"more questions.\""
   },
   {
    "id": "thr-terrifier-deepfake-claim-dismissed",
@@ -527,13 +571,7 @@
    "notldr": "FT page not opened (hard paywall); story run from the feed headline and summary under the blocked-page rule",
    "col": 1,
    "card": "UK minister rejects mandatory pre-release AI tests",
-   "added": "2026-12-06T15:15:28Z",
-   "img": {
-    "src": "img/palace-of-westminster.jpg",
-    "alt": "The Palace of Westminster, seat of the UK Parliament",
-    "credit": "ThatsTheBoss / CC0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg"
-   }
+   "added": "2026-12-06T15:15:28Z"
   },
   {
    "id": "nyt-ai-toys-still-sold",
@@ -713,49 +751,56 @@
  },
  "meter": {
   "level": 3,
-  "score": 58,
-  "delta": -1,
+  "score": 55,
+  "delta": -3,
   "moves": [
    {
-    "d": 2,
-    "why": "'Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merc...",
-    "id": "thr-terrifier-deepfake-claim-dismissed"
+    "d": -7,
+    "why": "Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHI...",
+    "id": "cbs-nvidia-secret-agreement-beijing"
    },
    {
-    "d": 1,
-    "why": "Nvidia SINKS 5% as chipmakers slump... Nasdaq slides 1.5% after Nvi...",
-    "id": "cnbc-nvidia-sinks-nasdaq-dec7"
+    "d": 5,
+    "why": "Microsoft's AI boss: AI beats humans at 'MANY, IF NOT MOST' desk ta...",
+    "id": "fortune-suleyman-2028-rsi"
+   },
+   {
+    "d": 2,
+    "why": "Cerebras CEO: some in AI 'SHOULDN'T BE ALLOWED TO TALK IN PUBLIC'.....",
+    "id": "fortune-cerebras-feldman-doomers"
    }
   ],
   "contrib": {
-   "scmp-minimax-restricts-encryption": 3.5,
+   "scmp-minimax-restricts-encryption": 3.2,
    "coindesk-binance-248k-btc-move": 0.3,
    "reuters-nsa-crypto-clearances": 0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 3.9,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 3.6,
    "reuters-lg-energy-hack-asia": 0.5,
    "bleeping-artexpot-hack-back": 0.1,
-   "cbs-nvidia-secret-agreement-beijing": 20.8,
-   "cnbc-nvidia-sinks-nasdaq-dec7": 1.3,
+   "cbs-nvidia-secret-agreement-beijing": 13.7,
+   "cnbc-nvidia-sinks-nasdaq-dec7": 1.1,
+   "tc-deepseek-mellanox-secret-deal": 0.2,
    "bbg-nvidia-board-sued-rehiring-huang": 0.2,
-   "bbg-teter-transcript-questions": 0.2,
+   "bbg-teter-transcript-questions": 0.1,
    "cnbc-vance-huang-not-investigated": 0.1,
    "cbs-doj-alice-huang-fara": 0.1,
    "cbs-kalshi-huang-bettor-927k": 0.1,
    "bbg-taiex-tumbles-nvidia-review": 0.1,
-   "kh-samsung-modexus-15b": 0.1,
-   "mitr-pachocki-stopping-point": 3.1,
+   "mitr-pachocki-stopping-point": 2.9,
    "f24-amodei-global-pause-china": 0.5,
-   "nyt-sea-datacenters-china-ties": 0.4,
-   "euronews-altman-gov-drive-crypto": 0.5,
+   "nyt-sea-datacenters-china-ties": 0.3,
+   "euronews-altman-gov-drive-crypto": 0.4,
    "nbc-tesla-spacex-merger-off": 0.2,
-   "ap-sipri-anduril-palantir-top100": 3.9,
-   "tc-openai-tumbler-ridge-dismiss": 1.6,
-   "404-ags-apple-watch-listening": 1.6,
+   "ap-sipri-anduril-palantir-top100": 3.6,
+   "tc-openai-tumbler-ridge-dismiss": 1.4,
+   "404-ags-apple-watch-listening": 1.4,
    "cnbc-bitcoin-rebounds-oversold": -1.0,
-   "semafor-oracle-18b-loan-buyers": 1.1,
-   "bbg-florida-pension-ai-concentration": 1.1,
-   "bbg-raskin-probes-spacex-qts-datacenters": 1.4,
-   "thr-terrifier-deepfake-claim-dismissed": 1.7
+   "semafor-oracle-18b-loan-buyers": 0.9,
+   "bbg-florida-pension-ai-concentration": 0.9,
+   "bbg-raskin-probes-spacex-qts-datacenters": 1.1,
+   "thr-terrifier-deepfake-claim-dismissed": 1.4,
+   "fortune-suleyman-2028-rsi": 5.4,
+   "fortune-cerebras-feldman-doomers": 1.8
   },
   "lastAdjust": 0,
   "history": [
@@ -1430,13 +1475,17 @@
    {
     "t": "2026-12-07T21:13:59Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-07T22:13:31Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-07T21:13:59Z",
+  "at": "2026-12-07T22:13:31Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 9,
+   "delta": 10,
    "period": "in 24 hours",
    "line": [
     {
@@ -2110,100 +2159,98 @@
     {
      "t": "2026-12-07T21:13:59Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-07T22:13:31Z",
+     "s": 55
     }
    ],
    "drivers": [
     {
-     "d": 21,
+     "d": 14,
      "id": "cbs-nvidia-secret-agreement-beijing",
      "text": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China"
     },
     {
-     "d": 4,
-     "id": "ap-sipri-anduril-palantir-top100",
-     "text": "Anduril and Palantir crack the top 100 arms makers, SIPRI says"
+     "d": 5,
+     "id": "fortune-suleyman-2028-rsi",
+     "text": "Microsoft AI chief: AI tops humans at most desk work by '28"
     },
     {
-     "d": -16,
+     "d": -9,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-ags-apple-watch-listening": -0.4,
+   "404-ags-apple-watch-listening": -0.2,
    "ap-sipri-anduril-palantir-top100": -0.3,
    "bbg-florida-pension-ai-concentration": -0.2,
-   "bbg-nvidia-board-sued-rehiring-huang": -0.4,
    "bbg-raskin-probes-spacex-qts-datacenters": -0.3,
-   "bbg-teter-transcript-questions": 0.2,
-   "cbs-nvidia-secret-agreement-beijing": -0.3,
-   "cnbc-blue-origin-10b-openai-nvidia": -0.1,
-   "cnbc-nvidia-sinks-nasdaq-dec7": 1.3,
-   "cnbc-vance-huang-not-investigated": -0.1,
-   "coindesk-binance-248k-btc-move": -0.1,
+   "bbg-teter-transcript-questions": -0.1,
+   "cbs-nvidia-secret-agreement-beijing": -7.1,
+   "cnbc-nvidia-sinks-nasdaq-dec7": -0.2,
    "cyberscoop-crowdstrike-apereo-ai-hacks": -0.3,
    "euronews-altman-gov-drive-crypto": -0.1,
-   "f24-amodei-global-pause-china": -0.1,
-   "mitr-pachocki-stopping-point": -0.3,
-   "nbc-tesla-spacex-merger-off": -0.1,
-   "nyt-huang-estate-tax-shelter": -0.1,
+   "fortune-cerebras-feldman-doomers": 1.8,
+   "fortune-suleyman-2028-rsi": 5.4,
+   "kh-samsung-modexus-15b": -0.1,
+   "mitr-pachocki-stopping-point": -0.2,
    "nyt-sea-datacenters-china-ties": -0.1,
-   "reuters-lg-energy-hack-asia": -0.1,
    "scmp-minimax-restricts-encryption": -0.3,
    "semafor-oracle-18b-loan-buyers": -0.2,
-   "tc-openai-tumbler-ridge-dismiss": -0.4,
-   "thr-terrifier-deepfake-claim-dismissed": 1.7
+   "tc-deepseek-mellanox-secret-deal": 0.2,
+   "tc-openai-tumbler-ridge-dismiss": -0.2,
+   "thr-terrifier-deepfake-claim-dismissed": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": 1.6,
-   "abc-blanche-absolutely-no-evidence": -0.1,
+   "404-ags-apple-watch-listening": 1.4,
    "abc-norinco-robot-soldier": -0.5,
    "anthropic-openai-crypto-statement": 0.1,
-   "ap-sipri-anduril-palantir-top100": 3.9,
-   "axios-nsa-slow-down-ai": -0.6,
-   "axios-world-not-ending": 0.2,
-   "bbg-china-police-ai-data-60pct": -0.3,
-   "bbg-florida-pension-ai-concentration": 1.1,
+   "ap-sipri-anduril-palantir-top100": 3.6,
+   "axios-nsa-slow-down-ai": -0.5,
+   "axios-world-not-ending": 0.1,
+   "bbg-florida-pension-ai-concentration": 0.9,
    "bbg-nvidia-board-sued-rehiring-huang": 0.2,
-   "bbg-raskin-probes-spacex-qts-datacenters": 1.4,
+   "bbg-raskin-probes-spacex-qts-datacenters": 1.1,
    "bbg-taiex-tumbles-nvidia-review": 0.1,
-   "bbg-teter-transcript-questions": 0.2,
+   "bbg-teter-transcript-questions": 0.1,
    "bleeping-artexpot-hack-back": 0.1,
    "cbs-blanche-ftn-ceo-charged": -0.2,
    "cbs-doj-alice-huang-fara": 0.1,
    "cbs-kalshi-huang-bettor-927k": 0.1,
-   "cbs-nvidia-secret-agreement-beijing": 20.8,
+   "cbs-nvidia-secret-agreement-beijing": 13.7,
    "cnbc-bitcoin-rebounds-oversold": -1.0,
-   "cnbc-nvidia-sinks-nasdaq-dec7": 1.3,
+   "cnbc-nvidia-sinks-nasdaq-dec7": 1.1,
    "cnbc-vance-huang-not-investigated": 0.1,
    "coindesk-binance-248k-btc-move": 0.3,
-   "coindesk-btc-rebound-44600": 0.2,
-   "coindesk-bviv-record-fear": -0.4,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 3.9,
-   "euronews-altman-gov-drive-crypto": 0.5,
+   "coindesk-btc-rebound-44600": 0.1,
+   "coindesk-bviv-record-fear": -0.3,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 3.6,
+   "euronews-altman-gov-drive-crypto": 0.4,
    "f24-amodei-global-pause-china": 0.5,
-   "f24-eu-nudifier-ban": 0.1,
    "fbi-psa-super-intelligence-attacks": -0.7,
-   "ft-uk-reynolds-no-frontier-tests": -0.6,
+   "fortune-cerebras-feldman-doomers": 1.8,
+   "fortune-suleyman-2028-rsi": 5.4,
+   "ft-uk-reynolds-no-frontier-tests": -0.5,
    "hill-kennedy-commerce-sieve": -0.1,
-   "kh-samsung-modexus-15b": 0.1,
-   "mitr-pachocki-stopping-point": 3.1,
-   "nature-anthropic-alpoge-poincare": -0.5,
-   "nbc-mtp-warren-huang-lying": -5.6,
+   "mitr-pachocki-stopping-point": 2.9,
+   "nature-anthropic-alpoge-poincare": -0.4,
+   "nbc-mtp-warren-huang-lying": -4.6,
    "nbc-tesla-spacex-merger-off": 0.2,
-   "nbc-van-hollen-commerce-funds": -0.1,
-   "nyt-ai-toys-still-sold": -1.8,
-   "nyt-sea-datacenters-china-ties": 0.4,
+   "nyt-ai-toys-still-sold": -1.5,
+   "nyt-sea-datacenters-china-ties": 0.3,
    "reuters-lg-energy-hack-asia": 0.5,
-   "reuters-nsa-crypto-clearances": -11.7,
-   "scmp-minimax-restricts-encryption": 3.5,
-   "semafor-oracle-18b-loan-buyers": 1.1,
+   "reuters-nsa-crypto-clearances": -10.7,
+   "scmp-minimax-restricts-encryption": 3.2,
+   "semafor-oracle-18b-loan-buyers": 0.9,
    "snl-huang-no-idea": -0.1,
-   "tc-openai-tumbler-ridge-dismiss": 1.6,
-   "theblock-ef-bn254-tornado": -2.1,
-   "thr-terrifier-deepfake-claim-dismissed": 1.7
+   "tc-deepseek-mellanox-secret-deal": 0.2,
+   "tc-openai-tumbler-ridge-dismiss": 1.4,
+   "theblock-ef-bn254-tornado": -1.9,
+   "thr-terrifier-deepfake-claim-dismissed": 1.4
   }
  },
  "state": {
@@ -2522,5 +2569,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T22:18:00Z"
+ "next": "2026-12-07T23:18:00Z"
 }

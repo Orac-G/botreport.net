@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,8 +17,11 @@ Updated Monday, December 7, 2026, 16:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [DeepSeek's UNDER-$6 MILLION frontier model was wired with Nvidia gear covered by its SECRET BEIJING DEAL, TechCrunch says...](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) (TechCrunch · Analysis)
+- [Microsoft's AI boss: AI beats humans at 'MANY, IF NOT MOST' desk tasks 'CERTAINLY BY '28'... and 'RSI IS ALREADY HAPPENING'](https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/) (Fortune)
+- [Cerebras CEO: some in AI 'SHOULDN'T BE ALLOWED TO TALK IN PUBLIC'... blames their scare talk for the DATA-CENTER BACKLASH](https://fortune.com/2026/12/07/cerebras-ceo-andrew-feldman-jensen-huang-ai-doomers-data-centers-openai/) (Fortune)
 - [Nvidia SINKS 5% as chipmakers slump... Nasdaq slides 1.5% after Nvidia's FILING DELAY and the Huang scandal](https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html) (CNBC)
-- [Nvidia's top lawyer LEFT CONGRESS WITH MORE QUESTIONS on export compliance and Huang's OUSTER, transcript shows...](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows) (Bloomberg)
+- [Nvidia's top lawyer CONTRADICTS Huang: CEO 'DIDN'T RESIST' the Megaspeed block... committee chairs left with 'MORE QUESTIONS'](https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html) (CNBC)
 - ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 - [Vance DEFENDS Huang assurance: told he's NOT under DOJ probe, 'AND HE HASN'T BEEN'... urges Congress to TIGHTEN chip export controls](https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html) (CNBC)
 - [Top House Judiciary Democrat PROBES Musk's SpaceX and Blackstone's QTS over their DATA CENTERS...](https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat) (Bloomberg)
@@ -69,15 +72,15 @@ Updated Monday, December 7, 2026, 16:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 9 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), up 10 in 24 hours.**
 
 What moved it:
 
-- CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+21)
-- Anduril and Palantir crack the top 100 arms makers, SIPRI says (+4)
-- Older stories cooling off (-16)
+- CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+14)
+- Microsoft AI chief: AI tops humans at most desk work by '28 (+5)
+- Older stories cooling off (-9)
 
-Last 24 hours: 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET.
+Last 24 hours: 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET, 60 at 11:13 ET, 61 at 14:15 ET, 55 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
