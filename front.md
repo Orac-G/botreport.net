@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 10:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Monday, December 7, 2026, 09:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
+- [NYT: Huang SHELTERED Nvidia shares worth TENS OF BILLIONS in vehicles designed to AVOID ESTATE TAXES...](https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html) (New York Times)
+- [Ben Thompson: Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization](https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/) (Stratechery · Opinion)
 - [ANDURIL and PALANTIR join the world's TOP 100 arms makers for the FIRST TIME... growing FASTEST, SIPRI says](https://abcnews.com/Business/wireStory/global-arms-industry-revenues-reach-record-high-military-138718070) (AP / ABC News)
 - [One hacker armed with OPEN-SOURCE AI breached THREE companies in FIVE DAYS, CrowdStrike says...](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/) (CyberScoop · Company claim)
 - [China's MiniMax CURBS its newest AI and DELAYS open-sourcing it amid ENCRYPTION fears... safety head says CLOSED models may be needed](https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head) (South China Morning Post)
@@ -43,7 +46,6 @@ Updated Monday, December 7, 2026, 09:14 ET. Every headline links to the original
 - [AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia committed a crime...](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442) (ABC News)
 - [Van Hollen 'ABSOLUTELY' ready to WITHHOLD Commerce funding over the Nvidia chip scandal... 'POLITICAL CORRUPTION in the White House'](https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074) (NBC News)
 - [UK business secretary REJECTS forcing AI labs to have models tested before release: 'COUNTER-PRODUCTIVE'...](https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116) (Financial Times)
-- [Azeem Azhar: 🔮 The internet under attack; the first month above 2°C & human-robot love++](https://www.exponentialview.co/p/ev-613) (Exponential View · Opinion)
 - [China's POLICE find AI training-data problems at OVER 60% of firms they inspected...](https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected) (Bloomberg)
 - [FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attacks on the U.S. GOVERNMENT...](https://www.ic3.gov/PSA/2026/PSA261205) (FBI)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
@@ -65,15 +67,15 @@ Updated Monday, December 7, 2026, 09:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 37 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 11 in 24 hours.**
 
 What moved it:
 
 - Amodei backs a global AI pause, but only if China joins (+11)
-- Anduril and Palantir crack the top 100 arms makers, SIPRI says (+8)
-- Everything else (+18)
+- Musk's Tesla-SpaceX megamerger collapses (+7)
+- Older stories cooling off (-7)
 
-Last 24 hours: 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET.
+Last 24 hours: 49 at 10:15 ET, 43 at 13:15 ET, 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
