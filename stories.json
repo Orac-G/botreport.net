@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-07T20:13:54Z",
+ "updated": "2026-12-07T21:14:07Z",
  "stories": [
+  {
+   "id": "cnbc-nvidia-sinks-nasdaq-dec7",
+   "cat": "business",
+   "h": "Nvidia SINKS 5% as chipmakers slump... Nasdaq slides 1.5% after Nvidia's FILING DELAY and the Huang scandal",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+   "t": "2026-12-07T21:13:52Z",
+   "saga": "huang",
+   "tldr": "Nvidia fell 5% on Monday as chipmakers slumped, and the Nasdaq Composite closed down 1.49% at 23,826.04, CNBC reports. The slide followed Nvidia's delayed quarterly filing, which cited \"material weaknesses\" in internal controls, and last week's congressional grilling of Jensen Huang.",
+   "col": 1,
+   "card": "Nvidia sinks 5% as chipmakers slump, Nasdaq down 1.5%",
+   "added": "2026-12-07T21:14:13Z"
+  },
+  {
+   "id": "bbg-teter-transcript-questions",
+   "cat": "politics",
+   "h": "Nvidia's top lawyer LEFT CONGRESS WITH MORE QUESTIONS on export compliance and Huang's OUSTER, transcript shows...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+   "t": "2026-12-07T21:13:52Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "notldr": "Bloomberg page not opened (403, hard paywall); ran from its feed headline and summary under the blocked-page rule",
+   "col": 0,
+   "added": "2026-12-07T21:14:13Z"
+  },
+  {
+   "id": "thr-terrifier-deepfake-claim-dismissed",
+   "cat": "quirky",
+   "h": "'Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her",
+   "src": "Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/",
+   "t": "2026-12-07T21:13:52Z",
+   "group": "ai-sex",
+   "notldr": "Hollywood Reporter page not opened (redirected to a bot paywall); ran from its feed headline and summary under the blocked-page rule",
+   "col": 2,
+   "card": "'Terrifier' actress's deepfake porn claim over nude merch tossed",
+   "added": "2026-12-07T21:14:13Z"
+  },
   {
    "id": "cbs-nvidia-secret-agreement-beijing",
    "cat": "politics",
@@ -529,19 +568,6 @@
    "col": 2
   },
   {
-   "id": "fbi-psa-super-intelligence-attacks",
-   "cat": "tech",
-   "group": "ai-hacks",
-   "h": "FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attacks on the U.S. GOVERNMENT...",
-   "src": "FBI",
-   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
-   "t": "2026-12-05T21:11:40Z",
-   "card": "FBI: hackers using 'super intelligence' to automate attacks",
-   "tldr": "The FBI says that since at least October 2026, malicious cyber actors have run what it calls super intelligence-enabled campaigns against critical infrastructure sectors, including government and law enforcement. It names the ARTEX framework as one example of largely automated attacks and lists 102 IP addresses to check.",
-   "added": "2026-12-05T21:13:46Z",
-   "col": 1
-  },
-  {
    "id": "nbcba-polybuzz-google-suit",
    "cat": "quirky",
    "h": "Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play",
@@ -565,21 +591,6 @@
    "tldr": "An EU ban on AI tools that create sexually explicit images of real people without consent took effect on Dec. 2, France 24 reports. The European Commission asked Apple, Google and Meta how such apps spread on their platforms, a step that can lead to probes and fines.",
    "col": 2,
    "added": "2026-12-05T15:14:31Z"
-  },
-  {
-   "id": "cnbc-nvidia-misses-10q",
-   "cat": "business",
-   "red": true,
-   "h": "Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-   "t": "2026-12-04T23:11:47Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "Nvidia misses its SEC filing, admits material weaknesses",
-   "tldr": "Nvidia said Friday it will miss its quarterly 10-Q deadline, the first time since 2006, and found material weaknesses in its financial-reporting controls, saying it \"failed to set an appropriate tone at the top,\" CNBC reports. Its board's probe covers Huang and former sales chief Ajay Puri.",
-   "added": "2026-12-04T23:13:54Z",
-   "col": 0
   },
   {
    "id": "cnbc-huang-house-intel-dec10",
@@ -702,50 +713,52 @@
  },
  "meter": {
   "level": 3,
-  "score": 59,
-  "delta": -2,
+  "score": 58,
+  "delta": -1,
   "moves": [
    {
     "d": 2,
-    "why": "Top House Judiciary Democrat PROBES Musk's SpaceX and Blackstone's...",
-    "id": "bbg-raskin-probes-spacex-qts-datacenters"
+    "why": "'Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merc...",
+    "id": "thr-terrifier-deepfake-claim-dismissed"
+   },
+   {
+    "d": 1,
+    "why": "Nvidia SINKS 5% as chipmakers slump... Nasdaq slides 1.5% after Nvi...",
+    "id": "cnbc-nvidia-sinks-nasdaq-dec7"
    }
   ],
   "contrib": {
-   "scmp-minimax-restricts-encryption": 3.8,
-   "coindesk-binance-248k-btc-move": 0.4,
+   "scmp-minimax-restricts-encryption": 3.5,
+   "coindesk-binance-248k-btc-move": 0.3,
    "reuters-nsa-crypto-clearances": 0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 4.2,
-   "reuters-lg-energy-hack-asia": 0.6,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 3.9,
+   "reuters-lg-energy-hack-asia": 0.5,
    "bleeping-artexpot-hack-back": 0.1,
-   "cbs-nvidia-secret-agreement-beijing": 21.1,
-   "bbg-nvidia-board-sued-rehiring-huang": 0.6,
-   "cnbc-vance-huang-not-investigated": 0.2,
-   "cbs-kalshi-huang-bettor-927k": 0.1,
+   "cbs-nvidia-secret-agreement-beijing": 20.8,
+   "cnbc-nvidia-sinks-nasdaq-dec7": 1.3,
+   "bbg-nvidia-board-sued-rehiring-huang": 0.2,
+   "bbg-teter-transcript-questions": 0.2,
+   "cnbc-vance-huang-not-investigated": 0.1,
    "cbs-doj-alice-huang-fara": 0.1,
+   "cbs-kalshi-huang-bettor-927k": 0.1,
    "bbg-taiex-tumbles-nvidia-review": 0.1,
-   "cnbc-blue-origin-10b-openai-nvidia": 0.1,
-   "nyt-huang-estate-tax-shelter": 0.1,
    "kh-samsung-modexus-15b": 0.1,
-   "mitr-pachocki-stopping-point": 3.4,
-   "f24-amodei-global-pause-china": 0.6,
-   "nyt-sea-datacenters-china-ties": 0.5,
-   "euronews-altman-gov-drive-crypto": 0.6,
-   "nbc-tesla-spacex-merger-off": 0.3,
-   "ap-sipri-anduril-palantir-top100": 4.2,
-   "tc-openai-tumbler-ridge-dismiss": 2.0,
-   "404-ags-apple-watch-listening": 2.0,
+   "mitr-pachocki-stopping-point": 3.1,
+   "f24-amodei-global-pause-china": 0.5,
+   "nyt-sea-datacenters-china-ties": 0.4,
+   "euronews-altman-gov-drive-crypto": 0.5,
+   "nbc-tesla-spacex-merger-off": 0.2,
+   "ap-sipri-anduril-palantir-top100": 3.9,
+   "tc-openai-tumbler-ridge-dismiss": 1.6,
+   "404-ags-apple-watch-listening": 1.6,
    "cnbc-bitcoin-rebounds-oversold": -1.0,
-   "semafor-oracle-18b-loan-buyers": 1.3,
-   "bbg-florida-pension-ai-concentration": 1.3,
-   "bbg-raskin-probes-spacex-qts-datacenters": 1.7
+   "semafor-oracle-18b-loan-buyers": 1.1,
+   "bbg-florida-pension-ai-concentration": 1.1,
+   "bbg-raskin-probes-spacex-qts-datacenters": 1.4,
+   "thr-terrifier-deepfake-claim-dismissed": 1.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T21:13:37Z",
-    "s": 72
-   },
    {
     "t": "2026-11-30T22:14:11Z",
     "s": 73
@@ -1413,19 +1426,19 @@
    {
     "t": "2026-12-07T20:13:54Z",
     "s": 59
+   },
+   {
+    "t": "2026-12-07T21:13:59Z",
+    "s": 58
    }
   ],
-  "at": "2026-12-07T20:13:54Z",
+  "at": "2026-12-07T21:13:59Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 16,
+   "delta": 9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T21:13:37Z",
-     "s": 72
-    },
     {
      "t": "2026-11-30T22:14:11Z",
      "s": 73
@@ -2093,6 +2106,10 @@
     {
      "t": "2026-12-07T20:13:54Z",
      "s": 59
+    },
+    {
+     "t": "2026-12-07T21:13:59Z",
+     "s": 58
     }
    ],
    "drivers": [
@@ -2107,78 +2124,86 @@
      "text": "Anduril and Palantir crack the top 100 arms makers, SIPRI says"
     },
     {
-     "d": -9,
+     "d": -16,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "404-ags-apple-watch-listening": -0.4,
-   "ap-sipri-anduril-palantir-top100": -0.4,
-   "bbg-florida-pension-ai-concentration": -0.3,
-   "bbg-nvidia-board-sued-rehiring-huang": -0.2,
-   "bbg-raskin-probes-spacex-qts-datacenters": 1.7,
-   "cbs-kalshi-huang-bettor-927k": -0.1,
-   "cbs-nvidia-secret-agreement-beijing": -0.2,
-   "cnbc-bitcoin-rebounds-oversold": -0.1,
-   "cnbc-vance-huang-not-investigated": 0.2,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.4,
-   "euronews-altman-gov-drive-crypto": -0.2,
+   "ap-sipri-anduril-palantir-top100": -0.3,
+   "bbg-florida-pension-ai-concentration": -0.2,
+   "bbg-nvidia-board-sued-rehiring-huang": -0.4,
+   "bbg-raskin-probes-spacex-qts-datacenters": -0.3,
+   "bbg-teter-transcript-questions": 0.2,
+   "cbs-nvidia-secret-agreement-beijing": -0.3,
+   "cnbc-blue-origin-10b-openai-nvidia": -0.1,
+   "cnbc-nvidia-sinks-nasdaq-dec7": 1.3,
+   "cnbc-vance-huang-not-investigated": -0.1,
+   "coindesk-binance-248k-btc-move": -0.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.3,
+   "euronews-altman-gov-drive-crypto": -0.1,
+   "f24-amodei-global-pause-china": -0.1,
    "mitr-pachocki-stopping-point": -0.3,
+   "nbc-tesla-spacex-merger-off": -0.1,
+   "nyt-huang-estate-tax-shelter": -0.1,
    "nyt-sea-datacenters-china-ties": -0.1,
+   "reuters-lg-energy-hack-asia": -0.1,
    "scmp-minimax-restricts-encryption": -0.3,
-   "semafor-oracle-18b-loan-buyers": -0.3,
-   "tc-openai-tumbler-ridge-dismiss": -0.4
+   "semafor-oracle-18b-loan-buyers": -0.2,
+   "tc-openai-tumbler-ridge-dismiss": -0.4,
+   "thr-terrifier-deepfake-claim-dismissed": 1.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": 2.0,
+   "404-ags-apple-watch-listening": 1.6,
    "abc-blanche-absolutely-no-evidence": -0.1,
-   "abc-norinco-robot-soldier": -0.6,
+   "abc-norinco-robot-soldier": -0.5,
    "anthropic-openai-crypto-statement": 0.1,
-   "ap-sipri-anduril-palantir-top100": 4.2,
-   "axios-nsa-slow-down-ai": -1.7,
+   "ap-sipri-anduril-palantir-top100": 3.9,
+   "axios-nsa-slow-down-ai": -0.6,
    "axios-world-not-ending": 0.2,
-   "bbg-china-police-ai-data-60pct": -0.4,
-   "bbg-florida-pension-ai-concentration": 1.3,
-   "bbg-nvidia-board-sued-rehiring-huang": 0.6,
-   "bbg-raskin-probes-spacex-qts-datacenters": 1.7,
+   "bbg-china-police-ai-data-60pct": -0.3,
+   "bbg-florida-pension-ai-concentration": 1.1,
+   "bbg-nvidia-board-sued-rehiring-huang": 0.2,
+   "bbg-raskin-probes-spacex-qts-datacenters": 1.4,
    "bbg-taiex-tumbles-nvidia-review": 0.1,
+   "bbg-teter-transcript-questions": 0.2,
    "bleeping-artexpot-hack-back": 0.1,
-   "cbs-blanche-ftn-ceo-charged": -0.3,
+   "cbs-blanche-ftn-ceo-charged": -0.2,
    "cbs-doj-alice-huang-fara": 0.1,
    "cbs-kalshi-huang-bettor-927k": 0.1,
-   "cbs-nvidia-secret-agreement-beijing": 21.1,
+   "cbs-nvidia-secret-agreement-beijing": 20.8,
    "cnbc-bitcoin-rebounds-oversold": -1.0,
-   "cnbc-blue-origin-10b-openai-nvidia": 0.1,
-   "cnbc-vance-huang-not-investigated": 0.2,
-   "coindesk-binance-248k-btc-move": 0.4,
+   "cnbc-nvidia-sinks-nasdaq-dec7": 1.3,
+   "cnbc-vance-huang-not-investigated": 0.1,
+   "coindesk-binance-248k-btc-move": 0.3,
    "coindesk-btc-rebound-44600": 0.2,
-   "coindesk-bviv-record-fear": -0.5,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 4.2,
-   "euronews-altman-gov-drive-crypto": 0.6,
-   "f24-amodei-global-pause-china": 0.6,
+   "coindesk-bviv-record-fear": -0.4,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 3.9,
+   "euronews-altman-gov-drive-crypto": 0.5,
+   "f24-amodei-global-pause-china": 0.5,
    "f24-eu-nudifier-ban": 0.1,
-   "fbi-psa-super-intelligence-attacks": -0.8,
-   "ft-uk-reynolds-no-frontier-tests": -0.8,
+   "fbi-psa-super-intelligence-attacks": -0.7,
+   "ft-uk-reynolds-no-frontier-tests": -0.6,
    "hill-kennedy-commerce-sieve": -0.1,
    "kh-samsung-modexus-15b": 0.1,
-   "mitr-pachocki-stopping-point": 3.4,
+   "mitr-pachocki-stopping-point": 3.1,
    "nature-anthropic-alpoge-poincare": -0.5,
-   "nbc-mtp-warren-huang-lying": -7.1,
-   "nbc-tesla-spacex-merger-off": 0.3,
+   "nbc-mtp-warren-huang-lying": -5.6,
+   "nbc-tesla-spacex-merger-off": 0.2,
    "nbc-van-hollen-commerce-funds": -0.1,
-   "nyt-ai-toys-still-sold": -2.3,
-   "nyt-huang-estate-tax-shelter": 0.1,
-   "nyt-sea-datacenters-china-ties": 0.5,
-   "reuters-lg-energy-hack-asia": 0.6,
-   "reuters-nsa-crypto-clearances": 0.1,
-   "scmp-minimax-restricts-encryption": 3.8,
-   "semafor-oracle-18b-loan-buyers": 1.3,
+   "nyt-ai-toys-still-sold": -1.8,
+   "nyt-sea-datacenters-china-ties": 0.4,
+   "reuters-lg-energy-hack-asia": 0.5,
+   "reuters-nsa-crypto-clearances": -11.7,
+   "scmp-minimax-restricts-encryption": 3.5,
+   "semafor-oracle-18b-loan-buyers": 1.1,
    "snl-huang-no-idea": -0.1,
-   "tc-openai-tumbler-ridge-dismiss": 2.0,
-   "theblock-ef-bn254-tornado": -9.5
+   "tc-openai-tumbler-ridge-dismiss": 1.6,
+   "theblock-ef-bn254-tornado": -2.1,
+   "thr-terrifier-deepfake-claim-dismissed": 1.7
   }
  },
  "state": {
@@ -2215,51 +2240,51 @@
    ]
   },
   "stocks": {
-   "asOf": "14:16 ET",
+   "asOf": "Close Dec 7",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 129.79,
-     "chg": -6.49
+     "price": 130.87,
+     "chg": -5.72
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 116.19,
-     "chg": -7.79
+     "price": 115.68,
+     "chg": -8.19
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 98.43,
-     "chg": -6.58
+     "price": 98.28,
+     "chg": -6.72
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 45.63,
-     "chg": -4.82
+     "price": 45.23,
+     "chg": -5.65
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 94.9,
-     "chg": -6.64
+     "price": 93.71,
+     "chg": -7.81
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 177.45,
-     "chg": -0.26
+     "price": 177.56,
+     "chg": -0.2
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23790.82,
-     "chg": -1.64
+     "price": 23826.03,
+     "chg": -1.49
     }
    ]
   },
@@ -2329,21 +2354,21 @@
    ]
   },
   "crypto": {
-   "asOf": "14:16 ET",
+   "asOf": "16:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47591.0,
-     "chg": 3.28
+     "price": 47568.0,
+     "chg": 2.24
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1458.92,
-     "chg": 1.07
+     "price": 1451.52,
+     "chg": 0.49
     }
    ]
   },
@@ -2451,7 +2476,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "14:16 ET",
+   "asOf": "16:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
@@ -2477,8 +2502,8 @@
      "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
      "q": "Cloudflare CEO's encryption warning: what was found?",
      "lead": "Elliptic-curve weakness",
-     "p": 51,
-     "chg": -8,
+     "p": 50,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
      "v24": 48590
@@ -2497,5 +2522,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T21:18:00Z"
+ "next": "2026-12-07T22:18:00Z"
 }

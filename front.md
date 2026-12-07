@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Monday, December 7, 2026, 15:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Nvidia SINKS 5% as chipmakers slump... Nasdaq slides 1.5% after Nvidia's FILING DELAY and the Huang scandal](https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html) (CNBC)
+- [Nvidia's top lawyer LEFT CONGRESS WITH MORE QUESTIONS on export compliance and Huang's OUSTER, transcript shows...](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows) (Bloomberg)
+- ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 - [Vance DEFENDS Huang assurance: told he's NOT under DOJ probe, 'AND HE HASN'T BEEN'... urges Congress to TIGHTEN chip export controls](https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html) (CNBC)
 - [Top House Judiciary Democrat PROBES Musk's SpaceX and Blackstone's QTS over their DATA CENTERS...](https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat) (Bloomberg)
 - [Bettor who won $927,000 betting on Huang's RETURN now wagers he SURVIVES the scandal: 'I think he's STAYING'...](https://www.cbsnews.com/news/edwin-dorsey-jensen-huang-nvidia-kalshi-bet/) (CBS News)
@@ -54,11 +57,9 @@ Updated Monday, December 7, 2026, 15:13 ET. Every headline links to the original
 - [AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia committed a crime...](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442) (ABC News)
 - [UK business secretary REJECTS forcing AI labs to have models tested before release: 'COUNTER-PRODUCTIVE'...](https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116) (Financial Times)
 - [Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL them to shield kids, NYT finds](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) (New York Times)
-- [FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attacks on the U.S. GOVERNMENT...](https://www.ic3.gov/PSA/2026/PSA261205) (FBI)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
 - [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
-- [Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) (CNBC)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
 
 ## Quote of the Day
@@ -68,15 +69,15 @@ Updated Monday, December 7, 2026, 15:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), up 16 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 9 in 24 hours.**
 
 What moved it:
 
 - CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+21)
 - Anduril and Palantir crack the top 100 arms makers, SIPRI says (+4)
-- Older stories cooling off (-9)
+- Older stories cooling off (-16)
 
-Last 24 hours: 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET.
+Last 24 hours: 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
