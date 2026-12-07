@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 11:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs) (Bloomberg)
 - [State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire contacts Apple, Illinois invites COMPLAINTS](https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/) (404 Media)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
 - [NYT: Huang SHELTERED Nvidia shares worth TENS OF BILLIONS in vehicles designed to AVOID ESTATE TAXES...](https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html) (New York Times)
@@ -42,10 +43,8 @@ Updated Monday, December 7, 2026, 11:13 ET. Every headline links to the original
 - [Bitcoin's 'FEAR GAUGE' SMASHES its FTX-crash record... crash protection costs the MOST since 2022](https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week) (CoinDesk)
 - [Blanche on Face the Nation: if anyone at Nvidia committed a crime, 'whether it's their CEO or someone lower, they WILL BE CHARGED'... 17 already charged over exports](https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/) (CBS News)
 - [Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chips... floats handing EXPORT CONTROL to Bessent and Rubio](https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/) (The Hill)
-- [SNL ROASTS Huang's testimony: Bowen Yang's Huang has 'NO IDEA how that company works'...](https://www.mediaite.com/media/entertainment/snl-eviscerates-jensen-huang-with-rollicking-send-up-of-his-senate-testimony-featuring-the-return-of-two-longtime-cast-members/) (Mediaite)
 - [Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models) (Axios)
 - [AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia committed a crime...](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442) (ABC News)
-- [Van Hollen 'ABSOLUTELY' ready to WITHHOLD Commerce funding over the Nvidia chip scandal... 'POLITICAL CORRUPTION in the White House'](https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074) (NBC News)
 - [UK business secretary REJECTS forcing AI labs to have models tested before release: 'COUNTER-PRODUCTIVE'...](https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116) (Financial Times)
 - [Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL them to shield kids, NYT finds](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) (New York Times)
 - [China's POLICE find AI training-data problems at OVER 60% of firms they inspected...](https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected) (Bloomberg)
@@ -67,15 +66,15 @@ Updated Monday, December 7, 2026, 11:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 13 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 12 in 24 hours.**
 
 What moved it:
 
 - Amodei backs a global AI pause, but only if China joins (+10)
-- Anduril and Palantir crack the top 100 arms makers, SIPRI says (+7)
+- Anduril and Palantir crack the top 100 arms makers, SIPRI says (+6)
 - Older stories cooling off (-4)
 
-Last 24 hours: 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET, 60 at 11:13 ET.
+Last 24 hours: 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

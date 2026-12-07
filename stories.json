@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07T16:13:45Z",
+ "updated": "2026-12-07T17:13:50Z",
  "stories": [
+  {
+   "id": "bbg-nvidia-board-sued-rehiring-huang",
+   "cat": "business",
+   "h": "Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs",
+   "t": "2026-12-07T17:11:53Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "notldr": "Bloomberg page blocked to our tools; ran from Bloomberg's feed headline and summary, with the Delaware Chancery filing (Jennis v. Huang) confirmed by a court-watch blog (blocked-page rule)",
+   "col": 0,
+   "card": "Investor sues Nvidia board for rehiring Huang after affair",
+   "added": "2026-12-07T17:14:00Z"
+  },
   {
    "id": "tc-openai-tumbler-ridge-dismiss",
    "cat": "politics",
@@ -260,7 +274,7 @@
    "col": 0,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50787397",
-    "comments": 432
+    "comments": 449
    }
   },
   {
@@ -349,18 +363,6 @@
    "added": "2026-12-06T16:14:01Z"
   },
   {
-   "id": "snl-huang-no-idea",
-   "cat": "quirky",
-   "h": "SNL ROASTS Huang's testimony: Bowen Yang's Huang has 'NO IDEA how that company works'...",
-   "src": "Mediaite",
-   "url": "https://www.mediaite.com/media/entertainment/snl-eviscerates-jensen-huang-with-rollicking-send-up-of-his-senate-testimony-featuring-the-return-of-two-longtime-cast-members/",
-   "t": "2026-12-06T16:11:45Z",
-   "saga": "huang",
-   "tldr": "Saturday Night Live opened with a parody of Jensen Huang's Senate testimony, with Bowen Yang as Huang and Kate McKinnon returning as Sen. Elizabeth Warren, Mediaite reports. Yang's Huang says he is the only one who can run his company but has \"no idea how that company works.\"",
-   "added": "2026-12-06T16:14:01Z",
-   "col": 1
-  },
-  {
    "id": "abc-blanche-absolutely-no-evidence",
    "cat": "politics",
    "h": "AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia committed a crime...",
@@ -373,19 +375,6 @@
    "card": "Blanche: no evidence Huang or Nvidia committed a crime",
    "added": "2026-12-06T15:15:28Z",
    "col": 0
-  },
-  {
-   "id": "nbc-van-hollen-commerce-funds",
-   "cat": "politics",
-   "h": "Van Hollen 'ABSOLUTELY' ready to WITHHOLD Commerce funding over the Nvidia chip scandal... 'POLITICAL CORRUPTION in the White House'",
-   "src": "NBC News",
-   "url": "https://www.nbcnews.com/politics/congress/van-hollen-commerce-funding-nvidia-chips-lutnick-huang-rcna613074",
-   "t": "2026-12-06T15:14:50Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "tldr": "Sen. Chris Van Hollen told NBC's \"Meet the Press\" he is \"absolutely\" prepared to withhold funding from the Commerce Department over Secretary Howard Lutnick's handling of the Nvidia chips scandal. He is set to chair the subcommittee overseeing Commerce funding when Democrats take the Senate majority in January.",
-   "col": 0,
-   "added": "2026-12-06T15:15:28Z"
   },
   {
    "id": "ft-uk-reynolds-no-frontier-tests",
@@ -683,57 +672,52 @@
   "day": "2026-12-06"
  },
  "meter": {
-  "level": 4,
-  "score": 60,
-  "delta": 0,
+  "level": 3,
+  "score": 58,
+  "delta": -2,
   "moves": [
    {
-    "d": -7,
-    "why": "Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REAC...",
-    "id": "nbc-tesla-spacex-merger-off"
+    "d": 5,
+    "why": "Nvidia BOARD SUED for REHIRING Huang after his affair... investor c...",
+    "id": "bbg-nvidia-board-sued-rehiring-huang"
    },
    {
-    "d": 5,
+    "d": -2,
+    "why": "FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AG...",
+    "id": "cbs-doj-alice-huang-fara"
+   },
+   {
+    "d": -1,
     "why": "State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire...",
     "id": "404-ags-apple-watch-listening"
-   },
-   {
-    "d": 5,
-    "why": "OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbl...",
-    "id": "tc-openai-tumbler-ridge-dismiss"
    }
   ],
   "contrib": {
-   "scmp-minimax-restricts-encryption": 5.9,
-   "coindesk-binance-248k-btc-move": 0.6,
+   "scmp-minimax-restricts-encryption": 5.4,
+   "coindesk-binance-248k-btc-move": 0.5,
    "reuters-nsa-crypto-clearances": 0.1,
    "theblock-ef-bn254-tornado": 0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 6.6,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 6.1,
    "reuters-lg-energy-hack-asia": 0.9,
    "bleeping-artexpot-hack-back": 0.1,
-   "cbs-doj-alice-huang-fara": 2.1,
-   "bbg-taiex-tumbles-nvidia-review": 0.4,
+   "bbg-nvidia-board-sued-rehiring-huang": 5.1,
+   "cbs-doj-alice-huang-fara": 0.5,
+   "bbg-taiex-tumbles-nvidia-review": 0.2,
    "cnbc-blue-origin-10b-openai-nvidia": 0.1,
    "nyt-huang-estate-tax-shelter": 0.1,
-   "bbg-softbank-credit-risk-2009": 0.2,
-   "semafor-alpert-pangram-columns": 0.1,
    "politico-msft-dutch-dc-palestinians": 0.2,
    "kh-samsung-modexus-15b": 0.2,
-   "f24-amodei-global-pause-china": 10.4,
-   "mitr-pachocki-stopping-point": 1.3,
-   "nyt-sea-datacenters-china-ties": 1.3,
-   "euronews-altman-gov-drive-crypto": 1.6,
-   "nbc-tesla-spacex-merger-off": 0.7,
-   "ap-sipri-anduril-palantir-top100": 6.6,
-   "tc-openai-tumbler-ridge-dismiss": 5.0,
-   "404-ags-apple-watch-listening": 5.0
+   "f24-amodei-global-pause-china": 10.3,
+   "mitr-pachocki-stopping-point": 1.2,
+   "nyt-sea-datacenters-china-ties": 1.0,
+   "euronews-altman-gov-drive-crypto": 1.3,
+   "nbc-tesla-spacex-merger-off": 0.6,
+   "ap-sipri-anduril-palantir-top100": 6.1,
+   "tc-openai-tumbler-ridge-dismiss": 4.1,
+   "404-ags-apple-watch-listening": 4.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T16:15:43Z",
-    "s": 74
-   },
    {
     "t": "2026-11-30T17:14:17Z",
     "s": 76
@@ -1405,19 +1389,19 @@
    {
     "t": "2026-12-07T16:13:44Z",
     "s": 60
+   },
+   {
+    "t": "2026-12-07T17:13:49Z",
+    "s": 58
    }
   ],
-  "at": "2026-12-07T16:13:44Z",
+  "at": "2026-12-07T17:13:49Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 13,
+   "delta": 12,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T16:15:43Z",
-     "s": 74
-    },
     {
      "t": "2026-11-30T17:14:17Z",
      "s": 76
@@ -2089,6 +2073,10 @@
     {
      "t": "2026-12-07T16:13:44Z",
      "s": 60
+    },
+    {
+     "t": "2026-12-07T17:13:49Z",
+     "s": 58
     }
    ],
    "drivers": [
@@ -2098,7 +2086,7 @@
      "text": "Amodei backs a global AI pause, but only if China joins"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "ap-sipri-anduril-palantir-top100",
      "text": "Anduril and Palantir crack the top 100 arms makers, SIPRI says"
     },
@@ -2109,65 +2097,63 @@
    ]
   },
   "change": {
-   "404-ags-apple-watch-listening": 5.0,
-   "ap-sipri-anduril-palantir-top100": -0.7,
-   "axios-nsa-slow-down-ai": -0.1,
-   "bbg-taiex-tumbles-nvidia-review": -0.1,
-   "cbs-doj-alice-huang-fara": -0.2,
-   "cnbc-blue-origin-10b-openai-nvidia": -0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.7,
+   "404-ags-apple-watch-listening": -0.9,
+   "ap-sipri-anduril-palantir-top100": -0.5,
+   "bbg-nvidia-board-sued-rehiring-huang": 5.1,
+   "bbg-softbank-credit-risk-2009": -0.2,
+   "bbg-taiex-tumbles-nvidia-review": -0.2,
+   "cbs-doj-alice-huang-fara": -1.6,
+   "coindesk-binance-248k-btc-move": -0.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.5,
    "euronews-altman-gov-drive-crypto": -0.3,
-   "f24-amodei-global-pause-china": -0.3,
-   "kh-samsung-modexus-15b": -0.1,
-   "mitr-pachocki-stopping-point": -0.2,
-   "nbc-tesla-spacex-merger-off": -6.7,
-   "nyt-huang-estate-tax-shelter": -0.1,
+   "f24-amodei-global-pause-china": -0.1,
+   "mitr-pachocki-stopping-point": -0.1,
+   "nbc-tesla-spacex-merger-off": -0.1,
    "nyt-sea-datacenters-china-ties": -0.3,
-   "politico-msft-dutch-dc-palestinians": -0.1,
-   "reuters-lg-energy-hack-asia": -0.1,
-   "scmp-minimax-restricts-encryption": -0.7,
-   "tc-openai-tumbler-ridge-dismiss": 5.0
+   "scmp-minimax-restricts-encryption": -0.5,
+   "semafor-alpert-pangram-columns": -0.1,
+   "tc-openai-tumbler-ridge-dismiss": -0.9
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": 5.0,
+   "404-ags-apple-watch-listening": 4.1,
    "abc-blanche-absolutely-no-evidence": -0.2,
-   "abc-norinco-robot-soldier": -0.9,
-   "ap-sipri-anduril-palantir-top100": 6.6,
-   "axios-nsa-slow-down-ai": -10.6,
+   "abc-norinco-robot-soldier": -0.8,
+   "ap-sipri-anduril-palantir-top100": 6.1,
+   "axios-nsa-slow-down-ai": -9.7,
    "axios-world-not-ending": 0.3,
-   "bbg-china-police-ai-data-60pct": -0.9,
+   "bbg-china-police-ai-data-60pct": -0.7,
+   "bbg-nvidia-board-sued-rehiring-huang": 5.1,
    "bbg-old-btc-wallets-1-2b": -0.1,
-   "bbg-softbank-credit-risk-2009": 0.2,
-   "bbg-taiex-tumbles-nvidia-review": 0.4,
+   "bbg-taiex-tumbles-nvidia-review": 0.2,
    "bleeping-artexpot-hack-back": 0.1,
-   "cbs-doj-alice-huang-fara": 2.1,
+   "cbs-blanche-ftn-ceo-charged": -2.4,
+   "cbs-doj-alice-huang-fara": 0.5,
    "cnbc-blue-origin-10b-openai-nvidia": 0.1,
-   "coindesk-binance-248k-btc-move": 0.6,
+   "coindesk-binance-248k-btc-move": 0.5,
    "coindesk-btc-rebound-44600": 0.3,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 6.6,
-   "euronews-altman-gov-drive-crypto": 1.6,
-   "f24-amodei-global-pause-china": 10.4,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 6.1,
+   "euronews-altman-gov-drive-crypto": 1.3,
+   "f24-amodei-global-pause-china": 10.3,
    "f24-eu-nudifier-ban": 0.2,
-   "fbi-psa-super-intelligence-attacks": -1.3,
-   "ft-uk-reynolds-no-frontier-tests": -1.9,
-   "hill-kennedy-commerce-sieve": -2.3,
+   "fbi-psa-super-intelligence-attacks": -1.2,
+   "ft-uk-reynolds-no-frontier-tests": -1.5,
+   "hill-kennedy-commerce-sieve": -0.5,
    "kh-samsung-modexus-15b": 0.2,
-   "mitr-pachocki-stopping-point": 1.3,
+   "mitr-pachocki-stopping-point": 1.2,
    "nature-anthropic-alpoge-poincare": -0.8,
-   "nbc-tesla-spacex-merger-off": 0.7,
+   "nbc-tesla-spacex-merger-off": 0.6,
    "nbc-van-hollen-commerce-funds": -0.2,
-   "nyt-ai-toys-still-sold": -5.7,
+   "nyt-ai-toys-still-sold": -4.6,
    "nyt-huang-estate-tax-shelter": 0.1,
-   "nyt-sea-datacenters-china-ties": 1.3,
+   "nyt-sea-datacenters-china-ties": 1.0,
    "politico-msft-dutch-dc-palestinians": 0.2,
    "reuters-lg-energy-hack-asia": 0.9,
    "reuters-nsa-crypto-clearances": 0.1,
-   "scmp-minimax-restricts-encryption": 5.9,
-   "semafor-alpert-pangram-columns": 0.1,
-   "snl-huang-no-idea": -0.6,
-   "tc-openai-tumbler-ridge-dismiss": 5.0,
+   "scmp-minimax-restricts-encryption": 5.4,
+   "snl-huang-no-idea": -0.2,
+   "tc-openai-tumbler-ridge-dismiss": 4.1,
    "theblock-ef-bn254-tornado": 0.1
   }
  },
@@ -2205,51 +2191,51 @@
    ]
   },
   "stocks": {
-   "asOf": "10:13 ET",
+   "asOf": "12:13 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 130.81,
-     "chg": -5.77
+     "price": 130.73,
+     "chg": -5.82
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 117.94,
-     "chg": -6.4
+     "price": 116.31,
+     "chg": -7.69
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 96.75,
-     "chg": -8.17
+     "price": 98.12,
+     "chg": -6.87
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 45.79,
-     "chg": -4.48
+     "price": 46.03,
+     "chg": -3.98
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 94.91,
-     "chg": -6.63
+     "price": 93.95,
+     "chg": -7.58
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 179.7,
-     "chg": 1.0
+     "price": 177.69,
+     "chg": -0.13
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23899.64,
-     "chg": -1.19
+     "price": 23837.24,
+     "chg": -1.45
     }
    ]
   },
@@ -2319,21 +2305,21 @@
    ]
   },
   "crypto": {
-   "asOf": "10:13 ET",
+   "asOf": "12:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47392.0,
-     "chg": 2.75
+     "price": 47461.0,
+     "chg": 1.63
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1462.08,
-     "chg": 2.23
+     "price": 1454.54,
+     "chg": 0.39
     }
    ]
   },
@@ -2441,7 +2427,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "10:13 ET",
+   "asOf": "12:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
@@ -2458,7 +2444,7 @@
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
      "p": 97,
-     "chg": 2,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 53708
@@ -2487,5 +2473,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T17:18:00Z"
+ "next": "2026-12-07T18:18:00Z"
 }
