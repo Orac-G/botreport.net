@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 03:12 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...: Google, OpenAI and Anthropic have ALREADY PAUSED the work at the agency's request, sources say](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
+- [Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...: But no UNILATERAL pause for Anthropic or the U.S.: 'The chances of that happening are VERY LOW'](https://www.france24.com/en/live-news/20261207-anthropic-boss-backs-global-ai-pause-if-china-included) (AFP (France 24))
 
 ## Top stories
 
@@ -17,12 +17,14 @@ Updated Monday, December 7, 2026, 03:12 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED... as Asia Inc struggles against AI-ENABLED HACKS, Reuters says](https://whbl.com/2026/12/06/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans/) (Reuters (via WHBL))
 - [Samsung nears RECORD $15 BILLION all-cash deal for U.S. data-center COOLING firm Modexus, Bloomberg says...](https://www.koreaherald.com/article/10960428) (Korea Herald)
 - [Binance moves $11 BILLION in bitcoin to NEW WALLETS after AI encryption warnings...](https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings) (CoinDesk)
 - [SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over OpenAI's SLOWING revenue growth, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes) (Bloomberg)
 - [AI detector flags 'right's favorite therapist' columns in NYT, WSJ, Fox as LARGELY AI-written... he DENIES it](https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it) (Semafor)
 - [Brian Merchant: The year AI broke writing](https://www.bloodinthemachine.com/p/the-year-ai-broke-writing) (Blood in the Machine · Opinion)
 - [Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) (BleepingComputer · Company claim)
+- [NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
 - [Zvi Mowshowitz: Congress Roasts Jensen Huang](https://thezvi.substack.com/p/congress-roasts-jensen-huang) (Zvi Mowshowitz · Opinion)
 - [Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811) (The Block)
@@ -47,7 +49,6 @@ Updated Monday, December 7, 2026, 03:12 ET. Every headline links to the original
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
 - [Huang on reports Nvidia GPUs helped track UYGHURS: 'I DON'T KNOW'... Megaspeed? 'NOBODY ASKED ME'](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html) (CNBC)
 - [MI6 chief urges AI CRISIS HOTLINES with China over 'UNPRECEDENTED DANGER'...](https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger) (Bloomberg)
-- [Bitcoin CRASHES below $42,000 in HALF AN HOUR... as OpenAI DENIES Shkreli's P=BQP rumor](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed) (CoinDesk)
 - [Billionaire Anthropic investor tells BBC he expects 'HUMAN EXTINCTION in the next few years'... unless governments act](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o) (BBC)
 - [OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCARÉ CONJECTURE... EXOTIC four-spheres EXIST, preprint says, backed by a LEAN proof](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) (OpenAI · Preprint)
 - [Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) (CNBC)
@@ -60,15 +61,15 @@ Updated Monday, December 7, 2026, 03:12 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), up 8 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), up 21 in 24 hours.**
 
 What moved it:
 
-- NSA weighs clearances for AI crypto research, Reuters says (+12)
-- FBI probes Alice Huang as possible foreign agent, CBS says (+7)
-- Older stories cooling off (-11)
+- Amodei backs a global AI pause, but only if China joins (+17)
+- Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks (+9)
+- Older stories cooling off (-5)
 
-Last 24 hours: 35 at 03:12 ET, 30 at 06:12 ET, 26 at 09:12 ET, 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET.
+Last 24 hours: 28 at 07:14 ET, 49 at 10:15 ET, 43 at 13:15 ET, 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

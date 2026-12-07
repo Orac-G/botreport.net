@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-07T08:12:20Z",
+ "updated": "2026-12-07T09:14:16Z",
  "stories": [
+  {
+   "id": "f24-amodei-global-pause-china",
+   "cat": "politics",
+   "lead": true,
+   "h": "Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...",
+   "sub": "But no UNILATERAL pause for Anthropic or the U.S.: 'The chances of that happening are VERY LOW'",
+   "src": "AFP (France 24)",
+   "url": "https://www.france24.com/en/live-news/20261207-anthropic-boss-backs-global-ai-pause-if-china-included",
+   "t": "2026-12-07T09:11:43Z",
+   "img": {
+    "src": "img/dario-amodei.jpg",
+    "alt": "Anthropic CEO Dario Amodei",
+    "credit": "TechCrunch / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
+   },
+   "tldr": "Anthropic CEO Dario Amodei said on X that neither Anthropic nor the U.S. AI industry should pause unilaterally, but that a truly global, verifiable pause including China should happen, AFP reports. He called the chances very low and urged a global slowdown instead; Anthropic shares dipped about 3% overnight.",
+   "card": "Amodei backs a global AI pause, but only if China joins",
+   "added": "2026-12-07T09:14:28Z"
+  },
+  {
+   "id": "reuters-lg-energy-hack-asia",
+   "cat": "tech",
+   "group": "ai-hacks",
+   "h": "Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED... as Asia Inc struggles against AI-ENABLED HACKS, Reuters says",
+   "src": "Reuters (via WHBL)",
+   "url": "https://whbl.com/2026/12/06/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans/",
+   "t": "2026-12-07T09:11:43Z",
+   "tldr": "LG Energy Solution shut battery production at home and abroad after a cyberattack and later restarted seven plants, while Bain-backed WHI Holdings withdrew its Tokyo IPO after a hack, Reuters reports. Reuters says Asian firms are struggling against AI-enabled hacks; no AI link to these attacks has been confirmed.",
+   "col": 1,
+   "card": "Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks",
+   "added": "2026-12-07T09:14:28Z"
+  },
   {
    "id": "kh-samsung-modexus-15b",
    "cat": "business",
@@ -57,18 +89,10 @@
   {
    "id": "reuters-nsa-crypto-clearances",
    "cat": "politics",
-   "lead": true,
-   "red": true,
    "h": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...",
-   "sub": "Google, OpenAI and Anthropic have ALREADY PAUSED the work at the agency's request, sources say",
    "src": "Reuters",
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
    "t": "2026-12-06T21:11:37Z",
-   "stack": [
-    "axios-nsa-slow-down-ai",
-    "anthropic-openai-crypto-statement",
-    "theblock-ef-bn254-tornado"
-   ],
    "saga": "pq-crypto",
    "img": {
     "src": "img/nsa-headquarters.jpg",
@@ -78,7 +102,8 @@
    },
    "card": "NSA weighs clearances for AI crypto research, Reuters says",
    "tldr": "Reuters reports, citing two people familiar with the matter, that the NSA is weighing sweeping limits on AI-powered cryptography research, including requiring government security clearances for sensitive work. Google, OpenAI and Anthropic have already paused such research at the agency's request, the sources said.",
-   "added": "2026-12-06T21:14:14Z"
+   "added": "2026-12-06T21:14:14Z",
+   "col": 0
   },
   {
    "id": "nbc-mtp-warren-huang-lying",
@@ -105,7 +130,6 @@
    "cat": "tech",
    "red": true,
    "h": "Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool",
-   "shout": "BN254 'CAN NO LONGER BE TRUSTED'",
    "src": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
    "t": "2026-12-06T18:15:07Z",
@@ -113,7 +137,8 @@
    "card": "Ethereum Foundation: treat BN254 curve as insecure",
    "tldr": "The Ethereum Foundation says the BN254 curve used by Tornado Cash should be treated as insecure even against classical computers, and urged users to calmly withdraw funds, The Block reports. Tornado Cash held about 306,483 ETH, roughly $444 million; Ethereum itself is not at risk.",
    "added": "2026-12-06T18:15:30Z",
-   "ig": "Ethereum Foundation: BN254 curve insecure"
+   "ig": "Ethereum Foundation: BN254 curve insecure",
+   "col": 1
   },
   {
    "id": "coindesk-bviv-record-fear",
@@ -141,7 +166,7 @@
    "notldr": "Axios page blocked (403); story run from the feed headline and summary under the blocked-page rule",
    "added": "2026-12-06T15:15:28Z",
    "ig": "Axios: NSA's secret scramble to slow AI",
-   "shout": "'BREWING SINCE SUMMER'"
+   "col": 1
   },
   {
    "id": "cbs-blanche-ftn-ceo-charged",
@@ -155,12 +180,6 @@
    "tldr": "AG Todd Blanche told CBS's \"Face the Nation\" the Justice Department has charged 17 people for violating export laws tied to servers reaching China. He called Nvidia \"a good corporate citizen\" but said anyone there who committed a crime, \"whether it's their CEO or someone lower,\" will be charged.",
    "card": "Blanche: anyone at Nvidia who broke the law 'will be charged'",
    "col": 0,
-   "img": {
-    "src": "img/todd-blanche.jpg",
-    "alt": "Attorney General Todd Blanche, official portrait",
-    "credit": "Ryan M. Biller / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:AG_Todd_Blanche_Official_Portrait.jpg"
-   },
    "added": "2026-12-06T17:14:26Z"
   },
   {
@@ -276,7 +295,7 @@
    "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
    "added": "2026-12-05T18:14:34Z",
    "ig": "Labs say their AIs found the crypto flaws",
-   "shout": "LABS: OUR UNRELEASED AIs FOUND THE FLAWS"
+   "col": 2
   },
   {
    "id": "axios-world-not-ending",
@@ -339,7 +358,13 @@
    "group": "ai-sex",
    "tldr": "An EU ban on AI tools that create sexually explicit images of real people without consent took effect on Dec. 2, France 24 reports. The European Commission asked Apple, Google and Meta how such apps spread on their platforms, a step that can lead to probes and fines.",
    "col": 2,
-   "added": "2026-12-05T15:14:31Z"
+   "added": "2026-12-05T15:14:31Z",
+   "img": {
+    "src": "img/berlaymont-building.jpg",
+    "alt": "The European Commission's Berlaymont building in Brussels",
+    "credit": "EmDee / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+   }
   },
   {
    "id": "cnbc-huang-uyghur-dont-know",
@@ -363,12 +388,6 @@
    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
    "t": "2026-12-05T02:11:34Z",
    "label": "Preprint",
-   "img": {
-    "src": "img/henri-poincare.jpg",
-    "alt": "Mathematician Henri Poincar\u00e9, for whom the conjecture is named",
-    "credit": "Henri Manuel / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Henri_Poincar%C3%A9,_PA03199.jpg"
-   },
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50769342",
     "comments": 139
@@ -407,27 +426,6 @@
    "tldr": "Nvidia CEO Jensen Huang will testify at a classified, closed-door hearing of the House Intelligence Committee on Dec. 10, chairman Rick Crawford said Friday, CNBC reports. Crawford said it would allow lawmakers \"to get to the bottom of some serious national security concerns.\"",
    "added": "2026-12-04T23:13:54Z",
    "col": 0
-  },
-  {
-   "id": "coindesk-btc-42k-cascade",
-   "cat": "business",
-   "red": true,
-   "h": "Bitcoin CRASHES below $42,000 in HALF AN HOUR... as OpenAI DENIES Shkreli's P=BQP rumor",
-   "src": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-   "t": "2026-12-05T06:11:36Z",
-   "group": "btc-slide",
-   "saga": "pq-crypto",
-   "card": "Bitcoin crashes below $42,000 in half an hour",
-   "tldr": "Bitcoin plunged from near $47,500 to about $41,700 in roughly half an hour late Friday before recovering to around $44,600, CoinDesk reports, in a liquidation cascade after the NSA's encryption warning. OpenAI scientist Dan Roberts denied Martin Shkreli's unproven claim that OpenAI has a P = BQP result.",
-   "added": "2026-12-05T06:14:16Z",
-   "col": 1,
-   "img": {
-    "src": "img/bitcoin-golden-coin.jpg",
-    "alt": "Bitcoin (illustration)",
-    "credit": "Satheesh Sankaran / CC BY-SA 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
-   }
   },
   {
    "id": "bbc-anthropic-investor-extinction",
@@ -569,7 +567,13 @@
    "col": 1,
    "card": "SoftBank credit risk hits 2009 high on OpenAI fears",
    "notldr": "Bloomberg page blocked (403); ran from its feed headline and summary",
-   "added": "2026-12-07T02:14:11Z"
+   "added": "2026-12-07T02:14:11Z",
+   "img": {
+    "src": "img/masayoshi-son.jpg",
+    "alt": "SoftBank founder Masayoshi Son",
+    "credit": "European Communities, 2025 / EC - Audiovisual Service / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Masayoshi_Son_(P066533-522034,_cropped).jpg"
+   }
   },
   {
    "id": "semafor-alpert-pangram-columns",
@@ -592,34 +596,42 @@
  },
  "meter": {
   "level": 3,
-  "score": 43,
-  "delta": -2,
+  "score": 54,
+  "delta": 11,
   "moves": [
    {
-    "d": -1,
-    "why": "FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AG...",
-    "id": "cbs-doj-alice-huang-fara"
+    "d": 17,
+    "why": "Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should...",
+    "id": "f24-amodei-global-pause-china"
+   },
+   {
+    "d": -11,
+    "why": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuter...",
+    "id": "reuters-nsa-crypto-clearances"
+   },
+   {
+    "d": 9,
+    "why": "Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED.....",
+    "id": "reuters-lg-energy-hack-asia"
    }
   ],
   "contrib": {
-   "reuters-nsa-crypto-clearances": 11.7,
-   "coindesk-binance-248k-btc-move": 1.9,
+   "coindesk-binance-248k-btc-move": 5.8,
+   "reuters-nsa-crypto-clearances": 0.6,
    "theblock-ef-bn254-tornado": 0.2,
-   "axios-nsa-slow-down-ai": 0.2,
-   "cbs-doj-alice-huang-fara": 6.8,
-   "bbg-taiex-tumbles-nvidia-review": 1.4,
-   "bleeping-artexpot-hack-back": 4.3,
-   "bbg-softbank-credit-risk-2009": 1.6,
-   "semafor-alpert-pangram-columns": 0.5,
-   "politico-msft-dutch-dc-palestinians": 2.1,
-   "kh-samsung-modexus-15b": 1.7
+   "axios-nsa-slow-down-ai": 0.1,
+   "cbs-doj-alice-huang-fara": 5.2,
+   "bbg-taiex-tumbles-nvidia-review": 1.0,
+   "reuters-lg-energy-hack-asia": 9.2,
+   "bleeping-artexpot-hack-back": 0.8,
+   "bbg-softbank-credit-risk-2009": 1.1,
+   "semafor-alpert-pangram-columns": 0.4,
+   "politico-msft-dutch-dc-palestinians": 1.4,
+   "kh-samsung-modexus-15b": 1.2,
+   "f24-amodei-global-pause-china": 16.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T08:13:24Z",
-    "s": 43
-   },
    {
     "t": "2026-11-30T09:14:23Z",
     "s": 38
@@ -1291,19 +1303,19 @@
    {
     "t": "2026-12-07T08:12:20Z",
     "s": 43
+   },
+   {
+    "t": "2026-12-07T09:14:15Z",
+    "s": 54
    }
   ],
-  "at": "2026-12-07T08:12:20Z",
+  "at": "2026-12-07T09:14:15Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 8,
+   "delta": 21,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T08:13:24Z",
-     "s": 43
-    },
     {
      "t": "2026-11-30T09:14:23Z",
      "s": 38
@@ -1975,65 +1987,74 @@
     {
      "t": "2026-12-07T08:12:20Z",
      "s": 43
+    },
+    {
+     "t": "2026-12-07T09:14:15Z",
+     "s": 54
     }
    ],
    "drivers": [
     {
-     "d": 12,
-     "id": "reuters-nsa-crypto-clearances",
-     "text": "NSA weighs clearances for AI crypto research, Reuters says"
+     "d": 17,
+     "id": "f24-amodei-global-pause-china",
+     "text": "Amodei backs a global AI pause, but only if China joins"
     },
     {
-     "d": 7,
-     "id": "cbs-doj-alice-huang-fara",
-     "text": "FBI probes Alice Huang as possible foreign agent, CBS says"
+     "d": 9,
+     "id": "reuters-lg-energy-hack-asia",
+     "text": "Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks"
     },
     {
-     "d": -11,
+     "d": -5,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-softbank-credit-risk-2009": -0.4,
-   "bbg-taiex-tumbles-nvidia-review": -0.1,
-   "bleeping-artexpot-hack-back": -0.4,
-   "cbs-doj-alice-huang-fara": -0.6,
-   "coindesk-binance-248k-btc-move": -0.2,
-   "kh-samsung-modexus-15b": -0.4,
-   "politico-msft-dutch-dc-palestinians": -0.4,
-   "semafor-alpert-pangram-columns": -0.2
+   "axios-nsa-slow-down-ai": -0.1,
+   "bbg-softbank-credit-risk-2009": -0.5,
+   "bbg-taiex-tumbles-nvidia-review": -0.4,
+   "bleeping-artexpot-hack-back": -3.5,
+   "cbs-doj-alice-huang-fara": -1.6,
+   "coindesk-binance-248k-btc-move": 3.9,
+   "f24-amodei-global-pause-china": 16.7,
+   "kh-samsung-modexus-15b": -0.5,
+   "politico-msft-dutch-dc-palestinians": -0.7,
+   "reuters-lg-energy-hack-asia": 9.2,
+   "reuters-nsa-crypto-clearances": -11.1,
+   "semafor-alpert-pangram-columns": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -2.5,
-   "anthropic-openai-crypto-statement": -1.8,
-   "axios-nsa-slow-down-ai": 0.2,
+   "abc-norinco-robot-soldier": -2.3,
+   "anthropic-openai-crypto-statement": -1.6,
+   "axios-nsa-slow-down-ai": 0.1,
    "axios-world-not-ending": 0.7,
    "bbc-anthropic-investor-extinction": -0.6,
-   "bbg-china-police-ai-data-60pct": -6.0,
-   "bbg-mi6-ai-crisis-hotlines": -0.9,
+   "bbg-china-police-ai-data-60pct": -4.9,
+   "bbg-mi6-ai-crisis-hotlines": -0.8,
    "bbg-old-btc-wallets-1-2b": -0.5,
-   "bbg-softbank-credit-risk-2009": 1.6,
-   "bbg-taiex-tumbles-nvidia-review": 1.4,
-   "bleeping-artexpot-hack-back": 4.3,
-   "cbs-doj-alice-huang-fara": 6.8,
+   "bbg-softbank-credit-risk-2009": 1.1,
+   "bbg-taiex-tumbles-nvidia-review": 1.0,
+   "bleeping-artexpot-hack-back": 0.8,
+   "cbs-doj-alice-huang-fara": 5.2,
    "cnbc-huang-alice-beijing-may": -0.5,
-   "coindesk-binance-248k-btc-move": 1.9,
+   "coindesk-binance-248k-btc-move": 5.8,
    "coindesk-btc-42k-cascade": -0.1,
    "coindesk-btc-rebound-44600": 0.7,
+   "f24-amodei-global-pause-china": 16.7,
    "f24-eu-nudifier-ban": 0.5,
-   "fbi-psa-super-intelligence-attacks": -3.6,
-   "kh-samsung-modexus-15b": 1.7,
-   "nature-anthropic-alpoge-poincare": -2.3,
+   "fbi-psa-super-intelligence-attacks": -3.2,
+   "kh-samsung-modexus-15b": 1.2,
+   "nature-anthropic-alpoge-poincare": -2.0,
    "nyt-china-artex-cia-fbi": -0.2,
-   "politico-msft-dutch-dc-palestinians": 2.1,
-   "reuters-nsa-crypto-clearances": 11.7,
-   "semafor-alpert-pangram-columns": 0.5,
+   "politico-msft-dutch-dc-palestinians": 1.4,
+   "reuters-lg-energy-hack-asia": 9.2,
+   "reuters-nsa-crypto-clearances": 0.6,
+   "semafor-alpert-pangram-columns": 0.4,
    "theblock-binance-river-move-coins": -0.1,
-   "theblock-ef-bn254-tornado": 0.2,
-   "unchained-drake-ai-ecdlp": -0.1
+   "theblock-ef-bn254-tornado": 0.2
   }
  },
  "state": {
@@ -2184,21 +2205,21 @@
    ]
   },
   "crypto": {
-   "asOf": "03:12 ET",
+   "asOf": "04:00 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48088.0,
-     "chg": 9.59
+     "price": 48547.0,
+     "chg": 10.5
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1495.61,
-     "chg": 6.96
+     "price": 1503.07,
+     "chg": 7.62
     }
    ]
   },
@@ -2306,13 +2327,13 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "03:12 ET",
+   "asOf": "04:00 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 32,
+     "p": 30,
      "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
@@ -2352,5 +2373,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T09:18:00Z"
+ "next": "2026-12-07T10:18:00Z"
 }
