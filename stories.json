@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:14:09Z",
+ "updated": "2026-12-07T08:12:20Z",
  "stories": [
   {
    "id": "kh-samsung-modexus-15b",
@@ -592,44 +592,30 @@
  },
  "meter": {
   "level": 3,
-  "score": 45,
-  "delta": -7,
+  "score": 43,
+  "delta": -2,
   "moves": [
    {
-    "d": -8,
+    "d": -1,
     "why": "FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AG...",
     "id": "cbs-doj-alice-huang-fara"
-   },
-   {
-    "d": 2,
-    "why": "Samsung nears RECORD $15 BILLION all-cash deal for U.S. data-center...",
-    "id": "kh-samsung-modexus-15b"
-   },
-   {
-    "d": 1,
-    "why": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuter...",
-    "id": "reuters-nsa-crypto-clearances"
    }
   ],
   "contrib": {
    "reuters-nsa-crypto-clearances": 11.7,
-   "coindesk-binance-248k-btc-move": 2.1,
+   "coindesk-binance-248k-btc-move": 1.9,
    "theblock-ef-bn254-tornado": 0.2,
    "axios-nsa-slow-down-ai": 0.2,
-   "cbs-doj-alice-huang-fara": 7.4,
-   "bbg-taiex-tumbles-nvidia-review": 1.5,
-   "bleeping-artexpot-hack-back": 4.7,
-   "bbg-softbank-credit-risk-2009": 2.0,
-   "semafor-alpert-pangram-columns": 0.7,
-   "politico-msft-dutch-dc-palestinians": 2.5,
-   "kh-samsung-modexus-15b": 2.1
+   "cbs-doj-alice-huang-fara": 6.8,
+   "bbg-taiex-tumbles-nvidia-review": 1.4,
+   "bleeping-artexpot-hack-back": 4.3,
+   "bbg-softbank-credit-risk-2009": 1.6,
+   "semafor-alpert-pangram-columns": 0.5,
+   "politico-msft-dutch-dc-palestinians": 2.1,
+   "kh-samsung-modexus-15b": 1.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T07:14:16Z",
-    "s": 39
-   },
    {
     "t": "2026-11-30T08:13:24Z",
     "s": 43
@@ -1301,19 +1287,19 @@
    {
     "t": "2026-12-07T07:14:01Z",
     "s": 45
+   },
+   {
+    "t": "2026-12-07T08:12:20Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-07T07:14:01Z",
+  "at": "2026-12-07T08:12:20Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 7,
+   "delta": 8,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T07:14:16Z",
-     "s": 39
-    },
     {
      "t": "2026-11-30T08:13:24Z",
      "s": 43
@@ -1985,6 +1971,10 @@
     {
      "t": "2026-12-07T07:14:01Z",
      "s": 45
+    },
+    {
+     "t": "2026-12-07T08:12:20Z",
+     "s": 43
     }
    ],
    "drivers": [
@@ -1999,51 +1989,48 @@
      "text": "FBI probes Alice Huang as possible foreign agent, CBS says"
     },
     {
-     "d": -12,
+     "d": -11,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-softbank-credit-risk-2009": -0.3,
-   "bleeping-artexpot-hack-back": -0.1,
-   "cbs-doj-alice-huang-fara": -7.9,
-   "ft-uk-reynolds-no-frontier-tests": -0.1,
-   "kh-samsung-modexus-15b": 2.1,
-   "nbc-mtp-warren-huang-lying": -0.1,
-   "nyt-ai-toys-still-sold": -0.2,
+   "bbg-softbank-credit-risk-2009": -0.4,
+   "bbg-taiex-tumbles-nvidia-review": -0.1,
+   "bleeping-artexpot-hack-back": -0.4,
+   "cbs-doj-alice-huang-fara": -0.6,
+   "coindesk-binance-248k-btc-move": -0.2,
+   "kh-samsung-modexus-15b": -0.4,
    "politico-msft-dutch-dc-palestinians": -0.4,
-   "reuters-nsa-crypto-clearances": 0.6,
-   "semafor-alpert-pangram-columns": -0.1
+   "semafor-alpert-pangram-columns": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -2.7,
-   "anthropic-openai-crypto-statement": -1.9,
+   "abc-norinco-robot-soldier": -2.5,
+   "anthropic-openai-crypto-statement": -1.8,
    "axios-nsa-slow-down-ai": 0.2,
-   "axios-world-not-ending": 0.8,
-   "bbc-anthropic-investor-extinction": -0.7,
-   "bbg-china-police-ai-data-60pct": -7.4,
-   "bbg-mi6-ai-crisis-hotlines": -1.0,
+   "axios-world-not-ending": 0.7,
+   "bbc-anthropic-investor-extinction": -0.6,
+   "bbg-china-police-ai-data-60pct": -6.0,
+   "bbg-mi6-ai-crisis-hotlines": -0.9,
    "bbg-old-btc-wallets-1-2b": -0.5,
-   "bbg-softbank-credit-risk-2009": 2.0,
-   "bbg-taiex-tumbles-nvidia-review": 1.5,
-   "bleeping-artexpot-hack-back": 4.7,
-   "cbs-doj-alice-huang-fara": 7.4,
+   "bbg-softbank-credit-risk-2009": 1.6,
+   "bbg-taiex-tumbles-nvidia-review": 1.4,
+   "bleeping-artexpot-hack-back": 4.3,
+   "cbs-doj-alice-huang-fara": 6.8,
    "cnbc-huang-alice-beijing-may": -0.5,
-   "coindesk-binance-248k-btc-move": 2.1,
+   "coindesk-binance-248k-btc-move": 1.9,
    "coindesk-btc-42k-cascade": -0.1,
-   "coindesk-btc-rebound-44600": 0.8,
-   "f24-eu-nudifier-ban": 0.6,
-   "fbi-psa-super-intelligence-attacks": -3.9,
-   "kh-samsung-modexus-15b": 2.1,
-   "nature-anthropic-alpoge-poincare": -2.5,
+   "coindesk-btc-rebound-44600": 0.7,
+   "f24-eu-nudifier-ban": 0.5,
+   "fbi-psa-super-intelligence-attacks": -3.6,
+   "kh-samsung-modexus-15b": 1.7,
+   "nature-anthropic-alpoge-poincare": -2.3,
    "nyt-china-artex-cia-fbi": -0.2,
-   "openai-smooth-poincare-false": -0.8,
-   "politico-msft-dutch-dc-palestinians": 2.5,
+   "politico-msft-dutch-dc-palestinians": 2.1,
    "reuters-nsa-crypto-clearances": 11.7,
-   "semafor-alpert-pangram-columns": 0.7,
+   "semafor-alpert-pangram-columns": 0.5,
    "theblock-binance-river-move-coins": -0.1,
    "theblock-ef-bn254-tornado": 0.2,
    "unchained-drake-ai-ecdlp": -0.1
@@ -2197,21 +2184,21 @@
    ]
   },
   "crypto": {
-   "asOf": "01:12 ET",
+   "asOf": "03:12 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47933.0,
-     "chg": 8.92
+     "price": 48088.0,
+     "chg": 9.59
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1487.44,
-     "chg": 7.04
+     "price": 1495.61,
+     "chg": 6.96
     }
    ]
   },
@@ -2319,14 +2306,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "01:12 ET",
+   "asOf": "03:12 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 32,
-     "chg": -2,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 109267
@@ -2335,7 +2322,7 @@
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 96,
+     "p": 97,
      "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
@@ -2345,8 +2332,8 @@
      "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
      "q": "Cloudflare CEO's encryption warning: what was found?",
      "lead": "Elliptic-curve weakness",
-     "p": 57,
-     "chg": 12,
+     "p": 60,
+     "chg": 13,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
      "v24": 48590
@@ -2365,5 +2352,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T08:18:00Z"
+ "next": "2026-12-07T09:18:00Z"
 }
