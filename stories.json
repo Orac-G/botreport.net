@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07T04:13:41Z",
+ "updated": "2026-12-07T05:13:43Z",
  "stories": [
+  {
+   "id": "coindesk-binance-248k-btc-move",
+   "cat": "business",
+   "h": "Binance moves $11 BILLION in bitcoin to NEW WALLETS after AI encryption warnings...",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+   "t": "2026-12-07T05:11:49Z",
+   "group": "btc-slide",
+   "saga": "pq-crypto",
+   "top": true,
+   "card": "Binance moves $11 billion in bitcoin to new wallets",
+   "tldr": "Binance moved about 248,600 bitcoin, worth roughly $11.7 billion, out of a cold wallet with an exposed public key on Sunday, CoinDesk reports from on-chain records. Binance called it a precaution against future quantum attacks; it and OKX have each pledged at least $10 million toward quantum defenses.",
+   "added": "2026-12-07T05:13:57Z"
+  },
   {
    "id": "cbs-doj-alice-huang-fara",
    "cat": "politics",
@@ -101,7 +115,7 @@
    "card": "Bitcoin's fear gauge smashes its FTX-crash record",
    "tldr": "Bitcoin's implied volatility index, BVIV, hit a record 146.56% on Saturday, above the 112% peak during the FTX collapse in 2022, CoinDesk reports, amid encryption security fears. Bitcoin hit about $41,000 Saturday and traded near $44,900 on Sunday.",
    "added": "2026-12-06T18:15:30Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "axios-nsa-slow-down-ai",
@@ -509,32 +523,6 @@
    "added": "2026-12-05T17:14:36Z"
   },
   {
-   "id": "theblock-binance-river-move-coins",
-   "cat": "business",
-   "h": "River MOVES 32,231 BITCOIN out of exposed cold storage... BINANCE shifts its wallets too",
-   "src": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-   "t": "2026-12-05T22:11:49Z",
-   "group": "btc-slide",
-   "saga": "pq-crypto",
-   "tldr": "River is moving about 32,231 BTC from a public cold-storage address whose public keys have been revealed, and Binance says it will move cold-wallet assets in batches to new addresses as a precaution, The Block reports. Binance says there is no public evidence a quantum computer can break Bitcoin's signatures.",
-   "col": 1,
-   "card": "River moves 32,231 bitcoin out of exposed cold storage",
-   "added": "2026-12-05T22:13:09Z"
-  },
-  {
-   "id": "op-scott-aaronson-12060513",
-   "cat": "tech",
-   "h": "Scott Aaronson: BQP lives another day!",
-   "src": "Shtetl-Optimized",
-   "url": "https://scottaaronson.blog/?p=10454",
-   "t": "2026-12-06T05:13:26Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-06T06:13:11Z"
-  },
-  {
    "id": "op-azeem-azhar-12061413",
    "cat": "tech",
    "h": "Azeem Azhar: \ud83d\udd2e The internet under attack; the first month above 2\u00b0C & human-robot love++",
@@ -633,39 +621,39 @@
  },
  "meter": {
   "level": 3,
-  "score": 56,
-  "delta": 0,
+  "score": 55,
+  "delta": -1,
   "moves": [
    {
-    "d": 16,
-    "why": "FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AG...",
-    "id": "cbs-doj-alice-huang-fara"
-   },
-   {
-    "d": -12,
-    "why": "Taiwan stocks PLUNGE 2,000 POINTS at the low... as Nvidia REVIEWS A...",
-    "id": "bbg-taiex-tumbles-nvidia-review"
+    "d": 2,
+    "why": "Binance moves $11 BILLION in bitcoin to NEW WALLETS after AI encryp...",
+    "id": "coindesk-binance-248k-btc-move"
    },
    {
     "d": -1,
     "why": "Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a...",
     "id": "politico-msft-dutch-dc-palestinians"
+   },
+   {
+    "d": -1,
+    "why": "SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over Ope...",
+    "id": "bbg-softbank-credit-risk-2009"
    }
   ],
   "contrib": {
-   "reuters-nsa-crypto-clearances": 11.1,
-   "theblock-ef-bn254-tornado": 0.7,
+   "reuters-nsa-crypto-clearances": 10.9,
+   "coindesk-binance-248k-btc-move": 2.3,
+   "theblock-ef-bn254-tornado": 0.3,
    "axios-nsa-slow-down-ai": 0.2,
-   "coindesk-bviv-record-fear": 0.1,
-   "cbs-doj-alice-huang-fara": 16.0,
-   "bbg-taiex-tumbles-nvidia-review": 3.5,
+   "cbs-doj-alice-huang-fara": 15.4,
+   "bbg-taiex-tumbles-nvidia-review": 3.4,
    "nbc-mtp-warren-huang-lying": 0.1,
    "ft-uk-reynolds-no-frontier-tests": 0.1,
-   "nyt-ai-toys-still-sold": 0.3,
-   "bleeping-artexpot-hack-back": 5.6,
-   "bbg-softbank-credit-risk-2009": 3.4,
-   "semafor-alpert-pangram-columns": 1.1,
-   "politico-msft-dutch-dc-palestinians": 4.2
+   "nyt-ai-toys-still-sold": 0.2,
+   "bleeping-artexpot-hack-back": 5.1,
+   "bbg-softbank-credit-risk-2009": 2.7,
+   "semafor-alpert-pangram-columns": 0.9,
+   "politico-msft-dutch-dc-palestinians": 3.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1340,13 +1328,17 @@
    {
     "t": "2026-12-07T04:13:41Z",
     "s": 56
+   },
+   {
+    "t": "2026-12-07T05:13:42Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-07T04:13:41Z",
+  "at": "2026-12-07T05:13:42Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 19,
+   "delta": 20,
    "period": "in 24 hours",
    "line": [
     {
@@ -2020,11 +2012,15 @@
     {
      "t": "2026-12-07T04:13:41Z",
      "s": 56
+    },
+    {
+     "t": "2026-12-07T05:13:42Z",
+     "s": 55
     }
    ],
    "drivers": [
     {
-     "d": 16,
+     "d": 15,
      "id": "cbs-doj-alice-huang-fara",
      "text": "FBI probes Alice Huang as possible foreign agent, CBS says"
     },
@@ -2034,56 +2030,57 @@
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": -8,
+     "d": -6,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-softbank-credit-risk-2009": -0.9,
-   "bbg-taiex-tumbles-nvidia-review": -11.6,
-   "bleeping-artexpot-hack-back": -0.7,
-   "cbs-doj-alice-huang-fara": 16.0,
-   "nbc-mtp-warren-huang-lying": -0.2,
-   "politico-msft-dutch-dc-palestinians": -1.2,
-   "reuters-nsa-crypto-clearances": -0.5,
-   "semafor-alpert-pangram-columns": -0.3,
-   "theblock-ef-bn254-tornado": -0.1
+   "bbg-softbank-credit-risk-2009": -0.7,
+   "bbg-taiex-tumbles-nvidia-review": -0.1,
+   "bleeping-artexpot-hack-back": -0.5,
+   "cbs-doj-alice-huang-fara": -0.6,
+   "coindesk-binance-248k-btc-move": 2.3,
+   "coindesk-bviv-record-fear": -0.1,
+   "nyt-ai-toys-still-sold": -0.1,
+   "politico-msft-dutch-dc-palestinians": -0.8,
+   "reuters-nsa-crypto-clearances": -0.2,
+   "semafor-alpert-pangram-columns": -0.2,
+   "theblock-ef-bn254-tornado": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -3.9,
-   "anthropic-openai-crypto-statement": -2.7,
+   "abc-norinco-robot-soldier": -3.5,
+   "anthropic-openai-crypto-statement": -2.5,
    "axios-nsa-slow-down-ai": 0.2,
-   "axios-world-not-ending": 1.1,
-   "bbc-anthropic-investor-extinction": -1.0,
-   "bbg-mi6-ai-crisis-hotlines": -1.4,
-   "bbg-old-btc-wallets-1-2b": -0.8,
-   "bbg-softbank-credit-risk-2009": 3.4,
-   "bbg-taiex-tumbles-nvidia-review": 3.5,
-   "bleeping-artexpot-hack-back": 5.6,
-   "cbs-doj-alice-huang-fara": 16.0,
-   "cnbc-huang-alice-beijing-may": -0.8,
-   "cnbc-nvidia-misses-10q": -0.1,
+   "axios-world-not-ending": 1.0,
+   "bbc-anthropic-investor-extinction": -0.9,
+   "bbg-mi6-ai-crisis-hotlines": -1.3,
+   "bbg-old-btc-wallets-1-2b": -0.7,
+   "bbg-softbank-credit-risk-2009": 2.7,
+   "bbg-taiex-tumbles-nvidia-review": 3.4,
+   "bleeping-artexpot-hack-back": 5.1,
+   "cbs-doj-alice-huang-fara": 15.4,
+   "cnbc-huang-alice-beijing-may": -0.7,
+   "coindesk-binance-248k-btc-move": 2.3,
    "coindesk-btc-42k-cascade": -0.1,
-   "coindesk-btc-rebound-44600": 1.1,
-   "coindesk-bviv-record-fear": 0.1,
-   "f24-eu-nudifier-ban": 0.8,
-   "fbi-psa-super-intelligence-attacks": -5.5,
+   "coindesk-btc-rebound-44600": 1.0,
+   "f24-eu-nudifier-ban": 0.7,
+   "fbi-psa-super-intelligence-attacks": -5.0,
    "ft-uk-reynolds-no-frontier-tests": 0.1,
-   "guardian-london-ai-march": -0.5,
-   "nature-anthropic-alpoge-poincare": -3.5,
+   "guardian-london-ai-march": -0.4,
+   "nature-anthropic-alpoge-poincare": -3.2,
    "nbc-mtp-warren-huang-lying": 0.1,
-   "nbcba-polybuzz-google-suit": -0.4,
-   "nyt-ai-toys-still-sold": 0.3,
+   "nbcba-polybuzz-google-suit": -0.3,
+   "nyt-ai-toys-still-sold": 0.2,
    "nyt-china-artex-cia-fbi": -0.3,
-   "openai-smooth-poincare-false": -1.1,
-   "politico-msft-dutch-dc-palestinians": 4.2,
-   "reuters-nsa-crypto-clearances": 11.1,
-   "semafor-alpert-pangram-columns": 1.1,
+   "openai-smooth-poincare-false": -1.0,
+   "politico-msft-dutch-dc-palestinians": 3.4,
+   "reuters-nsa-crypto-clearances": 10.9,
+   "semafor-alpert-pangram-columns": 0.9,
    "theblock-binance-river-move-coins": -0.2,
-   "theblock-ef-bn254-tornado": 0.7,
+   "theblock-ef-bn254-tornado": 0.3,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2254,7 +2251,7 @@
    ]
   },
   "deals": {
-   "asOf": "Dec 6",
+   "asOf": "Dec 7",
    "total": "$1.32 trillion",
    "count": 26,
    "since": "Jan 6",
@@ -2312,7 +2309,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Dec 6",
+   "asOf": "Dec 7",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -2403,5 +2400,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T05:18:00Z"
+ "next": "2026-12-07T06:18:00Z"
 }
