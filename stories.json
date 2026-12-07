@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-07T02:14:05Z",
+ "updated": "2026-12-07T03:13:42Z",
  "stories": [
+  {
+   "id": "politico-msft-dutch-dc-palestinians",
+   "cat": "politics",
+   "h": "Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a DUTCH data center, complaint claims...",
+   "src": "Politico Europe",
+   "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/",
+   "t": "2026-12-07T03:13:36Z",
+   "card": "Complaint: Microsoft enabling surveillance of Palestinians",
+   "notldr": "Politico Europe page blocked; ran from its feed headline and summary",
+   "col": 2,
+   "added": "2026-12-07T03:13:49Z"
+  },
   {
    "id": "reuters-nsa-crypto-clearances",
    "cat": "politics",
@@ -606,38 +618,38 @@
  },
  "meter": {
   "level": 3,
-  "score": 55,
-  "delta": 14,
+  "score": 56,
+  "delta": 1,
   "moves": [
    {
-    "d": 16,
+    "d": 5,
+    "why": "Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a...",
+    "id": "politico-msft-dutch-dc-palestinians"
+   },
+   {
+    "d": -1,
     "why": "Taiwan stocks TUMBLE 5% after Nvidia says it's REVIEWING chip shipm...",
     "id": "bbg-taiex-tumbles-nvidia-review"
    },
    {
-    "d": 5,
+    "d": -1,
     "why": "SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over Ope...",
     "id": "bbg-softbank-credit-risk-2009"
-   },
-   {
-    "d": -4,
-    "why": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuter...",
-    "id": "reuters-nsa-crypto-clearances"
    }
   ],
   "contrib": {
-   "bleeping-artexpot-hack-back": 7.2,
-   "fbi-psa-super-intelligence-attacks": 0.1,
-   "reuters-nsa-crypto-clearances": 12.3,
-   "theblock-ef-bn254-tornado": 0.9,
-   "axios-nsa-slow-down-ai": 0.3,
+   "reuters-nsa-crypto-clearances": 11.6,
+   "theblock-ef-bn254-tornado": 0.8,
+   "axios-nsa-slow-down-ai": 0.2,
    "coindesk-bviv-record-fear": 0.1,
-   "bbg-taiex-tumbles-nvidia-review": 16.3,
+   "bbg-taiex-tumbles-nvidia-review": 15.1,
    "nbc-mtp-warren-huang-lying": 0.3,
    "ft-uk-reynolds-no-frontier-tests": 0.1,
-   "nyt-ai-toys-still-sold": 0.4,
-   "bbg-softbank-credit-risk-2009": 5.4,
-   "semafor-alpert-pangram-columns": 1.8
+   "nyt-ai-toys-still-sold": 0.3,
+   "bleeping-artexpot-hack-back": 6.3,
+   "bbg-softbank-credit-risk-2009": 4.3,
+   "semafor-alpert-pangram-columns": 1.4,
+   "politico-msft-dutch-dc-palestinians": 5.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1312,13 +1324,17 @@
    {
     "t": "2026-12-07T02:13:52Z",
     "s": 55
+   },
+   {
+    "t": "2026-12-07T03:13:42Z",
+    "s": 56
    }
   ],
-  "at": "2026-12-07T02:13:52Z",
+  "at": "2026-12-07T03:13:42Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 14,
+   "delta": 17,
    "period": "in 24 hours",
    "line": [
     {
@@ -1992,11 +2008,15 @@
     {
      "t": "2026-12-07T02:13:52Z",
      "s": 55
+    },
+    {
+     "t": "2026-12-07T03:13:42Z",
+     "s": 56
     }
    ],
    "drivers": [
     {
-     "d": 16,
+     "d": 15,
      "id": "bbg-taiex-tumbles-nvidia-review",
      "text": "Taiwan stocks tumble 5% as Nvidia reviews chip shipments"
     },
@@ -2006,57 +2026,57 @@
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": -14,
+     "d": -10,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "axios-nsa-slow-down-ai": -0.1,
-   "bbg-softbank-credit-risk-2009": 5.4,
-   "bbg-taiex-tumbles-nvidia-review": 16.3,
-   "bleeping-artexpot-hack-back": -2.6,
-   "cbs-blanche-ftn-ceo-charged": -0.1,
-   "ft-uk-reynolds-no-frontier-tests": -0.1,
-   "nbc-mtp-warren-huang-lying": -1.8,
-   "nyt-ai-toys-still-sold": -0.3,
-   "reuters-nsa-crypto-clearances": -3.5,
-   "semafor-alpert-pangram-columns": 1.8,
-   "theblock-ef-bn254-tornado": -0.3
+   "bbg-softbank-credit-risk-2009": -1.1,
+   "bbg-taiex-tumbles-nvidia-review": -1.2,
+   "bleeping-artexpot-hack-back": -0.9,
+   "fbi-psa-super-intelligence-attacks": -0.1,
+   "nyt-ai-toys-still-sold": -0.1,
+   "politico-msft-dutch-dc-palestinians": 5.4,
+   "reuters-nsa-crypto-clearances": -0.7,
+   "semafor-alpert-pangram-columns": -0.4,
+   "theblock-ef-bn254-tornado": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -4.7,
-   "anthropic-openai-crypto-statement": -3.3,
-   "axios-nsa-slow-down-ai": 0.3,
-   "axios-world-not-ending": 1.4,
-   "bbc-anthropic-investor-extinction": -1.2,
-   "bbg-mi6-ai-crisis-hotlines": -1.7,
+   "abc-norinco-robot-soldier": -4.3,
+   "anthropic-openai-crypto-statement": -3.0,
+   "axios-nsa-slow-down-ai": 0.2,
+   "axios-world-not-ending": 1.3,
+   "bbc-anthropic-investor-extinction": -1.1,
+   "bbg-mi6-ai-crisis-hotlines": -1.5,
    "bbg-old-btc-wallets-1-2b": -0.9,
-   "bbg-softbank-credit-risk-2009": 5.4,
-   "bbg-taiex-tumbles-nvidia-review": 16.3,
-   "bleeping-artexpot-hack-back": 7.2,
+   "bbg-softbank-credit-risk-2009": 4.3,
+   "bbg-taiex-tumbles-nvidia-review": 15.1,
+   "bleeping-artexpot-hack-back": 6.3,
    "cnbc-huang-alice-beijing-may": -0.9,
    "cnbc-nvidia-misses-10q": -0.1,
    "coindesk-btc-42k-cascade": -0.2,
-   "coindesk-btc-rebound-44600": 1.4,
+   "coindesk-btc-rebound-44600": 1.3,
    "coindesk-bviv-record-fear": 0.1,
-   "f24-eu-nudifier-ban": 1.0,
-   "fbi-psa-super-intelligence-attacks": -6.6,
+   "f24-eu-nudifier-ban": 0.9,
+   "fbi-psa-super-intelligence-attacks": -6.1,
    "ft-labs-china-hackers": -0.4,
    "ft-uk-reynolds-no-frontier-tests": 0.1,
-   "guardian-london-ai-march": -0.7,
-   "nature-anthropic-alpoge-poincare": -4.2,
+   "guardian-london-ai-march": -0.6,
+   "nature-anthropic-alpoge-poincare": -3.8,
    "nbc-mtp-warren-huang-lying": 0.3,
-   "nbcba-polybuzz-google-suit": -0.6,
-   "nyt-ai-toys-still-sold": 0.4,
-   "nyt-china-artex-cia-fbi": -0.4,
-   "openai-smooth-poincare-false": -1.3,
-   "reuters-nsa-crypto-clearances": 12.3,
-   "semafor-alpert-pangram-columns": 1.8,
-   "theblock-binance-river-move-coins": -0.3,
-   "theblock-ef-bn254-tornado": 0.9,
+   "nbcba-polybuzz-google-suit": -0.5,
+   "nyt-ai-toys-still-sold": 0.3,
+   "nyt-china-artex-cia-fbi": -0.3,
+   "openai-smooth-poincare-false": -1.2,
+   "politico-msft-dutch-dc-palestinians": 5.4,
+   "reuters-nsa-crypto-clearances": 11.6,
+   "semafor-alpert-pangram-columns": 1.4,
+   "theblock-binance-river-move-coins": -0.2,
+   "theblock-ef-bn254-tornado": 0.8,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2376,5 +2396,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T03:18:00Z"
+ "next": "2026-12-07T04:18:00Z"
 }

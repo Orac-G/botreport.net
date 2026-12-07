@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 21:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 6, 2026, 21:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a DUTCH data center, complaint claims...](https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/) (Politico Europe)
 - [Taiwan stocks TUMBLE 5% after Nvidia says it's REVIEWING chip shipments there for U.S. law compliance...](https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments) (Bloomberg)
 - [SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over OpenAI's SLOWING revenue growth, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes) (Bloomberg)
 - [AI detector flags 'right's favorite therapist' columns in NYT, WSJ, Fox as LARGELY AI-written... he DENIES it](https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it) (Semafor)
@@ -61,15 +62,15 @@ Updated Sunday, December 6, 2026, 21:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), up 14 in 24 hours.**
+How nervous should humanity be about AI today? **56/100, Uneasy (level 3 of 5), up 17 in 24 hours.**
 
 What moved it:
 
-- Taiwan stocks tumble 5% as Nvidia reviews chip shipments (+16)
+- Taiwan stocks tumble 5% as Nvidia reviews chip shipments (+15)
 - NSA weighs clearances for AI crypto research, Reuters says (+12)
-- Older stories cooling off (-14)
+- Older stories cooling off (-10)
 
-Last 24 hours: 35 at 00:12 ET, 35 at 03:12 ET, 30 at 06:12 ET, 26 at 09:12 ET, 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET.
+Last 24 hours: 34 at 01:13 ET, 33 at 04:12 ET, 28 at 07:14 ET, 49 at 10:15 ET, 43 at 13:15 ET, 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
