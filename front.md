@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 07:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [China's MiniMax CURBS its newest AI and DELAYS open-sourcing it amid ENCRYPTION fears... safety head says CLOSED models may be needed](https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head) (South China Morning Post)
 - [OpenAI's top scientist: 'We must establish a STOPPING POINT'... fears an AI 'ARMS RACE'](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
 - [Altman: on AI codebreaking, Washington is 'GOING TO DRIVE THIS ONE'... government decides 'WHO SEES WHAT, WHEN'](https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security) (Euronews (AFP))
 - [Times analysis: DOZENS of Southeast Asian AI data centers have DEEP TIES to CHINA... many backed by BILLIONS in American money...](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) (New York Times · Analysis)
@@ -63,15 +64,15 @@ Updated Monday, December 7, 2026, 07:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **52/100, Uneasy (level 3 of 5), up 24 in 24 hours.**
+How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), up 32 in 24 hours.**
 
 What moved it:
 
-- Amodei backs a global AI pause, but only if China joins (+14)
-- Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks (+7)
-- Everything else (+3)
+- Amodei backs a global AI pause, but only if China joins (+12)
+- MiniMax curbs its new AI, delays open release over encryption (+8)
+- Everything else (+12)
 
-Last 24 hours: 28 at 07:14 ET, 49 at 10:15 ET, 43 at 13:15 ET, 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET.
+Last 24 hours: 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
