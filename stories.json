@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:14:16Z",
+ "updated": "2026-12-07T10:13:43Z",
  "stories": [
   {
    "id": "f24-amodei-global-pause-china",
@@ -32,6 +32,20 @@
    "col": 1,
    "card": "Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks",
    "added": "2026-12-07T09:14:28Z"
+  },
+  {
+   "id": "nyt-sea-datacenters-china-ties",
+   "cat": "business",
+   "h": "Times analysis: DOZENS of Southeast Asian AI data centers have DEEP TIES to CHINA... many backed by BILLIONS in American money...",
+   "src": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+   "t": "2026-12-07T10:13:39Z",
+   "label": "Analysis",
+   "saga": "huang-hearing",
+   "notldr": "NYT page blocked to our tools; story run from the Times feed summary under the blocked-page rule",
+   "col": 2,
+   "card": "Times: dozens of SE Asia AI data centers tied to China",
+   "added": "2026-12-07T10:13:52Z"
   },
   {
    "id": "kh-samsung-modexus-15b",
@@ -428,18 +442,6 @@
    "col": 0
   },
   {
-   "id": "bbc-anthropic-investor-extinction",
-   "cat": "quirky",
-   "h": "Billionaire Anthropic investor tells BBC he expects 'HUMAN EXTINCTION in the next few years'... unless governments act",
-   "src": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-   "t": "2026-12-05T06:11:36Z",
-   "col": 2,
-   "card": "Anthropic backer foresees 'human extinction' without regulation",
-   "notldr": "BBC article blocked to our tools; ran from the BBC feed headline and summary only",
-   "added": "2026-12-05T06:14:16Z"
-  },
-  {
    "id": "bbg-mi6-ai-crisis-hotlines",
    "cat": "politics",
    "h": "MI6 chief urges AI CRISIS HOTLINES with China over 'UNPRECEDENTED DANGER'...",
@@ -597,45 +599,42 @@
  "meter": {
   "level": 3,
   "score": 54,
-  "delta": 11,
+  "delta": 0,
   "moves": [
    {
-    "d": 17,
+    "d": 6,
+    "why": "Times analysis: DOZENS of Southeast Asian AI data centers have DEEP...",
+    "id": "nyt-sea-datacenters-china-ties"
+   },
+   {
+    "d": -1,
     "why": "Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should...",
     "id": "f24-amodei-global-pause-china"
    },
    {
-    "d": -11,
-    "why": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuter...",
-    "id": "reuters-nsa-crypto-clearances"
-   },
-   {
-    "d": 9,
+    "d": -1,
     "why": "Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED.....",
     "id": "reuters-lg-energy-hack-asia"
    }
   ],
   "contrib": {
-   "coindesk-binance-248k-btc-move": 5.8,
-   "reuters-nsa-crypto-clearances": 0.6,
-   "theblock-ef-bn254-tornado": 0.2,
+   "coindesk-binance-248k-btc-move": 5.1,
+   "reuters-nsa-crypto-clearances": 0.5,
+   "theblock-ef-bn254-tornado": 0.1,
    "axios-nsa-slow-down-ai": 0.1,
-   "cbs-doj-alice-huang-fara": 5.2,
-   "bbg-taiex-tumbles-nvidia-review": 1.0,
-   "reuters-lg-energy-hack-asia": 9.2,
-   "bleeping-artexpot-hack-back": 0.8,
-   "bbg-softbank-credit-risk-2009": 1.1,
-   "semafor-alpert-pangram-columns": 0.4,
-   "politico-msft-dutch-dc-palestinians": 1.4,
-   "kh-samsung-modexus-15b": 1.2,
-   "f24-amodei-global-pause-china": 16.7
+   "cbs-doj-alice-huang-fara": 4.6,
+   "bbg-taiex-tumbles-nvidia-review": 0.9,
+   "reuters-lg-energy-hack-asia": 8.2,
+   "bleeping-artexpot-hack-back": 0.7,
+   "bbg-softbank-credit-risk-2009": 0.9,
+   "semafor-alpert-pangram-columns": 0.3,
+   "politico-msft-dutch-dc-palestinians": 1.1,
+   "kh-samsung-modexus-15b": 0.9,
+   "f24-amodei-global-pause-china": 15.5,
+   "nyt-sea-datacenters-china-ties": 5.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T09:14:23Z",
-    "s": 38
-   },
    {
     "t": "2026-11-30T10:14:01Z",
     "s": 43
@@ -1307,19 +1306,19 @@
    {
     "t": "2026-12-07T09:14:15Z",
     "s": 54
+   },
+   {
+    "t": "2026-12-07T10:13:43Z",
+    "s": 54
    }
   ],
-  "at": "2026-12-07T09:14:15Z",
+  "at": "2026-12-07T10:13:43Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 21,
+   "delta": 22,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T09:14:23Z",
-     "s": 38
-    },
     {
      "t": "2026-11-30T10:14:01Z",
      "s": 43
@@ -1991,70 +1990,74 @@
     {
      "t": "2026-12-07T09:14:15Z",
      "s": 54
+    },
+    {
+     "t": "2026-12-07T10:13:43Z",
+     "s": 54
     }
    ],
    "drivers": [
     {
-     "d": 17,
+     "d": 16,
      "id": "f24-amodei-global-pause-china",
      "text": "Amodei backs a global AI pause, but only if China joins"
     },
     {
-     "d": 9,
+     "d": 8,
      "id": "reuters-lg-energy-hack-asia",
      "text": "Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks"
     },
     {
-     "d": -5,
+     "d": -2,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-nsa-slow-down-ai": -0.1,
-   "bbg-softbank-credit-risk-2009": -0.5,
-   "bbg-taiex-tumbles-nvidia-review": -0.4,
-   "bleeping-artexpot-hack-back": -3.5,
-   "cbs-doj-alice-huang-fara": -1.6,
-   "coindesk-binance-248k-btc-move": 3.9,
-   "f24-amodei-global-pause-china": 16.7,
-   "kh-samsung-modexus-15b": -0.5,
-   "politico-msft-dutch-dc-palestinians": -0.7,
-   "reuters-lg-energy-hack-asia": 9.2,
-   "reuters-nsa-crypto-clearances": -11.1,
-   "semafor-alpert-pangram-columns": -0.1
+   "bbg-softbank-credit-risk-2009": -0.2,
+   "bbg-taiex-tumbles-nvidia-review": -0.1,
+   "bleeping-artexpot-hack-back": -0.1,
+   "cbs-doj-alice-huang-fara": -0.6,
+   "coindesk-binance-248k-btc-move": -0.7,
+   "f24-amodei-global-pause-china": -1.2,
+   "kh-samsung-modexus-15b": -0.3,
+   "nyt-sea-datacenters-china-ties": 5.5,
+   "politico-msft-dutch-dc-palestinians": -0.3,
+   "reuters-lg-energy-hack-asia": -1.0,
+   "reuters-nsa-crypto-clearances": -0.1,
+   "semafor-alpert-pangram-columns": -0.1,
+   "theblock-ef-bn254-tornado": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -2.3,
-   "anthropic-openai-crypto-statement": -1.6,
+   "abc-norinco-robot-soldier": -2.1,
+   "anthropic-openai-crypto-statement": -1.5,
    "axios-nsa-slow-down-ai": 0.1,
-   "axios-world-not-ending": 0.7,
-   "bbc-anthropic-investor-extinction": -0.6,
-   "bbg-china-police-ai-data-60pct": -4.9,
-   "bbg-mi6-ai-crisis-hotlines": -0.8,
-   "bbg-old-btc-wallets-1-2b": -0.5,
-   "bbg-softbank-credit-risk-2009": 1.1,
-   "bbg-taiex-tumbles-nvidia-review": 1.0,
-   "bleeping-artexpot-hack-back": 0.8,
-   "cbs-doj-alice-huang-fara": 5.2,
-   "cnbc-huang-alice-beijing-may": -0.5,
-   "coindesk-binance-248k-btc-move": 5.8,
+   "axios-world-not-ending": 0.6,
+   "bbc-anthropic-investor-extinction": -0.5,
+   "bbg-china-police-ai-data-60pct": -3.9,
+   "bbg-mi6-ai-crisis-hotlines": -0.7,
+   "bbg-old-btc-wallets-1-2b": -0.4,
+   "bbg-softbank-credit-risk-2009": 0.9,
+   "bbg-taiex-tumbles-nvidia-review": 0.9,
+   "bleeping-artexpot-hack-back": 0.7,
+   "cbs-doj-alice-huang-fara": 4.6,
+   "coindesk-binance-248k-btc-move": 5.1,
    "coindesk-btc-42k-cascade": -0.1,
-   "coindesk-btc-rebound-44600": 0.7,
-   "f24-amodei-global-pause-china": 16.7,
-   "f24-eu-nudifier-ban": 0.5,
-   "fbi-psa-super-intelligence-attacks": -3.2,
-   "kh-samsung-modexus-15b": 1.2,
-   "nature-anthropic-alpoge-poincare": -2.0,
+   "coindesk-btc-rebound-44600": 0.6,
+   "f24-amodei-global-pause-china": 15.5,
+   "f24-eu-nudifier-ban": 0.4,
+   "fbi-psa-super-intelligence-attacks": -2.9,
+   "kh-samsung-modexus-15b": 0.9,
+   "nature-anthropic-alpoge-poincare": -1.9,
    "nyt-china-artex-cia-fbi": -0.2,
-   "politico-msft-dutch-dc-palestinians": 1.4,
-   "reuters-lg-energy-hack-asia": 9.2,
-   "reuters-nsa-crypto-clearances": 0.6,
-   "semafor-alpert-pangram-columns": 0.4,
-   "theblock-binance-river-move-coins": -0.1,
-   "theblock-ef-bn254-tornado": 0.2
+   "nyt-sea-datacenters-china-ties": 5.5,
+   "politico-msft-dutch-dc-palestinians": 1.1,
+   "reuters-lg-energy-hack-asia": 8.2,
+   "reuters-nsa-crypto-clearances": 0.5,
+   "semafor-alpert-pangram-columns": 0.3,
+   "theblock-ef-bn254-tornado": 0.1
   }
  },
  "state": {
@@ -2373,5 +2376,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T10:18:00Z"
+ "next": "2026-12-07T11:18:00Z"
 }

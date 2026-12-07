@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 04:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Times analysis: DOZENS of Southeast Asian AI data centers have DEEP TIES to CHINA... many backed by BILLIONS in American money...](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) (New York Times · Analysis)
 - [Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED... as Asia Inc struggles against AI-ENABLED HACKS, Reuters says](https://whbl.com/2026/12/06/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans/) (Reuters (via WHBL))
 - [Samsung nears RECORD $15 BILLION all-cash deal for U.S. data-center COOLING firm Modexus, Bloomberg says...](https://www.koreaherald.com/article/10960428) (Korea Herald)
 - [Binance moves $11 BILLION in bitcoin to NEW WALLETS after AI encryption warnings...](https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings) (CoinDesk)
@@ -49,7 +50,6 @@ Updated Monday, December 7, 2026, 04:14 ET. Every headline links to the original
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
 - [Huang on reports Nvidia GPUs helped track UYGHURS: 'I DON'T KNOW'... Megaspeed? 'NOBODY ASKED ME'](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html) (CNBC)
 - [MI6 chief urges AI CRISIS HOTLINES with China over 'UNPRECEDENTED DANGER'...](https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger) (Bloomberg)
-- [Billionaire Anthropic investor tells BBC he expects 'HUMAN EXTINCTION in the next few years'... unless governments act](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o) (BBC)
 - [OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCARÉ CONJECTURE... EXOTIC four-spheres EXIST, preprint says, backed by a LEAN proof](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) (OpenAI · Preprint)
 - [Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) (CNBC)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
@@ -61,15 +61,15 @@ Updated Monday, December 7, 2026, 04:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), up 21 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), up 22 in 24 hours.**
 
 What moved it:
 
-- Amodei backs a global AI pause, but only if China joins (+17)
-- Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks (+9)
-- Older stories cooling off (-5)
+- Amodei backs a global AI pause, but only if China joins (+16)
+- Hack halts LG plants; Reuters: Asia firms struggle vs AI hacks (+8)
+- Older stories cooling off (-2)
 
-Last 24 hours: 28 at 07:14 ET, 49 at 10:15 ET, 43 at 13:15 ET, 49 at 16:14 ET, 43 at 19:13 ET, 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET.
+Last 24 hours: 27 at 08:12 ET, 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET, 41 at 20:13 ET, 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
