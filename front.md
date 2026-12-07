@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 21:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Sunday, December 6, 2026, 20:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Taiwan stocks TUMBLE 5% after Nvidia says it's REVIEWING chip shipments there for U.S. law compliance...](https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments) (Bloomberg)
+- [SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over OpenAI's SLOWING revenue growth, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes) (Bloomberg)
+- [AI detector flags 'right's favorite therapist' columns in NYT, WSJ, Fox as LARGELY AI-written... he DENIES it](https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it) (Semafor)
 - [Brian Merchant: The year AI broke writing](https://www.bloodinthemachine.com/p/the-year-ai-broke-writing) (Blood in the Machine · Opinion)
 - [Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) (BleepingComputer · Company claim)
 - [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
@@ -30,11 +33,9 @@ Updated Sunday, December 6, 2026, 20:14 ET. Every headline links to the original
 - [Azeem Azhar: 🔮 The internet under attack; the first month above 2°C & human-robot love++](https://www.exponentialview.co/p/ev-613) (Exponential View · Opinion)
 - [China's POLICE find AI training-data problems at OVER 60% of firms they inspected...](https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected) (Bloomberg)
 - [Scott Aaronson: BQP lives another day!](https://scottaaronson.blog/?p=10454) (Shtetl-Optimized · Opinion)
-- [Scott Alexander: How Could AI Kill All Humans?](https://www.astralcodexten.com/p/how-could-ai-kill-all-humans) (Astral Codex Ten · Opinion)
 - [River MOVES 32,231 BITCOIN out of exposed cold storage... BINANCE shifts its wallets too](https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786) (The Block)
 - [FBI warns hackers are using 'SUPER INTELLIGENCE' to AUTOMATE attacks on the U.S. GOVERNMENT...](https://www.ic3.gov/PSA/2026/PSA261205) (FBI)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
-- [Midday bounce: Bitcoin hit $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAYED the encryption threat...](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat) (CoinDesk)
 - ['The world is not ending': U.S. and AI labs COORDINATE to quell encryption fears, Axios reports...](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears) (Axios)
 - [Chinese arms giant's HUMANOID ROBOT SOLDIER crawls under BARBED WIRE beside 'ROBOT WOLVES'...](https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938) (ABC News (Australia))
 - [Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincaré... but 'OPTED NOT TO POST THEM'](https://www.nature.com/articles/d41586-026-03994-0) (Nature · Not yet verified)
@@ -60,15 +61,15 @@ Updated Sunday, December 6, 2026, 20:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), up 14 in 24 hours.**
 
 What moved it:
 
-- NSA weighs clearances for AI crypto research, Reuters says (+16)
-- Honeypot hacks back AI attack bots in 27 seconds, firm says (+10)
-- Older stories cooling off (-28)
+- Taiwan stocks tumble 5% as Nvidia reviews chip shipments (+16)
+- NSA weighs clearances for AI crypto research, Reuters says (+12)
+- Older stories cooling off (-14)
 
-Last 24 hours: 43 at 20:13 ET, 37 at 23:12 ET, 38 at 02:12 ET, 32 at 05:12 ET, 27 at 08:12 ET, 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET, 41 at 20:13 ET.
+Last 24 hours: 35 at 00:12 ET, 35 at 03:12 ET, 30 at 06:12 ET, 26 at 09:12 ET, 46 at 12:14 ET, 43 at 15:14 ET, 44 at 18:13 ET, 55 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

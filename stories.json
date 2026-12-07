@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:14:31Z",
+ "updated": "2026-12-07T02:14:05Z",
  "stories": [
   {
    "id": "reuters-nsa-crypto-clearances",
@@ -224,19 +224,6 @@
    "added": "2026-12-05T18:14:34Z",
    "ig": "Labs say their AIs found the crypto flaws",
    "shout": "LABS: OUR UNRELEASED AIs FOUND THE FLAWS"
-  },
-  {
-   "id": "coindesk-btc-rebound-44600",
-   "cat": "business",
-   "h": "Midday bounce: Bitcoin hit $44,600 from near $41,400 as OpenAI and Anthropic DOWNPLAYED the encryption threat...",
-   "src": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-   "t": "2026-12-05T18:11:33Z",
-   "group": "btc-slide",
-   "saga": "pq-crypto",
-   "tldr": "Bitcoin rebounded to about $44,600 from a low near $41,400 after OpenAI and Anthropic said the newly found weaknesses in internet encryption are not an immediate threat, CoinDesk reports. It is still down roughly 25% for the week, with more than $4.48 billion in crypto positions liquidated over 24 hours.",
-   "added": "2026-12-05T18:14:34Z",
-   "col": 1
   },
   {
    "id": "axios-world-not-ending",
@@ -509,18 +496,6 @@
    "added": "2026-12-05T22:13:09Z"
   },
   {
-   "id": "op-scott-alexander-12060115",
-   "cat": "tech",
-   "h": "Scott Alexander: How Could AI Kill All Humans?",
-   "src": "Astral Codex Ten",
-   "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
-   "t": "2026-12-06T01:15:05Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "added": "2026-12-06T02:13:35Z"
-  },
-  {
    "id": "op-scott-aaronson-12060513",
    "cat": "tech",
    "h": "Scott Aaronson: BQP lives another day!",
@@ -581,6 +556,46 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-07T01:14:31Z"
+  },
+  {
+   "id": "bbg-taiex-tumbles-nvidia-review",
+   "cat": "business",
+   "red": true,
+   "h": "Taiwan stocks TUMBLE 5% after Nvidia says it's REVIEWING chip shipments there for U.S. law compliance...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+   "t": "2026-12-07T02:13:44Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "col": 0,
+   "card": "Taiwan stocks tumble 5% as Nvidia reviews chip shipments",
+   "notldr": "Bloomberg page blocked (403); ran from its feed headline and summary",
+   "added": "2026-12-07T02:14:11Z"
+  },
+  {
+   "id": "bbg-softbank-credit-risk-2009",
+   "cat": "business",
+   "h": "SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over OpenAI's SLOWING revenue growth, Bloomberg says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+   "t": "2026-12-07T02:13:44Z",
+   "group": "openai-revenue",
+   "col": 1,
+   "card": "SoftBank credit risk hits 2009 high on OpenAI fears",
+   "notldr": "Bloomberg page blocked (403); ran from its feed headline and summary",
+   "added": "2026-12-07T02:14:11Z"
+  },
+  {
+   "id": "semafor-alpert-pangram-columns",
+   "cat": "quirky",
+   "h": "AI detector flags 'right's favorite therapist' columns in NYT, WSJ, Fox as LARGELY AI-written... he DENIES it",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it",
+   "t": "2026-12-07T02:13:44Z",
+   "col": 1,
+   "card": "AI detector flags star therapist's op-eds; he denies using AI",
+   "tldr": "Semafor ran psychotherapist Jonathan Alpert's opinion columns in outlets including the New York Times, Wall Street Journal, Fox News and The Hill through the AI detector Pangram, which flagged many as largely AI-generated. Alpert denies using AI, and none of the outlets voiced concern, Semafor reports.",
+   "added": "2026-12-07T02:14:11Z"
   }
  ],
  "quote": {
@@ -591,37 +606,41 @@
  },
  "meter": {
   "level": 3,
-  "score": 41,
-  "delta": -2,
+  "score": 55,
+  "delta": 14,
   "moves": [
    {
-    "d": -1,
-    "why": "Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, r...",
-    "id": "bleeping-artexpot-hack-back"
+    "d": 16,
+    "why": "Taiwan stocks TUMBLE 5% after Nvidia says it's REVIEWING chip shipm...",
+    "id": "bbg-taiex-tumbles-nvidia-review"
+   },
+   {
+    "d": 5,
+    "why": "SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over Ope...",
+    "id": "bbg-softbank-credit-risk-2009"
+   },
+   {
+    "d": -4,
+    "why": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuter...",
+    "id": "reuters-nsa-crypto-clearances"
    }
   ],
   "contrib": {
-   "bleeping-artexpot-hack-back": 9.8,
+   "bleeping-artexpot-hack-back": 7.2,
    "fbi-psa-super-intelligence-attacks": 0.1,
-   "reuters-nsa-crypto-clearances": 15.8,
-   "theblock-ef-bn254-tornado": 1.2,
-   "axios-nsa-slow-down-ai": 0.4,
+   "reuters-nsa-crypto-clearances": 12.3,
+   "theblock-ef-bn254-tornado": 0.9,
+   "axios-nsa-slow-down-ai": 0.3,
    "coindesk-bviv-record-fear": 0.1,
-   "nbc-mtp-warren-huang-lying": 2.1,
-   "cbs-blanche-ftn-ceo-charged": 0.1,
-   "ft-uk-reynolds-no-frontier-tests": 0.2,
-   "nyt-ai-toys-still-sold": 0.7
+   "bbg-taiex-tumbles-nvidia-review": 16.3,
+   "nbc-mtp-warren-huang-lying": 0.3,
+   "ft-uk-reynolds-no-frontier-tests": 0.1,
+   "nyt-ai-toys-still-sold": 0.4,
+   "bbg-softbank-credit-risk-2009": 5.4,
+   "semafor-alpert-pangram-columns": 1.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T01:14:20Z",
-    "s": 42
-   },
-   {
-    "t": "2026-11-30T02:13:46Z",
-    "s": 39
-   },
    {
     "t": "2026-11-30T03:13:54Z",
     "s": 40
@@ -1289,23 +1308,19 @@
    {
     "t": "2026-12-07T01:13:11Z",
     "s": 41
+   },
+   {
+    "t": "2026-12-07T02:13:52Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-07T01:13:11Z",
+  "at": "2026-12-07T02:13:52Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -2,
+   "delta": 14,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T01:14:20Z",
-     "s": 42
-    },
-    {
-     "t": "2026-11-30T02:13:46Z",
-     "s": 39
-    },
     {
      "t": "2026-11-30T03:13:54Z",
      "s": 40
@@ -1973,66 +1988,75 @@
     {
      "t": "2026-12-07T01:13:11Z",
      "s": 41
+    },
+    {
+     "t": "2026-12-07T02:13:52Z",
+     "s": 55
     }
    ],
    "drivers": [
     {
      "d": 16,
+     "id": "bbg-taiex-tumbles-nvidia-review",
+     "text": "Taiwan stocks tumble 5% as Nvidia reviews chip shipments"
+    },
+    {
+     "d": 12,
      "id": "reuters-nsa-crypto-clearances",
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": 10,
-     "id": "bleeping-artexpot-hack-back",
-     "text": "Honeypot hacks back AI attack bots in 27 seconds, firm says"
-    },
-    {
-     "d": -28,
+     "d": -14,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bleeping-artexpot-hack-back": -1.0,
-   "coindesk-bviv-record-fear": -0.1,
+   "axios-nsa-slow-down-ai": -0.1,
+   "bbg-softbank-credit-risk-2009": 5.4,
+   "bbg-taiex-tumbles-nvidia-review": 16.3,
+   "bleeping-artexpot-hack-back": -2.6,
+   "cbs-blanche-ftn-ceo-charged": -0.1,
    "ft-uk-reynolds-no-frontier-tests": -0.1,
-   "nbc-mtp-warren-huang-lying": -0.5,
-   "nyt-ai-toys-still-sold": -0.1,
-   "reuters-nsa-crypto-clearances": -0.4,
-   "theblock-ef-bn254-tornado": -0.2
+   "nbc-mtp-warren-huang-lying": -1.8,
+   "nyt-ai-toys-still-sold": -0.3,
+   "reuters-nsa-crypto-clearances": -3.5,
+   "semafor-alpert-pangram-columns": 1.8,
+   "theblock-ef-bn254-tornado": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -5.2,
-   "anthropic-openai-crypto-statement": -3.6,
-   "axios-nsa-slow-down-ai": 0.4,
-   "axios-world-not-ending": 1.5,
-   "bbc-anthropic-investor-extinction": -1.3,
-   "bbg-mi6-ai-crisis-hotlines": -1.8,
-   "bbg-old-btc-wallets-1-2b": -1.0,
-   "bleeping-artexpot-hack-back": 9.8,
-   "cbs-blanche-ftn-ceo-charged": 0.1,
-   "cnbc-huang-alice-beijing-may": -1.0,
-   "cnbc-huang-uyghur-dont-know": -0.1,
+   "abc-norinco-robot-soldier": -4.7,
+   "anthropic-openai-crypto-statement": -3.3,
+   "axios-nsa-slow-down-ai": 0.3,
+   "axios-world-not-ending": 1.4,
+   "bbc-anthropic-investor-extinction": -1.2,
+   "bbg-mi6-ai-crisis-hotlines": -1.7,
+   "bbg-old-btc-wallets-1-2b": -0.9,
+   "bbg-softbank-credit-risk-2009": 5.4,
+   "bbg-taiex-tumbles-nvidia-review": 16.3,
+   "bleeping-artexpot-hack-back": 7.2,
+   "cnbc-huang-alice-beijing-may": -0.9,
    "cnbc-nvidia-misses-10q": -0.1,
    "coindesk-btc-42k-cascade": -0.2,
-   "coindesk-btc-rebound-44600": 1.5,
+   "coindesk-btc-rebound-44600": 1.4,
    "coindesk-bviv-record-fear": 0.1,
    "f24-eu-nudifier-ban": 1.0,
-   "fbi-psa-super-intelligence-attacks": -7.2,
-   "ft-labs-china-hackers": -0.5,
-   "ft-uk-reynolds-no-frontier-tests": 0.2,
-   "guardian-london-ai-march": -0.9,
-   "nature-anthropic-alpoge-poincare": -4.6,
-   "nbc-mtp-warren-huang-lying": 2.1,
-   "nbcba-polybuzz-google-suit": -0.7,
-   "nyt-ai-toys-still-sold": 0.7,
+   "fbi-psa-super-intelligence-attacks": -6.6,
+   "ft-labs-china-hackers": -0.4,
+   "ft-uk-reynolds-no-frontier-tests": 0.1,
+   "guardian-london-ai-march": -0.7,
+   "nature-anthropic-alpoge-poincare": -4.2,
+   "nbc-mtp-warren-huang-lying": 0.3,
+   "nbcba-polybuzz-google-suit": -0.6,
+   "nyt-ai-toys-still-sold": 0.4,
    "nyt-china-artex-cia-fbi": -0.4,
-   "openai-smooth-poincare-false": -1.5,
-   "reuters-nsa-crypto-clearances": 15.8,
+   "openai-smooth-poincare-false": -1.3,
+   "reuters-nsa-crypto-clearances": 12.3,
+   "semafor-alpert-pangram-columns": 1.8,
    "theblock-binance-river-move-coins": -0.3,
-   "theblock-ef-bn254-tornado": 1.2,
+   "theblock-ef-bn254-tornado": 0.9,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2184,21 +2208,21 @@
    ]
   },
   "crypto": {
-   "asOf": "19:42 ET",
+   "asOf": "21:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46498.0,
-     "chg": 7.75
+     "price": 46883.0,
+     "chg": 7.29
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1432.1,
-     "chg": 7.19
+     "price": 1452.75,
+     "chg": 6.65
     }
    ]
   },
@@ -2306,7 +2330,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "19:42 ET",
+   "asOf": "21:14 ET",
    "items": [
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2323,7 +2347,7 @@
      "q": "P vs BQP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 72,
-     "chg": null,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
      "v24": 99536
@@ -2342,8 +2366,8 @@
      "key": "pm:will-p-vs-bqp-be-solved-by",
      "q": "Will P vs BQP be solved by...?",
      "lead": "Dec 31, 2027",
-     "p": 28,
-     "chg": -2,
+     "p": 26,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-p-vs-bqp-be-solved-by",
      "v24": 49337
@@ -2352,5 +2376,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T02:18:00Z"
+ "next": "2026-12-07T03:18:00Z"
 }
