@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 6, 2026, 20:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Brian Merchant: The year AI broke writing](https://www.bloodinthemachine.com/p/the-year-ai-broke-writing) (Blood in the Machine · Opinion)
 - [Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) (BleepingComputer · Company claim)
 - [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
 - [Zvi Mowshowitz: Congress Roasts Jensen Huang](https://thezvi.substack.com/p/congress-roasts-jensen-huang) (Zvi Mowshowitz · Opinion)
