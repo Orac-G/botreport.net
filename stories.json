@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:13:31Z",
+ "updated": "2026-12-07T00:13:49Z",
  "stories": [
   {
    "id": "reuters-nsa-crypto-clearances",
@@ -217,7 +217,7 @@
    "saga": "pq-crypto",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50775641",
-    "comments": 782
+    "comments": 816
    },
    "card": "Anthropic and OpenAI: our AIs found the encryption flaws",
    "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
@@ -569,6 +569,20 @@
    "opinion": true,
    "col": 0,
    "added": "2026-12-06T19:15:49Z"
+  },
+  {
+   "id": "bleeping-artexpot-hack-back",
+   "cat": "tech",
+   "h": "Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say",
+   "src": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "t": "2026-12-07T00:11:45Z",
+   "label": "Company claim",
+   "tldr": "BleepingComputer reports NebuSec built ArtexPot, a honeypot that exploits flaws in the ARTEX AI pentesting framework to run code on attackers' setups, fastest in 27 seconds. NebuSec says it opened five reverse shells on two real automated agents, and warns hacking back without authorization is illegal in many places.",
+   "group": "ai-hacks",
+   "col": 1,
+   "card": "Honeypot hacks back AI attack bots in 27 seconds, firm says",
+   "added": "2026-12-07T00:14:04Z"
   }
  ],
  "quote": {
@@ -579,9 +593,19 @@
  },
  "meter": {
   "level": 3,
-  "score": 44,
+  "score": 43,
   "delta": -1,
   "moves": [
+   {
+    "d": 11,
+    "why": "Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, r...",
+    "id": "bleeping-artexpot-hack-back"
+   },
+   {
+    "d": -9,
+    "why": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuter...",
+    "id": "reuters-nsa-crypto-clearances"
+   },
    {
     "d": -1,
     "why": "Warren: Huang saying he knew where every chip was is 'PRETTY CLEARL...",
@@ -589,27 +613,19 @@
    }
   ],
   "contrib": {
-   "nature-anthropic-alpoge-poincare": 0.3,
-   "reuters-nsa-crypto-clearances": 25.6,
-   "theblock-ef-bn254-tornado": 1.5,
+   "bleeping-artexpot-hack-back": 10.8,
+   "fbi-psa-super-intelligence-attacks": 0.1,
+   "reuters-nsa-crypto-clearances": 16.2,
+   "theblock-ef-bn254-tornado": 1.4,
    "axios-nsa-slow-down-ai": 0.4,
    "coindesk-bviv-record-fear": 0.2,
-   "anthropic-openai-crypto-statement": -0.1,
-   "abc-norinco-robot-soldier": 0.4,
-   "fbi-psa-super-intelligence-attacks": 0.5,
-   "nbc-mtp-warren-huang-lying": 3.2,
+   "nbc-mtp-warren-huang-lying": 2.6,
    "cbs-blanche-ftn-ceo-charged": 0.1,
    "ft-uk-reynolds-no-frontier-tests": 0.3,
-   "nyt-ai-toys-still-sold": 1.0,
-   "coindesk-btc-rebound-44600": -0.1,
-   "axios-world-not-ending": -0.1
+   "nyt-ai-toys-still-sold": 0.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-29T23:14:36Z",
-    "s": 41
-   },
    {
     "t": "2026-11-30T00:15:18Z",
     "s": 35
@@ -1281,19 +1297,19 @@
    {
     "t": "2026-12-06T23:13:31Z",
     "s": 44
+   },
+   {
+    "t": "2026-12-07T00:13:49Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-06T23:13:31Z",
+  "at": "2026-12-07T00:13:49Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-29T23:14:36Z",
-     "s": 41
-    },
     {
      "t": "2026-11-30T00:15:18Z",
      "s": 35
@@ -1965,72 +1981,76 @@
     {
      "t": "2026-12-06T23:13:31Z",
      "s": 44
+    },
+    {
+     "t": "2026-12-07T00:13:49Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
-     "d": 26,
+     "d": 16,
      "id": "reuters-nsa-crypto-clearances",
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": 3,
-     "id": "nbc-mtp-warren-huang-lying",
-     "text": "Warren: Huang 'pretty clearly' lying to the American people"
+     "d": 11,
+     "id": "bleeping-artexpot-hack-back",
+     "text": "Honeypot hacks back AI attack bots in 27 seconds, firm says"
     },
     {
-     "d": -33,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-nsa-slow-down-ai": -0.1,
-   "cbs-blanche-ftn-ceo-charged": -0.1,
-   "coindesk-bviv-record-fear": -0.1,
-   "fbi-psa-super-intelligence-attacks": -0.1,
-   "ft-uk-reynolds-no-frontier-tests": -0.1,
-   "hill-kennedy-commerce-sieve": -0.1,
-   "nature-anthropic-alpoge-poincare": -0.1,
-   "nbc-mtp-warren-huang-lying": -0.7,
-   "nyt-ai-toys-still-sold": -0.3,
-   "reuters-nsa-crypto-clearances": -0.4,
-   "snl-huang-no-idea": -0.1,
-   "theblock-ef-bn254-tornado": -0.2
+   "abc-norinco-robot-soldier": -0.4,
+   "anthropic-openai-crypto-statement": 0.1,
+   "axios-world-not-ending": 0.1,
+   "bleeping-artexpot-hack-back": 10.8,
+   "coindesk-btc-rebound-44600": 0.1,
+   "fbi-psa-super-intelligence-attacks": -0.4,
+   "nature-anthropic-alpoge-poincare": -0.3,
+   "nbc-mtp-warren-huang-lying": -0.6,
+   "nyt-ai-toys-still-sold": -0.2,
+   "reuters-nsa-crypto-clearances": -9.4,
+   "theblock-ef-bn254-tornado": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -5.7,
-   "anthropic-openai-crypto-statement": -4.4,
+   "abc-norinco-robot-soldier": -5.6,
+   "anthropic-openai-crypto-statement": -3.9,
    "axios-nsa-slow-down-ai": 0.4,
-   "axios-world-not-ending": 1.7,
-   "bbc-anthropic-investor-extinction": -1.5,
+   "axios-world-not-ending": 1.6,
+   "bbc-anthropic-investor-extinction": -1.4,
    "bbg-eu-probes-agent-escapes": -0.4,
-   "bbg-mi6-ai-crisis-hotlines": -2.1,
-   "bbg-old-btc-wallets-1-2b": -0.5,
+   "bbg-mi6-ai-crisis-hotlines": -2.0,
+   "bbg-old-btc-wallets-1-2b": -1.1,
+   "bleeping-artexpot-hack-back": 10.8,
    "cbs-blanche-ftn-ceo-charged": 0.1,
    "cnbc-btc-below-50k": -0.1,
-   "cnbc-huang-alice-beijing-may": -1.2,
+   "cnbc-huang-alice-beijing-may": -1.1,
    "cnbc-huang-uyghur-dont-know": -0.2,
    "cnbc-nvidia-misses-10q": -0.1,
    "coindesk-btc-42k-cascade": -0.2,
-   "coindesk-btc-rebound-44600": 1.7,
+   "coindesk-btc-rebound-44600": 1.6,
    "coindesk-bviv-record-fear": 0.2,
-   "f24-eu-nudifier-ban": 1.2,
-   "fbi-psa-super-intelligence-attacks": -8.1,
+   "f24-eu-nudifier-ban": 1.1,
+   "fbi-psa-super-intelligence-attacks": -7.8,
    "ft-labs-china-hackers": -0.5,
    "ft-uk-reynolds-no-frontier-tests": 0.3,
-   "guardian-london-ai-march": -1.3,
-   "nature-anthropic-alpoge-poincare": -5.1,
-   "nbc-mtp-warren-huang-lying": 3.2,
-   "nbcba-polybuzz-google-suit": -1.0,
-   "nyt-ai-toys-still-sold": 1.0,
-   "nyt-china-artex-cia-fbi": -0.5,
-   "openai-smooth-poincare-false": -1.7,
-   "reuters-nsa-crypto-clearances": 25.6,
-   "theblock-binance-river-move-coins": -1.3,
-   "theblock-ef-bn254-tornado": 1.5,
+   "guardian-london-ai-march": -1.1,
+   "nature-anthropic-alpoge-poincare": -5.0,
+   "nbc-mtp-warren-huang-lying": 2.6,
+   "nbcba-polybuzz-google-suit": -0.8,
+   "nyt-ai-toys-still-sold": 0.8,
+   "nyt-china-artex-cia-fbi": -0.4,
+   "openai-smooth-poincare-false": -1.6,
+   "reuters-nsa-crypto-clearances": 16.2,
+   "theblock-binance-river-move-coins": -0.4,
+   "theblock-ef-bn254-tornado": 1.4,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2182,21 +2202,21 @@
    ]
   },
   "crypto": {
-   "asOf": "17:13 ET",
+   "asOf": "19:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46293.0,
-     "chg": 5.98
+     "price": 46585.0,
+     "chg": 7.84
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1437.32,
-     "chg": 7.11
+     "price": 1433.57,
+     "chg": 7.4
     }
    ]
   },
@@ -2304,7 +2324,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "17:13 ET",
+   "asOf": "19:14 ET",
    "items": [
     {
      "key": "pm:anthropic-announces-bankruptcy-by",
@@ -2321,7 +2341,7 @@
      "q": "P vs BQP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 72,
-     "chg": -1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-bqp-proven-equal-or-unequal-by-end-of-2027",
      "v24": 99536
@@ -2350,5 +2370,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T00:18:00Z"
+ "next": "2026-12-07T01:18:00Z"
 }
