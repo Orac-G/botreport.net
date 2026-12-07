@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 6, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 6, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -49,7 +49,6 @@ Updated Sunday, December 6, 2026, 19:13 ET. Every headline links to the original
 - [Huang met alleged spy Alice Huang in Beijing AFTER Trump's China trip... 'a SHORT CELEBRATION'](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html#alice) (CNBC)
 - [OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCARÉ CONJECTURE... EXOTIC four-spheres EXIST, preprint says, backed by a LEAN proof](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) (OpenAI · Preprint)
 - [OpenAI revenue STUCK near $50 BILLION for months, WSJ says... '$3 BILLION' ad run rate was ONE DAY](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) (TechCrunch)
-- [Huang said 'I DO NOT RECALL' 138 TIMES and 'I DON'T KNOW' 122 TIMES in his closed-door testimony, transcript shows...](https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html) (CNBC · Corrected: An earlier headline, citing NBC News's report of a House committee release, said Huang said 'I do not recall' or 'I don't know' 122 times in all; the transcript shows 138 'I do not recall' and 122 'I don't know' (CNBC).)
 - [Nvidia MISSES its SEC filing for the FIRST TIME since 2006... admits MATERIAL WEAKNESSES](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) (CNBC)
 - [Huang to face a CLASSIFIED House Intelligence hearing on DEC. 10... 'SERIOUS NATIONAL SECURITY CONCERNS,' chairman says](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html) (CNBC)
 
@@ -60,15 +59,15 @@ Updated Sunday, December 6, 2026, 19:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
 
 What moved it:
 
 - NSA weighs clearances for AI crypto research, Reuters says (+16)
-- Honeypot hacks back AI attack bots in 27 seconds, firm says (+11)
-- Older stories cooling off (-30)
+- Honeypot hacks back AI attack bots in 27 seconds, firm says (+10)
+- Older stories cooling off (-28)
 
-Last 24 hours: 39 at 22:13 ET, 34 at 01:13 ET, 33 at 04:12 ET, 28 at 07:14 ET, 49 at 10:15 ET, 43 at 13:15 ET, 49 at 16:14 ET, 43 at 19:13 ET.
+Last 24 hours: 43 at 20:13 ET, 37 at 23:12 ET, 38 at 02:12 ET, 32 at 05:12 ET, 27 at 08:12 ET, 47 at 11:13 ET, 41 at 14:14 ET, 45 at 17:13 ET, 41 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

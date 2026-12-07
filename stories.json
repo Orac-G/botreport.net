@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:13:49Z",
+ "updated": "2026-12-07T01:13:11Z",
  "stories": [
   {
    "id": "reuters-nsa-crypto-clearances",
@@ -368,20 +368,6 @@
    "col": 1
   },
   {
-   "id": "nbc-huang-transcript-122",
-   "cat": "politics",
-   "h": "Huang said 'I DO NOT RECALL' 138 TIMES and 'I DON'T KNOW' 122 TIMES in his closed-door testimony, transcript shows...",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
-   "t": "2026-12-05T00:11:53Z",
-   "group": "huang-hearing",
-   "tldr": "The transcript of Jensen Huang's 11-hour closed-door House interview shows he said \"I do not recall\" 138 times and \"I don't know\" 122 times, CNBC reports. He said he \"routinely\" removes messages; he faces a classified House Intelligence hearing on Dec. 10.",
-   "card": "Huang: 'I do not recall' 138 times, 'I don't know' 122",
-   "added": "2026-12-05T00:13:34Z",
-   "col": 0,
-   "correction": "An earlier headline, citing NBC News's report of a House committee release, said Huang said 'I do not recall' or 'I don't know' 122 times in all; the transcript shows 138 'I do not recall' and 122 'I don't know' (CNBC)."
-  },
-  {
    "id": "cnbc-nvidia-misses-10q",
    "cat": "business",
    "red": true,
@@ -593,43 +579,29 @@
  },
  "meter": {
   "level": 3,
-  "score": 43,
-  "delta": -1,
+  "score": 41,
+  "delta": -2,
   "moves": [
    {
-    "d": 11,
+    "d": -1,
     "why": "Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, r...",
     "id": "bleeping-artexpot-hack-back"
-   },
-   {
-    "d": -9,
-    "why": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuter...",
-    "id": "reuters-nsa-crypto-clearances"
-   },
-   {
-    "d": -1,
-    "why": "Warren: Huang saying he knew where every chip was is 'PRETTY CLEARL...",
-    "id": "nbc-mtp-warren-huang-lying"
    }
   ],
   "contrib": {
-   "bleeping-artexpot-hack-back": 10.8,
+   "bleeping-artexpot-hack-back": 9.8,
    "fbi-psa-super-intelligence-attacks": 0.1,
-   "reuters-nsa-crypto-clearances": 16.2,
-   "theblock-ef-bn254-tornado": 1.4,
+   "reuters-nsa-crypto-clearances": 15.8,
+   "theblock-ef-bn254-tornado": 1.2,
    "axios-nsa-slow-down-ai": 0.4,
-   "coindesk-bviv-record-fear": 0.2,
-   "nbc-mtp-warren-huang-lying": 2.6,
+   "coindesk-bviv-record-fear": 0.1,
+   "nbc-mtp-warren-huang-lying": 2.1,
    "cbs-blanche-ftn-ceo-charged": 0.1,
-   "ft-uk-reynolds-no-frontier-tests": 0.3,
-   "nyt-ai-toys-still-sold": 0.8
+   "ft-uk-reynolds-no-frontier-tests": 0.2,
+   "nyt-ai-toys-still-sold": 0.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T00:15:18Z",
-    "s": 35
-   },
    {
     "t": "2026-11-30T01:14:20Z",
     "s": 42
@@ -1301,19 +1273,19 @@
    {
     "t": "2026-12-07T00:13:49Z",
     "s": 43
+   },
+   {
+    "t": "2026-12-07T01:13:11Z",
+    "s": 41
    }
   ],
-  "at": "2026-12-07T00:13:49Z",
+  "at": "2026-12-07T01:13:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T00:15:18Z",
-     "s": 35
-    },
     {
      "t": "2026-11-30T01:14:20Z",
      "s": 42
@@ -1985,6 +1957,10 @@
     {
      "t": "2026-12-07T00:13:49Z",
      "s": 43
+    },
+    {
+     "t": "2026-12-07T01:13:11Z",
+     "s": 41
     }
    ],
    "drivers": [
@@ -1994,63 +1970,57 @@
      "text": "NSA weighs clearances for AI crypto research, Reuters says"
     },
     {
-     "d": 11,
+     "d": 10,
      "id": "bleeping-artexpot-hack-back",
      "text": "Honeypot hacks back AI attack bots in 27 seconds, firm says"
     },
     {
-     "d": -30,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-norinco-robot-soldier": -0.4,
-   "anthropic-openai-crypto-statement": 0.1,
-   "axios-world-not-ending": 0.1,
-   "bleeping-artexpot-hack-back": 10.8,
-   "coindesk-btc-rebound-44600": 0.1,
-   "fbi-psa-super-intelligence-attacks": -0.4,
-   "nature-anthropic-alpoge-poincare": -0.3,
-   "nbc-mtp-warren-huang-lying": -0.6,
-   "nyt-ai-toys-still-sold": -0.2,
-   "reuters-nsa-crypto-clearances": -9.4,
-   "theblock-ef-bn254-tornado": -0.1
+   "bleeping-artexpot-hack-back": -1.0,
+   "coindesk-bviv-record-fear": -0.1,
+   "ft-uk-reynolds-no-frontier-tests": -0.1,
+   "nbc-mtp-warren-huang-lying": -0.5,
+   "nyt-ai-toys-still-sold": -0.1,
+   "reuters-nsa-crypto-clearances": -0.4,
+   "theblock-ef-bn254-tornado": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-norinco-robot-soldier": -5.6,
-   "anthropic-openai-crypto-statement": -3.9,
+   "abc-norinco-robot-soldier": -5.2,
+   "anthropic-openai-crypto-statement": -3.6,
    "axios-nsa-slow-down-ai": 0.4,
-   "axios-world-not-ending": 1.6,
-   "bbc-anthropic-investor-extinction": -1.4,
-   "bbg-eu-probes-agent-escapes": -0.4,
-   "bbg-mi6-ai-crisis-hotlines": -2.0,
-   "bbg-old-btc-wallets-1-2b": -1.1,
-   "bleeping-artexpot-hack-back": 10.8,
+   "axios-world-not-ending": 1.5,
+   "bbc-anthropic-investor-extinction": -1.3,
+   "bbg-mi6-ai-crisis-hotlines": -1.8,
+   "bbg-old-btc-wallets-1-2b": -1.0,
+   "bleeping-artexpot-hack-back": 9.8,
    "cbs-blanche-ftn-ceo-charged": 0.1,
-   "cnbc-btc-below-50k": -0.1,
-   "cnbc-huang-alice-beijing-may": -1.1,
-   "cnbc-huang-uyghur-dont-know": -0.2,
+   "cnbc-huang-alice-beijing-may": -1.0,
+   "cnbc-huang-uyghur-dont-know": -0.1,
    "cnbc-nvidia-misses-10q": -0.1,
    "coindesk-btc-42k-cascade": -0.2,
-   "coindesk-btc-rebound-44600": 1.6,
-   "coindesk-bviv-record-fear": 0.2,
-   "f24-eu-nudifier-ban": 1.1,
-   "fbi-psa-super-intelligence-attacks": -7.8,
+   "coindesk-btc-rebound-44600": 1.5,
+   "coindesk-bviv-record-fear": 0.1,
+   "f24-eu-nudifier-ban": 1.0,
+   "fbi-psa-super-intelligence-attacks": -7.2,
    "ft-labs-china-hackers": -0.5,
-   "ft-uk-reynolds-no-frontier-tests": 0.3,
-   "guardian-london-ai-march": -1.1,
-   "nature-anthropic-alpoge-poincare": -5.0,
-   "nbc-mtp-warren-huang-lying": 2.6,
-   "nbcba-polybuzz-google-suit": -0.8,
-   "nyt-ai-toys-still-sold": 0.8,
+   "ft-uk-reynolds-no-frontier-tests": 0.2,
+   "guardian-london-ai-march": -0.9,
+   "nature-anthropic-alpoge-poincare": -4.6,
+   "nbc-mtp-warren-huang-lying": 2.1,
+   "nbcba-polybuzz-google-suit": -0.7,
+   "nyt-ai-toys-still-sold": 0.7,
    "nyt-china-artex-cia-fbi": -0.4,
-   "openai-smooth-poincare-false": -1.6,
-   "reuters-nsa-crypto-clearances": 16.2,
-   "theblock-binance-river-move-coins": -0.4,
-   "theblock-ef-bn254-tornado": 1.4,
+   "openai-smooth-poincare-false": -1.5,
+   "reuters-nsa-crypto-clearances": 15.8,
+   "theblock-binance-river-move-coins": -0.3,
+   "theblock-ef-bn254-tornado": 1.2,
    "unchained-drake-ai-ecdlp": -0.1
   }
  },
@@ -2370,5 +2340,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T01:18:00Z"
+ "next": "2026-12-07T02:18:00Z"
 }
