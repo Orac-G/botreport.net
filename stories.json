@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-07T18:14:08Z",
+ "updated": "2026-12-07T19:15:25Z",
  "stories": [
+  {
+   "id": "cbs-nvidia-secret-agreement-beijing",
+   "cat": "politics",
+   "lead": true,
+   "red": true,
+   "h": "Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHIPS FLOWING to China, hidden from investors for 3 YEARS, CBS finds...",
+   "sub": "Chinese filings show state-linked firms used Nvidia chips boosted with Mellanox tech; Nvidia says it always complied with export rules",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+   "t": "2026-12-07T19:11:36Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "stack": [
+    "cbs-doj-alice-huang-fara",
+    "cbs-kalshi-huang-bettor-927k",
+    "nbc-mtp-warren-huang-lying"
+   ],
+   "img": {
+    "src": "img/jensen-huang.jpg",
+    "alt": "Nvidia CEO Jensen Huang",
+    "credit": "Anders Eidesvik / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "tldr": "To win Chinese approval of its $6.9 billion Mellanox deal in 2020, Nvidia made a binding pledge to keep supplying China, with two conditions kept confidential, CBS News reports. Chinese filings show state-linked firms used Mellanox-boosted H800 chips; Nvidia says it always complied with export rules.",
+   "card": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China",
+   "ig": "CBS: Nvidia's secret pledge to China",
+   "added": "2026-12-07T19:16:03Z"
+  },
+  {
+   "id": "cbs-kalshi-huang-bettor-927k",
+   "cat": "quirky",
+   "h": "Bettor who won $927,000 betting on Huang's RETURN now wagers he SURVIVES the scandal: 'I think he's STAYING'...",
+   "shout": "THE $927,000 HUANG BET",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/edwin-dorsey-jensen-huang-nvidia-kalshi-bet/",
+   "t": "2026-12-07T19:11:36Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "tldr": "Prediction-market trader Edwin Dorsey won $927,769 on Kalshi by betting Nvidia would reinstate Jensen Huang as CEO, CBS News reports. He has now wagered nearly $64,000 that Huang stays CEO through next year, saying the board 'would look quite silly' if it pushed him out again.",
+   "card": "He won $927,000 betting on Huang's return. Now he's doubling down",
+   "added": "2026-12-07T19:16:03Z"
+  },
+  {
+   "id": "semafor-oracle-18b-loan-buyers",
+   "cat": "business",
+   "h": "Banks behind Oracle's $18 BILLION New Mexico data-center loan SOUND OUT BUYERS for pieces of it, Semafor says... as the AI DEBT DOUBT deepens",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/07/2026/the-ai-debt-doubt-deepens",
+   "t": "2026-12-07T19:11:36Z",
+   "tldr": "Some of the more than 20 banks that lent $18 billion for an Oracle data center in New Mexico are sounding out buyers for parts of the loans after permitting snags, Semafor reports, citing people familiar. Oracle warned in September that permitting could delay the lease payments.",
+   "card": "Banks look to offload pieces of Oracle's $18B data-center loan",
+   "col": 2,
+   "added": "2026-12-07T19:16:03Z"
+  },
+  {
+   "id": "bbg-florida-pension-ai-concentration",
+   "cat": "business",
+   "h": "Florida's $233 BILLION pension fund CUTS its stock holdings... over fears it's TOO HEAVILY tied to AI",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk",
+   "t": "2026-12-07T19:11:36Z",
+   "notldr": "Bloomberg page returned 403; ran from its feed headline and summary under the blocked-page rule",
+   "card": "Florida's $233B pension trims stocks on AI concentration fears",
+   "col": 1,
+   "added": "2026-12-07T19:16:03Z"
+  },
   {
    "id": "cnbc-bitcoin-rebounds-oversold",
    "cat": "business",
@@ -43,19 +109,18 @@
   {
    "id": "404-ags-apple-watch-listening",
    "cat": "tech",
-   "h": "State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire contacts Apple, Illinois invites COMPLAINTS",
+   "h": "State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire contacts Apple",
    "src": "404 Media",
    "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
    "t": "2026-12-07T16:13:32Z",
    "tldr": "New Hampshire's Justice Department is reviewing the Apple Watch's Live Rewind and Siri Recap features, which constantly listen and transcribe nearby speech, and has contacted Apple, 404 Media reports. Illinois's attorney general's office encouraged affected consumers to file complaints.",
-   "col": 1,
    "card": "State AGs probe Apple Watch's always-listening AI",
-   "added": "2026-12-07T16:13:53Z"
+   "added": "2026-12-07T16:13:53Z",
+   "top": true
   },
   {
    "id": "f24-amodei-global-pause-china",
    "cat": "politics",
-   "lead": true,
    "h": "Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...",
    "sub": "But no UNILATERAL pause for Anthropic or the U.S.: 'The chances of that happening are VERY LOW'",
    "src": "AFP (France 24)",
@@ -70,10 +135,7 @@
    "tldr": "Anthropic CEO Dario Amodei said on X that neither Anthropic nor the U.S. AI industry should pause unilaterally, but that a truly global, verifiable pause including China should happen, AFP reports. He called the chances very low and urged a global slowdown instead; Anthropic shares dipped about 3% overnight.",
    "card": "Amodei backs a global AI pause, but only if China joins",
    "added": "2026-12-07T09:14:28Z",
-   "stack": [
-    "mitr-pachocki-stopping-point",
-    "euronews-altman-gov-drive-crypto"
-   ]
+   "col": 2
   },
   {
    "id": "cnbc-blue-origin-10b-openai-nvidia",
@@ -120,7 +182,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:CES_2026_-_Palmer_Luckey_01_(cropped).jpg"
    },
    "card": "Anduril and Palantir crack the top 100 arms makers, SIPRI says",
-   "added": "2026-12-07T14:14:08Z"
+   "added": "2026-12-07T14:14:08Z",
+   "ig": "Anduril, Palantir join top 100 arms makers"
   },
   {
    "id": "cyberscoop-crowdstrike-apereo-ai-hacks",
@@ -143,10 +206,10 @@
    "src": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
    "t": "2026-12-07T12:20:00Z",
-   "shout": "OPENAI SCIENTIST: 'STOPPING POINT'",
    "tldr": "OpenAI chief scientist Jakub Pachocki told MIT Technology Review that the industry must establish a stopping point on how capable models get, calling it a hard coordination problem internationally. He proposes comparing labs' models by perplexity and agreeing a threshold rivals won't cross until safeguards catch up.",
    "card": "OpenAI's chief scientist wants a 'stopping point' for AI",
-   "added": "2026-12-07T12:14:44Z"
+   "added": "2026-12-07T12:14:44Z",
+   "col": 2
   },
   {
    "id": "euronews-altman-gov-drive-crypto",
@@ -155,24 +218,24 @@
    "src": "Euronews (AFP)",
    "url": "https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security",
    "t": "2026-12-07T11:11:38Z",
-   "shout": "ALTMAN: GOVERNMENT WILL 'DRIVE THIS'",
    "saga": "crypto-break",
    "tldr": "OpenAI CEO Sam Altman said on The a16z Show that the U.S. government wants to oversee AI companies' cryptography work and will decide \"who sees what, when,\" AFP reports. He expects math-capable models to find serious flaws in current cryptography but knows of no impending crisis.",
    "card": "Altman: Washington will 'drive' AI codebreaking work",
-   "added": "2026-12-07T11:13:33Z"
+   "added": "2026-12-07T11:13:33Z",
+   "col": 0
   },
   {
    "id": "scmp-minimax-restricts-encryption",
    "cat": "tech",
-   "h": "China's MiniMax CURBS its newest AI and DELAYS open-sourcing it amid ENCRYPTION fears... safety head says CLOSED models may be needed",
+   "h": "China's MiniMax CURBS its newest AI, DELAYS open-sourcing it amid ENCRYPTION fears...",
    "src": "South China Morning Post",
    "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
    "t": "2026-12-07T13:14:40Z",
    "saga": "pq-crypto",
-   "col": 2,
    "card": "MiniMax curbs its new AI, delays open release over encryption",
    "notldr": "SCMP page returned 403; ran from the feed headline and summary under the blocked-page rule",
-   "added": "2026-12-07T13:14:56Z"
+   "added": "2026-12-07T13:14:56Z",
+   "top": true
   },
   {
    "id": "nbc-tesla-spacex-merger-off",
@@ -244,7 +307,6 @@
    "id": "cbs-doj-alice-huang-fara",
    "cat": "politics",
    "red": true,
-   "top": true,
    "h": "FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AGENT, CBS says...",
    "src": "CBS News",
    "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
@@ -253,7 +315,8 @@
    "saga": "huang",
    "card": "FBI probes Alice Huang as possible foreign agent, CBS says",
    "tldr": "The Justice Department, through the FBI, is investigating whether Alice Huang, a Chinese national and former Megaspeed executive, violated foreign-agent laws, CBS News reports, citing sources familiar with the matter. She has not been charged, and the probe is separate from an export-control investigation.",
-   "added": "2026-12-07T04:16:41Z"
+   "added": "2026-12-07T04:16:41Z",
+   "shout": "FBI PROBES ALICE HUANG"
   },
   {
    "id": "politico-msft-dutch-dc-palestinians",
@@ -265,7 +328,7 @@
    "card": "Complaint: Microsoft enabling surveillance of Palestinians",
    "notldr": "Politico Europe page blocked; ran from its feed headline and summary",
    "added": "2026-12-07T03:13:49Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "reuters-nsa-crypto-clearances",
@@ -301,8 +364,8 @@
    "saga": "huang",
    "card": "Warren: Huang 'pretty clearly' lying to the American people",
    "tldr": "Sen. Elizabeth Warren told NBC's \"Meet the Press\" that Jensen Huang's claim he knew where every Nvidia chip was is \"pretty clearly\" lying to the American people, and suggests he is lying to investors. She said he should not be Nvidia's CEO and urged passing three bipartisan chip-export bills.",
-   "col": 0,
-   "added": "2026-12-06T20:14:37Z"
+   "added": "2026-12-06T20:14:37Z",
+   "shout": "WARREN: 'PRETTY CLEARLY LYING'"
   },
   {
    "id": "theblock-ef-bn254-tornado",
@@ -420,18 +483,6 @@
    "col": 1
   },
   {
-   "id": "bbg-china-police-ai-data-60pct",
-   "cat": "politics",
-   "h": "China's POLICE find AI training-data problems at OVER 60% of firms they inspected...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
-   "t": "2026-12-06T07:11:48Z",
-   "card": "Chinese police: AI data problems at 60%+ of firms",
-   "notldr": "Bloomberg page blocked (403); run from the feed headline and summary under the blocked-page rule",
-   "col": 2,
-   "added": "2026-12-06T07:15:09Z"
-  },
-  {
    "id": "anthropic-openai-crypto-statement",
    "cat": "tech",
    "red": true,
@@ -487,31 +538,7 @@
    "group": "ai-sex",
    "tldr": "An EU ban on AI tools that create sexually explicit images of real people without consent took effect on Dec. 2, France 24 reports. The European Commission asked Apple, Google and Meta how such apps spread on their platforms, a step that can lead to probes and fines.",
    "col": 2,
-   "added": "2026-12-05T15:14:31Z",
-   "img": {
-    "src": "img/berlaymont-building.jpg",
-    "alt": "The European Commission's Berlaymont building in Brussels",
-    "credit": "EmDee / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
-   }
-  },
-  {
-   "id": "openai-smooth-poincare-false",
-   "cat": "tech",
-   "h": "OpenAI's unreleased AI claims it DISPROVED the smooth 4D POINCAR\u00c9 CONJECTURE... EXOTIC four-spheres EXIST, preprint says, backed by a LEAN proof",
-   "src": "OpenAI",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "t": "2026-12-05T02:11:34Z",
-   "label": "Preprint",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50769342",
-    "comments": 139
-   },
-   "card": "OpenAI AI claims to disprove the smooth 4D Poincar\u00e9 conjecture",
-   "tldr": "OpenAI posted six manuscripts on Dec. 4 that it says an unreleased internal model produced, constructing exotic four-spheres that disprove the smooth four-dimensional Poincar\u00e9 conjecture. OpenAI says an accompanying Lean proof establishes such a manifold exists; the papers have not been peer reviewed.",
-   "added": "2026-12-05T02:13:56Z",
-   "saga": "poincare",
-   "col": 0
+   "added": "2026-12-05T15:14:31Z"
   },
   {
    "id": "cnbc-nvidia-misses-10q",
@@ -541,32 +568,6 @@
    "tldr": "Nvidia CEO Jensen Huang will testify at a classified, closed-door hearing of the House Intelligence Committee on Dec. 10, chairman Rick Crawford said Friday, CNBC reports. Crawford said it would allow lawmakers \"to get to the bottom of some serious national security concerns.\"",
    "added": "2026-12-04T23:13:54Z",
    "col": 0
-  },
-  {
-   "id": "nature-anthropic-alpoge-poincare",
-   "cat": "tech",
-   "h": "Nature: an ANTHROPIC mathematician got 'SIMILAR RESULTS' on Poincar\u00e9... but 'OPTED NOT TO POST THEM'",
-   "src": "Nature",
-   "url": "https://www.nature.com/articles/d41586-026-03994-0",
-   "t": "2026-12-05T17:13:46Z",
-   "label": "Not yet verified",
-   "group": "poincare",
-   "tldr": "Nature reports that Levent Alp\u00f6ge, a mathematician at Anthropic, obtained similar results on the Poincar\u00e9 conjecture but opted not to post them online. OpenAI's Dec. 4 claim to have disproved the conjecture is yet to be independently verified; Hamburg's Paul Wedrich says mathematicians have just started looking at the details.",
-   "col": 2,
-   "card": "Anthropic mathematician held back similar Poincar\u00e9 results",
-   "added": "2026-12-05T17:14:36Z"
-  },
-  {
-   "id": "op-zvi-mowshowitz-12061816",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: Congress Roasts Jensen Huang",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
-   "t": "2026-12-06T18:16:42Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "added": "2026-12-06T19:15:49Z"
   },
   {
    "id": "bleeping-artexpot-hack-back",
@@ -650,66 +651,79 @@
    "label": "Opinion",
    "opinion": true,
    "col": 2,
-   "added": "2026-12-07T15:13:57Z"
+   "added": "2026-12-07T15:13:57Z",
+   "tldr": "Ben Thompson offers a primer on elliptic-curve cryptography and on what is and isn't known about AI's recent encryption breakthroughs. He argues that the NSA's privileged position is fundamentally changing."
+  },
+  {
+   "id": "op-jack-clark-12071815",
+   "cat": "tech",
+   "h": "Jack Clark: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "src": "Import AI",
+   "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+   "t": "2026-12-07T18:15:26Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "tldr": "Jack Clark argues that an experiment called Horizon shows today's frontier models can already do useful AI research with little human direction. He says hard limits remain, but the trend is clear: agents have gone from struggling to fine-tune models to running tasks of more than 16 hours.",
+   "added": "2026-12-07T19:16:03Z"
   }
  ],
  "quote": {
-  "text": "If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged.",
-  "who": "Attorney General Todd Blanche, on CBS's \"Face the Nation,\" on whether Jensen Huang or Nvidia could face charges over chips reaching China",
-  "url": "https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/",
-  "day": "2026-12-06"
+  "text": "I think the approach we need to take is to not train things that we cannot control.",
+  "who": "Jakub Pachocki, OpenAI's chief scientist, to MIT Technology Review, on why AI needs a 'stopping point'",
+  "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+  "day": "2026-12-07"
  },
  "meter": {
-  "level": 3,
-  "score": 54,
-  "delta": -4,
+  "level": 4,
+  "score": 61,
+  "delta": 7,
   "moves": [
    {
-    "d": -1,
-    "why": "Bitcoin BOUNCES 7% off its AI-scare LOW of $40,900... its MOST OVER...",
-    "id": "cnbc-bitcoin-rebounds-oversold"
+    "d": 21,
+    "why": "Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHI...",
+    "id": "cbs-nvidia-secret-agreement-beijing"
    },
    {
-    "d": -1,
+    "d": -10,
+    "why": "Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should...",
+    "id": "f24-amodei-global-pause-china"
+   },
+   {
+    "d": -4,
     "why": "Nvidia BOARD SUED for REHIRING Huang after his affair... investor c...",
     "id": "bbg-nvidia-board-sued-rehiring-huang"
-   },
-   {
-    "d": -1,
-    "why": "State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire...",
-    "id": "404-ags-apple-watch-listening"
    }
   ],
   "contrib": {
-   "scmp-minimax-restricts-encryption": 5.2,
-   "coindesk-binance-248k-btc-move": 0.5,
+   "scmp-minimax-restricts-encryption": 4.1,
+   "coindesk-binance-248k-btc-move": 0.4,
    "reuters-nsa-crypto-clearances": 0.1,
-   "theblock-ef-bn254-tornado": 0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 5.8,
-   "reuters-lg-energy-hack-asia": 0.8,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 4.6,
+   "reuters-lg-energy-hack-asia": 0.6,
    "bleeping-artexpot-hack-back": 0.1,
-   "bbg-nvidia-board-sued-rehiring-huang": 4.4,
-   "cbs-doj-alice-huang-fara": 0.5,
+   "cbs-nvidia-secret-agreement-beijing": 21.3,
+   "bbg-nvidia-board-sued-rehiring-huang": 0.8,
+   "cbs-kalshi-huang-bettor-927k": 0.2,
+   "cbs-doj-alice-huang-fara": 0.1,
    "bbg-taiex-tumbles-nvidia-review": 0.1,
    "cnbc-blue-origin-10b-openai-nvidia": 0.1,
    "nyt-huang-estate-tax-shelter": 0.1,
    "kh-samsung-modexus-15b": 0.1,
-   "f24-amodei-global-pause-china": 10.7,
-   "mitr-pachocki-stopping-point": 1.2,
-   "nyt-sea-datacenters-china-ties": 0.9,
-   "euronews-altman-gov-drive-crypto": 1.1,
-   "nbc-tesla-spacex-merger-off": 0.5,
-   "ap-sipri-anduril-palantir-top100": 5.8,
-   "tc-openai-tumbler-ridge-dismiss": 3.5,
-   "404-ags-apple-watch-listening": 3.5,
-   "cnbc-bitcoin-rebounds-oversold": -0.9
+   "mitr-pachocki-stopping-point": 3.7,
+   "f24-amodei-global-pause-china": 0.6,
+   "nyt-sea-datacenters-china-ties": 0.6,
+   "euronews-altman-gov-drive-crypto": 0.8,
+   "nbc-tesla-spacex-merger-off": 0.3,
+   "ap-sipri-anduril-palantir-top100": 4.6,
+   "tc-openai-tumbler-ridge-dismiss": 2.4,
+   "404-ags-apple-watch-listening": 2.4,
+   "cnbc-bitcoin-rebounds-oversold": -0.9,
+   "semafor-oracle-18b-loan-buyers": 1.6,
+   "bbg-florida-pension-ai-concentration": 1.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-11-30T19:14:56Z",
-    "s": 74
-   },
    {
     "t": "2026-11-30T20:13:52Z",
     "s": 72
@@ -1377,19 +1391,19 @@
    {
     "t": "2026-12-07T18:14:08Z",
     "s": 54
+   },
+   {
+    "t": "2026-12-07T19:15:25Z",
+    "s": 61
    }
   ],
-  "at": "2026-12-07T18:14:08Z",
+  "at": "2026-12-07T19:15:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 11,
+   "delta": 20,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-11-30T19:14:56Z",
-     "s": 74
-    },
     {
      "t": "2026-11-30T20:13:52Z",
      "s": 72
@@ -2057,16 +2071,20 @@
     {
      "t": "2026-12-07T18:14:08Z",
      "s": 54
+    },
+    {
+     "t": "2026-12-07T19:15:25Z",
+     "s": 61
     }
    ],
    "drivers": [
     {
-     "d": 11,
-     "id": "f24-amodei-global-pause-china",
-     "text": "Amodei backs a global AI pause, but only if China joins"
+     "d": 21,
+     "id": "cbs-nvidia-secret-agreement-beijing",
+     "text": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "ap-sipri-anduril-palantir-top100",
      "text": "Anduril and Palantir crack the top 100 arms makers, SIPRI says"
     },
@@ -2077,63 +2095,73 @@
    ]
   },
   "change": {
-   "404-ags-apple-watch-listening": -0.6,
-   "ap-sipri-anduril-palantir-top100": -0.3,
-   "bbg-nvidia-board-sued-rehiring-huang": -0.7,
-   "bbg-taiex-tumbles-nvidia-review": -0.1,
-   "cnbc-bitcoin-rebounds-oversold": -0.9,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.3,
-   "euronews-altman-gov-drive-crypto": -0.2,
-   "f24-amodei-global-pause-china": 0.4,
-   "kh-samsung-modexus-15b": -0.1,
-   "nbc-tesla-spacex-merger-off": -0.1,
-   "nyt-sea-datacenters-china-ties": -0.1,
-   "politico-msft-dutch-dc-palestinians": -0.2,
-   "reuters-lg-energy-hack-asia": -0.1,
-   "scmp-minimax-restricts-encryption": -0.2,
-   "tc-openai-tumbler-ridge-dismiss": -0.6
+   "404-ags-apple-watch-listening": -1.1,
+   "ap-sipri-anduril-palantir-top100": -1.2,
+   "bbg-florida-pension-ai-concentration": 1.6,
+   "bbg-nvidia-board-sued-rehiring-huang": -3.6,
+   "cbs-doj-alice-huang-fara": -0.4,
+   "cbs-kalshi-huang-bettor-927k": 0.2,
+   "cbs-nvidia-secret-agreement-beijing": 21.3,
+   "coindesk-binance-248k-btc-move": -0.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -1.2,
+   "euronews-altman-gov-drive-crypto": -0.3,
+   "f24-amodei-global-pause-china": -10.1,
+   "mitr-pachocki-stopping-point": 2.5,
+   "nbc-tesla-spacex-merger-off": -0.2,
+   "nyt-sea-datacenters-china-ties": -0.3,
+   "reuters-lg-energy-hack-asia": -0.2,
+   "scmp-minimax-restricts-encryption": -1.1,
+   "semafor-oracle-18b-loan-buyers": 1.6,
+   "tc-openai-tumbler-ridge-dismiss": -1.1,
+   "theblock-ef-bn254-tornado": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": 3.5,
+   "404-ags-apple-watch-listening": 2.4,
    "abc-blanche-absolutely-no-evidence": -0.1,
-   "abc-norinco-robot-soldier": -0.8,
-   "ap-sipri-anduril-palantir-top100": 5.8,
-   "axios-nsa-slow-down-ai": -8.8,
+   "abc-norinco-robot-soldier": -0.7,
+   "anthropic-openai-crypto-statement": 0.1,
+   "ap-sipri-anduril-palantir-top100": 4.6,
+   "axios-nsa-slow-down-ai": -1.9,
    "axios-world-not-ending": 0.2,
-   "bbg-china-police-ai-data-60pct": -0.6,
-   "bbg-nvidia-board-sued-rehiring-huang": 4.4,
+   "bbg-china-police-ai-data-60pct": -0.5,
+   "bbg-florida-pension-ai-concentration": 1.6,
+   "bbg-nvidia-board-sued-rehiring-huang": 0.8,
    "bbg-old-btc-wallets-1-2b": -0.1,
    "bbg-taiex-tumbles-nvidia-review": 0.1,
    "bleeping-artexpot-hack-back": 0.1,
-   "cbs-blanche-ftn-ceo-charged": -2.0,
-   "cbs-doj-alice-huang-fara": 0.5,
+   "cbs-blanche-ftn-ceo-charged": -1.5,
+   "cbs-doj-alice-huang-fara": 0.1,
+   "cbs-kalshi-huang-bettor-927k": 0.2,
+   "cbs-nvidia-secret-agreement-beijing": 21.3,
    "cnbc-bitcoin-rebounds-oversold": -0.9,
    "cnbc-blue-origin-10b-openai-nvidia": 0.1,
-   "coindesk-binance-248k-btc-move": 0.5,
+   "coindesk-binance-248k-btc-move": 0.4,
    "coindesk-btc-rebound-44600": 0.2,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 5.8,
-   "euronews-altman-gov-drive-crypto": 1.1,
-   "f24-amodei-global-pause-china": 10.7,
-   "f24-eu-nudifier-ban": 0.2,
-   "fbi-psa-super-intelligence-attacks": -1.1,
-   "ft-uk-reynolds-no-frontier-tests": -1.3,
-   "hill-kennedy-commerce-sieve": -0.4,
+   "coindesk-bviv-record-fear": -0.6,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 4.6,
+   "euronews-altman-gov-drive-crypto": 0.8,
+   "f24-amodei-global-pause-china": 0.6,
+   "f24-eu-nudifier-ban": 0.1,
+   "fbi-psa-super-intelligence-attacks": -1.0,
+   "ft-uk-reynolds-no-frontier-tests": -1.0,
+   "hill-kennedy-commerce-sieve": -0.3,
    "kh-samsung-modexus-15b": 0.1,
-   "mitr-pachocki-stopping-point": 1.2,
-   "nature-anthropic-alpoge-poincare": -0.7,
-   "nbc-tesla-spacex-merger-off": 0.5,
+   "mitr-pachocki-stopping-point": 3.7,
+   "nature-anthropic-alpoge-poincare": -0.6,
+   "nbc-tesla-spacex-merger-off": 0.3,
    "nbc-van-hollen-commerce-funds": -0.1,
-   "nyt-ai-toys-still-sold": -3.8,
+   "nyt-ai-toys-still-sold": -2.9,
    "nyt-huang-estate-tax-shelter": 0.1,
-   "nyt-sea-datacenters-china-ties": 0.9,
-   "reuters-lg-energy-hack-asia": 0.8,
+   "nyt-sea-datacenters-china-ties": 0.6,
+   "reuters-lg-energy-hack-asia": 0.6,
    "reuters-nsa-crypto-clearances": 0.1,
-   "scmp-minimax-restricts-encryption": 5.2,
-   "snl-huang-no-idea": -0.2,
-   "tc-openai-tumbler-ridge-dismiss": 3.5,
-   "theblock-ef-bn254-tornado": 0.1
+   "scmp-minimax-restricts-encryption": 4.1,
+   "semafor-oracle-18b-loan-buyers": 1.6,
+   "snl-huang-no-idea": -0.1,
+   "tc-openai-tumbler-ridge-dismiss": 2.4,
+   "theblock-ef-bn254-tornado": -10.9
   }
  },
  "state": {
@@ -2170,51 +2198,51 @@
    ]
   },
   "stocks": {
-   "asOf": "12:13 ET",
+   "asOf": "14:16 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 130.73,
-     "chg": -5.82
+     "price": 129.79,
+     "chg": -6.49
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 116.31,
-     "chg": -7.69
+     "price": 116.19,
+     "chg": -7.79
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 98.12,
-     "chg": -6.87
+     "price": 98.43,
+     "chg": -6.58
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 46.03,
-     "chg": -3.98
+     "price": 45.63,
+     "chg": -4.82
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 93.95,
-     "chg": -7.58
+     "price": 94.9,
+     "chg": -6.64
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 177.69,
-     "chg": -0.13
+     "price": 177.45,
+     "chg": -0.26
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23837.24,
-     "chg": -1.45
+     "price": 23790.82,
+     "chg": -1.64
     }
    ]
   },
@@ -2284,21 +2312,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:13 ET",
+   "asOf": "14:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47461.0,
-     "chg": 1.63
+     "price": 47591.0,
+     "chg": 3.28
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1454.54,
-     "chg": 0.39
+     "price": 1458.92,
+     "chg": 1.07
     }
    ]
   },
@@ -2406,14 +2434,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:13 ET",
+   "asOf": "14:16 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 30,
-     "chg": -1,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 109267
@@ -2422,8 +2450,8 @@
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 97,
-     "chg": 1,
+     "p": 98,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 53708
@@ -2432,8 +2460,8 @@
      "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
      "q": "Cloudflare CEO's encryption warning: what was found?",
      "lead": "Elliptic-curve weakness",
-     "p": 56,
-     "chg": 4,
+     "p": 51,
+     "chg": -8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
      "v24": 48590
@@ -2443,7 +2471,7 @@
      "q": "Will the RSA-2048 challenge number be factored by...?",
      "lead": "Dec 31, 2028",
      "p": 24,
-     "chg": 0,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
      "v24": 45206
@@ -2452,5 +2480,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-07T19:18:00Z"
+ "next": "2026-12-07T20:18:00Z"
 }
