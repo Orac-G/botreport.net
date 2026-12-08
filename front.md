@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 20:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Nathan Lambert: RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) (Interconnects · Opinion)
 - [Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (The Hill)
 - [Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165) (The Register · Preprint)
 - [California bills would let the state PAUSE frontier AI models and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
@@ -53,7 +54,6 @@ Updated Monday, December 7, 2026, 20:14 ET. Every headline links to the original
 - [Taiwan stocks PLUNGE 2,000 POINTS at the low... as Nvidia REVIEWS AI servers exported from Taiwan](https://focustaiwan.tw/business/202612070006) (Focus Taiwan)
 - [SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over OpenAI's SLOWING revenue growth, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes) (Bloomberg)
 - [AI detector flags 'right's favorite therapist' columns in NYT, WSJ, Fox as LARGELY AI-written... he DENIES it](https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it) (Semafor)
-- [Brian Merchant: The year AI broke writing](https://www.bloodinthemachine.com/p/the-year-ai-broke-writing) (Blood in the Machine · Opinion)
 - [Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) (BleepingComputer · Company claim)
 - [NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
