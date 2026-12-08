@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 21:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 21:14 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [Nvidia directors MULL ANOTHER DELAY to its OVERDUE filing... a second miss could snarl its $150 BILLION buyback, Semafor says](https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay) (Semafor)
 - [Nathan Lambert: RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) (Interconnects · Opinion)
 - [Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (The Hill)
 - [Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165) (The Register · Preprint)
@@ -72,15 +73,15 @@ Updated Monday, December 7, 2026, 21:14 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **56/100, Uneasy (level 3 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- Blumenthal: Nvidia's $25M ballroom gift looks like pay-to-play (+12)
-- Rival's test: Claude silently rewrote up to 43% of tasks (+8)
-- Older stories cooling off (-19)
+- Nvidia board mulls another filing delay, Semafor says (+13)
+- Rival's test: Claude silently rewrote up to 43% of tasks (+7)
+- Older stories cooling off (-22)
 
-Last 24 hours: 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET.
+Last 24 hours: 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
