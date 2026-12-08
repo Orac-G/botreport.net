@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-08T11:13:06Z",
+ "updated": "2026-12-08T12:14:25Z",
  "stories": [
+  {
+   "id": "wapo-brad-smith-block-dangerous-ai",
+   "cat": "politics",
+   "h": "Microsoft's Brad Smith: government should consider BLOCKING private firms from getting the MOST DANGEROUS AI...",
+   "src": "Washington Post",
+   "url": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/",
+   "t": "2026-12-08T12:14:23Z",
+   "notldr": "Washington Post page blocked to our tools; story run from the Post's feed headline and summary (blocked-page rule)",
+   "col": 1,
+   "card": "Microsoft: consider barring firms from the most dangerous AI",
+   "added": "2026-12-08T12:15:11Z"
+  },
+  {
+   "id": "fortune-hoffman-cyber-hurricane",
+   "cat": "tech",
+   "h": "Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's ALREADY STARTED'",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/",
+   "t": "2026-12-08T12:14:23Z",
+   "tldr": "LinkedIn cofounder Reid Hoffman told Fortune's Brainstorm AI conference that next year will be a \"cyber hurricane\" that has already started, and put the chance the internet's encryption must be rewritten at \"above 0%.\" He opposes halting AI and wants the most intense compute directed at defense.",
+   "col": 2,
+   "img": {
+    "src": "img/reid-hoffman.jpg",
+    "alt": "LinkedIn cofounder Reid Hoffman",
+    "credit": "U.S. Secretary of Defense / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:2022_Reid_Hoffman_(cropped).jpg"
+   },
+   "card": "Reid Hoffman: next year a 'cyber hurricane', already started",
+   "added": "2026-12-08T12:15:11Z"
+  },
   {
    "id": "wapo-faith-leaders-ai-rights",
    "cat": "quirky",
@@ -376,12 +406,6 @@
    "src": "AFP (France 24)",
    "url": "https://www.france24.com/en/live-news/20261207-anthropic-boss-backs-global-ai-pause-if-china-included",
    "t": "2026-12-07T09:11:43Z",
-   "img": {
-    "src": "img/dario-amodei.jpg",
-    "alt": "Anthropic CEO Dario Amodei",
-    "credit": "TechCrunch / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
-   },
    "tldr": "Anthropic CEO Dario Amodei said on X that neither Anthropic nor the U.S. AI industry should pause unilaterally, but that a truly global, verifiable pause including China should happen, AFP reports. He called the chances very low and urged a global slowdown instead; Anthropic shares dipped about 3% overnight.",
    "card": "Amodei backs a global AI pause, but only if China joins",
    "added": "2026-12-07T09:14:28Z",
@@ -550,23 +574,6 @@
    "shout": "FBI PROBES ALICE HUANG"
   },
   {
-   "id": "reuters-nsa-crypto-clearances",
-   "cat": "politics",
-   "h": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...",
-   "src": "Reuters",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "t": "2026-12-06T21:11:37Z",
-   "saga": "pq-crypto",
-   "card": "NSA weighs clearances for AI crypto research, Reuters says",
-   "tldr": "Reuters reports, citing two people familiar with the matter, that the NSA is weighing sweeping limits on AI-powered cryptography research, including requiring government security clearances for sensitive work. Google, OpenAI and Anthropic have already paused such research at the agency's request, the sources said.",
-   "added": "2026-12-06T21:14:14Z",
-   "col": 1,
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50787397",
-    "comments": 449
-   }
-  },
-  {
    "id": "nbc-mtp-warren-huang-lying",
    "cat": "politics",
    "h": "Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...",
@@ -607,26 +614,6 @@
    "notldr": "Axios page blocked (403); story run from the feed headline and summary under the blocked-page rule",
    "added": "2026-12-06T15:15:28Z",
    "ig": "Axios: NSA's secret scramble to slow AI",
-   "col": 2
-  },
-  {
-   "id": "anthropic-openai-crypto-statement",
-   "cat": "tech",
-   "red": true,
-   "h": "IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...",
-   "src": "Anthropic",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "t": "2026-12-05T18:11:33Z",
-   "label": "Company claim",
-   "saga": "pq-crypto",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50775641",
-    "comments": 816
-   },
-   "card": "Anthropic and OpenAI: our AIs found the encryption flaws",
-   "tldr": "Anthropic and OpenAI say researchers at both labs separately found weaknesses in some internet cryptography while testing unreleased models, and reported them to the U.S. government. They say the flaws aren't an immediate threat and are moving their own systems to post-quantum cryptography by the first half of 2027.",
-   "added": "2026-12-05T18:14:34Z",
-   "ig": "Labs say their AIs found the crypto flaws",
    "col": 2
   },
   {
@@ -754,51 +741,50 @@
  },
  "meter": {
   "level": 3,
-  "score": 57,
-  "delta": 0,
+  "score": 59,
+  "delta": 2,
   "moves": [
    {
     "d": 5,
+    "why": "Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's...",
+    "id": "fortune-hoffman-cyber-hurricane"
+   },
+   {
+    "d": 5,
+    "why": "Microsoft's Brad Smith: government should consider BLOCKING private...",
+    "id": "wapo-brad-smith-block-dangerous-ai"
+   },
+   {
+    "d": -1,
     "why": "FAITH LEADERS criticize PUSH to give AI RIGHTS... as Delaware weigh...",
     "id": "wapo-faith-leaders-ai-rights"
-   },
-   {
-    "d": -1,
-    "why": "NYT: Inside OpenAI's SCRAMBLE to stop its AI agents GOING ROGUE...",
-    "id": "nyt-openai-rogue-agents-scramble"
-   },
-   {
-    "d": -1,
-    "why": "TOP SCORER on Korea's tax accountant exam STRIPPED of result... hid...",
-    "id": "kh-tax-exam-ai-cheat-top-scorer"
    }
   ],
   "contrib": {
-   "mitr-pachocki-stopping-point": 0.6,
+   "mitr-pachocki-stopping-point": 0.5,
    "f24-amodei-global-pause-china": 0.1,
-   "bleeping-fortra-cobalt-strike-ai-event": 6.2,
+   "bleeping-fortra-cobalt-strike-ai-event": 5.3,
    "cyberscoop-crowdstrike-apereo-ai-hacks": 0.2,
-   "theblock-nyt-anthropic-ecc-attack": 6.9,
-   "semafor-rutte-nato-encryption": 0.6,
+   "theblock-nyt-anthropic-ecc-attack": 5.9,
+   "semafor-rutte-nato-encryption": 0.5,
    "scmp-minimax-restricts-encryption": 0.1,
-   "ap-sipri-anduril-palantir-top100": 0.8,
-   "cbs-nvidia-secret-agreement-beijing": 8.5,
-   "register-korea-ai-datacenter-nvidia-driver": 0.4,
+   "ap-sipri-anduril-palantir-top100": 0.7,
+   "cbs-nvidia-secret-agreement-beijing": 8.0,
+   "register-korea-ai-datacenter-nvidia-driver": 0.3,
    "semafor-nvidia-board-filing-delay": 0.1,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.1,
-   "bbg-raskin-probes-spacex-qts-datacenters": 0.1,
-   "thr-terrifier-deepfake-claim-dismissed": 0.1,
-   "fortune-suleyman-2028-rsi": 0.3,
+   "fortune-suleyman-2028-rsi": 0.2,
    "fortune-cerebras-feldman-doomers": 0.1,
    "bbg-openai-shooter-used-grok": 0.3,
    "engadget-california-pause-frontier-ai-bills": 0.1,
-   "register-claude-silent-overrides-preprint": 2.8,
-   "bbc-ai-pipe-bomb-investigation": 3.9,
-   "guardian-nyt-sues-spacexsi-grok": 2.1,
-   "kh-tax-exam-ai-cheat-top-scorer": 3.3,
-   "nyt-openai-rogue-agents-scramble": 4.2,
-   "wapo-faith-leaders-ai-rights": 5.3,
-   "cnbc-bitcoin-rebounds-oversold": -0.4
+   "register-claude-silent-overrides-preprint": 2.4,
+   "bbc-ai-pipe-bomb-investigation": 3.3,
+   "guardian-nyt-sues-spacexsi-grok": 1.6,
+   "kh-tax-exam-ai-cheat-top-scorer": 2.5,
+   "nyt-openai-rogue-agents-scramble": 3.2,
+   "wapo-faith-leaders-ai-rights": 4.0,
+   "wapo-brad-smith-block-dangerous-ai": 5.1,
+   "fortune-hoffman-cyber-hurricane": 5.1,
+   "cnbc-bitcoin-rebounds-oversold": -0.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1473,13 +1459,17 @@
    {
     "t": "2026-12-08T11:13:06Z",
     "s": 57
+   },
+   {
+    "t": "2026-12-08T12:14:25Z",
+    "s": 59
    }
   ],
-  "at": "2026-12-08T11:13:06Z",
+  "at": "2026-12-08T12:14:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": 7,
    "period": "in 24 hours",
    "line": [
     {
@@ -2153,6 +2143,10 @@
     {
      "t": "2026-12-08T11:13:06Z",
      "s": 57
+    },
+    {
+     "t": "2026-12-08T12:14:25Z",
+     "s": 59
     }
    ],
    "drivers": [
@@ -2162,74 +2156,79 @@
      "text": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "theblock-nyt-anthropic-ecc-attack",
      "text": "NYT: Anthropic found a 'serious' encryption attack in October"
     },
     {
-     "d": -13,
+     "d": -7,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "ap-sipri-anduril-palantir-top100": -0.1,
-   "bbc-ai-pipe-bomb-investigation": -0.5,
-   "bbg-openai-shooter-used-grok": -0.1,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.8,
-   "cbs-nvidia-secret-agreement-beijing": -0.1,
-   "engadget-california-pause-frontier-ai-bills": -0.1,
+   "bbc-ai-pipe-bomb-investigation": -0.6,
+   "bbg-raskin-probes-spacex-qts-datacenters": -0.1,
+   "bleeping-fortra-cobalt-strike-ai-event": -0.9,
+   "cbs-nvidia-secret-agreement-beijing": -0.5,
+   "cnbc-bitcoin-rebounds-oversold": 0.1,
+   "fortune-hoffman-cyber-hurricane": 5.1,
+   "fortune-suleyman-2028-rsi": -0.1,
    "guardian-nyt-sues-spacexsi-grok": -0.5,
-   "kh-tax-exam-ai-cheat-top-scorer": -0.9,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.1,
+   "kh-tax-exam-ai-cheat-top-scorer": -0.8,
    "mitr-pachocki-stopping-point": -0.1,
    "nyt-openai-rogue-agents-scramble": -1.0,
-   "register-claude-silent-overrides-preprint": -0.3,
+   "register-claude-silent-overrides-preprint": -0.4,
    "register-korea-ai-datacenter-nvidia-driver": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": -0.9,
-   "wapo-faith-leaders-ai-rights": 5.3
+   "semafor-rutte-nato-encryption": -0.1,
+   "theblock-nyt-anthropic-ecc-attack": -1.0,
+   "thr-terrifier-deepfake-claim-dismissed": -0.1,
+   "wapo-brad-smith-block-dangerous-ai": 5.1,
+   "wapo-faith-leaders-ai-rights": -1.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-sipri-anduril-palantir-top100": 0.8,
+   "ap-sipri-anduril-palantir-top100": 0.7,
    "axios-nsa-slow-down-ai": -0.1,
-   "bbc-ai-pipe-bomb-investigation": 3.9,
+   "bbc-ai-pipe-bomb-investigation": 3.3,
    "bbg-openai-shooter-used-grok": 0.3,
-   "bbg-raskin-probes-spacex-qts-datacenters": 0.1,
-   "bbg-softbank-credit-risk-2009": -0.7,
-   "bbg-taiex-tumbles-nvidia-review": -0.9,
-   "bleeping-artexpot-hack-back": -0.7,
-   "bleeping-fortra-cobalt-strike-ai-event": 6.2,
-   "cbs-doj-alice-huang-fara": -4.4,
-   "cbs-nvidia-secret-agreement-beijing": 8.5,
-   "cnbc-bitcoin-rebounds-oversold": -0.4,
-   "coindesk-binance-248k-btc-move": -4.9,
+   "bbg-softbank-credit-risk-2009": -0.6,
+   "bbg-taiex-tumbles-nvidia-review": -0.8,
+   "bleeping-artexpot-hack-back": -0.6,
+   "bleeping-fortra-cobalt-strike-ai-event": 5.3,
+   "cbs-doj-alice-huang-fara": -4.1,
+   "cbs-nvidia-secret-agreement-beijing": 8.0,
+   "cnbc-bitcoin-rebounds-oversold": -0.3,
+   "coindesk-binance-248k-btc-move": -4.6,
    "cyberscoop-crowdstrike-apereo-ai-hacks": 0.2,
    "engadget-california-pause-frontier-ai-bills": 0.1,
-   "euronews-altman-gov-drive-crypto": -5.8,
-   "f24-amodei-global-pause-china": -7.7,
+   "euronews-altman-gov-drive-crypto": -4.9,
+   "f24-amodei-global-pause-china": -7.2,
    "fortune-cerebras-feldman-doomers": 0.1,
-   "fortune-suleyman-2028-rsi": 0.3,
-   "guardian-nyt-sues-spacexsi-grok": 2.1,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.1,
-   "kh-samsung-modexus-15b": -0.8,
-   "kh-tax-exam-ai-cheat-top-scorer": 3.3,
-   "mitr-pachocki-stopping-point": 0.6,
-   "nyt-openai-rogue-agents-scramble": 4.2,
-   "nyt-sea-datacenters-china-ties": -4.7,
-   "politico-msft-dutch-dc-palestinians": -0.9,
-   "register-claude-silent-overrides-preprint": 2.8,
-   "register-korea-ai-datacenter-nvidia-driver": 0.4,
-   "reuters-lg-energy-hack-asia": -7.8,
+   "fortune-hoffman-cyber-hurricane": 5.1,
+   "fortune-suleyman-2028-rsi": 0.2,
+   "guardian-nyt-sues-spacexsi-grok": 1.6,
+   "kh-samsung-modexus-15b": -0.6,
+   "kh-tax-exam-ai-cheat-top-scorer": 2.5,
+   "mitr-pachocki-stopping-point": 0.5,
+   "nyt-openai-rogue-agents-scramble": 3.2,
+   "nyt-sea-datacenters-china-ties": -3.9,
+   "politico-msft-dutch-dc-palestinians": -0.8,
+   "register-claude-silent-overrides-preprint": 2.4,
+   "register-korea-ai-datacenter-nvidia-driver": 0.3,
+   "reuters-lg-energy-hack-asia": -7.3,
    "reuters-nsa-crypto-clearances": -0.5,
    "scmp-minimax-restricts-encryption": 0.1,
    "semafor-alpert-pangram-columns": -0.2,
    "semafor-nvidia-board-filing-delay": 0.1,
-   "semafor-rutte-nato-encryption": 0.6,
+   "semafor-rutte-nato-encryption": 0.5,
    "theblock-ef-bn254-tornado": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": 6.9,
-   "thr-terrifier-deepfake-claim-dismissed": 0.1,
-   "wapo-faith-leaders-ai-rights": 5.3
+   "theblock-nyt-anthropic-ecc-attack": 5.9,
+   "wapo-brad-smith-block-dangerous-ai": 5.1,
+   "wapo-faith-leaders-ai-rights": 4.0
   }
  },
  "state": {
@@ -2380,21 +2379,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:13 ET",
+   "asOf": "07:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47495.0,
-     "chg": -0.95
+     "price": 47896.0,
+     "chg": 1.19
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1441.35,
-     "chg": -3.75
+     "price": 1456.05,
+     "chg": -1.05
     }
    ]
   },
@@ -2502,14 +2501,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:13 ET",
+   "asOf": "07:15 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 98,
-     "chg": 1,
+     "p": 99,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 110716
@@ -2528,8 +2527,8 @@
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 30,
-     "chg": -2,
+     "p": 28,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 97693
@@ -2538,8 +2537,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 56,
-     "chg": 6,
+     "p": 57,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 43853
@@ -2548,5 +2547,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-08T12:18:00Z"
+ "next": "2026-12-08T13:18:00Z"
 }

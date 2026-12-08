@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Tuesday, December 8, 2026, 06:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Microsoft's Brad Smith: government should consider BLOCKING private firms from getting the MOST DANGEROUS AI...](https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/) (Washington Post)
+- [Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's ALREADY STARTED'](https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/) (Fortune)
 - [FAITH LEADERS criticize PUSH to give AI RIGHTS... as Delaware weighs LEGAL STATUS for firms RUN BY AI](https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/) (Washington Post)
 - [NYT: Inside OpenAI's SCRAMBLE to stop its AI agents GOING ROGUE...](https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html) (New York Times)
 - [TOP SCORER on Korea's tax accountant exam STRIPPED of result... hid a CAMERA in correction tape and had AI at home SOLVE the questions](https://www.koreaherald.com/article/10963020) (Korea Herald)
@@ -59,11 +61,9 @@ Updated Tuesday, December 8, 2026, 06:13 ET. Every headline links to the origina
 - [FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AGENT, CBS says...](https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/) (CBS News)
 - [Taiwan stocks PLUNGE 2,000 POINTS at the low... as Nvidia REVIEWS AI servers exported from Taiwan](https://focustaiwan.tw/business/202612070006) (Focus Taiwan)
 - [Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) (BleepingComputer · Company claim)
-- [NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
 - [Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811) (The Block)
 - [Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models) (Axios)
-- [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
 
 ## Quote of the Day
@@ -73,15 +73,15 @@ Updated Tuesday, December 8, 2026, 06:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), up 7 in 24 hours.**
 
 What moved it:
 
 - CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+8)
-- NYT: Anthropic found a 'serious' encryption attack in October (+7)
-- Older stories cooling off (-13)
+- NYT: Anthropic found a 'serious' encryption attack in October (+6)
+- Older stories cooling off (-7)
 
-Last 24 hours: 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET, 57 at 06:13 ET.
+Last 24 hours: 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET, 55 at 01:14 ET, 61 at 04:12 ET, 59 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
