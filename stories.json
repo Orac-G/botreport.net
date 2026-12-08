@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-08T12:14:25Z",
+ "updated": "2026-12-08T13:13:53Z",
  "stories": [
+  {
+   "id": "sciam-alpoge-abc-claims",
+   "cat": "tech",
+   "lead": true,
+   "red": true,
+   "h": "Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet",
+   "sub": "Levent Alp\u00f6ge says he leaned heavily on Claude; MIT's Andrew Sutherland: 'Until we have proofs, these should all be regarded as unverified claims'",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/",
+   "t": "2026-12-08T13:13:45Z",
+   "label": "Not yet verified",
+   "img": {
+    "src": "img/levent-alpoge.jpg",
+    "alt": "Mathematician Levent Alp\u00f6ge at Oberwolfach in 2018",
+    "credit": "Petra Lein / CC BY-SA 2.0 de",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2018_MFO.jpg"
+   },
+   "card": "Riemann prover now claims abc conjecture too, no proofs yet",
+   "tldr": "Levent Alp\u00f6ge, the Anthropic mathematician behind November's Claude-aided Riemann proof, said in an X post that he and a colleague have settled famous number theory problems including the abc conjecture, Scientific American reports. He has not released the proofs, and mathematicians say the claims remain unverified until he does.",
+   "added": "2026-12-08T13:14:03Z"
+  },
+  {
+   "id": "semafor-coreweave-3b-jane-street",
+   "cat": "business",
+   "h": "CoreWeave sells $3 BILLION in stock and warrants... Jane Street buys in at $60 a share, FAR BELOW the $109 it paid in APRIL",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/08/2026/coreweave-sells-3b-in-stock-and-warrants-to-fund-compute",
+   "t": "2026-12-08T13:13:45Z",
+   "col": 1,
+   "card": "CoreWeave sells $3B in stock, Jane Street buys at $60",
+   "tldr": "CoreWeave is selling $3 billion in stock and warrants, with Jane Street paying $60 a share, a 25% premium to Friday's close but well below the $109 it paid in April, Semafor reports. CoreWeave says this and other new funding should let it fulfil its compute backlog through next year.",
+   "added": "2026-12-08T13:14:03Z"
+  },
   {
    "id": "wapo-brad-smith-block-dangerous-ai",
    "cat": "politics",
@@ -141,10 +174,10 @@
    "t": "2026-12-08T03:11:38Z",
    "group": "huang-hearing",
    "saga": "huang",
-   "shout": "BOARD MULLS ANOTHER DELAY",
    "card": "Nvidia board mulls another filing delay, Semafor says",
    "tldr": "Some Nvidia directors would rather take more time than meet the deadline for its delayed quarterly filing, Semafor reports, citing people familiar with the matter; the finance team expects to finish it Wednesday. Missing the extension would leave Nvidia out of SEC compliance and could complicate its $150 billion buyback.",
-   "added": "2026-12-08T03:18:25Z"
+   "added": "2026-12-08T03:18:25Z",
+   "col": 0
   },
   {
    "id": "hill-blumenthal-nvidia-ballroom-pay-to-play",
@@ -260,7 +293,7 @@
    "saga": "huang",
    "added": "2026-12-07T21:14:13Z",
    "tldr": "Nvidia general counsel Tim Teter testified he told Jensen Huang \"right away\" about blocking chip sales to Megaspeed and that Huang \"didn't resist it at all,\" contradicting Huang's account, CNBC reports. House chairs Mast and Moolenaar said his answers left them with \"more questions.\"",
-   "shout": "TOP LAWYER CONTRADICTS HUANG"
+   "col": 0
   },
   {
    "id": "thr-terrifier-deepfake-claim-dismissed",
@@ -278,30 +311,18 @@
   {
    "id": "cbs-nvidia-secret-agreement-beijing",
    "cat": "politics",
-   "lead": true,
    "red": true,
    "h": "Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHIPS FLOWING to China, hidden from investors for 3 YEARS, CBS finds...",
-   "sub": "Chinese filings show state-linked firms used Nvidia chips boosted with Mellanox tech; Nvidia says it always complied with export rules",
    "src": "CBS News",
    "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
    "t": "2026-12-07T19:11:36Z",
    "group": "huang-hearing",
    "saga": "huang",
-   "stack": [
-    "semafor-nvidia-board-filing-delay",
-    "bbg-teter-transcript-questions",
-    "cbs-doj-alice-huang-fara"
-   ],
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
    "tldr": "To win Chinese approval of its $6.9 billion Mellanox deal in 2020, Nvidia made a binding pledge to keep supplying China, with two conditions kept confidential, CBS News reports. Chinese filings show state-linked firms used Mellanox-boosted H800 chips; Nvidia says it always complied with export rules.",
    "card": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China",
    "ig": "CBS: Nvidia's secret pledge to China",
-   "added": "2026-12-07T19:16:03Z"
+   "added": "2026-12-07T19:16:03Z",
+   "col": 0
   },
   {
    "id": "cnbc-vance-huang-not-investigated",
@@ -545,20 +566,6 @@
    "added": "2026-12-07T07:14:11Z"
   },
   {
-   "id": "coindesk-binance-248k-btc-move",
-   "cat": "business",
-   "h": "Binance moves $11 BILLION in bitcoin to NEW WALLETS after AI encryption warnings...",
-   "src": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-   "t": "2026-12-07T05:11:49Z",
-   "group": "btc-slide",
-   "saga": "pq-crypto",
-   "card": "Binance moves $11 billion in bitcoin to new wallets",
-   "tldr": "Binance moved about 248,600 bitcoin, worth roughly $11.7 billion, out of a cold wallet with an exposed public key on Sunday, CoinDesk reports from on-chain records. Binance called it a precaution against future quantum attacks; it and OKX have each pledged at least $10 million toward quantum defenses.",
-   "added": "2026-12-07T05:13:57Z",
-   "col": 1
-  },
-  {
    "id": "cbs-doj-alice-huang-fara",
    "cat": "politics",
    "red": true,
@@ -571,35 +578,6 @@
    "card": "FBI probes Alice Huang as possible foreign agent, CBS says",
    "tldr": "The Justice Department, through the FBI, is investigating whether Alice Huang, a Chinese national and former Megaspeed executive, violated foreign-agent laws, CBS News reports, citing sources familiar with the matter. She has not been charged, and the probe is separate from an export-control investigation.",
    "added": "2026-12-07T04:16:41Z",
-   "shout": "FBI PROBES ALICE HUANG"
-  },
-  {
-   "id": "nbc-mtp-warren-huang-lying",
-   "cat": "politics",
-   "h": "Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...",
-   "src": "NBC News",
-   "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090",
-   "t": "2026-12-06T20:11:46Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "Warren: Huang 'pretty clearly' lying to the American people",
-   "tldr": "Sen. Elizabeth Warren told NBC's \"Meet the Press\" that Jensen Huang's claim he knew where every Nvidia chip was is \"pretty clearly\" lying to the American people, and suggests he is lying to investors. She said he should not be Nvidia's CEO and urged passing three bipartisan chip-export bills.",
-   "added": "2026-12-06T20:14:37Z",
-   "col": 0
-  },
-  {
-   "id": "theblock-ef-bn254-tornado",
-   "cat": "tech",
-   "red": true,
-   "h": "Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool",
-   "src": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-   "t": "2026-12-06T18:15:07Z",
-   "saga": "pq-crypto",
-   "card": "Ethereum Foundation: treat BN254 curve as insecure",
-   "tldr": "The Ethereum Foundation says the BN254 curve used by Tornado Cash should be treated as insecure even against classical computers, and urged users to calmly withdraw funds, The Block reports. Tornado Cash held about 306,483 ETH, roughly $444 million; Ethereum itself is not at risk.",
-   "added": "2026-12-06T18:15:30Z",
-   "ig": "Ethereum Foundation: BN254 curve insecure",
    "col": 0
   },
   {
@@ -617,18 +595,6 @@
    "col": 2
   },
   {
-   "id": "f24-eu-nudifier-ban",
-   "cat": "politics",
-   "h": "Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META",
-   "src": "France 24",
-   "url": "https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes",
-   "t": "2026-12-05T15:14:05Z",
-   "group": "ai-sex",
-   "tldr": "An EU ban on AI tools that create sexually explicit images of real people without consent took effect on Dec. 2, France 24 reports. The European Commission asked Apple, Google and Meta how such apps spread on their platforms, a step that can lead to probes and fines.",
-   "col": 2,
-   "added": "2026-12-05T15:14:31Z"
-  },
-  {
    "id": "bleeping-artexpot-hack-back",
    "cat": "tech",
    "h": "Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say",
@@ -641,21 +607,6 @@
    "col": 1,
    "card": "Honeypot hacks back AI attack bots in 27 seconds, firm says",
    "added": "2026-12-07T00:14:04Z"
-  },
-  {
-   "id": "bbg-taiex-tumbles-nvidia-review",
-   "cat": "business",
-   "red": true,
-   "h": "Taiwan stocks PLUNGE 2,000 POINTS at the low... as Nvidia REVIEWS AI servers exported from Taiwan",
-   "src": "Focus Taiwan",
-   "url": "https://focustaiwan.tw/business/202612070006",
-   "t": "2026-12-07T02:13:44Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "Taiwan stocks plunge 2,000 points as Nvidia reviews servers",
-   "added": "2026-12-07T02:14:11Z",
-   "tldr": "Taiwan's Taiex fell as much as 2,057.81 points on Monday and closed down 2,077.18 points, or 5.07%, at 38,886.28, Focus Taiwan reports. It cites Nvidia's delayed SEC filing, its board's probe of CEO Jensen Huang and its re-evaluation of AI servers exported from Taiwan.",
-   "col": 0
   },
   {
    "id": "op-ben-thompson-12071415",
@@ -740,58 +691,52 @@
   "day": "2026-12-07"
  },
  "meter": {
-  "level": 3,
-  "score": 59,
-  "delta": 2,
+  "level": 4,
+  "score": 65,
+  "delta": 6,
   "moves": [
    {
-    "d": 5,
+    "d": 22,
+    "why": "Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJ...",
+    "id": "sciam-alpoge-abc-claims"
+   },
+   {
+    "d": -7,
+    "why": "Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHI...",
+    "id": "cbs-nvidia-secret-agreement-beijing"
+   },
+   {
+    "d": -2,
     "why": "Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's...",
     "id": "fortune-hoffman-cyber-hurricane"
-   },
-   {
-    "d": 5,
-    "why": "Microsoft's Brad Smith: government should consider BLOCKING private...",
-    "id": "wapo-brad-smith-block-dangerous-ai"
-   },
-   {
-    "d": -1,
-    "why": "FAITH LEADERS criticize PUSH to give AI RIGHTS... as Delaware weigh...",
-    "id": "wapo-faith-leaders-ai-rights"
    }
   ],
   "contrib": {
-   "mitr-pachocki-stopping-point": 0.5,
+   "mitr-pachocki-stopping-point": 0.4,
    "f24-amodei-global-pause-china": 0.1,
-   "bleeping-fortra-cobalt-strike-ai-event": 5.3,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 0.2,
-   "theblock-nyt-anthropic-ecc-attack": 5.9,
-   "semafor-rutte-nato-encryption": 0.5,
-   "scmp-minimax-restricts-encryption": 0.1,
-   "ap-sipri-anduril-palantir-top100": 0.7,
-   "cbs-nvidia-secret-agreement-beijing": 8.0,
-   "register-korea-ai-datacenter-nvidia-driver": 0.3,
-   "semafor-nvidia-board-filing-delay": 0.1,
-   "fortune-suleyman-2028-rsi": 0.2,
-   "fortune-cerebras-feldman-doomers": 0.1,
-   "bbg-openai-shooter-used-grok": 0.3,
+   "bleeping-fortra-cobalt-strike-ai-event": 4.2,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 0.1,
+   "theblock-nyt-anthropic-ecc-attack": 4.6,
+   "semafor-rutte-nato-encryption": 0.4,
+   "ap-sipri-anduril-palantir-top100": 0.5,
+   "cbs-nvidia-secret-agreement-beijing": 0.9,
+   "register-korea-ai-datacenter-nvidia-driver": 0.2,
+   "bbg-openai-shooter-used-grok": 0.2,
    "engadget-california-pause-frontier-ai-bills": 0.1,
-   "register-claude-silent-overrides-preprint": 2.4,
-   "bbc-ai-pipe-bomb-investigation": 3.3,
-   "guardian-nyt-sues-spacexsi-grok": 1.6,
-   "kh-tax-exam-ai-cheat-top-scorer": 2.5,
-   "nyt-openai-rogue-agents-scramble": 3.2,
-   "wapo-faith-leaders-ai-rights": 4.0,
-   "wapo-brad-smith-block-dangerous-ai": 5.1,
-   "fortune-hoffman-cyber-hurricane": 5.1,
-   "cnbc-bitcoin-rebounds-oversold": -0.3
+   "register-claude-silent-overrides-preprint": 1.9,
+   "bbc-ai-pipe-bomb-investigation": 2.6,
+   "guardian-nyt-sues-spacexsi-grok": 1.1,
+   "kh-tax-exam-ai-cheat-top-scorer": 1.8,
+   "nyt-openai-rogue-agents-scramble": 2.2,
+   "wapo-faith-leaders-ai-rights": 2.8,
+   "wapo-brad-smith-block-dangerous-ai": 3.6,
+   "fortune-hoffman-cyber-hurricane": 3.6,
+   "sciam-alpoge-abc-claims": 22.3,
+   "semafor-coreweave-3b-jane-street": 1.5,
+   "cnbc-bitcoin-rebounds-oversold": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-01T12:14:54Z",
-    "s": 66
-   },
    {
     "t": "2026-12-01T13:16:52Z",
     "s": 64
@@ -1463,19 +1408,19 @@
    {
     "t": "2026-12-08T12:14:25Z",
     "s": 59
+   },
+   {
+    "t": "2026-12-08T13:13:53Z",
+    "s": 65
    }
   ],
-  "at": "2026-12-08T12:14:25Z",
+  "at": "2026-12-08T13:13:53Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 7,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-01T12:14:54Z",
-     "s": 66
-    },
     {
      "t": "2026-12-01T13:16:52Z",
      "s": 64
@@ -2147,88 +2092,95 @@
     {
      "t": "2026-12-08T12:14:25Z",
      "s": 59
+    },
+    {
+     "t": "2026-12-08T13:13:53Z",
+     "s": 65
     }
    ],
    "drivers": [
     {
-     "d": 8,
-     "id": "cbs-nvidia-secret-agreement-beijing",
-     "text": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China"
+     "d": 22,
+     "id": "sciam-alpoge-abc-claims",
+     "text": "Riemann prover now claims abc conjecture too, no proofs yet"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "theblock-nyt-anthropic-ecc-attack",
      "text": "NYT: Anthropic found a 'serious' encryption attack in October"
     },
     {
-     "d": -7,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-sipri-anduril-palantir-top100": -0.1,
-   "bbc-ai-pipe-bomb-investigation": -0.6,
-   "bbg-raskin-probes-spacex-qts-datacenters": -0.1,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.9,
-   "cbs-nvidia-secret-agreement-beijing": -0.5,
+   "ap-sipri-anduril-palantir-top100": -0.2,
+   "bbc-ai-pipe-bomb-investigation": -0.7,
+   "bbg-openai-shooter-used-grok": -0.1,
+   "bleeping-fortra-cobalt-strike-ai-event": -1.1,
+   "cbs-nvidia-secret-agreement-beijing": -7.1,
    "cnbc-bitcoin-rebounds-oversold": 0.1,
-   "fortune-hoffman-cyber-hurricane": 5.1,
-   "fortune-suleyman-2028-rsi": -0.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.1,
+   "fortune-cerebras-feldman-doomers": -0.1,
+   "fortune-hoffman-cyber-hurricane": -1.5,
+   "fortune-suleyman-2028-rsi": -0.2,
    "guardian-nyt-sues-spacexsi-grok": -0.5,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.1,
-   "kh-tax-exam-ai-cheat-top-scorer": -0.8,
+   "kh-tax-exam-ai-cheat-top-scorer": -0.7,
    "mitr-pachocki-stopping-point": -0.1,
    "nyt-openai-rogue-agents-scramble": -1.0,
-   "register-claude-silent-overrides-preprint": -0.4,
+   "register-claude-silent-overrides-preprint": -0.5,
    "register-korea-ai-datacenter-nvidia-driver": -0.1,
+   "sciam-alpoge-abc-claims": 22.3,
+   "scmp-minimax-restricts-encryption": -0.1,
+   "semafor-coreweave-3b-jane-street": 1.5,
+   "semafor-nvidia-board-filing-delay": -0.1,
    "semafor-rutte-nato-encryption": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": -1.0,
-   "thr-terrifier-deepfake-claim-dismissed": -0.1,
-   "wapo-brad-smith-block-dangerous-ai": 5.1,
-   "wapo-faith-leaders-ai-rights": -1.3
+   "theblock-nyt-anthropic-ecc-attack": -1.3,
+   "wapo-brad-smith-block-dangerous-ai": -1.5,
+   "wapo-faith-leaders-ai-rights": -1.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-sipri-anduril-palantir-top100": 0.7,
+   "ap-sipri-anduril-palantir-top100": 0.5,
    "axios-nsa-slow-down-ai": -0.1,
-   "bbc-ai-pipe-bomb-investigation": 3.3,
-   "bbg-openai-shooter-used-grok": 0.3,
-   "bbg-softbank-credit-risk-2009": -0.6,
-   "bbg-taiex-tumbles-nvidia-review": -0.8,
+   "bbc-ai-pipe-bomb-investigation": 2.6,
+   "bbg-openai-shooter-used-grok": 0.2,
+   "bbg-softbank-credit-risk-2009": -0.5,
+   "bbg-taiex-tumbles-nvidia-review": -0.7,
    "bleeping-artexpot-hack-back": -0.6,
-   "bleeping-fortra-cobalt-strike-ai-event": 5.3,
-   "cbs-doj-alice-huang-fara": -4.1,
-   "cbs-nvidia-secret-agreement-beijing": 8.0,
-   "cnbc-bitcoin-rebounds-oversold": -0.3,
-   "coindesk-binance-248k-btc-move": -4.6,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 0.2,
+   "bleeping-fortra-cobalt-strike-ai-event": 4.2,
+   "cbs-doj-alice-huang-fara": -3.6,
+   "cbs-nvidia-secret-agreement-beijing": 0.9,
+   "cnbc-bitcoin-rebounds-oversold": -0.2,
+   "coindesk-binance-248k-btc-move": -4.0,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 0.1,
    "engadget-california-pause-frontier-ai-bills": 0.1,
-   "euronews-altman-gov-drive-crypto": -4.9,
-   "f24-amodei-global-pause-china": -7.2,
-   "fortune-cerebras-feldman-doomers": 0.1,
-   "fortune-hoffman-cyber-hurricane": 5.1,
-   "fortune-suleyman-2028-rsi": 0.2,
-   "guardian-nyt-sues-spacexsi-grok": 1.6,
-   "kh-samsung-modexus-15b": -0.6,
-   "kh-tax-exam-ai-cheat-top-scorer": 2.5,
-   "mitr-pachocki-stopping-point": 0.5,
-   "nyt-openai-rogue-agents-scramble": 3.2,
-   "nyt-sea-datacenters-china-ties": -3.9,
-   "politico-msft-dutch-dc-palestinians": -0.8,
-   "register-claude-silent-overrides-preprint": 2.4,
-   "register-korea-ai-datacenter-nvidia-driver": 0.3,
-   "reuters-lg-energy-hack-asia": -7.3,
-   "reuters-nsa-crypto-clearances": -0.5,
-   "scmp-minimax-restricts-encryption": 0.1,
+   "euronews-altman-gov-drive-crypto": -3.8,
+   "f24-amodei-global-pause-china": -1.5,
+   "fortune-hoffman-cyber-hurricane": 3.6,
+   "guardian-nyt-sues-spacexsi-grok": 1.1,
+   "kh-samsung-modexus-15b": -0.5,
+   "kh-tax-exam-ai-cheat-top-scorer": 1.8,
+   "mitr-pachocki-stopping-point": -8.8,
+   "nbc-tesla-spacex-merger-off": -1.7,
+   "nyt-openai-rogue-agents-scramble": 2.2,
+   "nyt-sea-datacenters-china-ties": -3.1,
+   "politico-msft-dutch-dc-palestinians": -0.6,
+   "register-claude-silent-overrides-preprint": 1.9,
+   "register-korea-ai-datacenter-nvidia-driver": 0.2,
+   "reuters-lg-energy-hack-asia": -6.4,
+   "reuters-nsa-crypto-clearances": -0.4,
+   "sciam-alpoge-abc-claims": 22.3,
    "semafor-alpert-pangram-columns": -0.2,
-   "semafor-nvidia-board-filing-delay": 0.1,
-   "semafor-rutte-nato-encryption": 0.5,
+   "semafor-coreweave-3b-jane-street": 1.5,
+   "semafor-rutte-nato-encryption": 0.4,
    "theblock-ef-bn254-tornado": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": 5.9,
-   "wapo-brad-smith-block-dangerous-ai": 5.1,
-   "wapo-faith-leaders-ai-rights": 4.0
+   "theblock-nyt-anthropic-ecc-attack": 4.6,
+   "wapo-brad-smith-block-dangerous-ai": 3.6,
+   "wapo-faith-leaders-ai-rights": 2.8
   }
  },
  "state": {
@@ -2547,5 +2499,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-08T13:18:00Z"
+ "next": "2026-12-08T14:18:00Z"
 }
