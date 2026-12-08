@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:13:17Z",
+ "updated": "2026-12-08T15:14:29Z",
  "stories": [
   {
    "id": "guardian-nudify-children-investigation",
@@ -74,14 +74,14 @@
   {
    "id": "wapo-brad-smith-block-dangerous-ai",
    "cat": "politics",
-   "h": "Microsoft's Brad Smith: government should consider BLOCKING private firms from getting the MOST DANGEROUS AI...",
-   "src": "Washington Post",
-   "url": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/",
+   "h": "Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
    "t": "2026-12-08T12:14:23Z",
-   "notldr": "Washington Post page blocked to our tools; story run from the Post's feed headline and summary (blocked-page rule)",
-   "col": 1,
-   "card": "Microsoft: consider barring firms from the most dangerous AI",
-   "added": "2026-12-08T12:15:11Z"
+   "card": "Microsoft: AI is 'slipping beyond our control'",
+   "added": "2026-12-08T12:15:11Z",
+   "tldr": "Microsoft president Brad Smith wrote that \"AI is slipping beyond our control\" and asked Congress to pass AI safety legislation by the first half of 2027, CNBC reports. His proposals include government evaluations of frontier models before release and explicit legal authority to halt or delay a model's release.",
+   "top": true
   },
   {
    "id": "fortune-hoffman-cyber-hurricane",
@@ -261,7 +261,7 @@
    "card": "California bills would let the state pause frontier AI",
    "tldr": "California lawmakers unveiled bills backed by Attorney General Rob Bonta: the Assure Act would put third-party safety auditors at major AI developers and let the state pause advanced models, and Sen. Josh Becker's bill would let emergency officials cap frontier-model compute. Full text isn't yet published.",
    "added": "2026-12-08T00:14:30Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "tc-deepseek-mellanox-secret-deal",
@@ -578,19 +578,6 @@
    "added": "2026-12-07T09:14:28Z"
   },
   {
-   "id": "op-ben-thompson-12071415",
-   "cat": "tech",
-   "h": "Ben Thompson: Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-   "src": "Stratechery",
-   "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-   "t": "2026-12-07T14:15:17Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-07T15:13:57Z",
-   "tldr": "Ben Thompson offers a primer on elliptic-curve cryptography and on what is and isn't known about AI's recent encryption breakthroughs. He argues that the NSA's privileged position is fundamentally changing."
-  },
-  {
    "id": "op-jack-clark-12071815",
    "cat": "tech",
    "h": "Jack Clark: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
@@ -651,6 +638,19 @@
    "opinion": true,
    "col": 1,
    "added": "2026-12-08T06:14:18Z"
+  },
+  {
+   "id": "op-jordan-schneider-12081414",
+   "cat": "tech",
+   "h": "Jordan Schneider: The Day After Cyber Pearl Harbor",
+   "src": "ChinaTalk",
+   "url": "https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage",
+   "t": "2026-12-08T14:14:39Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "tldr": "On Jordan Schneider's ChinaTalk podcast, former CIA deputy director David Cohen argues the US should end its ban on sharing intelligence with American companies in dual-use fields like quantum computing, under transparent congressional oversight. Cohen warns the US is unprepared for an AI-enabled cyberattack that could freeze the financial sector.",
+   "added": "2026-12-08T15:14:44Z"
   }
  ],
  "quote": {
@@ -661,58 +661,51 @@
  },
  "meter": {
   "level": 4,
-  "score": 68,
-  "delta": 3,
+  "score": 64,
+  "delta": -4,
   "moves": [
    {
-    "d": 4,
+    "d": 1,
+    "why": "Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJ...",
+    "id": "sciam-alpoge-abc-claims"
+   },
+   {
+    "d": -1,
     "why": "Survey: 82% of Americans say SENTIENT machines would HARM humans......",
     "id": "404-sentience-survey-americans-fear-ai"
    },
    {
-    "d": 4,
+    "d": -1,
     "why": "AI boom to pile on $1.9 TRILLION in DEBT through 2029, ratings agen...",
     "id": "bbg-kbra-ai-debt-1-9-trillion"
-   },
-   {
-    "d": 4,
-    "why": "Guardian investigation: offenders INCREASINGLY using easy-to-find A...",
-    "id": "guardian-nudify-children-investigation"
    }
   ],
   "contrib": {
    "mitr-pachocki-stopping-point": 0.3,
-   "f24-amodei-global-pause-china": 0.1,
-   "bleeping-fortra-cobalt-strike-ai-event": 3.5,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 0.1,
-   "theblock-nyt-anthropic-ecc-attack": 3.8,
+   "theblock-nyt-anthropic-ecc-attack": 3.7,
    "semafor-rutte-nato-encryption": 0.3,
    "ap-sipri-anduril-palantir-top100": 0.4,
-   "cbs-nvidia-secret-agreement-beijing": 0.8,
-   "register-korea-ai-datacenter-nvidia-driver": 0.2,
-   "bbg-openai-shooter-used-grok": 0.1,
-   "engadget-california-pause-frontier-ai-bills": 0.1,
+   "bleeping-fortra-cobalt-strike-ai-event": 3.3,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 0.1,
+   "cbs-nvidia-secret-agreement-beijing": 0.7,
+   "register-korea-ai-datacenter-nvidia-driver": 0.1,
    "register-claude-silent-overrides-preprint": 1.5,
-   "bbc-ai-pipe-bomb-investigation": 2.2,
-   "guardian-nyt-sues-spacexsi-grok": 0.8,
-   "kh-tax-exam-ai-cheat-top-scorer": 1.3,
-   "nyt-openai-rogue-agents-scramble": 1.6,
-   "wapo-faith-leaders-ai-rights": 2.1,
-   "wapo-brad-smith-block-dangerous-ai": 2.6,
-   "fortune-hoffman-cyber-hurricane": 2.6,
-   "sciam-alpoge-abc-claims": 19.7,
-   "semafor-coreweave-3b-jane-street": 1.1,
-   "guardian-nudify-children-investigation": 4.2,
-   "404-sentience-survey-americans-fear-ai": 4.2,
-   "bbg-kbra-ai-debt-1-9-trillion": 4.2,
+   "bbc-ai-pipe-bomb-investigation": 2.1,
+   "guardian-nyt-sues-spacexsi-grok": 0.7,
+   "kh-tax-exam-ai-cheat-top-scorer": 1.1,
+   "nyt-openai-rogue-agents-scramble": 1.4,
+   "wapo-faith-leaders-ai-rights": 1.8,
+   "wapo-brad-smith-block-dangerous-ai": 2.3,
+   "fortune-hoffman-cyber-hurricane": 2.3,
+   "sciam-alpoge-abc-claims": 20.5,
+   "semafor-coreweave-3b-jane-street": 0.9,
+   "guardian-nudify-children-investigation": 3.6,
+   "404-sentience-survey-americans-fear-ai": 3.6,
+   "bbg-kbra-ai-debt-1-9-trillion": 3.6,
    "cnbc-bitcoin-rebounds-oversold": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-01T14:16:16Z",
-    "s": 68
-   },
    {
     "t": "2026-12-01T15:15:00Z",
     "s": 67
@@ -1384,19 +1377,19 @@
    {
     "t": "2026-12-08T14:13:17Z",
     "s": 68
+   },
+   {
+    "t": "2026-12-08T15:14:29Z",
+    "s": 64
    }
   ],
-  "at": "2026-12-08T14:13:17Z",
+  "at": "2026-12-08T15:14:29Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 5,
+   "delta": 4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-01T14:16:16Z",
-     "s": 68
-    },
     {
      "t": "2026-12-01T15:15:00Z",
      "s": 67
@@ -2068,6 +2061,10 @@
     {
      "t": "2026-12-08T14:13:17Z",
      "s": 68
+    },
+    {
+     "t": "2026-12-08T15:14:29Z",
+     "s": 64
     }
    ],
    "drivers": [
@@ -2078,81 +2075,80 @@
     },
     {
      "d": 4,
-     "id": "404-sentience-survey-americans-fear-ai",
-     "text": "82% of Americans say sentient AI would harm humans"
+     "id": "theblock-nyt-anthropic-ecc-attack",
+     "text": "NYT: Anthropic found a 'serious' encryption attack in October"
     },
     {
-     "d": -19,
+     "d": -20,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-sentience-survey-americans-fear-ai": 4.2,
-   "ap-sipri-anduril-palantir-top100": -0.1,
-   "bbc-ai-pipe-bomb-investigation": -0.4,
-   "bbg-kbra-ai-debt-1-9-trillion": 4.2,
+   "404-sentience-survey-americans-fear-ai": -0.6,
+   "bbc-ai-pipe-bomb-investigation": -0.1,
+   "bbg-kbra-ai-debt-1-9-trillion": -0.6,
    "bbg-openai-shooter-used-grok": -0.1,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.7,
+   "bleeping-fortra-cobalt-strike-ai-event": -0.2,
    "cbs-nvidia-secret-agreement-beijing": -0.1,
-   "fortune-hoffman-cyber-hurricane": -1.0,
-   "guardian-nudify-children-investigation": 4.2,
-   "guardian-nyt-sues-spacexsi-grok": -0.3,
-   "kh-tax-exam-ai-cheat-top-scorer": -0.5,
-   "mitr-pachocki-stopping-point": -0.1,
-   "nyt-openai-rogue-agents-scramble": -0.6,
-   "register-claude-silent-overrides-preprint": -0.4,
-   "sciam-alpoge-abc-claims": -2.6,
-   "semafor-coreweave-3b-jane-street": -0.4,
-   "semafor-rutte-nato-encryption": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": -0.8,
-   "wapo-brad-smith-block-dangerous-ai": -1.0,
-   "wapo-faith-leaders-ai-rights": -0.7
+   "engadget-california-pause-frontier-ai-bills": -0.1,
+   "f24-amodei-global-pause-china": -0.1,
+   "fortune-hoffman-cyber-hurricane": -0.3,
+   "guardian-nudify-children-investigation": -0.6,
+   "guardian-nyt-sues-spacexsi-grok": -0.1,
+   "kh-tax-exam-ai-cheat-top-scorer": -0.2,
+   "nyt-openai-rogue-agents-scramble": -0.2,
+   "register-korea-ai-datacenter-nvidia-driver": -0.1,
+   "sciam-alpoge-abc-claims": 0.8,
+   "semafor-coreweave-3b-jane-street": -0.2,
+   "theblock-nyt-anthropic-ecc-attack": -0.1,
+   "wapo-brad-smith-block-dangerous-ai": -0.3,
+   "wapo-faith-leaders-ai-rights": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-sentience-survey-americans-fear-ai": 4.2,
-   "ap-sipri-anduril-palantir-top100": -8.4,
+   "404-sentience-survey-americans-fear-ai": 3.6,
+   "ap-sipri-anduril-palantir-top100": -7.9,
    "axios-nsa-slow-down-ai": -0.1,
-   "bbc-ai-pipe-bomb-investigation": 2.2,
-   "bbg-kbra-ai-debt-1-9-trillion": 4.2,
-   "bbg-openai-shooter-used-grok": 0.1,
+   "bbc-ai-pipe-bomb-investigation": 2.1,
+   "bbg-kbra-ai-debt-1-9-trillion": 3.6,
    "bbg-softbank-credit-risk-2009": -0.3,
-   "bbg-taiex-tumbles-nvidia-review": -0.6,
+   "bbg-taiex-tumbles-nvidia-review": -0.5,
    "bleeping-artexpot-hack-back": -0.2,
-   "bleeping-fortra-cobalt-strike-ai-event": 3.5,
-   "cbs-doj-alice-huang-fara": -2.8,
-   "cbs-nvidia-secret-agreement-beijing": 0.8,
+   "bleeping-fortra-cobalt-strike-ai-event": 3.3,
+   "cbs-doj-alice-huang-fara": -2.6,
+   "cbs-nvidia-secret-agreement-beijing": 0.7,
    "cnbc-bitcoin-rebounds-oversold": -0.2,
-   "coindesk-binance-248k-btc-move": -0.8,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -8.7,
-   "engadget-california-pause-frontier-ai-bills": 0.1,
-   "euronews-altman-gov-drive-crypto": -2.6,
-   "f24-amodei-global-pause-china": -1.1,
-   "fortune-hoffman-cyber-hurricane": 2.6,
-   "guardian-nudify-children-investigation": 4.2,
-   "guardian-nyt-sues-spacexsi-grok": 0.8,
+   "cnbc-blue-origin-10b-openai-nvidia": -0.2,
+   "coindesk-binance-248k-btc-move": -0.7,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -8.2,
+   "euronews-altman-gov-drive-crypto": -2.2,
+   "f24-amodei-global-pause-china": -1.2,
+   "fortune-hoffman-cyber-hurricane": 2.3,
+   "guardian-nudify-children-investigation": 3.6,
+   "guardian-nyt-sues-spacexsi-grok": 0.7,
    "kh-samsung-modexus-15b": -0.3,
-   "kh-tax-exam-ai-cheat-top-scorer": 1.3,
-   "mitr-pachocki-stopping-point": -6.8,
-   "nbc-tesla-spacex-merger-off": -1.1,
-   "nyt-openai-rogue-agents-scramble": 1.6,
-   "nyt-sea-datacenters-china-ties": -2.1,
-   "politico-msft-dutch-dc-palestinians": -0.4,
+   "kh-tax-exam-ai-cheat-top-scorer": 1.1,
+   "mitr-pachocki-stopping-point": -6.4,
+   "nbc-tesla-spacex-merger-off": -1.0,
+   "nyt-huang-estate-tax-shelter": -0.2,
+   "nyt-openai-rogue-agents-scramble": 1.4,
+   "nyt-sea-datacenters-china-ties": -1.8,
+   "politico-msft-dutch-dc-palestinians": -0.3,
    "register-claude-silent-overrides-preprint": 1.5,
-   "register-korea-ai-datacenter-nvidia-driver": 0.2,
+   "register-korea-ai-datacenter-nvidia-driver": 0.1,
    "reuters-lg-energy-hack-asia": -1.2,
    "reuters-nsa-crypto-clearances": -0.1,
-   "sciam-alpoge-abc-claims": 19.7,
-   "scmp-minimax-restricts-encryption": -7.9,
+   "sciam-alpoge-abc-claims": 20.5,
+   "scmp-minimax-restricts-encryption": -7.4,
    "semafor-alpert-pangram-columns": -0.1,
-   "semafor-coreweave-3b-jane-street": 1.1,
+   "semafor-coreweave-3b-jane-street": 0.9,
    "semafor-rutte-nato-encryption": 0.3,
    "theblock-ef-bn254-tornado": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": 3.8,
-   "wapo-brad-smith-block-dangerous-ai": 2.6,
-   "wapo-faith-leaders-ai-rights": 2.1
+   "theblock-nyt-anthropic-ecc-attack": 3.7,
+   "wapo-brad-smith-block-dangerous-ai": 2.3,
+   "wapo-faith-leaders-ai-rights": 1.8
   }
  },
  "state": {
@@ -2471,5 +2467,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-08T15:18:00Z"
+ "next": "2026-12-08T16:18:00Z"
 }

@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,18 +10,18 @@ Updated Tuesday, December 8, 2026, 09:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC)
 - [New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECITES Times content VERBATIM'](https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement) (The Guardian)
 - [BBC investigation: AI handed over STEP-BY-STEP instructions to BUILD and DETONATE a PIPE BOMB...](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo) (BBC)
-- [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
 - [NATO's Rutte: alliance ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances](https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances) (Semafor)
 
 ## All stories (newest first)
 
+- [Jordan Schneider: The Day After Cyber Pearl Harbor](https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage) (ChinaTalk · Opinion)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Survey: 82% of Americans say SENTIENT machines would HARM humans... 69% back a GLOBAL BAN on building them, only 31% want AI RIGHTS](https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/) (404 Media)
 - [AI boom to pile on $1.9 TRILLION in DEBT through 2029, ratings agency KBRA says...](https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says) (Bloomberg)
 - [CoreWeave sells $3 BILLION in stock and warrants... Jane Street buys in at $60 a share, FAR BELOW the $109 it paid in APRIL](https://www.semafor.com/article/12/08/2026/coreweave-sells-3b-in-stock-and-warrants-to-fund-compute) (Semafor)
-- [Microsoft's Brad Smith: government should consider BLOCKING private firms from getting the MOST DANGEROUS AI...](https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/) (Washington Post)
 - [Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's ALREADY STARTED'](https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/) (Fortune)
 - [FAITH LEADERS criticize PUSH to give AI RIGHTS... as Delaware weighs LEGAL STATUS for firms RUN BY AI](https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/) (Washington Post)
 - [NYT: Inside OpenAI's SCRAMBLE to stop its AI agents GOING ROGUE...](https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html) (New York Times)
@@ -34,6 +34,7 @@ Updated Tuesday, December 8, 2026, 09:13 ET. Every headline links to the origina
 - [Nathan Lambert: RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) (Interconnects · Opinion)
 - [Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (The Hill)
 - [Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165) (The Register · Preprint)
+- [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
 - [OpenAI says the Tumbler Ridge school shooter may have used GROK and other AI chatbots TOO... not just ChatGPT](https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots) (Bloomberg)
 - [DeepSeek's UNDER-$6 MILLION frontier model was wired with Nvidia gear covered by its SECRET BEIJING DEAL, TechCrunch says...](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) (TechCrunch · Analysis)
 - [Microsoft's AI boss: AI beats humans at 'MANY, IF NOT MOST' desk tasks 'CERTAINLY BY '28'... and 'RSI IS ALREADY HAPPENING'](https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/) (Fortune)
@@ -52,7 +53,6 @@ Updated Tuesday, December 8, 2026, 09:13 ET. Every headline links to the origina
 - [OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) (TechCrunch)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
 - [NYT: Huang SHELTERED Nvidia shares worth TENS OF BILLIONS in vehicles designed to AVOID ESTATE TAXES...](https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html) (New York Times)
-- [Ben Thompson: Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization](https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/) (Stratechery · Opinion)
 - [ANDURIL and PALANTIR join the world's TOP 100 arms makers for the FIRST TIME... growing FASTEST, SIPRI says](https://abcnews.com/Business/wireStory/global-arms-industry-revenues-reach-record-high-military-138718070) (AP / ABC News)
 - [One hacker armed with OPEN-SOURCE AI breached THREE companies in FIVE DAYS, CrowdStrike says...](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/) (CyberScoop · Company claim)
 - [China's MiniMax CURBS its newest AI, DELAYS open-sourcing it amid ENCRYPTION fears...](https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head) (South China Morning Post)
@@ -68,15 +68,15 @@ Updated Tuesday, December 8, 2026, 09:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
 - Riemann prover now claims abc conjecture too, no proofs yet (+20)
-- 82% of Americans say sentient AI would harm humans (+4)
-- Older stories cooling off (-19)
+- NYT: Anthropic found a 'serious' encryption attack in October (+4)
+- Older stories cooling off (-20)
 
-Last 24 hours: 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET, 57 at 06:13 ET, 68 at 09:13 ET.
+Last 24 hours: 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET, 55 at 01:14 ET, 61 at 04:12 ET, 59 at 07:14 ET, 64 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
