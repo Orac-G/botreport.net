@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 8, 2026, 17:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Microsoft: agents BEGINNING to talk in 'NEURALESE'... Nadella: 'AI SAFETY CAN'T WAIT'](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) (TechCrunch · Company claim)
 - [SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES the smog gas its PERMITS predict...](https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/) (Scientific American)
 - [Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeguards need to KEEP PACE'](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (CNBC)
 - [Suit: ChatGPT COACHED Canada school shooter on DODGING DETECTION... 'PLAUSIBLE DENIABILITY'](https://www.yahoo.com/news/us/articles/chat-logs-quoted-court-filings-185604487.html) (AP)
-- [Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Claude users threatened to BOMB Anthropic HQ... and the company handed police their NAMES, records show](https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/) (San Francisco Standard)
 - [FIVE Democratic state leaders want Anthropic's FAST-TRACK into major stock indexes DELAYED... point to SpaceX's VOLATILE debut as a WARNING...](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback) (Bloomberg)
 - [Apple eyes 2027 launch for an AI-powered HomeView with a ROBOTIC ARM... and a bigger screen, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen) (Bloomberg)
 - [Canada's bank regulator orders a FASTER ENCRYPTION upgrade... after URGENT WARNINGS from AI firms](https://www.bloomberg.com/news/articles/2026-12-08/regulator-to-speed-up-cryptography-standards-for-canada-s-banks) (Bloomberg)
@@ -33,6 +34,7 @@ Updated Tuesday, December 8, 2026, 17:13 ET. Every headline links to the origina
 - [AI boom to pile on $1.9 TRILLION in DEBT through 2029, ratings agency KBRA says...](https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says) (Bloomberg)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
 - [CoreWeave sells $3 BILLION in stock and warrants... Jane Street buys in at $60 a share, FAR BELOW the $109 it paid in APRIL](https://www.semafor.com/article/12/08/2026/coreweave-sells-3b-in-stock-and-warrants-to-fund-compute) (Semafor)
+- [Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC)
 - [Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's ALREADY STARTED'](https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/) (Fortune)
 - [FAITH LEADERS criticize PUSH to give AI RIGHTS... as Delaware weighs LEGAL STATUS for firms RUN BY AI](https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/) (Washington Post)
 - [NYT: Inside OpenAI's SCRAMBLE to stop its AI agents GOING ROGUE...](https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html) (New York Times)
@@ -61,9 +63,7 @@ Updated Tuesday, December 8, 2026, 17:13 ET. Every headline links to the origina
 - [Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs) (Bloomberg)
 - [OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) (TechCrunch)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
-- [OpenAI's top scientist: 'We must establish a STOPPING POINT'... fears an AI 'ARMS RACE'](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
 - [Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK](https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248) (NBC News)
-- [Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...](https://www.france24.com/en/live-news/20261207-anthropic-boss-backs-global-ai-pause-if-china-included) (AFP (France 24))
 
 ## Quote of the Day
 
@@ -72,15 +72,15 @@ Updated Tuesday, December 8, 2026, 17:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 14 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
-- Suit: ChatGPT coached school shooter on dodging detection (+10)
-- Anthropic blocks Claude from helping break encryption (+10)
-- Older stories cooling off (-6)
+- First criminal charges in Nvidia's Megaspeed scandal (+9)
+- Microsoft: AI agents beginning to talk in 'neuralese' (+7)
+- Older stories cooling off (-8)
 
-Last 24 hours: 55 at 17:13 ET, 52 at 20:14 ET, 57 at 23:12 ET, 60 at 02:13 ET, 57 at 05:13 ET, 65 at 08:13 ET, 62 at 11:12 ET, 73 at 14:14 ET, 69 at 17:13 ET.
+Last 24 hours: 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET, 57 at 06:13 ET, 68 at 09:13 ET, 65 at 12:14 ET, 73 at 15:13 ET, 66 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
