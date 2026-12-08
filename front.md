@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 8, 2026, 12:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [DoorDash AI HACK hit 273 MILLION email addresses, breach tracker says... names, phones and HOME ADDRESSES taken](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/) (TechCrunch)
 - [Nvidia's top lawyer on the server-smuggling case: 'Could we have done something DIFFERENT to have STOPPED that?'...](https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html) (CNBC)
 - [NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, research and people... agency says it's now WORKING WITH the labs to fight back](https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats) (Axios)
 - [GAGGED: 1,500+ tech contracts FORBID testing the product... Stanford-led study says BENCHMARK BANS up 70%, AI firms especially keen](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175) (The Register · Preprint)
@@ -52,7 +53,6 @@ Updated Tuesday, December 8, 2026, 12:14 ET. Every headline links to the origina
 - [Banks behind Oracle's $18 BILLION New Mexico data-center loan SOUND OUT BUYERS for pieces of it, Semafor says... as the AI DEBT DOUBT deepens](https://www.semafor.com/article/12/07/2026/the-ai-debt-doubt-deepens) (Semafor)
 - [Florida's $233 BILLION pension fund CUTS its stock holdings... over fears it's TOO HEAVILY tied to AI](https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk) (Bloomberg)
 - [Jack Clark: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) (Import AI · Opinion)
-- [Bitcoin BOUNCES 7% off its AI-scare LOW of $40,900... its MOST OVERSOLD reading ON RECORD, strategist says](https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html) (CNBC)
 - [Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs) (Bloomberg)
 - [OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) (TechCrunch)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
@@ -72,15 +72,15 @@ Updated Tuesday, December 8, 2026, 12:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 7 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- First criminal charges in Nvidia's Megaspeed scandal (+20)
-- Riemann prover now claims abc conjecture too, no proofs yet (+7)
-- Older stories cooling off (-20)
+- First criminal charges in Nvidia's Megaspeed scandal (+19)
+- Riemann prover now claims abc conjecture too, no proofs yet (+6)
+- Older stories cooling off (-16)
 
-Last 24 hours: 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET, 57 at 06:13 ET, 68 at 09:13 ET, 65 at 12:14 ET.
+Last 24 hours: 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET, 55 at 01:14 ET, 61 at 04:12 ET, 59 at 07:14 ET, 64 at 10:14 ET, 63 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
