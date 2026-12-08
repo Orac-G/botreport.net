@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 04:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 8, 2026, 03:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [TOP SCORER on Korea's tax accountant exam STRIPPED of result... hid a CAMERA in correction tape and had AI at home SOLVE the questions](https://www.koreaherald.com/article/10963020) (Korea Herald)
 - [Maker of hacking tool COBALT STRIKE revokes EVERY license key... after what it calls an 'AI-DRIVEN cybersecurity event'](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/) (BleepingComputer · Company claim)
 - [NYT: Anthropic found a 'SERIOUS MATHEMATICAL ATTACK' on internet encryption back in OCTOBER...](https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185) (The Block · Not yet verified)
 - [HACKERS CRACK South Korea's NATIONAL AI datacenter through an insecure Nvidia driver... hypervisor breached, data LEAKED](https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179) (The Register)
@@ -60,7 +61,6 @@ Updated Tuesday, December 8, 2026, 03:13 ET. Every headline links to the origina
 - [NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
 - [Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811) (The Block)
-- [Blanche on Face the Nation: if anyone at Nvidia committed a crime, 'whether it's their CEO or someone lower, they WILL BE CHARGED'... 17 already charged over exports](https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/) (CBS News)
 - [Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models) (Axios)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
 - [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
@@ -73,15 +73,15 @@ Updated Tuesday, December 8, 2026, 03:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), up 18 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), up 7 in 24 hours.**
 
 What moved it:
 
 - NYT sues Musk's SpaceXSI for billions over Grok (+10)
-- NYT: Anthropic found a 'serious' encryption attack in October (+9)
-- Older stories cooling off (-1)
+- CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+8)
+- Older stories cooling off (-11)
 
-Last 24 hours: 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET.
+Last 24 hours: 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET, 55 at 01:14 ET, 61 at 04:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
