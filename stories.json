@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-08T05:12:53Z",
+ "updated": "2026-12-08T06:14:07Z",
  "stories": [
+  {
+   "id": "theblock-nyt-anthropic-ecc-attack",
+   "cat": "tech",
+   "h": "NYT: Anthropic found a 'SERIOUS MATHEMATICAL ATTACK' on internet encryption back in OCTOBER...",
+   "src": "The Block",
+   "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+   "t": "2026-12-08T06:13:48Z",
+   "label": "Not yet verified",
+   "saga": "pq-crypto",
+   "card": "NYT: Anthropic found a 'serious' encryption attack in October",
+   "tldr": "The Block, citing The New York Times, says Anthropic found a weakness in elliptic-curve cryptography in October and OpenAI replicated it in November. The Times said its severity is unclear; some sources called it a practical threat needing no quantum computer, one said it hits only a weaker version.",
+   "added": "2026-12-08T06:14:18Z",
+   "col": 1
+  },
+  {
+   "id": "register-korea-ai-datacenter-nvidia-driver",
+   "cat": "tech",
+   "h": "HACKERS CRACK South Korea's NATIONAL AI datacenter through an insecure Nvidia driver... hypervisor breached, data LEAKED",
+   "src": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+   "t": "2026-12-08T06:13:48Z",
+   "card": "Hackers breach Korea's national AI datacenter",
+   "tldr": "NHN Cloud, which runs South Korea's national AI datacenter, says attackers used an apparently outdated Nvidia driver to breach a hypervisor and plant malware, starting around November 29. Data leaked but held no personal information, it says; affected nodes are isolated and customers are being notified.",
+   "added": "2026-12-08T06:14:18Z",
+   "col": 1
+  },
   {
    "id": "bbc-ai-pipe-bomb-investigation",
    "cat": "quirky",
@@ -501,18 +527,6 @@
    "shout": "FBI PROBES ALICE HUANG"
   },
   {
-   "id": "politico-msft-dutch-dc-palestinians",
-   "cat": "politics",
-   "h": "Complaint: Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a DUTCH data center...",
-   "src": "Politico Europe",
-   "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/",
-   "t": "2026-12-07T03:13:36Z",
-   "card": "Complaint: Microsoft enabling surveillance of Palestinians",
-   "notldr": "Politico Europe page blocked; ran from its feed headline and summary",
-   "added": "2026-12-07T03:13:49Z",
-   "col": 2
-  },
-  {
    "id": "reuters-nsa-crypto-clearances",
    "cat": "politics",
    "h": "NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...",
@@ -674,18 +688,6 @@
    "added": "2026-12-07T02:14:11Z"
   },
   {
-   "id": "semafor-alpert-pangram-columns",
-   "cat": "quirky",
-   "h": "AI detector flags 'right's favorite therapist' columns in NYT, WSJ, Fox as LARGELY AI-written... he DENIES it",
-   "src": "Semafor",
-   "url": "https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it",
-   "t": "2026-12-07T02:13:44Z",
-   "col": 1,
-   "card": "AI detector flags star therapist's op-eds; he denies using AI",
-   "tldr": "Semafor ran psychotherapist Jonathan Alpert's opinion columns in outlets including the New York Times, Wall Street Journal, Fox News and The Hill through the AI detector Pangram, which flagged many as largely AI-generated. Alpert denies using AI, and none of the outlets voiced concern, Semafor reports.",
-   "added": "2026-12-07T02:14:11Z"
-  },
-  {
    "id": "op-ben-thompson-12071415",
    "cat": "tech",
    "h": "Ben Thompson: Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
@@ -747,6 +749,18 @@
    "opinion": true,
    "col": 0,
    "added": "2026-12-08T01:30:47Z"
+  },
+  {
+   "id": "op-zvi-mowshowitz-12080519",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: AI Research Into Cryptography Is Paused",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+   "t": "2026-12-08T05:19:06Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "added": "2026-12-08T06:14:18Z"
   }
  ],
  "quote": {
@@ -757,54 +771,56 @@
  },
  "meter": {
   "level": 3,
-  "score": 53,
-  "delta": -4,
+  "score": 55,
+  "delta": 2,
   "moves": [
    {
-    "d": -1,
-    "why": "Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears ever...",
-    "id": "hill-blumenthal-nvidia-ballroom-pay-to-play"
+    "d": 13,
+    "why": "NYT: Anthropic found a 'SERIOUS MATHEMATICAL ATTACK' on internet en...",
+    "id": "theblock-nyt-anthropic-ecc-attack"
    },
    {
-    "d": -1,
-    "why": "BBC investigation: AI handed over STEP-BY-STEP instructions to BUIL...",
-    "id": "bbc-ai-pipe-bomb-investigation"
+    "d": -11,
+    "why": "BOARD MULLS ANOTHER DELAY",
+    "id": "semafor-nvidia-board-filing-delay"
+   },
+   {
+    "d": 7,
+    "why": "Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHI...",
+    "id": "cbs-nvidia-secret-agreement-beijing"
    }
   ],
   "contrib": {
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.7,
-   "reuters-lg-energy-hack-asia": 0.2,
-   "semafor-nvidia-board-filing-delay": 11.0,
-   "cbs-nvidia-secret-agreement-beijing": 2.6,
+   "cbs-nvidia-secret-agreement-beijing": 9.8,
+   "register-korea-ai-datacenter-nvidia-driver": 1.4,
+   "semafor-nvidia-board-filing-delay": 0.3,
    "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.2,
    "cnbc-nvidia-sinks-nasdaq-dec7": 0.1,
-   "cbs-doj-alice-huang-fara": 0.1,
-   "semafor-rutte-nato-encryption": 4.7,
-   "scmp-minimax-restricts-encryption": 0.4,
+   "theblock-nyt-anthropic-ecc-attack": 12.6,
+   "semafor-rutte-nato-encryption": 1.0,
+   "scmp-minimax-restricts-encryption": 0.1,
    "coindesk-binance-248k-btc-move": 0.1,
-   "mitr-pachocki-stopping-point": 1.3,
+   "mitr-pachocki-stopping-point": 1.1,
    "f24-amodei-global-pause-china": 0.2,
-   "ap-sipri-anduril-palantir-top100": 1.7,
-   "tc-openai-tumbler-ridge-dismiss": 0.3,
-   "404-ags-apple-watch-listening": 0.3,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.4,
+   "reuters-lg-energy-hack-asia": 0.2,
+   "ap-sipri-anduril-palantir-top100": 1.4,
+   "tc-openai-tumbler-ridge-dismiss": 0.2,
+   "404-ags-apple-watch-listening": 0.2,
    "cnbc-bitcoin-rebounds-oversold": -0.6,
-   "semafor-oracle-18b-loan-buyers": 0.2,
-   "bbg-florida-pension-ai-concentration": 0.2,
+   "semafor-oracle-18b-loan-buyers": 0.1,
+   "bbg-florida-pension-ai-concentration": 0.1,
    "bbg-raskin-probes-spacex-qts-datacenters": 0.2,
-   "thr-terrifier-deepfake-claim-dismissed": 0.3,
-   "fortune-suleyman-2028-rsi": 1.1,
-   "fortune-cerebras-feldman-doomers": 0.4,
-   "bbg-openai-shooter-used-grok": 1.4,
-   "engadget-california-pause-frontier-ai-bills": 0.6,
-   "register-claude-silent-overrides-preprint": 5.9,
-   "bbc-ai-pipe-bomb-investigation": 8.3
+   "thr-terrifier-deepfake-claim-dismissed": 0.2,
+   "fortune-suleyman-2028-rsi": 0.8,
+   "fortune-cerebras-feldman-doomers": 0.3,
+   "bbg-openai-shooter-used-grok": 1.1,
+   "engadget-california-pause-frontier-ai-bills": 0.4,
+   "register-claude-silent-overrides-preprint": 5.1,
+   "bbc-ai-pipe-bomb-investigation": 7.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-01T06:13:59Z",
-    "s": 68
-   },
    {
     "t": "2026-12-01T07:13:26Z",
     "s": 67
@@ -1472,19 +1488,19 @@
    {
     "t": "2026-12-08T05:12:52Z",
     "s": 53
+   },
+   {
+    "t": "2026-12-08T06:14:07Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-08T05:12:52Z",
+  "at": "2026-12-08T06:14:07Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -2,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-01T06:13:59Z",
-     "s": 68
-    },
     {
      "t": "2026-12-01T07:13:26Z",
      "s": 67
@@ -2152,81 +2168,94 @@
     {
      "t": "2026-12-08T05:12:52Z",
      "s": 53
+    },
+    {
+     "t": "2026-12-08T06:14:07Z",
+     "s": 55
     }
    ],
    "drivers": [
     {
-     "d": 11,
-     "id": "semafor-nvidia-board-filing-delay",
-     "text": "Nvidia board mulls another filing delay, Semafor says"
+     "d": 13,
+     "id": "theblock-nyt-anthropic-ecc-attack",
+     "text": "NYT: Anthropic found a 'serious' encryption attack in October"
     },
     {
-     "d": 8,
-     "id": "bbc-ai-pipe-bomb-investigation",
-     "text": "BBC: AI gave step-by-step pipe bomb instructions"
+     "d": 10,
+     "id": "cbs-nvidia-secret-agreement-beijing",
+     "text": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China"
     },
     {
-     "d": -21,
+     "d": -20,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-sipri-anduril-palantir-top100": -0.1,
-   "bbc-ai-pipe-bomb-investigation": -0.6,
+   "404-ags-apple-watch-listening": -0.1,
+   "ap-sipri-anduril-palantir-top100": -0.3,
+   "bbc-ai-pipe-bomb-investigation": -1.2,
+   "bbg-florida-pension-ai-concentration": -0.1,
    "bbg-openai-shooter-used-grok": -0.3,
-   "bbg-raskin-probes-spacex-qts-datacenters": -0.1,
-   "cnbc-bitcoin-rebounds-oversold": 0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.1,
-   "engadget-california-pause-frontier-ai-bills": -0.1,
-   "fortune-suleyman-2028-rsi": -0.2,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.8,
-   "mitr-pachocki-stopping-point": -0.1,
-   "register-claude-silent-overrides-preprint": -0.4,
-   "semafor-nvidia-board-filing-delay": -0.3,
-   "semafor-rutte-nato-encryption": -0.3,
+   "cbs-doj-alice-huang-fara": -0.1,
+   "cbs-nvidia-secret-agreement-beijing": 7.2,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.3,
+   "engadget-california-pause-frontier-ai-bills": -0.2,
+   "fortune-cerebras-feldman-doomers": -0.1,
+   "fortune-suleyman-2028-rsi": -0.3,
+   "mitr-pachocki-stopping-point": -0.2,
+   "register-claude-silent-overrides-preprint": -0.8,
+   "register-korea-ai-datacenter-nvidia-driver": 1.4,
+   "scmp-minimax-restricts-encryption": -0.3,
+   "semafor-nvidia-board-filing-delay": -10.7,
+   "semafor-oracle-18b-loan-buyers": -0.1,
+   "semafor-rutte-nato-encryption": -3.7,
+   "tc-openai-tumbler-ridge-dismiss": -0.1,
+   "theblock-nyt-anthropic-ecc-attack": 12.6,
    "thr-terrifier-deepfake-claim-dismissed": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": 0.3,
-   "ap-sipri-anduril-palantir-top100": 1.7,
+   "404-ags-apple-watch-listening": 0.2,
+   "ap-sipri-anduril-palantir-top100": 1.4,
    "axios-nsa-slow-down-ai": -0.2,
-   "bbc-ai-pipe-bomb-investigation": 8.3,
-   "bbg-florida-pension-ai-concentration": 0.2,
-   "bbg-openai-shooter-used-grok": 1.4,
+   "bbc-ai-pipe-bomb-investigation": 7.1,
+   "bbg-florida-pension-ai-concentration": 0.1,
+   "bbg-openai-shooter-used-grok": 1.1,
    "bbg-raskin-probes-spacex-qts-datacenters": 0.2,
-   "bbg-softbank-credit-risk-2009": -3.1,
-   "bbg-taiex-tumbles-nvidia-review": -1.8,
-   "bleeping-artexpot-hack-back": -5.7,
-   "cbs-doj-alice-huang-fara": -9.0,
-   "cbs-nvidia-secret-agreement-beijing": 2.6,
+   "bbg-softbank-credit-risk-2009": -2.6,
+   "bbg-taiex-tumbles-nvidia-review": -1.7,
+   "bleeping-artexpot-hack-back": -5.3,
+   "cbs-doj-alice-huang-fara": -8.5,
+   "cbs-nvidia-secret-agreement-beijing": 9.8,
    "cnbc-bitcoin-rebounds-oversold": -0.6,
    "cnbc-nvidia-sinks-nasdaq-dec7": 0.1,
-   "coindesk-binance-248k-btc-move": -10.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.7,
-   "engadget-california-pause-frontier-ai-bills": 0.6,
+   "coindesk-binance-248k-btc-move": -9.4,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.4,
+   "engadget-california-pause-frontier-ai-bills": 0.4,
    "f24-amodei-global-pause-china": 0.2,
-   "fortune-cerebras-feldman-doomers": 0.4,
-   "fortune-suleyman-2028-rsi": 1.1,
+   "fortune-cerebras-feldman-doomers": 0.3,
+   "fortune-suleyman-2028-rsi": 0.8,
    "ft-uk-reynolds-no-frontier-tests": -0.1,
    "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.2,
-   "mitr-pachocki-stopping-point": 1.3,
+   "mitr-pachocki-stopping-point": 1.1,
    "nbc-mtp-warren-huang-lying": -0.1,
    "nyt-ai-toys-still-sold": -0.2,
-   "politico-msft-dutch-dc-palestinians": -3.9,
-   "register-claude-silent-overrides-preprint": 5.9,
+   "politico-msft-dutch-dc-palestinians": -3.2,
+   "register-claude-silent-overrides-preprint": 5.1,
+   "register-korea-ai-datacenter-nvidia-driver": 1.4,
    "reuters-lg-energy-hack-asia": 0.2,
-   "reuters-nsa-crypto-clearances": -1.0,
-   "scmp-minimax-restricts-encryption": 0.4,
-   "semafor-alpert-pangram-columns": -1.0,
-   "semafor-nvidia-board-filing-delay": 11.0,
-   "semafor-oracle-18b-loan-buyers": 0.2,
-   "semafor-rutte-nato-encryption": 4.7,
-   "tc-openai-tumbler-ridge-dismiss": 0.3,
+   "reuters-nsa-crypto-clearances": -0.9,
+   "scmp-minimax-restricts-encryption": 0.1,
+   "semafor-alpert-pangram-columns": -0.9,
+   "semafor-nvidia-board-filing-delay": 0.3,
+   "semafor-oracle-18b-loan-buyers": 0.1,
+   "semafor-rutte-nato-encryption": 1.0,
+   "tc-openai-tumbler-ridge-dismiss": 0.2,
    "theblock-ef-bn254-tornado": -0.3,
-   "thr-terrifier-deepfake-claim-dismissed": 0.3
+   "theblock-nyt-anthropic-ecc-attack": 12.6,
+   "thr-terrifier-deepfake-claim-dismissed": 0.2
   }
  },
  "state": {
@@ -2545,5 +2574,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-08T06:18:00Z"
+ "next": "2026-12-08T07:18:00Z"
 }

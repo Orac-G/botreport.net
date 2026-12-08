@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 00:12 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 01:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 8, 2026, 00:12 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [NYT: Anthropic found a 'SERIOUS MATHEMATICAL ATTACK' on internet encryption back in OCTOBER...](https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185) (The Block · Not yet verified)
+- [HACKERS CRACK South Korea's NATIONAL AI datacenter through an insecure Nvidia driver... hypervisor breached, data LEAKED](https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179) (The Register)
+- [Zvi Mowshowitz: AI Research Into Cryptography Is Paused](https://thezvi.substack.com/p/ai-research-into-cryptography-is) (Zvi Mowshowitz · Opinion)
 - [Nvidia directors MULL ANOTHER DELAY to its OVERDUE filing... a second miss could snarl its $150 BILLION buyback, Semafor says](https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay) (Semafor)
 - [Nathan Lambert: RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) (Interconnects · Opinion)
 - [Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (The Hill)
@@ -52,10 +55,8 @@ Updated Tuesday, December 8, 2026, 00:12 ET. Every headline links to the origina
 - [Samsung nears RECORD $15 BILLION all-cash deal for U.S. data-center COOLING firm Modexus, Bloomberg says...](https://www.koreaherald.com/article/10960428) (Korea Herald)
 - [Binance moves $11 BILLION in bitcoin to NEW WALLETS after AI encryption warnings...](https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings) (CoinDesk)
 - [FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AGENT, CBS says...](https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/) (CBS News)
-- [Complaint: Microsoft enabling 'LARGE-SCALE' SURVEILLANCE of Palestinians via a DUTCH data center...](https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/) (Politico Europe)
 - [Taiwan stocks PLUNGE 2,000 POINTS at the low... as Nvidia REVIEWS AI servers exported from Taiwan](https://focustaiwan.tw/business/202612070006) (Focus Taiwan)
 - [SoftBank's CREDIT RISK hits HIGHEST since 2009... on fears over OpenAI's SLOWING revenue growth, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes) (Bloomberg)
-- [AI detector flags 'right's favorite therapist' columns in NYT, WSJ, Fox as LARGELY AI-written... he DENIES it](https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it) (Semafor)
 - [Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) (BleepingComputer · Company claim)
 - [NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
@@ -73,15 +74,15 @@ Updated Tuesday, December 8, 2026, 00:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **53/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Nvidia board mulls another filing delay, Semafor says (+11)
-- BBC: AI gave step-by-step pipe bomb instructions (+8)
-- Older stories cooling off (-21)
+- NYT: Anthropic found a 'serious' encryption attack in October (+13)
+- CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+10)
+- Older stories cooling off (-20)
 
-Last 24 hours: 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET.
+Last 24 hours: 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET, 55 at 01:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
