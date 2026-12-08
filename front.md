@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 18:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [California bills would let the state PAUSE frontier AI models and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
 - [NATO chief Rutte: the alliance's ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances](https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances) (Semafor)
 - [OpenAI says the Tumbler Ridge school shooter may have used GROK and other AI chatbots TOO... not just ChatGPT](https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots) (Bloomberg)
 - [DeepSeek's UNDER-$6 MILLION frontier model was wired with Nvidia gear covered by its SECRET BEIJING DEAL, TechCrunch says...](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) (TechCrunch · Analysis)
@@ -60,8 +61,6 @@ Updated Monday, December 7, 2026, 18:13 ET. Every headline links to the original
 - [Sen. Kennedy: Commerce is 'LEAKING LIKE A SIEVE' on Nvidia's AI chips... floats handing EXPORT CONTROL to Bessent and Rubio](https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak/) (The Hill)
 - [Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models) (Axios)
 - [AG Blanche: DOJ has 'ABSOLUTELY' NO evidence Huang or Nvidia committed a crime...](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442) (ABC News)
-- [UK business secretary REJECTS forcing AI labs to have models tested before release: 'COUNTER-PRODUCTIVE'...](https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116) (Financial Times)
-- [Chatty AI PLUSH TOYS still EASY TO BUY... even as marketplaces PULL them to shield kids, NYT finds](https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html) (New York Times)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
 - [Suit: Google ad 'LURED' a 9-YEAR-OLD to an AI chatbot app... and SEXUALLY EXPLICIT role-play](https://www.nbcbayarea.com/news/local/mother-sues-google-polybuzz-ai-chatbot/4186050/) (NBC Bay Area)
 - [Catching up: EU BANS AI 'NUDIFIER' apps... and demands answers from APPLE, GOOGLE and META](https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes) (France 24)
@@ -73,15 +72,15 @@ Updated Monday, December 7, 2026, 18:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 14 in 24 hours.**
+How nervous should humanity be about AI today? **56/100, Uneasy (level 3 of 5), up 13 in 24 hours.**
 
 What moved it:
 
 - CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+12)
-- NATO chief: AI could break our encryption sooner than expected (+9)
+- NATO chief: AI could break our encryption sooner than expected (+8)
 - Older stories cooling off (-7)
 
-Last 24 hours: 44 at 18:13 ET, 55 at 21:13 ET, 55 at 00:13 ET, 43 at 03:12 ET, 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET.
+Last 24 hours: 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
