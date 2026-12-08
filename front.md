@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 7, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 7, 2026, 23:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 7, 2026, 22:13 ET. Every headline links to the original
 
 ## All stories (newest first)
 
+- [BBC investigation: AI handed over STEP-BY-STEP instructions to BUILD and DETONATE a PIPE BOMB...](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo) (BBC)
 - [Nvidia directors MULL ANOTHER DELAY to its OVERDUE filing... a second miss could snarl its $150 BILLION buyback, Semafor says](https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay) (Semafor)
 - [Nathan Lambert: RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) (Interconnects · Opinion)
 - [Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (The Hill)
@@ -59,7 +60,6 @@ Updated Monday, December 7, 2026, 22:13 ET. Every headline links to the original
 - [NSA weighs SECURITY CLEARANCES for AI codebreaking research, Reuters says...](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Warren: Huang saying he knew where every chip was is 'PRETTY CLEARLY LYING to the American people'...](https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090) (NBC News)
 - [Ethereum Foundation: treat crypto curve BN254 as INSECURE... Tornado Cash users told to PULL OUT of $444 MILLION pool](https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811) (The Block)
-- [Bitcoin's 'FEAR GAUGE' SMASHES its FTX-crash record... crash protection costs the MOST since 2022](https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week) (CoinDesk)
 - [Blanche on Face the Nation: if anyone at Nvidia committed a crime, 'whether it's their CEO or someone lower, they WILL BE CHARGED'... 17 already charged over exports](https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/) (CBS News)
 - [Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models) (Axios)
 - [IT WAS THEM: Anthropic and OpenAI say their UNRELEASED AIs found the encryption WEAKNESSES behind the NSA alarm...](https://www.anthropic.com/news/joint-statement-cryptography) (Anthropic · Company claim)
@@ -73,15 +73,15 @@ Updated Monday, December 7, 2026, 22:13 ET. Every headline links to the original
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- Nvidia board mulls another filing delay, Semafor says (+13)
-- Rival's test: Claude silently rewrote up to 43% of tasks (+7)
-- Older stories cooling off (-22)
+- Nvidia board mulls another filing delay, Semafor says (+11)
+- BBC: AI gave step-by-step pipe bomb instructions (+9)
+- Older stories cooling off (-19)
 
-Last 24 hours: 56 at 22:13 ET, 52 at 01:12 ET, 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET.
+Last 24 hours: 56 at 23:13 ET, 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET, 60 at 11:13 ET, 61 at 14:15 ET, 55 at 17:13 ET, 52 at 20:14 ET, 57 at 23:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
