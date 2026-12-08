@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:12:54Z",
+ "updated": "2026-12-08T05:12:53Z",
  "stories": [
   {
    "id": "bbc-ai-pipe-bomb-investigation",
@@ -10,8 +10,8 @@
    "t": "2026-12-08T04:11:35Z",
    "card": "BBC: AI gave step-by-step pipe bomb instructions",
    "notldr": "BBC page blocked to our tools; ran from the BBC feed headline and summary (blocked-page rule)",
-   "col": 1,
-   "added": "2026-12-08T04:12:58Z"
+   "added": "2026-12-08T04:12:58Z",
+   "top": true
   },
   {
    "id": "semafor-nvidia-board-filing-delay",
@@ -65,20 +65,14 @@
   {
    "id": "engadget-california-pause-frontier-ai-bills",
    "cat": "politics",
-   "h": "California bills would let the state PAUSE frontier AI models and CAP labs' COMPUTE... AG Bonta backs both",
+   "h": "California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both",
    "src": "Engadget",
    "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
    "t": "2026-12-08T00:11:58Z",
    "card": "California bills would let the state pause frontier AI",
    "tldr": "California lawmakers unveiled bills backed by Attorney General Rob Bonta: the Assure Act would put third-party safety auditors at major AI developers and let the state pause advanced models, and Sen. Josh Becker's bill would let emergency officials cap frontier-model compute. Full text isn't yet published.",
-   "img": {
-    "src": "img/rob-bonta.jpg",
-    "alt": "California Attorney General Rob Bonta",
-    "credit": "Douglas Despres, California Attorney General's Office / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Rob_Bonta_official_portrait_(cropped).jpg"
-   },
-   "col": 1,
-   "added": "2026-12-08T00:14:30Z"
+   "added": "2026-12-08T00:14:30Z",
+   "top": true
   },
   {
    "id": "tc-deepseek-mellanox-secret-deal",
@@ -296,9 +290,9 @@
    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
    "t": "2026-12-07T16:13:32Z",
    "tldr": "OpenAI asked federal courts on Monday to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no legal duty to alert police about the shooter's ChatGPT use. Days earlier, Judge Jacqueline Corley rejected its bid to seal the ChatGPT logs in the suits, TechCrunch reports.",
-   "top": true,
    "card": "OpenAI says it had no duty to warn police of a shooter",
-   "added": "2026-12-07T16:13:53Z"
+   "added": "2026-12-07T16:13:53Z",
+   "col": 1
   },
   {
    "id": "404-ags-apple-watch-listening",
@@ -310,7 +304,7 @@
    "tldr": "New Hampshire's Justice Department is reviewing the Apple Watch's Live Rewind and Siri Recap features, which constantly listen and transcribe nearby speech, and has contacted Apple, 404 Media reports. Illinois's attorney general's office encouraged affected consumers to file complaints.",
    "card": "State AGs probe Apple Watch's always-listening AI",
    "added": "2026-12-07T16:13:53Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "f24-amodei-global-pause-china",
@@ -529,7 +523,7 @@
    "card": "NSA weighs clearances for AI crypto research, Reuters says",
    "tldr": "Reuters reports, citing two people familiar with the matter, that the NSA is weighing sweeping limits on AI-powered cryptography research, including requiring government security clearances for sensitive work. Google, OpenAI and Anthropic have already paused such research at the agency's request, the sources said.",
    "added": "2026-12-06T21:14:14Z",
-   "col": 0,
+   "col": 1,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50787397",
     "comments": 449
@@ -763,63 +757,50 @@
  },
  "meter": {
   "level": 3,
-  "score": 57,
-  "delta": 3,
+  "score": 53,
+  "delta": -4,
   "moves": [
    {
-    "d": 9,
-    "why": "BBC investigation: AI handed over STEP-BY-STEP instructions to BUIL...",
-    "id": "bbc-ai-pipe-bomb-investigation"
-   },
-   {
-    "d": -2,
-    "why": "BOARD MULLS ANOTHER DELAY",
-    "id": "semafor-nvidia-board-filing-delay"
+    "d": -1,
+    "why": "Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears ever...",
+    "id": "hill-blumenthal-nvidia-ballroom-pay-to-play"
    },
    {
     "d": -1,
-    "why": "Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of...",
-    "id": "register-claude-silent-overrides-preprint"
+    "why": "BBC investigation: AI handed over STEP-BY-STEP instructions to BUIL...",
+    "id": "bbc-ai-pipe-bomb-investigation"
    }
   ],
   "contrib": {
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.8,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.7,
    "reuters-lg-energy-hack-asia": 0.2,
-   "semafor-nvidia-board-filing-delay": 11.3,
+   "semafor-nvidia-board-filing-delay": 11.0,
    "cbs-nvidia-secret-agreement-beijing": 2.6,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": 1.0,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.2,
    "cnbc-nvidia-sinks-nasdaq-dec7": 0.1,
    "cbs-doj-alice-huang-fara": 0.1,
-   "semafor-rutte-nato-encryption": 5.0,
+   "semafor-rutte-nato-encryption": 4.7,
    "scmp-minimax-restricts-encryption": 0.4,
    "coindesk-binance-248k-btc-move": 0.1,
-   "mitr-pachocki-stopping-point": 1.4,
+   "mitr-pachocki-stopping-point": 1.3,
    "f24-amodei-global-pause-china": 0.2,
-   "ap-sipri-anduril-palantir-top100": 1.8,
+   "ap-sipri-anduril-palantir-top100": 1.7,
    "tc-openai-tumbler-ridge-dismiss": 0.3,
    "404-ags-apple-watch-listening": 0.3,
-   "cnbc-bitcoin-rebounds-oversold": -0.7,
+   "cnbc-bitcoin-rebounds-oversold": -0.6,
    "semafor-oracle-18b-loan-buyers": 0.2,
    "bbg-florida-pension-ai-concentration": 0.2,
-   "bbg-raskin-probes-spacex-qts-datacenters": 0.3,
-   "thr-terrifier-deepfake-claim-dismissed": 0.4,
-   "fortune-suleyman-2028-rsi": 1.3,
+   "bbg-raskin-probes-spacex-qts-datacenters": 0.2,
+   "thr-terrifier-deepfake-claim-dismissed": 0.3,
+   "fortune-suleyman-2028-rsi": 1.1,
    "fortune-cerebras-feldman-doomers": 0.4,
-   "bbg-openai-shooter-used-grok": 1.7,
-   "engadget-california-pause-frontier-ai-bills": 0.7,
-   "register-claude-silent-overrides-preprint": 6.3,
-   "bbc-ai-pipe-bomb-investigation": 8.9
+   "bbg-openai-shooter-used-grok": 1.4,
+   "engadget-california-pause-frontier-ai-bills": 0.6,
+   "register-claude-silent-overrides-preprint": 5.9,
+   "bbc-ai-pipe-bomb-investigation": 8.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-01T04:13:37Z",
-    "s": 71
-   },
-   {
-    "t": "2026-12-01T05:12:50Z",
-    "s": 70
-   },
    {
     "t": "2026-12-01T06:13:59Z",
     "s": 68
@@ -1487,23 +1468,19 @@
    {
     "t": "2026-12-08T04:12:54Z",
     "s": 57
+   },
+   {
+    "t": "2026-12-08T05:12:52Z",
+    "s": 53
    }
   ],
-  "at": "2026-12-08T04:12:54Z",
+  "at": "2026-12-08T05:12:52Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 1,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-01T04:13:37Z",
-     "s": 71
-    },
-    {
-     "t": "2026-12-01T05:12:50Z",
-     "s": 70
-    },
     {
      "t": "2026-12-01T06:13:59Z",
      "s": 68
@@ -2171,6 +2148,10 @@
     {
      "t": "2026-12-08T04:12:54Z",
      "s": 57
+    },
+    {
+     "t": "2026-12-08T05:12:52Z",
+     "s": 53
     }
    ],
    "drivers": [
@@ -2180,85 +2161,72 @@
      "text": "Nvidia board mulls another filing delay, Semafor says"
     },
     {
-     "d": 9,
+     "d": 8,
      "id": "bbc-ai-pipe-bomb-investigation",
      "text": "BBC: AI gave step-by-step pipe bomb instructions"
     },
     {
-     "d": -19,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-ags-apple-watch-listening": -0.1,
-   "ap-sipri-anduril-palantir-top100": -0.2,
-   "bbc-ai-pipe-bomb-investigation": 8.9,
-   "bbg-florida-pension-ai-concentration": -0.1,
-   "bbg-nvidia-board-sued-rehiring-huang": -0.1,
-   "bbg-openai-shooter-used-grok": -0.5,
+   "ap-sipri-anduril-palantir-top100": -0.1,
+   "bbc-ai-pipe-bomb-investigation": -0.6,
+   "bbg-openai-shooter-used-grok": -0.3,
    "bbg-raskin-probes-spacex-qts-datacenters": -0.1,
-   "bbg-taiex-tumbles-nvidia-review": -0.1,
-   "cbs-nvidia-secret-agreement-beijing": -0.2,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.2,
-   "engadget-california-pause-frontier-ai-bills": -0.2,
-   "f24-amodei-global-pause-china": -0.1,
-   "fortune-cerebras-feldman-doomers": -0.2,
-   "fortune-suleyman-2028-rsi": -0.4,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.1,
-   "mitr-pachocki-stopping-point": -0.3,
-   "nbc-tesla-spacex-merger-off": -0.1,
-   "register-claude-silent-overrides-preprint": -1.0,
-   "reuters-lg-energy-hack-asia": -0.1,
-   "scmp-minimax-restricts-encryption": -0.1,
-   "semafor-nvidia-board-filing-delay": -1.6,
-   "semafor-oracle-18b-loan-buyers": -0.1,
-   "semafor-rutte-nato-encryption": -0.8,
-   "tc-deepseek-mellanox-secret-deal": -0.1,
-   "tc-openai-tumbler-ridge-dismiss": -0.1,
+   "cnbc-bitcoin-rebounds-oversold": 0.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.1,
+   "engadget-california-pause-frontier-ai-bills": -0.1,
+   "fortune-suleyman-2028-rsi": -0.2,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.8,
+   "mitr-pachocki-stopping-point": -0.1,
+   "register-claude-silent-overrides-preprint": -0.4,
+   "semafor-nvidia-board-filing-delay": -0.3,
+   "semafor-rutte-nato-encryption": -0.3,
    "thr-terrifier-deepfake-claim-dismissed": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-ags-apple-watch-listening": 0.3,
-   "ap-sipri-anduril-palantir-top100": 1.8,
+   "ap-sipri-anduril-palantir-top100": 1.7,
    "axios-nsa-slow-down-ai": -0.2,
-   "bbc-ai-pipe-bomb-investigation": 8.9,
+   "bbc-ai-pipe-bomb-investigation": 8.3,
    "bbg-florida-pension-ai-concentration": 0.2,
-   "bbg-openai-shooter-used-grok": 1.7,
-   "bbg-raskin-probes-spacex-qts-datacenters": 0.3,
-   "bbg-softbank-credit-risk-2009": -4.0,
-   "bbg-taiex-tumbles-nvidia-review": -2.1,
-   "bleeping-artexpot-hack-back": -6.6,
-   "cbs-doj-alice-huang-fara": -10.3,
+   "bbg-openai-shooter-used-grok": 1.4,
+   "bbg-raskin-probes-spacex-qts-datacenters": 0.2,
+   "bbg-softbank-credit-risk-2009": -3.1,
+   "bbg-taiex-tumbles-nvidia-review": -1.8,
+   "bleeping-artexpot-hack-back": -5.7,
+   "cbs-doj-alice-huang-fara": -9.0,
    "cbs-nvidia-secret-agreement-beijing": 2.6,
-   "cnbc-bitcoin-rebounds-oversold": -0.7,
+   "cnbc-bitcoin-rebounds-oversold": -0.6,
    "cnbc-nvidia-sinks-nasdaq-dec7": 0.1,
-   "coindesk-binance-248k-btc-move": 0.1,
-   "coindesk-bviv-record-fear": -0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.8,
-   "engadget-california-pause-frontier-ai-bills": 0.7,
+   "coindesk-binance-248k-btc-move": -10.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.7,
+   "engadget-california-pause-frontier-ai-bills": 0.6,
    "f24-amodei-global-pause-china": 0.2,
    "fortune-cerebras-feldman-doomers": 0.4,
-   "fortune-suleyman-2028-rsi": 1.3,
+   "fortune-suleyman-2028-rsi": 1.1,
    "ft-uk-reynolds-no-frontier-tests": -0.1,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": 1.0,
-   "mitr-pachocki-stopping-point": 1.4,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.2,
+   "mitr-pachocki-stopping-point": 1.3,
    "nbc-mtp-warren-huang-lying": -0.1,
-   "nyt-ai-toys-still-sold": -0.3,
-   "politico-msft-dutch-dc-palestinians": -5.0,
-   "register-claude-silent-overrides-preprint": 6.3,
+   "nyt-ai-toys-still-sold": -0.2,
+   "politico-msft-dutch-dc-palestinians": -3.9,
+   "register-claude-silent-overrides-preprint": 5.9,
    "reuters-lg-energy-hack-asia": 0.2,
-   "reuters-nsa-crypto-clearances": -4.6,
+   "reuters-nsa-crypto-clearances": -1.0,
    "scmp-minimax-restricts-encryption": 0.4,
-   "semafor-alpert-pangram-columns": -1.3,
-   "semafor-nvidia-board-filing-delay": 11.3,
+   "semafor-alpert-pangram-columns": -1.0,
+   "semafor-nvidia-board-filing-delay": 11.0,
    "semafor-oracle-18b-loan-buyers": 0.2,
-   "semafor-rutte-nato-encryption": 5.0,
+   "semafor-rutte-nato-encryption": 4.7,
    "tc-openai-tumbler-ridge-dismiss": 0.3,
-   "theblock-ef-bn254-tornado": -0.8,
-   "thr-terrifier-deepfake-claim-dismissed": 0.4
+   "theblock-ef-bn254-tornado": -0.3,
+   "thr-terrifier-deepfake-claim-dismissed": 0.3
   }
  },
  "state": {
@@ -2409,26 +2377,26 @@
    ]
   },
   "crypto": {
-   "asOf": "22:13 ET",
+   "asOf": "00:12 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46576.0,
-     "chg": -0.86
+     "price": 47230.0,
+     "chg": -0.87
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1425.2,
-     "chg": -2.68
+     "price": 1443.41,
+     "chg": -3.12
     }
    ]
   },
   "deals": {
-   "asOf": "Dec 7",
+   "asOf": "Dec 8",
    "total": "$1.33 trillion",
    "count": 27,
    "since": "Jan 6",
@@ -2486,7 +2454,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Dec 7",
+   "asOf": "Dec 8",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -2577,5 +2545,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-08T05:18:00Z"
+ "next": "2026-12-08T06:18:00Z"
 }
