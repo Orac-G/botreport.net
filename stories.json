@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-08T06:14:07Z",
+ "updated": "2026-12-08T07:13:23Z",
  "stories": [
+  {
+   "id": "guardian-nyt-sues-spacexsi-grok",
+   "cat": "politics",
+   "h": "New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECITES Times content VERBATIM'",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "t": "2026-12-08T07:11:41Z",
+   "red": true,
+   "top": true,
+   "card": "NYT sues Musk's SpaceXSI for billions over Grok",
+   "tldr": "The New York Times sued SpaceXSI, the Musk company behind Grok, in San Francisco federal court, alleging it used millions of Times articles without permission to train the chatbot. The suit seeks billions of dollars in damages and says Grok \"recites Times content verbatim\"; SpaceXSI did not immediately respond.",
+   "added": "2026-12-08T07:16:44Z"
+  },
   {
    "id": "theblock-nyt-anthropic-ecc-attack",
    "cat": "tech",
@@ -321,18 +334,6 @@
    "col": 1
   },
   {
-   "id": "404-ags-apple-watch-listening",
-   "cat": "tech",
-   "h": "State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire contacts Apple",
-   "src": "404 Media",
-   "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
-   "t": "2026-12-07T16:13:32Z",
-   "tldr": "New Hampshire's Justice Department is reviewing the Apple Watch's Live Rewind and Siri Recap features, which constantly listen and transcribe nearby speech, and has contacted Apple, 404 Media reports. Illinois's attorney general's office encouraged affected consumers to file complaints.",
-   "card": "State AGs probe Apple Watch's always-listening AI",
-   "added": "2026-12-07T16:13:53Z",
-   "col": 1
-  },
-  {
    "id": "f24-amodei-global-pause-china",
    "cat": "politics",
    "h": "Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...",
@@ -420,19 +421,6 @@
    "col": 2
   },
   {
-   "id": "euronews-altman-gov-drive-crypto",
-   "cat": "politics",
-   "h": "Altman: on AI codebreaking, Washington is 'GOING TO DRIVE THIS ONE'... government decides 'WHO SEES WHAT, WHEN'",
-   "src": "Euronews (AFP)",
-   "url": "https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security",
-   "t": "2026-12-07T11:11:38Z",
-   "saga": "crypto-break",
-   "tldr": "OpenAI CEO Sam Altman said on The a16z Show that the U.S. government wants to oversee AI companies' cryptography work and will decide \"who sees what, when,\" AFP reports. He expects math-capable models to find serious flaws in current cryptography but knows of no impending crisis.",
-   "card": "Altman: Washington will 'drive' AI codebreaking work",
-   "added": "2026-12-07T11:13:33Z",
-   "col": 0
-  },
-  {
    "id": "scmp-minimax-restricts-encryption",
    "cat": "tech",
    "h": "China's MiniMax CURBS its newest AI, DELAYS open-sourcing it amid ENCRYPTION fears...",
@@ -453,10 +441,10 @@
    "src": "NBC News",
    "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
    "t": "2026-12-07T12:20:00Z",
-   "top": true,
    "tldr": "Tesla said in an SEC filing that its talks to combine with SpaceX have ended because the two companies' special committees were unable to reach agreement on terms, NBC News reports. The deal would have been the largest corporate combination ever; Tesla shares fell 10% on the news.",
    "card": "Musk's Tesla-SpaceX megamerger collapses",
-   "added": "2026-12-07T12:14:44Z"
+   "added": "2026-12-07T12:14:44Z",
+   "col": 1
   },
   {
    "id": "reuters-lg-energy-hack-asia",
@@ -770,54 +758,54 @@
   "day": "2026-12-07"
  },
  "meter": {
-  "level": 3,
-  "score": 55,
-  "delta": 2,
+  "level": 4,
+  "score": 60,
+  "delta": 5,
   "moves": [
    {
-    "d": 13,
+    "d": 12,
+    "why": "New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECI...",
+    "id": "guardian-nyt-sues-spacexsi-grok"
+   },
+   {
+    "d": -2,
     "why": "NYT: Anthropic found a 'SERIOUS MATHEMATICAL ATTACK' on internet en...",
     "id": "theblock-nyt-anthropic-ecc-attack"
    },
    {
-    "d": -11,
-    "why": "BOARD MULLS ANOTHER DELAY",
-    "id": "semafor-nvidia-board-filing-delay"
-   },
-   {
-    "d": 7,
-    "why": "Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHI...",
-    "id": "cbs-nvidia-secret-agreement-beijing"
+    "d": -1,
+    "why": "BBC investigation: AI handed over STEP-BY-STEP instructions to BUIL...",
+    "id": "bbc-ai-pipe-bomb-investigation"
    }
   ],
   "contrib": {
-   "cbs-nvidia-secret-agreement-beijing": 9.8,
-   "register-korea-ai-datacenter-nvidia-driver": 1.4,
-   "semafor-nvidia-board-filing-delay": 0.3,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.2,
+   "cbs-nvidia-secret-agreement-beijing": 8.8,
+   "register-korea-ai-datacenter-nvidia-driver": 1.0,
+   "semafor-nvidia-board-filing-delay": 0.2,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.1,
    "cnbc-nvidia-sinks-nasdaq-dec7": 0.1,
-   "theblock-nyt-anthropic-ecc-attack": 12.6,
-   "semafor-rutte-nato-encryption": 1.0,
+   "theblock-nyt-anthropic-ecc-attack": 10.5,
+   "semafor-rutte-nato-encryption": 0.8,
    "scmp-minimax-restricts-encryption": 0.1,
-   "coindesk-binance-248k-btc-move": 0.1,
-   "mitr-pachocki-stopping-point": 1.1,
+   "mitr-pachocki-stopping-point": 0.9,
    "f24-amodei-global-pause-china": 0.2,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.4,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.2,
    "reuters-lg-energy-hack-asia": 0.2,
-   "ap-sipri-anduril-palantir-top100": 1.4,
+   "ap-sipri-anduril-palantir-top100": 1.2,
    "tc-openai-tumbler-ridge-dismiss": 0.2,
    "404-ags-apple-watch-listening": 0.2,
-   "cnbc-bitcoin-rebounds-oversold": -0.6,
+   "cnbc-bitcoin-rebounds-oversold": -0.5,
    "semafor-oracle-18b-loan-buyers": 0.1,
    "bbg-florida-pension-ai-concentration": 0.1,
-   "bbg-raskin-probes-spacex-qts-datacenters": 0.2,
+   "bbg-raskin-probes-spacex-qts-datacenters": 0.1,
    "thr-terrifier-deepfake-claim-dismissed": 0.2,
-   "fortune-suleyman-2028-rsi": 0.8,
-   "fortune-cerebras-feldman-doomers": 0.3,
-   "bbg-openai-shooter-used-grok": 1.1,
-   "engadget-california-pause-frontier-ai-bills": 0.4,
-   "register-claude-silent-overrides-preprint": 5.1,
-   "bbc-ai-pipe-bomb-investigation": 7.1
+   "fortune-suleyman-2028-rsi": 0.6,
+   "fortune-cerebras-feldman-doomers": 0.2,
+   "bbg-openai-shooter-used-grok": 0.8,
+   "engadget-california-pause-frontier-ai-bills": 0.3,
+   "register-claude-silent-overrides-preprint": 4.2,
+   "bbc-ai-pipe-bomb-investigation": 5.9,
+   "guardian-nyt-sues-spacexsi-grok": 11.7
   },
   "lastAdjust": 0,
   "history": [
@@ -1492,13 +1480,17 @@
    {
     "t": "2026-12-08T06:14:07Z",
     "s": 55
+   },
+   {
+    "t": "2026-12-08T07:13:23Z",
+    "s": 60
    }
   ],
-  "at": "2026-12-08T06:14:07Z",
+  "at": "2026-12-08T07:13:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 3,
+   "delta": 15,
    "period": "in 24 hours",
    "line": [
     {
@@ -2172,89 +2164,91 @@
     {
      "t": "2026-12-08T06:14:07Z",
      "s": 55
+    },
+    {
+     "t": "2026-12-08T07:13:23Z",
+     "s": 60
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 12,
+     "id": "guardian-nyt-sues-spacexsi-grok",
+     "text": "NYT sues Musk's SpaceXSI for billions over Grok"
+    },
+    {
+     "d": 10,
      "id": "theblock-nyt-anthropic-ecc-attack",
      "text": "NYT: Anthropic found a 'serious' encryption attack in October"
     },
     {
-     "d": 10,
-     "id": "cbs-nvidia-secret-agreement-beijing",
-     "text": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China"
-    },
-    {
-     "d": -20,
+     "d": -7,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-ags-apple-watch-listening": -0.1,
-   "ap-sipri-anduril-palantir-top100": -0.3,
+   "ap-sipri-anduril-palantir-top100": -0.2,
    "bbc-ai-pipe-bomb-investigation": -1.2,
-   "bbg-florida-pension-ai-concentration": -0.1,
    "bbg-openai-shooter-used-grok": -0.3,
-   "cbs-doj-alice-huang-fara": -0.1,
-   "cbs-nvidia-secret-agreement-beijing": 7.2,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.3,
-   "engadget-california-pause-frontier-ai-bills": -0.2,
+   "bbg-raskin-probes-spacex-qts-datacenters": -0.1,
+   "cbs-nvidia-secret-agreement-beijing": -1.0,
+   "cnbc-bitcoin-rebounds-oversold": 0.1,
+   "coindesk-binance-248k-btc-move": -0.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.2,
+   "engadget-california-pause-frontier-ai-bills": -0.1,
    "fortune-cerebras-feldman-doomers": -0.1,
-   "fortune-suleyman-2028-rsi": -0.3,
+   "fortune-suleyman-2028-rsi": -0.2,
+   "guardian-nyt-sues-spacexsi-grok": 11.7,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.1,
    "mitr-pachocki-stopping-point": -0.2,
-   "register-claude-silent-overrides-preprint": -0.8,
-   "register-korea-ai-datacenter-nvidia-driver": 1.4,
-   "scmp-minimax-restricts-encryption": -0.3,
-   "semafor-nvidia-board-filing-delay": -10.7,
-   "semafor-oracle-18b-loan-buyers": -0.1,
-   "semafor-rutte-nato-encryption": -3.7,
-   "tc-openai-tumbler-ridge-dismiss": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": 12.6,
-   "thr-terrifier-deepfake-claim-dismissed": -0.1
+   "register-claude-silent-overrides-preprint": -0.9,
+   "register-korea-ai-datacenter-nvidia-driver": -0.4,
+   "semafor-nvidia-board-filing-delay": -0.1,
+   "semafor-rutte-nato-encryption": -0.2,
+   "theblock-nyt-anthropic-ecc-attack": -2.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-ags-apple-watch-listening": 0.2,
-   "ap-sipri-anduril-palantir-top100": 1.4,
+   "ap-sipri-anduril-palantir-top100": 1.2,
    "axios-nsa-slow-down-ai": -0.2,
-   "bbc-ai-pipe-bomb-investigation": 7.1,
+   "bbc-ai-pipe-bomb-investigation": 5.9,
    "bbg-florida-pension-ai-concentration": 0.1,
-   "bbg-openai-shooter-used-grok": 1.1,
-   "bbg-raskin-probes-spacex-qts-datacenters": 0.2,
-   "bbg-softbank-credit-risk-2009": -2.6,
-   "bbg-taiex-tumbles-nvidia-review": -1.7,
-   "bleeping-artexpot-hack-back": -5.3,
-   "cbs-doj-alice-huang-fara": -8.5,
-   "cbs-nvidia-secret-agreement-beijing": 9.8,
-   "cnbc-bitcoin-rebounds-oversold": -0.6,
+   "bbg-openai-shooter-used-grok": 0.8,
+   "bbg-raskin-probes-spacex-qts-datacenters": 0.1,
+   "bbg-softbank-credit-risk-2009": -2.1,
+   "bbg-taiex-tumbles-nvidia-review": -1.5,
+   "bleeping-artexpot-hack-back": -4.9,
+   "cbs-doj-alice-huang-fara": -7.7,
+   "cbs-nvidia-secret-agreement-beijing": 8.8,
+   "cnbc-bitcoin-rebounds-oversold": -0.5,
    "cnbc-nvidia-sinks-nasdaq-dec7": 0.1,
-   "coindesk-binance-248k-btc-move": -9.4,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.4,
-   "engadget-california-pause-frontier-ai-bills": 0.4,
+   "coindesk-binance-248k-btc-move": -8.7,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": 1.2,
+   "engadget-california-pause-frontier-ai-bills": 0.3,
    "f24-amodei-global-pause-china": 0.2,
-   "fortune-cerebras-feldman-doomers": 0.3,
-   "fortune-suleyman-2028-rsi": 0.8,
-   "ft-uk-reynolds-no-frontier-tests": -0.1,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.2,
-   "mitr-pachocki-stopping-point": 1.1,
+   "fortune-cerebras-feldman-doomers": 0.2,
+   "fortune-suleyman-2028-rsi": 0.6,
+   "guardian-nyt-sues-spacexsi-grok": 11.7,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": 0.1,
+   "kh-samsung-modexus-15b": -2.2,
+   "mitr-pachocki-stopping-point": 0.9,
    "nbc-mtp-warren-huang-lying": -0.1,
-   "nyt-ai-toys-still-sold": -0.2,
-   "politico-msft-dutch-dc-palestinians": -3.2,
-   "register-claude-silent-overrides-preprint": 5.1,
-   "register-korea-ai-datacenter-nvidia-driver": 1.4,
+   "politico-msft-dutch-dc-palestinians": -2.6,
+   "register-claude-silent-overrides-preprint": 4.2,
+   "register-korea-ai-datacenter-nvidia-driver": 1.0,
    "reuters-lg-energy-hack-asia": 0.2,
    "reuters-nsa-crypto-clearances": -0.9,
    "scmp-minimax-restricts-encryption": 0.1,
-   "semafor-alpert-pangram-columns": -0.9,
-   "semafor-nvidia-board-filing-delay": 0.3,
+   "semafor-alpert-pangram-columns": -0.7,
+   "semafor-nvidia-board-filing-delay": 0.2,
    "semafor-oracle-18b-loan-buyers": 0.1,
-   "semafor-rutte-nato-encryption": 1.0,
+   "semafor-rutte-nato-encryption": 0.8,
    "tc-openai-tumbler-ridge-dismiss": 0.2,
-   "theblock-ef-bn254-tornado": -0.3,
-   "theblock-nyt-anthropic-ecc-attack": 12.6,
+   "theblock-ef-bn254-tornado": -0.2,
+   "theblock-nyt-anthropic-ecc-attack": 10.5,
    "thr-terrifier-deepfake-claim-dismissed": 0.2
   }
  },
@@ -2406,21 +2400,21 @@
    ]
   },
   "crypto": {
-   "asOf": "00:12 ET",
+   "asOf": "02:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47230.0,
-     "chg": -0.87
+     "price": 47486.0,
+     "chg": -1.4
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1443.41,
-     "chg": -3.12
+     "price": 1444.83,
+     "chg": -3.26
     }
    ]
   },
@@ -2528,8 +2522,28 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "18:20 ET",
+   "asOf": "02:13 ET",
    "items": [
+    {
+     "key": "pm:largest-company-end-of-december-2026",
+     "q": "Largest Company end of December 2026?",
+     "lead": "Apple",
+     "p": 98,
+     "chg": 1,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
+     "v24": 110716
+    },
+    {
+     "key": "pm:anthropic-announces-bankruptcy-by",
+     "q": "Anthropic announces bankruptcy by...?",
+     "lead": "Dec 31, 2029",
+     "p": 20,
+     "chg": null,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
+     "v24": 109636
+    },
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
@@ -2538,41 +2552,21 @@
      "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-     "v24": 109267
+     "v24": 97693
     },
     {
-     "key": "pm:largest-company-end-of-december-2026",
-     "q": "Largest Company end of December 2026?",
-     "lead": "Apple",
-     "p": 98,
-     "chg": 2,
+     "key": "pm:ai-bubble-burst-by",
+     "q": "AI bubble burst by...?",
+     "lead": "Jun 30, 2027",
+     "p": 57,
+     "chg": 11,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-     "v24": 53708
-    },
-    {
-     "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
-     "q": "Cloudflare CEO's encryption warning: what was found?",
-     "lead": "Elliptic-curve weakness",
-     "p": 50,
-     "chg": -3,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-     "v24": 48590
-    },
-    {
-     "key": "pm:will-rsa-2048-be-factored-by",
-     "q": "Will the RSA-2048 challenge number be factored by...?",
-     "lead": "Dec 31, 2028",
-     "p": 24,
-     "chg": null,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/will-rsa-2048-be-factored-by",
-     "v24": 45206
+     "url": "https://polymarket.com/event/ai-bubble-burst-by",
+     "v24": 43853
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-08T07:18:00Z"
+ "next": "2026-12-08T08:18:00Z"
 }

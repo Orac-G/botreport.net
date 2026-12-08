@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 01:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Tuesday, December 8, 2026, 01:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECITES Times content VERBATIM'](https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement) (The Guardian)
 - [BBC investigation: AI handed over STEP-BY-STEP instructions to BUILD and DETONATE a PIPE BOMB...](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo) (BBC)
 - [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
 - [NATO's Rutte: alliance ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances](https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances) (Semafor)
-- [Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK](https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248) (NBC News)
 
 ## All stories (newest first)
 
@@ -40,7 +40,6 @@ Updated Tuesday, December 8, 2026, 01:14 ET. Every headline links to the origina
 - [Bitcoin BOUNCES 7% off its AI-scare LOW of $40,900... its MOST OVERSOLD reading ON RECORD, strategist says](https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html) (CNBC)
 - [Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs) (Bloomberg)
 - [OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) (TechCrunch)
-- [State AGs probe Apple Watch's ALWAYS-LISTENING AI... New Hampshire contacts Apple](https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/) (404 Media)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
 - [NYT: Huang SHELTERED Nvidia shares worth TENS OF BILLIONS in vehicles designed to AVOID ESTATE TAXES...](https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html) (New York Times)
 - [Ben Thompson: Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization](https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/) (Stratechery · Opinion)
@@ -48,7 +47,7 @@ Updated Tuesday, December 8, 2026, 01:14 ET. Every headline links to the origina
 - [One hacker armed with OPEN-SOURCE AI breached THREE companies in FIVE DAYS, CrowdStrike says...](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/) (CyberScoop · Company claim)
 - [China's MiniMax CURBS its newest AI, DELAYS open-sourcing it amid ENCRYPTION fears...](https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head) (South China Morning Post)
 - [OpenAI's top scientist: 'We must establish a STOPPING POINT'... fears an AI 'ARMS RACE'](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
-- [Altman: on AI codebreaking, Washington is 'GOING TO DRIVE THIS ONE'... government decides 'WHO SEES WHAT, WHEN'](https://www.euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security) (Euronews (AFP))
+- [Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK](https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248) (NBC News)
 - [Times analysis: DOZENS of Southeast Asian AI data centers have DEEP TIES to CHINA... many backed by BILLIONS in American money...](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) (New York Times · Analysis)
 - [Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...](https://www.france24.com/en/live-news/20261207-anthropic-boss-backs-global-ai-pause-if-china-included) (AFP (France 24))
 - [Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED... as Asia Inc struggles against AI-ENABLED HACKS, Reuters says](https://whbl.com/2026/12/06/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans/) (Reuters (via WHBL))
@@ -74,15 +73,15 @@ Updated Tuesday, December 8, 2026, 01:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 15 in 24 hours.**
 
 What moved it:
 
-- NYT: Anthropic found a 'serious' encryption attack in October (+13)
-- CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China (+10)
-- Older stories cooling off (-20)
+- NYT sues Musk's SpaceXSI for billions over Grok (+12)
+- NYT: Anthropic found a 'serious' encryption attack in October (+10)
+- Older stories cooling off (-7)
 
-Last 24 hours: 54 at 04:14 ET, 52 at 07:14 ET, 60 at 10:13 ET, 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET, 55 at 01:14 ET.
+Last 24 hours: 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET, 60 at 11:13 ET, 61 at 14:15 ET, 55 at 17:13 ET, 52 at 20:14 ET, 57 at 23:12 ET, 60 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
