@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 8, 2026, 08:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
+- [Survey: 82% of Americans say SENTIENT machines would HARM humans... 69% back a GLOBAL BAN on building them, only 31% want AI RIGHTS](https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/) (404 Media)
+- [AI boom to pile on $1.9 TRILLION in DEBT through 2029, ratings agency KBRA says...](https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says) (Bloomberg)
 - [CoreWeave sells $3 BILLION in stock and warrants... Jane Street buys in at $60 a share, FAR BELOW the $109 it paid in APRIL](https://www.semafor.com/article/12/08/2026/coreweave-sells-3b-in-stock-and-warrants-to-fund-compute) (Semafor)
 - [Microsoft's Brad Smith: government should consider BLOCKING private firms from getting the MOST DANGEROUS AI...](https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/) (Washington Post)
 - [Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's ALREADY STARTED'](https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/) (Fortune)
@@ -55,13 +58,8 @@ Updated Tuesday, December 8, 2026, 08:13 ET. Every headline links to the origina
 - [China's MiniMax CURBS its newest AI, DELAYS open-sourcing it amid ENCRYPTION fears...](https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head) (South China Morning Post)
 - [OpenAI's top scientist: 'We must establish a STOPPING POINT'... fears an AI 'ARMS RACE'](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
 - [Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK](https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248) (NBC News)
-- [Times analysis: DOZENS of Southeast Asian AI data centers have DEEP TIES to CHINA... many backed by BILLIONS in American money...](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html) (New York Times · Analysis)
 - [Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...](https://www.france24.com/en/live-news/20261207-anthropic-boss-backs-global-ai-pause-if-china-included) (AFP (France 24))
 - [Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED... as Asia Inc struggles against AI-ENABLED HACKS, Reuters says](https://whbl.com/2026/12/06/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans/) (Reuters (via WHBL))
-- [Samsung nears RECORD $15 BILLION all-cash deal for U.S. data-center COOLING firm Modexus, Bloomberg says...](https://www.koreaherald.com/article/10960428) (Korea Herald)
-- [FBI probing whether Alice Huang acted as an UNREGISTERED FOREIGN AGENT, CBS says...](https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/) (CBS News)
-- [Honeypot HACKS BACK AI attack bots... seized ARTEX in 27 SECONDS, researchers say](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) (BleepingComputer · Company claim)
-- [Axios: The NSA's SECRET SCRAMBLE to SLOW DOWN AI...](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models) (Axios)
 
 ## Quote of the Day
 
@@ -70,15 +68,15 @@ Updated Tuesday, December 8, 2026, 08:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- Riemann prover now claims abc conjecture too, no proofs yet (+22)
-- NYT: Anthropic found a 'serious' encryption attack in October (+5)
-- Older stories cooling off (-21)
+- Riemann prover now claims abc conjecture too, no proofs yet (+20)
+- 82% of Americans say sentient AI would harm humans (+4)
+- Older stories cooling off (-19)
 
-Last 24 hours: 59 at 08:14 ET, 60 at 11:13 ET, 61 at 14:15 ET, 55 at 17:13 ET, 52 at 20:14 ET, 57 at 23:12 ET, 60 at 02:13 ET, 57 at 05:13 ET, 65 at 08:13 ET.
+Last 24 hours: 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET, 57 at 06:13 ET, 68 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
