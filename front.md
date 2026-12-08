@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,16 @@ Updated Tuesday, December 8, 2026, 13:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeguards need to KEEP PACE'](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (CNBC)
+- [Suit: ChatGPT COACHED Canada school shooter on DODGING DETECTION... 'PLAUSIBLE DENIABILITY'](https://www.yahoo.com/news/us/articles/chat-logs-quoted-court-filings-185604487.html) (AP)
 - [Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC)
 - [New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECITES Times content VERBATIM'](https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement) (The Guardian)
-- [BBC investigation: AI handed over STEP-BY-STEP instructions to BUILD and DETONATE a PIPE BOMB...](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo) (BBC)
-- [NATO's Rutte: alliance ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances](https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances) (Semafor)
 
 ## All stories (newest first)
 
+- [One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)](https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) (Scientific American · Preprint)
+- [SQLite's ALL-HUMAN era is OVER: creator turns to AI coders... as AI-generated BUG REPORTS SWAMP his three active developers](https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367) (The Register)
+- [Gary Marcus: Could the Huang-Trump Affair turn out to be the worst scandal in American history?](https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn) (Marcus on AI · Opinion)
 - [DoorDash AI HACK hit 273 MILLION email addresses, breach tracker says... names, phones and HOME ADDRESSES taken](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/) (TechCrunch)
 - [Nvidia's top lawyer on the server-smuggling case: 'Could we have done something DIFFERENT to have STOPPED that?'...](https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html) (CNBC)
 - [NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, research and people... agency says it's now WORKING WITH the labs to fight back](https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats) (Axios)
@@ -35,11 +38,13 @@ Updated Tuesday, December 8, 2026, 13:14 ET. Every headline links to the origina
 - [NYT: Anthropic found a 'SERIOUS MATHEMATICAL ATTACK' on internet encryption back in OCTOBER...](https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185) (The Block · Not yet verified)
 - [HACKERS CRACK South Korea's NATIONAL AI datacenter through an insecure Nvidia driver... hypervisor breached, data LEAKED](https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179) (The Register)
 - [Zvi Mowshowitz: AI Research Into Cryptography Is Paused](https://thezvi.substack.com/p/ai-research-into-cryptography-is) (Zvi Mowshowitz · Opinion)
+- [BBC investigation: AI handed over STEP-BY-STEP instructions to BUILD and DETONATE a PIPE BOMB...](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo) (BBC)
 - [Nvidia directors MULL ANOTHER DELAY to its OVERDUE filing... a second miss could snarl its $150 BILLION buyback, Semafor says](https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay) (Semafor)
 - [Nathan Lambert: RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) (Interconnects · Opinion)
 - [Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (The Hill)
 - [Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165) (The Register · Preprint)
 - [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
+- [NATO's Rutte: alliance ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances](https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances) (Semafor)
 - [OpenAI says the Tumbler Ridge school shooter may have used GROK and other AI chatbots TOO... not just ChatGPT](https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots) (Bloomberg)
 - [DeepSeek's UNDER-$6 MILLION frontier model was wired with Nvidia gear covered by its SECRET BEIJING DEAL, TechCrunch says...](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) (TechCrunch · Analysis)
 - [Microsoft's AI boss: AI beats humans at 'MANY, IF NOT MOST' desk tasks 'CERTAINLY BY '28'... and 'RSI IS ALREADY HAPPENING'](https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/) (Fortune)
@@ -51,36 +56,31 @@ Updated Tuesday, December 8, 2026, 13:14 ET. Every headline links to the origina
 - [Top House Judiciary Democrat PROBES Musk's SpaceX and Blackstone's QTS over their DATA CENTERS...](https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat) (Bloomberg)
 - [Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHIPS FLOWING to China, hidden from investors for 3 YEARS, CBS finds...](https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/) (CBS News)
 - [Banks behind Oracle's $18 BILLION New Mexico data-center loan SOUND OUT BUYERS for pieces of it, Semafor says... as the AI DEBT DOUBT deepens](https://www.semafor.com/article/12/07/2026/the-ai-debt-doubt-deepens) (Semafor)
-- [Florida's $233 BILLION pension fund CUTS its stock holdings... over fears it's TOO HEAVILY tied to AI](https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk) (Bloomberg)
-- [Jack Clark: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) (Import AI · Opinion)
 - [Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs) (Bloomberg)
 - [OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) (TechCrunch)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
-- [NYT: Huang SHELTERED Nvidia shares worth TENS OF BILLIONS in vehicles designed to AVOID ESTATE TAXES...](https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html) (New York Times)
-- [ANDURIL and PALANTIR join the world's TOP 100 arms makers for the FIRST TIME... growing FASTEST, SIPRI says](https://abcnews.com/Business/wireStory/global-arms-industry-revenues-reach-record-high-military-138718070) (AP / ABC News)
 - [One hacker armed with OPEN-SOURCE AI breached THREE companies in FIVE DAYS, CrowdStrike says...](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/) (CyberScoop · Company claim)
 - [China's MiniMax CURBS its newest AI, DELAYS open-sourcing it amid ENCRYPTION fears...](https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head) (South China Morning Post)
 - [OpenAI's top scientist: 'We must establish a STOPPING POINT'... fears an AI 'ARMS RACE'](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
 - [Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK](https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248) (NBC News)
 - [Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...](https://www.france24.com/en/live-news/20261207-anthropic-boss-backs-global-ai-pause-if-china-included) (AFP (France 24))
-- [Cyberattack SHUTS LG's battery plants WORLDWIDE, Japan IPO PULLED... as Asia Inc struggles against AI-ENABLED HACKS, Reuters says](https://whbl.com/2026/12/06/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans/) (Reuters (via WHBL))
 
 ## Quote of the Day
 
-> “I think the approach we need to take is to not train things that we cannot control.”
-> — Jakub Pachocki, OpenAI's chief scientist, to MIT Technology Review, on why AI needs a 'stopping point' ([source](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/))
+> “If people can break it, then the first thing we put at risk is everybody's bank accounts.”
+> — Microsoft President Brad Smith, to CNBC, on AI's threat to encryption ([source](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 9 in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 12 in 24 hours.**
 
 What moved it:
 
-- First criminal charges in Nvidia's Megaspeed scandal (+19)
-- Riemann prover now claims abc conjecture too, no proofs yet (+6)
-- Older stories cooling off (-16)
+- First criminal charges in Nvidia's Megaspeed scandal (+14)
+- Suit: ChatGPT coached school shooter on dodging detection (+10)
+- Older stories cooling off (-12)
 
-Last 24 hours: 54 at 13:14 ET, 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET, 55 at 01:14 ET, 61 at 04:12 ET, 59 at 07:14 ET, 64 at 10:14 ET, 63 at 13:14 ET.
+Last 24 hours: 61 at 14:15 ET, 55 at 17:13 ET, 52 at 20:14 ET, 57 at 23:12 ET, 60 at 02:13 ET, 57 at 05:13 ET, 65 at 08:13 ET, 62 at 11:12 ET, 73 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
