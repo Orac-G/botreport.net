@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-08T16:12:55Z",
+ "updated": "2026-12-08T17:14:00Z",
  "stories": [
+  {
+   "id": "tc-megaspeed-indictment-nvidia-servers",
+   "cat": "politics",
+   "h": "FIRST CRIMINAL CHARGES in the Megaspeed scandal: feds accuse 3 men of funneling $2.5 BILLION in Nvidia-powered servers toward CHINA...",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "t": "2026-12-08T17:13:53Z",
+   "lead": true,
+   "red": true,
+   "group": "huang-hearing",
+   "saga": "huang",
+   "stack": [
+    "cnbc-teter-could-we-have-stopped-it",
+    "semafor-nvidia-board-filing-delay"
+   ],
+   "img": {
+    "src": "img/nvidia-dgx-b200.jpg",
+    "alt": "An Nvidia HGX B200 board with eight GPUs",
+    "credit": "Pokiiri / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg"
+   },
+   "card": "First criminal charges in Nvidia's Megaspeed scandal",
+   "tldr": "Federal prosecutors in New York unsealed an indictment charging Shuwei Shao, who worked on Megaspeed's behalf, and two others with export-control, smuggling and fraud conspiracies over roughly $2.5 billion in servers with Nvidia GPUs allegedly bound for China. No one at Nvidia or Megaspeed is charged.",
+   "added": "2026-12-08T17:14:07Z"
+  },
+  {
+   "id": "cnbc-teter-could-we-have-stopped-it",
+   "cat": "business",
+   "h": "Nvidia's top lawyer on the server-smuggling case: 'Could we have done something DIFFERENT to have STOPPED that?'...",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+   "t": "2026-12-08T17:13:53Z",
+   "group": "huang-hearing",
+   "saga": "huang",
+   "shout": "NVIDIA LAWYER: COULD WE HAVE STOPPED IT?",
+   "card": "Nvidia's lawyer: could we have stopped the smuggling?",
+   "tldr": "Nvidia general counsel Tim Teter told House committees Nvidia blocked several prospective Supermicro deals after checking who would buy the servers, CNBC reports. On the case against Supermicro co-founder Wally Liaw, who has pleaded not guilty, he asked whether Nvidia could have done something different to stop it.",
+   "added": "2026-12-08T17:14:07Z"
+  },
+  {
+   "id": "axios-nsa-ai-labs-foreign-spies",
+   "cat": "politics",
+   "h": "NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, research and people... agency says it's now WORKING WITH the labs to fight back",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
+   "t": "2026-12-08T17:13:53Z",
+   "card": "NSA: foreign spies are targeting AI labs",
+   "notldr": "Axios page blocked (403); ran from the feed text under the blocked-page rule",
+   "col": 1,
+   "added": "2026-12-08T17:14:07Z"
+  },
   {
    "id": "register-benchmark-gag-clauses",
    "cat": "tech",
@@ -54,10 +105,8 @@
   {
    "id": "sciam-alpoge-abc-claims",
    "cat": "tech",
-   "lead": true,
    "red": true,
    "h": "Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet",
-   "sub": "Levent Alp\u00f6ge says he leaned heavily on Claude; MIT's Andrew Sutherland: 'Until we have proofs, these should all be regarded as unverified claims'",
    "src": "Scientific American",
    "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/",
    "t": "2026-12-08T13:13:45Z",
@@ -70,7 +119,8 @@
    },
    "card": "Riemann prover now claims abc conjecture too, no proofs yet",
    "tldr": "Levent Alp\u00f6ge, the Anthropic mathematician behind November's Claude-aided Riemann proof, said in an X post that he and a colleague have settled famous number theory problems including the abc conjecture, Scientific American reports. He has not released the proofs, and mathematicians say the claims remain unverified until he does.",
-   "added": "2026-12-08T13:14:03Z"
+   "added": "2026-12-08T13:14:03Z",
+   "col": 0
   },
   {
    "id": "semafor-coreweave-3b-jane-street",
@@ -228,7 +278,7 @@
    "card": "Nvidia board mulls another filing delay, Semafor says",
    "tldr": "Some Nvidia directors would rather take more time than meet the deadline for its delayed quarterly filing, Semafor reports, citing people familiar with the matter; the finance team expects to finish it Wednesday. Missing the extension would leave Nvidia out of SEC compliance and could complicate its $150 billion buyback.",
    "added": "2026-12-08T03:18:25Z",
-   "col": 0
+   "shout": "BOARD MULLS ANOTHER FILING DELAY"
   },
   {
    "id": "hill-blumenthal-nvidia-ballroom-pay-to-play",
@@ -387,12 +437,6 @@
    "card": "Vance: Huang told he's not under DOJ probe 'and he hasn't been'",
    "tldr": "Vice President JD Vance said at a Washington press conference that Jensen Huang was only told he is not under Justice Department investigation, \"and he hasn't been.\" He urged Congress to strengthen chip export controls, which he said the administration enforces \"very aggressively,\" CNBC reports.",
    "col": 0,
-   "img": {
-    "src": "img/jd-vance.jpg",
-    "alt": "Vice President JD Vance, official portrait",
-    "credit": "Emily J. Higgins / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg"
-   },
    "added": "2026-12-07T20:14:00Z"
   },
   {
@@ -674,56 +718,54 @@
  },
  "meter": {
   "level": 4,
-  "score": 62,
-  "delta": -2,
+  "score": 65,
+  "delta": 3,
   "moves": [
    {
-    "d": 2,
-    "why": "GAGGED: 1,500+ tech contracts FORBID testing the product... Stanfor...",
-    "id": "register-benchmark-gag-clauses"
+    "d": 20,
+    "why": "FIRST CRIMINAL CHARGES in the Megaspeed scandal: feds accuse 3 men...",
+    "id": "tc-megaspeed-indictment-nvidia-servers"
    },
    {
-    "d": -1,
-    "why": "Survey: 82% of Americans say SENTIENT machines would HARM humans......",
-    "id": "404-sentience-survey-americans-fear-ai"
+    "d": -14,
+    "why": "Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJ...",
+    "id": "sciam-alpoge-abc-claims"
    },
    {
-    "d": -1,
-    "why": "AI boom to pile on $1.9 TRILLION in DEBT through 2029, ratings agen...",
-    "id": "bbg-kbra-ai-debt-1-9-trillion"
+    "d": 4,
+    "why": "NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, resear...",
+    "id": "axios-nsa-ai-labs-foreign-spies"
    }
   ],
   "contrib": {
    "mitr-pachocki-stopping-point": 0.3,
-   "theblock-nyt-anthropic-ecc-attack": 3.5,
-   "semafor-rutte-nato-encryption": 0.3,
-   "ap-sipri-anduril-palantir-top100": 0.4,
-   "bleeping-fortra-cobalt-strike-ai-event": 3.2,
+   "theblock-nyt-anthropic-ecc-attack": 2.9,
+   "semafor-rutte-nato-encryption": 0.2,
+   "ap-sipri-anduril-palantir-top100": 0.3,
+   "bleeping-fortra-cobalt-strike-ai-event": 2.6,
    "cyberscoop-crowdstrike-apereo-ai-hacks": 0.1,
-   "cbs-nvidia-secret-agreement-beijing": 0.7,
-   "register-korea-ai-datacenter-nvidia-driver": 0.1,
-   "register-claude-silent-overrides-preprint": 1.4,
-   "bbc-ai-pipe-bomb-investigation": 2.0,
-   "guardian-nyt-sues-spacexsi-grok": 0.6,
-   "kh-tax-exam-ai-cheat-top-scorer": 0.9,
-   "nyt-openai-rogue-agents-scramble": 1.2,
-   "wapo-faith-leaders-ai-rights": 1.5,
-   "wapo-brad-smith-block-dangerous-ai": 1.9,
-   "fortune-hoffman-cyber-hurricane": 1.9,
-   "sciam-alpoge-abc-claims": 20.7,
-   "semafor-coreweave-3b-jane-street": 0.8,
-   "guardian-nudify-children-investigation": 3.0,
-   "404-sentience-survey-americans-fear-ai": 3.0,
-   "bbg-kbra-ai-debt-1-9-trillion": 3.0,
-   "register-benchmark-gag-clauses": 1.6,
+   "tc-megaspeed-indictment-nvidia-servers": 19.5,
+   "cnbc-teter-could-we-have-stopped-it": 0.4,
+   "cbs-nvidia-secret-agreement-beijing": 0.1,
+   "register-claude-silent-overrides-preprint": 1.2,
+   "bbc-ai-pipe-bomb-investigation": 1.7,
+   "guardian-nyt-sues-spacexsi-grok": 0.4,
+   "kh-tax-exam-ai-cheat-top-scorer": 0.7,
+   "nyt-openai-rogue-agents-scramble": 0.9,
+   "wapo-faith-leaders-ai-rights": 1.1,
+   "wapo-brad-smith-block-dangerous-ai": 1.4,
+   "fortune-hoffman-cyber-hurricane": 1.4,
+   "sciam-alpoge-abc-claims": 6.6,
+   "semafor-coreweave-3b-jane-street": 0.6,
+   "guardian-nudify-children-investigation": 2.2,
+   "404-sentience-survey-americans-fear-ai": 2.2,
+   "bbg-kbra-ai-debt-1-9-trillion": 2.2,
+   "register-benchmark-gag-clauses": 1.2,
+   "axios-nsa-ai-labs-foreign-spies": 4.5,
    "cnbc-bitcoin-rebounds-oversold": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-01T16:15:51Z",
-    "s": 71
-   },
    {
     "t": "2026-12-01T17:14:08Z",
     "s": 69
@@ -1395,19 +1437,19 @@
    {
     "t": "2026-12-08T16:12:55Z",
     "s": 62
+   },
+   {
+    "t": "2026-12-08T17:14:00Z",
+    "s": 65
    }
   ],
-  "at": "2026-12-08T16:12:55Z",
+  "at": "2026-12-08T17:14:00Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": 7,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-01T16:15:51Z",
-     "s": 71
-    },
     {
      "t": "2026-12-01T17:14:08Z",
      "s": 69
@@ -2079,88 +2121,101 @@
     {
      "t": "2026-12-08T16:12:55Z",
      "s": 62
+    },
+    {
+     "t": "2026-12-08T17:14:00Z",
+     "s": 65
     }
    ],
    "drivers": [
     {
-     "d": 21,
+     "d": 20,
+     "id": "tc-megaspeed-indictment-nvidia-servers",
+     "text": "First criminal charges in Nvidia's Megaspeed scandal"
+    },
+    {
+     "d": 7,
      "id": "sciam-alpoge-abc-claims",
      "text": "Riemann prover now claims abc conjecture too, no proofs yet"
     },
     {
-     "d": 4,
-     "id": "theblock-nyt-anthropic-ecc-attack",
-     "text": "NYT: Anthropic found a 'serious' encryption attack in October"
-    },
-    {
-     "d": -23,
+     "d": -20,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-sentience-survey-americans-fear-ai": -0.6,
-   "bbc-ai-pipe-bomb-investigation": -0.1,
-   "bbg-kbra-ai-debt-1-9-trillion": -0.6,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.1,
-   "fortune-hoffman-cyber-hurricane": -0.4,
-   "guardian-nudify-children-investigation": -0.6,
-   "guardian-nyt-sues-spacexsi-grok": -0.1,
+   "404-sentience-survey-americans-fear-ai": -0.8,
+   "ap-sipri-anduril-palantir-top100": -0.1,
+   "axios-nsa-ai-labs-foreign-spies": 4.5,
+   "bbc-ai-pipe-bomb-investigation": -0.3,
+   "bbg-kbra-ai-debt-1-9-trillion": -0.8,
+   "bleeping-fortra-cobalt-strike-ai-event": -0.6,
+   "cbs-nvidia-secret-agreement-beijing": -0.6,
+   "cnbc-teter-could-we-have-stopped-it": 0.4,
+   "fortune-hoffman-cyber-hurricane": -0.5,
+   "guardian-nudify-children-investigation": -0.8,
+   "guardian-nyt-sues-spacexsi-grok": -0.2,
    "kh-tax-exam-ai-cheat-top-scorer": -0.2,
-   "nyt-openai-rogue-agents-scramble": -0.2,
-   "register-benchmark-gag-clauses": 1.6,
-   "register-claude-silent-overrides-preprint": -0.1,
-   "sciam-alpoge-abc-claims": 0.2,
-   "semafor-coreweave-3b-jane-street": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": -0.2,
-   "wapo-brad-smith-block-dangerous-ai": -0.4,
-   "wapo-faith-leaders-ai-rights": -0.3
+   "nyt-openai-rogue-agents-scramble": -0.3,
+   "register-benchmark-gag-clauses": -0.4,
+   "register-claude-silent-overrides-preprint": -0.2,
+   "register-korea-ai-datacenter-nvidia-driver": -0.1,
+   "sciam-alpoge-abc-claims": -14.1,
+   "semafor-coreweave-3b-jane-street": -0.2,
+   "semafor-rutte-nato-encryption": -0.1,
+   "tc-megaspeed-indictment-nvidia-servers": 19.5,
+   "theblock-nyt-anthropic-ecc-attack": -0.6,
+   "wapo-brad-smith-block-dangerous-ai": -0.5,
+   "wapo-faith-leaders-ai-rights": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-sentience-survey-americans-fear-ai": 3.0,
-   "ap-sipri-anduril-palantir-top100": -7.4,
-   "axios-nsa-slow-down-ai": -0.1,
-   "bbc-ai-pipe-bomb-investigation": 2.0,
-   "bbg-kbra-ai-debt-1-9-trillion": 3.0,
-   "bbg-softbank-credit-risk-2009": -0.2,
-   "bbg-taiex-tumbles-nvidia-review": -0.5,
-   "bleeping-artexpot-hack-back": -0.2,
-   "bleeping-fortra-cobalt-strike-ai-event": 3.2,
-   "cbs-doj-alice-huang-fara": -2.4,
-   "cbs-nvidia-secret-agreement-beijing": 0.7,
+   "404-ags-apple-watch-listening": -4.3,
+   "404-sentience-survey-americans-fear-ai": 2.2,
+   "ap-sipri-anduril-palantir-top100": -6.1,
+   "axios-nsa-ai-labs-foreign-spies": 4.5,
+   "bbc-ai-pipe-bomb-investigation": 1.7,
+   "bbg-kbra-ai-debt-1-9-trillion": 2.2,
+   "bbg-nvidia-board-sued-rehiring-huang": -5.4,
+   "bbg-taiex-tumbles-nvidia-review": -0.2,
+   "bleeping-artexpot-hack-back": -0.1,
+   "bleeping-fortra-cobalt-strike-ai-event": 2.6,
+   "cbs-doj-alice-huang-fara": -0.5,
+   "cbs-nvidia-secret-agreement-beijing": 0.1,
    "cnbc-bitcoin-rebounds-oversold": -0.2,
-   "cnbc-blue-origin-10b-openai-nvidia": -0.2,
-   "coindesk-binance-248k-btc-move": -0.7,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -7.7,
-   "euronews-altman-gov-drive-crypto": -1.8,
-   "f24-amodei-global-pause-china": -1.1,
-   "fortune-hoffman-cyber-hurricane": 1.9,
-   "guardian-nudify-children-investigation": 3.0,
-   "guardian-nyt-sues-spacexsi-grok": 0.6,
+   "cnbc-blue-origin-10b-openai-nvidia": -0.1,
+   "cnbc-teter-could-we-have-stopped-it": 0.4,
+   "coindesk-binance-248k-btc-move": -0.6,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -6.3,
+   "euronews-altman-gov-drive-crypto": -1.4,
+   "f24-amodei-global-pause-china": -0.9,
+   "fortune-hoffman-cyber-hurricane": 1.4,
+   "guardian-nudify-children-investigation": 2.2,
+   "guardian-nyt-sues-spacexsi-grok": 0.4,
    "kh-samsung-modexus-15b": -0.2,
-   "kh-tax-exam-ai-cheat-top-scorer": 0.9,
-   "mitr-pachocki-stopping-point": -6.0,
-   "nbc-tesla-spacex-merger-off": -0.8,
-   "nyt-huang-estate-tax-shelter": -0.2,
-   "nyt-openai-rogue-agents-scramble": 1.2,
-   "nyt-sea-datacenters-china-ties": -1.5,
-   "politico-msft-dutch-dc-palestinians": -0.3,
-   "register-benchmark-gag-clauses": 1.6,
-   "register-claude-silent-overrides-preprint": 1.4,
-   "register-korea-ai-datacenter-nvidia-driver": 0.1,
-   "reuters-lg-energy-hack-asia": -1.1,
+   "kh-tax-exam-ai-cheat-top-scorer": 0.7,
+   "mitr-pachocki-stopping-point": -4.9,
+   "nbc-tesla-spacex-merger-off": -0.6,
+   "nyt-huang-estate-tax-shelter": -0.1,
+   "nyt-openai-rogue-agents-scramble": 0.9,
+   "nyt-sea-datacenters-china-ties": -1.1,
+   "politico-msft-dutch-dc-palestinians": -0.2,
+   "register-benchmark-gag-clauses": 1.2,
+   "register-claude-silent-overrides-preprint": 1.2,
+   "reuters-lg-energy-hack-asia": -0.9,
    "reuters-nsa-crypto-clearances": -0.1,
-   "sciam-alpoge-abc-claims": 20.7,
-   "scmp-minimax-restricts-encryption": -7.0,
-   "semafor-alpert-pangram-columns": -0.1,
-   "semafor-coreweave-3b-jane-street": 0.8,
-   "semafor-rutte-nato-encryption": 0.3,
+   "sciam-alpoge-abc-claims": 6.6,
+   "scmp-minimax-restricts-encryption": -5.8,
+   "semafor-coreweave-3b-jane-street": 0.6,
+   "semafor-rutte-nato-encryption": 0.2,
+   "tc-megaspeed-indictment-nvidia-servers": 19.5,
+   "tc-openai-tumbler-ridge-dismiss": -4.3,
    "theblock-ef-bn254-tornado": -0.1,
-   "theblock-nyt-anthropic-ecc-attack": 3.5,
-   "wapo-brad-smith-block-dangerous-ai": 1.9,
-   "wapo-faith-leaders-ai-rights": 1.5
+   "theblock-nyt-anthropic-ecc-attack": 2.9,
+   "wapo-brad-smith-block-dangerous-ai": 1.4,
+   "wapo-faith-leaders-ai-rights": 1.1
   }
  },
  "state": {
@@ -2479,5 +2534,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-08T17:18:00Z"
+ "next": "2026-12-08T18:18:00Z"
 }

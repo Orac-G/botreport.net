@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 11:12 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet: Levent Alpöge says he leaned heavily on Claude; MIT's Andrew Sutherland: 'Until we have proofs, these should all be regarded as unverified claims'](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
+- [FIRST CRIMINAL CHARGES in the Megaspeed scandal: feds accuse 3 men of funneling $2.5 BILLION in Nvidia-powered servers toward CHINA...](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/) (TechCrunch)
 
 ## Top stories
 
@@ -17,11 +17,14 @@ Updated Tuesday, December 8, 2026, 11:12 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Nvidia's top lawyer on the server-smuggling case: 'Could we have done something DIFFERENT to have STOPPED that?'...](https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html) (CNBC)
+- [NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, research and people... agency says it's now WORKING WITH the labs to fight back](https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats) (Axios)
 - [GAGGED: 1,500+ tech contracts FORBID testing the product... Stanford-led study says BENCHMARK BANS up 70%, AI firms especially keen](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175) (The Register · Preprint)
 - [Jordan Schneider: The Day After Cyber Pearl Harbor](https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage) (ChinaTalk · Opinion)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Survey: 82% of Americans say SENTIENT machines would HARM humans... 69% back a GLOBAL BAN on building them, only 31% want AI RIGHTS](https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/) (404 Media)
 - [AI boom to pile on $1.9 TRILLION in DEBT through 2029, ratings agency KBRA says...](https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says) (Bloomberg)
+- [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
 - [CoreWeave sells $3 BILLION in stock and warrants... Jane Street buys in at $60 a share, FAR BELOW the $109 it paid in APRIL](https://www.semafor.com/article/12/08/2026/coreweave-sells-3b-in-stock-and-warrants-to-fund-compute) (Semafor)
 - [Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's ALREADY STARTED'](https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/) (Fortune)
 - [FAITH LEADERS criticize PUSH to give AI RIGHTS... as Delaware weighs LEGAL STATUS for firms RUN BY AI](https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/) (Washington Post)
@@ -69,15 +72,15 @@ Updated Tuesday, December 8, 2026, 11:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- Riemann prover now claims abc conjecture too, no proofs yet (+21)
-- NYT: Anthropic found a 'serious' encryption attack in October (+4)
-- Older stories cooling off (-23)
+- First criminal charges in Nvidia's Megaspeed scandal (+20)
+- Riemann prover now claims abc conjecture too, no proofs yet (+7)
+- Older stories cooling off (-20)
 
-Last 24 hours: 60 at 11:13 ET, 61 at 14:15 ET, 55 at 17:13 ET, 52 at 20:14 ET, 57 at 23:12 ET, 60 at 02:13 ET, 57 at 05:13 ET, 65 at 08:13 ET, 62 at 11:12 ET.
+Last 24 hours: 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET, 57 at 06:13 ET, 68 at 09:13 ET, 65 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
