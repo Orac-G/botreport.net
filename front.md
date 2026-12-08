@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 8, 2026, 02:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Maker of hacking tool COBALT STRIKE revokes EVERY license key... after what it calls an 'AI-DRIVEN cybersecurity event'](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/) (BleepingComputer · Company claim)
 - [NYT: Anthropic found a 'SERIOUS MATHEMATICAL ATTACK' on internet encryption back in OCTOBER...](https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185) (The Block · Not yet verified)
 - [HACKERS CRACK South Korea's NATIONAL AI datacenter through an insecure Nvidia driver... hypervisor breached, data LEAKED](https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179) (The Register)
 - [Zvi Mowshowitz: AI Research Into Cryptography Is Paused](https://thezvi.substack.com/p/ai-research-into-cryptography-is) (Zvi Mowshowitz · Opinion)
@@ -33,7 +34,6 @@ Updated Tuesday, December 8, 2026, 02:13 ET. Every headline links to the origina
 - ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 - [Vance DEFENDS Huang assurance: told he's NOT under DOJ probe, 'AND HE HASN'T BEEN'... urges Congress to TIGHTEN chip export controls](https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html) (CNBC)
 - [Top House Judiciary Democrat PROBES Musk's SpaceX and Blackstone's QTS over their DATA CENTERS...](https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat) (Bloomberg)
-- [Bettor who won $927,000 betting on Huang's RETURN now wagers he SURVIVES the scandal: 'I think he's STAYING'...](https://www.cbsnews.com/news/edwin-dorsey-jensen-huang-nvidia-kalshi-bet/) (CBS News)
 - [Banks behind Oracle's $18 BILLION New Mexico data-center loan SOUND OUT BUYERS for pieces of it, Semafor says... as the AI DEBT DOUBT deepens](https://www.semafor.com/article/12/07/2026/the-ai-debt-doubt-deepens) (Semafor)
 - [Florida's $233 BILLION pension fund CUTS its stock holdings... over fears it's TOO HEAVILY tied to AI](https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk) (Bloomberg)
 - [Jack Clark: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) (Import AI · Opinion)
@@ -73,15 +73,15 @@ Updated Tuesday, December 8, 2026, 02:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 15 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), up 18 in 24 hours.**
 
 What moved it:
 
-- NYT sues Musk's SpaceXSI for billions over Grok (+12)
-- NYT: Anthropic found a 'serious' encryption attack in October (+10)
-- Older stories cooling off (-7)
+- NYT sues Musk's SpaceXSI for billions over Grok (+10)
+- NYT: Anthropic found a 'serious' encryption attack in October (+9)
+- Older stories cooling off (-1)
 
-Last 24 hours: 45 at 02:14 ET, 54 at 05:13 ET, 59 at 08:14 ET, 60 at 11:13 ET, 61 at 14:15 ET, 55 at 17:13 ET, 52 at 20:14 ET, 57 at 23:12 ET, 60 at 02:13 ET.
+Last 24 hours: 55 at 06:13 ET, 63 at 09:14 ET, 58 at 12:13 ET, 59 at 15:13 ET, 58 at 18:13 ET, 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
