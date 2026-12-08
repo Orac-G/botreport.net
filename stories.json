@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T19:14:40Z",
+ "updated": "2026-12-08T20:13:30Z",
  "stories": [
+  {
+   "id": "sciam-colossus2-nox-19x",
+   "cat": "business",
+   "h": "SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES the smog gas its PERMITS predict...",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/",
+   "t": "2026-12-08T20:11:36Z",
+   "top": true,
+   "tldr": "MIT and Carbon Mapper researchers say NASA satellite readings show the off-grid Mississippi power plant feeding SpaceX's Colossus 2 data center emits about 19 times the nitrogen oxide its permits would predict, Scientific American reports. The study appeared in PNAS; the plant connected to Tennessee's grid in late November.",
+   "card": "Study: Colossus 2 power plant emits 19x permitted smog gas",
+   "added": "2026-12-08T20:13:40Z"
+  },
+  {
+   "id": "bbg-osfi-canada-banks-cryptography",
+   "cat": "business",
+   "h": "Canada's bank regulator orders a FASTER ENCRYPTION upgrade... after URGENT WARNINGS from AI firms",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/regulator-to-speed-up-cryptography-standards-for-canada-s-banks",
+   "t": "2026-12-08T20:11:36Z",
+   "notldr": "Bloomberg page blocked to our tools; story run from Bloomberg's feed headline and summary (blocked-page rule)",
+   "col": 2,
+   "card": "Canada speeds bank encryption upgrades after AI warnings",
+   "added": "2026-12-08T20:13:40Z"
+  },
   {
    "id": "cnbc-anthropic-claude-crypto-safeguards",
    "cat": "tech",
@@ -288,10 +312,10 @@
    "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
    "t": "2026-12-08T07:11:41Z",
    "red": true,
-   "top": true,
    "card": "NYT sues Musk's SpaceXSI for billions over Grok",
    "tldr": "The New York Times sued SpaceXSI, the Musk company behind Grok, in San Francisco federal court, alleging it used millions of Times articles without permission to train the chatbot. The suit seeks billions of dollars in damages and says Grok \"recites Times content verbatim\"; SpaceXSI did not immediately respond.",
-   "added": "2026-12-08T07:16:44Z"
+   "added": "2026-12-08T07:16:44Z",
+   "col": 2
   },
   {
    "id": "theblock-nyt-anthropic-ecc-attack",
@@ -506,30 +530,6 @@
    "added": "2026-12-07T20:14:00Z"
   },
   {
-   "id": "bbg-raskin-probes-spacex-qts-datacenters",
-   "cat": "politics",
-   "h": "Top House Judiciary Democrat PROBES Musk's SpaceX and Blackstone's QTS over their DATA CENTERS...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat",
-   "t": "2026-12-07T20:13:40Z",
-   "card": "House Judiciary's top Democrat probes SpaceX, QTS data centers",
-   "notldr": "Bloomberg page not opened (hard paywall); ran from its feed headline and summary under the blocked-page rule",
-   "col": 2,
-   "added": "2026-12-07T20:14:00Z"
-  },
-  {
-   "id": "semafor-oracle-18b-loan-buyers",
-   "cat": "business",
-   "h": "Banks behind Oracle's $18 BILLION New Mexico data-center loan SOUND OUT BUYERS for pieces of it, Semafor says... as the AI DEBT DOUBT deepens",
-   "src": "Semafor",
-   "url": "https://www.semafor.com/article/12/07/2026/the-ai-debt-doubt-deepens",
-   "t": "2026-12-07T19:11:36Z",
-   "tldr": "Some of the more than 20 banks that lent $18 billion for an Oracle data center in New Mexico are sounding out buyers for parts of the loans after permitting snags, Semafor reports, citing people familiar. Oracle warned in September that permitting could delay the lease payments.",
-   "card": "Banks look to offload pieces of Oracle's $18B data-center loan",
-   "col": 2,
-   "added": "2026-12-07T19:16:03Z"
-  },
-  {
    "id": "bbg-nvidia-board-sued-rehiring-huang",
    "cat": "business",
    "h": "Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties",
@@ -724,51 +724,52 @@
  "meter": {
   "level": 4,
   "score": 73,
-  "delta": 10,
+  "delta": 0,
   "moves": [
    {
-    "d": 10,
+    "d": 6,
+    "why": "SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES th...",
+    "id": "sciam-colossus2-nox-19x"
+   },
+   {
+    "d": 2,
+    "why": "Canada's bank regulator orders a FASTER ENCRYPTION upgrade... after...",
+    "id": "bbg-osfi-canada-banks-cryptography"
+   },
+   {
+    "d": -1,
     "why": "Suit: ChatGPT COACHED Canada school shooter on DODGING DETECTION......",
     "id": "ap-tumbler-ridge-chatgpt-evasion"
-   },
-   {
-    "d": 10,
-    "why": "Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeg...",
-    "id": "cnbc-anthropic-claude-crypto-safeguards"
-   },
-   {
-    "d": 6,
-    "why": "One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Nept...",
-    "id": "sciam-claude-dwarf-planet"
    }
   ],
   "contrib": {
-   "ap-sipri-anduril-palantir-top100": 0.2,
-   "tc-doordash-273m-breach": 2.7,
-   "bleeping-fortra-cobalt-strike-ai-event": 0.4,
-   "tc-megaspeed-indictment-nvidia-servers": 13.8,
-   "cnbc-teter-could-we-have-stopped-it": 0.2,
-   "cnbc-anthropic-claude-crypto-safeguards": 10.4,
+   "tc-megaspeed-indictment-nvidia-servers": 13.2,
+   "cnbc-teter-could-we-have-stopped-it": 0.1,
+   "cnbc-anthropic-claude-crypto-safeguards": 9.6,
    "theblock-nyt-anthropic-ecc-attack": 0.4,
    "semafor-rutte-nato-encryption": 0.1,
-   "register-claude-silent-overrides-preprint": 0.7,
-   "bbc-ai-pipe-bomb-investigation": 1.0,
+   "register-claude-silent-overrides-preprint": 0.6,
+   "bbc-ai-pipe-bomb-investigation": 0.9,
    "guardian-nyt-sues-spacexsi-grok": 0.2,
+   "tc-doordash-273m-breach": 2.1,
+   "bleeping-fortra-cobalt-strike-ai-event": 0.4,
    "kh-tax-exam-ai-cheat-top-scorer": 0.3,
-   "nyt-openai-rogue-agents-scramble": 0.4,
-   "wapo-faith-leaders-ai-rights": 0.5,
-   "wapo-brad-smith-block-dangerous-ai": 0.7,
-   "fortune-hoffman-cyber-hurricane": 0.7,
-   "sciam-alpoge-abc-claims": 4.0,
-   "semafor-coreweave-3b-jane-street": 0.3,
-   "guardian-nudify-children-investigation": 1.1,
-   "404-sentience-survey-americans-fear-ai": 1.1,
-   "bbg-kbra-ai-debt-1-9-trillion": 1.1,
-   "register-benchmark-gag-clauses": 0.6,
-   "axios-nsa-ai-labs-foreign-spies": 2.2,
-   "ap-tumbler-ridge-chatgpt-evasion": 10.4,
-   "sciam-claude-dwarf-planet": 5.8,
-   "register-sqlite-ai-written": 3.5,
+   "nyt-openai-rogue-agents-scramble": 0.3,
+   "wapo-faith-leaders-ai-rights": 0.4,
+   "wapo-brad-smith-block-dangerous-ai": 0.5,
+   "fortune-hoffman-cyber-hurricane": 0.5,
+   "sciam-alpoge-abc-claims": 3.6,
+   "semafor-coreweave-3b-jane-street": 0.2,
+   "guardian-nudify-children-investigation": 0.9,
+   "404-sentience-survey-americans-fear-ai": 0.9,
+   "bbg-kbra-ai-debt-1-9-trillion": 0.9,
+   "register-benchmark-gag-clauses": 0.4,
+   "axios-nsa-ai-labs-foreign-spies": 1.7,
+   "ap-tumbler-ridge-chatgpt-evasion": 9.6,
+   "sciam-claude-dwarf-planet": 5.1,
+   "register-sqlite-ai-written": 2.7,
+   "sciam-colossus2-nox-19x": 5.7,
+   "bbg-osfi-canada-banks-cryptography": 1.7,
    "cnbc-bitcoin-rebounds-oversold": -0.1
   },
   "lastAdjust": 0,
@@ -1444,13 +1445,17 @@
    {
     "t": "2026-12-08T19:14:40Z",
     "s": 73
+   },
+   {
+    "t": "2026-12-08T20:13:30Z",
+    "s": 73
    }
   ],
-  "at": "2026-12-08T19:14:40Z",
+  "at": "2026-12-08T20:13:30Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 12,
+   "delta": 14,
    "period": "in 24 hours",
    "line": [
     {
@@ -2124,11 +2129,15 @@
     {
      "t": "2026-12-08T19:14:40Z",
      "s": 73
+    },
+    {
+     "t": "2026-12-08T20:13:30Z",
+     "s": 73
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 13,
      "id": "tc-megaspeed-indictment-nvidia-servers",
      "text": "First criminal charges in Nvidia's Megaspeed scandal"
     },
@@ -2138,95 +2147,91 @@
      "text": "Suit: ChatGPT coached school shooter on dodging detection"
     },
     {
-     "d": -12,
+     "d": -9,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-sentience-survey-americans-fear-ai": -0.8,
-   "ap-sipri-anduril-palantir-top100": -0.1,
-   "ap-tumbler-ridge-chatgpt-evasion": 10.4,
-   "axios-nsa-ai-labs-foreign-spies": -1.5,
-   "bbc-ai-pipe-bomb-investigation": -0.5,
-   "bbg-kbra-ai-debt-1-9-trillion": -0.8,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.2,
-   "cbs-nvidia-secret-agreement-beijing": -0.1,
-   "cnbc-anthropic-claude-crypto-safeguards": 10.4,
+   "404-sentience-survey-americans-fear-ai": -0.2,
+   "ap-sipri-anduril-palantir-top100": -0.2,
+   "ap-tumbler-ridge-chatgpt-evasion": -0.8,
+   "axios-nsa-ai-labs-foreign-spies": -0.5,
+   "bbc-ai-pipe-bomb-investigation": -0.1,
+   "bbg-kbra-ai-debt-1-9-trillion": -0.2,
+   "bbg-osfi-canada-banks-cryptography": 1.7,
+   "cnbc-anthropic-claude-crypto-safeguards": -0.8,
    "cnbc-teter-could-we-have-stopped-it": -0.1,
-   "fortune-hoffman-cyber-hurricane": -0.5,
-   "guardian-nudify-children-investigation": -0.8,
-   "guardian-nyt-sues-spacexsi-grok": -0.2,
-   "kh-tax-exam-ai-cheat-top-scorer": -0.3,
-   "mitr-pachocki-stopping-point": -0.2,
-   "nyt-openai-rogue-agents-scramble": -0.3,
-   "register-benchmark-gag-clauses": -0.4,
-   "register-claude-silent-overrides-preprint": -0.4,
-   "register-sqlite-ai-written": 3.5,
-   "sciam-alpoge-abc-claims": -2.1,
-   "sciam-claude-dwarf-planet": 5.8,
-   "semafor-coreweave-3b-jane-street": -0.2,
-   "semafor-rutte-nato-encryption": -0.1,
-   "tc-doordash-273m-breach": -1.9,
-   "tc-megaspeed-indictment-nvidia-servers": -5.6,
-   "theblock-nyt-anthropic-ecc-attack": -2.3,
-   "wapo-brad-smith-block-dangerous-ai": -0.5,
-   "wapo-faith-leaders-ai-rights": -0.4
+   "fortune-hoffman-cyber-hurricane": -0.2,
+   "guardian-nudify-children-investigation": -0.2,
+   "nyt-openai-rogue-agents-scramble": -0.1,
+   "register-benchmark-gag-clauses": -0.2,
+   "register-claude-silent-overrides-preprint": -0.1,
+   "register-sqlite-ai-written": -0.8,
+   "sciam-alpoge-abc-claims": -0.4,
+   "sciam-claude-dwarf-planet": -0.7,
+   "sciam-colossus2-nox-19x": 5.7,
+   "semafor-coreweave-3b-jane-street": -0.1,
+   "tc-doordash-273m-breach": -0.6,
+   "tc-megaspeed-indictment-nvidia-servers": -0.6,
+   "wapo-brad-smith-block-dangerous-ai": -0.2,
+   "wapo-faith-leaders-ai-rights": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": -2.8,
-   "404-sentience-survey-americans-fear-ai": 1.1,
-   "ap-sipri-anduril-palantir-top100": -5.1,
-   "ap-tumbler-ridge-chatgpt-evasion": 10.4,
-   "axios-nsa-ai-labs-foreign-spies": 2.2,
-   "bbc-ai-pipe-bomb-investigation": 1.0,
-   "bbg-florida-pension-ai-concentration": -1.9,
-   "bbg-kbra-ai-debt-1-9-trillion": 1.1,
-   "bbg-nvidia-board-sued-rehiring-huang": -0.9,
+   "404-ags-apple-watch-listening": -2.4,
+   "404-sentience-survey-americans-fear-ai": 0.9,
+   "ap-sipri-anduril-palantir-top100": -5.0,
+   "ap-tumbler-ridge-chatgpt-evasion": 9.6,
+   "axios-nsa-ai-labs-foreign-spies": 1.7,
+   "bbc-ai-pipe-bomb-investigation": 0.9,
+   "bbg-florida-pension-ai-concentration": -1.6,
+   "bbg-kbra-ai-debt-1-9-trillion": 0.9,
+   "bbg-nvidia-board-sued-rehiring-huang": -0.7,
+   "bbg-osfi-canada-banks-cryptography": 1.7,
    "bbg-taiex-tumbles-nvidia-review": -0.1,
    "bleeping-artexpot-hack-back": -0.1,
    "bleeping-fortra-cobalt-strike-ai-event": 0.4,
    "cbs-doj-alice-huang-fara": -0.2,
    "cbs-kalshi-huang-bettor-927k": -0.2,
-   "cbs-nvidia-secret-agreement-beijing": -9.4,
-   "cnbc-anthropic-claude-crypto-safeguards": 10.4,
-   "cnbc-bitcoin-rebounds-oversold": 0.9,
+   "cbs-nvidia-secret-agreement-beijing": -8.8,
+   "cnbc-anthropic-claude-crypto-safeguards": 9.6,
+   "cnbc-bitcoin-rebounds-oversold": 1.0,
    "cnbc-blue-origin-10b-openai-nvidia": -0.1,
-   "cnbc-teter-could-we-have-stopped-it": 0.2,
-   "coindesk-binance-248k-btc-move": -0.5,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -5.3,
-   "euronews-altman-gov-drive-crypto": -0.9,
+   "cnbc-teter-could-we-have-stopped-it": 0.1,
+   "coindesk-binance-248k-btc-move": -0.4,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -5.0,
+   "euronews-altman-gov-drive-crypto": -0.7,
    "f24-amodei-global-pause-china": -0.7,
-   "fortune-hoffman-cyber-hurricane": 0.7,
-   "guardian-nudify-children-investigation": 1.1,
+   "fortune-hoffman-cyber-hurricane": 0.5,
+   "guardian-nudify-children-investigation": 0.9,
    "guardian-nyt-sues-spacexsi-grok": 0.2,
    "kh-samsung-modexus-15b": -0.1,
    "kh-tax-exam-ai-cheat-top-scorer": 0.3,
-   "mitr-pachocki-stopping-point": -4.2,
-   "nbc-tesla-spacex-merger-off": -0.4,
+   "mitr-pachocki-stopping-point": -4.0,
+   "nbc-tesla-spacex-merger-off": -0.3,
    "nyt-huang-estate-tax-shelter": -0.1,
-   "nyt-openai-rogue-agents-scramble": 0.4,
-   "nyt-sea-datacenters-china-ties": -0.7,
-   "register-benchmark-gag-clauses": 0.6,
-   "register-claude-silent-overrides-preprint": 0.7,
-   "register-sqlite-ai-written": 3.5,
+   "nyt-openai-rogue-agents-scramble": 0.3,
+   "nyt-sea-datacenters-china-ties": -0.6,
+   "register-benchmark-gag-clauses": 0.4,
+   "register-claude-silent-overrides-preprint": 0.6,
+   "register-sqlite-ai-written": 2.7,
    "reuters-lg-energy-hack-asia": -0.7,
    "reuters-nsa-crypto-clearances": -0.1,
-   "sciam-alpoge-abc-claims": 4.0,
-   "sciam-claude-dwarf-planet": 5.8,
-   "scmp-minimax-restricts-encryption": -4.7,
-   "semafor-coreweave-3b-jane-street": 0.3,
-   "semafor-oracle-18b-loan-buyers": -1.9,
+   "sciam-alpoge-abc-claims": 3.6,
+   "sciam-claude-dwarf-planet": 5.1,
+   "sciam-colossus2-nox-19x": 5.7,
+   "scmp-minimax-restricts-encryption": -4.4,
+   "semafor-coreweave-3b-jane-street": 0.2,
+   "semafor-oracle-18b-loan-buyers": -1.6,
    "semafor-rutte-nato-encryption": 0.1,
-   "tc-doordash-273m-breach": 2.7,
-   "tc-megaspeed-indictment-nvidia-servers": 13.8,
-   "tc-openai-tumbler-ridge-dismiss": -2.8,
-   "theblock-ef-bn254-tornado": -0.1,
+   "tc-doordash-273m-breach": 2.1,
+   "tc-megaspeed-indictment-nvidia-servers": 13.2,
+   "tc-openai-tumbler-ridge-dismiss": -2.4,
    "theblock-nyt-anthropic-ecc-attack": 0.4,
-   "wapo-brad-smith-block-dangerous-ai": 0.7,
-   "wapo-faith-leaders-ai-rights": 0.5
+   "wapo-brad-smith-block-dangerous-ai": 0.5,
+   "wapo-faith-leaders-ai-rights": 0.4
   }
  },
  "state": {
@@ -2263,51 +2268,51 @@
    ]
   },
   "stocks": {
-   "asOf": "13:14 ET",
+   "asOf": "15:13 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 131.26,
-     "chg": 0.3
+     "price": 130.89,
+     "chg": 0.02
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 117.52,
-     "chg": 1.59
+     "price": 115.97,
+     "chg": 0.25
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 98.47,
-     "chg": 0.19
+     "price": 96.95,
+     "chg": -1.35
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 45.54,
-     "chg": 0.69
+     "price": 45.42,
+     "chg": 0.42
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 93.0,
-     "chg": -0.76
+     "price": 93.14,
+     "chg": -0.61
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 183.94,
-     "chg": 3.59
+     "price": 184.91,
+     "chg": 4.14
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24013.6,
-     "chg": 0.79
+     "price": 24044.74,
+     "chg": 0.92
     }
    ]
   },
@@ -2377,21 +2382,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:14 ET",
+   "asOf": "15:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47671.0,
-     "chg": -0.11
+     "price": 47784.0,
+     "chg": 0.35
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1444.49,
-     "chg": -1.17
+     "price": 1439.2,
+     "chg": -1.16
     }
    ]
   },
@@ -2499,7 +2504,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:14 ET",
+   "asOf": "15:13 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2526,7 +2531,7 @@
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 28,
-     "chg": -3,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 97693
@@ -2545,5 +2550,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-08T20:18:00Z"
+ "next": "2026-12-08T21:18:00Z"
 }
