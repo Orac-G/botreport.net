@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 8, 2026, 16:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [FIVE Democratic state leaders want Anthropic's FAST-TRACK into major stock indexes DELAYED... point to SpaceX's VOLATILE debut as a WARNING...](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback) (Bloomberg)
 - [Apple eyes 2027 launch for an AI-powered HomeView with a ROBOTIC ARM... and a bigger screen, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen) (Bloomberg)
 - [Canada's bank regulator orders a FASTER ENCRYPTION upgrade... after URGENT WARNINGS from AI firms](https://www.bloomberg.com/news/articles/2026-12-08/regulator-to-speed-up-cryptography-standards-for-canada-s-banks) (Bloomberg)
 - [One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)](https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) (Scientific American · Preprint)
@@ -60,7 +61,6 @@ Updated Tuesday, December 8, 2026, 16:13 ET. Every headline links to the origina
 - [Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs) (Bloomberg)
 - [OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) (TechCrunch)
 - [Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS](https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html) (CNBC)
-- [China's MiniMax CURBS its newest AI, DELAYS open-sourcing it amid ENCRYPTION fears...](https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head) (South China Morning Post)
 - [OpenAI's top scientist: 'We must establish a STOPPING POINT'... fears an AI 'ARMS RACE'](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
 - [Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK](https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248) (NBC News)
 - [Amodei: a 'TRULY GLOBAL' AI pause WITH CHINA? 'Then YES, we should do it'...](https://www.france24.com/en/live-news/20261207-anthropic-boss-backs-global-ai-pause-if-china-included) (AFP (France 24))
@@ -72,15 +72,15 @@ Updated Tuesday, December 8, 2026, 16:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 13 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 14 in 24 hours.**
 
 What moved it:
 
 - Suit: ChatGPT coached school shooter on dodging detection (+10)
 - Anthropic blocks Claude from helping break encryption (+10)
-- Older stories cooling off (-7)
+- Older stories cooling off (-6)
 
-Last 24 hours: 58 at 16:13 ET, 56 at 19:14 ET, 54 at 22:13 ET, 55 at 01:14 ET, 61 at 04:12 ET, 59 at 07:14 ET, 64 at 10:14 ET, 63 at 13:14 ET, 71 at 16:13 ET.
+Last 24 hours: 55 at 17:13 ET, 52 at 20:14 ET, 57 at 23:12 ET, 60 at 02:13 ET, 57 at 05:13 ET, 65 at 08:13 ET, 62 at 11:12 ET, 73 at 14:14 ET, 69 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
