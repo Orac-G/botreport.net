@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T23:13:21Z",
+ "updated": "2026-12-09T00:14:40Z",
  "stories": [
+  {
+   "id": "cnbc-samsung-modexus-14-5b",
+   "cat": "business",
+   "h": "Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus outright",
+   "src": "CNBC",
+   "url": "https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "t": "2026-12-09T00:11:45Z",
+   "tldr": "Samsung Electronics will buy U.S. cooling systems maker Modexus Solutions for about $14.5 billion to expand its AI data center cooling business, CNBC reports. The deal is expected to close in mid-2027, subject to shareholder and regulatory approvals.",
+   "col": 1,
+   "card": "Samsung pays $14.5 billion to keep AI data centres cool",
+   "added": "2026-12-09T00:14:49Z"
+  },
+  {
+   "id": "bi-anthropic-in-house-robot-builds",
+   "cat": "tech",
+   "h": "Anthropic job ad let slip 'our IN-HOUSE ROBOT BUILDS'... listing YANKED after Business Insider asked",
+   "src": "Business Insider",
+   "url": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+   "t": "2026-12-09T00:11:45Z",
+   "notldr": "Business Insider page blocked to our tools; story run from the outlet's feed headline and summary (blocked-page rule)",
+   "col": 1,
+   "card": "Anthropic job ad revealed 'in-house robot builds', then vanished",
+   "added": "2026-12-09T00:14:49Z"
+  },
   {
    "id": "tc-microsoft-neuralese-nadella",
    "cat": "politics",
@@ -512,19 +536,6 @@
    "added": "2026-12-07T22:13:51Z"
   },
   {
-   "id": "cnbc-nvidia-sinks-nasdaq-dec7",
-   "cat": "business",
-   "h": "Nvidia SINKS 5% as chipmakers slump... Nasdaq slides 1.5% after Nvidia's FILING DELAY and the Huang scandal",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-   "t": "2026-12-07T21:13:52Z",
-   "saga": "huang",
-   "tldr": "Nvidia fell 5% on Monday as chipmakers slumped, and the Nasdaq Composite closed down 1.49% at 23,826.04, CNBC reports. The slide followed Nvidia's delayed quarterly filing, which cited \"material weaknesses\" in internal controls, and last week's congressional grilling of Jensen Huang.",
-   "col": 1,
-   "card": "Nvidia sinks 5% as chipmakers slump, Nasdaq down 1.5%",
-   "added": "2026-12-07T21:14:13Z"
-  },
-  {
    "id": "bbg-teter-transcript-questions",
    "cat": "politics",
    "h": "Nvidia's top lawyer CONTRADICTS Huang: CEO 'DIDN'T RESIST' the Megaspeed block... committee chairs left with 'MORE QUESTIONS'",
@@ -625,19 +636,6 @@
    "added": "2026-12-07T15:13:57Z"
   },
   {
-   "id": "nbc-tesla-spacex-merger-off",
-   "cat": "business",
-   "red": true,
-   "h": "Musk MEGAMERGER OFF: Tesla and SpaceX, home of xAI, 'UNABLE TO REACH AGREEMENT'... Tesla shares SINK",
-   "src": "NBC News",
-   "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248",
-   "t": "2026-12-07T12:20:00Z",
-   "tldr": "Tesla said in an SEC filing that its talks to combine with SpaceX have ended because the two companies' special committees were unable to reach agreement on terms, NBC News reports. The deal would have been the largest corporate combination ever; Tesla shares fell 10% on the news.",
-   "card": "Musk's Tesla-SpaceX megamerger collapses",
-   "added": "2026-12-07T12:14:44Z",
-   "col": 1
-  },
-  {
    "id": "semafor-rutte-nato-encryption",
    "cat": "military",
    "h": "NATO's Rutte: alliance ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances",
@@ -722,67 +720,59 @@
  },
  "meter": {
   "level": 4,
-  "score": 66,
-  "delta": -3,
+  "score": 67,
+  "delta": 1,
   "moves": [
    {
     "d": 7,
-    "why": "Microsoft: agents BEGINNING to talk in 'NEURALESE'... Nadella: 'AI...",
-    "id": "tc-microsoft-neuralese-nadella"
+    "why": "Anthropic job ad let slip 'our IN-HOUSE ROBOT BUILDS'... listing YA...",
+    "id": "bi-anthropic-in-house-robot-builds"
    },
    {
-    "d": -6,
-    "why": "Suit: ChatGPT COACHED Canada school shooter on DODGING DETECTION......",
-    "id": "ap-tumbler-ridge-chatgpt-evasion"
+    "d": 1,
+    "why": "Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys...",
+    "id": "cnbc-samsung-modexus-14-5b"
    },
    {
-    "d": -6,
-    "why": "Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeg...",
-    "id": "cnbc-anthropic-claude-crypto-safeguards"
+    "d": -1,
+    "why": "Claude users threatened to BOMB Anthropic HQ... and the company han...",
+    "id": "sfstandard-anthropic-threats-police"
    }
   ],
   "contrib": {
-   "tc-megaspeed-indictment-nvidia-servers": 9.3,
+   "tc-megaspeed-indictment-nvidia-servers": 8.8,
    "cnbc-teter-could-we-have-stopped-it": 0.1,
-   "cnbc-anthropic-claude-crypto-safeguards": 4.5,
-   "theblock-nyt-anthropic-ecc-attack": 0.4,
-   "register-claude-silent-overrides-preprint": 0.6,
-   "bbc-ai-pipe-bomb-investigation": 0.8,
-   "tc-doordash-273m-breach": 1.3,
-   "bleeping-fortra-cobalt-strike-ai-event": 0.3,
-   "kh-tax-exam-ai-cheat-top-scorer": 0.2,
+   "cnbc-anthropic-claude-crypto-safeguards": 4.0,
+   "theblock-nyt-anthropic-ecc-attack": 0.3,
+   "register-claude-silent-overrides-preprint": 0.5,
+   "bbc-ai-pipe-bomb-investigation": 0.7,
+   "bleeping-fortra-cobalt-strike-ai-event": 1.1,
+   "tc-doordash-273m-breach": 0.3,
    "nyt-openai-rogue-agents-scramble": 0.2,
-   "wapo-faith-leaders-ai-rights": 0.3,
+   "wapo-faith-leaders-ai-rights": 0.2,
    "wapo-brad-smith-block-dangerous-ai": 0.3,
    "fortune-hoffman-cyber-hurricane": 0.3,
-   "sciam-alpoge-abc-claims": 3.2,
+   "sciam-alpoge-abc-claims": 2.8,
    "semafor-coreweave-3b-jane-street": 0.1,
-   "guardian-nudify-children-investigation": 0.5,
-   "404-sentience-survey-americans-fear-ai": 0.5,
-   "bbg-kbra-ai-debt-1-9-trillion": 0.5,
-   "register-benchmark-gag-clauses": 0.3,
-   "axios-nsa-ai-labs-foreign-spies": 1.1,
-   "ap-tumbler-ridge-chatgpt-evasion": 4.5,
-   "sciam-claude-dwarf-planet": 4.5,
-   "register-sqlite-ai-written": 1.7,
-   "sciam-colossus2-nox-19x": 5.0,
-   "bbg-osfi-canada-banks-cryptography": 0.6,
-   "bbg-apple-homeview-robotic-arm": 2.7,
-   "bbg-anthropic-index-state-pushback": 1.1,
-   "tc-microsoft-neuralese-nadella": 7.1,
-   "sfstandard-anthropic-threats-police": 4.3,
-   "cnbc-bitcoin-rebounds-oversold": -0.1
+   "guardian-nudify-children-investigation": 0.4,
+   "404-sentience-survey-americans-fear-ai": 0.4,
+   "bbg-kbra-ai-debt-1-9-trillion": 0.4,
+   "register-benchmark-gag-clauses": 0.2,
+   "axios-nsa-ai-labs-foreign-spies": 0.8,
+   "ap-tumbler-ridge-chatgpt-evasion": 4.0,
+   "sciam-claude-dwarf-planet": 4.0,
+   "register-sqlite-ai-written": 1.3,
+   "sciam-colossus2-nox-19x": 4.4,
+   "bbg-osfi-canada-banks-cryptography": 0.3,
+   "bbg-apple-homeview-robotic-arm": 2.1,
+   "bbg-anthropic-index-state-pushback": 0.9,
+   "tc-microsoft-neuralese-nadella": 6.3,
+   "sfstandard-anthropic-threats-police": 3.3,
+   "cnbc-samsung-modexus-14-5b": 1.4,
+   "bi-anthropic-in-house-robot-builds": 7.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-01T23:14:32Z",
-    "s": 69
-   },
-   {
-    "t": "2026-12-02T00:14:14Z",
-    "s": 67
-   },
    {
     "t": "2026-12-02T01:14:00Z",
     "s": 66
@@ -1450,23 +1440,19 @@
    {
     "t": "2026-12-08T23:13:21Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-09T00:14:40Z",
+    "s": 67
    }
   ],
-  "at": "2026-12-08T23:13:21Z",
+  "at": "2026-12-09T00:14:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 8,
+   "delta": 11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-01T23:14:32Z",
-     "s": 69
-    },
-    {
-     "t": "2026-12-02T00:14:14Z",
-     "s": 67
-    },
     {
      "t": "2026-12-02T01:14:00Z",
      "s": 66
@@ -2134,6 +2120,10 @@
     {
      "t": "2026-12-08T23:13:21Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-09T00:14:40Z",
+     "s": 67
     }
    ],
    "drivers": [
@@ -2144,99 +2134,109 @@
     },
     {
      "d": 7,
-     "id": "tc-microsoft-neuralese-nadella",
-     "text": "Microsoft: AI agents beginning to talk in 'neuralese'"
+     "id": "bi-anthropic-in-house-robot-builds",
+     "text": "Anthropic job ad revealed 'in-house robot builds', then vanished"
     },
     {
-     "d": -8,
+     "d": -5,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "404-sentience-survey-americans-fear-ai": -0.1,
-   "ap-tumbler-ridge-chatgpt-evasion": -5.6,
-   "axios-nsa-ai-labs-foreign-spies": -0.2,
+   "ap-tumbler-ridge-chatgpt-evasion": -0.5,
+   "axios-nsa-ai-labs-foreign-spies": -0.3,
+   "bbc-ai-pipe-bomb-investigation": -0.1,
    "bbg-anthropic-index-state-pushback": -0.2,
-   "bbg-apple-homeview-robotic-arm": -0.5,
+   "bbg-apple-homeview-robotic-arm": -0.6,
    "bbg-kbra-ai-debt-1-9-trillion": -0.1,
    "bbg-osfi-canada-banks-cryptography": -0.3,
-   "cnbc-anthropic-claude-crypto-safeguards": -5.6,
-   "fortune-hoffman-cyber-hurricane": -0.1,
+   "bi-anthropic-in-house-robot-builds": 7.0,
+   "bleeping-fortra-cobalt-strike-ai-event": 0.8,
+   "cnbc-anthropic-claude-crypto-safeguards": -0.5,
+   "cnbc-bitcoin-rebounds-oversold": 0.1,
+   "cnbc-samsung-modexus-14-5b": 1.4,
    "guardian-nudify-children-investigation": -0.1,
-   "register-sqlite-ai-written": -0.3,
-   "sciam-alpoge-abc-claims": -0.1,
-   "sciam-claude-dwarf-planet": -0.2,
-   "sciam-colossus2-nox-19x": -0.3,
-   "semafor-coreweave-3b-jane-street": -0.1,
-   "sfstandard-anthropic-threats-police": 4.3,
-   "tc-doordash-273m-breach": -0.3,
-   "tc-megaspeed-indictment-nvidia-servers": 0.2,
-   "tc-microsoft-neuralese-nadella": 7.1,
-   "wapo-brad-smith-block-dangerous-ai": -0.1
+   "kh-tax-exam-ai-cheat-top-scorer": -0.2,
+   "register-benchmark-gag-clauses": -0.1,
+   "register-claude-silent-overrides-preprint": -0.1,
+   "register-sqlite-ai-written": -0.4,
+   "sciam-alpoge-abc-claims": -0.4,
+   "sciam-claude-dwarf-planet": -0.5,
+   "sciam-colossus2-nox-19x": -0.6,
+   "sfstandard-anthropic-threats-police": -1.0,
+   "tc-doordash-273m-breach": -1.0,
+   "tc-megaspeed-indictment-nvidia-servers": -0.5,
+   "tc-microsoft-neuralese-nadella": -0.8,
+   "theblock-nyt-anthropic-ecc-attack": -0.1,
+   "wapo-faith-leaders-ai-rights": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": -1.2,
-   "404-sentience-survey-americans-fear-ai": 0.5,
-   "ap-sipri-anduril-palantir-top100": -3.7,
-   "ap-tumbler-ridge-chatgpt-evasion": 4.5,
-   "axios-nsa-ai-labs-foreign-spies": 1.1,
-   "bbc-ai-pipe-bomb-investigation": 0.8,
-   "bbg-anthropic-index-state-pushback": 1.1,
-   "bbg-apple-homeview-robotic-arm": 2.7,
-   "bbg-florida-pension-ai-concentration": -0.8,
-   "bbg-kbra-ai-debt-1-9-trillion": 0.5,
-   "bbg-nvidia-board-sued-rehiring-huang": -0.2,
-   "bbg-osfi-canada-banks-cryptography": 0.6,
-   "bbg-raskin-probes-spacex-qts-datacenters": -1.0,
+   "404-ags-apple-watch-listening": -0.9,
+   "404-sentience-survey-americans-fear-ai": 0.4,
+   "ap-sipri-anduril-palantir-top100": -3.0,
+   "ap-tumbler-ridge-chatgpt-evasion": 4.0,
+   "axios-nsa-ai-labs-foreign-spies": 0.8,
+   "bbc-ai-pipe-bomb-investigation": 0.7,
+   "bbg-anthropic-index-state-pushback": 0.9,
+   "bbg-apple-homeview-robotic-arm": 2.1,
+   "bbg-florida-pension-ai-concentration": -0.6,
+   "bbg-kbra-ai-debt-1-9-trillion": 0.4,
+   "bbg-nvidia-board-sued-rehiring-huang": -0.1,
+   "bbg-openai-shooter-used-grok": -4.6,
+   "bbg-osfi-canada-banks-cryptography": 0.3,
+   "bbg-raskin-probes-spacex-qts-datacenters": -0.8,
    "bbg-taiex-tumbles-nvidia-review": -0.1,
    "bbg-teter-transcript-questions": -0.1,
+   "bi-anthropic-in-house-robot-builds": 7.0,
    "bleeping-artexpot-hack-back": -0.1,
-   "bleeping-fortra-cobalt-strike-ai-event": 0.3,
+   "bleeping-fortra-cobalt-strike-ai-event": 1.1,
    "cbs-doj-alice-huang-fara": -0.1,
    "cbs-kalshi-huang-bettor-927k": -0.1,
-   "cbs-nvidia-secret-agreement-beijing": -6.5,
-   "cnbc-anthropic-claude-crypto-safeguards": 4.5,
+   "cbs-nvidia-secret-agreement-beijing": -5.4,
+   "cnbc-anthropic-claude-crypto-safeguards": 4.0,
    "cnbc-bitcoin-rebounds-oversold": 1.0,
-   "cnbc-nvidia-sinks-nasdaq-dec7": -1.0,
+   "cnbc-nvidia-sinks-nasdaq-dec7": -0.7,
+   "cnbc-samsung-modexus-14-5b": 1.4,
    "cnbc-teter-could-we-have-stopped-it": 0.1,
    "cnbc-vance-huang-not-investigated": -0.1,
-   "coindesk-binance-248k-btc-move": -0.3,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -3.7,
-   "euronews-altman-gov-drive-crypto": -0.4,
-   "f24-amodei-global-pause-china": -0.5,
-   "fortune-cerebras-feldman-doomers": -1.6,
+   "coindesk-binance-248k-btc-move": -0.1,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -3.0,
+   "engadget-california-pause-frontier-ai-bills": -1.9,
+   "euronews-altman-gov-drive-crypto": -0.3,
+   "f24-amodei-global-pause-china": -0.4,
+   "fortune-cerebras-feldman-doomers": -1.2,
    "fortune-hoffman-cyber-hurricane": 0.3,
-   "fortune-suleyman-2028-rsi": -4.9,
-   "guardian-nudify-children-investigation": 0.5,
-   "kh-tax-exam-ai-cheat-top-scorer": 0.2,
-   "mitr-pachocki-stopping-point": -2.9,
-   "nbc-tesla-spacex-merger-off": -0.2,
+   "fortune-suleyman-2028-rsi": -3.6,
+   "guardian-nudify-children-investigation": 0.4,
+   "mitr-pachocki-stopping-point": -2.4,
+   "nbc-tesla-spacex-merger-off": -0.1,
    "nyt-openai-rogue-agents-scramble": 0.2,
-   "nyt-sea-datacenters-china-ties": -0.3,
-   "register-benchmark-gag-clauses": 0.3,
-   "register-claude-silent-overrides-preprint": 0.6,
-   "register-sqlite-ai-written": 1.7,
-   "reuters-lg-energy-hack-asia": -0.5,
-   "reuters-nsa-crypto-clearances": -0.1,
-   "sciam-alpoge-abc-claims": 3.2,
-   "sciam-claude-dwarf-planet": 4.5,
-   "sciam-colossus2-nox-19x": 5.0,
-   "scmp-minimax-restricts-encryption": -3.3,
+   "nyt-sea-datacenters-china-ties": -0.2,
+   "register-benchmark-gag-clauses": 0.2,
+   "register-claude-silent-overrides-preprint": 0.5,
+   "register-sqlite-ai-written": 1.3,
+   "reuters-lg-energy-hack-asia": -0.4,
+   "sciam-alpoge-abc-claims": 2.8,
+   "sciam-claude-dwarf-planet": 4.0,
+   "sciam-colossus2-nox-19x": 4.4,
+   "scmp-minimax-restricts-encryption": -0.7,
    "semafor-coreweave-3b-jane-street": 0.1,
-   "semafor-oracle-18b-loan-buyers": -0.8,
-   "sfstandard-anthropic-threats-police": 4.3,
-   "tc-deepseek-mellanox-secret-deal": -0.2,
-   "tc-doordash-273m-breach": 1.3,
-   "tc-megaspeed-indictment-nvidia-servers": 9.3,
-   "tc-microsoft-neuralese-nadella": 7.1,
-   "tc-openai-tumbler-ridge-dismiss": -1.2,
-   "theblock-nyt-anthropic-ecc-attack": 0.4,
-   "thr-terrifier-deepfake-claim-dismissed": -1.3,
+   "semafor-oracle-18b-loan-buyers": -0.6,
+   "semafor-rutte-nato-encryption": -8.6,
+   "sfstandard-anthropic-threats-police": 3.3,
+   "tc-deepseek-mellanox-secret-deal": -0.1,
+   "tc-doordash-273m-breach": 0.3,
+   "tc-megaspeed-indictment-nvidia-servers": 8.8,
+   "tc-microsoft-neuralese-nadella": 6.3,
+   "tc-openai-tumbler-ridge-dismiss": -0.9,
+   "theblock-nyt-anthropic-ecc-attack": 0.3,
+   "thr-terrifier-deepfake-claim-dismissed": -1.0,
    "wapo-brad-smith-block-dangerous-ai": 0.3,
-   "wapo-faith-leaders-ai-rights": 0.3
+   "wapo-faith-leaders-ai-rights": 0.2
   }
  },
  "state": {
@@ -2407,11 +2407,19 @@
   },
   "deals": {
    "asOf": "Dec 8",
-   "total": "$1.33 trillion",
-   "count": 27,
+   "total": "$1.35 trillion",
+   "count": 28,
    "since": "Jan 6",
-   "line": "$1.33 trillion in 27 deals since Jan 1",
+   "line": "$1.35 trillion in 28 deals since Jan 1",
    "items": [
+    {
+     "who": "Samsung Electronics \u2192 Modexus Solutions",
+     "amt": "$14.5B",
+     "type": "acquisition",
+     "date": "Dec 8",
+     "note": "100% stake in U.S. data-centre cooling maker for about $14.5B; close expected mid-2027, subject to shareholder and regulatory approvals (CNBC)",
+     "url": "https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    },
     {
      "who": "Blue Origin \u2190 Coatue, Bezos, OpenAI, Nvidia, Amazon and others",
      "amt": "$10B",
@@ -2451,14 +2459,6 @@
      "date": "Nov 18",
      "note": "record IPO, the largest offering ever",
      "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
-    },
-    {
-     "who": "OpenAI",
-     "amt": "$11B",
-     "type": "funding",
-     "date": "Nov 6",
-     "note": "at a reported $1.25T valuation (Bloomberg)",
-     "url": "https://gvwire.com/2026/11/06/openai-secures-11-billion-funding-at-1-25-trillion-valuation-bloomberg-news-reports/"
     }
    ],
    "src": "Original reports and company announcements"
@@ -2555,5 +2555,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-09T00:18:00Z"
+ "next": "2026-12-09T01:18:00Z"
 }
