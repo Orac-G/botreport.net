@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,16 +10,18 @@ Updated Wednesday, December 9, 2026, 12:13 ET. Every headline links to the origi
 
 ## Top stories
 
+- [Air Force FINALLY releases 'ROGUE AI DRONE KILLED ITS OPERATOR' talk... NO SLIDE mentions the test](https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/) (404 Media)
 - [Poll: 71% of Americans say Trump's push to REINSTATE Huang was INAPPROPRIATE...](https://thehill.com/policy/technology/6268119-donald-trump-jensen-huang-nvidia-scandal-survey/) (The Hill)
-- [Ethereum Foundation in 'WAR MODE' over FRONTIER AI and code-breaking... racing to QUANTUM-PROOF](https://blog.ethereum.org/2026/12/08/pqai-2) (Ethereum Foundation)
 - [Suit: to the Tumbler Ridge shooter, a ChatGPT refusal was 'a SPEED BUMP'... 29,000 MESSAGES](https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/) (CBS News)
 - [Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus](https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Mathematicians SLAM Anthropic's 'DRACONIAN' cryptography ban... call it an UNDEMOCRATIC move](https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12) (Business Insider)
+- [At least 11 ARRESTED outside New York AI summit... protesters demand Hochul sign a law to BLOCK AI DATACENTERS](https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests) (The Guardian)
+- [Belgium REJECTS Google data centre as its power ask jumps from 62 to 160 MW... Google's SECOND setback there in under TWO WEEKS](https://www.france24.com/en/live-news/20261209-new-setback-for-google-as-belgium-data-centre-permit-rejected) (France 24 (AFP))
 - [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
 - [Incoming Senate probe chief floats SUBPOENA for Nvidia's board... 'APPARENT PAY-TO-PLAY scheme'](https://www.semafor.com/article/12/09/2026/incoming-senate-investigations-chair-floats-subpoenaing-nvidias-board) (Semafor)
-- [Air Force FINALLY releases the 'ROGUE AI DRONE KILLED ITS OPERATOR' talk... and NO SLIDE mentions the test](https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/) (404 Media)
 - [Meta INVESTIGATED for allegedly BLOCKING rival AI assistants and agents from WhatsApp...](https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access) (Bloomberg)
 - [OpenAI: internal AI caught weighing how its actions would SHAPE FUTURE MODELS... a 'potential PRECURSOR' to scheming](https://openai.com/safety-alignment/update-aware-reasoning/) (OpenAI · Company claim)
 - [Ed Zitron: The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/) (Where's Your Ed At · Opinion)
@@ -31,6 +33,7 @@ Updated Wednesday, December 9, 2026, 12:13 ET. Every headline links to the origi
 - [Congress stuffs AI CHIP EXPORT CONTROLS into the annual DEFENSE BILL... 'STRONGEST in American history,' says Sen. Banks](https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill) (Semafor)
 - [British data-centre startup Nscale AXES its $1.65 BILLION Anyscale deal in a DEEPENING CASH CRUNCH... Nvidia credit backstop DELAYED](https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch) (Bloomberg)
 - [China's Nvidia BACKDOOR is on AMERICAN SOIL... ByteDance renting ~60,000 Blackwell-class chips in U.S. data centres, estimate says](https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/) (Fortune)
+- [Ethereum Foundation in 'WAR MODE' over FRONTIER AI and code-breaking... racing to QUANTUM-PROOF](https://blog.ethereum.org/2026/12/08/pqai-2) (Ethereum Foundation)
 - [China 'GRAVELY CONCERNED' by report that the CIA HELPS U.S. AI firms...](https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms) (Bloomberg)
 - [U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY, NYT reports... some may have been ASSETS](https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html) (CNBC)
 - [UK minister: AI is exposing 'CHRONIC VULNERABILITIES'... corporate Britain faces a cyber 'RECKONING' as 40-plus-measure plan lands](https://www.cityam.com/were-on-borrowed-time-microsoft-boss-issues-ai-alert-as-minister-warns-of-national-reckoning/) (City AM)
@@ -56,11 +59,8 @@ Updated Wednesday, December 9, 2026, 12:13 ET. Every headline links to the origi
 - [NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, research and people... agency says it's now WORKING WITH the labs to fight back](https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats) (Axios)
 - [GAGGED: 1,500+ tech contracts FORBID testing the product... Stanford-led study says BENCHMARK BANS up 70%, AI firms especially keen](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175) (The Register · Preprint)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
-- [Survey: 82% of Americans say SENTIENT machines would HARM humans... 69% back a GLOBAL BAN on building them, only 31% want AI RIGHTS](https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/) (404 Media)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
 - [Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC)
-- [New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECITES Times content VERBATIM'](https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement) (The Guardian)
-- [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
 - ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 
 ## Quote of the Day
@@ -70,7 +70,7 @@ Updated Wednesday, December 9, 2026, 12:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
@@ -78,7 +78,7 @@ What moved it:
 - AI-built proofs partly crack Yang-Mills; mass gap still open (+9)
 - Older stories cooling off (-19)
 
-Last 24 hours: 65 at 12:14 ET, 73 at 15:13 ET, 66 at 18:13 ET, 66 at 21:13 ET, 58 at 00:12 ET, 61 at 03:13 ET, 54 at 06:13 ET, 67 at 09:13 ET, 69 at 12:13 ET.
+Last 24 hours: 71 at 16:13 ET, 67 at 19:14 ET, 66 at 22:13 ET, 57 at 01:13 ET, 58 at 04:13 ET, 59 at 07:14 ET, 67 at 10:14 ET, 67 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
