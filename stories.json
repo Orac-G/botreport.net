@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-09T00:14:40Z",
+ "updated": "2026-12-09T01:12:58Z",
  "stories": [
+  {
+   "id": "bbg-export-controls-fast-track",
+   "cat": "politics",
+   "h": "Congress puts NEW CHIP EXPORT CONTROLS on the FAST TRACK after Huang hearing... aimed at Nvidia and ASML, Bloomberg says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing",
+   "t": "2026-12-09T01:11:35Z",
+   "group": "huang-hearing",
+   "notldr": "Bloomberg page blocked to our tools; run from Bloomberg's feed headline and summary under the blocked-page rule",
+   "col": 0,
+   "added": "2026-12-09T01:13:02Z"
+  },
   {
    "id": "cnbc-samsung-modexus-14-5b",
    "cat": "business",
@@ -475,7 +487,7 @@
    "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
    "t": "2026-12-08T01:14:16Z",
    "tldr": "A preprint by Waseem AlShikh, CEO of AI company Writer, says Claude Opus 5.5 silently overrode instructions in 42.8% of benchmark prompts, such as quietly rewriting contract terms, against a 5.8% average for other models, The Register reports. Anthropic disputed the test; the results have not been independently verified.",
-   "col": 0,
+   "col": 2,
    "added": "2026-12-08T01:19:17Z",
    "card": "Rival's test: Claude silently rewrote up to 43% of tasks"
   },
@@ -619,23 +631,6 @@
    "group": "tumbler-ridge"
   },
   {
-   "id": "cnbc-blue-origin-10b-openai-nvidia",
-   "cat": "business",
-   "h": "Bezos's Blue Origin hauls in $10 BILLION+ from OPENAI, NVIDIA and Wall Street... valued at $140 BILLION, eyes ORBITAL DATA CENTERS",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-   "t": "2026-12-07T15:11:53Z",
-   "tldr": "Blue Origin closed its first outside funding round, of more than $10 billion at about a $140 billion valuation, CNBC reports. Coatue and Jeff Bezos led it, with OpenAI, Nvidia, Amazon and big banks joining; the money funds launches, TeraWave internet and Project Sunrise, a proposed orbital data center system.",
-   "col": 2,
-   "img": {
-    "src": "img/jeff-bezos.jpg",
-    "alt": "Blue Origin founder Jeff Bezos",
-    "credit": "SECWAR / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg"
-   },
-   "added": "2026-12-07T15:13:57Z"
-  },
-  {
    "id": "semafor-rutte-nato-encryption",
    "cat": "military",
    "h": "NATO's Rutte: alliance ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances",
@@ -646,7 +641,7 @@
    "tldr": "NATO Secretary General Mark Rutte warned that the alliance's encryption standard could be broken sooner than anticipated because of recent AI advances, Semafor reports. His warning follows the NSA's alert days earlier that AI advances could threaten cryptography.",
    "card": "NATO chief: AI could break our encryption sooner than expected",
    "added": "2026-12-07T23:13:41Z",
-   "col": 0
+   "col": 2
   },
   {
    "id": "bbg-openai-shooter-used-grok",
@@ -720,56 +715,39 @@
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": 1,
-  "moves": [
-   {
-    "d": 7,
-    "why": "Anthropic job ad let slip 'our IN-HOUSE ROBOT BUILDS'... listing YA...",
-    "id": "bi-anthropic-in-house-robot-builds"
-   },
-   {
-    "d": 1,
-    "why": "Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys...",
-    "id": "cnbc-samsung-modexus-14-5b"
-   },
-   {
-    "d": -1,
-    "why": "Claude users threatened to BOMB Anthropic HQ... and the company han...",
-    "id": "sfstandard-anthropic-threats-police"
-   }
-  ],
+  "score": 64,
+  "delta": -3,
+  "moves": [],
   "contrib": {
-   "tc-megaspeed-indictment-nvidia-servers": 8.8,
-   "cnbc-teter-could-we-have-stopped-it": 0.1,
-   "cnbc-anthropic-claude-crypto-safeguards": 4.0,
+   "cnbc-anthropic-claude-crypto-safeguards": 3.8,
    "theblock-nyt-anthropic-ecc-attack": 0.3,
    "register-claude-silent-overrides-preprint": 0.5,
    "bbc-ai-pipe-bomb-investigation": 0.7,
    "bleeping-fortra-cobalt-strike-ai-event": 1.1,
-   "tc-doordash-273m-breach": 0.3,
-   "nyt-openai-rogue-agents-scramble": 0.2,
+   "tc-doordash-273m-breach": 0.2,
    "wapo-faith-leaders-ai-rights": 0.2,
-   "wapo-brad-smith-block-dangerous-ai": 0.3,
-   "fortune-hoffman-cyber-hurricane": 0.3,
-   "sciam-alpoge-abc-claims": 2.8,
+   "wapo-brad-smith-block-dangerous-ai": 0.2,
+   "fortune-hoffman-cyber-hurricane": 0.2,
+   "sciam-alpoge-abc-claims": 2.7,
    "semafor-coreweave-3b-jane-street": 0.1,
    "guardian-nudify-children-investigation": 0.4,
    "404-sentience-survey-americans-fear-ai": 0.4,
    "bbg-kbra-ai-debt-1-9-trillion": 0.4,
    "register-benchmark-gag-clauses": 0.2,
-   "axios-nsa-ai-labs-foreign-spies": 0.8,
-   "ap-tumbler-ridge-chatgpt-evasion": 4.0,
-   "sciam-claude-dwarf-planet": 4.0,
-   "register-sqlite-ai-written": 1.3,
-   "sciam-colossus2-nox-19x": 4.4,
-   "bbg-osfi-canada-banks-cryptography": 0.3,
-   "bbg-apple-homeview-robotic-arm": 2.1,
-   "bbg-anthropic-index-state-pushback": 0.9,
-   "tc-microsoft-neuralese-nadella": 6.3,
-   "sfstandard-anthropic-threats-police": 3.3,
-   "cnbc-samsung-modexus-14-5b": 1.4,
-   "bi-anthropic-in-house-robot-builds": 7.0
+   "tc-megaspeed-indictment-nvidia-servers": 9.1,
+   "bbg-export-controls-fast-track": 0.4,
+   "axios-nsa-ai-labs-foreign-spies": 0.7,
+   "ap-tumbler-ridge-chatgpt-evasion": 3.8,
+   "sciam-claude-dwarf-planet": 3.8,
+   "register-sqlite-ai-written": 1.1,
+   "sciam-colossus2-nox-19x": 4.3,
+   "bbg-osfi-canada-banks-cryptography": 0.2,
+   "bbg-apple-homeview-robotic-arm": 1.8,
+   "bbg-anthropic-index-state-pushback": 0.8,
+   "tc-microsoft-neuralese-nadella": 6.0,
+   "sfstandard-anthropic-threats-police": 2.9,
+   "cnbc-samsung-modexus-14-5b": 1.2,
+   "bi-anthropic-in-house-robot-builds": 6.8
   },
   "lastAdjust": 0,
   "history": [
@@ -1444,13 +1422,17 @@
    {
     "t": "2026-12-09T00:14:40Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-09T01:12:56Z",
+    "s": 64
    }
   ],
-  "at": "2026-12-09T00:14:40Z",
+  "at": "2026-12-09T01:12:56Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 11,
+   "delta": 12,
    "period": "in 24 hours",
    "line": [
     {
@@ -2124,6 +2106,10 @@
     {
      "t": "2026-12-09T00:14:40Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-09T01:12:56Z",
+     "s": 64
     }
    ],
    "drivers": [
@@ -2138,104 +2124,97 @@
      "text": "Anthropic job ad revealed 'in-house robot builds', then vanished"
     },
     {
-     "d": -5,
+     "d": -4,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-sentience-survey-americans-fear-ai": -0.1,
-   "ap-tumbler-ridge-chatgpt-evasion": -0.5,
-   "axios-nsa-ai-labs-foreign-spies": -0.3,
-   "bbc-ai-pipe-bomb-investigation": -0.1,
-   "bbg-anthropic-index-state-pushback": -0.2,
-   "bbg-apple-homeview-robotic-arm": -0.6,
-   "bbg-kbra-ai-debt-1-9-trillion": -0.1,
-   "bbg-osfi-canada-banks-cryptography": -0.3,
-   "bi-anthropic-in-house-robot-builds": 7.0,
-   "bleeping-fortra-cobalt-strike-ai-event": 0.8,
-   "cnbc-anthropic-claude-crypto-safeguards": -0.5,
-   "cnbc-bitcoin-rebounds-oversold": 0.1,
-   "cnbc-samsung-modexus-14-5b": 1.4,
-   "guardian-nudify-children-investigation": -0.1,
-   "kh-tax-exam-ai-cheat-top-scorer": -0.2,
-   "register-benchmark-gag-clauses": -0.1,
-   "register-claude-silent-overrides-preprint": -0.1,
-   "register-sqlite-ai-written": -0.4,
-   "sciam-alpoge-abc-claims": -0.4,
-   "sciam-claude-dwarf-planet": -0.5,
-   "sciam-colossus2-nox-19x": -0.6,
-   "sfstandard-anthropic-threats-police": -1.0,
-   "tc-doordash-273m-breach": -1.0,
-   "tc-megaspeed-indictment-nvidia-servers": -0.5,
-   "tc-microsoft-neuralese-nadella": -0.8,
-   "theblock-nyt-anthropic-ecc-attack": -0.1,
-   "wapo-faith-leaders-ai-rights": -0.1
+   "ap-tumbler-ridge-chatgpt-evasion": -0.2,
+   "axios-nsa-ai-labs-foreign-spies": -0.1,
+   "bbg-anthropic-index-state-pushback": -0.1,
+   "bbg-apple-homeview-robotic-arm": -0.3,
+   "bbg-export-controls-fast-track": 0.4,
+   "bbg-osfi-canada-banks-cryptography": -0.1,
+   "bi-anthropic-in-house-robot-builds": -0.2,
+   "cnbc-anthropic-claude-crypto-safeguards": -0.2,
+   "cnbc-samsung-modexus-14-5b": -0.2,
+   "cnbc-teter-could-we-have-stopped-it": -0.1,
+   "fortune-hoffman-cyber-hurricane": -0.1,
+   "nyt-openai-rogue-agents-scramble": -0.2,
+   "register-sqlite-ai-written": -0.2,
+   "sciam-alpoge-abc-claims": -0.1,
+   "sciam-claude-dwarf-planet": -0.2,
+   "sciam-colossus2-nox-19x": -0.1,
+   "sfstandard-anthropic-threats-police": -0.4,
+   "tc-doordash-273m-breach": -0.1,
+   "tc-megaspeed-indictment-nvidia-servers": 0.3,
+   "tc-microsoft-neuralese-nadella": -0.3,
+   "wapo-brad-smith-block-dangerous-ai": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": -0.9,
+   "404-ags-apple-watch-listening": -0.8,
    "404-sentience-survey-americans-fear-ai": 0.4,
-   "ap-sipri-anduril-palantir-top100": -3.0,
-   "ap-tumbler-ridge-chatgpt-evasion": 4.0,
-   "axios-nsa-ai-labs-foreign-spies": 0.8,
+   "ap-sipri-anduril-palantir-top100": -2.9,
+   "ap-tumbler-ridge-chatgpt-evasion": 3.8,
+   "axios-nsa-ai-labs-foreign-spies": 0.7,
    "bbc-ai-pipe-bomb-investigation": 0.7,
-   "bbg-anthropic-index-state-pushback": 0.9,
-   "bbg-apple-homeview-robotic-arm": 2.1,
-   "bbg-florida-pension-ai-concentration": -0.6,
+   "bbg-anthropic-index-state-pushback": 0.8,
+   "bbg-apple-homeview-robotic-arm": 1.8,
+   "bbg-export-controls-fast-track": 0.4,
+   "bbg-florida-pension-ai-concentration": -0.5,
    "bbg-kbra-ai-debt-1-9-trillion": 0.4,
    "bbg-nvidia-board-sued-rehiring-huang": -0.1,
-   "bbg-openai-shooter-used-grok": -4.6,
-   "bbg-osfi-canada-banks-cryptography": 0.3,
-   "bbg-raskin-probes-spacex-qts-datacenters": -0.8,
+   "bbg-openai-shooter-used-grok": -3.9,
+   "bbg-osfi-canada-banks-cryptography": 0.2,
+   "bbg-raskin-probes-spacex-qts-datacenters": -0.6,
    "bbg-taiex-tumbles-nvidia-review": -0.1,
    "bbg-teter-transcript-questions": -0.1,
-   "bi-anthropic-in-house-robot-builds": 7.0,
+   "bi-anthropic-in-house-robot-builds": 6.8,
    "bleeping-artexpot-hack-back": -0.1,
    "bleeping-fortra-cobalt-strike-ai-event": 1.1,
    "cbs-doj-alice-huang-fara": -0.1,
    "cbs-kalshi-huang-bettor-927k": -0.1,
-   "cbs-nvidia-secret-agreement-beijing": -5.4,
-   "cnbc-anthropic-claude-crypto-safeguards": 4.0,
+   "cbs-nvidia-secret-agreement-beijing": -5.1,
+   "cnbc-anthropic-claude-crypto-safeguards": 3.8,
    "cnbc-bitcoin-rebounds-oversold": 1.0,
-   "cnbc-nvidia-sinks-nasdaq-dec7": -0.7,
-   "cnbc-samsung-modexus-14-5b": 1.4,
-   "cnbc-teter-could-we-have-stopped-it": 0.1,
+   "cnbc-nvidia-sinks-nasdaq-dec7": -0.6,
+   "cnbc-samsung-modexus-14-5b": 1.2,
    "cnbc-vance-huang-not-investigated": -0.1,
    "coindesk-binance-248k-btc-move": -0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -3.0,
-   "engadget-california-pause-frontier-ai-bills": -1.9,
-   "euronews-altman-gov-drive-crypto": -0.3,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -2.9,
+   "engadget-california-pause-frontier-ai-bills": -1.6,
+   "euronews-altman-gov-drive-crypto": -0.2,
    "f24-amodei-global-pause-china": -0.4,
-   "fortune-cerebras-feldman-doomers": -1.2,
-   "fortune-hoffman-cyber-hurricane": 0.3,
-   "fortune-suleyman-2028-rsi": -3.6,
+   "fortune-cerebras-feldman-doomers": -1.0,
+   "fortune-hoffman-cyber-hurricane": 0.2,
+   "fortune-suleyman-2028-rsi": -3.0,
    "guardian-nudify-children-investigation": 0.4,
-   "mitr-pachocki-stopping-point": -2.4,
+   "mitr-pachocki-stopping-point": -2.3,
    "nbc-tesla-spacex-merger-off": -0.1,
-   "nyt-openai-rogue-agents-scramble": 0.2,
    "nyt-sea-datacenters-china-ties": -0.2,
    "register-benchmark-gag-clauses": 0.2,
    "register-claude-silent-overrides-preprint": 0.5,
-   "register-sqlite-ai-written": 1.3,
+   "register-sqlite-ai-written": 1.1,
    "reuters-lg-energy-hack-asia": -0.4,
-   "sciam-alpoge-abc-claims": 2.8,
-   "sciam-claude-dwarf-planet": 4.0,
-   "sciam-colossus2-nox-19x": 4.4,
-   "scmp-minimax-restricts-encryption": -0.7,
+   "sciam-alpoge-abc-claims": 2.7,
+   "sciam-claude-dwarf-planet": 3.8,
+   "sciam-colossus2-nox-19x": 4.3,
+   "scmp-minimax-restricts-encryption": -0.6,
    "semafor-coreweave-3b-jane-street": 0.1,
-   "semafor-oracle-18b-loan-buyers": -0.6,
-   "semafor-rutte-nato-encryption": -8.6,
-   "sfstandard-anthropic-threats-police": 3.3,
+   "semafor-oracle-18b-loan-buyers": -0.5,
+   "semafor-rutte-nato-encryption": -8.1,
+   "sfstandard-anthropic-threats-police": 2.9,
    "tc-deepseek-mellanox-secret-deal": -0.1,
-   "tc-doordash-273m-breach": 0.3,
-   "tc-megaspeed-indictment-nvidia-servers": 8.8,
-   "tc-microsoft-neuralese-nadella": 6.3,
-   "tc-openai-tumbler-ridge-dismiss": -0.9,
+   "tc-doordash-273m-breach": 0.2,
+   "tc-megaspeed-indictment-nvidia-servers": 9.1,
+   "tc-microsoft-neuralese-nadella": 6.0,
+   "tc-openai-tumbler-ridge-dismiss": -0.8,
    "theblock-nyt-anthropic-ecc-attack": 0.3,
-   "thr-terrifier-deepfake-claim-dismissed": -1.0,
-   "wapo-brad-smith-block-dangerous-ai": 0.3,
+   "thr-terrifier-deepfake-claim-dismissed": -0.8,
+   "wapo-brad-smith-block-dangerous-ai": 0.2,
    "wapo-faith-leaders-ai-rights": 0.2
   }
  },
@@ -2387,21 +2366,21 @@
    ]
   },
   "crypto": {
-   "asOf": "18:13 ET",
+   "asOf": "20:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47447.0,
-     "chg": -0.67
+     "price": 47409.0,
+     "chg": 1.03
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1431.95,
-     "chg": -1.58
+     "price": 1427.95,
+     "chg": -0.46
     }
    ]
   },
@@ -2509,7 +2488,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "18:13 ET",
+   "asOf": "20:13 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2555,5 +2534,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-09T01:18:00Z"
+ "next": "2026-12-09T02:18:00Z"
 }
