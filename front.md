@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 00:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 8, 2026, 23:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Suit: for the Tumbler Ridge shooter, a ChatGPT refusal was 'a SPEED BUMP'... 29,000 MESSAGES in 14 months](https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/) (CBS News)
 - [Trump's AI task force SUMMONS CEOs to a cybersecurity roundtable... days after the NSA warned AI discoveries could THREATEN some ENCRYPTION](https://www.businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12) (Business Insider)
 - [TikTok owner ByteDance's BIGGEST OVERHAUL in years: co-founder Liang Rubo takes the helm of ALL AI... racing to CATCH UP with Anthropic and OpenAI](https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development) (Bloomberg)
 - [OpenAI's Brockman: IPO in 2027 'MOST LIKELY'... 'In many ways, it's a VERY SIMPLE business'](https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/) (Fortune)
@@ -62,7 +63,6 @@ Updated Tuesday, December 8, 2026, 23:13 ET. Every headline links to the origina
 - [DeepSeek's UNDER-$6 MILLION frontier model was wired with Nvidia gear covered by its SECRET BEIJING DEAL, TechCrunch says...](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) (TechCrunch · Analysis)
 - [Microsoft's AI boss: AI beats humans at 'MANY, IF NOT MOST' desk tasks 'CERTAINLY BY '28'... and 'RSI IS ALREADY HAPPENING'](https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/) (Fortune)
 - [Cerebras CEO: some in AI 'SHOULDN'T BE ALLOWED TO TALK IN PUBLIC'... blames their scare talk for the DATA-CENTER BACKLASH](https://fortune.com/2026/12/07/cerebras-ceo-andrew-feldman-jensen-huang-ai-doomers-data-centers-openai/) (Fortune)
-- [Nvidia's top lawyer CONTRADICTS Huang: CEO 'DIDN'T RESIST' the Megaspeed block... committee chairs left with 'MORE QUESTIONS'](https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html) (CNBC)
 - ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 
 ## Quote of the Day
@@ -72,15 +72,15 @@ Updated Tuesday, December 8, 2026, 23:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- CIA shares secret economic intel with AI firms, officials say (+9)
-- First criminal charges in Nvidia's Megaspeed scandal (+8)
-- Older stories cooling off (-11)
+- First criminal charges in Nvidia's Megaspeed scandal (+9)
+- Suit: to the shooter, a ChatGPT refusal was just a 'speed bump' (+5)
+- Older stories cooling off (-9)
 
-Last 24 hours: 60 at 02:13 ET, 57 at 05:13 ET, 65 at 08:13 ET, 62 at 11:12 ET, 73 at 14:14 ET, 69 at 17:13 ET, 64 at 20:12 ET, 63 at 23:13 ET.
+Last 24 hours: 53 at 00:12 ET, 61 at 03:13 ET, 57 at 06:13 ET, 68 at 09:13 ET, 65 at 12:14 ET, 73 at 15:13 ET, 66 at 18:13 ET, 66 at 21:13 ET, 58 at 00:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
