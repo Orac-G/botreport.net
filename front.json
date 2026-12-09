@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-09T11:13:39Z",
- "nextUpdate": "2026-12-09T12:18:00Z",
+ "updated": "2026-12-09T12:14:10Z",
+ "nextUpdate": "2026-12-09T13:18:00Z",
  "lead": [
   {
    "headline": "U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY, NYT reports... some may have been ASSETS: Engagement with China's Ministry of State Security went beyond ex-Megaspeed chief Alice Huang, U.S. officials told the Times",
@@ -49,6 +49,25 @@
   }
  ],
  "stories": [
+  {
+   "headline": "The machines now OUT-TALK us: AI AGENTS sent 79% of tokens on OpenRouter in November... up from 19% a year ago, and volume up 25-FOLD",
+   "source": "OpenRouter",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "found": "2026-12-09T12:11:41Z",
+   "section": "tech",
+   "label": "Company claim",
+   "hackerNews": {
+    "url": "https://news.ycombinator.com/item?id=50810899",
+    "comments": 168
+   }
+  },
+  {
+   "headline": "Hochul says AI cleared New York's 'POLICY SLUDGE' in under SIX MONTHS... a job that might have taken humans SEVEN YEARS",
+   "source": "Wired",
+   "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+   "found": "2026-12-09T12:11:41Z",
+   "section": "politics"
+  },
   {
    "headline": "Congress stuffs AI CHIP EXPORT CONTROLS into the annual DEFENSE BILL... 'STRONGEST in American history,' says Sen. Banks",
    "source": "Semafor",
@@ -336,14 +355,6 @@
    "section": "politics"
   },
   {
-   "headline": "NYT: Anthropic found a 'SERIOUS MATHEMATICAL ATTACK' on internet encryption back in OCTOBER...",
-   "source": "The Block",
-   "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
-   "found": "2026-12-08T06:13:48Z",
-   "section": "tech",
-   "label": "Not yet verified"
-  },
-  {
    "headline": "HACKERS CRACK South Korea's NATIONAL AI datacenter through an insecure Nvidia driver... hypervisor breached, data LEAKED",
    "source": "The Register",
    "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
@@ -363,13 +374,6 @@
    "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay",
    "found": "2026-12-08T03:11:38Z",
    "section": "business"
-  },
-  {
-   "headline": "Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/",
-   "found": "2026-12-08T01:14:16Z",
-   "section": "politics"
   },
   {
    "headline": "Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it",
@@ -400,58 +404,62 @@
   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
  },
  "skynetOMeter": {
-  "score": 54,
+  "score": 59,
   "outOf": 100,
   "level": 3,
   "levelName": "Uneasy",
-  "change": -3,
+  "change": 0,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 13,
+    "points": 12,
     "story": "U.S. intel ties Megaspeed execs to China's spies, NYT says"
    },
    {
-    "points": 6,
-    "story": "Ethereum Foundation enters 'war mode' over AI code-breaking"
+    "points": 8,
+    "story": "AI agents now send 79% of OpenRouter's tokens, it says"
    },
    {
-    "points": -22,
+    "points": -20,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-08T14:13:17Z",
-    "score": 68
+    "t": "2026-12-08T12:14:25Z",
+    "score": 59
    },
    {
-    "t": "2026-12-08T17:14:00Z",
-    "score": 65
+    "t": "2026-12-08T15:14:29Z",
+    "score": 64
    },
    {
-    "t": "2026-12-08T20:13:30Z",
-    "score": 73
+    "t": "2026-12-08T18:14:02Z",
+    "score": 63
    },
    {
-    "t": "2026-12-08T23:13:21Z",
+    "t": "2026-12-08T21:13:26Z",
+    "score": 71
+   },
+   {
+    "t": "2026-12-09T00:14:40Z",
+    "score": 67
+   },
+   {
+    "t": "2026-12-09T03:13:39Z",
     "score": 66
    },
    {
-    "t": "2026-12-09T02:13:21Z",
-    "score": 66
+    "t": "2026-12-09T06:13:11Z",
+    "score": 57
    },
    {
-    "t": "2026-12-09T05:12:42Z",
+    "t": "2026-12-09T09:13:28Z",
     "score": 58
    },
    {
-    "t": "2026-12-09T08:13:23Z",
-    "score": 61
-   },
-   {
-    "t": "2026-12-09T11:13:39Z",
-    "score": 54
+    "t": "2026-12-09T12:14:10Z",
+    "score": 59
    }
   ],
   "question": "How nervous should humanity be about AI today?",
