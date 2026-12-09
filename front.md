@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 20:12 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 8, 2026, 20:12 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Ben Thompson: Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/) (Stratechery · Opinion)
 - [Congress puts NEW CHIP EXPORT CONTROLS on the FAST TRACK after Huang hearing... aimed at Nvidia and ASML, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing) (Bloomberg)
 - [Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus outright](https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) (CNBC)
 - [Anthropic job ad let slip 'our IN-HOUSE ROBOT BUILDS'... listing YANKED after Business Insider asked](https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12) (Business Insider)
