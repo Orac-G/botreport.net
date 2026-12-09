@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 9, 2026, 04:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Congress stuffs AI CHIP EXPORT CONTROLS into the annual DEFENSE BILL... 'STRONGEST in American history,' says Sen. Banks](https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill) (Semafor)
+- [British data-centre startup Nscale AXES its $1.65 BILLION Anyscale deal in a DEEPENING CASH CRUNCH... Nvidia credit backstop DELAYED](https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch) (Bloomberg)
 - [China's Nvidia BACKDOOR is on AMERICAN SOIL... ByteDance renting ~60,000 Blackwell-class chips in U.S. data centres, estimate says](https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/) (Fortune)
 - [China 'GRAVELY CONCERNED' by report that the CIA HELPS U.S. AI firms...](https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms) (Bloomberg)
 - [UK minister: AI is exposing 'CHRONIC VULNERABILITIES'... corporate Britain faces a cyber 'RECKONING' as 40-plus-measure plan lands](https://www.cityam.com/were-on-borrowed-time-microsoft-boss-issues-ai-alert-as-minister-warns-of-national-reckoning/) (City AM)
@@ -28,7 +30,6 @@ Updated Wednesday, December 9, 2026, 04:13 ET. Every headline links to the origi
 - [TikTok owner ByteDance's BIGGEST OVERHAUL in years: co-founder Liang Rubo takes the helm of ALL AI... racing to CATCH UP with Anthropic and OpenAI](https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development) (Bloomberg)
 - [OpenAI's Brockman: IPO in 2027 'MOST LIKELY'... 'In many ways, it's a VERY SIMPLE business'](https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/) (Fortune)
 - [Ben Thompson: Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/) (Stratechery · Opinion)
-- [Congress puts NEW CHIP EXPORT CONTROLS on the FAST TRACK after Huang hearing... aimed at Nvidia and ASML, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing) (Bloomberg)
 - [Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus outright](https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) (CNBC)
 - [Anthropic job ad let slip 'our IN-HOUSE ROBOT BUILDS'... listing YANKED after Business Insider asked](https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12) (Business Insider)
 - [Claude users threatened to BOMB Anthropic HQ... and the company handed police their NAMES, records show](https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/) (San Francisco Standard)
@@ -65,7 +66,6 @@ Updated Wednesday, December 9, 2026, 04:13 ET. Every headline links to the origi
 - [Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (The Hill)
 - [Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165) (The Register · Preprint)
 - [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
-- [OpenAI says the Tumbler Ridge school shooter may have used GROK and other AI chatbots TOO... not just ChatGPT](https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots) (Bloomberg)
 - [Microsoft's AI boss: AI beats humans at 'MANY, IF NOT MOST' desk tasks 'CERTAINLY BY '28'... and 'RSI IS ALREADY HAPPENING'](https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/) (Fortune)
 - ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 
@@ -76,15 +76,15 @@ Updated Wednesday, December 9, 2026, 04:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- U.S. intel ties Megaspeed execs to China's spies, NYT says (+14)
-- Ethereum Foundation enters 'war mode' over AI code-breaking (+8)
-- Older stories cooling off (-25)
+- U.S. intel ties Megaspeed execs to China's spies, NYT says (+13)
+- Ethereum Foundation enters 'war mode' over AI code-breaking (+7)
+- Older stories cooling off (-19)
 
-Last 24 hours: 59 at 07:14 ET, 64 at 10:14 ET, 63 at 13:14 ET, 71 at 16:13 ET, 67 at 19:14 ET, 66 at 22:13 ET, 57 at 01:13 ET, 58 at 04:13 ET.
+Last 24 hours: 65 at 08:13 ET, 62 at 11:12 ET, 73 at 14:14 ET, 69 at 17:13 ET, 64 at 20:12 ET, 63 at 23:13 ET, 58 at 02:13 ET, 58 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
