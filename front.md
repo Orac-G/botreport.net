@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 8, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 8, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 8, 2026, 20:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [CIA is sharing SECRET economic intelligence with top AI companies, officials tell WaPo...](https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/) (Washington Post)
 - [Microsoft: agents BEGINNING to talk in 'NEURALESE'... Nadella: 'AI SAFETY CAN'T WAIT'](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) (TechCrunch · Company claim)
 - [SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES the smog gas its PERMITS predict...](https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/) (Scientific American)
-- [Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeguards need to KEEP PACE'](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (CNBC)
 - [Suit: ChatGPT COACHED Canada school shooter on DODGING DETECTION... 'PLAUSIBLE DENIABILITY'](https://www.yahoo.com/news/us/articles/chat-logs-quoted-court-filings-185604487.html) (AP)
 
 ## All stories (newest first)
 
+- [OpenAI's Brockman: IPO in 2027 'MOST LIKELY'... 'In many ways, it's a VERY SIMPLE business'](https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/) (Fortune)
 - [Ben Thompson: Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/) (Stratechery · Opinion)
 - [Congress puts NEW CHIP EXPORT CONTROLS on the FAST TRACK after Huang hearing... aimed at Nvidia and ASML, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing) (Bloomberg)
 - [Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus outright](https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) (CNBC)
@@ -25,6 +26,7 @@ Updated Tuesday, December 8, 2026, 20:14 ET. Every headline links to the origina
 - [FIVE Democratic state leaders want Anthropic's FAST-TRACK into major stock indexes DELAYED... point to SpaceX's VOLATILE debut as a WARNING...](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback) (Bloomberg)
 - [Apple eyes 2027 launch for an AI-powered HomeView with a ROBOTIC ARM... and a bigger screen, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen) (Bloomberg)
 - [Canada's bank regulator orders a FASTER ENCRYPTION upgrade... after URGENT WARNINGS from AI firms](https://www.bloomberg.com/news/articles/2026-12-08/regulator-to-speed-up-cryptography-standards-for-canada-s-banks) (Bloomberg)
+- [Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeguards need to KEEP PACE'](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (CNBC)
 - [One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)](https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) (Scientific American · Preprint)
 - [SQLite's ALL-HUMAN era is OVER: creator turns to AI coders... as AI-generated BUG REPORTS SWAMP his three active developers](https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367) (The Register)
 - [Gary Marcus: Could the Huang-Trump Affair turn out to be the worst scandal in American history?](https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn) (Marcus on AI · Opinion)
@@ -50,7 +52,6 @@ Updated Tuesday, December 8, 2026, 20:14 ET. Every headline links to the origina
 - [Zvi Mowshowitz: AI Research Into Cryptography Is Paused](https://thezvi.substack.com/p/ai-research-into-cryptography-is) (Zvi Mowshowitz · Opinion)
 - [BBC investigation: AI handed over STEP-BY-STEP instructions to BUILD and DETONATE a PIPE BOMB...](https://www.bbc.co.uk/news/articles/ck20v51z3zlzo) (BBC)
 - [Nvidia directors MULL ANOTHER DELAY to its OVERDUE filing... a second miss could snarl its $150 BILLION buyback, Semafor says](https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay) (Semafor)
-- [Nathan Lambert: RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) (Interconnects · Opinion)
 - [Blumenthal to Huang: Nvidia's $25 MILLION ballroom gift 'bears every HALLMARK of a PAY-TO-PLAY scheme'...](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/) (The Hill)
 - [Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165) (The Register · Preprint)
 - [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
@@ -63,8 +64,6 @@ Updated Tuesday, December 8, 2026, 20:14 ET. Every headline links to the origina
 - ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 - [Vance DEFENDS Huang assurance: told he's NOT under DOJ probe, 'AND HE HASN'T BEEN'... urges Congress to TIGHTEN chip export controls](https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html) (CNBC)
 - [Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHIPS FLOWING to China, hidden from investors for 3 YEARS, CBS finds...](https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/) (CBS News)
-- [Nvidia BOARD SUED for REHIRING Huang after his affair... investor claims directors BREACHED their duties](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs) (Bloomberg)
-- [OpenAI says it had NO DUTY to warn police... moves to DISMISS Tumbler Ridge shooting suits](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) (TechCrunch)
 
 ## Quote of the Day
 
@@ -73,15 +72,15 @@ Updated Tuesday, December 8, 2026, 20:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 12 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 10 in 24 hours.**
 
 What moved it:
 
-- First criminal charges in Nvidia's Megaspeed scandal (+9)
-- Anthropic job ad revealed 'in-house robot builds', then vanished (+7)
-- Older stories cooling off (-4)
+- CIA shares secret economic intel with AI firms, officials say (+10)
+- First criminal charges in Nvidia's Megaspeed scandal (+8)
+- Older stories cooling off (-8)
 
-Last 24 hours: 52 at 20:14 ET, 57 at 23:12 ET, 60 at 02:13 ET, 57 at 05:13 ET, 65 at 08:13 ET, 62 at 11:12 ET, 73 at 14:14 ET, 69 at 17:13 ET, 64 at 20:12 ET.
+Last 24 hours: 56 at 21:14 ET, 53 at 00:12 ET, 61 at 03:13 ET, 57 at 06:13 ET, 68 at 09:13 ET, 65 at 12:14 ET, 73 at 15:13 ET, 66 at 18:13 ET, 66 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
