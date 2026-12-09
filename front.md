@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY, NYT reports... some may have been ASSETS: Engagement with China's Ministry of State Security went beyond ex-Megaspeed chief Alice Huang, U.S. officials told the Times](https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html) (CNBC)
+- [UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED-UP Mythos... and REFUSED NOTHING: AISI: open-weight Kimi K3.1 Pro is 'the first open weight model to reach this capability level'... each full attack cost about $42](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (UK AI Security Institute)
 
 ## Top stories
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 9, 2026, 08:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Megaspeed: charged chip-smuggling exec 'has NEVER been an employee'... launches INTERNAL PROBE](https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664) (NBC News)
 - [FBI: AI-sped hackers now in and OUT WITH YOUR DATA in UNDER THREE HOURS... 'We are NO LONGER in a place where humans can defend against machine agentic attacks'](https://cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html) (CNBC)
 - [Malware used in Iran's hacks of 100+ U.S. WATER UTILITIES was 'simple'... and LIKELY AI-CODED, Wired reports](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/) (Wired)
 - [The machines now OUT-TALK us: AI AGENTS sent 79% of tokens on OpenRouter in November... up from 19% a year ago, and volume up 25-FOLD](https://openrouter.ai/state-of-ai/2026) (OpenRouter · Company claim)
@@ -25,6 +26,7 @@ Updated Wednesday, December 9, 2026, 08:13 ET. Every headline links to the origi
 - [British data-centre startup Nscale AXES its $1.65 BILLION Anyscale deal in a DEEPENING CASH CRUNCH... Nvidia credit backstop DELAYED](https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch) (Bloomberg)
 - [China's Nvidia BACKDOOR is on AMERICAN SOIL... ByteDance renting ~60,000 Blackwell-class chips in U.S. data centres, estimate says](https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/) (Fortune)
 - [China 'GRAVELY CONCERNED' by report that the CIA HELPS U.S. AI firms...](https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms) (Bloomberg)
+- [U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY, NYT reports... some may have been ASSETS](https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html) (CNBC)
 - [UK minister: AI is exposing 'CHRONIC VULNERABILITIES'... corporate Britain faces a cyber 'RECKONING' as 40-plus-measure plan lands](https://www.cityam.com/were-on-borrowed-time-microsoft-boss-issues-ai-alert-as-minister-warns-of-national-reckoning/) (City AM)
 - [Nvidia investor SUES the board for REHIRING Huang... says he CONCEALED his relationship with ex-Megaspeed exec](https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html) (CNBC)
 - [£43.8 BILLION of datacentre investment in Scotland... just 3,240 JOBS by 2040: ONE job per £13 MILLION, analysis finds](https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland) (The Guardian)
@@ -58,10 +60,7 @@ Updated Wednesday, December 9, 2026, 08:13 ET. Every headline links to the origi
 - [Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC)
 - [Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's ALREADY STARTED'](https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/) (Fortune)
 - [NYT: Inside OpenAI's SCRAMBLE to stop its AI agents GOING ROGUE...](https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html) (New York Times)
-- [Maker of hacking tool COBALT STRIKE revokes EVERY license key... after what it calls an 'AI-DRIVEN cybersecurity event'](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/) (BleepingComputer · Company claim)
 - [New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECITES Times content VERBATIM'](https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement) (The Guardian)
-- [Nvidia directors MULL ANOTHER DELAY to its OVERDUE filing... a second miss could snarl its $150 BILLION buyback, Semafor says](https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay) (Semafor)
-- [Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it](https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165) (The Register · Preprint)
 - [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
 - ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 
@@ -72,15 +71,15 @@ Updated Wednesday, December 9, 2026, 08:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- FBI: AI-sped hacks now steal data in under three hours (+14)
-- U.S. intel ties Megaspeed execs to China's spies, NYT says (+10)
-- Older stories cooling off (-25)
+- UK test: downloadable Chinese AI hacks as well as Mythos (+18)
+- FBI: AI-sped hacks now steal data in under three hours (+11)
+- Older stories cooling off (-30)
 
-Last 24 hours: 65 at 08:13 ET, 62 at 11:12 ET, 73 at 14:14 ET, 69 at 17:13 ET, 64 at 20:12 ET, 63 at 23:13 ET, 58 at 02:13 ET, 58 at 05:13 ET, 64 at 08:13 ET.
+Last 24 hours: 65 at 12:14 ET, 73 at 15:13 ET, 66 at 18:13 ET, 66 at 21:13 ET, 58 at 00:12 ET, 61 at 03:13 ET, 54 at 06:13 ET, 67 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

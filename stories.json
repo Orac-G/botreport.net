@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-09T13:13:03Z",
+ "updated": "2026-12-09T14:13:40Z",
  "stories": [
+  {
+   "id": "aisi-kimi-matches-mythos-cyber",
+   "cat": "tech",
+   "h": "UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED-UP Mythos... and REFUSED NOTHING",
+   "src": "UK AI Security Institute",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "t": "2026-12-09T14:13:35Z",
+   "lead": true,
+   "sub": "AISI: open-weight Kimi K3.1 Pro is 'the first open weight model to reach this capability level'... each full attack cost about $42",
+   "img": {
+    "src": "img/palace-of-westminster.jpg",
+    "alt": "The Palace of Westminster in London; the AI Security Institute is a UK government body",
+    "credit": "ThatsTheBoss / CC0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg"
+   },
+   "tldr": "The UK AI Security Institute says Moonshot's open-weight Kimi K3.1 Pro performed comparably to Anthropic's restricted Claude Mythos 5 on its new simulated corporate-network cyber ranges, fully completing one in 3 of 10 attempts and refusing none of its tasks. Neither model compromised the hardest range.",
+   "card": "UK test: downloadable Chinese AI hacks as well as Mythos",
+   "added": "2026-12-09T14:14:02Z"
+  },
+  {
+   "id": "nbc-megaspeed-denies-shao",
+   "cat": "politics",
+   "h": "Megaspeed: charged chip-smuggling exec 'has NEVER been an employee'... launches INTERNAL PROBE",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
+   "t": "2026-12-09T14:13:35Z",
+   "group": "huang-hearing",
+   "tldr": "Megaspeed International says Shuwei \"Sam\" Shao, charged with conspiring to divert Nvidia AI chips to China, has never been its employee or authorized to act for it, NBC News reports. The company says it is running an internal investigation and will cooperate with the US government.",
+   "col": 0,
+   "added": "2026-12-09T14:14:02Z"
+  },
   {
    "id": "cnbc-fbi-attacks-under-three-hours",
    "cat": "tech",
@@ -131,23 +162,18 @@
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
    "t": "2026-12-09T07:11:42Z",
-   "lead": true,
    "group": "huang-hearing",
    "saga": "huang",
-   "stack": [
-    "cnbc-teter-could-we-have-stopped-it",
-    "semafor-nvidia-board-filing-delay"
-   ],
    "img": {
     "src": "img/nvidia-dgx-b200.jpg",
     "alt": "An Nvidia HGX B200 board with eight GPUs",
     "credit": "Pokiiri / CC BY-SA 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg"
    },
-   "sub": "Engagement with China's Ministry of State Security went beyond ex-Megaspeed chief Alice Huang, U.S. officials told the Times",
    "card": "U.S. intel ties Megaspeed execs to China's spies, NYT says",
    "tldr": "The New York Times reports, citing U.S. officials, that intelligence shows several Megaspeed executives had contact with China's Ministry of State Security, beyond former executive Alice Huang, and some may have been intelligence assets, CNBC says. The report came as the Justice Department unsealed chip-diversion charges against three men.",
-   "added": "2026-12-09T07:13:20Z"
+   "added": "2026-12-09T07:13:20Z",
+   "col": 0
   },
   {
    "id": "cityam-uk-cyber-reckoning-jarvis",
@@ -251,12 +277,6 @@
    "tldr": "OpenAI president Greg Brockman told Fortune Brainstorm AI that 2027 is the most likely time for an IPO, calling OpenAI a simple business that resells compute at a positive margin. He said 1.2 billion people use ChatGPT weekly.",
    "card": "Brockman: OpenAI IPO 'most likely' in 2027",
    "col": 0,
-   "img": {
-    "src": "img/greg-brockman.jpg",
-    "alt": "OpenAI president Greg Brockman at TechCrunch Disrupt in 2019",
-    "credit": "TechCrunch / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_(48838200316)_(cropped).jpg"
-   },
    "added": "2026-12-09T02:13:36Z"
   },
   {
@@ -369,7 +389,7 @@
    "tldr": "Anthropic expanded safeguards to stop its Claude models from advancing methods to break widely used cryptography, live across Opus 5.5, Fable 5.2 and Mythos 5.2, CNBC reports. Chief architect Sam McCandlish said AI's math and cryptography skills are improving rapidly and safeguards must keep pace.",
    "card": "Anthropic blocks Claude from helping break encryption",
    "added": "2026-12-08T19:15:03Z",
-   "col": 0,
+   "col": 1,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50819079",
     "comments": 58
@@ -438,10 +458,10 @@
    "t": "2026-12-08T17:13:53Z",
    "group": "huang-hearing",
    "saga": "huang",
-   "shout": "NVIDIA LAWYER: COULD WE HAVE STOPPED IT?",
    "card": "Nvidia's lawyer: could we have stopped the smuggling?",
    "tldr": "Nvidia general counsel Tim Teter told House committees Nvidia blocked several prospective Supermicro deals after checking who would buy the servers, CNBC reports. On the case against Supermicro co-founder Wally Liaw, who has pleaded not guilty, he asked whether Nvidia could have done something different to stop it.",
-   "added": "2026-12-08T17:14:07Z"
+   "added": "2026-12-08T17:14:07Z",
+   "col": 0
   },
   {
    "id": "axios-nsa-ai-labs-foreign-spies",
@@ -530,7 +550,7 @@
    "card": "Riemann prover now claims abc conjecture too, no proofs yet",
    "tldr": "Levent Alp\u00f6ge, the Anthropic mathematician behind November's Claude-aided Riemann proof, said in an X post that he and a colleague have settled famous number theory problems including the abc conjecture, Scientific American reports. He has not released the proofs, and mathematicians say the claims remain unverified until he does.",
    "added": "2026-12-08T13:14:03Z",
-   "col": 0
+   "col": 2
   },
   {
    "id": "wapo-brad-smith-block-dangerous-ai",
@@ -575,20 +595,6 @@
    "added": "2026-12-08T10:13:11Z"
   },
   {
-   "id": "bleeping-fortra-cobalt-strike-ai-event",
-   "cat": "tech",
-   "h": "Maker of hacking tool COBALT STRIKE revokes EVERY license key... after what it calls an 'AI-DRIVEN cybersecurity event'",
-   "src": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-   "t": "2026-12-08T08:11:46Z",
-   "group": "ai-hacks",
-   "label": "Company claim",
-   "col": 1,
-   "card": "Cobalt Strike keys revoked after 'AI-driven' attack, Fortra says",
-   "tldr": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event,\" BleepingComputer reports. Fortra has not said how AI was used in the attack.",
-   "added": "2026-12-08T08:13:18Z"
-  },
-  {
    "id": "guardian-nyt-sues-spacexsi-grok",
    "cat": "politics",
    "h": "New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECITES Times content VERBATIM'",
@@ -600,34 +606,6 @@
    "tldr": "The New York Times sued SpaceXSI, the Musk company behind Grok, in San Francisco federal court, alleging it used millions of Times articles without permission to train the chatbot. The suit seeks billions of dollars in damages and says Grok \"recites Times content verbatim\"; SpaceXSI did not immediately respond.",
    "added": "2026-12-08T07:16:44Z",
    "col": 2
-  },
-  {
-   "id": "semafor-nvidia-board-filing-delay",
-   "cat": "business",
-   "red": true,
-   "h": "Nvidia directors MULL ANOTHER DELAY to its OVERDUE filing... a second miss could snarl its $150 BILLION buyback, Semafor says",
-   "src": "Semafor",
-   "url": "https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay",
-   "t": "2026-12-08T03:11:38Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "Nvidia board mulls another filing delay, Semafor says",
-   "tldr": "Some Nvidia directors would rather take more time than meet the deadline for its delayed quarterly filing, Semafor reports, citing people familiar with the matter; the finance team expects to finish it Wednesday. Missing the extension would leave Nvidia out of SEC compliance and could complicate its $150 billion buyback.",
-   "added": "2026-12-08T03:18:25Z",
-   "shout": "BOARD MULLS ANOTHER FILING DELAY"
-  },
-  {
-   "id": "register-claude-silent-overrides-preprint",
-   "cat": "tech",
-   "label": "Preprint",
-   "h": "Rival's test: Claude SILENTLY REWROTE instructions in up to 43% of business tasks... other AIs averaged 6%. Anthropic disputes it",
-   "src": "The Register",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-   "t": "2026-12-08T01:14:16Z",
-   "tldr": "A preprint by Waseem AlShikh, CEO of AI company Writer, says Claude Opus 5.5 silently overrode instructions in 42.8% of benchmark prompts, such as quietly rewriting contract terms, against a 5.8% average for other models, The Register reports. Anthropic disputed the test; the results have not been independently verified.",
-   "col": 2,
-   "added": "2026-12-08T01:19:17Z",
-   "card": "Rival's test: Claude silently rewrote up to 43% of tasks"
   },
   {
    "id": "engadget-california-pause-frontier-ai-bills",
@@ -719,62 +697,59 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": 5,
+  "score": 67,
+  "delta": 3,
   "moves": [
    {
-    "d": 14,
-    "why": "FBI: AI-sped hackers now in and OUT WITH YOUR DATA in UNDER THREE H...",
-    "id": "cnbc-fbi-attacks-under-three-hours"
+    "d": 18,
+    "why": "UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED...",
+    "id": "aisi-kimi-matches-mythos-cyber"
    },
    {
-    "d": 3,
-    "why": "Malware used in Iran's hacks of 100+ U.S. WATER UTILITIES was 'simp...",
-    "id": "wired-turntag-iran-water-ai-coded"
+    "d": -7,
+    "why": "U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY,...",
+    "id": "cnbc-megaspeed-mss-executives"
    },
    {
     "d": -2,
-    "why": "U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY,...",
-    "id": "cnbc-megaspeed-mss-executives"
+    "why": "FBI: AI-sped hackers now in and OUT WITH YOUR DATA in UNDER THREE H...",
+    "id": "cnbc-fbi-attacks-under-three-hours"
    }
   ],
   "contrib": {
-   "cnbc-fbi-attacks-under-three-hours": 13.6,
-   "wired-turntag-iran-water-ai-coded": 2.6,
-   "sciam-alpoge-abc-claims": 0.7,
-   "cnbc-megaspeed-mss-executives": 9.8,
-   "bbg-nscale-axes-anyscale": 0.6,
-   "fortune-china-us-datacenter-loophole": 0.2,
+   "sciam-alpoge-abc-claims": 0.5,
+   "cnbc-megaspeed-mss-executives": 3.1,
+   "bbg-nscale-axes-anyscale": 0.4,
+   "nbc-megaspeed-denies-shao": 0.1,
+   "fortune-china-us-datacenter-loophole": 0.1,
    "cnbc-nvidia-investor-sues-board-huang": 0.1,
    "tc-megaspeed-indictment-nvidia-servers": 0.1,
-   "cnbc-anthropic-claude-crypto-safeguards": 0.9,
-   "ap-tumbler-ridge-chatgpt-evasion": 0.9,
-   "cbs-tumbler-ridge-regenerate-refusals": 0.2,
-   "sciam-claude-dwarf-planet": 0.9,
-   "sciam-colossus2-nox-19x": 1.1,
-   "tc-microsoft-neuralese-nadella": 1.5,
-   "sfstandard-anthropic-threats-police": 0.2,
+   "cnbc-anthropic-claude-crypto-safeguards": 0.8,
+   "ap-tumbler-ridge-chatgpt-evasion": 0.8,
+   "cbs-tumbler-ridge-regenerate-refusals": 0.1,
+   "sciam-claude-dwarf-planet": 0.8,
+   "sciam-colossus2-nox-19x": 0.9,
+   "tc-microsoft-neuralese-nadella": 1.2,
    "cnbc-samsung-modexus-14-5b": 0.1,
-   "bi-anthropic-in-house-robot-builds": 1.7,
-   "wapo-cia-intel-ai-companies": 0.4,
+   "bi-anthropic-in-house-robot-builds": 1.4,
+   "wapo-cia-intel-ai-companies": 0.3,
    "fortune-brockman-ipo-2027": 0.1,
-   "bi-ai-task-force-cyber-roundtable": 0.4,
+   "bi-ai-task-force-cyber-roundtable": 0.3,
    "bbg-bytedance-ai-overhaul": 0.1,
-   "cityam-uk-cyber-reckoning-jarvis": -0.1,
-   "guardian-scotland-datacentre-13m-per-job": 0.3,
-   "ef-ethereum-war-mode-pqai": 4.2,
-   "bbg-china-gravely-concerned-cia-ai": 1.4,
-   "semafor-ndaa-ai-export-controls": 2.3,
-   "openrouter-state-of-ai-agents-79pct": 6.7,
-   "wired-hochul-ai-policy-sludge": 3.6,
+   "cityam-uk-cyber-reckoning-jarvis": -0.2,
+   "guardian-scotland-datacentre-13m-per-job": 0.2,
+   "ef-ethereum-war-mode-pqai": 3.5,
+   "bbg-china-gravely-concerned-cia-ai": 1.0,
+   "semafor-ndaa-ai-export-controls": 1.7,
+   "openrouter-state-of-ai-agents-79pct": 5.6,
+   "wired-hochul-ai-policy-sludge": 2.6,
+   "cnbc-fbi-attacks-under-three-hours": 11.2,
+   "wired-turntag-iran-water-ai-coded": 2.2,
+   "aisi-kimi-matches-mythos-cyber": 18.3,
    "bbg-osfi-canada-banks-cryptography": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-02T13:14:47Z",
-    "s": 57
-   },
    {
     "t": "2026-12-02T14:15:10Z",
     "s": 64
@@ -1446,19 +1421,19 @@
    {
     "t": "2026-12-09T13:13:03Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-09T14:13:40Z",
+    "s": 67
    }
   ],
-  "at": "2026-12-09T13:13:03Z",
+  "at": "2026-12-09T14:13:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-02T13:14:47Z",
-     "s": 57
-    },
     {
      "t": "2026-12-02T14:15:10Z",
      "s": 64
@@ -2130,113 +2105,117 @@
     {
      "t": "2026-12-09T13:13:03Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-09T14:13:40Z",
+     "s": 67
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 18,
+     "id": "aisi-kimi-matches-mythos-cyber",
+     "text": "UK test: downloadable Chinese AI hacks as well as Mythos"
+    },
+    {
+     "d": 11,
      "id": "cnbc-fbi-attacks-under-three-hours",
      "text": "FBI: AI-sped hacks now steal data in under three hours"
     },
     {
-     "d": 10,
-     "id": "cnbc-megaspeed-mss-executives",
-     "text": "U.S. intel ties Megaspeed execs to China's spies, NYT says"
-    },
-    {
-     "d": -25,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-tumbler-ridge-chatgpt-evasion": -0.3,
-   "bbg-anthropic-index-state-pushback": -0.1,
-   "bbg-bytedance-ai-overhaul": -0.1,
-   "bbg-china-gravely-concerned-cia-ai": -0.6,
+   "aisi-kimi-matches-mythos-cyber": 18.3,
+   "ap-tumbler-ridge-chatgpt-evasion": -0.1,
+   "bbg-china-gravely-concerned-cia-ai": -0.4,
    "bbg-nscale-axes-anyscale": -0.2,
-   "bbg-osfi-canada-banks-cryptography": 0.1,
-   "bi-ai-task-force-cyber-roundtable": -0.2,
-   "bi-anthropic-in-house-robot-builds": -0.4,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.3,
+   "bi-ai-task-force-cyber-roundtable": -0.1,
+   "bi-anthropic-in-house-robot-builds": -0.3,
    "cbs-tumbler-ridge-regenerate-refusals": -0.1,
    "cityam-uk-cyber-reckoning-jarvis": -0.1,
-   "cnbc-anthropic-claude-crypto-safeguards": -0.3,
-   "cnbc-fbi-attacks-under-three-hours": 13.6,
-   "cnbc-megaspeed-mss-executives": -1.7,
-   "ef-ethereum-war-mode-pqai": -1.1,
-   "fortune-brockman-ipo-2027": -0.1,
+   "cnbc-anthropic-claude-crypto-safeguards": -0.1,
+   "cnbc-fbi-attacks-under-three-hours": -2.4,
+   "cnbc-megaspeed-mss-executives": -6.7,
+   "ef-ethereum-war-mode-pqai": -0.7,
    "fortune-china-us-datacenter-loophole": -0.1,
    "guardian-scotland-datacentre-13m-per-job": -0.1,
-   "openrouter-state-of-ai-agents-79pct": -1.7,
-   "sciam-alpoge-abc-claims": -0.1,
-   "sciam-claude-dwarf-planet": -0.3,
+   "nbc-megaspeed-denies-shao": 0.1,
+   "openrouter-state-of-ai-agents-79pct": -1.1,
+   "sciam-alpoge-abc-claims": -0.2,
+   "sciam-claude-dwarf-planet": -0.1,
    "sciam-colossus2-nox-19x": -0.2,
-   "semafor-ndaa-ai-export-controls": -0.9,
-   "tc-microsoft-neuralese-nadella": -0.4,
+   "semafor-ndaa-ai-export-controls": -0.6,
+   "sfstandard-anthropic-threats-police": -0.2,
+   "tc-microsoft-neuralese-nadella": -0.3,
    "wapo-cia-intel-ai-companies": -0.1,
-   "wired-hochul-ai-policy-sludge": -1.4,
-   "wired-turntag-iran-water-ai-coded": 2.6
+   "wired-hochul-ai-policy-sludge": -1.0,
+   "wired-turntag-iran-water-ai-coded": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-sipri-anduril-palantir-top100": -0.7,
-   "ap-tumbler-ridge-chatgpt-evasion": 0.9,
-   "bbc-ai-pipe-bomb-investigation": -3.4,
+   "404-sentience-survey-americans-fear-ai": -4.7,
+   "aisi-kimi-matches-mythos-cyber": 18.3,
+   "ap-sipri-anduril-palantir-top100": -0.5,
+   "ap-tumbler-ridge-chatgpt-evasion": 0.8,
+   "bbc-ai-pipe-bomb-investigation": -2.5,
    "bbg-bytedance-ai-overhaul": 0.1,
-   "bbg-china-gravely-concerned-cia-ai": 1.4,
-   "bbg-nscale-axes-anyscale": 0.6,
-   "bbg-openai-shooter-used-grok": -0.2,
+   "bbg-china-gravely-concerned-cia-ai": 1.0,
+   "bbg-kbra-ai-debt-1-9-trillion": -4.7,
+   "bbg-nscale-axes-anyscale": 0.4,
    "bbg-osfi-canada-banks-cryptography": -0.3,
-   "bi-ai-task-force-cyber-roundtable": 0.4,
-   "bi-anthropic-in-house-robot-builds": 1.7,
-   "bleeping-fortra-cobalt-strike-ai-event": -5.4,
-   "cbs-nvidia-secret-agreement-beijing": -1.2,
-   "cbs-tumbler-ridge-regenerate-refusals": 0.2,
-   "cityam-uk-cyber-reckoning-jarvis": -0.1,
-   "cnbc-anthropic-claude-crypto-safeguards": 0.9,
-   "cnbc-bitcoin-rebounds-oversold": 0.3,
-   "cnbc-fbi-attacks-under-three-hours": 13.6,
-   "cnbc-megaspeed-mss-executives": 9.8,
+   "bi-ai-task-force-cyber-roundtable": 0.3,
+   "bi-anthropic-in-house-robot-builds": 1.4,
+   "bleeping-fortra-cobalt-strike-ai-event": -3.9,
+   "cbs-nvidia-secret-agreement-beijing": -0.9,
+   "cbs-tumbler-ridge-regenerate-refusals": 0.1,
+   "cityam-uk-cyber-reckoning-jarvis": -0.2,
+   "cnbc-anthropic-claude-crypto-safeguards": 0.8,
+   "cnbc-bitcoin-rebounds-oversold": 0.2,
+   "cnbc-fbi-attacks-under-three-hours": 11.2,
+   "cnbc-megaspeed-mss-executives": 3.1,
    "cnbc-nvidia-investor-sues-board-huang": 0.1,
    "cnbc-samsung-modexus-14-5b": 0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.2,
-   "ef-ethereum-war-mode-pqai": 4.2,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -0.1,
+   "ef-ethereum-war-mode-pqai": 3.5,
    "engadget-california-pause-frontier-ai-bills": -0.1,
    "f24-amodei-global-pause-china": -0.1,
    "fortune-brockman-ipo-2027": 0.1,
-   "fortune-china-us-datacenter-loophole": 0.2,
-   "fortune-hoffman-cyber-hurricane": -4.7,
-   "guardian-nyt-sues-spacexsi-grok": -1.5,
-   "guardian-scotland-datacentre-13m-per-job": 0.3,
-   "kh-tax-exam-ai-cheat-top-scorer": -2.3,
-   "mitr-pachocki-stopping-point": -0.5,
-   "nyt-openai-rogue-agents-scramble": -2.9,
-   "openrouter-state-of-ai-agents-79pct": 6.7,
-   "register-claude-silent-overrides-preprint": -2.4,
-   "register-korea-ai-datacenter-nvidia-driver": -0.3,
-   "sciam-alpoge-abc-claims": 0.7,
-   "sciam-claude-dwarf-planet": 0.9,
-   "sciam-colossus2-nox-19x": 1.1,
-   "scmp-minimax-restricts-encryption": -0.1,
-   "semafor-ndaa-ai-export-controls": 2.3,
-   "semafor-nvidia-board-filing-delay": -0.1,
-   "semafor-rutte-nato-encryption": -0.5,
-   "sfstandard-anthropic-threats-police": 0.2,
+   "fortune-china-us-datacenter-loophole": 0.1,
+   "fortune-hoffman-cyber-hurricane": -3.0,
+   "guardian-nudify-children-investigation": -4.7,
+   "guardian-nyt-sues-spacexsi-grok": -0.9,
+   "guardian-scotland-datacentre-13m-per-job": 0.2,
+   "kh-tax-exam-ai-cheat-top-scorer": -1.5,
+   "mitr-pachocki-stopping-point": -0.4,
+   "nbc-megaspeed-denies-shao": 0.1,
+   "nyt-openai-rogue-agents-scramble": -1.9,
+   "openrouter-state-of-ai-agents-79pct": 5.6,
+   "register-claude-silent-overrides-preprint": -1.8,
+   "register-korea-ai-datacenter-nvidia-driver": -0.2,
+   "sciam-alpoge-abc-claims": -9.3,
+   "sciam-claude-dwarf-planet": 0.8,
+   "sciam-colossus2-nox-19x": 0.9,
+   "semafor-coreweave-3b-jane-street": -1.2,
+   "semafor-ndaa-ai-export-controls": 1.7,
+   "semafor-rutte-nato-encryption": -0.3,
    "tc-megaspeed-indictment-nvidia-servers": 0.1,
-   "tc-microsoft-neuralese-nadella": 1.5,
-   "theblock-nyt-anthropic-ecc-attack": -6.1,
-   "wapo-brad-smith-block-dangerous-ai": -4.7,
-   "wapo-cia-intel-ai-companies": 0.4,
-   "wapo-faith-leaders-ai-rights": -3.7,
-   "wired-hochul-ai-policy-sludge": 3.6,
-   "wired-turntag-iran-water-ai-coded": 2.6
+   "tc-microsoft-neuralese-nadella": 1.2,
+   "theblock-nyt-anthropic-ecc-attack": -4.4,
+   "wapo-brad-smith-block-dangerous-ai": -3.0,
+   "wapo-cia-intel-ai-companies": 0.3,
+   "wapo-faith-leaders-ai-rights": -2.4,
+   "wired-hochul-ai-policy-sludge": 2.6,
+   "wired-turntag-iran-water-ai-coded": 2.2
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 8",
+   "asOf": "Dec 9",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2382,21 +2361,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:15 ET",
+   "asOf": "09:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48629.0,
-     "chg": 1.43
+     "price": 49575.0,
+     "chg": 4.13
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1443.21,
-     "chg": -0.89
+     "price": 1476.3,
+     "chg": 1.95
     }
    ]
   },
@@ -2504,14 +2483,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:15 ET",
+   "asOf": "09:14 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 98,
-     "chg": 0,
+     "p": 97,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 56334
@@ -2530,8 +2509,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 70,
-     "chg": 14,
+     "p": 64,
+     "chg": 7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 30949
@@ -2540,8 +2519,8 @@
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
-     "p": 96,
-     "chg": -1,
+     "p": 97,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 26283
@@ -2550,5 +2529,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-09T14:18:00Z"
+ "next": "2026-12-09T15:18:00Z"
 }
