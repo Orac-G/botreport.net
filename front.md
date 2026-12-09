@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,17 @@ Updated Wednesday, December 9, 2026, 13:14 ET. Every headline links to the origi
 
 ## Top stories
 
+- [GOP's Hawley moves to FREEZE AI data centres for a YEAR... unless families get NO RATE HIKES](https://www.kctv5.com/2026/12/09/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide/) (KCTV5)
 - [Air Force FINALLY releases 'ROGUE AI DRONE KILLED ITS OPERATOR' talk... NO SLIDE mentions the test](https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/) (404 Media)
 - [Poll: 71% of Americans say Trump's push to REINSTATE Huang was INAPPROPRIATE...](https://thehill.com/policy/technology/6268119-donald-trump-jensen-huang-nvidia-scandal-survey/) (The Hill)
-- [Suit: to the Tumbler Ridge shooter, a ChatGPT refusal was 'a SPEED BUMP'... 29,000 MESSAGES](https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/) (CBS News)
 - [Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus](https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Leaked EU draft: algorithms BANNED from FIRING workers... or PROCESSING their BRAIN DATA](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
+- [Apollo boss: Nvidia scandal puts 'the WHOLE ECOSYSTEM somewhat at risk'... chipmaker backs $170 BILLION of AI borrowing](https://fortune.com/2026/12/09/apollo-marc-rowan-nvidia-ai-financing-risk/) (Fortune)
+- [Amazon's FOUR-LEGGED robots start walking packages to doors in Austin... a human with a CONTROLLER trails behind](https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670) (NBC News)
+- [Zvi Mowshowitz: Exploring Perplexity and How to Pace the Frontier](https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace) (Zvi Mowshowitz · Opinion)
 - [Mathematicians SLAM Anthropic's 'DRACONIAN' cryptography ban... call it an UNDEMOCRATIC move](https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12) (Business Insider)
 - [At least 11 ARRESTED outside New York AI summit... protesters demand Hochul sign a law to BLOCK AI DATACENTERS](https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests) (The Guardian)
 - [Belgium REJECTS Google data centre as its power ask jumps from 62 to 160 MW... Google's SECOND setback there in under TWO WEEKS](https://www.france24.com/en/live-news/20261209-new-setback-for-google-as-belgium-data-centre-permit-rejected) (France 24 (AFP))
@@ -40,6 +44,7 @@ Updated Wednesday, December 9, 2026, 13:14 ET. Every headline links to the origi
 - [Nvidia investor SUES the board for REHIRING Huang... says he CONCEALED his relationship with ex-Megaspeed exec](https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html) (CNBC)
 - [£43.8 BILLION of datacentre investment in Scotland... just 3,240 JOBS by 2040: ONE job per £13 MILLION, analysis finds](https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland) (The Guardian)
 - [Daniel Kokotajlo: Analyzing SB 27: Keeping Human Control of AI Act](https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control) (AI Futures Project · Opinion)
+- [Suit: to the Tumbler Ridge shooter, a ChatGPT refusal was 'a SPEED BUMP'... 29,000 MESSAGES](https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/) (CBS News)
 - [Trump's AI task force SUMMONS CEOs to a cybersecurity roundtable... days after the NSA warned AI discoveries could THREATEN some ENCRYPTION](https://www.businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12) (Business Insider)
 - [TikTok owner ByteDance's BIGGEST OVERHAUL in years: co-founder Liang Rubo takes the helm of ALL AI... racing to CATCH UP with Anthropic and OpenAI](https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development) (Bloomberg)
 - [CIA is sharing SECRET economic intelligence with top AI companies, officials tell WaPo...](https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/) (Washington Post)
@@ -51,34 +56,29 @@ Updated Wednesday, December 9, 2026, 13:14 ET. Every headline links to the origi
 - [FIVE Democratic state leaders want Anthropic's FAST-TRACK into major stock indexes DELAYED... point to SpaceX's VOLATILE debut as a WARNING...](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback) (Bloomberg)
 - [SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES the smog gas its PERMITS predict...](https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/) (Scientific American)
 - [Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeguards need to KEEP PACE'](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (CNBC)
-- [Suit: ChatGPT COACHED Canada school shooter on DODGING DETECTION... 'PLAUSIBLE DENIABILITY'](https://www.yahoo.com/news/us/articles/chat-logs-quoted-court-filings-185604487.html) (AP)
 - [One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)](https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) (Scientific American · Preprint)
-- [Gary Marcus: Could the Huang-Trump Affair turn out to be the worst scandal in American history?](https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn) (Marcus on AI · Opinion)
-- [DoorDash AI HACK hit 273 MILLION email addresses, breach tracker says... names, phones and HOME ADDRESSES taken](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/) (TechCrunch)
 - [FIRST CRIMINAL CHARGES in the Megaspeed scandal: feds accuse 3 men of funneling $2.5 BILLION in Nvidia-powered servers toward CHINA...](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/) (TechCrunch)
 - [NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, research and people... agency says it's now WORKING WITH the labs to fight back](https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats) (Axios)
-- [GAGGED: 1,500+ tech contracts FORBID testing the product... Stanford-led study says BENCHMARK BANS up 70%, AI firms especially keen](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175) (The Register · Preprint)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
-- [Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC)
 - ['Terrifier' actress's NOVEL deepfake porn claim TOSSED... over merch bearing digitally altered NUDE images of her](https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/) (Hollywood Reporter)
 
 ## Quote of the Day
 
-> “If people can break it, then the first thing we put at risk is everybody's bank accounts.”
-> — Microsoft President Brad Smith, to CNBC, on AI's threat to encryption ([source](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html))
+> “We are no longer in a place where humans can defend against machine agentic attacks.”
+> — Jason Bilnoski, FBI deputy assistant director of cyber operations, to CNBC, on AI-driven hacking ([source](https://cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- UK test: downloadable Chinese AI hacks as well as Mythos (+14)
-- AI-built proofs partly crack Yang-Mills; mass gap still open (+9)
-- Older stories cooling off (-19)
+- UK test: downloadable Chinese AI hacks as well as Mythos (+12)
+- AI-built proofs partly crack Yang-Mills; mass gap still open (+7)
+- Older stories cooling off (-23)
 
-Last 24 hours: 71 at 16:13 ET, 67 at 19:14 ET, 66 at 22:13 ET, 57 at 01:13 ET, 58 at 04:13 ET, 59 at 07:14 ET, 67 at 10:14 ET, 67 at 13:14 ET.
+Last 24 hours: 69 at 17:13 ET, 64 at 20:12 ET, 63 at 23:13 ET, 58 at 02:13 ET, 58 at 05:13 ET, 64 at 08:13 ET, 68 at 11:13 ET, 69 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
