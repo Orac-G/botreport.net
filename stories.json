@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-09T02:13:21Z",
+ "updated": "2026-12-09T03:13:40Z",
  "stories": [
+  {
+   "id": "bi-ai-task-force-cyber-roundtable",
+   "cat": "politics",
+   "h": "Trump's AI task force SUMMONS CEOs to a cybersecurity roundtable... days after the NSA warned AI discoveries could THREATEN some ENCRYPTION",
+   "src": "Business Insider",
+   "url": "https://www.businessinsider.com/trump-ai-task-force-summons-ceos-cybersecurity-roundtable-2026-12",
+   "t": "2026-12-09T03:11:32Z",
+   "notldr": "Business Insider page blocked to our tools; run from its feed headline and summary under the blocked-page rule",
+   "col": 0,
+   "card": "Trump's AI task force summons CEOs on cyber threats",
+   "added": "2026-12-09T03:18:09Z"
+  },
+  {
+   "id": "bbg-bytedance-ai-overhaul",
+   "cat": "business",
+   "h": "TikTok owner ByteDance's BIGGEST OVERHAUL in years: co-founder Liang Rubo takes the helm of ALL AI... racing to CATCH UP with Anthropic and OpenAI",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development",
+   "t": "2026-12-09T03:11:32Z",
+   "notldr": "Bloomberg page blocked to our tools; run from Bloomberg's feed headline and summary under the blocked-page rule, confirmed by Caixin (CEO Liang Rubo to lead the large-model division directly)",
+   "col": 0,
+   "card": "ByteDance's co-founder CEO takes over all of its AI",
+   "added": "2026-12-09T03:18:09Z"
+  },
   {
    "id": "wapo-cia-intel-ai-companies",
    "cat": "politics",
@@ -603,36 +627,6 @@
    "added": "2026-12-07T21:14:13Z"
   },
   {
-   "id": "cbs-nvidia-secret-agreement-beijing",
-   "cat": "politics",
-   "red": true,
-   "h": "Nvidia's 'SECRET AGREEMENT' with BEIJING: a 2020 pledge to KEEP CHIPS FLOWING to China, hidden from investors for 3 YEARS, CBS finds...",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-   "t": "2026-12-07T19:11:36Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "tldr": "To win Chinese approval of its $6.9 billion Mellanox deal in 2020, Nvidia made a binding pledge to keep supplying China, with two conditions kept confidential, CBS News reports. Chinese filings show state-linked firms used Mellanox-boosted H800 chips; Nvidia says it always complied with export rules.",
-   "card": "CBS: Nvidia's hidden 2020 pledge to keep chips flowing to China",
-   "ig": "CBS: Nvidia's secret pledge to China",
-   "added": "2026-12-07T19:16:03Z",
-   "col": 0
-  },
-  {
-   "id": "cnbc-vance-huang-not-investigated",
-   "cat": "politics",
-   "h": "Vance DEFENDS Huang assurance: told he's NOT under DOJ probe, 'AND HE HASN'T BEEN'... urges Congress to TIGHTEN chip export controls",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-   "t": "2026-12-07T20:13:40Z",
-   "group": "huang-hearing",
-   "saga": "huang",
-   "card": "Vance: Huang told he's not under DOJ probe 'and he hasn't been'",
-   "tldr": "Vice President JD Vance said at a Washington press conference that Jensen Huang was only told he is not under Justice Department investigation, \"and he hasn't been.\" He urged Congress to strengthen chip export controls, which he said the administration enforces \"very aggressively,\" CNBC reports.",
-   "col": 0,
-   "added": "2026-12-07T20:14:00Z"
-  },
-  {
    "id": "semafor-rutte-nato-encryption",
    "cat": "military",
    "h": "NATO's Rutte: alliance ENCRYPTION could be BROKEN SOONER than expected... thanks to AI advances",
@@ -718,61 +712,60 @@
  "meter": {
   "level": 4,
   "score": 66,
-  "delta": 2,
+  "delta": 0,
   "moves": [
    {
-    "d": 10,
-    "why": "CIA is sharing SECRET economic intelligence with top AI companies,...",
-    "id": "wapo-cia-intel-ai-companies"
+    "d": 4,
+    "why": "Trump's AI task force SUMMONS CEOs to a cybersecurity roundtable......",
+    "id": "bi-ai-task-force-cyber-roundtable"
    },
    {
     "d": 1,
-    "why": "OpenAI's Brockman: IPO in 2027 'MOST LIKELY'... 'In many ways, it's...",
-    "id": "fortune-brockman-ipo-2027"
+    "why": "TikTok owner ByteDance's BIGGEST OVERHAUL in years: co-founder Lian...",
+    "id": "bbg-bytedance-ai-overhaul"
    },
    {
     "d": -1,
-    "why": "Anthropic job ad let slip 'our IN-HOUSE ROBOT BUILDS'... listing YA...",
-    "id": "bi-anthropic-in-house-robot-builds"
+    "why": "Canada's bank regulator orders a FASTER ENCRYPTION upgrade... after...",
+    "id": "bbg-osfi-canada-banks-cryptography"
    }
   ],
   "contrib": {
-   "cnbc-anthropic-claude-crypto-safeguards": 3.2,
+   "cnbc-anthropic-claude-crypto-safeguards": 2.9,
    "theblock-nyt-anthropic-ecc-attack": 0.2,
    "register-claude-silent-overrides-preprint": 0.4,
-   "bbc-ai-pipe-bomb-investigation": 0.6,
-   "bleeping-fortra-cobalt-strike-ai-event": 0.9,
-   "tc-doordash-273m-breach": 0.2,
-   "wapo-brad-smith-block-dangerous-ai": 0.2,
-   "fortune-hoffman-cyber-hurricane": 0.2,
-   "sciam-alpoge-abc-claims": 2.2,
+   "bbc-ai-pipe-bomb-investigation": 0.5,
+   "bleeping-fortra-cobalt-strike-ai-event": 0.8,
+   "tc-doordash-273m-breach": 0.1,
+   "wapo-brad-smith-block-dangerous-ai": 0.1,
+   "fortune-hoffman-cyber-hurricane": 0.1,
+   "sciam-alpoge-abc-claims": 2.0,
    "semafor-coreweave-3b-jane-street": 0.1,
-   "guardian-nudify-children-investigation": 0.3,
-   "404-sentience-survey-americans-fear-ai": 0.3,
-   "bbg-kbra-ai-debt-1-9-trillion": 0.3,
+   "guardian-nudify-children-investigation": 0.2,
+   "404-sentience-survey-americans-fear-ai": 0.2,
+   "bbg-kbra-ai-debt-1-9-trillion": 0.2,
    "register-benchmark-gag-clauses": 0.1,
-   "tc-megaspeed-indictment-nvidia-servers": 8.3,
-   "bbg-export-controls-fast-track": 0.3,
-   "axios-nsa-ai-labs-foreign-spies": 0.5,
-   "ap-tumbler-ridge-chatgpt-evasion": 3.2,
-   "sciam-claude-dwarf-planet": 3.2,
-   "register-sqlite-ai-written": 0.9,
-   "sciam-colossus2-nox-19x": 3.6,
-   "bbg-apple-homeview-robotic-arm": 1.4,
-   "bbg-anthropic-index-state-pushback": 0.6,
-   "tc-microsoft-neuralese-nadella": 5.1,
-   "sfstandard-anthropic-threats-police": 2.1,
-   "cnbc-samsung-modexus-14-5b": 0.9,
-   "bi-anthropic-in-house-robot-builds": 5.7,
-   "wapo-cia-intel-ai-companies": 10.0,
-   "fortune-brockman-ipo-2027": 1.4
+   "tc-megaspeed-indictment-nvidia-servers": 8.1,
+   "bbg-export-controls-fast-track": 0.2,
+   "axios-nsa-ai-labs-foreign-spies": 0.4,
+   "ap-tumbler-ridge-chatgpt-evasion": 2.9,
+   "sciam-claude-dwarf-planet": 2.9,
+   "register-sqlite-ai-written": 0.7,
+   "sciam-colossus2-nox-19x": 3.2,
+   "bi-ai-task-force-cyber-roundtable": 4.3,
+   "bbg-osfi-canada-banks-cryptography": -0.8,
+   "bbg-apple-homeview-robotic-arm": 1.1,
+   "bbg-anthropic-index-state-pushback": 0.5,
+   "tc-microsoft-neuralese-nadella": 4.6,
+   "sfstandard-anthropic-threats-police": 1.7,
+   "cnbc-samsung-modexus-14-5b": 0.7,
+   "bi-anthropic-in-house-robot-builds": 5.1,
+   "wapo-cia-intel-ai-companies": 9.3,
+   "fortune-brockman-ipo-2027": 1.1,
+   "bbg-bytedance-ai-overhaul": 1.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-02T02:13:50Z",
-    "s": 65
-   },
    {
     "t": "2026-12-02T03:13:57Z",
     "s": 67
@@ -1444,19 +1437,19 @@
    {
     "t": "2026-12-09T02:13:21Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-09T03:13:39Z",
+    "s": 66
    }
   ],
-  "at": "2026-12-09T02:13:21Z",
+  "at": "2026-12-09T03:13:39Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 10,
+   "delta": 12,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-02T02:13:50Z",
-     "s": 65
-    },
     {
      "t": "2026-12-02T03:13:57Z",
      "s": 67
@@ -2128,11 +2121,15 @@
     {
      "t": "2026-12-09T02:13:21Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-09T03:13:39Z",
+     "s": 66
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 9,
      "id": "wapo-cia-intel-ai-companies",
      "text": "CIA shares secret economic intel with AI firms, officials say"
     },
@@ -2142,100 +2139,105 @@
      "text": "First criminal charges in Nvidia's Megaspeed scandal"
     },
     {
-     "d": -8,
+     "d": -5,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "404-sentience-survey-americans-fear-ai": -0.1,
-   "ap-tumbler-ridge-chatgpt-evasion": -0.6,
-   "axios-nsa-ai-labs-foreign-spies": -0.2,
+   "ap-tumbler-ridge-chatgpt-evasion": -0.3,
+   "axios-nsa-ai-labs-foreign-spies": -0.1,
    "bbc-ai-pipe-bomb-investigation": -0.1,
-   "bbg-anthropic-index-state-pushback": -0.2,
-   "bbg-apple-homeview-robotic-arm": -0.4,
+   "bbg-anthropic-index-state-pushback": -0.1,
+   "bbg-apple-homeview-robotic-arm": -0.3,
+   "bbg-bytedance-ai-overhaul": 1.4,
    "bbg-export-controls-fast-track": -0.1,
    "bbg-kbra-ai-debt-1-9-trillion": -0.1,
-   "bbg-osfi-canada-banks-cryptography": -0.2,
-   "bi-anthropic-in-house-robot-builds": -1.1,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.2,
-   "cnbc-anthropic-claude-crypto-safeguards": -0.6,
-   "cnbc-samsung-modexus-14-5b": -0.3,
-   "fortune-brockman-ipo-2027": 1.4,
+   "bbg-osfi-canada-banks-cryptography": -0.8,
+   "bi-ai-task-force-cyber-roundtable": 4.3,
+   "bi-anthropic-in-house-robot-builds": -0.6,
+   "bleeping-fortra-cobalt-strike-ai-event": -0.1,
+   "cnbc-anthropic-claude-crypto-safeguards": -0.3,
+   "cnbc-samsung-modexus-14-5b": -0.2,
+   "fortune-brockman-ipo-2027": -0.3,
+   "fortune-hoffman-cyber-hurricane": -0.1,
    "guardian-nudify-children-investigation": -0.1,
-   "register-benchmark-gag-clauses": -0.1,
-   "register-claude-silent-overrides-preprint": -0.1,
    "register-sqlite-ai-written": -0.2,
-   "sciam-alpoge-abc-claims": -0.5,
-   "sciam-claude-dwarf-planet": -0.6,
-   "sciam-colossus2-nox-19x": -0.7,
-   "sfstandard-anthropic-threats-police": -0.8,
-   "tc-megaspeed-indictment-nvidia-servers": -0.8,
-   "tc-microsoft-neuralese-nadella": -0.9,
-   "theblock-nyt-anthropic-ecc-attack": -0.1,
-   "wapo-cia-intel-ai-companies": 10.0,
-   "wapo-faith-leaders-ai-rights": -0.2
+   "sciam-alpoge-abc-claims": -0.2,
+   "sciam-claude-dwarf-planet": -0.3,
+   "sciam-colossus2-nox-19x": -0.4,
+   "sfstandard-anthropic-threats-police": -0.4,
+   "tc-doordash-273m-breach": -0.1,
+   "tc-megaspeed-indictment-nvidia-servers": -0.2,
+   "tc-microsoft-neuralese-nadella": -0.5,
+   "wapo-brad-smith-block-dangerous-ai": -0.1,
+   "wapo-cia-intel-ai-companies": -0.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": -0.6,
-   "404-sentience-survey-americans-fear-ai": 0.3,
-   "ap-sipri-anduril-palantir-top100": -2.5,
-   "ap-tumbler-ridge-chatgpt-evasion": 3.2,
-   "axios-nsa-ai-labs-foreign-spies": 0.5,
-   "bbc-ai-pipe-bomb-investigation": 0.6,
-   "bbg-anthropic-index-state-pushback": 0.6,
-   "bbg-apple-homeview-robotic-arm": 1.4,
-   "bbg-export-controls-fast-track": 0.3,
-   "bbg-florida-pension-ai-concentration": -0.4,
-   "bbg-kbra-ai-debt-1-9-trillion": 0.3,
+   "404-ags-apple-watch-listening": -0.5,
+   "404-sentience-survey-americans-fear-ai": 0.2,
+   "ap-sipri-anduril-palantir-top100": -2.3,
+   "ap-tumbler-ridge-chatgpt-evasion": 2.9,
+   "axios-nsa-ai-labs-foreign-spies": 0.4,
+   "bbc-ai-pipe-bomb-investigation": 0.5,
+   "bbg-anthropic-index-state-pushback": 0.5,
+   "bbg-apple-homeview-robotic-arm": 1.1,
+   "bbg-bytedance-ai-overhaul": 1.4,
+   "bbg-export-controls-fast-track": 0.2,
+   "bbg-florida-pension-ai-concentration": -0.3,
+   "bbg-kbra-ai-debt-1-9-trillion": 0.2,
    "bbg-nvidia-board-sued-rehiring-huang": -0.1,
-   "bbg-openai-shooter-used-grok": -3.0,
-   "bbg-raskin-probes-spacex-qts-datacenters": -0.5,
+   "bbg-openai-shooter-used-grok": -2.4,
+   "bbg-osfi-canada-banks-cryptography": -0.8,
+   "bbg-raskin-probes-spacex-qts-datacenters": -0.4,
    "bbg-taiex-tumbles-nvidia-review": -0.1,
    "bbg-teter-transcript-questions": -0.1,
-   "bi-anthropic-in-house-robot-builds": 5.7,
-   "bleeping-fortra-cobalt-strike-ai-event": 0.9,
+   "bi-ai-task-force-cyber-roundtable": 4.3,
+   "bi-anthropic-in-house-robot-builds": 5.1,
+   "bleeping-fortra-cobalt-strike-ai-event": 0.8,
    "cbs-doj-alice-huang-fara": -0.1,
-   "cbs-nvidia-secret-agreement-beijing": -1.1,
-   "cnbc-anthropic-claude-crypto-safeguards": 3.2,
-   "cnbc-bitcoin-rebounds-oversold": 0.9,
+   "cbs-nvidia-secret-agreement-beijing": -1.0,
+   "cnbc-anthropic-claude-crypto-safeguards": 2.9,
+   "cnbc-bitcoin-rebounds-oversold": 0.8,
    "cnbc-nvidia-sinks-nasdaq-dec7": -0.2,
-   "cnbc-samsung-modexus-14-5b": 0.9,
+   "cnbc-samsung-modexus-14-5b": 0.7,
    "coindesk-binance-248k-btc-move": -0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -2.5,
-   "engadget-california-pause-frontier-ai-bills": -1.2,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -2.3,
+   "engadget-california-pause-frontier-ai-bills": -1.0,
    "f24-amodei-global-pause-china": -0.3,
-   "fortune-brockman-ipo-2027": 1.4,
-   "fortune-cerebras-feldman-doomers": -0.8,
-   "fortune-hoffman-cyber-hurricane": 0.2,
-   "fortune-suleyman-2028-rsi": -2.3,
-   "guardian-nudify-children-investigation": 0.3,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": -4.7,
-   "mitr-pachocki-stopping-point": -2.0,
+   "fortune-brockman-ipo-2027": 1.1,
+   "fortune-cerebras-feldman-doomers": -0.6,
+   "fortune-hoffman-cyber-hurricane": 0.1,
+   "fortune-suleyman-2028-rsi": -1.9,
+   "guardian-nudify-children-investigation": 0.2,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.4,
+   "mitr-pachocki-stopping-point": -1.8,
    "nbc-tesla-spacex-merger-off": -0.1,
    "register-benchmark-gag-clauses": 0.1,
-   "register-claude-silent-overrides-preprint": -8.4,
-   "register-sqlite-ai-written": 0.9,
+   "register-claude-silent-overrides-preprint": -7.7,
+   "register-sqlite-ai-written": 0.7,
    "reuters-lg-energy-hack-asia": -0.3,
-   "sciam-alpoge-abc-claims": 2.2,
-   "sciam-claude-dwarf-planet": 3.2,
-   "sciam-colossus2-nox-19x": 3.6,
+   "sciam-alpoge-abc-claims": 2.0,
+   "sciam-claude-dwarf-planet": 2.9,
+   "sciam-colossus2-nox-19x": 3.2,
    "scmp-minimax-restricts-encryption": -0.5,
    "semafor-coreweave-3b-jane-street": 0.1,
-   "semafor-oracle-18b-loan-buyers": -0.4,
-   "semafor-rutte-nato-encryption": -7.0,
-   "sfstandard-anthropic-threats-police": 2.1,
+   "semafor-nvidia-board-filing-delay": -6.0,
+   "semafor-oracle-18b-loan-buyers": -0.3,
+   "semafor-rutte-nato-encryption": -6.4,
+   "sfstandard-anthropic-threats-police": 1.7,
    "tc-deepseek-mellanox-secret-deal": -0.1,
-   "tc-doordash-273m-breach": 0.2,
-   "tc-megaspeed-indictment-nvidia-servers": 8.3,
-   "tc-microsoft-neuralese-nadella": 5.1,
-   "tc-openai-tumbler-ridge-dismiss": -0.6,
+   "tc-doordash-273m-breach": 0.1,
+   "tc-megaspeed-indictment-nvidia-servers": 8.1,
+   "tc-microsoft-neuralese-nadella": 4.6,
+   "tc-openai-tumbler-ridge-dismiss": -0.5,
    "theblock-nyt-anthropic-ecc-attack": 0.2,
-   "thr-terrifier-deepfake-claim-dismissed": -0.6,
-   "wapo-brad-smith-block-dangerous-ai": 0.2,
-   "wapo-cia-intel-ai-companies": 10.0
+   "thr-terrifier-deepfake-claim-dismissed": -0.5,
+   "wapo-brad-smith-block-dangerous-ai": 0.1,
+   "wapo-cia-intel-ai-companies": 9.3
   }
  },
  "state": {
@@ -2386,21 +2388,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:14 ET",
+   "asOf": "22:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47419.0,
-     "chg": 0.92
+     "price": 46992.0,
+     "chg": 0.71
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1427.79,
-     "chg": -0.54
+     "price": 1412.77,
+     "chg": -1.08
     }
    ]
   },
@@ -2508,7 +2510,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:14 ET",
+   "asOf": "22:13 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2518,41 +2520,41 @@
      "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-     "v24": 110716
-    },
-    {
-     "key": "pm:anthropic-announces-bankruptcy-by",
-     "q": "Anthropic announces bankruptcy by...?",
-     "lead": "Dec 31, 2029",
-     "p": 20,
-     "chg": null,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-     "v24": 109636
+     "v24": 56334
     },
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": 24,
-     "chg": -6,
+     "chg": -8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-     "v24": 97693
+     "v24": 46844
     },
     {
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 60,
-     "chg": 2,
+     "p": 64,
+     "chg": 7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
-     "v24": 43853
+     "v24": 30949
+    },
+    {
+     "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
+     "q": "Next Claude Opus (5.6+) released by...?",
+     "lead": "Jan 31",
+     "p": 97,
+     "chg": 0,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+     "v24": 26283
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-09T03:18:00Z"
+ "next": "2026-12-09T04:18:00Z"
 }
