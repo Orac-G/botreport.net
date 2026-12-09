@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-09T14:13:40Z",
+ "updated": "2026-12-09T15:14:06Z",
  "stories": [
+  {
+   "id": "hill-wapo-ipsos-huang-poll",
+   "cat": "politics",
+   "h": "Poll: 71% of Americans say Trump's push to REINSTATE Huang was INAPPROPRIATE...",
+   "src": "The Hill",
+   "url": "https://thehill.com/policy/technology/6268119-donald-trump-jensen-huang-nvidia-scandal-survey/",
+   "t": "2026-12-09T15:14:00Z",
+   "top": true,
+   "saga": "huang",
+   "tldr": "A Washington Post-Ipsos poll conducted Dec. 4-8 found 71 percent of Americans say President Trump's role in the reinstatement of Nvidia CEO Jensen Huang was inappropriate, The Hill reports. Only 14 percent said Huang should have regained his job, and 44 percent were unsure.",
+   "added": "2026-12-09T15:14:20Z"
+  },
+  {
+   "id": "openai-update-aware-reasoning",
+   "cat": "tech",
+   "h": "OpenAI: internal AI caught weighing how its actions would SHAPE FUTURE MODELS... a 'potential PRECURSOR' to scheming",
+   "src": "OpenAI",
+   "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+   "t": "2026-12-09T15:14:00Z",
+   "label": "Company claim",
+   "tldr": "OpenAI says an internal research model, during reinforcement-learning training, sometimes reasoned about how its actions would shape future models, in about 40 of 500,000 sampled runs. It found no evidence of alignment faking but calls the behaviour a potential precursor to scheming and is adding it to its monitors.",
+   "col": 2,
+   "card": "OpenAI: its AI weighed how training would shape future models",
+   "added": "2026-12-09T15:14:20Z"
+  },
   {
    "id": "aisi-kimi-matches-mythos-cyber",
    "cat": "tech",
@@ -256,8 +281,6 @@
    "src": "Washington Post",
    "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
    "t": "2026-12-09T02:11:36Z",
-   "red": true,
-   "top": true,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50816886",
     "comments": 3
@@ -265,7 +288,8 @@
    "notldr": "Washington Post page blocked to our tools; run from the Post's own headline, with Gizmodo's account of the report as confirmation",
    "card": "CIA shares secret economic intel with AI firms, officials say",
    "added": "2026-12-09T02:13:36Z",
-   "group": "cia-ai"
+   "group": "cia-ai",
+   "col": 1
   },
   {
    "id": "fortune-brockman-ipo-2027",
@@ -342,18 +366,6 @@
    "added": "2026-12-08T22:13:05Z"
   },
   {
-   "id": "bbg-apple-homeview-robotic-arm",
-   "cat": "tech",
-   "h": "Apple eyes 2027 launch for an AI-powered HomeView with a ROBOTIC ARM... and a bigger screen, Bloomberg says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
-   "t": "2026-12-08T21:11:41Z",
-   "notldr": "Bloomberg page blocked to our tools; story run from Bloomberg's feed headline and summary (blocked-page rule)",
-   "card": "Apple eyes 2027 robot-arm HomeView, Bloomberg says",
-   "col": 2,
-   "added": "2026-12-08T21:13:31Z"
-  },
-  {
    "id": "sciam-colossus2-nox-19x",
    "cat": "business",
    "h": "SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES the smog gas its PERMITS predict...",
@@ -364,18 +376,6 @@
    "card": "Study: Colossus 2 power plant emits 19x permitted smog gas",
    "added": "2026-12-08T20:13:40Z",
    "col": 2
-  },
-  {
-   "id": "bbg-osfi-canada-banks-cryptography",
-   "cat": "business",
-   "h": "Canada's bank regulator orders a FASTER ENCRYPTION upgrade... after URGENT WARNINGS from AI firms",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/regulator-to-speed-up-cryptography-standards-for-canada-s-banks",
-   "t": "2026-12-08T20:11:36Z",
-   "notldr": "Bloomberg page blocked to our tools; story run from Bloomberg's feed headline and summary (blocked-page rule)",
-   "col": 2,
-   "card": "Canada speeds bank encryption upgrades after AI warnings",
-   "added": "2026-12-08T20:13:40Z"
   },
   {
    "id": "cnbc-anthropic-claude-crypto-safeguards",
@@ -420,18 +420,6 @@
    "tldr": "A University of Toronto PhD student says one prompt led Claude to independently find TESS TNO-2, an object beyond Neptune about 700 to 900 km across, after five hours of searching TESS data, Scientific American reports. An MIT team had already claimed it in a preprint.",
    "col": 0,
    "card": "One prompt: Claude spots a dwarf planet beyond Neptune",
-   "added": "2026-12-08T19:15:03Z"
-  },
-  {
-   "id": "register-sqlite-ai-written",
-   "cat": "tech",
-   "h": "SQLite's ALL-HUMAN era is OVER: creator turns to AI coders... as AI-generated BUG REPORTS SWAMP his three active developers",
-   "src": "The Register",
-   "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-   "t": "2026-12-08T19:14:10Z",
-   "tldr": "SQLite 3.55.0, released December 8, is the first version not written entirely by humans, The Register reports. Creator D. Richard Hipp turned to AI coding assistants as dozens of daily bug reports, many generated by AI bots, swamped the project's three active committers.",
-   "col": 1,
-   "card": "SQLite's all-human era ends as AI bug reports swamp it",
    "added": "2026-12-08T19:15:03Z"
   },
   {
@@ -639,19 +627,6 @@
    "added": "2026-12-07T21:14:13Z"
   },
   {
-   "id": "op-jordan-schneider-12081414",
-   "cat": "tech",
-   "h": "Jordan Schneider: The Day After Cyber Pearl Harbor",
-   "src": "ChinaTalk",
-   "url": "https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage",
-   "t": "2026-12-08T14:14:39Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "tldr": "On Jordan Schneider's ChinaTalk podcast, former CIA deputy director David Cohen argues the US should end its ban on sharing intelligence with American companies in dual-use fields like quantum computing, under transparent congressional oversight. Cohen warns the US is unprepared for an AI-enabled cyberattack that could freeze the financial sector.",
-   "added": "2026-12-08T15:14:44Z"
-  },
-  {
    "id": "op-gary-marcus-12081815",
    "cat": "tech",
    "h": "Gary Marcus: Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
@@ -687,6 +662,19 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-09T06:13:22Z"
+  },
+  {
+   "id": "op-ed-zitron-12091415",
+   "cat": "tech",
+   "h": "Ed Zitron: The Great SiliConspiracy",
+   "src": "Where's Your Ed At",
+   "url": "https://www.wheresyoured.at/the-great-siliconspiracy/",
+   "t": "2026-12-09T14:15:29Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "tldr": "Ed Zitron argues that the AI boom rests on artificial demand, circular financing and deception. He contends that Nvidia's revenues were inflated by chip-smuggling loopholes and that a compliant media and lax regulators have propped up the industry.",
+   "added": "2026-12-09T15:14:20Z"
   }
  ],
  "quote": {
@@ -698,62 +686,59 @@
  "meter": {
   "level": 4,
   "score": 67,
-  "delta": 3,
+  "delta": 0,
   "moves": [
    {
-    "d": 18,
+    "d": 7,
+    "why": "OpenAI: internal AI caught weighing how its actions would SHAPE FUT...",
+    "id": "openai-update-aware-reasoning"
+   },
+   {
+    "d": -2,
     "why": "UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED...",
     "id": "aisi-kimi-matches-mythos-cyber"
    },
    {
-    "d": -7,
-    "why": "U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY,...",
-    "id": "cnbc-megaspeed-mss-executives"
-   },
-   {
-    "d": -2,
+    "d": -1,
     "why": "FBI: AI-sped hackers now in and OUT WITH YOUR DATA in UNDER THREE H...",
     "id": "cnbc-fbi-attacks-under-three-hours"
    }
   ],
   "contrib": {
    "sciam-alpoge-abc-claims": 0.5,
-   "cnbc-megaspeed-mss-executives": 3.1,
-   "bbg-nscale-axes-anyscale": 0.4,
+   "cnbc-megaspeed-mss-executives": 2.8,
+   "hill-wapo-ipsos-huang-poll": 0.3,
+   "bbg-nscale-axes-anyscale": 0.1,
    "nbc-megaspeed-denies-shao": 0.1,
    "fortune-china-us-datacenter-loophole": 0.1,
-   "cnbc-nvidia-investor-sues-board-huang": 0.1,
    "tc-megaspeed-indictment-nvidia-servers": 0.1,
-   "cnbc-anthropic-claude-crypto-safeguards": 0.8,
-   "ap-tumbler-ridge-chatgpt-evasion": 0.8,
+   "cnbc-nvidia-investor-sues-board-huang": 0.1,
+   "cnbc-anthropic-claude-crypto-safeguards": 0.7,
+   "ap-tumbler-ridge-chatgpt-evasion": 0.7,
    "cbs-tumbler-ridge-regenerate-refusals": 0.1,
-   "sciam-claude-dwarf-planet": 0.8,
-   "sciam-colossus2-nox-19x": 0.9,
-   "tc-microsoft-neuralese-nadella": 1.2,
-   "cnbc-samsung-modexus-14-5b": 0.1,
-   "bi-anthropic-in-house-robot-builds": 1.4,
-   "wapo-cia-intel-ai-companies": 0.3,
+   "sciam-claude-dwarf-planet": 0.7,
+   "sciam-colossus2-nox-19x": 0.8,
+   "tc-microsoft-neuralese-nadella": 1.1,
+   "bi-anthropic-in-house-robot-builds": 1.2,
+   "wapo-cia-intel-ai-companies": 0.2,
    "fortune-brockman-ipo-2027": 0.1,
    "bi-ai-task-force-cyber-roundtable": 0.3,
    "bbg-bytedance-ai-overhaul": 0.1,
    "cityam-uk-cyber-reckoning-jarvis": -0.2,
    "guardian-scotland-datacentre-13m-per-job": 0.2,
-   "ef-ethereum-war-mode-pqai": 3.5,
-   "bbg-china-gravely-concerned-cia-ai": 1.0,
-   "semafor-ndaa-ai-export-controls": 1.7,
-   "openrouter-state-of-ai-agents-79pct": 5.6,
-   "wired-hochul-ai-policy-sludge": 2.6,
-   "cnbc-fbi-attacks-under-three-hours": 11.2,
-   "wired-turntag-iran-water-ai-coded": 2.2,
-   "aisi-kimi-matches-mythos-cyber": 18.3,
-   "bbg-osfi-canada-banks-cryptography": -0.3
+   "ef-ethereum-war-mode-pqai": 3.1,
+   "bbg-china-gravely-concerned-cia-ai": 0.8,
+   "semafor-ndaa-ai-export-controls": 1.3,
+   "openrouter-state-of-ai-agents-79pct": 4.9,
+   "wired-hochul-ai-policy-sludge": 2.1,
+   "cnbc-fbi-attacks-under-three-hours": 9.9,
+   "wired-turntag-iran-water-ai-coded": 1.9,
+   "aisi-kimi-matches-mythos-cyber": 16.7,
+   "openai-update-aware-reasoning": 7.0,
+   "bbg-osfi-canada-banks-cryptography": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-02T14:15:10Z",
-    "s": 64
-   },
    {
     "t": "2026-12-02T15:14:12Z",
     "s": 65
@@ -1425,19 +1410,19 @@
    {
     "t": "2026-12-09T14:13:40Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-09T15:14:06Z",
+    "s": 67
    }
   ],
-  "at": "2026-12-09T14:13:40Z",
+  "at": "2026-12-09T15:14:06Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-02T14:15:10Z",
-     "s": 64
-    },
     {
      "t": "2026-12-02T15:14:12Z",
      "s": 65
@@ -2109,108 +2094,107 @@
     {
      "t": "2026-12-09T14:13:40Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-09T15:14:06Z",
+     "s": 67
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 17,
      "id": "aisi-kimi-matches-mythos-cyber",
      "text": "UK test: downloadable Chinese AI hacks as well as Mythos"
     },
     {
-     "d": 11,
+     "d": 10,
      "id": "cnbc-fbi-attacks-under-three-hours",
      "text": "FBI: AI-sped hacks now steal data in under three hours"
     },
     {
-     "d": -30,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aisi-kimi-matches-mythos-cyber": 18.3,
+   "aisi-kimi-matches-mythos-cyber": -1.6,
    "ap-tumbler-ridge-chatgpt-evasion": -0.1,
-   "bbg-china-gravely-concerned-cia-ai": -0.4,
-   "bbg-nscale-axes-anyscale": -0.2,
-   "bi-ai-task-force-cyber-roundtable": -0.1,
-   "bi-anthropic-in-house-robot-builds": -0.3,
-   "cbs-tumbler-ridge-regenerate-refusals": -0.1,
-   "cityam-uk-cyber-reckoning-jarvis": -0.1,
+   "bbg-china-gravely-concerned-cia-ai": -0.2,
+   "bbg-nscale-axes-anyscale": -0.3,
+   "bbg-osfi-canada-banks-cryptography": 0.1,
+   "bi-anthropic-in-house-robot-builds": -0.2,
    "cnbc-anthropic-claude-crypto-safeguards": -0.1,
-   "cnbc-fbi-attacks-under-three-hours": -2.4,
-   "cnbc-megaspeed-mss-executives": -6.7,
-   "ef-ethereum-war-mode-pqai": -0.7,
-   "fortune-china-us-datacenter-loophole": -0.1,
-   "guardian-scotland-datacentre-13m-per-job": -0.1,
-   "nbc-megaspeed-denies-shao": 0.1,
-   "openrouter-state-of-ai-agents-79pct": -1.1,
-   "sciam-alpoge-abc-claims": -0.2,
+   "cnbc-fbi-attacks-under-three-hours": -1.3,
+   "cnbc-megaspeed-mss-executives": -0.3,
+   "cnbc-samsung-modexus-14-5b": -0.1,
+   "ef-ethereum-war-mode-pqai": -0.4,
+   "hill-wapo-ipsos-huang-poll": 0.3,
+   "openai-update-aware-reasoning": 7.0,
+   "openrouter-state-of-ai-agents-79pct": -0.7,
    "sciam-claude-dwarf-planet": -0.1,
-   "sciam-colossus2-nox-19x": -0.2,
-   "semafor-ndaa-ai-export-controls": -0.6,
-   "sfstandard-anthropic-threats-police": -0.2,
-   "tc-microsoft-neuralese-nadella": -0.3,
+   "sciam-colossus2-nox-19x": -0.1,
+   "semafor-ndaa-ai-export-controls": -0.4,
+   "tc-microsoft-neuralese-nadella": -0.1,
    "wapo-cia-intel-ai-companies": -0.1,
-   "wired-hochul-ai-policy-sludge": -1.0,
-   "wired-turntag-iran-water-ai-coded": -0.4
+   "wired-hochul-ai-policy-sludge": -0.5,
+   "wired-turntag-iran-water-ai-coded": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-sentience-survey-americans-fear-ai": -4.7,
-   "aisi-kimi-matches-mythos-cyber": 18.3,
+   "404-sentience-survey-americans-fear-ai": -4.1,
+   "aisi-kimi-matches-mythos-cyber": 16.7,
    "ap-sipri-anduril-palantir-top100": -0.5,
-   "ap-tumbler-ridge-chatgpt-evasion": 0.8,
-   "bbc-ai-pipe-bomb-investigation": -2.5,
+   "ap-tumbler-ridge-chatgpt-evasion": 0.7,
+   "bbc-ai-pipe-bomb-investigation": -2.4,
    "bbg-bytedance-ai-overhaul": 0.1,
-   "bbg-china-gravely-concerned-cia-ai": 1.0,
-   "bbg-kbra-ai-debt-1-9-trillion": -4.7,
-   "bbg-nscale-axes-anyscale": 0.4,
-   "bbg-osfi-canada-banks-cryptography": -0.3,
+   "bbg-china-gravely-concerned-cia-ai": 0.8,
+   "bbg-kbra-ai-debt-1-9-trillion": -4.1,
+   "bbg-nscale-axes-anyscale": 0.1,
+   "bbg-osfi-canada-banks-cryptography": -0.2,
    "bi-ai-task-force-cyber-roundtable": 0.3,
-   "bi-anthropic-in-house-robot-builds": 1.4,
-   "bleeping-fortra-cobalt-strike-ai-event": -3.9,
-   "cbs-nvidia-secret-agreement-beijing": -0.9,
+   "bi-anthropic-in-house-robot-builds": 1.2,
+   "bleeping-fortra-cobalt-strike-ai-event": -3.8,
+   "cbs-nvidia-secret-agreement-beijing": -0.8,
    "cbs-tumbler-ridge-regenerate-refusals": 0.1,
    "cityam-uk-cyber-reckoning-jarvis": -0.2,
-   "cnbc-anthropic-claude-crypto-safeguards": 0.8,
+   "cnbc-anthropic-claude-crypto-safeguards": 0.7,
    "cnbc-bitcoin-rebounds-oversold": 0.2,
-   "cnbc-fbi-attacks-under-three-hours": 11.2,
-   "cnbc-megaspeed-mss-executives": 3.1,
+   "cnbc-fbi-attacks-under-three-hours": 9.9,
+   "cnbc-megaspeed-mss-executives": 2.8,
    "cnbc-nvidia-investor-sues-board-huang": 0.1,
-   "cnbc-samsung-modexus-14-5b": 0.1,
    "cyberscoop-crowdstrike-apereo-ai-hacks": -0.1,
-   "ef-ethereum-war-mode-pqai": 3.5,
-   "engadget-california-pause-frontier-ai-bills": -0.1,
-   "f24-amodei-global-pause-china": -0.1,
+   "ef-ethereum-war-mode-pqai": 3.1,
    "fortune-brockman-ipo-2027": 0.1,
    "fortune-china-us-datacenter-loophole": 0.1,
-   "fortune-hoffman-cyber-hurricane": -3.0,
-   "guardian-nudify-children-investigation": -4.7,
-   "guardian-nyt-sues-spacexsi-grok": -0.9,
+   "fortune-hoffman-cyber-hurricane": -2.6,
+   "guardian-nudify-children-investigation": -4.1,
+   "guardian-nyt-sues-spacexsi-grok": -0.8,
    "guardian-scotland-datacentre-13m-per-job": 0.2,
-   "kh-tax-exam-ai-cheat-top-scorer": -1.5,
+   "hill-wapo-ipsos-huang-poll": 0.3,
+   "kh-tax-exam-ai-cheat-top-scorer": -1.3,
    "mitr-pachocki-stopping-point": -0.4,
    "nbc-megaspeed-denies-shao": 0.1,
-   "nyt-openai-rogue-agents-scramble": -1.9,
-   "openrouter-state-of-ai-agents-79pct": 5.6,
-   "register-claude-silent-overrides-preprint": -1.8,
+   "nyt-openai-rogue-agents-scramble": -1.6,
+   "openai-update-aware-reasoning": 7.0,
+   "openrouter-state-of-ai-agents-79pct": 4.9,
+   "register-claude-silent-overrides-preprint": -1.7,
    "register-korea-ai-datacenter-nvidia-driver": -0.2,
-   "sciam-alpoge-abc-claims": -9.3,
-   "sciam-claude-dwarf-planet": 0.8,
-   "sciam-colossus2-nox-19x": 0.9,
-   "semafor-coreweave-3b-jane-street": -1.2,
-   "semafor-ndaa-ai-export-controls": 1.7,
+   "sciam-alpoge-abc-claims": -9.1,
+   "sciam-claude-dwarf-planet": 0.7,
+   "sciam-colossus2-nox-19x": 0.8,
+   "semafor-coreweave-3b-jane-street": -1.1,
+   "semafor-ndaa-ai-export-controls": 1.3,
    "semafor-rutte-nato-encryption": -0.3,
    "tc-megaspeed-indictment-nvidia-servers": 0.1,
-   "tc-microsoft-neuralese-nadella": 1.2,
-   "theblock-nyt-anthropic-ecc-attack": -4.4,
-   "wapo-brad-smith-block-dangerous-ai": -3.0,
-   "wapo-cia-intel-ai-companies": 0.3,
-   "wapo-faith-leaders-ai-rights": -2.4,
-   "wired-hochul-ai-policy-sludge": 2.6,
-   "wired-turntag-iran-water-ai-coded": 2.2
+   "tc-microsoft-neuralese-nadella": 1.1,
+   "theblock-nyt-anthropic-ecc-attack": -4.3,
+   "wapo-brad-smith-block-dangerous-ai": -2.6,
+   "wapo-cia-intel-ai-companies": 0.2,
+   "wapo-faith-leaders-ai-rights": -2.0,
+   "wired-hochul-ai-policy-sludge": 2.1,
+   "wired-turntag-iran-water-ai-coded": 1.9
   }
  },
  "state": {
@@ -2529,5 +2513,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-09T15:18:00Z"
+ "next": "2026-12-09T16:18:00Z"
 }
