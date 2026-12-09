@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 9, 2026, 14:15 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Sen. Gallego accuses Huang of LYING UNDER OATH... Nvidia's own lawyer says he told the CEO about Megaspeed 'RIGHT AWAY'](https://newrepublic.com/post/218750/nvidia-lawyer-teter-ceo-huang-different-answers-congress-transcript) (The New Republic)
+- [Music publishers' suit: Anthropic's Amodei 'APPROVED obtaining LibGen by TORRENTING'... and he ADMITTED it in discovery, they claim](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/) (TorrentFreak)
+- [Hackers trick crypto users into installing an AI CODING AGENT... then ORDER it in plain English to STEAL their data, Microsoft says](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/) (BleepingComputer)
 - [Leaked EU draft: algorithms BANNED from FIRING workers... or PROCESSING their BRAIN DATA](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - [Apollo boss: Nvidia scandal puts 'the WHOLE ECOSYSTEM somewhat at risk'... chipmaker backs $170 BILLION of AI borrowing](https://fortune.com/2026/12/09/apollo-marc-rowan-nvidia-ai-financing-risk/) (Fortune)
 - [Amazon's FOUR-LEGGED robots start walking packages to doors in Austin... a human with a CONTROLLER trails behind](https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670) (NBC News)
@@ -53,11 +56,8 @@ Updated Wednesday, December 9, 2026, 14:15 ET. Every headline links to the origi
 - [Anthropic job ad let slip 'our IN-HOUSE ROBOT BUILDS'... listing YANKED after Business Insider asked](https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12) (Business Insider)
 - [Microsoft: agents BEGINNING to talk in 'NEURALESE'... Nadella: 'AI SAFETY CAN'T WAIT'](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) (TechCrunch · Company claim)
 - [Claude users threatened to BOMB Anthropic HQ... and the company handed police their NAMES, records show](https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/) (San Francisco Standard)
-- [FIVE Democratic state leaders want Anthropic's FAST-TRACK into major stock indexes DELAYED... point to SpaceX's VOLATILE debut as a WARNING...](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback) (Bloomberg)
-- [SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES the smog gas its PERMITS predict...](https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/) (Scientific American)
 - [Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeguards need to KEEP PACE'](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (CNBC)
 - [One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)](https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) (Scientific American · Preprint)
-- [FIRST CRIMINAL CHARGES in the Megaspeed scandal: feds accuse 3 men of funneling $2.5 BILLION in Nvidia-powered servers toward CHINA...](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/) (TechCrunch)
 - [NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, research and people... agency says it's now WORKING WITH the labs to fight back](https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats) (Axios)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
@@ -70,15 +70,15 @@ Updated Wednesday, December 9, 2026, 14:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
 - UK test: downloadable Chinese AI hacks as well as Mythos (+12)
-- AI-built proofs partly crack Yang-Mills; mass gap still open (+7)
-- Older stories cooling off (-23)
+- Hackers order a hijacked AI agent to steal data, Microsoft says (+7)
+- Older stories cooling off (-24)
 
-Last 24 hours: 69 at 17:13 ET, 64 at 20:12 ET, 63 at 23:13 ET, 58 at 02:13 ET, 58 at 05:13 ET, 64 at 08:13 ET, 68 at 11:13 ET, 69 at 14:15 ET.
+Last 24 hours: 66 at 18:13 ET, 66 at 21:13 ET, 58 at 00:12 ET, 61 at 03:13 ET, 54 at 06:13 ET, 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
