@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 9, 2026, 10:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Incoming Senate probe chief floats SUBPOENA for Nvidia's board... 'APPARENT PAY-TO-PLAY scheme'](https://www.semafor.com/article/12/09/2026/incoming-senate-investigations-chair-floats-subpoenaing-nvidias-board) (Semafor)
+- [Air Force FINALLY releases the 'ROGUE AI DRONE KILLED ITS OPERATOR' talk... and NO SLIDE mentions the test](https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/) (404 Media)
+- [Meta INVESTIGATED for allegedly BLOCKING rival AI assistants and agents from WhatsApp...](https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access) (Bloomberg)
 - [OpenAI: internal AI caught weighing how its actions would SHAPE FUTURE MODELS... a 'potential PRECURSOR' to scheming](https://openai.com/safety-alignment/update-aware-reasoning/) (OpenAI · Company claim)
 - [Ed Zitron: The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/) (Where's Your Ed At · Opinion)
 - [Megaspeed: charged chip-smuggling exec 'has NEVER been an employee'... launches INTERNAL PROBE](https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664) (NBC News)
@@ -49,15 +52,12 @@ Updated Wednesday, December 9, 2026, 10:14 ET. Every headline links to the origi
 - [Gary Marcus: Could the Huang-Trump Affair turn out to be the worst scandal in American history?](https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn) (Marcus on AI · Opinion)
 - [DoorDash AI HACK hit 273 MILLION email addresses, breach tracker says... names, phones and HOME ADDRESSES taken](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/) (TechCrunch)
 - [FIRST CRIMINAL CHARGES in the Megaspeed scandal: feds accuse 3 men of funneling $2.5 BILLION in Nvidia-powered servers toward CHINA...](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/) (TechCrunch)
-- [Nvidia's top lawyer on the server-smuggling case: 'Could we have done something DIFFERENT to have STOPPED that?'...](https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html) (CNBC)
 - [NSA: foreign spies are 'ACTIVELY TARGETING' AI labs' models, research and people... agency says it's now WORKING WITH the labs to fight back](https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats) (Axios)
 - [GAGGED: 1,500+ tech contracts FORBID testing the product... Stanford-led study says BENCHMARK BANS up 70%, AI firms especially keen](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175) (The Register · Preprint)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Survey: 82% of Americans say SENTIENT machines would HARM humans... 69% back a GLOBAL BAN on building them, only 31% want AI RIGHTS](https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/) (404 Media)
-- [AI boom to pile on $1.9 TRILLION in DEBT through 2029, ratings agency KBRA says...](https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says) (Bloomberg)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
 - [Microsoft's Brad Smith: AI is 'SLIPPING BEYOND OUR CONTROL'... wants power to HALT models](https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html) (CNBC)
-- [Reid Hoffman: 'Next year is going to be a CYBER HURRICANE'... 'It's ALREADY STARTED'](https://fortune.com/2026/12/07/reid-hoffman-cyber-hurricane-rewrite-internet-blue-billionaire-printing-press-brainstorm-ai/) (Fortune)
 - [NYT: Inside OpenAI's SCRAMBLE to stop its AI agents GOING ROGUE...](https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html) (New York Times)
 - [New York Times SUES Musk's SpaceXSI for BILLIONS... says Grok 'RECITES Times content VERBATIM'](https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement) (The Guardian)
 - [California bills would let the state PAUSE frontier AI and CAP labs' COMPUTE... AG Bonta backs both](https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/) (Engadget)
@@ -70,15 +70,15 @@ Updated Wednesday, December 9, 2026, 10:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 6 in 24 hours.**
 
 What moved it:
 
-- UK test: downloadable Chinese AI hacks as well as Mythos (+17)
-- FBI: AI-sped hacks now steal data in under three hours (+10)
-- Older stories cooling off (-24)
+- UK test: downloadable Chinese AI hacks as well as Mythos (+15)
+- FBI: AI-sped hacks now steal data in under three hours (+9)
+- Older stories cooling off (-18)
 
-Last 24 hours: 64 at 10:14 ET, 63 at 13:14 ET, 71 at 16:13 ET, 67 at 19:14 ET, 66 at 22:13 ET, 57 at 01:13 ET, 58 at 04:13 ET, 59 at 07:14 ET, 67 at 10:14 ET.
+Last 24 hours: 73 at 14:14 ET, 69 at 17:13 ET, 64 at 20:12 ET, 63 at 23:13 ET, 58 at 02:13 ET, 58 at 05:13 ET, 64 at 08:13 ET, 68 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
