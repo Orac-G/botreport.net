@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-09T06:13:21Z",
+ "updated": "2026-12-09T07:13:11Z",
  "stories": [
+  {
+   "id": "cnbc-megaspeed-mss-executives",
+   "cat": "politics",
+   "h": "U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY, NYT reports... some may have been ASSETS",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+   "t": "2026-12-09T07:11:42Z",
+   "lead": true,
+   "group": "huang-hearing",
+   "saga": "huang",
+   "stack": [
+    "cnbc-teter-could-we-have-stopped-it",
+    "semafor-nvidia-board-filing-delay"
+   ],
+   "img": {
+    "src": "img/nvidia-dgx-b200.jpg",
+    "alt": "An Nvidia HGX B200 board with eight GPUs",
+    "credit": "Pokiiri / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg"
+   },
+   "sub": "Engagement with China's Ministry of State Security went beyond ex-Megaspeed chief Alice Huang, U.S. officials told the Times",
+   "card": "U.S. intel ties Megaspeed execs to China's spies, NYT says",
+   "tldr": "The New York Times reports, citing U.S. officials, that intelligence shows several Megaspeed executives had contact with China's Ministry of State Security, beyond former executive Alice Huang, and some may have been intelligence assets, CNBC says. The report came as the Justice Department unsealed chip-diversion charges against three men.",
+   "added": "2026-12-09T07:13:20Z"
+  },
   {
    "id": "cityam-uk-cyber-reckoning-jarvis",
    "cat": "politics",
@@ -280,23 +305,13 @@
    "src": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
    "t": "2026-12-08T17:13:53Z",
-   "lead": true,
    "red": true,
    "group": "huang-hearing",
    "saga": "huang",
-   "stack": [
-    "cnbc-teter-could-we-have-stopped-it",
-    "semafor-nvidia-board-filing-delay"
-   ],
-   "img": {
-    "src": "img/nvidia-dgx-b200.jpg",
-    "alt": "An Nvidia HGX B200 board with eight GPUs",
-    "credit": "Pokiiri / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg"
-   },
    "card": "First criminal charges in Nvidia's Megaspeed scandal",
    "tldr": "Federal prosecutors in New York unsealed an indictment charging Shuwei Shao, who worked on Megaspeed's behalf, and two others with export-control, smuggling and fraud conspiracies over roughly $2.5 billion in servers with Nvidia GPUs allegedly bound for China. No one at Nvidia or Megaspeed is charged.",
-   "added": "2026-12-08T17:14:07Z"
+   "added": "2026-12-08T17:14:07Z",
+   "col": 0
   },
   {
    "id": "cnbc-teter-could-we-have-stopped-it",
@@ -709,63 +724,58 @@
  },
  "meter": {
   "level": 3,
-  "score": 57,
-  "delta": -1,
+  "score": 58,
+  "delta": 1,
   "moves": [
    {
-    "d": 3,
-    "why": "UK minister: AI is exposing 'CHRONIC VULNERABILITIES'... corporate...",
-    "id": "cityam-uk-cyber-reckoning-jarvis"
+    "d": 16,
+    "why": "U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY,...",
+    "id": "cnbc-megaspeed-mss-executives"
    },
    {
-    "d": 2,
-    "why": "\u00a343.8 BILLION of datacentre investment in Scotland... just 3,240 JO...",
-    "id": "guardian-scotland-datacentre-13m-per-job"
+    "d": -9,
+    "why": "FIRST CRIMINAL CHARGES in the Megaspeed scandal: feds accuse 3 men...",
+    "id": "tc-megaspeed-indictment-nvidia-servers"
    },
    {
-    "d": 1,
-    "why": "Nvidia investor SUES the board for REHIRING Huang... says he CONCEA...",
-    "id": "cnbc-nvidia-investor-sues-board-huang"
+    "d": -1,
+    "why": "Suit: for the Tumbler Ridge shooter, a ChatGPT refusal was 'a SPEED...",
+    "id": "cbs-tumbler-ridge-regenerate-refusals"
    }
   ],
   "contrib": {
    "register-claude-silent-overrides-preprint": 0.3,
    "bbc-ai-pipe-bomb-investigation": 0.4,
-   "cnbc-anthropic-claude-crypto-safeguards": 2.5,
+   "cnbc-anthropic-claude-crypto-safeguards": 2.2,
    "theblock-nyt-anthropic-ecc-attack": 0.2,
-   "bleeping-fortra-cobalt-strike-ai-event": 0.7,
+   "bleeping-fortra-cobalt-strike-ai-event": 0.6,
    "tc-doordash-273m-breach": 0.1,
-   "sciam-alpoge-abc-claims": 1.7,
-   "register-benchmark-gag-clauses": 0.1,
-   "tc-megaspeed-indictment-nvidia-servers": 8.9,
-   "cnbc-nvidia-investor-sues-board-huang": 1.3,
-   "bbg-export-controls-fast-track": 0.1,
-   "axios-nsa-ai-labs-foreign-spies": 0.3,
-   "cbs-tumbler-ridge-regenerate-refusals": 4.1,
-   "ap-tumbler-ridge-chatgpt-evasion": 0.6,
-   "sciam-claude-dwarf-planet": 2.5,
-   "register-sqlite-ai-written": 0.4,
-   "sciam-colossus2-nox-19x": 2.7,
-   "bi-ai-task-force-cyber-roundtable": 2.6,
-   "bbg-osfi-canada-banks-cryptography": -0.7,
-   "bbg-apple-homeview-robotic-arm": 0.7,
-   "bbg-anthropic-index-state-pushback": 0.3,
-   "tc-microsoft-neuralese-nadella": 3.9,
-   "sfstandard-anthropic-threats-police": 1.0,
-   "cnbc-samsung-modexus-14-5b": 0.4,
-   "bi-anthropic-in-house-robot-builds": 4.4,
-   "wapo-cia-intel-ai-companies": 2.1,
-   "fortune-brockman-ipo-2027": 0.7,
-   "bbg-bytedance-ai-overhaul": 0.9,
-   "cityam-uk-cyber-reckoning-jarvis": 2.6,
-   "guardian-scotland-datacentre-13m-per-job": 1.7
+   "sciam-alpoge-abc-claims": 1.5,
+   "cnbc-megaspeed-mss-executives": 15.6,
+   "cnbc-nvidia-investor-sues-board-huang": 1.0,
+   "tc-megaspeed-indictment-nvidia-servers": 0.2,
+   "axios-nsa-ai-labs-foreign-spies": 0.2,
+   "cbs-tumbler-ridge-regenerate-refusals": 3.3,
+   "ap-tumbler-ridge-chatgpt-evasion": 0.5,
+   "sciam-claude-dwarf-planet": 2.2,
+   "register-sqlite-ai-written": 0.3,
+   "sciam-colossus2-nox-19x": 2.4,
+   "bi-ai-task-force-cyber-roundtable": 2.1,
+   "bbg-osfi-canada-banks-cryptography": -0.6,
+   "bbg-apple-homeview-robotic-arm": 0.5,
+   "bbg-anthropic-index-state-pushback": 0.2,
+   "tc-microsoft-neuralese-nadella": 3.4,
+   "sfstandard-anthropic-threats-police": 0.8,
+   "cnbc-samsung-modexus-14-5b": 0.3,
+   "bi-anthropic-in-house-robot-builds": 3.9,
+   "wapo-cia-intel-ai-companies": 1.6,
+   "fortune-brockman-ipo-2027": 0.5,
+   "bbg-bytedance-ai-overhaul": 0.7,
+   "cityam-uk-cyber-reckoning-jarvis": 1.8,
+   "guardian-scotland-datacentre-13m-per-job": 1.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-02T06:14:16Z",
-    "s": 57
-   },
    {
     "t": "2026-12-02T07:13:43Z",
     "s": 57
@@ -1437,19 +1447,19 @@
    {
     "t": "2026-12-09T06:13:11Z",
     "s": 57
+   },
+   {
+    "t": "2026-12-09T07:13:11Z",
+    "s": 58
    }
   ],
-  "at": "2026-12-09T06:13:11Z",
+  "at": "2026-12-09T07:13:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-02T06:14:16Z",
-     "s": 57
-    },
     {
      "t": "2026-12-02T07:13:43Z",
      "s": 57
@@ -2121,13 +2131,17 @@
     {
      "t": "2026-12-09T06:13:11Z",
      "s": 57
+    },
+    {
+     "t": "2026-12-09T07:13:11Z",
+     "s": 58
     }
    ],
    "drivers": [
     {
-     "d": 9,
-     "id": "tc-megaspeed-indictment-nvidia-servers",
-     "text": "First criminal charges in Nvidia's Megaspeed scandal"
+     "d": 16,
+     "id": "cnbc-megaspeed-mss-executives",
+     "text": "U.S. intel ties Megaspeed execs to China's spies, NYT says"
     },
     {
      "d": 4,
@@ -2135,97 +2149,96 @@
      "text": "Anthropic job ad revealed 'in-house robot builds', then vanished"
     },
     {
-     "d": -11,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-sentience-survey-americans-fear-ai": -0.2,
    "ap-tumbler-ridge-chatgpt-evasion": -0.1,
-   "bbc-ai-pipe-bomb-investigation": -0.1,
-   "bbg-apple-homeview-robotic-arm": -0.1,
+   "axios-nsa-ai-labs-foreign-spies": -0.1,
+   "bbg-anthropic-index-state-pushback": -0.1,
+   "bbg-apple-homeview-robotic-arm": -0.2,
    "bbg-bytedance-ai-overhaul": -0.2,
    "bbg-export-controls-fast-track": -0.1,
-   "bbg-kbra-ai-debt-1-9-trillion": -0.2,
    "bbg-osfi-canada-banks-cryptography": 0.1,
-   "bi-ai-task-force-cyber-roundtable": -0.7,
-   "bi-anthropic-in-house-robot-builds": -0.4,
+   "bi-ai-task-force-cyber-roundtable": -0.5,
+   "bi-anthropic-in-house-robot-builds": -0.5,
    "bleeping-fortra-cobalt-strike-ai-event": -0.1,
-   "cbs-tumbler-ridge-regenerate-refusals": -1.1,
-   "cityam-uk-cyber-reckoning-jarvis": 2.6,
-   "cnbc-anthropic-claude-crypto-safeguards": -0.2,
-   "cnbc-nvidia-investor-sues-board-huang": 1.3,
+   "cbs-tumbler-ridge-regenerate-refusals": -0.8,
+   "cityam-uk-cyber-reckoning-jarvis": -0.8,
+   "cnbc-anthropic-claude-crypto-safeguards": -0.3,
+   "cnbc-megaspeed-mss-executives": 15.6,
+   "cnbc-nvidia-investor-sues-board-huang": -0.3,
    "cnbc-samsung-modexus-14-5b": -0.1,
    "fortune-brockman-ipo-2027": -0.2,
-   "guardian-nudify-children-investigation": -0.2,
-   "guardian-scotland-datacentre-13m-per-job": 1.7,
+   "guardian-scotland-datacentre-13m-per-job": -0.3,
+   "register-benchmark-gag-clauses": -0.1,
    "register-sqlite-ai-written": -0.1,
    "sciam-alpoge-abc-claims": -0.2,
-   "sciam-claude-dwarf-planet": -0.2,
+   "sciam-claude-dwarf-planet": -0.3,
    "sciam-colossus2-nox-19x": -0.3,
-   "sfstandard-anthropic-threats-police": -0.3,
-   "tc-megaspeed-indictment-nvidia-servers": -0.2,
-   "tc-microsoft-neuralese-nadella": -0.4,
+   "sfstandard-anthropic-threats-police": -0.2,
+   "tc-megaspeed-indictment-nvidia-servers": -8.7,
+   "tc-microsoft-neuralese-nadella": -0.5,
    "wapo-cia-intel-ai-companies": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-ags-apple-watch-listening": -0.3,
-   "ap-sipri-anduril-palantir-top100": -1.7,
-   "ap-tumbler-ridge-chatgpt-evasion": 0.6,
-   "axios-nsa-ai-labs-foreign-spies": 0.3,
-   "bbc-ai-pipe-bomb-investigation": -8.1,
-   "bbg-anthropic-index-state-pushback": 0.3,
-   "bbg-apple-homeview-robotic-arm": 0.7,
-   "bbg-bytedance-ai-overhaul": 0.9,
-   "bbg-export-controls-fast-track": 0.1,
-   "bbg-florida-pension-ai-concentration": -0.2,
-   "bbg-openai-shooter-used-grok": -1.3,
-   "bbg-osfi-canada-banks-cryptography": -0.7,
-   "bbg-raskin-probes-spacex-qts-datacenters": -0.2,
-   "bi-ai-task-force-cyber-roundtable": 2.6,
-   "bi-anthropic-in-house-robot-builds": 4.4,
-   "bleeping-fortra-cobalt-strike-ai-event": 0.7,
-   "cbs-doj-alice-huang-fara": -0.1,
-   "cbs-nvidia-secret-agreement-beijing": -0.8,
-   "cbs-tumbler-ridge-regenerate-refusals": 4.1,
-   "cityam-uk-cyber-reckoning-jarvis": 2.6,
-   "cnbc-anthropic-claude-crypto-safeguards": 2.5,
-   "cnbc-bitcoin-rebounds-oversold": 0.7,
-   "cnbc-nvidia-investor-sues-board-huang": 1.3,
+   "404-ags-apple-watch-listening": -0.2,
+   "ap-sipri-anduril-palantir-top100": -1.3,
+   "ap-tumbler-ridge-chatgpt-evasion": 0.5,
+   "axios-nsa-ai-labs-foreign-spies": 0.2,
+   "bbc-ai-pipe-bomb-investigation": -6.3,
+   "bbg-anthropic-index-state-pushback": 0.2,
+   "bbg-apple-homeview-robotic-arm": 0.5,
+   "bbg-bytedance-ai-overhaul": 0.7,
+   "bbg-florida-pension-ai-concentration": -0.1,
+   "bbg-openai-shooter-used-grok": -0.9,
+   "bbg-osfi-canada-banks-cryptography": -0.6,
+   "bbg-raskin-probes-spacex-qts-datacenters": -0.1,
+   "bi-ai-task-force-cyber-roundtable": 2.1,
+   "bi-anthropic-in-house-robot-builds": 3.9,
+   "bleeping-fortra-cobalt-strike-ai-event": 0.6,
+   "cbs-nvidia-secret-agreement-beijing": -0.6,
+   "cbs-tumbler-ridge-regenerate-refusals": 3.3,
+   "cityam-uk-cyber-reckoning-jarvis": 1.8,
+   "cnbc-anthropic-claude-crypto-safeguards": 2.2,
+   "cnbc-bitcoin-rebounds-oversold": 0.5,
+   "cnbc-megaspeed-mss-executives": 15.6,
+   "cnbc-nvidia-investor-sues-board-huang": 1.0,
    "cnbc-nvidia-sinks-nasdaq-dec7": -0.1,
-   "cnbc-samsung-modexus-14-5b": 0.4,
-   "coindesk-binance-248k-btc-move": -0.1,
-   "cyberscoop-crowdstrike-apereo-ai-hacks": -1.7,
-   "engadget-california-pause-frontier-ai-bills": -0.5,
+   "cnbc-samsung-modexus-14-5b": 0.3,
+   "cyberscoop-crowdstrike-apereo-ai-hacks": -1.3,
+   "engadget-california-pause-frontier-ai-bills": -0.4,
    "f24-amodei-global-pause-china": -0.2,
-   "fortune-brockman-ipo-2027": 0.7,
-   "fortune-cerebras-feldman-doomers": -0.3,
-   "fortune-suleyman-2028-rsi": -1.0,
-   "guardian-scotland-datacentre-13m-per-job": 1.7,
-   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.2,
-   "mitr-pachocki-stopping-point": -1.4,
-   "register-benchmark-gag-clauses": 0.1,
-   "register-claude-silent-overrides-preprint": -5.7,
-   "register-sqlite-ai-written": 0.4,
+   "fortune-brockman-ipo-2027": 0.5,
+   "fortune-cerebras-feldman-doomers": -0.2,
+   "fortune-suleyman-2028-rsi": -0.7,
+   "guardian-nyt-sues-spacexsi-grok": -5.7,
+   "guardian-scotland-datacentre-13m-per-job": 1.4,
+   "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.1,
+   "mitr-pachocki-stopping-point": -1.1,
+   "register-claude-silent-overrides-preprint": -4.5,
+   "register-korea-ai-datacenter-nvidia-driver": -4.5,
+   "register-sqlite-ai-written": 0.3,
    "reuters-lg-energy-hack-asia": -0.2,
-   "sciam-alpoge-abc-claims": 1.7,
-   "sciam-claude-dwarf-planet": 2.5,
-   "sciam-colossus2-nox-19x": 2.7,
-   "scmp-minimax-restricts-encryption": -0.4,
-   "semafor-nvidia-board-filing-delay": -3.2,
-   "semafor-oracle-18b-loan-buyers": -0.2,
-   "semafor-rutte-nato-encryption": -4.8,
-   "sfstandard-anthropic-threats-police": 1.0,
+   "sciam-alpoge-abc-claims": 1.5,
+   "sciam-claude-dwarf-planet": 2.2,
+   "sciam-colossus2-nox-19x": 2.4,
+   "scmp-minimax-restricts-encryption": -0.1,
+   "semafor-nvidia-board-filing-delay": -0.2,
+   "semafor-oracle-18b-loan-buyers": -0.1,
+   "semafor-rutte-nato-encryption": -0.9,
+   "sfstandard-anthropic-threats-police": 0.8,
    "tc-doordash-273m-breach": 0.1,
-   "tc-megaspeed-indictment-nvidia-servers": 8.9,
-   "tc-microsoft-neuralese-nadella": 3.9,
-   "tc-openai-tumbler-ridge-dismiss": -0.3,
-   "theblock-nyt-anthropic-ecc-attack": 0.2,
-   "thr-terrifier-deepfake-claim-dismissed": -0.3,
-   "wapo-cia-intel-ai-companies": 2.1
+   "tc-megaspeed-indictment-nvidia-servers": 0.2,
+   "tc-microsoft-neuralese-nadella": 3.4,
+   "tc-openai-tumbler-ridge-dismiss": -0.2,
+   "theblock-nyt-anthropic-ecc-attack": -11.6,
+   "thr-terrifier-deepfake-claim-dismissed": -0.2,
+   "wapo-cia-intel-ai-companies": 1.6
   }
  },
  "state": {
@@ -2376,21 +2389,21 @@
    ]
   },
   "crypto": {
-   "asOf": "00:12 ET",
+   "asOf": "01:12 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47449.0,
-     "chg": 0.51
+     "price": 47488.0,
+     "chg": 0.11
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1419.12,
-     "chg": -1.65
+     "price": 1418.33,
+     "chg": -2.04
     }
    ]
   },
@@ -2498,7 +2511,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "00:12 ET",
+   "asOf": "01:12 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2544,5 +2557,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-09T07:18:00Z"
+ "next": "2026-12-09T08:18:00Z"
 }
