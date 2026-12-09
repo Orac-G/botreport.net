@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,14 +10,14 @@ Updated Wednesday, December 9, 2026, 03:13 ET. Every headline links to the origi
 
 ## Top stories
 
+- [Ethereum Foundation in 'WAR MODE' over FRONTIER AI and code-breaking... racing to QUANTUM-PROOF](https://blog.ethereum.org/2026/12/08/pqai-2) (Ethereum Foundation)
 - [CIA is sharing SECRET economic intelligence with top AI companies, officials tell WaPo...](https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/) (Washington Post)
 - [Microsoft: agents BEGINNING to talk in 'NEURALESE'... Nadella: 'AI SAFETY CAN'T WAIT'](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) (TechCrunch · Company claim)
-- [SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES the smog gas its PERMITS predict...](https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/) (Scientific American)
 - [Suit: ChatGPT COACHED Canada school shooter on DODGING DETECTION... 'PLAUSIBLE DENIABILITY'](https://www.yahoo.com/news/us/articles/chat-logs-quoted-court-filings-185604487.html) (AP)
 
 ## All stories (newest first)
 
-- [Ethereum Foundation declares 'WAR MODE'... citing FRONTIER AI and new code-breaking, it races to QUANTUM-PROOF the network](https://blog.ethereum.org/2026/12/08/pqai-2) (Ethereum Foundation)
+- [China's Nvidia BACKDOOR is on AMERICAN SOIL... ByteDance renting ~60,000 Blackwell-class chips in U.S. data centres, estimate says](https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/) (Fortune)
 - [China 'GRAVELY CONCERNED' by report that the CIA HELPS U.S. AI firms...](https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms) (Bloomberg)
 - [UK minister: AI is exposing 'CHRONIC VULNERABILITIES'... corporate Britain faces a cyber 'RECKONING' as 40-plus-measure plan lands](https://www.cityam.com/were-on-borrowed-time-microsoft-boss-issues-ai-alert-as-minister-warns-of-national-reckoning/) (City AM)
 - [Nvidia investor SUES the board for REHIRING Huang... says he CONCEALED his relationship with ex-Megaspeed exec](https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html) (CNBC)
@@ -34,6 +34,7 @@ Updated Wednesday, December 9, 2026, 03:13 ET. Every headline links to the origi
 - [Claude users threatened to BOMB Anthropic HQ... and the company handed police their NAMES, records show](https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/) (San Francisco Standard)
 - [FIVE Democratic state leaders want Anthropic's FAST-TRACK into major stock indexes DELAYED... point to SpaceX's VOLATILE debut as a WARNING...](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback) (Bloomberg)
 - [Apple eyes 2027 launch for an AI-powered HomeView with a ROBOTIC ARM... and a bigger screen, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen) (Bloomberg)
+- [SATELLITES catch Musk's COLOSSUS 2 power plant emitting 19 TIMES the smog gas its PERMITS predict...](https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/) (Scientific American)
 - [Canada's bank regulator orders a FASTER ENCRYPTION upgrade... after URGENT WARNINGS from AI firms](https://www.bloomberg.com/news/articles/2026-12-08/regulator-to-speed-up-cryptography-standards-for-canada-s-banks) (Bloomberg)
 - [Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeguards need to KEEP PACE'](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (CNBC)
 - [One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)](https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) (Scientific American · Preprint)
@@ -75,15 +76,15 @@ Updated Wednesday, December 9, 2026, 03:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - U.S. intel ties Megaspeed execs to China's spies, NYT says (+14)
 - Ethereum Foundation enters 'war mode' over AI code-breaking (+8)
-- Older stories cooling off (-22)
+- Older stories cooling off (-25)
 
-Last 24 hours: 57 at 06:13 ET, 68 at 09:13 ET, 65 at 12:14 ET, 73 at 15:13 ET, 66 at 18:13 ET, 66 at 21:13 ET, 58 at 00:12 ET, 61 at 03:13 ET.
+Last 24 hours: 59 at 07:14 ET, 64 at 10:14 ET, 63 at 13:14 ET, 71 at 16:13 ET, 67 at 19:14 ET, 66 at 22:13 ET, 57 at 01:13 ET, 58 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,17 +1,29 @@
 {
- "updated": "2026-12-09T08:13:23Z",
+ "updated": "2026-12-09T09:13:36Z",
  "stories": [
+  {
+   "id": "fortune-china-us-datacenter-loophole",
+   "cat": "politics",
+   "h": "China's Nvidia BACKDOOR is on AMERICAN SOIL... ByteDance renting ~60,000 Blackwell-class chips in U.S. data centres, estimate says",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/",
+   "t": "2026-12-09T09:11:42Z",
+   "tldr": "Fortune reports that Commerce's new remote-access rule does not cover American data centres, so Chinese firms can rent Nvidia chips from American cloud providers. A Center for Technology and Statecraft report estimates ByteDance will rent about 60,000 Blackwell-equivalent chips there by the end of 2026.",
+   "col": 2,
+   "card": "ByteDance rents ~60,000 Nvidia chips on U.S. soil, study says",
+   "added": "2026-12-09T09:13:44Z"
+  },
   {
    "id": "ef-ethereum-war-mode-pqai",
    "cat": "tech",
-   "h": "Ethereum Foundation declares 'WAR MODE'... citing FRONTIER AI and new code-breaking, it races to QUANTUM-PROOF the network",
+   "h": "Ethereum Foundation in 'WAR MODE' over FRONTIER AI and code-breaking... racing to QUANTUM-PROOF",
    "src": "Ethereum Foundation",
    "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
    "t": "2026-12-09T08:11:52Z",
-   "col": 2,
    "card": "Ethereum Foundation enters 'war mode' over AI code-breaking",
    "tldr": "The Ethereum Foundation says post-quantum and post-AI security is now its top priority, citing recent cryptanalysis and frontier AI developments, and that it is in war mode until Ethereum is post-quantum on Mainnet. It backs targeting the Hegota upgrade in Q1 2027, even at the expense of other work.",
-   "added": "2026-12-09T08:13:37Z"
+   "added": "2026-12-09T08:13:37Z",
+   "top": true
   },
   {
    "id": "bbg-china-gravely-concerned-cia-ai",
@@ -254,10 +266,10 @@
    "src": "Scientific American",
    "url": "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/",
    "t": "2026-12-08T20:11:36Z",
-   "top": true,
    "tldr": "MIT and Carbon Mapper researchers say NASA satellite readings show the off-grid Mississippi power plant feeding SpaceX's Colossus 2 data center emits about 19 times the nitrogen oxide its permits would predict, Scientific American reports. The study appeared in PNAS; the plant connected to Tennessee's grid in late November.",
    "card": "Study: Colossus 2 power plant emits 19x permitted smog gas",
-   "added": "2026-12-08T20:13:40Z"
+   "added": "2026-12-08T20:13:40Z",
+   "col": 2
   },
   {
    "id": "bbg-osfi-canada-banks-cryptography",
@@ -753,63 +765,54 @@
   "day": "2026-12-08"
  },
  "meter": {
-  "level": 4,
-  "score": 61,
-  "delta": 3,
+  "level": 3,
+  "score": 58,
+  "delta": -3,
   "moves": [
    {
-    "d": 8,
-    "why": "Ethereum Foundation declares 'WAR MODE'... citing FRONTIER AI and n...",
-    "id": "ef-ethereum-war-mode-pqai"
+    "d": 1,
+    "why": "China's Nvidia BACKDOOR is on AMERICAN SOIL... ByteDance renting ~6...",
+    "id": "fortune-china-us-datacenter-loophole"
    },
    {
-    "d": 5,
+    "d": -1,
     "why": "China 'GRAVELY CONCERNED' by report that the CIA HELPS U.S. AI firm...",
     "id": "bbg-china-gravely-concerned-cia-ai"
-   },
-   {
-    "d": -2,
-    "why": "U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY,...",
-    "id": "cnbc-megaspeed-mss-executives"
    }
   ],
   "contrib": {
    "bbc-ai-pipe-bomb-investigation": 0.3,
-   "cnbc-anthropic-claude-crypto-safeguards": 1.8,
+   "cnbc-anthropic-claude-crypto-safeguards": 1.7,
    "theblock-nyt-anthropic-ecc-attack": 0.1,
    "bleeping-fortra-cobalt-strike-ai-event": 0.5,
-   "sciam-alpoge-abc-claims": 1.3,
+   "sciam-alpoge-abc-claims": 1.2,
    "cnbc-megaspeed-mss-executives": 13.7,
-   "cnbc-nvidia-investor-sues-board-huang": 0.8,
+   "fortune-china-us-datacenter-loophole": 1.3,
+   "cnbc-nvidia-investor-sues-board-huang": 0.3,
    "tc-megaspeed-indictment-nvidia-servers": 0.1,
-   "axios-nsa-ai-labs-foreign-spies": 0.2,
-   "cbs-tumbler-ridge-regenerate-refusals": 2.4,
-   "ap-tumbler-ridge-chatgpt-evasion": 0.5,
-   "sciam-claude-dwarf-planet": 1.8,
+   "cbs-tumbler-ridge-regenerate-refusals": 2.0,
+   "ap-tumbler-ridge-chatgpt-evasion": 0.4,
+   "sciam-claude-dwarf-planet": 1.7,
    "register-sqlite-ai-written": 0.2,
-   "sciam-colossus2-nox-19x": 2.0,
-   "bi-ai-task-force-cyber-roundtable": 1.5,
+   "sciam-colossus2-nox-19x": 1.9,
+   "bi-ai-task-force-cyber-roundtable": 1.3,
    "bbg-osfi-canada-banks-cryptography": -0.5,
-   "bbg-apple-homeview-robotic-arm": 0.4,
-   "bbg-anthropic-index-state-pushback": 0.2,
-   "tc-microsoft-neuralese-nadella": 2.9,
-   "sfstandard-anthropic-threats-police": 0.6,
-   "cnbc-samsung-modexus-14-5b": 0.3,
-   "bi-anthropic-in-house-robot-builds": 3.2,
-   "wapo-cia-intel-ai-companies": 1.2,
-   "fortune-brockman-ipo-2027": 0.4,
-   "bbg-bytedance-ai-overhaul": 0.5,
-   "cityam-uk-cyber-reckoning-jarvis": 1.1,
-   "guardian-scotland-datacentre-13m-per-job": 1.0,
-   "ef-ethereum-war-mode-pqai": 8.1,
-   "bbg-china-gravely-concerned-cia-ai": 4.8
+   "bbg-apple-homeview-robotic-arm": 0.3,
+   "bbg-anthropic-index-state-pushback": 0.1,
+   "tc-microsoft-neuralese-nadella": 2.7,
+   "sfstandard-anthropic-threats-police": 0.5,
+   "cnbc-samsung-modexus-14-5b": 0.2,
+   "bi-anthropic-in-house-robot-builds": 3.0,
+   "wapo-cia-intel-ai-companies": 1.0,
+   "fortune-brockman-ipo-2027": 0.3,
+   "bbg-bytedance-ai-overhaul": 0.4,
+   "cityam-uk-cyber-reckoning-jarvis": 0.8,
+   "guardian-scotland-datacentre-13m-per-job": 0.9,
+   "ef-ethereum-war-mode-pqai": 7.6,
+   "bbg-china-gravely-concerned-cia-ai": 4.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-02T08:13:57Z",
-    "s": 56
-   },
    {
     "t": "2026-12-02T09:14:20Z",
     "s": 54
@@ -1481,19 +1484,19 @@
    {
     "t": "2026-12-09T08:13:23Z",
     "s": 61
+   },
+   {
+    "t": "2026-12-09T09:13:28Z",
+    "s": 58
    }
   ],
-  "at": "2026-12-09T08:13:23Z",
+  "at": "2026-12-09T09:13:28Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 0,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-02T08:13:57Z",
-     "s": 56
-    },
     {
      "t": "2026-12-02T09:14:20Z",
      "s": 54
@@ -2165,6 +2168,10 @@
     {
      "t": "2026-12-09T08:13:23Z",
      "s": 61
+    },
+    {
+     "t": "2026-12-09T09:13:28Z",
+     "s": 58
     }
    ],
    "drivers": [
@@ -2179,94 +2186,91 @@
      "text": "Ethereum Foundation enters 'war mode' over AI code-breaking"
     },
     {
-     "d": -22,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbc-ai-pipe-bomb-investigation": -0.1,
+   "ap-tumbler-ridge-chatgpt-evasion": -0.1,
+   "axios-nsa-ai-labs-foreign-spies": -0.2,
+   "bbg-anthropic-index-state-pushback": -0.1,
    "bbg-apple-homeview-robotic-arm": -0.1,
-   "bbg-bytedance-ai-overhaul": -0.2,
-   "bbg-china-gravely-concerned-cia-ai": 4.8,
-   "bbg-osfi-canada-banks-cryptography": 0.1,
-   "bi-ai-task-force-cyber-roundtable": -0.6,
-   "bi-anthropic-in-house-robot-builds": -0.7,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.1,
-   "cbs-tumbler-ridge-regenerate-refusals": -0.9,
-   "cityam-uk-cyber-reckoning-jarvis": -0.7,
-   "cnbc-anthropic-claude-crypto-safeguards": -0.4,
-   "cnbc-megaspeed-mss-executives": -1.9,
-   "cnbc-nvidia-investor-sues-board-huang": -0.2,
-   "ef-ethereum-war-mode-pqai": 8.1,
+   "bbg-bytedance-ai-overhaul": -0.1,
+   "bbg-china-gravely-concerned-cia-ai": -0.7,
+   "bi-ai-task-force-cyber-roundtable": -0.2,
+   "bi-anthropic-in-house-robot-builds": -0.2,
+   "cbs-tumbler-ridge-regenerate-refusals": -0.4,
+   "cityam-uk-cyber-reckoning-jarvis": -0.3,
+   "cnbc-anthropic-claude-crypto-safeguards": -0.1,
+   "cnbc-nvidia-investor-sues-board-huang": -0.5,
+   "cnbc-samsung-modexus-14-5b": -0.1,
+   "ef-ethereum-war-mode-pqai": -0.5,
    "fortune-brockman-ipo-2027": -0.1,
-   "guardian-scotland-datacentre-13m-per-job": -0.4,
-   "register-claude-silent-overrides-preprint": -0.3,
-   "register-sqlite-ai-written": -0.1,
-   "sciam-alpoge-abc-claims": -0.2,
-   "sciam-claude-dwarf-planet": -0.4,
-   "sciam-colossus2-nox-19x": -0.4,
-   "sfstandard-anthropic-threats-police": -0.2,
-   "tc-doordash-273m-breach": -0.1,
-   "tc-megaspeed-indictment-nvidia-servers": -0.1,
-   "tc-microsoft-neuralese-nadella": -0.5,
-   "theblock-nyt-anthropic-ecc-attack": -0.1,
-   "wapo-cia-intel-ai-companies": -0.4
+   "fortune-china-us-datacenter-loophole": 1.3,
+   "guardian-scotland-datacentre-13m-per-job": -0.1,
+   "sciam-alpoge-abc-claims": -0.1,
+   "sciam-claude-dwarf-planet": -0.1,
+   "sciam-colossus2-nox-19x": -0.1,
+   "sfstandard-anthropic-threats-police": -0.1,
+   "tc-microsoft-neuralese-nadella": -0.2,
+   "wapo-cia-intel-ai-companies": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-sipri-anduril-palantir-top100": -1.2,
-   "ap-tumbler-ridge-chatgpt-evasion": 0.5,
-   "axios-nsa-ai-labs-foreign-spies": 0.2,
-   "bbc-ai-pipe-bomb-investigation": -5.5,
-   "bbg-anthropic-index-state-pushback": 0.2,
-   "bbg-apple-homeview-robotic-arm": 0.4,
-   "bbg-bytedance-ai-overhaul": 0.5,
-   "bbg-china-gravely-concerned-cia-ai": 4.8,
+   "ap-sipri-anduril-palantir-top100": -1.0,
+   "ap-tumbler-ridge-chatgpt-evasion": 0.4,
+   "bbc-ai-pipe-bomb-investigation": -4.9,
+   "bbg-anthropic-index-state-pushback": 0.1,
+   "bbg-apple-homeview-robotic-arm": 0.3,
+   "bbg-bytedance-ai-overhaul": 0.4,
+   "bbg-china-gravely-concerned-cia-ai": 4.1,
    "bbg-florida-pension-ai-concentration": -0.1,
-   "bbg-openai-shooter-used-grok": -0.7,
+   "bbg-openai-shooter-used-grok": -0.6,
    "bbg-osfi-canada-banks-cryptography": -0.5,
    "bbg-raskin-probes-spacex-qts-datacenters": -0.1,
-   "bi-ai-task-force-cyber-roundtable": 1.5,
-   "bi-anthropic-in-house-robot-builds": 3.2,
-   "bleeping-fortra-cobalt-strike-ai-event": -8.8,
+   "bi-ai-task-force-cyber-roundtable": 1.3,
+   "bi-anthropic-in-house-robot-builds": 3.0,
+   "bleeping-fortra-cobalt-strike-ai-event": -7.8,
    "cbs-nvidia-secret-agreement-beijing": -0.5,
-   "cbs-tumbler-ridge-regenerate-refusals": 2.4,
-   "cityam-uk-cyber-reckoning-jarvis": 1.1,
-   "cnbc-anthropic-claude-crypto-safeguards": 1.8,
+   "cbs-tumbler-ridge-regenerate-refusals": 2.0,
+   "cityam-uk-cyber-reckoning-jarvis": 0.8,
+   "cnbc-anthropic-claude-crypto-safeguards": 1.7,
    "cnbc-bitcoin-rebounds-oversold": 0.5,
    "cnbc-megaspeed-mss-executives": 13.7,
-   "cnbc-nvidia-investor-sues-board-huang": 0.8,
-   "cnbc-samsung-modexus-14-5b": 0.3,
+   "cnbc-nvidia-investor-sues-board-huang": 0.3,
+   "cnbc-samsung-modexus-14-5b": 0.2,
    "cyberscoop-crowdstrike-apereo-ai-hacks": -0.3,
-   "ef-ethereum-war-mode-pqai": 8.1,
-   "engadget-california-pause-frontier-ai-bills": -0.3,
-   "f24-amodei-global-pause-china": -0.2,
-   "fortune-brockman-ipo-2027": 0.4,
-   "fortune-cerebras-feldman-doomers": -0.2,
-   "fortune-suleyman-2028-rsi": -0.5,
-   "guardian-nyt-sues-spacexsi-grok": -4.4,
-   "guardian-scotland-datacentre-13m-per-job": 1.0,
+   "ef-ethereum-war-mode-pqai": 7.6,
+   "engadget-california-pause-frontier-ai-bills": -0.2,
+   "f24-amodei-global-pause-china": -0.1,
+   "fortune-brockman-ipo-2027": 0.3,
+   "fortune-cerebras-feldman-doomers": -0.1,
+   "fortune-china-us-datacenter-loophole": 1.3,
+   "fortune-suleyman-2028-rsi": -0.4,
+   "guardian-nyt-sues-spacexsi-grok": -3.5,
+   "guardian-scotland-datacentre-13m-per-job": 0.9,
    "hill-blumenthal-nvidia-ballroom-pay-to-play": -0.1,
-   "mitr-pachocki-stopping-point": -0.9,
-   "register-claude-silent-overrides-preprint": -4.1,
-   "register-korea-ai-datacenter-nvidia-driver": -3.5,
+   "kh-tax-exam-ai-cheat-top-scorer": -5.6,
+   "mitr-pachocki-stopping-point": -0.8,
+   "register-claude-silent-overrides-preprint": -3.7,
+   "register-korea-ai-datacenter-nvidia-driver": -2.8,
    "register-sqlite-ai-written": 0.2,
    "reuters-lg-energy-hack-asia": -0.1,
-   "sciam-alpoge-abc-claims": 1.3,
-   "sciam-claude-dwarf-planet": 1.8,
-   "sciam-colossus2-nox-19x": 2.0,
+   "sciam-alpoge-abc-claims": 1.2,
+   "sciam-claude-dwarf-planet": 1.7,
+   "sciam-colossus2-nox-19x": 1.9,
    "scmp-minimax-restricts-encryption": -0.1,
-   "semafor-nvidia-board-filing-delay": -0.2,
+   "semafor-nvidia-board-filing-delay": -0.1,
    "semafor-oracle-18b-loan-buyers": -0.1,
-   "semafor-rutte-nato-encryption": -0.8,
-   "sfstandard-anthropic-threats-police": 0.6,
+   "semafor-rutte-nato-encryption": -0.7,
+   "sfstandard-anthropic-threats-police": 0.5,
    "tc-megaspeed-indictment-nvidia-servers": 0.1,
-   "tc-microsoft-neuralese-nadella": 2.9,
-   "theblock-nyt-anthropic-ecc-attack": -10.2,
+   "tc-microsoft-neuralese-nadella": 2.7,
+   "theblock-nyt-anthropic-ecc-attack": -9.1,
    "thr-terrifier-deepfake-claim-dismissed": -0.1,
-   "wapo-cia-intel-ai-companies": 1.2
+   "wapo-cia-intel-ai-companies": 1.0
   }
  },
  "state": {
@@ -2585,5 +2589,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-09T09:18:00Z"
+ "next": "2026-12-09T10:18:00Z"
 }
