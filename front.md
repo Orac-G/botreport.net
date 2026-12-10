@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 10, 2026, 03:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Meta's Louisiana AI data centre funded with JUNK BONDS... $1.49 BILLION at 8.5% interest](https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/) (Fortune)
 - [SpaceX's $50 BILLION Arizona data centre CLEARS key hurdle... after a HIGHLY CONTENTIOUS hearing](https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center) (Bloomberg)
 - [AI 'Godfather' Bengio: today's training methods 'will automatically lead to models that want to HIDE AND CHEAT'...](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322) (ABC (Australia))
 - [McKinsey: AI puts $12 TRILLION 'up for grabs' by 2035... and customers, not companies, may pocket it](https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/) (Fortune · Analysis)
@@ -59,7 +60,6 @@ Updated Thursday, December 10, 2026, 03:13 ET. Every headline links to the origi
 - [Hochul says AI cleared New York's 'POLICY SLUDGE' in under SIX MONTHS... a job that might have taken humans SEVEN YEARS](https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/) (Wired)
 - [Congress stuffs AI CHIP EXPORT CONTROLS into the annual DEFENSE BILL... 'STRONGEST in American history,' says Sen. Banks](https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill) (Semafor)
 - [China's Nvidia BACKDOOR is on AMERICAN SOIL... ByteDance renting ~60,000 Blackwell-class chips in U.S. data centres, estimate says](https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/) (Fortune)
-- [U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY, NYT reports... some may have been ASSETS](https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html) (CNBC)
 - [Nvidia investor SUES the board for REHIRING Huang... says he CONCEALED his relationship with ex-Megaspeed exec](https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html) (CNBC)
 - [Suit: to the Tumbler Ridge shooter, a ChatGPT refusal was 'a SPEED BUMP'... 29,000 MESSAGES](https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/) (CBS News)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
@@ -72,15 +72,15 @@ Updated Thursday, December 10, 2026, 03:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - Nscale pauses $45B Anthropic data centre until money arrives (+12)
 - AI attacks hit unemployment systems in 17+ states (+6)
-- Older stories cooling off (-20)
+- Older stories cooling off (-21)
 
-Last 24 hours: 54 at 06:13 ET, 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET.
+Last 24 hours: 58 at 04:13 ET, 59 at 07:14 ET, 67 at 10:14 ET, 67 at 13:14 ET, 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
