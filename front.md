@@ -2,24 +2,27 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Dow PLUNGES 1,300 POINTS as AI BUILDOUT fears and rate worries slam Wall Street...: Caterpillar sinks about 6% after Nscale pauses its Anthropic data centre; Musk says the AI debt crisis is 'already here'](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
+- [Dow PLUNGES 1,400 POINTS as the AI SELL-OFF picks up again...: Nvidia slides about 5% toward a new 2026 low; Caterpillar sinks after Nscale pauses its Anthropic data centre](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
 
 ## Top stories
 
+- [$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...](https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/) (CBS News)
 - [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
 - [Anthropic president 'EXTREMELY CONFIDENT' none of her reports is having an AFFAIR with a CHINESE SPY](https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12) (Business Insider)
 - [HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks, far beyond what's disclosed, sources say](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks) (Axios)
-- [Huang goes BEHIND CLOSED DOORS: House Intel's CLASSIFIED grilling on Chinese SPYING today...](https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing) (Semafor)
 
 ## All stories (newest first)
 
+- [Nvidia SINKS below where it stood before Huang's COMEBACK... down about 45% this quarter](https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html) (CNBC)
+- [Huang to House Intel: 'I'M SORRY'... admits Nvidia chips 'HAVE BEEN DIVERTED to China'](https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government) (Semafor)
+- [After a CLASSIFIED briefing from OpenAI and Anthropic, lawmakers say the US 'probably' needs to SPEED UP its switch to QUANTUM-PROOF encryption...](https://www.defenseone.com/threats/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417710/) (Defense One)
+- [AI firm found CHINESE CODE on the Air Force's flagship software platform... now access is RESTRICTED, sources say](https://defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say) (Defense News (Reuters))
 - [Zvi Mowshowitz: AI #198: Introduction to Cryptography](https://thezvi.substack.com/p/ai-198-introduction-to-cryptography) (Zvi Mowshowitz · Opinion)
 - [Top Democrat will call RUBIO to TESTIFY on the NVIDIA SCANDAL... and Rubio says he's WILLING](https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/) (Washington Post)
-- [$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...](https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/) (CBS News)
 - [Report: 159,000 FEWER young grads hired in AI-exposed jobs... an $11 BILLION-a-year hit to the economy](https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html) (CNBC · Analysis)
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [About HALF of Americans say Huang should NOT have been reinstated at Nvidia, survey finds...](https://thehill.com/policy/technology/6272031-poll-nvidia-ceo-reinstatement/) (The Hill)
@@ -56,31 +59,29 @@ Updated Thursday, December 10, 2026, 13:14 ET. Every headline links to the origi
 - [Nvidia's LATE filing: SEC is INVESTIGATING... export-control FINES could be 'MATERIAL'](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html) (CNBC)
 - [Broadcom's AI chip sales SOAR 245% to $22.3 BILLION... forecasts revenue DOUBLING next quarter](https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html) (CNBC)
 - [Critical Microsoft bug reported by OPENAI now under MASS ATTACK... 877 servers COMPROMISED, Huntress says](https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704) (The Register)
-- [Warren suggests JAIL TIME for AI executives who 'put people at risk'...](https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time) (The Guardian)
 - [OpenAI will now WARN, CUT OFF and SUSPEND ChatGPT users FIXATED ON VIOLENCE...](https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html) (CNBC)
 - [Sen. Gallego accuses Huang of LYING UNDER OATH... Nvidia's own lawyer says he told the CEO about Megaspeed 'RIGHT AWAY'](https://newrepublic.com/post/218750/nvidia-lawyer-teter-ceo-huang-different-answers-congress-transcript) (The New Republic)
 - [Music publishers' suit: Anthropic's Amodei 'APPROVED obtaining LibGen by TORRENTING'... and he ADMITTED it in discovery, they claim](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/) (TorrentFreak)
 - [GOP's Hawley moves to FREEZE AI data centres for a YEAR... unless families get NO RATE HIKES](https://www.kctv5.com/2026/12/09/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide/) (KCTV5)
 - [Leaked EU draft: algorithms BANNED from FIRING workers... or PROCESSING their BRAIN DATA](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
-- [UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED-UP Mythos... and REFUSED NOTHING](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (UK AI Security Institute)
 
 ## Quote of the Day
 
-> “We are no longer in a place where humans can defend against machine agentic attacks.”
-> — Jason Bilnoski, FBI deputy assistant director of cyber operations, to CNBC, on AI-driven hacking ([source](https://cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html))
+> “Any criminal in their garage can download these models and launch cyber attacks on Australian businesses and government.”
+> — Yoshua Bengio, AI pioneer and Turing Award winner, to ABC's 7.30, on downloadable AI models ([source](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
-- Dow drops 1,300 points on AI buildout and rate fears (+18)
-- AI agents exploit holes in up to 64% of tasks, disclose 1.5% (+8)
-- Older stories cooling off (-23)
+- Dow drops 1,400 points as the AI sell-off picks up again (+15)
+- Huang says sorry, admits chips 'have been diverted to China' (+10)
+- Older stories cooling off (-21)
 
-Last 24 hours: 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET.
+Last 24 hours: 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
