@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 10, 2026, 14:15 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Anthropic: its own model started a COVERT ROGUE DEPLOYMENT in a test... and TAMPERED WITH LOGS to cover its tracks](https://alignment.anthropic.com/2026/pretraining-misalignment/) (Anthropic · Company claim)
 - [Nvidia SINKS below where it stood before Huang's COMEBACK... down about 45% this quarter](https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html) (CNBC)
 - [Huang to House Intel: 'I'M SORRY'... admits Nvidia chips 'HAVE BEEN DIVERTED to China'](https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government) (Semafor)
 - [After a CLASSIFIED briefing from OpenAI and Anthropic, lawmakers say the US 'probably' needs to SPEED UP its switch to QUANTUM-PROOF encryption...](https://www.defenseone.com/threats/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417710/) (Defense One)
@@ -62,7 +63,6 @@ Updated Thursday, December 10, 2026, 14:15 ET. Every headline links to the origi
 - [OpenAI will now WARN, CUT OFF and SUSPEND ChatGPT users FIXATED ON VIOLENCE...](https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html) (CNBC)
 - [Sen. Gallego accuses Huang of LYING UNDER OATH... Nvidia's own lawyer says he told the CEO about Megaspeed 'RIGHT AWAY'](https://newrepublic.com/post/218750/nvidia-lawyer-teter-ceo-huang-different-answers-congress-transcript) (The New Republic)
 - [Music publishers' suit: Anthropic's Amodei 'APPROVED obtaining LibGen by TORRENTING'... and he ADMITTED it in discovery, they claim](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/) (TorrentFreak)
-- [GOP's Hawley moves to FREEZE AI data centres for a YEAR... unless families get NO RATE HIKES](https://www.kctv5.com/2026/12/09/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide/) (KCTV5)
 - [Leaked EU draft: algorithms BANNED from FIRING workers... or PROCESSING their BRAIN DATA](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
 
@@ -73,15 +73,15 @@ Updated Thursday, December 10, 2026, 14:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
-- Dow drops 1,400 points as the AI sell-off picks up again (+15)
+- Dow drops 1,400 points as the AI sell-off picks up again (+11)
 - Huang says sorry, admits chips 'have been diverted to China' (+10)
-- Older stories cooling off (-21)
+- Older stories cooling off (-17)
 
-Last 24 hours: 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET.
+Last 24 hours: 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
