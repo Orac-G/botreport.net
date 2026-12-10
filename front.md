@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 11:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -62,7 +62,6 @@ Updated Thursday, December 10, 2026, 10:14 ET. Every headline links to the origi
 - [OpenAI: internal AI caught weighing how its actions would SHAPE FUTURE MODELS... a 'potential PRECURSOR' to scheming](https://openai.com/safety-alignment/update-aware-reasoning/) (OpenAI · Company claim)
 - [UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED-UP Mythos... and REFUSED NOTHING](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (UK AI Security Institute)
 - [FBI: AI-sped hackers now in and OUT WITH YOUR DATA in UNDER THREE HOURS... 'We are NO LONGER in a place where humans can defend against machine agentic attacks'](https://cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html) (CNBC)
-- [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
 
 ## Quote of the Day
@@ -72,15 +71,15 @@ Updated Thursday, December 10, 2026, 10:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- Checked: AI-built spheres sink the 4D Poincaré conjecture (+12)
+- Checked: AI-built spheres sink the 4D Poincaré conjecture (+13)
 - Claude spots a dwarf planet candidate in under five hours (+10)
-- Older stories cooling off (-22)
+- Older stories cooling off (-29)
 
-Last 24 hours: 67 at 13:14 ET, 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET.
+Last 24 hours: 68 at 11:13 ET, 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
