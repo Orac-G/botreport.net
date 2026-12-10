@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 20:12 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,11 @@ Updated Wednesday, December 9, 2026, 20:12 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Ransomware gang dumps what it calls 'ALL NVIDIA DATA'... Nvidia blames a THIRD-PARTY SUPPLIER](https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739) (The Register)
+- [AI attacks hit unemployment systems in at least 17 STATES... SEVEN pulled websites OFFLINE after claims by the DECEASED](https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems) (The Guardian)
+- [China unveils SWARM DRONES, uncrewed STEALTH FIGHTERS and ROBOT SOLDIERS... racing to close the gap with the U.S.](https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might) (The Guardian)
+- [AI startup Magic lays off a THIRD of staff and TURNS DOWN a $10 BILLION valuation... to pivot to AI SAFETY](https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12) (Business Insider)
+- [Timothy B. Lee: The AI encryption scare, explained with a minimum of math and jargon](https://www.understandingai.org/p/the-ai-encryption-scare-explained) (Understanding AI · Opinion)
 - [Nvidia's filing: risk warnings jump from THREE to ELEVEN... and its neocloud partners hit DELAYS raising cash](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) (TechCrunch)
 - [Nscale PAUSES construction of a MAJOR West Virginia data centre for ANTHROPIC...](https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic) (Bloomberg)
 - [Fed chief Warsh: 'SUPERINTELLIGENCE' is hitting the economy... warns of AI BAD ACTORS](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html) (CNBC)
@@ -56,12 +61,8 @@ Updated Wednesday, December 9, 2026, 20:12 ET. Every headline links to the origi
 - [Suit: to the Tumbler Ridge shooter, a ChatGPT refusal was 'a SPEED BUMP'... 29,000 MESSAGES](https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/) (CBS News)
 - [CIA is sharing SECRET economic intelligence with top AI companies, officials tell WaPo...](https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/) (Washington Post)
 - [OpenAI's Brockman: IPO in 2027 'MOST LIKELY'... 'In many ways, it's a VERY SIMPLE business'](https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/) (Fortune)
-- [Ben Thompson: Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/) (Stratechery · Opinion)
 - [Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus](https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) (CNBC)
-- [Anthropic job ad let slip 'our IN-HOUSE ROBOT BUILDS'... listing YANKED after Business Insider asked](https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12) (Business Insider)
-- [Microsoft: agents BEGINNING to talk in 'NEURALESE'... Nadella: 'AI SAFETY CAN'T WAIT'](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) (TechCrunch · Company claim)
 - [Claude users threatened to BOMB Anthropic HQ... and the company handed police their NAMES, records show](https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/) (San Francisco Standard)
-- [Anthropic BLOCKS Claude from helping BREAK ENCRYPTION... 'our safeguards need to KEEP PACE'](https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html) (CNBC)
 - [One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)](https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) (Scientific American · Preprint)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
@@ -73,15 +74,15 @@ Updated Wednesday, December 9, 2026, 20:12 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), unchanged in 24 hours.**
 
 What moved it:
 
-- UK test: downloadable Chinese AI hacks as well as Mythos (+10)
-- Nvidia cuts Huang's pay to $1: no bonus, no new stock (+7)
-- Older stories cooling off (-18)
+- AI attacks hit unemployment systems in 17+ states (+10)
+- UK test: downloadable Chinese AI hacks as well as Mythos (+9)
+- Older stories cooling off (-19)
 
-Last 24 hours: 64 at 20:12 ET, 63 at 23:13 ET, 58 at 02:13 ET, 58 at 05:13 ET, 64 at 08:13 ET, 68 at 11:13 ET, 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET.
+Last 24 hours: 66 at 21:13 ET, 58 at 00:12 ET, 61 at 03:13 ET, 54 at 06:13 ET, 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
