@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Dow PLUNGES 1,200 POINTS as AI BUILDOUT fears and rate worries slam Wall Street...: Caterpillar sinks about 6% after Nscale pauses its Anthropic data centre; Musk says the AI debt crisis is 'already here'](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
+- [Dow PLUNGES 1,300 POINTS as AI BUILDOUT fears and rate worries slam Wall Street...: Caterpillar sinks about 6% after Nscale pauses its Anthropic data centre; Musk says the AI debt crisis is 'already here'](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,9 @@ Updated Thursday, December 10, 2026, 12:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Top Democrat will call RUBIO to TESTIFY on the NVIDIA SCANDAL... and Rubio says he's WILLING](https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/) (Washington Post)
+- [$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...](https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/) (CBS News)
+- [Report: 159,000 FEWER young grads hired in AI-exposed jobs... an $11 BILLION-a-year hit to the economy](https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html) (CNBC · Analysis)
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [About HALF of Americans say Huang should NOT have been reinstated at Nvidia, survey finds...](https://thehill.com/policy/technology/6272031-poll-nvidia-ceo-reinstatement/) (The Hill)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
@@ -58,9 +61,7 @@ Updated Thursday, December 10, 2026, 12:14 ET. Every headline links to the origi
 - [Music publishers' suit: Anthropic's Amodei 'APPROVED obtaining LibGen by TORRENTING'... and he ADMITTED it in discovery, they claim](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/) (TorrentFreak)
 - [GOP's Hawley moves to FREEZE AI data centres for a YEAR... unless families get NO RATE HIKES](https://www.kctv5.com/2026/12/09/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide/) (KCTV5)
 - [Leaked EU draft: algorithms BANNED from FIRING workers... or PROCESSING their BRAIN DATA](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
-- [Apollo CEO: Nvidia scandal puts 'the WHOLE ECOSYSTEM somewhat at risk'... as it backs $170 BILLION](https://fortune.com/2026/12/09/apollo-marc-rowan-nvidia-ai-financing-risk/) (Fortune)
 - [Zvi Mowshowitz: Exploring Perplexity and How to Pace the Frontier](https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace) (Zvi Mowshowitz · Opinion)
-- [Mathematicians SLAM Anthropic's 'DRACONIAN' cryptography ban... call it an UNDEMOCRATIC move](https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12) (Business Insider)
 - [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
 - [UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED-UP Mythos... and REFUSED NOTHING](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (UK AI Security Institute)
 
@@ -71,15 +72,15 @@ Updated Thursday, December 10, 2026, 12:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Dow drops 1,200 points on AI buildout and rate fears (+20)
-- AI agents exploit holes in up to 64% of tasks, disclose 1.5% (+9)
-- Older stories cooling off (-28)
+- Dow drops 1,300 points on AI buildout and rate fears (+18)
+- AI agents exploit holes in up to 64% of tasks, disclose 1.5% (+8)
+- Older stories cooling off (-23)
 
-Last 24 hours: 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET.
+Last 24 hours: 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
