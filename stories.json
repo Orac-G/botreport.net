@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:13:37Z",
+ "updated": "2026-12-10T14:13:15Z",
  "stories": [
   {
    "id": "sciam-poincare-4d-verified",
@@ -43,6 +43,18 @@
    "card": "TIME names Anthropic's Dario Amodei Person of the Year",
    "col": 0,
    "added": "2026-12-10T13:13:42Z"
+  },
+  {
+   "id": "bbg-china-retaliation-ndaa-chips",
+   "cat": "politics",
+   "h": "China vows to RETALIATE if Congress tightens AI CHIP curbs in the defense bill...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill",
+   "t": "2026-12-10T14:11:33Z",
+   "tldr": "China warned it would take countermeasures if the US presses ahead with legislation tightening restrictions on Chinese access to advanced chips and artificial intelligence technology, Bloomberg reports. The curbs are in the US defense bill now before Congress.",
+   "card": "China vows retaliation over AI chip curbs in defense bill",
+   "col": 2,
+   "added": "2026-12-10T14:13:28Z"
   },
   {
    "id": "axios-hidden-ai-hacking-wave",
@@ -504,18 +516,6 @@
    "shout": "YANG-MILLS PARTLY CRACKED TOO"
   },
   {
-   "id": "bbg-meta-whatsapp-ai-rivals-probe",
-   "cat": "business",
-   "h": "Meta INVESTIGATED for allegedly BLOCKING rival AI assistants and agents from WhatsApp...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
-   "t": "2026-12-09T16:13:23Z",
-   "notldr": "Bloomberg page blocked (403); runs on Bloomberg's feed summary under the blocked-page rule",
-   "col": 2,
-   "card": "Meta probed for allegedly walling rival AIs out of WhatsApp",
-   "added": "2026-12-09T16:13:51Z"
-  },
-  {
    "id": "openai-update-aware-reasoning",
    "cat": "tech",
    "h": "OpenAI: internal AI caught weighing how its actions would SHAPE FUTURE MODELS... a 'potential PRECURSOR' to scheming",
@@ -713,67 +713,57 @@
  },
  "meter": {
   "level": 4,
-  "score": 66,
-  "delta": 0,
+  "score": 63,
+  "delta": -3,
   "moves": [
    {
-    "d": 7,
-    "why": "TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI r...",
-    "id": "time-amodei-person-of-year"
-   },
-   {
-    "d": -1,
+    "d": -6,
     "why": "VERIFIED: AI-built EXOTIC SPHERES really do SINK the 4D POINCAR\u00c9 CO...",
     "id": "sciam-poincare-4d-verified"
    },
    {
-    "d": -1,
-    "why": "Macron urges Europe: use HOMEGROWN frontier AI for DEFENCE...",
-    "id": "bbg-macron-european-ai-defense"
+    "d": 5,
+    "why": "China vows to RETALIATE if Congress tightens AI CHIP curbs in the d...",
+    "id": "bbg-china-retaliation-ndaa-chips"
    }
   ],
   "contrib": {
-   "ef-ethereum-war-mode-pqai": 0.3,
    "openrouter-state-of-ai-agents-79pct": 0.4,
-   "axios-hidden-ai-hacking-wave": 5.1,
+   "axios-hidden-ai-hacking-wave": 4.9,
    "guardian-ai-attacks-17-states-unemployment": 0.7,
    "bc-clickfix-opencode-agent-theft": 0.1,
    "cnbc-fbi-attacks-under-three-hours": 0.1,
    "wired-turntag-iran-water-ai-coded": 0.1,
    "aisi-kimi-matches-mythos-cyber": 0.9,
-   "openai-update-aware-reasoning": 0.6,
+   "openai-update-aware-reasoning": 0.5,
    "quanta-ai-yang-mills-partial": 1.0,
    "cnbc-warsh-superintelligence-bad-actors": 1.4,
-   "openai-water-electricity-per-query": 0.1,
    "bbg-nscale-pauses-anthropic-wv": 0.1,
-   "semafor-huang-classified-house-intel": 0.7,
+   "semafor-huang-classified-house-intel": 0.6,
    "reg-nvidia-gentlemen-leak": 0.1,
    "guardian-china-airshow-robot-soldiers": 0.3,
    "bi-magic-cuts-third-safety-pivot": 0.3,
-   "coindesk-nscale-45bn-anthropic-pause": 2.3,
+   "coindesk-nscale-45bn-anthropic-pause": 2.2,
    "fortune-applied-digital-meta-junk-bonds": 0.1,
    "bbg-democrats-ai-joint-committee": 0.1,
-   "kh-publisher-invented-translator-ai": 0.9,
-   "cnbc-tsmc-november-64pct": 0.3,
-   "abc-bengio-models-hide-cheat": 1.1,
-   "fortune-mckinsey-12-trillion-deflation": 1.1,
-   "bbg-spacex-arizona-50bn-datacenter": 0.5,
-   "bbg-deepseek-ipo-250bn": 0.7,
-   "sciam-poincare-4d-verified": 19.6,
-   "axios-unsafe-ai-houses": 5.7,
-   "bi-daniela-amodei-no-spy-affair": 0.9,
-   "kh-korea-ai-cheating-10yr-ban": -0.8,
-   "bbg-macron-european-ai-defense": 3.4,
-   "bbc-chatgpt-spots-stroke": 1.1,
-   "time-amodei-person-of-year": 7.2,
+   "kh-publisher-invented-translator-ai": 0.7,
+   "cnbc-tsmc-november-64pct": 0.2,
+   "abc-bengio-models-hide-cheat": 0.9,
+   "fortune-mckinsey-12-trillion-deflation": 0.9,
+   "bbg-spacex-arizona-50bn-datacenter": 0.4,
+   "bbg-deepseek-ipo-250bn": 0.6,
+   "sciam-poincare-4d-verified": 14.0,
+   "axios-unsafe-ai-houses": 5.5,
+   "bi-daniela-amodei-no-spy-affair": 0.8,
+   "kh-korea-ai-cheating-10yr-ban": -0.9,
+   "bbg-macron-european-ai-defense": 3.0,
+   "bbc-chatgpt-spots-stroke": 1.0,
+   "time-amodei-person-of-year": 7.5,
+   "bbg-china-retaliation-ndaa-chips": 4.7,
    "cnbc-openai-violence-interventions": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-03T13:14:40Z",
-    "s": 66
-   },
    {
     "t": "2026-12-03T14:14:23Z",
     "s": 64
@@ -1445,19 +1435,19 @@
    {
     "t": "2026-12-10T13:13:36Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-10T14:13:14Z",
+    "s": 63
    }
   ],
-  "at": "2026-12-10T13:13:36Z",
+  "at": "2026-12-10T14:13:14Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": -4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-03T13:14:40Z",
-     "s": 66
-    },
     {
      "t": "2026-12-03T14:14:23Z",
      "s": 64
@@ -2129,123 +2119,117 @@
     {
      "t": "2026-12-10T13:13:36Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-10T14:13:14Z",
+     "s": 63
     }
    ],
    "drivers": [
     {
-     "d": 20,
+     "d": 14,
      "id": "sciam-poincare-4d-verified",
      "text": "Checked: AI-built spheres sink the 4D Poincar\u00e9 conjecture"
     },
     {
-     "d": 7,
+     "d": 8,
      "id": "time-amodei-person-of-year",
      "text": "TIME names Anthropic's Dario Amodei Person of the Year"
     },
     {
-     "d": -25,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-bengio-models-hide-cheat": -0.3,
-   "aisi-kimi-matches-mythos-cyber": -0.1,
-   "axios-hidden-ai-hacking-wave": -0.6,
-   "axios-unsafe-ai-houses": -0.7,
-   "bbc-chatgpt-spots-stroke": -0.4,
-   "bbg-deepseek-ipo-250bn": -0.2,
-   "bbg-democrats-ai-joint-committee": -0.1,
-   "bbg-fitch-ai-debt-contagion": -0.1,
-   "bbg-macron-european-ai-defense": -1.0,
+   "abc-bengio-models-hide-cheat": -0.2,
+   "axios-hidden-ai-hacking-wave": -0.2,
+   "axios-unsafe-ai-houses": -0.2,
+   "bbc-chatgpt-spots-stroke": -0.1,
+   "bbg-china-retaliation-ndaa-chips": 4.7,
+   "bbg-deepseek-ipo-250bn": -0.1,
+   "bbg-macron-european-ai-defense": -0.4,
    "bbg-spacex-arizona-50bn-datacenter": -0.1,
-   "bi-daniela-amodei-no-spy-affair": -0.2,
-   "bi-magic-cuts-third-safety-pivot": -0.1,
-   "cnbc-broadcom-ai-chips-245": -0.1,
-   "cnbc-openai-violence-interventions": 0.1,
+   "bi-daniela-amodei-no-spy-affair": -0.1,
    "cnbc-tsmc-november-64pct": -0.1,
-   "cnbc-warsh-superintelligence-bad-actors": -0.2,
-   "coindesk-nscale-45bn-anthropic-pause": -0.3,
-   "fortune-applied-digital-meta-junk-bonds": -0.1,
-   "fortune-mckinsey-12-trillion-deflation": -0.3,
-   "guardian-ai-attacks-17-states-unemployment": -0.1,
-   "guardian-china-airshow-robot-soldiers": -0.1,
-   "guardian-warren-ai-execs-jail": -0.1,
+   "coindesk-nscale-45bn-anthropic-pause": -0.1,
+   "ef-ethereum-war-mode-pqai": -0.3,
+   "fortune-mckinsey-12-trillion-deflation": -0.2,
+   "kh-korea-ai-cheating-10yr-ban": -0.1,
    "kh-publisher-invented-translator-ai": -0.2,
-   "openrouter-state-of-ai-agents-79pct": -0.1,
-   "quanta-ai-yang-mills-partial": -0.1,
-   "reg-nemesiis-iis-mass-exploit": -0.2,
-   "sciam-poincare-4d-verified": -1.1,
-   "semafor-huang-classified-house-intel": -0.2,
-   "time-amodei-person-of-year": 7.2
+   "openai-update-aware-reasoning": -0.1,
+   "openai-water-electricity-per-query": -0.1,
+   "sciam-poincare-4d-verified": -5.6,
+   "semafor-huang-classified-house-intel": -0.1,
+   "time-amodei-person-of-year": 0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-bengio-models-hide-cheat": 1.1,
+   "abc-bengio-models-hide-cheat": 0.9,
    "aisi-kimi-matches-mythos-cyber": 0.9,
    "ap-tumbler-ridge-chatgpt-evasion": -1.0,
-   "axios-hidden-ai-hacking-wave": 5.1,
-   "axios-unsafe-ai-houses": 5.7,
-   "bbc-chatgpt-spots-stroke": 1.1,
-   "bbg-bytedance-ai-overhaul": -0.2,
-   "bbg-china-gravely-concerned-cia-ai": -1.5,
-   "bbg-deepseek-ipo-250bn": 0.7,
+   "axios-hidden-ai-hacking-wave": 4.9,
+   "axios-unsafe-ai-houses": 5.5,
+   "bbc-chatgpt-spots-stroke": 1.0,
+   "bbg-bytedance-ai-overhaul": -0.1,
+   "bbg-china-gravely-concerned-cia-ai": -1.3,
+   "bbg-china-retaliation-ndaa-chips": 4.7,
+   "bbg-deepseek-ipo-250bn": 0.6,
    "bbg-democrats-ai-joint-committee": 0.1,
-   "bbg-macron-european-ai-defense": 3.4,
-   "bbg-nscale-axes-anyscale": -0.6,
+   "bbg-macron-european-ai-defense": 3.0,
+   "bbg-nscale-axes-anyscale": -0.5,
    "bbg-nscale-pauses-anthropic-wv": 0.1,
    "bbg-osfi-canada-banks-cryptography": 0.3,
-   "bbg-spacex-arizona-50bn-datacenter": 0.5,
+   "bbg-spacex-arizona-50bn-datacenter": 0.4,
    "bc-clickfix-opencode-agent-theft": 0.1,
-   "bi-ai-task-force-cyber-roundtable": -0.5,
-   "bi-anthropic-in-house-robot-builds": -1.8,
-   "bi-daniela-amodei-no-spy-affair": 0.9,
+   "bi-ai-task-force-cyber-roundtable": -0.4,
+   "bi-anthropic-in-house-robot-builds": -1.7,
+   "bi-daniela-amodei-no-spy-affair": 0.8,
    "bi-magic-cuts-third-safety-pivot": 0.3,
    "cbs-tumbler-ridge-regenerate-refusals": -0.2,
-   "cityam-uk-cyber-reckoning-jarvis": 0.1,
+   "cityam-uk-cyber-reckoning-jarvis": 0.2,
    "cnbc-anthropic-claude-crypto-safeguards": -1.0,
-   "cnbc-fbi-attacks-under-three-hours": -14.4,
-   "cnbc-megaspeed-mss-executives": -4.0,
+   "cnbc-fbi-attacks-under-three-hours": -13.8,
+   "cnbc-megaspeed-mss-executives": -3.8,
    "cnbc-nvidia-investor-sues-board-huang": -0.1,
    "cnbc-openai-violence-interventions": -0.3,
    "cnbc-samsung-modexus-14-5b": -0.1,
-   "cnbc-tsmc-november-64pct": 0.3,
+   "cnbc-tsmc-november-64pct": 0.2,
    "cnbc-warsh-superintelligence-bad-actors": 1.4,
-   "coindesk-nscale-45bn-anthropic-pause": 2.3,
-   "ef-ethereum-war-mode-pqai": -4.2,
+   "coindesk-nscale-45bn-anthropic-pause": 2.2,
+   "ef-ethereum-war-mode-pqai": -4.3,
    "fortune-applied-digital-meta-junk-bonds": 0.1,
    "fortune-brockman-ipo-2027": -0.1,
    "fortune-china-us-datacenter-loophole": -0.2,
-   "fortune-mckinsey-12-trillion-deflation": 1.1,
+   "fortune-mckinsey-12-trillion-deflation": 0.9,
    "guardian-ai-attacks-17-states-unemployment": 0.7,
    "guardian-china-airshow-robot-soldiers": 0.3,
    "guardian-scotland-datacentre-13m-per-job": -0.3,
-   "kh-korea-ai-cheating-10yr-ban": -0.8,
-   "kh-publisher-invented-translator-ai": 0.9,
-   "openai-update-aware-reasoning": 0.6,
-   "openai-water-electricity-per-query": 0.1,
-   "openrouter-state-of-ai-agents-79pct": -6.8,
+   "kh-korea-ai-cheating-10yr-ban": -0.9,
+   "kh-publisher-invented-translator-ai": 0.7,
+   "openai-update-aware-reasoning": 0.5,
+   "openrouter-state-of-ai-agents-79pct": -6.5,
    "quanta-ai-yang-mills-partial": 1.0,
    "reg-nvidia-gentlemen-leak": 0.1,
    "sciam-alpoge-abc-claims": -0.7,
    "sciam-claude-dwarf-planet": -1.0,
    "sciam-colossus2-nox-19x": -1.1,
-   "sciam-poincare-4d-verified": 19.6,
-   "semafor-huang-classified-house-intel": 0.7,
-   "semafor-ndaa-ai-export-controls": -2.4,
-   "sfstandard-anthropic-threats-police": -0.2,
+   "sciam-poincare-4d-verified": 14.0,
+   "semafor-huang-classified-house-intel": 0.6,
+   "semafor-ndaa-ai-export-controls": -2.0,
    "tc-megaspeed-indictment-nvidia-servers": -0.1,
-   "tc-microsoft-neuralese-nadella": -1.6,
-   "time-amodei-person-of-year": 7.2,
-   "wapo-cia-intel-ai-companies": -0.4,
-   "wired-hochul-ai-policy-sludge": -3.8,
-   "wired-turntag-iran-water-ai-coded": -2.7
+   "tc-microsoft-neuralese-nadella": -1.5,
+   "time-amodei-person-of-year": 7.5,
+   "wapo-cia-intel-ai-companies": -0.3,
+   "wired-hochul-ai-policy-sludge": -3.3,
+   "wired-turntag-iran-water-ai-coded": -2.6
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 9",
+   "asOf": "Dec 10",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2391,21 +2375,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:15 ET",
+   "asOf": "09:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48192.0,
-     "chg": -0.91
+     "price": 48229.0,
+     "chg": -2.73
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1471.55,
-     "chg": 1.92
+     "price": 1470.11,
+     "chg": -0.42
     }
    ]
   },
@@ -2513,7 +2497,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:15 ET",
+   "asOf": "09:13 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
@@ -2539,8 +2523,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 60,
-     "chg": -9,
+     "p": 61,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 62375
@@ -2549,7 +2533,7 @@
      "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
-     "p": 73,
+     "p": 72,
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
@@ -2559,5 +2543,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-10T14:18:00Z"
+ "next": "2026-12-10T15:18:00Z"
 }

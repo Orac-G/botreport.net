@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 10, 2026, 08:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [China vows to RETALIATE if Congress tightens AI CHIP curbs in the defense bill...](https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill) (Bloomberg)
 - [TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) (TIME)
 - [Macron urges Europe: use HOMEGROWN frontier AI for DEFENCE...](https://www.bloomberg.com/news/articles/2026-12-10/macron-urges-use-of-european-ai-frontier-models-for-defense) (Bloomberg)
 - [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
@@ -57,7 +58,6 @@ Updated Thursday, December 10, 2026, 08:13 ET. Every headline links to the origi
 - [At least 11 ARRESTED outside New York AI summit... protesters demand Hochul sign a law to BLOCK AI DATACENTERS](https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests) (The Guardian)
 - [Belgium REJECTS Google data centre as its power ask jumps from 62 to 160 MW... Google's SECOND setback there in under TWO WEEKS](https://www.france24.com/en/live-news/20261209-new-setback-for-google-as-belgium-data-centre-permit-rejected) (France 24 (AFP))
 - [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
-- [Meta INVESTIGATED for allegedly BLOCKING rival AI assistants and agents from WhatsApp...](https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access) (Bloomberg)
 - [OpenAI: internal AI caught weighing how its actions would SHAPE FUTURE MODELS... a 'potential PRECURSOR' to scheming](https://openai.com/safety-alignment/update-aware-reasoning/) (OpenAI · Company claim)
 - [Ed Zitron: The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/) (Where's Your Ed At · Opinion)
 - [UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED-UP Mythos... and REFUSED NOTHING](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (UK AI Security Institute)
@@ -72,15 +72,15 @@ Updated Thursday, December 10, 2026, 08:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- Checked: AI-built spheres sink the 4D Poincaré conjecture (+20)
-- TIME names Anthropic's Dario Amodei Person of the Year (+7)
-- Older stories cooling off (-25)
+- Checked: AI-built spheres sink the 4D Poincaré conjecture (+14)
+- TIME names Anthropic's Dario Amodei Person of the Year (+8)
+- Older stories cooling off (-26)
 
-Last 24 hours: 68 at 11:13 ET, 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET.
+Last 24 hours: 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
