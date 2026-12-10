@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 10, 2026, 07:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) (TIME)
 - [Macron urges Europe: use HOMEGROWN frontier AI for DEFENCE...](https://www.bloomberg.com/news/articles/2026-12-10/macron-urges-use-of-european-ai-frontier-models-for-defense) (Bloomberg)
 - [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
 - [World's most DANGEROUS AI built in ORDINARY, loosely secured OFFICE BUILDINGS... officials WORRY they're wide open to HACKING and ESPIONAGE](https://www.axios.com/2026/12/10/ai-nsa-safety-offices) (Axios)
@@ -51,7 +52,6 @@ Updated Thursday, December 10, 2026, 07:14 ET. Every headline links to the origi
 - [Hackers trick crypto users into installing an AI CODING AGENT... then ORDER it in plain English to STEAL their data, Microsoft says](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/) (BleepingComputer)
 - [Leaked EU draft: algorithms BANNED from FIRING workers... or PROCESSING their BRAIN DATA](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - [Apollo CEO: Nvidia scandal puts 'the WHOLE ECOSYSTEM somewhat at risk'... as it backs $170 BILLION](https://fortune.com/2026/12/09/apollo-marc-rowan-nvidia-ai-financing-risk/) (Fortune)
-- [Amazon's FOUR-LEGGED robots start walking packages to doors in Austin... a human with a CONTROLLER trails behind](https://www.nbcnews.com/tech/tech-news/amazons-delivery-robots-start-rolling-austin-rcna613670) (NBC News)
 - [Zvi Mowshowitz: Exploring Perplexity and How to Pace the Frontier](https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace) (Zvi Mowshowitz · Opinion)
 - [Mathematicians SLAM Anthropic's 'DRACONIAN' cryptography ban... call it an UNDEMOCRATIC move](https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12) (Business Insider)
 - [At least 11 ARRESTED outside New York AI summit... protesters demand Hochul sign a law to BLOCK AI DATACENTERS](https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests) (The Guardian)
@@ -72,15 +72,15 @@ Updated Thursday, December 10, 2026, 07:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 7 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- Checked: AI-built spheres sink the 4D Poincaré conjecture (+21)
-- Top AI built in loosely secured offices, officials worry (+6)
-- Older stories cooling off (-20)
+- Checked: AI-built spheres sink the 4D Poincaré conjecture (+20)
+- TIME names Anthropic's Dario Amodei Person of the Year (+7)
+- Older stories cooling off (-25)
 
-Last 24 hours: 59 at 07:14 ET, 67 at 10:14 ET, 67 at 13:14 ET, 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET.
+Last 24 hours: 68 at 11:13 ET, 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
