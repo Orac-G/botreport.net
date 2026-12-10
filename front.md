@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 9, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 9, 2026, 18:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Nscale PAUSES construction of a MAJOR West Virginia data centre for ANTHROPIC...](https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic) (Bloomberg)
 - [Fed chief Warsh: 'SUPERINTELLIGENCE' is hitting the economy... warns of AI BAD ACTORS](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html) (CNBC)
 - [OpenAI reveals what ChatGPT REALLY burns: 2.9 Wh per average query... measured on a QUARTER of its servers](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) (OpenAI · Company claim)
 - [Nvidia's LATE filing: SEC is INVESTIGATING... export-control FINES could be 'MATERIAL'](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html) (CNBC)
@@ -71,15 +72,15 @@ Updated Wednesday, December 9, 2026, 18:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
 - UK test: downloadable Chinese AI hacks as well as Mythos (+10)
-- Fed's Warsh: superintelligence is hitting the economy (+7)
-- Older stories cooling off (-16)
+- Nvidia cuts Huang's pay to $1: no bonus, no new stock (+7)
+- Older stories cooling off (-19)
 
-Last 24 hours: 66 at 21:13 ET, 58 at 00:12 ET, 61 at 03:13 ET, 54 at 06:13 ET, 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET, 67 at 18:13 ET.
+Last 24 hours: 67 at 19:14 ET, 66 at 22:13 ET, 57 at 01:13 ET, 58 at 04:13 ET, 59 at 07:14 ET, 67 at 10:14 ET, 67 at 13:14 ET, 64 at 16:14 ET, 65 at 19:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

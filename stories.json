@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-09T23:13:27Z",
+ "updated": "2026-12-10T00:13:11Z",
  "stories": [
+  {
+   "id": "bbg-nscale-pauses-anthropic-wv",
+   "cat": "business",
+   "h": "Nscale PAUSES construction of a MAJOR West Virginia data centre for ANTHROPIC...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+   "t": "2026-12-10T00:11:46Z",
+   "notldr": "Bloomberg page blocked; runs on Bloomberg's feed summary under the blocked-page rule",
+   "col": 0,
+   "card": "Nscale pauses big West Virginia data centre for Anthropic",
+   "added": "2026-12-10T00:18:21Z"
+  },
   {
    "id": "cnbc-warsh-superintelligence-bad-actors",
    "cat": "politics",
@@ -706,32 +718,16 @@
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": 0,
+  "score": 65,
+  "delta": -2,
   "moves": [
    {
-    "d": 7,
-    "why": "Fed chief Warsh: 'SUPERINTELLIGENCE' is hitting the economy... warn...",
-    "id": "cnbc-warsh-superintelligence-bad-actors"
-   },
-   {
-    "d": 1,
-    "why": "OpenAI reveals what ChatGPT REALLY burns: 2.9 Wh per average query....",
-    "id": "openai-water-electricity-per-query"
-   },
-   {
-    "d": -1,
-    "why": "Critical Microsoft bug reported by OPENAI now under MASS ATTACK......",
-    "id": "reg-nemesiis-iis-mass-exploit"
+    "d": 2,
+    "why": "Nscale PAUSES construction of a MAJOR West Virginia data centre for...",
+    "id": "bbg-nscale-pauses-anthropic-wv"
    }
   ],
   "contrib": {
-   "tc-nvidia-huang-1-salary": 6.7,
-   "cnbc-nvidia-10q-sec-probe": 0.8,
-   "fortune-apollo-rowan-nvidia-ecosystem-risk": 0.2,
-   "cnbc-megaspeed-mss-executives": 0.1,
-   "semafor-blumenthal-nvidia-board-subpoena": 0.1,
-   "tnr-gallego-huang-lying-under-oath": 0.1,
    "bi-mathematicians-anthropic-crypto-ban": 0.4,
    "cnbc-anthropic-claude-crypto-safeguards": 0.1,
    "cnbc-openai-violence-interventions": -0.8,
@@ -740,37 +736,40 @@
    "sciam-colossus2-nox-19x": 0.3,
    "tc-microsoft-neuralese-nadella": 0.4,
    "bi-anthropic-in-house-robot-builds": 0.5,
+   "tc-nvidia-huang-1-salary": 6.8,
+   "cnbc-nvidia-10q-sec-probe": 0.7,
+   "fortune-apollo-rowan-nvidia-ecosystem-risk": 0.1,
+   "cnbc-megaspeed-mss-executives": 0.1,
+   "semafor-blumenthal-nvidia-board-subpoena": 0.1,
+   "tnr-gallego-huang-lying-under-oath": 0.1,
    "ef-ethereum-war-mode-pqai": 1.2,
    "semafor-ndaa-ai-export-controls": 0.2,
-   "openrouter-state-of-ai-agents-79pct": 1.9,
+   "openrouter-state-of-ai-agents-79pct": 1.8,
    "wired-hochul-ai-policy-sludge": 0.3,
-   "bc-clickfix-opencode-agent-theft": 4.9,
-   "cnbc-fbi-attacks-under-three-hours": 1.0,
+   "bc-clickfix-opencode-agent-theft": 4.7,
+   "cnbc-fbi-attacks-under-three-hours": 0.9,
    "wired-turntag-iran-water-ai-coded": 0.3,
-   "aisi-kimi-matches-mythos-cyber": 10.0,
-   "openai-update-aware-reasoning": 2.8,
-   "404-air-force-rogue-drone-slides": 0.3,
-   "bbg-meta-whatsapp-ai-rivals-probe": 0.8,
-   "quanta-ai-yang-mills-partial": 4.9,
-   "kctv-hawley-datacenter-moratorium": 1.7,
+   "aisi-kimi-matches-mythos-cyber": 10.1,
+   "openai-update-aware-reasoning": 2.6,
+   "404-air-force-rogue-drone-slides": 0.2,
+   "bbg-meta-whatsapp-ai-rivals-probe": 0.7,
+   "quanta-ai-yang-mills-partial": 4.6,
+   "kctv-hawley-datacenter-moratorium": 1.4,
    "f24-google-belgium-datacentre-rejected": 0.1,
-   "euronews-eu-ban-algorithmic-sacking": 0.6,
-   "nbc-amazon-robot-dogs-austin": 1.7,
-   "tf-amodei-libgen-torrenting-suit": 2.1,
-   "cnbc-broadcom-ai-chips-245": 1.1,
-   "reg-nemesiis-iis-mass-exploit": 3.3,
-   "guardian-warren-ai-execs-jail": 1.1,
-   "cnbc-warsh-superintelligence-bad-actors": 6.9,
-   "openai-water-electricity-per-query": 1.4,
+   "euronews-eu-ban-algorithmic-sacking": 0.5,
+   "nbc-amazon-robot-dogs-austin": 1.4,
+   "tf-amodei-libgen-torrenting-suit": 1.8,
+   "cnbc-broadcom-ai-chips-245": 0.9,
+   "reg-nemesiis-iis-mass-exploit": 2.8,
+   "guardian-warren-ai-execs-jail": 0.9,
+   "cnbc-warsh-superintelligence-bad-actors": 6.6,
+   "openai-water-electricity-per-query": 1.2,
+   "bbg-nscale-pauses-anthropic-wv": 1.5,
    "bbg-osfi-canada-banks-cryptography": -0.1,
    "cityam-uk-cyber-reckoning-jarvis": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-02T23:13:32Z",
-    "s": 65
-   },
    {
     "t": "2026-12-03T00:14:23Z",
     "s": 64
@@ -1442,19 +1441,19 @@
    {
     "t": "2026-12-09T23:13:27Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-10T00:13:11Z",
+    "s": 65
    }
   ],
-  "at": "2026-12-09T23:13:27Z",
+  "at": "2026-12-10T00:13:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 1,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-02T23:13:32Z",
-     "s": 65
-    },
     {
      "t": "2026-12-03T00:14:23Z",
      "s": 64
@@ -2126,6 +2125,10 @@
     {
      "t": "2026-12-09T23:13:27Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-10T00:13:11Z",
+     "s": 65
     }
    ],
    "drivers": [
@@ -2136,107 +2139,101 @@
     },
     {
      "d": 7,
-     "id": "cnbc-warsh-superintelligence-bad-actors",
-     "text": "Fed's Warsh: superintelligence is hitting the economy"
+     "id": "tc-nvidia-huang-1-salary",
+     "text": "Nvidia cuts Huang's pay to $1: no bonus, no new stock"
     },
     {
-     "d": -16,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "404-air-force-rogue-drone-slides": -0.1,
-   "aisi-kimi-matches-mythos-cyber": -0.7,
-   "bbg-china-gravely-concerned-cia-ai": -0.2,
-   "bbg-meta-whatsapp-ai-rivals-probe": -0.3,
-   "bc-clickfix-opencode-agent-theft": -0.7,
-   "bi-anthropic-in-house-robot-builds": -0.1,
-   "bi-mathematicians-anthropic-crypto-ban": -0.2,
-   "cnbc-broadcom-ai-chips-245": -0.3,
+   "aisi-kimi-matches-mythos-cyber": 0.1,
+   "bbg-meta-whatsapp-ai-rivals-probe": -0.1,
+   "bbg-nscale-pauses-anthropic-wv": 1.5,
+   "bc-clickfix-opencode-agent-theft": -0.2,
+   "cnbc-broadcom-ai-chips-245": -0.2,
    "cnbc-fbi-attacks-under-three-hours": -0.1,
-   "cnbc-nvidia-10q-sec-probe": -0.3,
-   "cnbc-warsh-superintelligence-bad-actors": 6.9,
-   "ef-ethereum-war-mode-pqai": -0.2,
+   "cnbc-nvidia-10q-sec-probe": -0.1,
+   "cnbc-warsh-superintelligence-bad-actors": -0.3,
    "euronews-eu-ban-algorithmic-sacking": -0.1,
-   "guardian-ny-datacenter-protest-arrests": -0.1,
-   "guardian-warren-ai-execs-jail": -0.3,
-   "kctv-hawley-datacenter-moratorium": -0.4,
-   "nbc-amazon-robot-dogs-austin": -0.4,
-   "openai-update-aware-reasoning": -0.3,
-   "openai-water-electricity-per-query": 1.4,
-   "openrouter-state-of-ai-agents-79pct": -0.3,
-   "quanta-ai-yang-mills-partial": -0.6,
-   "reg-nemesiis-iis-mass-exploit": -0.9,
-   "semafor-ndaa-ai-export-controls": -0.1,
-   "tc-microsoft-neuralese-nadella": -0.1,
-   "tc-nvidia-huang-1-salary": -0.3,
-   "tf-amodei-libgen-torrenting-suit": -0.6,
-   "wired-hochul-ai-policy-sludge": -0.1
+   "fortune-apollo-rowan-nvidia-ecosystem-risk": -0.1,
+   "guardian-warren-ai-execs-jail": -0.2,
+   "kctv-hawley-datacenter-moratorium": -0.3,
+   "nbc-amazon-robot-dogs-austin": -0.3,
+   "openai-update-aware-reasoning": -0.2,
+   "openai-water-electricity-per-query": -0.2,
+   "openrouter-state-of-ai-agents-79pct": -0.1,
+   "quanta-ai-yang-mills-partial": -0.3,
+   "reg-nemesiis-iis-mass-exploit": -0.5,
+   "tc-nvidia-huang-1-salary": 0.1,
+   "tf-amodei-libgen-torrenting-suit": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-air-force-rogue-drone-slides": 0.3,
-   "404-sentience-survey-americans-fear-ai": -0.6,
-   "aisi-kimi-matches-mythos-cyber": 10.0,
-   "ap-tumbler-ridge-chatgpt-evasion": -4.7,
-   "axios-nsa-ai-labs-foreign-spies": -1.1,
-   "bbc-ai-pipe-bomb-investigation": -0.8,
-   "bbg-anthropic-index-state-pushback": -1.2,
-   "bbg-apple-homeview-robotic-arm": -2.9,
-   "bbg-kbra-ai-debt-1-9-trillion": -0.6,
-   "bbg-meta-whatsapp-ai-rivals-probe": 0.8,
-   "bbg-osfi-canada-banks-cryptography": -0.8,
-   "bc-clickfix-opencode-agent-theft": 4.9,
-   "bi-anthropic-in-house-robot-builds": 0.5,
+   "404-air-force-rogue-drone-slides": 0.2,
+   "404-sentience-survey-americans-fear-ai": -0.4,
+   "aisi-kimi-matches-mythos-cyber": 10.1,
+   "ap-tumbler-ridge-chatgpt-evasion": -4.1,
+   "axios-nsa-ai-labs-foreign-spies": -0.9,
+   "bbc-ai-pipe-bomb-investigation": -0.7,
+   "bbg-anthropic-index-state-pushback": -0.9,
+   "bbg-apple-homeview-robotic-arm": -2.2,
+   "bbg-kbra-ai-debt-1-9-trillion": -0.4,
+   "bbg-meta-whatsapp-ai-rivals-probe": 0.7,
+   "bbg-nscale-pauses-anthropic-wv": 1.5,
+   "bbg-osfi-canada-banks-cryptography": -0.5,
+   "bc-clickfix-opencode-agent-theft": 4.7,
+   "bi-anthropic-in-house-robot-builds": -7.0,
    "bi-mathematicians-anthropic-crypto-ban": 0.4,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.3,
+   "bleeping-fortra-cobalt-strike-ai-event": -1.2,
    "cityam-uk-cyber-reckoning-jarvis": -0.3,
-   "cnbc-anthropic-claude-crypto-safeguards": -4.7,
-   "cnbc-bitcoin-rebounds-oversold": 0.1,
-   "cnbc-broadcom-ai-chips-245": 1.1,
-   "cnbc-fbi-attacks-under-three-hours": 1.0,
+   "cnbc-anthropic-claude-crypto-safeguards": -4.1,
+   "cnbc-broadcom-ai-chips-245": 0.9,
+   "cnbc-fbi-attacks-under-three-hours": 0.9,
    "cnbc-megaspeed-mss-executives": 0.1,
-   "cnbc-nvidia-10q-sec-probe": 0.8,
+   "cnbc-nvidia-10q-sec-probe": 0.7,
    "cnbc-openai-violence-interventions": -0.8,
+   "cnbc-samsung-modexus-14-5b": -1.5,
    "cnbc-teter-could-we-have-stopped-it": -0.1,
-   "cnbc-warsh-superintelligence-bad-actors": 6.9,
+   "cnbc-warsh-superintelligence-bad-actors": 6.6,
    "ef-ethereum-war-mode-pqai": 1.2,
-   "euronews-eu-ban-algorithmic-sacking": 0.6,
+   "euronews-eu-ban-algorithmic-sacking": 0.5,
    "f24-google-belgium-datacentre-rejected": 0.1,
-   "fortune-apollo-rowan-nvidia-ecosystem-risk": 0.2,
-   "fortune-hoffman-cyber-hurricane": -0.4,
-   "guardian-nudify-children-investigation": -0.6,
-   "guardian-warren-ai-execs-jail": 1.1,
-   "kctv-hawley-datacenter-moratorium": 1.7,
-   "kh-tax-exam-ai-cheat-top-scorer": -0.2,
-   "nbc-amazon-robot-dogs-austin": 1.7,
+   "fortune-apollo-rowan-nvidia-ecosystem-risk": 0.1,
+   "fortune-hoffman-cyber-hurricane": -0.3,
+   "guardian-nudify-children-investigation": -0.4,
+   "guardian-warren-ai-execs-jail": 0.9,
+   "kctv-hawley-datacenter-moratorium": 1.4,
+   "nbc-amazon-robot-dogs-austin": 1.4,
    "nyt-openai-rogue-agents-scramble": -0.2,
-   "openai-update-aware-reasoning": 2.8,
-   "openai-water-electricity-per-query": 1.4,
-   "openrouter-state-of-ai-agents-79pct": 1.9,
-   "quanta-ai-yang-mills-partial": 4.9,
-   "reg-nemesiis-iis-mass-exploit": 3.3,
-   "register-benchmark-gag-clauses": -0.3,
-   "register-claude-silent-overrides-preprint": -0.6,
-   "register-sqlite-ai-written": -1.8,
-   "sciam-alpoge-abc-claims": -3.4,
-   "sciam-claude-dwarf-planet": -4.5,
-   "sciam-colossus2-nox-19x": -5.1,
+   "openai-update-aware-reasoning": 2.6,
+   "openai-water-electricity-per-query": 1.2,
+   "openrouter-state-of-ai-agents-79pct": 1.8,
+   "quanta-ai-yang-mills-partial": 4.6,
+   "reg-nemesiis-iis-mass-exploit": 2.8,
+   "register-benchmark-gag-clauses": -0.2,
+   "register-claude-silent-overrides-preprint": -0.5,
+   "register-sqlite-ai-written": -1.4,
+   "sciam-alpoge-abc-claims": -3.0,
+   "sciam-claude-dwarf-planet": -3.9,
+   "sciam-colossus2-nox-19x": -4.4,
    "semafor-blumenthal-nvidia-board-subpoena": 0.1,
-   "semafor-coreweave-3b-jane-street": -0.2,
+   "semafor-coreweave-3b-jane-street": -0.1,
    "semafor-ndaa-ai-export-controls": 0.2,
-   "sfstandard-anthropic-threats-police": -4.5,
-   "tc-doordash-273m-breach": -1.4,
-   "tc-megaspeed-indictment-nvidia-servers": -3.8,
-   "tc-microsoft-neuralese-nadella": -7.2,
-   "tc-nvidia-huang-1-salary": 6.7,
-   "tf-amodei-libgen-torrenting-suit": 2.1,
-   "theblock-nyt-anthropic-ecc-attack": -0.4,
+   "sfstandard-anthropic-threats-police": -3.6,
+   "tc-doordash-273m-breach": -0.3,
+   "tc-megaspeed-indictment-nvidia-servers": -3.3,
+   "tc-microsoft-neuralese-nadella": -6.3,
+   "tc-nvidia-huang-1-salary": 6.8,
+   "tf-amodei-libgen-torrenting-suit": 1.8,
+   "theblock-nyt-anthropic-ecc-attack": -0.3,
    "tnr-gallego-huang-lying-under-oath": 0.1,
-   "wapo-brad-smith-block-dangerous-ai": -0.4,
-   "wapo-faith-leaders-ai-rights": -0.3,
+   "wapo-brad-smith-block-dangerous-ai": -0.3,
+   "wapo-faith-leaders-ai-rights": -0.2,
    "wired-hochul-ai-policy-sludge": 0.3,
    "wired-turntag-iran-water-ai-coded": 0.3
   }
@@ -2389,21 +2386,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:46 ET",
+   "asOf": "19:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50061.0,
-     "chg": 5.4
+     "price": 50191.0,
+     "chg": 5.83
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1505.61,
-     "chg": 4.99
+     "price": 1507.98,
+     "chg": 5.32
     }
    ]
   },
@@ -2557,5 +2554,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-10T00:18:00Z"
+ "next": "2026-12-10T01:18:00Z"
 }
