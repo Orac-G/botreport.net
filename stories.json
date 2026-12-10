@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-10T05:13:26Z",
+ "updated": "2026-12-10T06:13:26Z",
  "stories": [
+  {
+   "id": "kh-publisher-invented-translator-ai",
+   "cat": "quirky",
+   "h": "Korean publisher INVENTED a translator, bio and all... the book was really translated by AI",
+   "src": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10965660",
+   "t": "2026-12-10T06:11:56Z",
+   "col": 0,
+   "card": "Publisher invented a human translator for an AI-translated book",
+   "tldr": "South Korean publisher Geulhangari credited a translator with a professional bio on Colin Woodard's book, but the translator never existed and the book was translated by AI without his knowledge, the Korea Herald reports. The publisher apologized, is recalling the edition with full refunds and promises a human translation.",
+   "added": "2026-12-10T06:13:34Z"
+  },
+  {
+   "id": "cnbc-tsmc-november-64pct",
+   "cat": "business",
+   "h": "TSMC sales SURGE 64% to $17 BILLION in a single month... the AI chip boom ROLLS ON",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+   "t": "2026-12-10T06:11:56Z",
+   "col": 2,
+   "img": {
+    "src": "img/tsmc.jpg",
+    "alt": "TSMC's Global R&D Center in Hsinchu, Taiwan, at night",
+    "credit": "\u66fe \u6210\u8a13 / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:TSMC_Global_R%EF%BC%86D_Center_at_night.jpg"
+   },
+   "card": "TSMC's monthly sales jump 64% to $17 billion on AI demand",
+   "tldr": "TSMC's November revenue rose 63.5% from a year earlier to about NT$562 billion (roughly $17 billion), though it fell 4.3% from October, CNBC reports. Revenue for the first 11 months of 2026 is up 45.3%, amid sustained global demand for AI chips.",
+   "added": "2026-12-10T06:13:34Z"
+  },
   {
    "id": "coindesk-nscale-45bn-anthropic-pause",
    "cat": "business",
@@ -135,7 +165,7 @@
    "label": "Company claim",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50828791",
-    "comments": 108
+    "comments": 246
    },
    "tldr": "OpenAI says an average ChatGPT or Codex query in July used 2.9 Wh of electricity and 0.97 mL of data-centre water, plus about 11 mL to generate the power at U.S. sites. The study covers just over a quarter of its inference capacity and excludes training.",
    "card": "OpenAI: average ChatGPT query burns 2.9 Wh",
@@ -401,12 +431,6 @@
    "t": "2026-12-09T16:13:23Z",
    "notldr": "Bloomberg page blocked (403); runs on Bloomberg's feed summary under the blocked-page rule",
    "col": 2,
-   "img": {
-    "src": "img/mark-zuckerberg.jpg",
-    "alt": "Meta CEO Mark Zuckerberg",
-    "credit": "The White House / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg"
-   },
    "card": "Meta probed for allegedly walling rival AIs out of WhatsApp",
    "added": "2026-12-09T16:13:51Z"
   },
@@ -597,30 +621,6 @@
    "col": 1
   },
   {
-   "id": "fortune-brockman-ipo-2027",
-   "cat": "business",
-   "h": "OpenAI's Brockman: IPO in 2027 'MOST LIKELY'... 'In many ways, it's a VERY SIMPLE business'",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/",
-   "t": "2026-12-09T02:11:36Z",
-   "tldr": "OpenAI president Greg Brockman told Fortune Brainstorm AI that 2027 is the most likely time for an IPO, calling OpenAI a simple business that resells compute at a positive margin. He said 1.2 billion people use ChatGPT weekly.",
-   "card": "Brockman: OpenAI IPO 'most likely' in 2027",
-   "col": 0,
-   "added": "2026-12-09T02:13:36Z"
-  },
-  {
-   "id": "cnbc-samsung-modexus-14-5b",
-   "cat": "business",
-   "h": "Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus",
-   "src": "CNBC",
-   "url": "https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-   "t": "2026-12-09T00:11:45Z",
-   "tldr": "Samsung Electronics will buy U.S. cooling systems maker Modexus Solutions for about $14.5 billion to expand its AI data center cooling business, CNBC reports. The deal is expected to close in mid-2027, subject to shareholder and regulatory approvals.",
-   "card": "Samsung pays $14.5 billion to keep AI data centres cool",
-   "added": "2026-12-09T00:14:49Z",
-   "col": 0
-  },
-  {
    "id": "sciam-claude-dwarf-planet",
    "cat": "tech",
    "h": "One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)",
@@ -666,18 +666,6 @@
    }
   },
   {
-   "id": "op-daniel-kokotajlo-12090513",
-   "cat": "tech",
-   "h": "Daniel Kokotajlo: Analyzing SB 27: Keeping Human Control of AI Act",
-   "src": "AI Futures Project",
-   "url": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
-   "t": "2026-12-09T05:13:59Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-09T06:13:22Z"
-  },
-  {
    "id": "op-ed-zitron-12091415",
    "cat": "tech",
    "h": "Ed Zitron: The Great SiliConspiracy",
@@ -714,6 +702,18 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-10T02:18:16Z"
+  },
+  {
+   "id": "op-brian-merchant-12100514",
+   "cat": "tech",
+   "h": "Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels",
+   "src": "Blood in the Machine",
+   "url": "https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai",
+   "t": "2026-12-10T05:14:38Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "added": "2026-12-10T06:13:34Z"
   }
  ],
  "quote": {
@@ -724,57 +724,64 @@
  },
  "meter": {
   "level": 4,
-  "score": 63,
+  "score": 60,
   "delta": -3,
   "moves": [
    {
-    "d": 1,
+    "d": -6,
     "why": "Nscale PAUSES work on $45 BILLION Anthropic data centre until the M...",
     "id": "coindesk-nscale-45bn-anthropic-pause"
+   },
+   {
+    "d": 5,
+    "why": "Korean publisher INVENTED a translator, bio and all... the book was...",
+    "id": "kh-publisher-invented-translator-ai"
+   },
+   {
+    "d": 2,
+    "why": "TSMC sales SURGE 64% to $17 BILLION in a single month... the AI chi...",
+    "id": "cnbc-tsmc-november-64pct"
    }
   ],
   "contrib": {
-   "bi-anthropic-in-house-robot-builds": 0.3,
-   "reg-nvidia-gentlemen-leak": 2.3,
-   "tc-nvidia-10q-eleven-warnings": 0.5,
+   "reg-nvidia-gentlemen-leak": 2.0,
+   "tc-nvidia-10q-eleven-warnings": 0.4,
    "cnbc-nvidia-10q-sec-probe": 0.1,
    "cnbc-megaspeed-mss-executives": 0.1,
    "ef-ethereum-war-mode-pqai": 0.7,
-   "openrouter-state-of-ai-agents-79pct": 1.1,
-   "guardian-ai-attacks-17-states-unemployment": 7.7,
+   "openrouter-state-of-ai-agents-79pct": 1.0,
+   "guardian-ai-attacks-17-states-unemployment": 7.3,
    "bc-clickfix-opencode-agent-theft": 0.7,
    "cnbc-fbi-attacks-under-three-hours": 0.2,
    "wired-turntag-iran-water-ai-coded": 0.2,
-   "aisi-kimi-matches-mythos-cyber": 2.5,
+   "aisi-kimi-matches-mythos-cyber": 2.4,
    "openai-update-aware-reasoning": 1.5,
    "404-air-force-rogue-drone-slides": 0.1,
    "bbg-meta-whatsapp-ai-rivals-probe": 0.2,
-   "quanta-ai-yang-mills-partial": 2.7,
+   "quanta-ai-yang-mills-partial": 2.6,
    "bi-mathematicians-anthropic-crypto-ban": 0.1,
-   "kctv-hawley-datacenter-moratorium": 0.5,
-   "euronews-eu-ban-algorithmic-sacking": 0.2,
-   "nbc-amazon-robot-dogs-austin": 0.5,
-   "tf-amodei-libgen-torrenting-suit": 0.6,
+   "kctv-hawley-datacenter-moratorium": 0.4,
+   "euronews-eu-ban-algorithmic-sacking": 0.1,
+   "nbc-amazon-robot-dogs-austin": 0.4,
+   "tf-amodei-libgen-torrenting-suit": 0.5,
    "cnbc-openai-violence-interventions": -0.7,
    "cnbc-broadcom-ai-chips-245": 0.3,
-   "reg-nemesiis-iis-mass-exploit": 0.9,
+   "reg-nemesiis-iis-mass-exploit": 0.8,
    "guardian-warren-ai-execs-jail": 0.3,
-   "cnbc-warsh-superintelligence-bad-actors": 3.9,
-   "openai-water-electricity-per-query": 0.4,
-   "bbg-nscale-pauses-anthropic-wv": 0.5,
-   "guardian-china-airshow-robot-soldiers": 2.3,
-   "bi-magic-cuts-third-safety-pivot": 2.3,
-   "coindesk-nscale-45bn-anthropic-pause": 18.6,
-   "bbg-fitch-ai-debt-contagion": 0.7,
-   "bbg-democrats-ai-joint-committee": 1.0,
+   "cnbc-warsh-superintelligence-bad-actors": 3.7,
+   "openai-water-electricity-per-query": 0.3,
+   "bbg-nscale-pauses-anthropic-wv": 0.4,
+   "guardian-china-airshow-robot-soldiers": 2.0,
+   "bi-magic-cuts-third-safety-pivot": 2.0,
+   "coindesk-nscale-45bn-anthropic-pause": 12.5,
+   "bbg-fitch-ai-debt-contagion": 0.6,
+   "bbg-democrats-ai-joint-committee": 0.8,
+   "kh-publisher-invented-translator-ai": 4.9,
+   "cnbc-tsmc-november-64pct": 1.6,
    "cityam-uk-cyber-reckoning-jarvis": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-03T06:13:05Z",
-    "s": 62
-   },
    {
     "t": "2026-12-03T07:14:15Z",
     "s": 66
@@ -1442,19 +1449,19 @@
    {
     "t": "2026-12-10T05:13:26Z",
     "s": 63
+   },
+   {
+    "t": "2026-12-10T06:13:20Z",
+    "s": 60
    }
   ],
-  "at": "2026-12-10T05:13:26Z",
+  "at": "2026-12-10T06:13:20Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 5,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-03T06:13:05Z",
-     "s": 62
-    },
     {
      "t": "2026-12-03T07:14:15Z",
      "s": 66
@@ -2122,109 +2129,119 @@
     {
      "t": "2026-12-10T05:13:26Z",
      "s": 63
+    },
+    {
+     "t": "2026-12-10T06:13:20Z",
+     "s": 60
     }
    ],
    "drivers": [
     {
-     "d": 19,
+     "d": 12,
      "id": "coindesk-nscale-45bn-anthropic-pause",
      "text": "Nscale pauses $45B Anthropic data centre until money arrives"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "guardian-ai-attacks-17-states-unemployment",
      "text": "AI attacks hit unemployment systems in 17+ states"
     },
     {
-     "d": -22,
+     "d": -16,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "aisi-kimi-matches-mythos-cyber": -0.1,
-   "bbg-democrats-ai-joint-committee": -0.1,
-   "bbg-fitch-ai-debt-contagion": -0.2,
-   "bbg-meta-whatsapp-ai-rivals-probe": -0.1,
+   "bbg-democrats-ai-joint-committee": -0.2,
+   "bbg-fitch-ai-debt-contagion": -0.1,
    "bbg-nscale-pauses-anthropic-wv": -0.1,
-   "bi-magic-cuts-third-safety-pivot": -0.4,
-   "cnbc-broadcom-ai-chips-245": -0.1,
-   "cnbc-warsh-superintelligence-bad-actors": -0.1,
-   "coindesk-nscale-45bn-anthropic-pause": 0.6,
-   "fortune-apollo-rowan-nvidia-ecosystem-risk": -0.1,
-   "guardian-ai-attacks-17-states-unemployment": -0.3,
-   "guardian-china-airshow-robot-soldiers": -0.4,
-   "guardian-warren-ai-execs-jail": -0.1,
-   "openai-update-aware-reasoning": -0.1,
+   "bi-anthropic-in-house-robot-builds": -0.3,
+   "bi-magic-cuts-third-safety-pivot": -0.3,
+   "cnbc-tsmc-november-64pct": 1.6,
+   "cnbc-warsh-superintelligence-bad-actors": -0.2,
+   "coindesk-nscale-45bn-anthropic-pause": -6.1,
+   "euronews-eu-ban-algorithmic-sacking": -0.1,
+   "guardian-ai-attacks-17-states-unemployment": -0.4,
+   "guardian-china-airshow-robot-soldiers": -0.3,
+   "kctv-hawley-datacenter-moratorium": -0.1,
+   "kh-publisher-invented-translator-ai": 4.9,
+   "nbc-amazon-robot-dogs-austin": -0.1,
    "openai-water-electricity-per-query": -0.1,
+   "openrouter-state-of-ai-agents-79pct": -0.1,
    "quanta-ai-yang-mills-partial": -0.1,
-   "reg-nemesiis-iis-mass-exploit": -0.2,
-   "reg-nvidia-gentlemen-leak": -0.4,
-   "tc-microsoft-neuralese-nadella": -0.3,
+   "reg-nemesiis-iis-mass-exploit": -0.1,
+   "reg-nvidia-gentlemen-leak": -0.3,
+   "tc-nvidia-10q-eleven-warnings": -0.1,
    "tf-amodei-libgen-torrenting-suit": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-air-force-rogue-drone-slides": 0.1,
-   "aisi-kimi-matches-mythos-cyber": 2.5,
-   "ap-tumbler-ridge-chatgpt-evasion": -0.7,
+   "aisi-kimi-matches-mythos-cyber": 2.4,
+   "ap-tumbler-ridge-chatgpt-evasion": -0.6,
    "axios-nsa-ai-labs-foreign-spies": -0.3,
    "bbc-ai-pipe-bomb-investigation": -0.5,
-   "bbg-anthropic-index-state-pushback": -0.4,
-   "bbg-apple-homeview-robotic-arm": -0.9,
-   "bbg-bytedance-ai-overhaul": -1.2,
-   "bbg-democrats-ai-joint-committee": 1.0,
-   "bbg-export-controls-fast-track": -0.2,
-   "bbg-fitch-ai-debt-contagion": 0.7,
+   "bbg-anthropic-index-state-pushback": -0.3,
+   "bbg-apple-homeview-robotic-arm": -0.7,
+   "bbg-bytedance-ai-overhaul": -0.9,
+   "bbg-democrats-ai-joint-committee": 0.8,
+   "bbg-export-controls-fast-track": -0.1,
+   "bbg-fitch-ai-debt-contagion": 0.6,
    "bbg-meta-whatsapp-ai-rivals-probe": 0.2,
-   "bbg-nscale-pauses-anthropic-wv": 0.5,
-   "bbg-osfi-canada-banks-cryptography": 0.8,
+   "bbg-nscale-pauses-anthropic-wv": 0.4,
+   "bbg-osfi-canada-banks-cryptography": 0.7,
    "bc-clickfix-opencode-agent-theft": 0.7,
-   "bi-ai-task-force-cyber-roundtable": -3.5,
-   "bi-anthropic-in-house-robot-builds": -4.9,
-   "bi-magic-cuts-third-safety-pivot": 2.3,
+   "bi-ai-task-force-cyber-roundtable": -2.7,
+   "bi-anthropic-in-house-robot-builds": -4.6,
+   "bi-magic-cuts-third-safety-pivot": 2.0,
    "bi-mathematicians-anthropic-crypto-ban": 0.1,
-   "bleeping-fortra-cobalt-strike-ai-event": -0.8,
-   "cbs-tumbler-ridge-regenerate-refusals": -5.6,
-   "cityam-uk-cyber-reckoning-jarvis": -0.2,
-   "cnbc-anthropic-claude-crypto-safeguards": -2.9,
+   "bleeping-fortra-cobalt-strike-ai-event": -0.7,
+   "cbs-tumbler-ridge-regenerate-refusals": -4.3,
+   "cityam-uk-cyber-reckoning-jarvis": -2.9,
+   "cnbc-anthropic-claude-crypto-safeguards": -2.6,
    "cnbc-broadcom-ai-chips-245": 0.3,
    "cnbc-fbi-attacks-under-three-hours": 0.2,
    "cnbc-megaspeed-mss-executives": 0.1,
    "cnbc-nvidia-10q-sec-probe": 0.1,
+   "cnbc-nvidia-investor-sues-board-huang": -5.5,
    "cnbc-openai-violence-interventions": -0.7,
-   "cnbc-samsung-modexus-14-5b": -0.6,
-   "cnbc-warsh-superintelligence-bad-actors": 3.9,
-   "coindesk-nscale-45bn-anthropic-pause": 18.6,
+   "cnbc-samsung-modexus-14-5b": -0.5,
+   "cnbc-tsmc-november-64pct": 1.6,
+   "cnbc-warsh-superintelligence-bad-actors": 3.7,
+   "coindesk-nscale-45bn-anthropic-pause": 12.5,
    "ef-ethereum-war-mode-pqai": 0.7,
-   "euronews-eu-ban-algorithmic-sacking": 0.2,
-   "fortune-brockman-ipo-2027": -0.9,
-   "guardian-ai-attacks-17-states-unemployment": 7.7,
-   "guardian-china-airshow-robot-soldiers": 2.3,
+   "euronews-eu-ban-algorithmic-sacking": 0.1,
+   "fortune-brockman-ipo-2027": -0.7,
+   "guardian-ai-attacks-17-states-unemployment": 7.3,
+   "guardian-china-airshow-robot-soldiers": 2.0,
+   "guardian-scotland-datacentre-13m-per-job": -1.8,
    "guardian-warren-ai-execs-jail": 0.3,
-   "kctv-hawley-datacenter-moratorium": 0.5,
-   "nbc-amazon-robot-dogs-austin": 0.5,
+   "kctv-hawley-datacenter-moratorium": 0.4,
+   "kh-publisher-invented-translator-ai": 4.9,
+   "nbc-amazon-robot-dogs-austin": 0.4,
    "openai-update-aware-reasoning": 1.5,
-   "openai-water-electricity-per-query": 0.4,
-   "openrouter-state-of-ai-agents-79pct": 1.1,
-   "quanta-ai-yang-mills-partial": 2.7,
-   "reg-nemesiis-iis-mass-exploit": 0.9,
-   "reg-nvidia-gentlemen-leak": 2.3,
+   "openai-water-electricity-per-query": 0.3,
+   "openrouter-state-of-ai-agents-79pct": 1.0,
+   "quanta-ai-yang-mills-partial": 2.6,
+   "reg-nemesiis-iis-mass-exploit": 0.8,
+   "reg-nvidia-gentlemen-leak": 2.0,
    "register-benchmark-gag-clauses": -0.1,
-   "register-claude-silent-overrides-preprint": -0.4,
-   "register-sqlite-ai-written": -0.6,
-   "sciam-alpoge-abc-claims": -2.1,
-   "sciam-claude-dwarf-planet": -2.9,
-   "sciam-colossus2-nox-19x": -3.3,
-   "sfstandard-anthropic-threats-police": -1.4,
+   "register-claude-silent-overrides-preprint": -0.3,
+   "register-sqlite-ai-written": -0.4,
+   "sciam-alpoge-abc-claims": -1.8,
+   "sciam-claude-dwarf-planet": -2.6,
+   "sciam-colossus2-nox-19x": -2.9,
+   "sfstandard-anthropic-threats-police": -1.1,
    "tc-doordash-273m-breach": -0.1,
-   "tc-megaspeed-indictment-nvidia-servers": -2.3,
-   "tc-microsoft-neuralese-nadella": -4.6,
-   "tc-nvidia-10q-eleven-warnings": 0.5,
-   "tf-amodei-libgen-torrenting-suit": 0.6,
+   "tc-megaspeed-indictment-nvidia-servers": -0.5,
+   "tc-microsoft-neuralese-nadella": -4.1,
+   "tc-nvidia-10q-eleven-warnings": 0.4,
+   "tf-amodei-libgen-torrenting-suit": 0.5,
    "theblock-nyt-anthropic-ecc-attack": -0.2,
-   "wapo-cia-intel-ai-companies": -2.8,
+   "wapo-cia-intel-ai-companies": -2.2,
    "wired-turntag-iran-water-ai-coded": 0.2
   }
  },
@@ -2376,21 +2393,21 @@
    ]
   },
   "crypto": {
-   "asOf": "23:12 ET",
+   "asOf": "01:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48798.0,
-     "chg": 2.82
+     "price": 48716.0,
+     "chg": 2.44
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1479.06,
-     "chg": 3.99
+     "price": 1480.69,
+     "chg": 4.29
     }
    ]
   },
@@ -2498,7 +2515,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "23:12 ET",
+   "asOf": "01:13 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
@@ -2534,7 +2551,7 @@
      "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
-     "p": 66,
+     "p": 68,
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
@@ -2544,5 +2561,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-10T06:18:00Z"
+ "next": "2026-12-10T07:18:00Z"
 }

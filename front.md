@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Thursday, December 10, 2026, 00:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
+- [TSMC sales SURGE 64% to $17 BILLION in a single month... the AI chip boom ROLLS ON](https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html) (CNBC)
+- [Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels](https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai) (Blood in the Machine · Opinion)
 - [Fitch WARNS: AI debt boom raises the risk of financial CONTAGION...](https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns) (Bloomberg)
 - [Democrats plan a SPECIAL JOINT COMMITTEE on AI... to put GUARDRAILS on the industry](https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails) (Bloomberg)
 - [Ransomware gang dumps what it calls 'ALL NVIDIA DATA'... Nvidia blames a THIRD-PARTY SUPPLIER](https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739) (The Register)
@@ -56,11 +59,8 @@ Updated Thursday, December 10, 2026, 00:13 ET. Every headline links to the origi
 - [Ethereum Foundation in 'WAR MODE' over FRONTIER AI and code-breaking... racing to QUANTUM-PROOF](https://blog.ethereum.org/2026/12/08/pqai-2) (Ethereum Foundation)
 - [U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY, NYT reports... some may have been ASSETS](https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html) (CNBC)
 - [Nvidia investor SUES the board for REHIRING Huang... says he CONCEALED his relationship with ex-Megaspeed exec](https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html) (CNBC)
-- [Daniel Kokotajlo: Analyzing SB 27: Keeping Human Control of AI Act](https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control) (AI Futures Project · Opinion)
 - [Suit: to the Tumbler Ridge shooter, a ChatGPT refusal was 'a SPEED BUMP'... 29,000 MESSAGES](https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/) (CBS News)
 - [CIA is sharing SECRET economic intelligence with top AI companies, officials tell WaPo...](https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/) (Washington Post)
-- [OpenAI's Brockman: IPO in 2027 'MOST LIKELY'... 'In many ways, it's a VERY SIMPLE business'](https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/) (Fortune)
-- [Samsung bets $14.5 BILLION on keeping AI data centres COOL... buys U.S. cooling maker Modexus](https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) (CNBC)
 - [One prompt, five hours: Claude spots a NEW DWARF PLANET beyond Neptune... a THIRD the size of PLUTO (MIT team got there first)](https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/) (Scientific American · Preprint)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
@@ -72,15 +72,15 @@ Updated Thursday, December 10, 2026, 00:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Nscale pauses $45B Anthropic data centre until money arrives (+19)
-- AI attacks hit unemployment systems in 17+ states (+8)
-- Older stories cooling off (-22)
+- Nscale pauses $45B Anthropic data centre until money arrives (+12)
+- AI attacks hit unemployment systems in 17+ states (+7)
+- Older stories cooling off (-16)
 
-Last 24 hours: 61 at 03:13 ET, 54 at 06:13 ET, 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET.
+Last 24 hours: 58 at 04:13 ET, 59 at 07:14 ET, 67 at 10:14 ET, 67 at 13:14 ET, 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
