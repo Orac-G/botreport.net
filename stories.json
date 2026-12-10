@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-10T02:13:06Z",
+ "updated": "2026-12-10T03:13:59Z",
  "stories": [
+  {
+   "id": "coindesk-nscale-45bn-anthropic-pause",
+   "cat": "business",
+   "h": "Nscale PAUSES work on $45 BILLION Anthropic data centre until the MONEY comes through... Nasdaq futures SLIDE",
+   "src": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+   "t": "2026-12-10T03:11:38Z",
+   "lead": true,
+   "red": true,
+   "saga": "ai-financing",
+   "stack": [
+    "tc-nvidia-10q-eleven-warnings",
+    "fortune-apollo-rowan-nvidia-ecosystem-risk"
+   ],
+   "sub": "Nvidia-backed Nscale is 'temporarily pausing work' on its West Virginia Monarch campus until financing closes, expected in Q1 2027",
+   "img": {
+    "src": "img/nasdaq-marketsite.jpg",
+    "alt": "The Nasdaq MarketSite tower in Times Square, New York; Nasdaq 100 futures fell after Nscale's announcement",
+    "credit": "Nielsoncaetanosalmeron / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg"
+   },
+   "tldr": "Nvidia-backed UK neocloud Nscale says it is temporarily pausing work on its West Virginia Monarch Compute data centre, part of a $45 billion contract with Anthropic, until financing closes, expected in the first quarter of 2027, CoinDesk reports. Nasdaq 100 futures fell about 1.5% after the news.",
+   "card": "Nscale pauses $45B Anthropic data centre until money arrives",
+   "added": "2026-12-10T03:14:05Z"
+  },
+  {
+   "id": "bbg-fitch-ai-debt-contagion",
+   "cat": "business",
+   "h": "Fitch WARNS: AI debt boom raises the risk of financial CONTAGION...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+   "t": "2026-12-10T03:11:38Z",
+   "group": "ai-financing",
+   "notldr": "Bloomberg page blocked; runs on Bloomberg's feed summary under the blocked-page rule",
+   "col": 0,
+   "added": "2026-12-10T03:14:05Z"
+  },
+  {
+   "id": "bbg-democrats-ai-joint-committee",
+   "cat": "politics",
+   "h": "Democrats plan a SPECIAL JOINT COMMITTEE on AI... to put GUARDRAILS on the industry",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails",
+   "t": "2026-12-10T03:11:38Z",
+   "notldr": "Bloomberg page blocked; runs on Bloomberg's feed summary under the blocked-page rule",
+   "col": 0,
+   "card": "Democrats plan a special joint committee on AI guardrails",
+   "added": "2026-12-10T03:14:05Z"
+  },
   {
    "id": "reg-nvidia-gentlemen-leak",
    "cat": "tech",
@@ -17,15 +66,15 @@
   {
    "id": "guardian-ai-attacks-17-states-unemployment",
    "cat": "politics",
-   "h": "AI attacks hit unemployment systems in at least 17 STATES... SEVEN pulled websites OFFLINE after claims by the DECEASED",
+   "h": "AI attacks hit jobless systems in 17+ STATES... SEVEN pulled sites OFFLINE after claims by the DEAD",
    "src": "The Guardian",
    "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
    "t": "2026-12-10T02:11:45Z",
    "group": "ai-hacks",
    "notldr": "Guardian page blocked; runs on the Guardian's feed summary under the blocked-page rule",
-   "col": 1,
    "card": "AI attacks hit unemployment systems in 17+ states",
-   "added": "2026-12-10T02:18:16Z"
+   "added": "2026-12-10T02:18:16Z",
+   "top": true
   },
   {
    "id": "guardian-china-airshow-robot-soldiers",
@@ -61,20 +110,8 @@
    "group": "huang-hearing",
    "tldr": "Nvidia's delayed 10-Q lists 11 risk factors, up from three last quarter, including possibly material export fines and a roughly $1.8 billion investment charge, TechCrunch reports. It says neocloud partners have had delays raising capital and it has agreed to buy capacity they cannot sell.",
    "card": "Nvidia's risk warnings jump from 3 to 11",
-   "col": 0,
-   "added": "2026-12-10T01:13:07Z"
-  },
-  {
-   "id": "bbg-nscale-pauses-anthropic-wv",
-   "cat": "business",
-   "h": "Nscale PAUSES construction of a MAJOR West Virginia data centre for ANTHROPIC...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
-   "t": "2026-12-10T00:11:46Z",
-   "notldr": "Bloomberg page blocked; runs on Bloomberg's feed summary under the blocked-page rule",
-   "col": 0,
-   "card": "Nscale pauses big West Virginia data centre for Anthropic",
-   "added": "2026-12-10T00:18:21Z"
+   "added": "2026-12-10T01:13:07Z",
+   "shout": "NEOCLOUD PARTNERS HIT CASH DELAYS"
   },
   {
    "id": "cnbc-warsh-superintelligence-bad-actors",
@@ -265,7 +302,7 @@
    "tldr": "Apollo CEO Marc Rowan told a Goldman Sachs conference that \"we have the whole ecosystem somewhat at risk\" because Nvidia also plays a financing role for AI, Fortune reports. Fortune says Nvidia has pledged $170 billion in credit-backed commitments to help AI firms borrow.",
    "card": "Apollo boss: Nvidia scandal puts 'whole ecosystem' at risk",
    "added": "2026-12-09T19:15:57Z",
-   "col": 0
+   "shout": "APOLLO CEO: ECOSYSTEM 'SOMEWHAT AT RISK'"
   },
   {
    "id": "nbc-amazon-robot-dogs-austin",
@@ -353,7 +390,7 @@
    "tldr": "After a FOIA fight of about two and a half years, 404 Media obtained the slides from Col. Tucker Hamilton's 2023 talk claiming a simulated AI drone \"killed the operator,\" which the Air Force later called a misspoken thought experiment. No slide mentions the test.",
    "card": "'Rogue AI drone' slides released: no slide mentions the test",
    "added": "2026-12-09T16:13:51Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "bbg-meta-whatsapp-ai-rivals-probe",
@@ -372,18 +409,6 @@
    },
    "card": "Meta probed for allegedly walling rival AIs out of WhatsApp",
    "added": "2026-12-09T16:13:51Z"
-  },
-  {
-   "id": "hill-wapo-ipsos-huang-poll",
-   "cat": "politics",
-   "h": "Poll: 71% of Americans say Trump's push to REINSTATE Huang was INAPPROPRIATE...",
-   "src": "The Hill",
-   "url": "https://thehill.com/policy/technology/6268119-donald-trump-jensen-huang-nvidia-scandal-survey/",
-   "t": "2026-12-09T15:14:00Z",
-   "saga": "huang",
-   "tldr": "A Washington Post-Ipsos poll conducted Dec. 4-8 found 71 percent of Americans say President Trump's role in the reinstatement of Nvidia CEO Jensen Huang was inappropriate, The Hill reports. Only 14 percent said Huang should have regained his job, and 44 percent were unsure.",
-   "added": "2026-12-09T15:14:20Z",
-   "col": 0
   },
   {
    "id": "openai-update-aware-reasoning",
@@ -405,8 +430,6 @@
    "src": "UK AI Security Institute",
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "t": "2026-12-09T14:13:35Z",
-   "lead": true,
-   "sub": "AISI: open-weight Kimi K3.1 Pro is 'the first open weight model to reach this capability level'... each full attack cost about $42",
    "img": {
     "src": "img/palace-of-westminster.jpg",
     "alt": "The Palace of Westminster in London; the AI Security Institute is a UK government body",
@@ -415,19 +438,8 @@
    },
    "tldr": "The UK AI Security Institute says Moonshot's open-weight Kimi K3.1 Pro performed comparably to Anthropic's restricted Claude Mythos 5 on its new simulated corporate-network cyber ranges, fully completing one in 3 of 10 attempts and refusing none of its tasks. Neither model compromised the hardest range.",
    "card": "UK test: downloadable Chinese AI hacks as well as Mythos",
-   "added": "2026-12-09T14:14:02Z"
-  },
-  {
-   "id": "nbc-megaspeed-denies-shao",
-   "cat": "politics",
-   "h": "Megaspeed: charged chip-smuggling exec 'has NEVER been an employee'... launches INTERNAL PROBE",
-   "src": "NBC News",
-   "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
-   "t": "2026-12-09T14:13:35Z",
-   "group": "huang-hearing",
-   "tldr": "Megaspeed International says Shuwei \"Sam\" Shao, charged with conspiring to divert Nvidia AI chips to China, has never been its employee or authorized to act for it, NBC News reports. The company says it is running an internal investigation and will cooperate with the US government.",
-   "col": 0,
-   "added": "2026-12-09T14:14:02Z"
+   "added": "2026-12-09T14:14:02Z",
+   "col": 1
   },
   {
    "id": "cnbc-fbi-attacks-under-three-hours",
@@ -528,19 +540,6 @@
    "col": 1
   },
   {
-   "id": "bbg-china-gravely-concerned-cia-ai",
-   "cat": "politics",
-   "group": "cia-ai",
-   "h": "China 'GRAVELY CONCERNED' by report that the CIA HELPS U.S. AI firms...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms",
-   "t": "2026-12-09T08:11:52Z",
-   "col": 1,
-   "card": "China 'gravely concerned' by report CIA helps U.S. AI firms",
-   "notldr": "Bloomberg page blocked to our tools; run from Bloomberg's own feed headline and summary",
-   "added": "2026-12-09T08:13:37Z"
-  },
-  {
    "id": "cnbc-megaspeed-mss-executives",
    "cat": "politics",
    "h": "U.S. intel ties SEVERAL Megaspeed executives to CHINA'S SPY AGENCY, NYT reports... some may have been ASSETS",
@@ -620,18 +619,6 @@
    "card": "Samsung pays $14.5 billion to keep AI data centres cool",
    "added": "2026-12-09T00:14:49Z",
    "col": 0
-  },
-  {
-   "id": "sfstandard-anthropic-threats-police",
-   "cat": "tech",
-   "h": "Claude users threatened to BOMB Anthropic HQ... and the company handed police their NAMES, records show",
-   "src": "San Francisco Standard",
-   "url": "https://sfstandard.com/2026/12/08/anthropic-claude-threats-police-records/",
-   "t": "2026-12-08T23:11:46Z",
-   "tldr": "Anthropic reported threats to San Francisco police at least nine times this year, and in five cases made in Claude chats or to support it gave police the users' identifying details, the San Francisco Standard reports. A spokesperson said the reports reflect its security program \"working as designed.\"",
-   "col": 1,
-   "card": "Claude users threatened Anthropic; it gave police their names",
-   "added": "2026-12-08T23:13:33Z"
   },
   {
    "id": "sciam-claude-dwarf-planet",
@@ -737,69 +724,65 @@
  },
  "meter": {
   "level": 4,
-  "score": 66,
+  "score": 69,
   "delta": 3,
   "moves": [
    {
-    "d": 10,
-    "why": "AI attacks hit unemployment systems in at least 17 STATES... SEVEN...",
+    "d": 17,
+    "why": "Nscale PAUSES work on $45 BILLION Anthropic data centre until the M...",
+    "id": "coindesk-nscale-45bn-anthropic-pause"
+   },
+   {
+    "d": -6,
+    "why": "UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED...",
+    "id": "aisi-kimi-matches-mythos-cyber"
+   },
+   {
+    "d": -2,
+    "why": "AI attacks hit jobless systems in 17+ STATES... SEVEN pulled sites...",
     "id": "guardian-ai-attacks-17-states-unemployment"
-   },
-   {
-    "d": -7,
-    "why": "Nvidia SLASHES Jensen Huang's salary to $1... NO cash bonus, NO new...",
-    "id": "tc-nvidia-huang-1-salary"
-   },
-   {
-    "d": 4,
-    "why": "AI startup Magic lays off a THIRD of staff and TURNS DOWN a $10 BIL...",
-    "id": "bi-magic-cuts-third-safety-pivot"
    }
   ],
   "contrib": {
    "tc-microsoft-neuralese-nadella": 0.3,
-   "bi-anthropic-in-house-robot-builds": 0.4,
-   "reg-nvidia-gentlemen-leak": 4.3,
-   "tc-nvidia-10q-eleven-warnings": 0.9,
-   "cnbc-nvidia-10q-sec-probe": 0.2,
-   "fortune-apollo-rowan-nvidia-ecosystem-risk": 0.1,
+   "bi-anthropic-in-house-robot-builds": 0.3,
+   "reg-nvidia-gentlemen-leak": 3.2,
+   "tc-nvidia-10q-eleven-warnings": 0.6,
+   "cnbc-nvidia-10q-sec-probe": 0.1,
    "cnbc-megaspeed-mss-executives": 0.1,
-   "tc-nvidia-huang-1-salary": 0.1,
-   "ef-ethereum-war-mode-pqai": 0.9,
-   "openrouter-state-of-ai-agents-79pct": 1.4,
-   "wired-hochul-ai-policy-sludge": 0.2,
-   "guardian-ai-attacks-17-states-unemployment": 10.1,
-   "bc-clickfix-opencode-agent-theft": 0.9,
-   "cnbc-fbi-attacks-under-three-hours": 0.3,
+   "fortune-apollo-rowan-nvidia-ecosystem-risk": 0.1,
+   "ef-ethereum-war-mode-pqai": 0.7,
+   "openrouter-state-of-ai-agents-79pct": 1.2,
+   "guardian-ai-attacks-17-states-unemployment": 8.3,
+   "bc-clickfix-opencode-agent-theft": 0.7,
+   "cnbc-fbi-attacks-under-three-hours": 0.2,
    "wired-turntag-iran-water-ai-coded": 0.2,
-   "aisi-kimi-matches-mythos-cyber": 9.0,
-   "openai-update-aware-reasoning": 2.0,
+   "aisi-kimi-matches-mythos-cyber": 2.7,
+   "openai-update-aware-reasoning": 1.7,
    "404-air-force-rogue-drone-slides": 0.1,
-   "bbg-meta-whatsapp-ai-rivals-probe": 0.4,
-   "quanta-ai-yang-mills-partial": 3.6,
+   "bbg-meta-whatsapp-ai-rivals-probe": 0.3,
+   "quanta-ai-yang-mills-partial": 2.9,
    "bi-mathematicians-anthropic-crypto-ban": 0.2,
-   "kctv-hawley-datacenter-moratorium": 0.9,
-   "f24-google-belgium-datacentre-rejected": 0.1,
-   "euronews-eu-ban-algorithmic-sacking": 0.3,
-   "nbc-amazon-robot-dogs-austin": 0.9,
-   "tf-amodei-libgen-torrenting-suit": 1.1,
-   "cnbc-openai-violence-interventions": -0.8,
-   "cnbc-broadcom-ai-chips-245": 0.6,
-   "reg-nemesiis-iis-mass-exploit": 1.7,
-   "guardian-warren-ai-execs-jail": 0.6,
-   "cnbc-warsh-superintelligence-bad-actors": 5.1,
-   "openai-water-electricity-per-query": 0.7,
-   "bbg-nscale-pauses-anthropic-wv": 0.9,
-   "guardian-china-airshow-robot-soldiers": 4.3,
-   "bi-magic-cuts-third-safety-pivot": 4.3,
+   "kctv-hawley-datacenter-moratorium": 0.6,
+   "euronews-eu-ban-algorithmic-sacking": 0.2,
+   "nbc-amazon-robot-dogs-austin": 0.6,
+   "tf-amodei-libgen-torrenting-suit": 0.8,
+   "cnbc-openai-violence-interventions": -0.7,
+   "cnbc-broadcom-ai-chips-245": 0.4,
+   "reg-nemesiis-iis-mass-exploit": 1.3,
+   "guardian-warren-ai-execs-jail": 0.4,
+   "cnbc-warsh-superintelligence-bad-actors": 4.2,
+   "openai-water-electricity-per-query": 0.5,
+   "bbg-nscale-pauses-anthropic-wv": 0.7,
+   "guardian-china-airshow-robot-soldiers": 3.2,
+   "bi-magic-cuts-third-safety-pivot": 3.2,
+   "coindesk-nscale-45bn-anthropic-pause": 17.3,
+   "bbg-fitch-ai-debt-contagion": 1.0,
+   "bbg-democrats-ai-joint-committee": 1.3,
    "cityam-uk-cyber-reckoning-jarvis": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-03T02:14:19Z",
-    "s": 65
-   },
    {
     "t": "2026-12-03T03:15:00Z",
     "s": 66
@@ -1471,19 +1454,19 @@
    {
     "t": "2026-12-10T02:13:05Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-10T03:13:59Z",
+    "s": 69
    }
   ],
-  "at": "2026-12-10T02:13:05Z",
+  "at": "2026-12-10T03:13:59Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 0,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-03T02:14:19Z",
-     "s": 65
-    },
     {
      "t": "2026-12-03T03:15:00Z",
      "s": 66
@@ -2155,128 +2138,131 @@
     {
      "t": "2026-12-10T02:13:05Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-10T03:13:59Z",
+     "s": 69
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 17,
+     "id": "coindesk-nscale-45bn-anthropic-pause",
+     "text": "Nscale pauses $45B Anthropic data centre until money arrives"
+    },
+    {
+     "d": 8,
      "id": "guardian-ai-attacks-17-states-unemployment",
      "text": "AI attacks hit unemployment systems in 17+ states"
     },
     {
-     "d": 9,
-     "id": "aisi-kimi-matches-mythos-cyber",
-     "text": "UK test: downloadable Chinese AI hacks as well as Mythos"
-    },
-    {
-     "d": -19,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-air-force-rogue-drone-slides": -0.1,
-   "aisi-kimi-matches-mythos-cyber": -1.3,
-   "ap-tumbler-ridge-chatgpt-evasion": -0.1,
-   "bbg-meta-whatsapp-ai-rivals-probe": -0.2,
-   "bbg-nscale-pauses-anthropic-wv": -0.3,
-   "bbg-osfi-canada-banks-cryptography": 0.1,
-   "bc-clickfix-opencode-agent-theft": -3.5,
-   "bi-magic-cuts-third-safety-pivot": 4.3,
-   "bi-mathematicians-anthropic-crypto-ban": -0.1,
-   "cityam-uk-cyber-reckoning-jarvis": 0.1,
-   "cnbc-anthropic-claude-crypto-safeguards": -0.1,
+   "aisi-kimi-matches-mythos-cyber": -6.3,
+   "bbg-democrats-ai-joint-committee": 1.3,
+   "bbg-fitch-ai-debt-contagion": 1.0,
+   "bbg-meta-whatsapp-ai-rivals-probe": -0.1,
+   "bbg-nscale-pauses-anthropic-wv": -0.2,
+   "bc-clickfix-opencode-agent-theft": -0.2,
+   "bi-anthropic-in-house-robot-builds": -0.1,
+   "bi-magic-cuts-third-safety-pivot": -1.1,
    "cnbc-broadcom-ai-chips-245": -0.2,
-   "cnbc-fbi-attacks-under-three-hours": -0.6,
+   "cnbc-fbi-attacks-under-three-hours": -0.1,
+   "cnbc-nvidia-10q-sec-probe": -0.1,
    "cnbc-openai-violence-interventions": 0.1,
-   "cnbc-warsh-superintelligence-bad-actors": -1.1,
+   "cnbc-warsh-superintelligence-bad-actors": -0.9,
+   "coindesk-nscale-45bn-anthropic-pause": 17.3,
    "ef-ethereum-war-mode-pqai": -0.2,
    "euronews-eu-ban-algorithmic-sacking": -0.1,
-   "guardian-ai-attacks-17-states-unemployment": 10.1,
-   "guardian-china-airshow-robot-soldiers": 4.3,
+   "f24-google-belgium-datacentre-rejected": -0.1,
+   "guardian-ai-attacks-17-states-unemployment": -1.8,
+   "guardian-china-airshow-robot-soldiers": -1.1,
    "guardian-warren-ai-execs-jail": -0.2,
    "kctv-hawley-datacenter-moratorium": -0.3,
    "nbc-amazon-robot-dogs-austin": -0.3,
-   "openai-update-aware-reasoning": -0.5,
-   "openai-water-electricity-per-query": -0.3,
-   "openrouter-state-of-ai-agents-79pct": -0.3,
-   "quanta-ai-yang-mills-partial": -0.8,
-   "reg-nemesiis-iis-mass-exploit": -0.7,
-   "reg-nvidia-gentlemen-leak": 4.3,
-   "sciam-claude-dwarf-planet": -0.2,
-   "sciam-colossus2-nox-19x": -0.3,
-   "semafor-blumenthal-nvidia-board-subpoena": -0.1,
-   "tc-microsoft-neuralese-nadella": -0.1,
+   "openai-update-aware-reasoning": -0.3,
+   "openai-water-electricity-per-query": -0.2,
+   "openrouter-state-of-ai-agents-79pct": -0.2,
+   "quanta-ai-yang-mills-partial": -0.7,
+   "reg-nemesiis-iis-mass-exploit": -0.4,
+   "reg-nvidia-gentlemen-leak": -1.1,
    "tc-nvidia-10q-eleven-warnings": -0.3,
-   "tc-nvidia-huang-1-salary": -7.0,
-   "tf-amodei-libgen-torrenting-suit": -0.4,
-   "wired-turntag-iran-water-ai-coded": -0.1
+   "tc-nvidia-huang-1-salary": -0.1,
+   "tf-amodei-libgen-torrenting-suit": -0.3,
+   "wired-hochul-ai-policy-sludge": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-air-force-rogue-drone-slides": 0.1,
-   "404-sentience-survey-americans-fear-ai": -0.3,
-   "aisi-kimi-matches-mythos-cyber": 9.0,
-   "ap-tumbler-ridge-chatgpt-evasion": -3.6,
-   "axios-nsa-ai-labs-foreign-spies": -0.6,
+   "404-sentience-survey-americans-fear-ai": -0.2,
+   "aisi-kimi-matches-mythos-cyber": 2.7,
+   "ap-tumbler-ridge-chatgpt-evasion": -3.3,
+   "axios-nsa-ai-labs-foreign-spies": -0.5,
    "bbc-ai-pipe-bomb-investigation": -0.6,
-   "bbg-anthropic-index-state-pushback": -0.6,
-   "bbg-apple-homeview-robotic-arm": -1.5,
+   "bbg-anthropic-index-state-pushback": -0.5,
+   "bbg-apple-homeview-robotic-arm": -1.2,
+   "bbg-bytedance-ai-overhaul": -1.6,
+   "bbg-democrats-ai-joint-committee": 1.3,
    "bbg-export-controls-fast-track": -0.3,
-   "bbg-kbra-ai-debt-1-9-trillion": -0.3,
-   "bbg-meta-whatsapp-ai-rivals-probe": 0.4,
-   "bbg-nscale-pauses-anthropic-wv": 0.9,
-   "bc-clickfix-opencode-agent-theft": 0.9,
-   "bi-anthropic-in-house-robot-builds": -6.1,
-   "bi-magic-cuts-third-safety-pivot": 4.3,
+   "bbg-fitch-ai-debt-contagion": 1.0,
+   "bbg-kbra-ai-debt-1-9-trillion": -0.2,
+   "bbg-meta-whatsapp-ai-rivals-probe": 0.3,
+   "bbg-nscale-pauses-anthropic-wv": 0.7,
+   "bbg-osfi-canada-banks-cryptography": 0.9,
+   "bc-clickfix-opencode-agent-theft": 0.7,
+   "bi-ai-task-force-cyber-roundtable": -4.9,
+   "bi-anthropic-in-house-robot-builds": -5.5,
+   "bi-magic-cuts-third-safety-pivot": 3.2,
    "bi-mathematicians-anthropic-crypto-ban": 0.2,
-   "bleeping-fortra-cobalt-strike-ai-event": -1.0,
+   "bleeping-fortra-cobalt-strike-ai-event": -0.9,
    "cityam-uk-cyber-reckoning-jarvis": -0.2,
-   "cnbc-anthropic-claude-crypto-safeguards": -3.6,
-   "cnbc-broadcom-ai-chips-245": 0.6,
-   "cnbc-fbi-attacks-under-three-hours": 0.3,
+   "cnbc-anthropic-claude-crypto-safeguards": -3.3,
+   "cnbc-broadcom-ai-chips-245": 0.4,
+   "cnbc-fbi-attacks-under-three-hours": 0.2,
    "cnbc-megaspeed-mss-executives": 0.1,
-   "cnbc-nvidia-10q-sec-probe": 0.2,
-   "cnbc-openai-violence-interventions": -0.8,
-   "cnbc-samsung-modexus-14-5b": -1.0,
-   "cnbc-warsh-superintelligence-bad-actors": 5.1,
-   "ef-ethereum-war-mode-pqai": 0.9,
-   "euronews-eu-ban-algorithmic-sacking": 0.3,
-   "f24-google-belgium-datacentre-rejected": 0.1,
+   "cnbc-nvidia-10q-sec-probe": 0.1,
+   "cnbc-openai-violence-interventions": -0.7,
+   "cnbc-samsung-modexus-14-5b": -0.8,
+   "cnbc-warsh-superintelligence-bad-actors": 4.2,
+   "coindesk-nscale-45bn-anthropic-pause": 17.3,
+   "ef-ethereum-war-mode-pqai": 0.7,
+   "euronews-eu-ban-algorithmic-sacking": 0.2,
    "fortune-apollo-rowan-nvidia-ecosystem-risk": 0.1,
-   "fortune-brockman-ipo-2027": -1.6,
+   "fortune-brockman-ipo-2027": -1.3,
    "fortune-hoffman-cyber-hurricane": -0.2,
-   "guardian-ai-attacks-17-states-unemployment": 10.1,
-   "guardian-china-airshow-robot-soldiers": 4.3,
-   "guardian-nudify-children-investigation": -0.3,
-   "guardian-warren-ai-execs-jail": 0.6,
-   "kctv-hawley-datacenter-moratorium": 0.9,
-   "nbc-amazon-robot-dogs-austin": 0.9,
-   "openai-update-aware-reasoning": 2.0,
-   "openai-water-electricity-per-query": 0.7,
-   "openrouter-state-of-ai-agents-79pct": 1.4,
-   "quanta-ai-yang-mills-partial": 3.6,
-   "reg-nemesiis-iis-mass-exploit": 1.7,
-   "reg-nvidia-gentlemen-leak": 4.3,
-   "register-benchmark-gag-clauses": -0.2,
-   "register-claude-silent-overrides-preprint": -0.5,
-   "register-sqlite-ai-written": -1.0,
-   "sciam-alpoge-abc-claims": -2.5,
-   "sciam-claude-dwarf-planet": -3.6,
-   "sciam-colossus2-nox-19x": -4.1,
+   "guardian-ai-attacks-17-states-unemployment": 8.3,
+   "guardian-china-airshow-robot-soldiers": 3.2,
+   "guardian-nudify-children-investigation": -0.2,
+   "guardian-warren-ai-execs-jail": 0.4,
+   "kctv-hawley-datacenter-moratorium": 0.6,
+   "nbc-amazon-robot-dogs-austin": 0.6,
+   "openai-update-aware-reasoning": 1.7,
+   "openai-water-electricity-per-query": 0.5,
+   "openrouter-state-of-ai-agents-79pct": 1.2,
+   "quanta-ai-yang-mills-partial": 2.9,
+   "reg-nemesiis-iis-mass-exploit": 1.3,
+   "reg-nvidia-gentlemen-leak": 3.2,
+   "register-benchmark-gag-clauses": -0.1,
+   "register-claude-silent-overrides-preprint": -0.4,
+   "register-sqlite-ai-written": -0.8,
+   "sciam-alpoge-abc-claims": -2.3,
+   "sciam-claude-dwarf-planet": -3.3,
+   "sciam-colossus2-nox-19x": -3.7,
    "semafor-coreweave-3b-jane-street": -0.1,
-   "sfstandard-anthropic-threats-police": -2.4,
+   "sfstandard-anthropic-threats-police": -2.0,
    "tc-doordash-273m-breach": -0.2,
-   "tc-megaspeed-indictment-nvidia-servers": -2.9,
-   "tc-microsoft-neuralese-nadella": -5.5,
-   "tc-nvidia-10q-eleven-warnings": 0.9,
-   "tc-nvidia-huang-1-salary": 0.1,
-   "tf-amodei-libgen-torrenting-suit": 1.1,
+   "tc-megaspeed-indictment-nvidia-servers": -2.6,
+   "tc-microsoft-neuralese-nadella": -4.9,
+   "tc-nvidia-10q-eleven-warnings": 0.6,
+   "tf-amodei-libgen-torrenting-suit": 0.8,
    "theblock-nyt-anthropic-ecc-attack": -0.3,
    "wapo-brad-smith-block-dangerous-ai": -0.2,
-   "wapo-cia-intel-ai-companies": -4.9,
-   "wired-hochul-ai-policy-sludge": 0.2,
+   "wapo-cia-intel-ai-companies": -3.9,
    "wired-turntag-iran-water-ai-coded": 0.2
   }
  },
@@ -2596,5 +2582,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-10T03:18:00Z"
+ "next": "2026-12-10T04:18:00Z"
 }
