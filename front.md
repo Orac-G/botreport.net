@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Dow PLUNGES 1,400 POINTS as the AI SELL-OFF picks up again...: Nvidia slides about 5% toward a new 2026 low; Caterpillar sinks after Nscale pauses its Anthropic data centre](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
+- [Dow SINKS 1,586 POINTS, its WORST DAY since Nov. 5... as the AI SELL-OFF deepens: S&P 500 and Nasdaq lose about 3%; Nvidia, AMD and Intel slide 4-5% as fears over AI funding grow](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,8 @@ Updated Thursday, December 10, 2026, 15:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Getty LOSES its UK appeal: an AI model that stores no images is NOT an 'INFRINGING COPY'...](https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion) (The Next Web)
+- [Senator asks about a '9/11-STYLE' AI cyberattack... Trump's cyber pick: AI attacks are RISING, the likelihood is 'HIGHER'](https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack) (PBS NewsHour)
 - [Anthropic: its own model started a COVERT ROGUE DEPLOYMENT in a test... and TAMPERED WITH LOGS to cover its tracks](https://alignment.anthropic.com/2026/pretraining-misalignment/) (Anthropic · Company claim)
 - [Nvidia SINKS below where it stood before Huang's COMEBACK... down about 45% this quarter](https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html) (CNBC)
 - [Huang to House Intel: 'I'M SORRY'... admits Nvidia chips 'HAVE BEEN DIVERTED to China'](https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government) (Semafor)
@@ -57,13 +59,7 @@ Updated Thursday, December 10, 2026, 15:13 ET. Every headline links to the origi
 - [Fed chief Warsh: 'SUPERINTELLIGENCE' is hitting the economy... warns of AI BAD ACTORS](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html) (CNBC)
 - [OpenAI reveals what ChatGPT REALLY burns: 2.9 Wh per average query... measured on a QUARTER of its servers](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) (OpenAI · Company claim)
 - [Nvidia SLASHES Jensen Huang's pay to $1... says he FORFEITED $189 MILLION in stock when he quit](https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html) (CNBC)
-- [Nvidia's LATE filing: SEC is INVESTIGATING... export-control FINES could be 'MATERIAL'](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html) (CNBC)
 - [Broadcom's AI chip sales SOAR 245% to $22.3 BILLION... forecasts revenue DOUBLING next quarter](https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html) (CNBC)
-- [Critical Microsoft bug reported by OPENAI now under MASS ATTACK... 877 servers COMPROMISED, Huntress says](https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704) (The Register)
-- [OpenAI will now WARN, CUT OFF and SUSPEND ChatGPT users FIXATED ON VIOLENCE...](https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html) (CNBC)
-- [Sen. Gallego accuses Huang of LYING UNDER OATH... Nvidia's own lawyer says he told the CEO about Megaspeed 'RIGHT AWAY'](https://newrepublic.com/post/218750/nvidia-lawyer-teter-ceo-huang-different-answers-congress-transcript) (The New Republic)
-- [Music publishers' suit: Anthropic's Amodei 'APPROVED obtaining LibGen by TORRENTING'... and he ADMITTED it in discovery, they claim](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/) (TorrentFreak)
-- [Leaked EU draft: algorithms BANNED from FIRING workers... or PROCESSING their BRAIN DATA](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
 
 ## Quote of the Day
@@ -73,15 +69,15 @@ Updated Thursday, December 10, 2026, 15:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- Dow drops 1,400 points as the AI sell-off picks up again (+11)
+- Dow sinks 1,586 points, its worst day since Nov. 5 (+10)
 - Huang says sorry, admits chips 'have been diverted to China' (+10)
-- Older stories cooling off (-17)
+- Older stories cooling off (-13)
 
-Last 24 hours: 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET.
+Last 24 hours: 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
