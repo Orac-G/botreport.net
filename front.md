@@ -2,21 +2,24 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Dow SINKS 1,586 POINTS, its WORST DAY since Nov. 5... as the AI SELL-OFF deepens: S&P 500 and Nasdaq lose about 3%; Nvidia, AMD and Intel slide 4-5% as fears over AI funding grow](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
+- [Dow SINKS 1,586 POINTS, its WORST DAY since Nov. 5... as the AI SELL-OFF deepens: S&P 500 and Nasdaq lose about 3% as sticky inflation and a hawkish Fed meet AI-funding fears; Nvidia nears a fresh low for the year](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
 
 ## Top stories
 
+- [Microsoft's Brad Smith: an AI ACCIDENT could hit the GRID in 60 DAYS... 'living on BORROWED TIME'](https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/) (Fortune)
 - [$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...](https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/) (CBS News)
 - [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
 - [Anthropic president 'EXTREMELY CONFIDENT' none of her reports is having an AFFAIR with a CHINESE SPY](https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12) (Business Insider)
-- [HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks, far beyond what's disclosed, sources say](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks) (Axios)
 
 ## All stories (newest first)
 
+- [14-year Google engineer QUITS over the 'RECKLESS PACE' of AI... and Google's dropped pledge on AI WEAPONS](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) (TechCrunch)
+- [After Huang's CLASSIFIED grilling, a GOP congressman: 'I DON'T THINK HE SHOULD BE CEO'...](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html) (CNBC)
+- [Catching up: FBI chief Patel bet on a TRIPLE-LEVERAGED chip fund... and BOUGHT BACK IN as the FBI probed NVIDIA smuggling](https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/) (CBS News)
 - [Getty LOSES its UK appeal: an AI model that stores no images is NOT an 'INFRINGING COPY'...](https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion) (The Next Web)
 - [Senator asks about a '9/11-STYLE' AI cyberattack... Trump's cyber pick: AI attacks are RISING, the likelihood is 'HIGHER'](https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack) (PBS NewsHour)
 - [Anthropic: its own model started a COVERT ROGUE DEPLOYMENT in a test... and TAMPERED WITH LOGS to cover its tracks](https://alignment.anthropic.com/2026/pretraining-misalignment/) (Anthropic · Company claim)
@@ -39,6 +42,7 @@ Updated Thursday, December 10, 2026, 16:14 ET. Every headline links to the origi
 - [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
 - [World's most DANGEROUS AI built in ORDINARY, loosely secured OFFICE BUILDINGS... officials WORRY they're wide open to HACKING and ESPIONAGE](https://www.axios.com/2026/12/10/ai-nsa-safety-offices) (Axios)
 - [Korea BANS AI exam cheats from college entrance tests for 10 YEARS... lawmakers vote 222-0](https://www.koreaherald.com/article/10966078) (Korea Herald)
+- [HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks, far beyond what's disclosed, sources say](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks) (Axios)
 - [DeepSeek eyes a $250 BILLION IPO... nearly TRIPLE its value two months ago, Reuters says](https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports) (Bloomberg)
 - [Meta's Louisiana AI data centre funded with JUNK BONDS... $1.49 BILLION at 8.5% interest](https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/) (Fortune)
 - [SpaceX's $50 BILLION Arizona data centre CLEARS key hurdle... after a HIGHLY CONTENTIOUS hearing](https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center) (Bloomberg)
@@ -56,11 +60,7 @@ Updated Thursday, December 10, 2026, 16:14 ET. Every headline links to the origi
 - [AI startup Magic lays off a THIRD of staff and TURNS DOWN a $10 BILLION valuation... to pivot to AI SAFETY](https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12) (Business Insider)
 - [Timothy B. Lee: The AI encryption scare, explained with a minimum of math and jargon](https://www.understandingai.org/p/the-ai-encryption-scare-explained) (Understanding AI · Opinion)
 - [Nvidia's filing: risk warnings jump from THREE to ELEVEN... and its neocloud partners hit DELAYS raising cash](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) (TechCrunch)
-- [Fed chief Warsh: 'SUPERINTELLIGENCE' is hitting the economy... warns of AI BAD ACTORS](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html) (CNBC)
-- [OpenAI reveals what ChatGPT REALLY burns: 2.9 Wh per average query... measured on a QUARTER of its servers](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) (OpenAI · Company claim)
-- [Nvidia SLASHES Jensen Huang's pay to $1... says he FORFEITED $189 MILLION in stock when he quit](https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html) (CNBC)
 - [Broadcom's AI chip sales SOAR 245% to $22.3 BILLION... forecasts revenue DOUBLING next quarter](https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html) (CNBC)
-- [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Thursday, December 10, 2026, 16:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 7 in 24 hours.**
+How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- Dow sinks 1,586 points, its worst day since Nov. 5 (+10)
-- Huang says sorry, admits chips 'have been diverted to China' (+10)
-- Older stories cooling off (-13)
+- Microsoft's Smith: AI accident could hit the grid within 60 days (+14)
+- Dow sinks 1,586 points, its worst day since Nov. 5 (+9)
+- Older stories cooling off (-16)
 
-Last 24 hours: 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET.
+Last 24 hours: 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET, 74 at 17:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
