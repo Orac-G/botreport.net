@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 18:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Thursday, December 10, 2026, 17:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [China-linked hackers aimed a FREE AI tool at 290 TARGETS in nearly 60 countries... likely run by ONE operator, CrowdStrike says](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign) (CrowdStrike)
+- [$20 MILLION for 11 DAYS: Nvidia's interim CEO Kress gets a stock bonanza... while Huang drops to a $1 SALARY](https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/) (Fortune)
+- [Meta SHOWS a viral AI rival the DOOR: Instinct BANNED from WhatsApp in the US... as Meta pushes its own Muse](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/) (Engadget)
 - [14-year Google engineer QUITS over the 'RECKLESS PACE' of AI... and Google's dropped pledge on AI WEAPONS](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) (TechCrunch)
 - [After Huang's CLASSIFIED grilling, a GOP congressman: 'I DON'T THINK HE SHOULD BE CEO'...](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html) (CNBC)
 - [Catching up: FBI chief Patel bet on a TRIPLE-LEVERAGED chip fund... and BOUGHT BACK IN as the FBI probed NVIDIA smuggling](https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/) (CBS News)
@@ -60,7 +63,6 @@ Updated Thursday, December 10, 2026, 17:14 ET. Every headline links to the origi
 - [AI startup Magic lays off a THIRD of staff and TURNS DOWN a $10 BILLION valuation... to pivot to AI SAFETY](https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12) (Business Insider)
 - [Timothy B. Lee: The AI encryption scare, explained with a minimum of math and jargon](https://www.understandingai.org/p/the-ai-encryption-scare-explained) (Understanding AI · Opinion)
 - [Nvidia's filing: risk warnings jump from THREE to ELEVEN... and its neocloud partners hit DELAYS raising cash](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) (TechCrunch)
-- [Broadcom's AI chip sales SOAR 245% to $22.3 BILLION... forecasts revenue DOUBLING next quarter](https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html) (CNBC)
 
 ## Quote of the Day
 
@@ -69,15 +71,15 @@ Updated Thursday, December 10, 2026, 17:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 7 in 24 hours.**
+How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
-- Microsoft's Smith: AI accident could hit the grid within 60 days (+14)
-- Dow sinks 1,586 points, its worst day since Nov. 5 (+9)
-- Older stories cooling off (-16)
+- One hacker, a free AI tool, 290 targets: CrowdStrike (+13)
+- Microsoft's Smith: AI accident could hit the grid within 60 days (+12)
+- Older stories cooling off (-17)
 
-Last 24 hours: 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET, 74 at 17:14 ET.
+Last 24 hours: 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
