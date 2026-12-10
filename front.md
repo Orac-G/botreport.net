@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Nscale PAUSES work on $45 BILLION Anthropic data centre until the MONEY comes through... Nasdaq futures SLIDE: Nvidia-backed Nscale is 'temporarily pausing work' on its West Virginia Monarch campus until financing closes, expected in Q1 2027](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) (CoinDesk)
+- [VERIFIED: AI-built EXOTIC SPHERES really do SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA': MIT's Andrew Sutherland independently rebuilt and checked the exotic 4-spheres from OpenAI and Anthropic's Levent Alpöge; OpenAI's claimed infinite family is not yet fully checked](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
 
 ## Top stories
 
@@ -17,6 +17,9 @@ Updated Thursday, December 10, 2026, 05:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [World's most DANGEROUS AI built in ORDINARY, loosely secured OFFICE BUILDINGS... officials WORRY they're wide open to HACKING and ESPIONAGE](https://www.axios.com/2026/12/10/ai-nsa-safety-offices) (Axios)
+- [Anthropic president 'EXTREMELY CONFIDENT' none of her direct reports is having an AFFAIR with a CHINESE SPY...](https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12) (Business Insider)
+- [Korea BANS AI exam cheats from college entrance tests for 10 YEARS... lawmakers vote 222-0](https://www.koreaherald.com/article/10966078) (Korea Herald)
 - [HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks... far beyond what's been disclosed, sources tell Axios](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks) (Axios)
 - [DeepSeek eyes a $250 BILLION IPO... nearly TRIPLE its value two months ago, Reuters says](https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports) (Bloomberg)
 - [Huang goes BEHIND CLOSED DOORS: House Intel's CLASSIFIED grilling on Chinese SPYING today...](https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing) (Semafor)
@@ -27,6 +30,7 @@ Updated Thursday, December 10, 2026, 05:13 ET. Every headline links to the origi
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
 - [TSMC sales SURGE 64% to $17 BILLION in a single month... the AI chip boom ROLLS ON](https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html) (CNBC)
 - [Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels](https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai) (Blood in the Machine · Opinion)
+- [Nscale PAUSES work on $45 BILLION Anthropic data centre until the MONEY comes through...](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) (CoinDesk)
 - [Fitch WARNS: AI debt boom raises the risk of financial CONTAGION...](https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns) (Bloomberg)
 - [Democrats plan a SPECIAL JOINT COMMITTEE on AI... to put GUARDRAILS on the industry](https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails) (Bloomberg)
 - [Ransomware gang dumps what it calls 'ALL NVIDIA DATA'... Nvidia blames a THIRD-PARTY SUPPLIER](https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739) (The Register)
@@ -58,10 +62,6 @@ Updated Thursday, December 10, 2026, 05:13 ET. Every headline links to the origi
 - [Ed Zitron: The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/) (Where's Your Ed At · Opinion)
 - [UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED-UP Mythos... and REFUSED NOTHING](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (UK AI Security Institute)
 - [FBI: AI-sped hackers now in and OUT WITH YOUR DATA in UNDER THREE HOURS... 'We are NO LONGER in a place where humans can defend against machine agentic attacks'](https://cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html) (CNBC)
-- [Malware used in Iran's hacks of 100+ U.S. WATER UTILITIES was 'simple'... and LIKELY AI-CODED, Wired reports](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/) (Wired)
-- [The machines now OUT-TALK us: AI AGENTS sent 79% of tokens on OpenRouter in November... up from 19% a year ago, and volume up 25-FOLD](https://openrouter.ai/state-of-ai/2026) (OpenRouter · Company claim)
-- [Hochul says AI cleared New York's 'POLICY SLUDGE' in under SIX MONTHS... a job that might have taken humans SEVEN YEARS](https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/) (Wired)
-- [Congress stuffs AI CHIP EXPORT CONTROLS into the annual DEFENSE BILL... 'STRONGEST in American history,' says Sen. Banks](https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill) (Semafor)
 - [Guardian investigation: offenders INCREASINGLY using easy-to-find AI tools to 'NUDIFY' innocent photos of CHILDREN...](https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb) (The Guardian)
 - [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
 
@@ -72,15 +72,15 @@ Updated Thursday, December 10, 2026, 05:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **56/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 12 in 24 hours.**
 
 What moved it:
 
-- Nscale pauses $45B Anthropic data centre until money arrives (+11)
-- Thousands of hidden AI-assisted hacks, sources tell Axios (+9)
-- Older stories cooling off (-22)
+- Checked: AI-built spheres sink the 4D Poincaré conjecture (+22)
+- Top AI built in loosely secured offices, officials worry (+7)
+- Older stories cooling off (-17)
 
-Last 24 hours: 64 at 08:13 ET, 68 at 11:13 ET, 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET.
+Last 24 hours: 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
