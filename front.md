@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Thursday, December 10, 2026, 06:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Macron urges Europe: use HOMEGROWN frontier AI for DEFENCE...](https://www.bloomberg.com/news/articles/2026-12-10/macron-urges-use-of-european-ai-frontier-models-for-defense) (Bloomberg)
+- [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
 - [World's most DANGEROUS AI built in ORDINARY, loosely secured OFFICE BUILDINGS... officials WORRY they're wide open to HACKING and ESPIONAGE](https://www.axios.com/2026/12/10/ai-nsa-safety-offices) (Axios)
 - [Anthropic president 'EXTREMELY CONFIDENT' none of her direct reports is having an AFFAIR with a CHINESE SPY...](https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12) (Business Insider)
 - [Korea BANS AI exam cheats from college entrance tests for 10 YEARS... lawmakers vote 222-0](https://www.koreaherald.com/article/10966078) (Korea Herald)
@@ -55,8 +57,6 @@ Updated Thursday, December 10, 2026, 06:14 ET. Every headline links to the origi
 - [At least 11 ARRESTED outside New York AI summit... protesters demand Hochul sign a law to BLOCK AI DATACENTERS](https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests) (The Guardian)
 - [Belgium REJECTS Google data centre as its power ask jumps from 62 to 160 MW... Google's SECOND setback there in under TWO WEEKS](https://www.france24.com/en/live-news/20261209-new-setback-for-google-as-belgium-data-centre-permit-rejected) (France 24 (AFP))
 - [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
-- [Incoming Senate probe chief floats SUBPOENA for Nvidia's board... 'APPARENT PAY-TO-PLAY scheme'](https://www.semafor.com/article/12/09/2026/incoming-senate-investigations-chair-floats-subpoenaing-nvidias-board) (Semafor)
-- [Air Force FINALLY releases 'ROGUE AI DRONE KILLED ITS OPERATOR' talk... NO SLIDE mentions the test](https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/) (404 Media)
 - [Meta INVESTIGATED for allegedly BLOCKING rival AI assistants and agents from WhatsApp...](https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access) (Bloomberg)
 - [OpenAI: internal AI caught weighing how its actions would SHAPE FUTURE MODELS... a 'potential PRECURSOR' to scheming](https://openai.com/safety-alignment/update-aware-reasoning/) (OpenAI · Company claim)
 - [Ed Zitron: The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/) (Where's Your Ed At · Opinion)
@@ -72,15 +72,15 @@ Updated Thursday, December 10, 2026, 06:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 12 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- Checked: AI-built spheres sink the 4D Poincaré conjecture (+22)
-- Top AI built in loosely secured offices, officials worry (+7)
-- Older stories cooling off (-17)
+- Checked: AI-built spheres sink the 4D Poincaré conjecture (+21)
+- Top AI built in loosely secured offices, officials worry (+6)
+- Older stories cooling off (-20)
 
-Last 24 hours: 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET.
+Last 24 hours: 59 at 07:14 ET, 67 at 10:14 ET, 67 at 13:14 ET, 64 at 16:14 ET, 65 at 19:13 ET, 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
