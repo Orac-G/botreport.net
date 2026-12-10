@@ -2,21 +2,23 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 11:12 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [VERIFIED: AI-built EXOTIC SPHERES really do SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA': MIT's Andrew Sutherland independently rebuilt and checked the exotic 4-spheres from OpenAI and Anthropic's Levent Alpöge; OpenAI's claimed infinite family is not yet fully checked](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
+- [Dow PLUNGES 1,200 POINTS as AI BUILDOUT fears and rate worries slam Wall Street...: Caterpillar sinks about 6% after Nscale pauses its Anthropic data centre; Musk says the AI debt crisis is 'already here'](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
 
 ## Top stories
 
+- [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
 - [Anthropic president 'EXTREMELY CONFIDENT' none of her reports is having an AFFAIR with a CHINESE SPY](https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12) (Business Insider)
 - [HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks, far beyond what's disclosed, sources say](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks) (Axios)
 - [Huang goes BEHIND CLOSED DOORS: House Intel's CLASSIFIED grilling on Chinese SPYING today...](https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing) (Semafor)
-- [TSMC sales SURGE 64% to $17 BILLION in a single month... the AI chip boom ROLLS ON](https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
+- [About HALF of Americans say Huang should NOT have been reinstated at Nvidia, survey finds...](https://thehill.com/policy/technology/6272031-poll-nvidia-ceo-reinstatement/) (The Hill)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
 - [Coinbase, PayPal and 81 more crypto firms PLEDGE quantum-proof plans... with 6.9 MILLION bitcoin sitting EXPOSED](https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps) (CoinDesk)
 - [Catching up: Claude hunts for PLANET NINE... finds a DWARF PLANET candidate a THIRD the size of PLUTO in under FIVE HOURS](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) (Anthropic · Company claim)
@@ -33,6 +35,7 @@ Updated Thursday, December 10, 2026, 11:12 ET. Every headline links to the origi
 - [AI 'Godfather' Bengio: today's training methods 'will automatically lead to models that want to HIDE AND CHEAT'...](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322) (ABC (Australia))
 - [McKinsey: AI puts $12 TRILLION 'up for grabs' by 2035... and customers, not companies, may pocket it](https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/) (Fortune · Analysis)
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
+- [TSMC sales SURGE 64% to $17 BILLION in a single month... the AI chip boom ROLLS ON](https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html) (CNBC)
 - [Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels](https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai) (Blood in the Machine · Opinion)
 - [Nscale PAUSES work on $45 BILLION Anthropic data centre until the MONEY comes through...](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) (CoinDesk)
 - [Fitch WARNS: AI debt boom raises the risk of financial CONTAGION...](https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns) (Bloomberg)
@@ -59,10 +62,7 @@ Updated Thursday, December 10, 2026, 11:12 ET. Every headline links to the origi
 - [Zvi Mowshowitz: Exploring Perplexity and How to Pace the Frontier](https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace) (Zvi Mowshowitz · Opinion)
 - [Mathematicians SLAM Anthropic's 'DRACONIAN' cryptography ban... call it an UNDEMOCRATIC move](https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12) (Business Insider)
 - [Catching up: OpenAI and Claude-built proofs PARTIALLY CRACK the Yang-Mills MILLENNIUM PROBLEM... the mass gap is still OPEN](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (Quanta Magazine · Preprint)
-- [OpenAI: internal AI caught weighing how its actions would SHAPE FUTURE MODELS... a 'potential PRECURSOR' to scheming](https://openai.com/safety-alignment/update-aware-reasoning/) (OpenAI · Company claim)
 - [UK lab: DOWNLOADABLE Chinese AI hacks as well as Anthropic's LOCKED-UP Mythos... and REFUSED NOTHING](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) (UK AI Security Institute)
-- [FBI: AI-sped hackers now in and OUT WITH YOUR DATA in UNDER THREE HOURS... 'We are NO LONGER in a place where humans can defend against machine agentic attacks'](https://cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html) (CNBC)
-- [Anthropic mathematician who cracked RIEMANN now CLAIMS the abc CONJECTURE and more of math's MOST FAMOUS PROBLEMS... NO PROOFS released yet](https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/) (Scientific American · Not yet verified)
 
 ## Quote of the Day
 
@@ -71,15 +71,15 @@ Updated Thursday, December 10, 2026, 11:12 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- Checked: AI-built spheres sink the 4D Poincaré conjecture (+13)
-- Claude spots a dwarf planet candidate in under five hours (+10)
-- Older stories cooling off (-29)
+- Dow drops 1,200 points on AI buildout and rate fears (+20)
+- AI agents exploit holes in up to 64% of tasks, disclose 1.5% (+9)
+- Older stories cooling off (-28)
 
-Last 24 hours: 68 at 11:13 ET, 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET, 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET.
+Last 24 hours: 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
