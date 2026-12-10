@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 9, 2026, 23:12 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -11,7 +11,7 @@ Updated Wednesday, December 9, 2026, 23:12 ET. Every headline links to the origi
 ## Top stories
 
 - [AI attacks hit jobless systems in 17+ STATES... SEVEN pulled sites OFFLINE after claims by the DEAD](https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems) (The Guardian)
-- [Nvidia SLASHES Jensen Huang's salary to $1... NO cash bonus, NO new stock awards](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/) (TechCrunch)
+- [Nvidia SLASHES Jensen Huang's pay to $1... says he FORFEITED $189 MILLION in stock when he quit](https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html) (CNBC)
 - [Broadcom's AI chip sales SOAR 245% to $22.3 BILLION... forecasts revenue DOUBLING next quarter](https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html) (CNBC)
 - [GOP's Hawley moves to FREEZE AI data centres for a YEAR... unless families get NO RATE HIKES](https://www.kctv5.com/2026/12/09/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide/) (KCTV5)
 
@@ -72,15 +72,15 @@ Updated Wednesday, December 9, 2026, 23:12 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- Nscale pauses $45B Anthropic data centre until money arrives (+18)
+- Nscale pauses $45B Anthropic data centre until money arrives (+19)
 - AI attacks hit unemployment systems in 17+ states (+8)
-- Older stories cooling off (-23)
+- Older stories cooling off (-22)
 
-Last 24 hours: 63 at 23:13 ET, 58 at 02:13 ET, 58 at 05:13 ET, 64 at 08:13 ET, 68 at 11:13 ET, 69 at 14:15 ET, 67 at 17:13 ET, 63 at 20:12 ET, 66 at 23:12 ET.
+Last 24 hours: 61 at 03:13 ET, 54 at 06:13 ET, 67 at 09:13 ET, 69 at 12:13 ET, 68 at 15:14 ET, 67 at 18:13 ET, 66 at 21:13 ET, 63 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
