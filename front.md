@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Friday, December 11, 2026, 16:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Trump orders agencies to use AI for cyber defence 'WHEREVER POSSIBLE'... and eyes GRANT leverage over states](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) (FedScoop)
+- [Cabinet BLAME GAME over Nvidia's China chips: Lutnick eyes BESSENT, Semafor says... Treasury: 'IMPOSSIBLE'](https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles) (Semafor)
+- [Unions and progressives demand an AI FREEZE until Congress passes GUARDRAILS, The Hill says](https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/) (The Hill)
 - [Code-breakers push back: DOZENS of security experts say Anthropic and OpenAI's anti-hacking BLOCKS make the internet LESS safe](https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) (Scientific American)
 - [Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences](https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences) (Zvi Mowshowitz · Opinion)
 - [Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'](https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/) (Fortune)
@@ -65,15 +68,15 @@ Updated Friday, December 11, 2026, 16:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), down 6 in 24 hours.**
 
 What moved it:
 
 - Maryland declares an emergency over an 'AI-assisted' hack (+13)
-- OpenAI's Astra hears and sees; in tests it ran past warnings (+12)
-- Older stories cooling off (-26)
+- Anthropic: its models now build some upgrades on their own (+9)
+- Older stories cooling off (-28)
 
-Last 24 hours: 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET, 62 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 64 at 10:13 ET, 64 at 13:14 ET, 70 at 16:13 ET.
+Last 24 hours: 74 at 17:14 ET, 73 at 20:14 ET, 69 at 23:13 ET, 60 at 02:13 ET, 57 at 05:14 ET, 65 at 08:13 ET, 66 at 11:13 ET, 68 at 14:14 ET, 68 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
