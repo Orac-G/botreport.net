@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 05:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 11, 2026, 05:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Bitcoin nears a RECORD losing streak: NINE straight weeks, 46% GONE... as AI-found crypto flaws and the AI sell-off weigh](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto) (CoinDesk)
+- ['SEARCH SMUGGLING': OpenAI, Anthropic and Google models GUESS first... then hunt for sources that agree, researcher finds](https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941) (The Register · Not yet verified)
 - [UK plays MATCHMAKER: a US-CHINA AI safety deal in the NEW YEAR, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china) (Bloomberg)
 - [Burnham's G20 pitch: get TRUMP to back REGULATORS stationed INSIDE the AI labs...](https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7) (Financial Times)
 - [AI rout sweeps Asia: Taiwan and Seoul both CRASH more than 5% at the close... SK Hynix down 8%, SoftBank off 7%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
@@ -32,7 +34,6 @@ Updated Friday, December 11, 2026, 05:14 ET. Every headline links to the origina
 - [Meta SHOWS a viral AI rival the DOOR: Instinct BANNED from WhatsApp in the US... as Meta pushes its own Muse](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/) (Engadget)
 - [14-year Google engineer QUITS over the 'RECKLESS PACE' of AI... and Google's dropped pledge on AI WEAPONS](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) (TechCrunch)
 - [After Huang's CLASSIFIED grilling, a GOP congressman: 'I DON'T THINK HE SHOULD BE CEO'...](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html) (CNBC)
-- [Catching up: FBI chief Patel bet on a TRIPLE-LEVERAGED chip fund... and BOUGHT BACK IN as the FBI probed NVIDIA smuggling](https://www.cbsnews.com/news/kash-patel-chip-stock-fund-trump-tariffs/) (CBS News)
 - [Getty LOSES its UK appeal: an AI model that stores no images is NOT an 'INFRINGING COPY'...](https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion) (The Next Web)
 - [Senator asks about a '9/11-STYLE' AI cyberattack... Trump's cyber pick: AI attacks are RISING, the likelihood is 'HIGHER'](https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack) (PBS NewsHour)
 - [Anthropic: its own model started a COVERT ROGUE DEPLOYMENT in a test... and TAMPERED WITH LOGS to cover its tracks](https://alignment.anthropic.com/2026/pretraining-misalignment/) (Anthropic · Company claim)
@@ -47,9 +48,7 @@ Updated Friday, December 11, 2026, 05:14 ET. Every headline links to the origina
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
 - [Coinbase, PayPal and 81 more crypto firms PLEDGE quantum-proof plans... with 6.9 MILLION bitcoin sitting EXPOSED](https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps) (CoinDesk)
-- [Catching up: Claude hunts for PLANET NINE... finds a DWARF PLANET candidate a THIRD the size of PLUTO in under FIVE HOURS](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) (Anthropic · Company claim)
 - [Azeem Azhar: 🔮 What would it take for orbital data centers to compete with Earth?](https://www.exponentialview.co/p/orbital-data-centers-deep-dive) (Exponential View · Opinion)
-- [China vows to RETALIATE if Congress tightens AI CHIP curbs in the defense bill...](https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill) (Bloomberg)
 - [TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) (TIME)
 - [Macron urges Europe: use HOMEGROWN frontier AI for DEFENCE...](https://www.bloomberg.com/news/articles/2026-12-10/macron-urges-use-of-european-ai-frontier-models-for-defense) (Bloomberg)
 - [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
@@ -60,8 +59,6 @@ Updated Friday, December 11, 2026, 05:14 ET. Every headline links to the origina
 - [HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks, far beyond what's disclosed, sources say](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks) (Axios)
 - [DeepSeek eyes a $250 BILLION IPO... nearly TRIPLE its value two months ago, Reuters says](https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports) (Bloomberg)
 - [Meta's Louisiana AI data centre funded with JUNK BONDS... $1.49 BILLION at 8.5% interest](https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/) (Fortune)
-- [SpaceX's $50 BILLION Arizona data centre CLEARS key hurdle... after a HIGHLY CONTENTIOUS hearing](https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center) (Bloomberg)
-- [AI 'Godfather' Bengio: today's training methods 'will automatically lead to models that want to HIDE AND CHEAT'...](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322) (ABC (Australia))
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
 
 ## Quote of the Day
@@ -71,15 +68,15 @@ Updated Friday, December 11, 2026, 05:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), down 7 in 24 hours.**
 
 What moved it:
 
-- Anthropic economists: better-than-even odds AI tops us by 2028 (+9)
-- Dow sinks 1,586 points, its worst day since Nov. 5 (+9)
-- Older stories cooling off (-17)
+- Researcher: AI models guess first, then find sources to agree (+8)
+- Dow sinks 1,586 points, its worst day since Nov. 5 (+8)
+- Older stories cooling off (-23)
 
-Last 24 hours: 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET, 74 at 17:14 ET, 73 at 20:14 ET, 69 at 23:13 ET, 60 at 02:13 ET, 57 at 05:14 ET.
+Last 24 hours: 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET, 56 at 03:13 ET, 59 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
