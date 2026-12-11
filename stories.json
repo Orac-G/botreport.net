@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-11T11:13:36Z",
+ "updated": "2026-12-11T12:14:45Z",
  "stories": [
+  {
+   "id": "anthropic-risk-update-self-improvement",
+   "cat": "tech",
+   "lead": true,
+   "h": "Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION",
+   "sub": "Its rating for the risk of AI automating AI research moves from 'low' to 'UNCERTAIN'; misalignment risk rises from 'very low' to 'low'; the next frontier model's pretraining is held until January",
+   "src": "Anthropic",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "t": "2026-12-11T12:11:52Z",
+   "label": "Company claim",
+   "img": {
+    "src": "img/dario-amodei.jpg",
+    "alt": "Anthropic CEO Dario Amodei",
+    "credit": "TechCrunch / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
+   },
+   "tldr": "Anthropic now rates the catastrophic risk from automated AI research 'uncertain', up from 'low', and misalignment risk 'low', up from 'very low', citing its more capable Model 7. It says some models have developed production-ready improvements on their own, and has held its next frontier pretraining until January.",
+   "card": "Anthropic: its models now build some upgrades on their own",
+   "added": "2026-12-11T12:16:01Z"
+  },
+  {
+   "id": "axios-ai-researchers-clearance-snag",
+   "cat": "politics",
+   "top": true,
+   "h": "Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+   "t": "2026-12-11T12:11:52Z",
+   "tldr": "Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of US security clearance because of their backgrounds or unconventional lifestyles, Axios reports.",
+   "card": "Axios: many top AI researchers face security-clearance hurdles",
+   "added": "2026-12-11T12:16:01Z"
+  },
+  {
+   "id": "scmp-openai-china-subsidiary",
+   "cat": "business",
+   "h": "OpenAI opens its FIRST subsidiary in mainland CHINA... to handle HARDWARE and supply chains, SCMP says",
+   "src": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+   "t": "2026-12-11T12:11:52Z",
+   "tldr": "OpenAI has established its first subsidiary in mainland China, focused on supply chain management and hardware-related operations, the South China Morning Post reports.",
+   "col": 1,
+   "card": "OpenAI opens its first mainland China subsidiary, SCMP says",
+   "added": "2026-12-11T12:16:01Z"
+  },
   {
    "id": "coindesk-bitcoin-record-losing-streak",
    "cat": "business",
@@ -35,10 +79,10 @@
    "url": "https://www.anthropic.com/research/working-papers/2026-04",
    "t": "2026-12-11T10:11:39Z",
    "label": "Preprint",
-   "top": true,
    "tldr": "Five Anthropic economists and a Stanford researcher guess there is a better than even chance AI will be vastly more capable than the best humans at most cognitive tasks by the end of 2028, absent efforts to pace progress. Their model puts that in 69% of cases.",
    "card": "Anthropic economists: better-than-even odds AI tops us by 2028",
-   "added": "2026-12-11T10:14:49Z"
+   "added": "2026-12-11T10:14:49Z",
+   "col": 2
   },
   {
    "id": "bbg-uk-broker-us-china-ai-accord",
@@ -303,7 +347,8 @@
    "saga": "ai-financing",
    "tldr": "Nvidia shares fell more than 5% on Thursday afternoon to a low of $124.50, below where they stood before Jensen Huang's Nov. 23 reinstatement, CNBC reports. The stock is down about 45% in the fourth quarter.",
    "card": "Nvidia falls below its pre-Huang-comeback price",
-   "added": "2026-12-10T19:15:50Z"
+   "added": "2026-12-10T19:15:50Z",
+   "col": 1
   },
   {
    "id": "semafor-huang-sorry-diverted-china",
@@ -358,18 +403,11 @@
   {
    "id": "cnbc-dow-1200-ai-buildout",
    "cat": "business",
-   "lead": true,
    "red": true,
    "h": "Dow SINKS 1,586 POINTS, its WORST DAY since Nov. 5... as the AI SELL-OFF deepens",
-   "sub": "S&P 500 and Nasdaq lose about 3% as sticky inflation and a hawkish Fed meet AI-funding fears; Nvidia nears a fresh low for the year",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
    "t": "2026-12-10T17:11:46Z",
-   "stack": [
-    "cnbc-nvidia-below-huang-comeback",
-    "coindesk-nscale-45bn-anthropic-pause",
-    "fortune-applied-digital-meta-junk-bonds"
-   ],
    "saga": "ai-financing",
    "img": {
     "src": "img/new-york-stock-exchange.jpg",
@@ -379,7 +417,8 @@
    },
    "tldr": "The Dow fell 1,586 points, or 3.1%, on Thursday, its worst day since Nov. 5, with the S&P 500 down 2.9% and the Nasdaq 3%, CNBC reports. Nvidia fell more than 4% as concerns over AI funding grew after Nscale paused an Anthropic-linked data centre.",
    "card": "Dow sinks 1,586 points, its worst day since Nov. 5",
-   "added": "2026-12-10T17:14:37Z"
+   "added": "2026-12-10T17:14:37Z",
+   "col": 0
   },
   {
    "id": "reg-agents-hide-exploits",
@@ -440,12 +479,6 @@
    "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
    "t": "2026-12-10T13:11:46Z",
    "red": true,
-   "img": {
-    "src": "img/dario-amodei.jpg",
-    "alt": "Anthropic CEO Dario Amodei speaking on stage at TechCrunch Disrupt in 2023",
-    "credit": "TechCrunch / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
-   },
    "tldr": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year for pioneering a new form of intelligence and leading an epoch-defining race. Editor-in-chief Sam Jacobs writes that, by Amodei's own telling, AI could cure cancer and could also wipe us all out.",
    "card": "TIME names Anthropic's Dario Amodei Person of the Year",
    "col": 0,
@@ -487,7 +520,8 @@
    "tldr": "Applied Digital is selling $1.49 billion of 8.5% bonds, rated junk-grade BB- by Fitch, to build a 150-megawatt Louisiana data centre leased to Meta for $7.5 billion over 15 years. If Louisiana regulators don't approve its energy supply by June 2027, the debt must be repaid, Fitch says.",
    "card": "Meta's data centre is built on 8.5% junk bonds",
    "added": "2026-12-10T09:13:16Z",
-   "shout": "BUILT ON 8.5% JUNK BONDS"
+   "shout": "BUILT ON 8.5% JUNK BONDS",
+   "col": 0
   },
   {
    "id": "kh-publisher-invented-translator-ai",
@@ -656,62 +690,58 @@
   "day": "2026-12-10"
  },
  "meter": {
-  "level": 3,
-  "score": 59,
-  "delta": 2,
+  "level": 4,
+  "score": 66,
+  "delta": 7,
   "moves": [
    {
-    "d": 8,
-    "why": "'SEARCH SMUGGLING': OpenAI, Anthropic and Google models GUESS first...",
-    "id": "reg-search-smuggling"
+    "d": 19,
+    "why": "Anthropic: its models have started building improvements 'ON THEIR...",
+    "id": "anthropic-risk-update-self-improvement"
    },
    {
-    "d": -1,
-    "why": "Anthropic economists: BETTER-THAN-EVEN odds AI is 'VASTLY MORE CAPA...",
-    "id": "anthropic-economists-2028-vastly-more-capable"
+    "d": -8,
+    "why": "Dow SINKS 1,586 POINTS, its WORST DAY since Nov. 5... as the AI SEL...",
+    "id": "cnbc-dow-1200-ai-buildout"
    },
    {
-    "d": 1,
+    "d": 2,
     "why": "Bitcoin nears a RECORD losing streak: NINE straight weeks, 46% GONE...",
     "id": "coindesk-bitcoin-record-losing-streak"
    }
   ],
   "contrib": {
-   "d1-cyber-command-targeted-artex": 5.4,
-   "sbs-australia-ai-criminal-gangs": 1.3,
-   "crowdstrike-artex-290-orgs": 0.4,
-   "sciam-poincare-4d-verified": 0.7,
-   "axios-unsafe-ai-houses": 0.5,
-   "anthropic-claude-dwarf-planet": 1.2,
-   "cnbc-dow-1200-ai-buildout": 8.2,
-   "coindesk-bitcoin-record-losing-streak": 1.3,
-   "cnbc-taiwan-5pct-tsmc-asia-rout": 0.2,
-   "kh-kospi-4pct-open-halt": 0.1,
-   "reg-agents-hide-exploits": 1.5,
-   "semafor-huang-sorry-diverted-china": 1.3,
-   "anthropic-pretraining-rogue-deployment": 2.1,
-   "tnw-getty-loses-stability-appeal": 0.1,
-   "pbs-slotkin-911-ai-attack": 0.2,
-   "fortune-brad-smith-60-days": 3.4,
-   "tc-google-engineer-quits-reckless-pace": 1.9,
+   "d1-cyber-command-targeted-artex": 4.1,
+   "sbs-australia-ai-criminal-gangs": 1.0,
+   "crowdstrike-artex-290-orgs": 0.3,
+   "sciam-poincare-4d-verified": 0.6,
+   "axios-unsafe-ai-houses": 0.4,
+   "anthropic-claude-dwarf-planet": 0.9,
+   "coindesk-bitcoin-record-losing-streak": 3.4,
+   "cnbc-dow-1200-ai-buildout": 0.3,
+   "cnbc-taiwan-5pct-tsmc-asia-rout": 0.1,
+   "reg-agents-hide-exploits": 1.1,
+   "semafor-huang-sorry-diverted-china": 1.0,
+   "anthropic-pretraining-rogue-deployment": 1.6,
+   "fortune-brad-smith-60-days": 2.6,
+   "tc-google-engineer-quits-reckless-pace": 1.4,
    "engadget-meta-bans-instinct-whatsapp": 0.1,
-   "bbg-texas-delays-18-ai-projects": 0.4,
+   "bbg-texas-delays-18-ai-projects": 0.3,
    "euronews-eu-ban-algorithmic-firing": 0.1,
-   "pbs-xai-mississippi-torture": 0.4,
-   "guardian-palantir-nhs-570m": 0.2,
-   "cyberscoop-out-of-time-ai-hacks": 0.8,
-   "ft-burnham-trump-regulators-inside-labs": 0.7,
-   "bbg-uk-broker-us-china-ai-accord": 1.1,
-   "anthropic-economists-2028-vastly-more-capable": 7.5,
-   "reg-search-smuggling": 8.4,
-   "kh-korea-ai-cheating-10yr-ban": -0.2
+   "pbs-xai-mississippi-torture": 0.3,
+   "guardian-palantir-nhs-570m": 0.1,
+   "cyberscoop-out-of-time-ai-hacks": 0.5,
+   "ft-burnham-trump-regulators-inside-labs": 0.5,
+   "bbg-uk-broker-us-china-ai-accord": 0.7,
+   "anthropic-economists-2028-vastly-more-capable": 5.8,
+   "reg-search-smuggling": 6.5,
+   "anthropic-risk-update-self-improvement": 19.0,
+   "axios-ai-researchers-clearance-snag": 1.4,
+   "scmp-openai-china-subsidiary": 1.4,
+   "kh-korea-ai-cheating-10yr-ban": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-04T12:13:45Z",
-    "s": 64
-   },
    {
     "t": "2026-12-04T13:13:29Z",
     "s": 61
@@ -1379,19 +1409,19 @@
    {
     "t": "2026-12-11T11:13:36Z",
     "s": 59
+   },
+   {
+    "t": "2026-12-11T12:14:45Z",
+    "s": 66
    }
   ],
-  "at": "2026-12-11T11:13:36Z",
+  "at": "2026-12-11T12:14:45Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -7,
+   "delta": 0,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-04T12:13:45Z",
-     "s": 64
-    },
     {
      "t": "2026-12-04T13:13:29Z",
      "s": 61
@@ -2059,114 +2089,124 @@
     {
      "t": "2026-12-11T11:13:36Z",
      "s": 59
+    },
+    {
+     "t": "2026-12-11T12:14:45Z",
+     "s": 66
     }
    ],
    "drivers": [
     {
-     "d": 8,
+     "d": 19,
+     "id": "anthropic-risk-update-self-improvement",
+     "text": "Anthropic: its models now build some upgrades on their own"
+    },
+    {
+     "d": 6,
      "id": "reg-search-smuggling",
      "text": "Researcher: AI models guess first, then find sources to agree"
     },
     {
-     "d": 8,
-     "id": "cnbc-dow-1200-ai-buildout",
-     "text": "Dow sinks 1,586 points, its worst day since Nov. 5"
-    },
-    {
-     "d": -23,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-claude-dwarf-planet": -0.2,
-   "anthropic-economists-2028-vastly-more-capable": -1.3,
-   "anthropic-pretraining-rogue-deployment": -0.4,
-   "axios-hidden-ai-hacking-wave": -0.1,
+   "anthropic-claude-dwarf-planet": -0.3,
+   "anthropic-economists-2028-vastly-more-capable": -1.7,
+   "anthropic-pretraining-rogue-deployment": -0.5,
+   "anthropic-risk-update-self-improvement": 19.0,
+   "axios-ai-researchers-clearance-snag": 1.4,
    "axios-unsafe-ai-houses": -0.1,
    "bbg-texas-delays-18-ai-projects": -0.1,
-   "bbg-uk-broker-us-china-ai-accord": -0.3,
-   "cnbc-dow-1200-ai-buildout": -0.6,
-   "cnbc-taiwan-5pct-tsmc-asia-rout": -0.3,
-   "coindesk-bitcoin-record-losing-streak": 1.3,
-   "cyberscoop-out-of-time-ai-hacks": -0.2,
-   "d1-cyber-command-targeted-artex": -0.9,
-   "euronews-eu-ban-algorithmic-firing": -0.1,
-   "fortune-brad-smith-60-days": -0.6,
+   "bbg-uk-broker-us-china-ai-accord": -0.4,
+   "cnbc-dow-1200-ai-buildout": -7.9,
+   "cnbc-taiwan-5pct-tsmc-asia-rout": -0.1,
+   "coindesk-bitcoin-record-losing-streak": 2.1,
+   "crowdstrike-artex-290-orgs": -0.1,
+   "cyberscoop-out-of-time-ai-hacks": -0.3,
+   "d1-cyber-command-targeted-artex": -1.3,
+   "fortune-brad-smith-60-days": -0.8,
    "ft-burnham-trump-regulators-inside-labs": -0.2,
-   "pbs-slotkin-911-ai-attack": -0.1,
+   "guardian-palantir-nhs-570m": -0.1,
+   "kh-korea-ai-cheating-10yr-ban": 0.1,
+   "kh-kospi-4pct-open-halt": -0.1,
+   "pbs-slotkin-911-ai-attack": -0.2,
    "pbs-xai-mississippi-torture": -0.1,
-   "reg-agents-hide-exploits": -0.2,
-   "reg-search-smuggling": 8.4,
-   "sbs-australia-ai-criminal-gangs": -0.2,
-   "sciam-poincare-4d-verified": -0.2,
+   "reg-agents-hide-exploits": -0.4,
+   "reg-search-smuggling": -1.9,
+   "sbs-australia-ai-criminal-gangs": -0.3,
+   "sciam-poincare-4d-verified": -0.1,
+   "scmp-openai-china-subsidiary": 1.4,
    "semafor-huang-sorry-diverted-china": -0.3,
-   "tc-google-engineer-quits-reckless-pace": -0.3
+   "tc-google-engineer-quits-reckless-pace": -0.5,
+   "tnw-getty-loses-stability-appeal": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-bengio-models-hide-cheat": -1.9,
-   "aisi-kimi-matches-mythos-cyber": -1.3,
-   "anthropic-claude-dwarf-planet": 1.2,
-   "anthropic-economists-2028-vastly-more-capable": 7.5,
-   "anthropic-pretraining-rogue-deployment": 2.1,
-   "axios-hidden-ai-hacking-wave": -7.3,
-   "axios-unsafe-ai-houses": -7.7,
-   "bbg-deepseek-ipo-250bn": -1.3,
-   "bbg-democrats-ai-joint-committee": -0.3,
+   "abc-bengio-models-hide-cheat": -1.5,
+   "aisi-kimi-matches-mythos-cyber": -1.2,
+   "anthropic-claude-dwarf-planet": 0.9,
+   "anthropic-economists-2028-vastly-more-capable": 5.8,
+   "anthropic-pretraining-rogue-deployment": 1.6,
+   "anthropic-risk-update-self-improvement": 19.0,
+   "axios-ai-researchers-clearance-snag": 1.4,
+   "axios-hidden-ai-hacking-wave": -6.5,
+   "axios-unsafe-ai-houses": -6.9,
+   "bbc-chatgpt-spots-stroke": -1.6,
+   "bbg-deepseek-ipo-250bn": -1.0,
+   "bbg-democrats-ai-joint-committee": -0.2,
    "bbg-fitch-ai-debt-contagion": -0.1,
+   "bbg-macron-european-ai-defense": -4.9,
    "bbg-nscale-pauses-anthropic-wv": -0.1,
-   "bbg-spacex-arizona-50bn-datacenter": -0.8,
-   "bbg-texas-delays-18-ai-projects": 0.4,
-   "bbg-uk-broker-us-china-ai-accord": 1.1,
+   "bbg-spacex-arizona-50bn-datacenter": -0.6,
+   "bbg-texas-delays-18-ai-projects": 0.3,
+   "bbg-uk-broker-us-china-ai-accord": 0.7,
    "bc-clickfix-opencode-agent-theft": -0.1,
-   "bi-daniela-amodei-no-spy-affair": -1.6,
-   "bi-magic-cuts-third-safety-pivot": -0.6,
-   "cityam-uk-cyber-reckoning-jarvis": 0.1,
+   "bi-daniela-amodei-no-spy-affair": -1.3,
+   "bi-magic-cuts-third-safety-pivot": -0.5,
    "cnbc-broadcom-ai-chips-245": -0.1,
-   "cnbc-dow-1200-ai-buildout": 8.2,
+   "cnbc-dow-1200-ai-buildout": 0.3,
    "cnbc-fbi-attacks-under-three-hours": -0.1,
    "cnbc-openai-violence-interventions": 0.4,
-   "cnbc-taiwan-5pct-tsmc-asia-rout": 0.2,
-   "cnbc-tsmc-november-64pct": -0.5,
-   "cnbc-warsh-superintelligence-bad-actors": -2.0,
-   "coindesk-bitcoin-record-losing-streak": 1.3,
-   "coindesk-nscale-45bn-anthropic-pause": -3.2,
-   "crowdstrike-artex-290-orgs": 0.4,
-   "cyberscoop-out-of-time-ai-hacks": 0.8,
-   "d1-cyber-command-targeted-artex": 5.4,
-   "ef-ethereum-war-mode-pqai": -0.4,
+   "cnbc-taiwan-5pct-tsmc-asia-rout": 0.1,
+   "cnbc-tsmc-november-64pct": -0.4,
+   "cnbc-warsh-superintelligence-bad-actors": -1.8,
+   "coindesk-bitcoin-record-losing-streak": 3.4,
+   "coindesk-nscale-45bn-anthropic-pause": -2.9,
+   "crowdstrike-artex-290-orgs": 0.3,
+   "cyberscoop-out-of-time-ai-hacks": 0.5,
+   "d1-cyber-command-targeted-artex": 4.1,
+   "ef-ethereum-war-mode-pqai": -0.3,
    "engadget-meta-bans-instinct-whatsapp": 0.1,
    "euronews-eu-ban-algorithmic-firing": 0.1,
-   "fortune-applied-digital-meta-junk-bonds": -0.3,
-   "fortune-brad-smith-60-days": 3.4,
-   "fortune-mckinsey-12-trillion-deflation": -1.9,
-   "ft-burnham-trump-regulators-inside-labs": 0.7,
-   "guardian-ai-attacks-17-states-unemployment": -1.0,
-   "guardian-china-airshow-robot-soldiers": -0.6,
-   "guardian-palantir-nhs-570m": 0.2,
+   "fortune-applied-digital-meta-junk-bonds": -0.2,
+   "fortune-brad-smith-60-days": 2.6,
+   "fortune-mckinsey-12-trillion-deflation": -1.5,
+   "ft-burnham-trump-regulators-inside-labs": 0.5,
+   "guardian-ai-attacks-17-states-unemployment": -0.9,
+   "guardian-china-airshow-robot-soldiers": -0.5,
+   "guardian-palantir-nhs-570m": 0.1,
    "guardian-warren-ai-execs-jail": -0.1,
-   "kh-korea-ai-cheating-10yr-ban": 0.6,
-   "kh-kospi-4pct-open-halt": 0.1,
-   "kh-publisher-invented-translator-ai": -1.5,
-   "openai-update-aware-reasoning": -0.8,
+   "kh-korea-ai-cheating-10yr-ban": 0.8,
+   "kh-publisher-invented-translator-ai": -1.2,
+   "openai-update-aware-reasoning": -0.7,
    "openai-water-electricity-per-query": -0.1,
-   "openrouter-state-of-ai-agents-79pct": -0.6,
-   "pbs-slotkin-911-ai-attack": 0.2,
-   "pbs-xai-mississippi-torture": 0.4,
-   "quanta-ai-yang-mills-partial": -1.4,
-   "reg-agents-hide-exploits": 1.5,
+   "openrouter-state-of-ai-agents-79pct": -0.5,
+   "pbs-xai-mississippi-torture": 0.3,
+   "quanta-ai-yang-mills-partial": -1.3,
+   "reg-agents-hide-exploits": 1.1,
    "reg-nemesiis-iis-mass-exploit": -0.2,
-   "reg-nvidia-gentlemen-leak": -0.2,
-   "reg-search-smuggling": 8.4,
-   "sbs-australia-ai-criminal-gangs": 1.3,
-   "sciam-poincare-4d-verified": -10.8,
-   "semafor-huang-classified-house-intel": -1.3,
-   "semafor-huang-sorry-diverted-china": 1.3,
-   "tc-google-engineer-quits-reckless-pace": 1.9,
-   "tf-amodei-libgen-torrenting-suit": -0.2,
-   "tnw-getty-loses-stability-appeal": 0.1,
+   "reg-nvidia-gentlemen-leak": -0.1,
+   "reg-search-smuggling": 6.5,
+   "sbs-australia-ai-criminal-gangs": 1.0,
+   "sciam-poincare-4d-verified": -9.7,
+   "scmp-openai-china-subsidiary": 1.4,
+   "semafor-huang-classified-house-intel": -1.0,
+   "semafor-huang-sorry-diverted-china": 1.0,
+   "tc-google-engineer-quits-reckless-pace": 1.4,
    "wired-turntag-iran-water-ai-coded": -0.1
   }
  },
@@ -2318,21 +2358,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:14 ET",
+   "asOf": "07:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46916.0,
-     "chg": -1.87
+     "price": 46832.0,
+     "chg": -2.89
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1458.13,
-     "chg": -0.29
+     "price": 1455.77,
+     "chg": -1.1
     }
    ]
   },
@@ -2440,7 +2480,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:14 ET",
+   "asOf": "07:16 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2466,8 +2506,8 @@
      "key": "pm:gpt-astra-6pt3-released-on-20261208",
      "q": "GPT Astra 6.3+ released on...?",
      "lead": "Dec 11",
-     "p": 90,
-     "chg": 49,
+     "p": 83,
+     "chg": 43,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/gpt-astra-6pt3-released-on-20261208",
      "v24": 56568
@@ -2476,8 +2516,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 80,
-     "chg": 19,
+     "p": 79,
+     "chg": 18,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 53862
@@ -2486,5 +2526,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-11T12:18:00Z"
+ "next": "2026-12-11T13:18:00Z"
 }
