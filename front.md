@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 00:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,10 +17,11 @@ Updated Friday, December 11, 2026, 00:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [AI rout sweeps Asia: Taiwan TUMBLES 5%, TSMC sheds 5%... Seoul down nearly 5%, SoftBank off 7%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
+- [Jordan Schneider: Angels and AI](https://www.chinatalk.media/p/angels-and-ai) (ChinaTalk · Opinion)
 - [Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...](https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0) (SBS News)
 - ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
 - [Daniel Kokotajlo: On Dwarkesh’s deployment lag proposal](https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal) (AI Futures Project · Opinion)
-- [Seoul PLUNGES 4% at the open and program trading is HALTED... SK hynix down 7% as the AI rout hits Asia](https://www.koreaherald.com/article/10966434) (Korea Herald)
 - [Palantir's NHS data contract TRIPLES in cost to £570 MILLION... auditors count £245m in benefits from £241m spent](https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office) (The Guardian)
 - [Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread](https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit) (Bloomberg)
 - ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
@@ -60,7 +61,6 @@ Updated Friday, December 11, 2026, 00:14 ET. Every headline links to the origina
 - [SpaceX's $50 BILLION Arizona data centre CLEARS key hurdle... after a HIGHLY CONTENTIOUS hearing](https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center) (Bloomberg)
 - [AI 'Godfather' Bengio: today's training methods 'will automatically lead to models that want to HIDE AND CHEAT'...](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322) (ABC (Australia))
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
-- [Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels](https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai) (Blood in the Machine · Opinion)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Friday, December 11, 2026, 00:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- Hackers hit Cyber Command, maybe with free AI tool Artex (+10)
+- Hackers hit Cyber Command, maybe with free AI tool Artex (+9)
 - Dow sinks 1,586 points, its worst day since Nov. 5 (+9)
-- Older stories cooling off (-18)
+- Older stories cooling off (-16)
 
-Last 24 hours: 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET.
+Last 24 hours: 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET, 62 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
