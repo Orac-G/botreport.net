@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-11T15:13:53Z",
+ "updated": "2026-12-11T16:13:48Z",
  "stories": [
+  {
+   "id": "cnbc-gates-cyberattacks-every-week",
+   "cat": "tech",
+   "h": "Bill Gates warns of AI cyberattacks 'EVERY WEEK'... calls Trump's Huang push 'VERY UNUSUAL'",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "t": "2026-12-11T16:11:40Z",
+   "tldr": "Bill Gates told CNBC that cyberattacks will run at a heightened level next year as hackers use more capable AI, with \"something happening every week\". He also called the White House's push to reinstate Jensen Huang \"very unusual\" and said he disagrees with it.",
+   "card": "Gates: AI cyberattacks 'every week', and 'not doom marketing'",
+   "col": 2,
+   "img": {
+    "src": "img/bill-gates.jpg",
+    "alt": "Bill Gates",
+    "credit": "Bogdan Hoyaux / European Union / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg"
+   },
+   "added": "2026-12-11T16:14:47Z"
+  },
+  {
+   "id": "axios-tom-brown-shares-20m-kids",
+   "cat": "business",
+   "h": "Anthropic co-founder to GIVE his shares to some 20 MILLION American KIDS...",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
+   "t": "2026-12-11T16:11:40Z",
+   "tldr": "Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children through Trump Accounts, Axios reports.",
+   "card": "Anthropic co-founder gives his shares to 20 million US kids",
+   "col": 2,
+   "added": "2026-12-11T16:14:47Z"
+  },
+  {
+   "id": "guardian-xai-plume-from-space",
+   "cat": "business",
+   "group": "xai-mississippi",
+   "h": "Musk's AI power plants leave a pollution PLUME visible FROM SPACE, Guardian says...",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+   "t": "2026-12-11T16:11:40Z",
+   "tldr": "The Guardian reports that the power plants for Elon Musk's giant AI datacenter in Tennessee produce a plume of air pollution visible from space. SpaceXSI has sidestepped regulations by claiming its gas turbines are 'mobile sources' of pollution, the Guardian says.",
+   "card": "Musk's AI power plants: a pollution plume visible from space",
+   "col": 1,
+   "added": "2026-12-11T16:14:47Z"
+  },
   {
    "id": "ap-passport-hack-altman-harry",
    "cat": "tech",
@@ -265,7 +308,8 @@
    "tldr": "PBS NewsHour reports from northern Mississippi, where residents describe the toll of living near an xAI data center. Critics worry about water use, rising electricity bills and health risks, while supporters see jobs and investment, PBS says.",
    "col": 1,
    "card": "'This is torture': living next to xAI's data centre",
-   "added": "2026-12-11T00:16:46Z"
+   "added": "2026-12-11T00:16:46Z",
+   "group": "xai-mississippi"
   },
   {
    "id": "crowdstrike-artex-290-orgs",
@@ -448,12 +492,6 @@
    "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
    "t": "2026-12-10T17:11:46Z",
    "saga": "ai-financing",
-   "img": {
-    "src": "img/new-york-stock-exchange.jpg",
-    "alt": "The New York Stock Exchange building on Wall Street",
-    "credit": "Jeffrey Zeldman from Manhattan, USA / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg"
-   },
    "tldr": "The Dow fell 1,586 points, or 3.1%, on Thursday, its worst day since Nov. 5, with the S&P 500 down 2.9% and the Nasdaq 3%, CNBC reports. Nvidia fell more than 4% as concerns over AI funding grew after Nscale paused an Anthropic-linked data centre.",
    "card": "Dow sinks 1,586 points, its worst day since Nov. 5",
    "added": "2026-12-10T17:14:37Z",
@@ -485,19 +523,6 @@
    "added": "2026-12-10T15:15:13Z"
   },
   {
-   "id": "coindesk-83-firms-quantum-roadmaps",
-   "cat": "business",
-   "h": "Coinbase, PayPal and 81 more crypto firms PLEDGE quantum-proof plans... with 6.9 MILLION bitcoin sitting EXPOSED",
-   "src": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps",
-   "t": "2026-12-10T15:13:54Z",
-   "saga": "crypto-break",
-   "col": 2,
-   "card": "83 crypto firms pledge quantum-proof plans; 6.9M BTC exposed",
-   "tldr": "Coinbase, PayPal and 81 other crypto-linked firms pledged in a Blockchain Association letter to publish roadmaps for protecting their products against quantum computing, CoinDesk reports. About 6.9 million bitcoin sit in addresses with exposed public keys, and Bitcoin Core developers aim to deliver quantum-resistant proposals by the end of January.",
-   "added": "2026-12-10T15:15:13Z"
-  },
-  {
    "id": "sciam-poincare-4d-verified",
    "cat": "tech",
    "red": true,
@@ -522,30 +547,6 @@
    "card": "TIME names Anthropic's Dario Amodei Person of the Year",
    "col": 0,
    "added": "2026-12-10T13:13:42Z"
-  },
-  {
-   "id": "bbg-deepseek-ipo-250bn",
-   "cat": "business",
-   "h": "DeepSeek eyes a $250 BILLION IPO... nearly TRIPLE its value two months ago, Reuters says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
-   "t": "2026-12-10T10:11:36Z",
-   "tldr": "DeepSeek is seeking a valuation of about $250 billion in a Shanghai STAR Market listing and aims to file by Feb. 6, Reuters reports, citing people familiar. That is nearly triple its roughly $90 billion valuation in October; the timetable and valuation could still change.",
-   "card": "DeepSeek eyes a $250 billion IPO, Reuters says",
-   "col": 2,
-   "added": "2026-12-10T10:14:01Z"
-  },
-  {
-   "id": "axios-unsafe-ai-houses",
-   "cat": "tech",
-   "h": "World's most DANGEROUS AI built in ORDINARY, loosely secured OFFICE BUILDINGS... officials WORRY they're wide open to HACKING and ESPIONAGE",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-   "t": "2026-12-10T11:11:45Z",
-   "notldr": "Axios's page is blocked to our tools (403); the story runs from Axios's own feed summary (blocked-page rule).",
-   "col": 1,
-   "card": "Top AI built in loosely secured offices, officials worry",
-   "added": "2026-12-10T11:14:53Z"
   },
   {
    "id": "bi-daniela-amodei-no-spy-affair",
@@ -594,7 +595,7 @@
    "tldr": "Sen. Richard Blumenthal wrote to Hertz's CEO demanding details of the AI system it uses to inspect rental cars, after customers were billed for damage such as a door ding 'the size of a pinhead', and said appeals must go through chatbots, CBS News reports. Hertz did not immediately respond.",
    "card": "Senator grills Hertz over AI scans billing $544 dings",
    "added": "2026-12-10T18:14:25Z",
-   "col": 2
+   "col": 0
   },
   {
    "id": "cnbc-implan-entry-level-11bn",
@@ -656,60 +657,57 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
+  "score": 66,
   "delta": 2,
   "moves": [
    {
-    "d": 8,
-    "why": "Hacker says he got into MILLIONS of passport files... and posts SAM...",
-    "id": "ap-passport-hack-altman-harry"
+    "d": 4,
+    "why": "Bill Gates warns of AI cyberattacks 'EVERY WEEK'... calls Trump's H...",
+    "id": "cnbc-gates-cyberattacks-every-week"
+   },
+   {
+    "d": 4,
+    "why": "Musk's AI power plants leave a pollution PLUME visible FROM SPACE,...",
+    "id": "guardian-xai-plume-from-space"
    },
    {
     "d": -2,
     "why": "Anthropic: its models have started building improvements 'ON THEIR...",
     "id": "anthropic-risk-update-self-improvement"
-   },
-   {
-    "d": 2,
-    "why": "Wednesday: SpaceX's $50 BILLION 'Colossus 3' clears its first Arizo...",
-    "id": "kjzz-spacex-colossus-3-cochise"
    }
   ],
   "contrib": {
-   "d1-cyber-command-targeted-artex": 3.0,
-   "sbs-australia-ai-criminal-gangs": 0.7,
-   "crowdstrike-artex-290-orgs": 0.2,
    "sciam-poincare-4d-verified": 0.4,
    "axios-unsafe-ai-houses": 0.3,
-   "anthropic-claude-dwarf-planet": 0.7,
-   "cnbc-nscale-monarch-pause": 6.0,
-   "coindesk-bitcoin-record-losing-streak": 0.4,
+   "anthropic-claude-dwarf-planet": 0.6,
+   "cnbc-nscale-monarch-pause": 5.1,
+   "coindesk-bitcoin-record-losing-streak": 0.3,
    "cnbc-dow-1200-ai-buildout": 0.1,
-   "cnbc-taiwan-5pct-tsmc-asia-rout": 0.1,
-   "reg-agents-hide-exploits": 0.8,
-   "semafor-huang-sorry-diverted-china": 0.8,
-   "anthropic-pretraining-rogue-deployment": 1.2,
-   "fortune-brad-smith-60-days": 1.9,
-   "tc-google-engineer-quits-reckless-pace": 1.1,
-   "guardian-palantir-nhs-570m": 0.1,
-   "cyberscoop-out-of-time-ai-hacks": 0.3,
+   "reg-agents-hide-exploits": 0.7,
+   "cnbc-gates-cyberattacks-every-week": 4.3,
+   "semafor-huang-sorry-diverted-china": 0.2,
+   "anthropic-pretraining-rogue-deployment": 1.0,
+   "fortune-brad-smith-60-days": 1.6,
+   "tc-google-engineer-quits-reckless-pace": 0.9,
+   "d1-cyber-command-targeted-artex": 2.6,
+   "sbs-australia-ai-criminal-gangs": 0.6,
+   "crowdstrike-artex-290-orgs": 0.2,
+   "cyberscoop-out-of-time-ai-hacks": 0.2,
    "ft-burnham-trump-regulators-inside-labs": 0.2,
-   "bbg-uk-broker-us-china-ai-accord": 0.4,
-   "anthropic-economists-2028-vastly-more-capable": 4.3,
-   "reg-search-smuggling": 4.8,
-   "anthropic-risk-update-self-improvement": 15.7,
-   "axios-ai-researchers-clearance-snag": 0.8,
-   "scmp-openai-china-subsidiary": 0.8,
-   "ap-passport-hack-altman-harry": 7.6,
-   "kjzz-spacex-colossus-3-cochise": 1.5,
+   "bbg-uk-broker-us-china-ai-accord": 0.3,
+   "anthropic-economists-2028-vastly-more-capable": 3.6,
+   "reg-search-smuggling": 4.0,
+   "anthropic-risk-update-self-improvement": 14.0,
+   "axios-ai-researchers-clearance-snag": 0.6,
+   "scmp-openai-china-subsidiary": 0.6,
+   "ap-passport-hack-altman-harry": 6.9,
+   "kjzz-spacex-colossus-3-cochise": 1.1,
+   "axios-tom-brown-shares-20m-kids": 1.4,
+   "guardian-xai-plume-from-space": 4.3,
    "kh-korea-ai-cheating-10yr-ban": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-04T15:14:12Z",
-    "s": 59
-   },
    {
     "t": "2026-12-04T16:13:58Z",
     "s": 57
@@ -1381,19 +1379,19 @@
    {
     "t": "2026-12-11T15:13:53Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-11T16:13:34Z",
+    "s": 66
    }
   ],
-  "at": "2026-12-11T15:13:53Z",
+  "at": "2026-12-11T16:13:34Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": 4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-04T15:14:12Z",
-     "s": 59
-    },
     {
      "t": "2026-12-04T16:13:58Z",
      "s": 57
@@ -2065,21 +2063,25 @@
     {
      "t": "2026-12-11T15:13:53Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-11T16:13:34Z",
+     "s": 66
     }
    ],
    "drivers": [
     {
-     "d": 16,
+     "d": 14,
      "id": "anthropic-risk-update-self-improvement",
      "text": "Anthropic: its models now build some upgrades on their own"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "ap-passport-hack-altman-harry",
      "text": "Hacker posts Altman's and Prince Harry's passport files"
     },
     {
-     "d": -27,
+     "d": -17,
      "text": "Older stories cooling off"
     }
    ]
@@ -2088,87 +2090,89 @@
    "anthropic-claude-dwarf-planet": -0.1,
    "anthropic-economists-2028-vastly-more-capable": -0.7,
    "anthropic-pretraining-rogue-deployment": -0.2,
-   "anthropic-risk-update-self-improvement": -1.9,
-   "ap-passport-hack-altman-harry": 7.6,
+   "anthropic-risk-update-self-improvement": -1.7,
+   "ap-passport-hack-altman-harry": -0.7,
    "axios-ai-researchers-clearance-snag": -0.2,
-   "bbg-texas-delays-18-ai-projects": -0.2,
+   "axios-tom-brown-shares-20m-kids": 1.4,
    "bbg-uk-broker-us-china-ai-accord": -0.1,
-   "cnbc-nscale-monarch-pause": -1.0,
-   "coindesk-bitcoin-record-losing-streak": -0.2,
-   "crowdstrike-artex-290-orgs": -0.1,
+   "cnbc-gates-cyberattacks-every-week": 4.3,
+   "cnbc-nscale-monarch-pause": -0.9,
+   "cnbc-taiwan-5pct-tsmc-asia-rout": -0.1,
+   "coindesk-bitcoin-record-losing-streak": -0.1,
    "cyberscoop-out-of-time-ai-hacks": -0.1,
-   "d1-cyber-command-targeted-artex": -0.5,
-   "euronews-eu-ban-algorithmic-firing": -0.1,
+   "d1-cyber-command-targeted-artex": -0.4,
    "fortune-brad-smith-60-days": -0.3,
-   "ft-burnham-trump-regulators-inside-labs": -0.1,
-   "kjzz-spacex-colossus-3-cochise": 1.5,
-   "pbs-xai-mississippi-torture": -0.2,
-   "reg-agents-hide-exploits": -0.2,
+   "guardian-palantir-nhs-570m": -0.1,
+   "guardian-xai-plume-from-space": 4.3,
+   "kjzz-spacex-colossus-3-cochise": -0.4,
+   "reg-agents-hide-exploits": -0.1,
    "reg-search-smuggling": -0.8,
-   "sbs-australia-ai-criminal-gangs": -0.2,
-   "sciam-poincare-4d-verified": -0.1,
+   "sbs-australia-ai-criminal-gangs": -0.1,
    "scmp-openai-china-subsidiary": -0.2,
-   "semafor-huang-sorry-diverted-china": -0.1,
-   "tc-google-engineer-quits-reckless-pace": -0.1
+   "semafor-huang-sorry-diverted-china": -0.6,
+   "tc-google-engineer-quits-reckless-pace": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-bengio-models-hide-cheat": -0.9,
-   "aisi-kimi-matches-mythos-cyber": -1.0,
-   "anthropic-claude-dwarf-planet": 0.7,
-   "anthropic-economists-2028-vastly-more-capable": 4.3,
-   "anthropic-pretraining-rogue-deployment": 1.2,
-   "anthropic-risk-update-self-improvement": 15.7,
-   "ap-passport-hack-altman-harry": 7.6,
-   "axios-ai-researchers-clearance-snag": 0.8,
-   "axios-hidden-ai-hacking-wave": -5.3,
-   "axios-unsafe-ai-houses": -5.7,
-   "bbc-chatgpt-spots-stroke": -1.0,
-   "bbg-china-retaliation-ndaa-chips": -4.5,
-   "bbg-deepseek-ipo-250bn": -0.6,
+   "abc-bengio-models-hide-cheat": -0.6,
+   "aisi-kimi-matches-mythos-cyber": -0.8,
+   "anthropic-claude-dwarf-planet": -10.1,
+   "anthropic-economists-2028-vastly-more-capable": 3.6,
+   "anthropic-pretraining-rogue-deployment": 1.0,
+   "anthropic-risk-update-self-improvement": 14.0,
+   "ap-passport-hack-altman-harry": 6.9,
+   "axios-ai-researchers-clearance-snag": 0.6,
+   "axios-hidden-ai-hacking-wave": -4.3,
+   "axios-tom-brown-shares-20m-kids": 1.4,
+   "axios-unsafe-ai-houses": -4.5,
+   "bbc-chatgpt-spots-stroke": -0.7,
+   "bbg-china-retaliation-ndaa-chips": -3.2,
+   "bbg-deepseek-ipo-250bn": -0.4,
    "bbg-democrats-ai-joint-committee": -0.1,
-   "bbg-macron-european-ai-defense": -2.9,
-   "bbg-spacex-arizona-50bn-datacenter": -0.4,
-   "bbg-uk-broker-us-china-ai-accord": 0.4,
+   "bbg-macron-european-ai-defense": -2.1,
+   "bbg-spacex-arizona-50bn-datacenter": -0.3,
+   "bbg-uk-broker-us-china-ai-accord": 0.3,
    "bc-clickfix-opencode-agent-theft": -0.1,
-   "bi-daniela-amodei-no-spy-affair": -0.8,
-   "bi-magic-cuts-third-safety-pivot": -0.3,
+   "bi-daniela-amodei-no-spy-affair": -0.5,
+   "bi-magic-cuts-third-safety-pivot": -0.2,
    "cnbc-dow-1200-ai-buildout": 0.1,
    "cnbc-fbi-attacks-under-three-hours": -0.1,
-   "cnbc-nscale-monarch-pause": 6.0,
-   "cnbc-openai-violence-interventions": 0.4,
-   "cnbc-taiwan-5pct-tsmc-asia-rout": 0.1,
+   "cnbc-gates-cyberattacks-every-week": 4.3,
+   "cnbc-nscale-monarch-pause": 5.1,
+   "cnbc-openai-violence-interventions": 0.3,
    "cnbc-tsmc-november-64pct": -0.2,
-   "cnbc-warsh-superintelligence-bad-actors": -1.5,
-   "coindesk-bitcoin-record-losing-streak": 0.4,
-   "coindesk-nscale-45bn-anthropic-pause": -2.4,
+   "cnbc-warsh-superintelligence-bad-actors": -1.2,
+   "coindesk-83-firms-quantum-roadmaps": -1.4,
+   "coindesk-bitcoin-record-losing-streak": 0.3,
+   "coindesk-nscale-45bn-anthropic-pause": -1.9,
    "crowdstrike-artex-290-orgs": 0.2,
-   "cyberscoop-out-of-time-ai-hacks": 0.3,
-   "d1-cyber-command-targeted-artex": 3.0,
+   "cyberscoop-out-of-time-ai-hacks": 0.2,
+   "d1-cyber-command-targeted-artex": 2.6,
    "fortune-applied-digital-meta-junk-bonds": -0.1,
-   "fortune-brad-smith-60-days": 1.9,
-   "fortune-mckinsey-12-trillion-deflation": -0.9,
+   "fortune-brad-smith-60-days": 1.6,
+   "fortune-mckinsey-12-trillion-deflation": -0.6,
    "ft-burnham-trump-regulators-inside-labs": 0.2,
-   "guardian-ai-attacks-17-states-unemployment": -0.7,
-   "guardian-china-airshow-robot-soldiers": -0.3,
-   "guardian-palantir-nhs-570m": 0.1,
-   "kh-korea-ai-cheating-10yr-ban": 0.9,
-   "kh-publisher-invented-translator-ai": -0.7,
-   "kjzz-spacex-colossus-3-cochise": 1.5,
-   "openai-update-aware-reasoning": -0.6,
-   "openrouter-state-of-ai-agents-79pct": -0.4,
-   "quanta-ai-yang-mills-partial": -1.1,
-   "reg-agents-hide-exploits": 0.8,
+   "futurism-ai-goth-stolen-bodies": -4.1,
+   "guardian-ai-attacks-17-states-unemployment": -0.6,
+   "guardian-china-airshow-robot-soldiers": -0.2,
+   "guardian-xai-plume-from-space": 4.3,
+   "kh-korea-ai-cheating-10yr-ban": 0.8,
+   "kh-publisher-invented-translator-ai": -0.5,
+   "kjzz-spacex-colossus-3-cochise": 1.1,
+   "openai-update-aware-reasoning": -0.5,
+   "openrouter-state-of-ai-agents-79pct": -0.3,
+   "quanta-ai-yang-mills-partial": -0.8,
+   "reg-agents-hide-exploits": 0.7,
    "reg-nvidia-gentlemen-leak": -0.1,
-   "reg-search-smuggling": 4.8,
-   "sbs-australia-ai-criminal-gangs": 0.7,
-   "sciam-poincare-4d-verified": -8.0,
-   "scmp-openai-china-subsidiary": 0.8,
-   "semafor-huang-classified-house-intel": -0.6,
-   "semafor-huang-sorry-diverted-china": 0.8,
-   "tc-google-engineer-quits-reckless-pace": 1.1,
-   "time-amodei-person-of-year": -1.2,
+   "reg-search-smuggling": 4.0,
+   "sbs-australia-ai-criminal-gangs": 0.6,
+   "sciam-poincare-4d-verified": -6.3,
+   "scmp-openai-china-subsidiary": 0.6,
+   "semafor-huang-classified-house-intel": -0.4,
+   "semafor-huang-sorry-diverted-china": 0.2,
+   "tc-google-engineer-quits-reckless-pace": 0.9,
+   "time-amodei-person-of-year": -0.9,
    "wired-turntag-iran-water-ai-coded": -0.1
   }
  },
@@ -2206,51 +2210,51 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 10",
-   "src": "Yahoo Finance \u00b7 change vs. prior close",
+   "asOf": "16:00 ET",
+   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 125.57,
-     "chg": -5.46
+     "price": 125.69,
+     "chg": 0.1
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 116.2,
-     "chg": -1.92
+     "price": 118.76,
+     "chg": 2.2
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 100.69,
-     "chg": -5.03
+     "price": 104.38,
+     "chg": 3.66
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 43.93,
-     "chg": -6.41
+     "price": 41.38,
+     "chg": -5.82
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 90.23,
-     "chg": -9.87
+     "price": 84.68,
+     "chg": -6.15
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 180.87,
-     "chg": -4.0
+     "price": 178.52,
+     "chg": -1.3
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23334.34,
-     "chg": -3.03
+     "price": 23571.08,
+     "chg": 1.01
     }
    ]
   },
@@ -2442,7 +2446,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "09:14 ET",
+   "asOf": "11:15 ET",
    "items": [
     {
      "key": "pm:largest-company-end-of-december-2026",
@@ -2459,7 +2463,7 @@
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 88,
-     "chg": null,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 57227
@@ -2468,8 +2472,8 @@
      "key": "pm:gpt-astra-6pt3-released-on-20261208",
      "q": "GPT Astra 6.3+ released on...?",
      "lead": "Dec 11",
-     "p": 83,
-     "chg": 43,
+     "p": 76,
+     "chg": 32,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/gpt-astra-6pt3-released-on-20261208",
      "v24": 56568
@@ -2478,7 +2482,7 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 76,
+     "p": 80,
      "chg": 15,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
@@ -2488,5 +2492,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-11T16:18:00Z"
+ "next": "2026-12-11T17:18:00Z"
 }
