@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,8 +17,9 @@ Updated Friday, December 11, 2026, 03:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [UK plays MATCHMAKER: a US-CHINA AI safety deal in the NEW YEAR, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china) (Bloomberg)
 - [Burnham's G20 pitch: get TRUMP to back REGULATORS stationed INSIDE the AI labs...](https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7) (Financial Times)
-- [AI rout sweeps Asia: Taiwan TUMBLES 5%, TSMC sheds 5%... Seoul down nearly 5%, SoftBank off 7%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
+- [AI rout sweeps Asia: Taiwan and Seoul both CRASH more than 5% at the close... SK Hynix down 8%, SoftBank off 7%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
 - [Jordan Schneider: Angels and AI](https://www.chinatalk.media/p/angels-and-ai) (ChinaTalk · Opinion)
 - [Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...](https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0) (SBS News)
 - ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
@@ -69,15 +70,15 @@ Updated Friday, December 11, 2026, 03:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **56/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), unchanged in 24 hours.**
 
 What moved it:
 
 - Dow sinks 1,586 points, its worst day since Nov. 5 (+9)
-- Hackers hit Cyber Command, maybe with free AI tool Artex (+8)
-- Older stories cooling off (-20)
+- Hackers hit Cyber Command, maybe with free AI tool Artex (+7)
+- Older stories cooling off (-16)
 
-Last 24 hours: 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET, 56 at 03:13 ET.
+Last 24 hours: 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET, 62 at 01:13 ET, 55 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
