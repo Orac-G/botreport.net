@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-11T14:14:17Z",
+ "updated": "2026-12-11T15:13:53Z",
  "stories": [
+  {
+   "id": "ap-passport-hack-altman-harry",
+   "cat": "tech",
+   "h": "Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's",
+   "src": "AP (via ABC News)",
+   "url": "https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626",
+   "t": "2026-12-11T15:11:45Z",
+   "top": true,
+   "red": true,
+   "label": "Not yet verified",
+   "img": {
+    "src": "img/sam-altman.jpg",
+    "alt": "OpenAI CEO Sam Altman",
+    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   },
+   "tldr": "Self-described ethical hacker Eaton Zveare says he got into immigration systems in six countries and has published passport and visa images of figures including Sam Altman, Prince Harry and Narendra Modi, the AP reports; it has not verified them. Nigeria confirmed a breach and Britain says it is investigating.",
+   "card": "Hacker posts Altman's and Prince Harry's passport files",
+   "added": "2026-12-11T15:14:10Z"
+  },
+  {
+   "id": "kjzz-spacex-colossus-3-cochise",
+   "cat": "business",
+   "h": "Wednesday: SpaceX's $50 BILLION 'Colossus 3' clears its first Arizona vote, 7-2, after a NEARLY 10-HOUR hearing",
+   "src": "KJZZ",
+   "url": "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+   "t": "2026-12-11T15:11:45Z",
+   "tldr": "Cochise County's planning and zoning commission voted 7-2 on Wednesday to approve SpaceX's rezoning request for Colossus 3, a proposed $50 billion data centre, after a nearly 10-hour hearing, KJZZ reports. A development agreement and state and federal reviews of power, emissions, environment and traffic are still required.",
+   "card": "Musk's $50B Colossus 3 clears first Arizona vote, 7-2",
+   "col": 2,
+   "added": "2026-12-11T15:14:10Z"
+  },
   {
    "id": "anthropic-risk-update-self-improvement",
    "cat": "tech",
@@ -175,11 +207,11 @@
    "url": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
    "t": "2026-12-11T02:11:47Z",
    "red": true,
-   "top": true,
    "group": "ai-hacks",
    "tldr": "US Cyber Command was targeted by foreign hackers who may have used a derivative of the AI hacking framework Artex, two people familiar told Nextgov/FCW, with Chinese government-linked hackers suspected by one. It is unclear what data, if any, was accessed; Cyber Command did not comment.",
    "card": "Hackers hit Cyber Command, maybe with free AI tool Artex",
-   "added": "2026-12-11T02:13:07Z"
+   "added": "2026-12-11T02:13:07Z",
+   "col": 1
   },
   {
    "id": "guardian-palantir-nhs-570m",
@@ -392,12 +424,6 @@
    "t": "2026-12-10T19:11:34Z",
    "tldr": "After OpenAI and Anthropic gave a classified briefing to the House Homeland Security Committee, Rep. James Walkinshaw said the US \"probably\" needs to accelerate its move to post-quantum cryptography, Defense One reports. Committee Democrats want briefings from CISA, NIST, the intelligence director's office and the National Cyber Director.",
    "col": 1,
-   "img": {
-    "src": "img/united-states-capitol.jpg",
-    "alt": "The United States Capitol in Washington",
-    "credit": "Martin Falbisoner / CC BY-SA 3.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
-   },
    "card": "After AI labs' briefing, lawmakers eye a faster quantum-proof sh",
    "added": "2026-12-10T19:15:50Z"
   },
@@ -498,19 +524,6 @@
    "added": "2026-12-10T13:13:42Z"
   },
   {
-   "id": "axios-hidden-ai-hacking-wave",
-   "cat": "tech",
-   "h": "HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks, far beyond what's disclosed, sources say",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
-   "t": "2026-12-10T10:11:36Z",
-   "saga": "ai-hacks",
-   "notldr": "Axios page blocked to our tools; story run from Axios's own feed headline and summary under the blocked-page rule",
-   "card": "Thousands of hidden AI-assisted hacks, sources tell Axios",
-   "added": "2026-12-10T10:14:01Z",
-   "col": 2
-  },
-  {
    "id": "bbg-deepseek-ipo-250bn",
    "cat": "business",
    "h": "DeepSeek eyes a $250 BILLION IPO... nearly TRIPLE its value two months ago, Reuters says",
@@ -521,18 +534,6 @@
    "card": "DeepSeek eyes a $250 billion IPO, Reuters says",
    "col": 2,
    "added": "2026-12-10T10:14:01Z"
-  },
-  {
-   "id": "kh-publisher-invented-translator-ai",
-   "cat": "quirky",
-   "h": "Korean publisher INVENTED a translator, bio and all... the book was really translated by AI",
-   "src": "The Korea Herald",
-   "url": "https://www.koreaherald.com/article/10965660",
-   "t": "2026-12-10T06:11:56Z",
-   "col": 0,
-   "card": "Publisher invented a human translator for an AI-translated book",
-   "tldr": "South Korean publisher Geulhangari credited a translator with a professional bio on Colin Woodard's book, but the translator never existed and the book was translated by AI without his knowledge, the Korea Herald reports. The publisher apologized, is recalling the edition with full refunds and promises a human translation.",
-   "added": "2026-12-10T06:13:34Z"
   },
   {
    "id": "axios-unsafe-ai-houses",
@@ -569,19 +570,6 @@
    "col": 0,
    "card": "ChatGPT spots a stroke during a tech support chat",
    "added": "2026-12-10T12:15:30Z"
-  },
-  {
-   "id": "op-azeem-azhar-12101414",
-   "cat": "tech",
-   "h": "Azeem Azhar: \ud83d\udd2e What would it take for orbital data centers to compete with Earth?",
-   "src": "Exponential View",
-   "url": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive",
-   "t": "2026-12-10T14:14:51Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "tldr": "Azeem Azhar argues that orbital data centres can become economically viable, but that this might not be good news. He says costs fall only at about a million satellites, which would crowd orbits, load the upper atmosphere with aluminium and favour launch owners like SpaceX.",
-   "added": "2026-12-10T15:15:13Z"
   },
   {
    "id": "wapo-meeks-rubio-testify-nvidia",
@@ -656,7 +644,8 @@
    "label": "Opinion",
    "opinion": true,
    "col": 0,
-   "added": "2026-12-11T06:13:46Z"
+   "added": "2026-12-11T06:13:46Z",
+   "tldr": "The ChinaTalk essay argues that Western metaphors for AI as angels, demons or God carry old theological assumptions and feed a fantasy that its creators may become anything too. It contrasts a relational Confucian view, arguing we must settle who we are before we can think practically about AI."
   }
  ],
  "quote": {
@@ -667,37 +656,52 @@
  },
  "meter": {
   "level": 4,
-  "score": 62,
-  "delta": -3,
-  "moves": [],
+  "score": 64,
+  "delta": 2,
+  "moves": [
+   {
+    "d": 8,
+    "why": "Hacker says he got into MILLIONS of passport files... and posts SAM...",
+    "id": "ap-passport-hack-altman-harry"
+   },
+   {
+    "d": -2,
+    "why": "Anthropic: its models have started building improvements 'ON THEIR...",
+    "id": "anthropic-risk-update-self-improvement"
+   },
+   {
+    "d": 2,
+    "why": "Wednesday: SpaceX's $50 BILLION 'Colossus 3' clears its first Arizo...",
+    "id": "kjzz-spacex-colossus-3-cochise"
+   }
+  ],
   "contrib": {
-   "d1-cyber-command-targeted-artex": 3.5,
-   "sbs-australia-ai-criminal-gangs": 0.9,
-   "crowdstrike-artex-290-orgs": 0.3,
-   "sciam-poincare-4d-verified": 0.5,
+   "d1-cyber-command-targeted-artex": 3.0,
+   "sbs-australia-ai-criminal-gangs": 0.7,
+   "crowdstrike-artex-290-orgs": 0.2,
+   "sciam-poincare-4d-verified": 0.4,
    "axios-unsafe-ai-houses": 0.3,
-   "anthropic-claude-dwarf-planet": 0.8,
-   "cnbc-nscale-monarch-pause": 7.0,
-   "coindesk-bitcoin-record-losing-streak": 0.6,
+   "anthropic-claude-dwarf-planet": 0.7,
+   "cnbc-nscale-monarch-pause": 6.0,
+   "coindesk-bitcoin-record-losing-streak": 0.4,
    "cnbc-dow-1200-ai-buildout": 0.1,
    "cnbc-taiwan-5pct-tsmc-asia-rout": 0.1,
-   "reg-agents-hide-exploits": 1.0,
-   "semafor-huang-sorry-diverted-china": 0.9,
-   "anthropic-pretraining-rogue-deployment": 1.4,
-   "fortune-brad-smith-60-days": 2.2,
-   "tc-google-engineer-quits-reckless-pace": 1.2,
-   "bbg-texas-delays-18-ai-projects": 0.2,
-   "euronews-eu-ban-algorithmic-firing": 0.1,
-   "pbs-xai-mississippi-torture": 0.2,
+   "reg-agents-hide-exploits": 0.8,
+   "semafor-huang-sorry-diverted-china": 0.8,
+   "anthropic-pretraining-rogue-deployment": 1.2,
+   "fortune-brad-smith-60-days": 1.9,
+   "tc-google-engineer-quits-reckless-pace": 1.1,
    "guardian-palantir-nhs-570m": 0.1,
-   "cyberscoop-out-of-time-ai-hacks": 0.4,
-   "ft-burnham-trump-regulators-inside-labs": 0.3,
-   "bbg-uk-broker-us-china-ai-accord": 0.5,
-   "anthropic-economists-2028-vastly-more-capable": 5.0,
-   "reg-search-smuggling": 5.6,
-   "anthropic-risk-update-self-improvement": 17.6,
-   "axios-ai-researchers-clearance-snag": 1.0,
-   "scmp-openai-china-subsidiary": 1.0,
+   "cyberscoop-out-of-time-ai-hacks": 0.3,
+   "ft-burnham-trump-regulators-inside-labs": 0.2,
+   "bbg-uk-broker-us-china-ai-accord": 0.4,
+   "anthropic-economists-2028-vastly-more-capable": 4.3,
+   "reg-search-smuggling": 4.8,
+   "anthropic-risk-update-self-improvement": 15.7,
+   "axios-ai-researchers-clearance-snag": 0.8,
+   "scmp-openai-china-subsidiary": 0.8,
+   "ap-passport-hack-altman-harry": 7.6,
+   "kjzz-spacex-colossus-3-cochise": 1.5,
    "kh-korea-ai-cheating-10yr-ban": -0.1
   },
   "lastAdjust": 0,
@@ -1373,13 +1377,17 @@
    {
     "t": "2026-12-11T14:14:17Z",
     "s": 62
+   },
+   {
+    "t": "2026-12-11T15:13:53Z",
+    "s": 64
    }
   ],
-  "at": "2026-12-11T14:14:17Z",
+  "at": "2026-12-11T15:13:53Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -2053,102 +2061,114 @@
     {
      "t": "2026-12-11T14:14:17Z",
      "s": 62
+    },
+    {
+     "t": "2026-12-11T15:13:53Z",
+     "s": 64
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 16,
      "id": "anthropic-risk-update-self-improvement",
      "text": "Anthropic: its models now build some upgrades on their own"
     },
     {
-     "d": 7,
-     "id": "cnbc-nscale-monarch-pause",
-     "text": "Nscale pauses Anthropic's $44.6B campus to find the money"
+     "d": 8,
+     "id": "ap-passport-hack-altman-harry",
+     "text": "Hacker posts Altman's and Prince Harry's passport files"
     },
     {
-     "d": -26,
+     "d": -27,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-economists-2028-vastly-more-capable": -0.2,
-   "anthropic-pretraining-rogue-deployment": -0.1,
-   "anthropic-risk-update-self-improvement": -0.2,
+   "anthropic-claude-dwarf-planet": -0.1,
+   "anthropic-economists-2028-vastly-more-capable": -0.7,
+   "anthropic-pretraining-rogue-deployment": -0.2,
+   "anthropic-risk-update-self-improvement": -1.9,
+   "ap-passport-hack-altman-harry": 7.6,
    "axios-ai-researchers-clearance-snag": -0.2,
-   "axios-unsafe-ai-houses": -0.1,
+   "bbg-texas-delays-18-ai-projects": -0.2,
    "bbg-uk-broker-us-china-ai-accord": -0.1,
-   "cnbc-nscale-monarch-pause": -0.4,
-   "coindesk-bitcoin-record-losing-streak": -0.1,
-   "d1-cyber-command-targeted-artex": -0.2,
-   "engadget-meta-bans-instinct-whatsapp": -0.1,
-   "fortune-brad-smith-60-days": -0.1,
+   "cnbc-nscale-monarch-pause": -1.0,
+   "coindesk-bitcoin-record-losing-streak": -0.2,
+   "crowdstrike-artex-290-orgs": -0.1,
+   "cyberscoop-out-of-time-ai-hacks": -0.1,
+   "d1-cyber-command-targeted-artex": -0.5,
+   "euronews-eu-ban-algorithmic-firing": -0.1,
+   "fortune-brad-smith-60-days": -0.3,
    "ft-burnham-trump-regulators-inside-labs": -0.1,
-   "reg-search-smuggling": -0.3,
+   "kjzz-spacex-colossus-3-cochise": 1.5,
+   "pbs-xai-mississippi-torture": -0.2,
+   "reg-agents-hide-exploits": -0.2,
+   "reg-search-smuggling": -0.8,
+   "sbs-australia-ai-criminal-gangs": -0.2,
+   "sciam-poincare-4d-verified": -0.1,
    "scmp-openai-china-subsidiary": -0.2,
+   "semafor-huang-sorry-diverted-china": -0.1,
    "tc-google-engineer-quits-reckless-pace": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-bengio-models-hide-cheat": -1.1,
+   "abc-bengio-models-hide-cheat": -0.9,
    "aisi-kimi-matches-mythos-cyber": -1.0,
-   "anthropic-claude-dwarf-planet": 0.8,
-   "anthropic-economists-2028-vastly-more-capable": 5.0,
-   "anthropic-pretraining-rogue-deployment": 1.4,
-   "anthropic-risk-update-self-improvement": 17.6,
-   "axios-ai-researchers-clearance-snag": 1.0,
-   "axios-hidden-ai-hacking-wave": -5.6,
-   "axios-unsafe-ai-houses": -6.0,
-   "bbc-chatgpt-spots-stroke": -1.1,
-   "bbg-china-retaliation-ndaa-chips": -5.3,
-   "bbg-deepseek-ipo-250bn": -0.7,
+   "anthropic-claude-dwarf-planet": 0.7,
+   "anthropic-economists-2028-vastly-more-capable": 4.3,
+   "anthropic-pretraining-rogue-deployment": 1.2,
+   "anthropic-risk-update-self-improvement": 15.7,
+   "ap-passport-hack-altman-harry": 7.6,
+   "axios-ai-researchers-clearance-snag": 0.8,
+   "axios-hidden-ai-hacking-wave": -5.3,
+   "axios-unsafe-ai-houses": -5.7,
+   "bbc-chatgpt-spots-stroke": -1.0,
+   "bbg-china-retaliation-ndaa-chips": -4.5,
+   "bbg-deepseek-ipo-250bn": -0.6,
    "bbg-democrats-ai-joint-committee": -0.1,
-   "bbg-macron-european-ai-defense": -3.4,
-   "bbg-nscale-pauses-anthropic-wv": -0.1,
+   "bbg-macron-european-ai-defense": -2.9,
    "bbg-spacex-arizona-50bn-datacenter": -0.4,
-   "bbg-texas-delays-18-ai-projects": 0.2,
-   "bbg-uk-broker-us-china-ai-accord": 0.5,
+   "bbg-uk-broker-us-china-ai-accord": 0.4,
    "bc-clickfix-opencode-agent-theft": -0.1,
-   "bi-daniela-amodei-no-spy-affair": -0.9,
+   "bi-daniela-amodei-no-spy-affair": -0.8,
    "bi-magic-cuts-third-safety-pivot": -0.3,
    "cnbc-dow-1200-ai-buildout": 0.1,
    "cnbc-fbi-attacks-under-three-hours": -0.1,
-   "cnbc-nscale-monarch-pause": 7.0,
+   "cnbc-nscale-monarch-pause": 6.0,
    "cnbc-openai-violence-interventions": 0.4,
    "cnbc-taiwan-5pct-tsmc-asia-rout": 0.1,
-   "cnbc-tsmc-november-64pct": -0.3,
-   "cnbc-warsh-superintelligence-bad-actors": -1.6,
-   "coindesk-bitcoin-record-losing-streak": 0.6,
-   "coindesk-nscale-45bn-anthropic-pause": -2.5,
-   "crowdstrike-artex-290-orgs": 0.3,
-   "cyberscoop-out-of-time-ai-hacks": 0.4,
-   "d1-cyber-command-targeted-artex": 3.5,
-   "euronews-eu-ban-algorithmic-firing": 0.1,
+   "cnbc-tsmc-november-64pct": -0.2,
+   "cnbc-warsh-superintelligence-bad-actors": -1.5,
+   "coindesk-bitcoin-record-losing-streak": 0.4,
+   "coindesk-nscale-45bn-anthropic-pause": -2.4,
+   "crowdstrike-artex-290-orgs": 0.2,
+   "cyberscoop-out-of-time-ai-hacks": 0.3,
+   "d1-cyber-command-targeted-artex": 3.0,
    "fortune-applied-digital-meta-junk-bonds": -0.1,
-   "fortune-brad-smith-60-days": 2.2,
-   "fortune-mckinsey-12-trillion-deflation": -1.1,
-   "ft-burnham-trump-regulators-inside-labs": 0.3,
-   "guardian-ai-attacks-17-states-unemployment": -0.8,
+   "fortune-brad-smith-60-days": 1.9,
+   "fortune-mckinsey-12-trillion-deflation": -0.9,
+   "ft-burnham-trump-regulators-inside-labs": 0.2,
+   "guardian-ai-attacks-17-states-unemployment": -0.7,
    "guardian-china-airshow-robot-soldiers": -0.3,
    "guardian-palantir-nhs-570m": 0.1,
    "kh-korea-ai-cheating-10yr-ban": 0.9,
-   "kh-publisher-invented-translator-ai": -0.8,
+   "kh-publisher-invented-translator-ai": -0.7,
+   "kjzz-spacex-colossus-3-cochise": 1.5,
    "openai-update-aware-reasoning": -0.6,
    "openrouter-state-of-ai-agents-79pct": -0.4,
-   "pbs-xai-mississippi-torture": 0.2,
    "quanta-ai-yang-mills-partial": -1.1,
-   "reg-agents-hide-exploits": 1.0,
+   "reg-agents-hide-exploits": 0.8,
    "reg-nvidia-gentlemen-leak": -0.1,
-   "reg-search-smuggling": 5.6,
-   "sbs-australia-ai-criminal-gangs": 0.9,
-   "sciam-poincare-4d-verified": -8.3,
-   "scmp-openai-china-subsidiary": 1.0,
-   "semafor-huang-classified-house-intel": -0.7,
-   "semafor-huang-sorry-diverted-china": 0.9,
-   "tc-google-engineer-quits-reckless-pace": 1.2,
-   "time-amodei-person-of-year": -1.4,
+   "reg-search-smuggling": 4.8,
+   "sbs-australia-ai-criminal-gangs": 0.7,
+   "sciam-poincare-4d-verified": -8.0,
+   "scmp-openai-china-subsidiary": 0.8,
+   "semafor-huang-classified-house-intel": -0.6,
+   "semafor-huang-sorry-diverted-china": 0.8,
+   "tc-google-engineer-quits-reckless-pace": 1.1,
+   "time-amodei-person-of-year": -1.2,
    "wired-turntag-iran-water-ai-coded": -0.1
   }
  },
@@ -2468,5 +2488,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-11T15:18:00Z"
+ "next": "2026-12-11T16:18:00Z"
 }

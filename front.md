@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 10:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Friday, December 11, 2026, 09:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's](https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626) (AP (via ABC News) · Not yet verified)
 - [Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
 - [AI rout sweeps Asia: Taiwan and Seoul both CRASH more than 5%... SK Hynix down 8%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
-- [Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say](https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/) (Defense One (Nextgov/FCW))
 - ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 
 ## All stories (newest first)
 
+- [Wednesday: SpaceX's $50 BILLION 'Colossus 3' clears its first Arizona vote, 7-2, after a NEARLY 10-HOUR hearing](https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback) (KJZZ)
 - [Nscale PAUSES Anthropic's $44.6 BILLION campus... only $6.4B of its $105.8B contracts 'ACTIVE'](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html) (CNBC)
 - [OpenAI opens its FIRST subsidiary in mainland CHINA... to handle HARDWARE and supply chains, SCMP says](https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains) (South China Morning Post)
 - [Bitcoin nears a RECORD losing streak: NINE straight weeks, 46% GONE... as AI-found crypto flaws and the AI sell-off weigh](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto) (CoinDesk)
@@ -27,6 +28,7 @@ Updated Friday, December 11, 2026, 09:14 ET. Every headline links to the origina
 - [Jordan Schneider: Angels and AI](https://www.chinatalk.media/p/angels-and-ai) (ChinaTalk · Opinion)
 - [Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...](https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0) (SBS News)
 - ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
+- [Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say](https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/) (Defense One (Nextgov/FCW))
 - [Daniel Kokotajlo: On Dwarkesh’s deployment lag proposal](https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal) (AI Futures Project · Opinion)
 - [Palantir's NHS data contract TRIPLES in cost to £570 MILLION... auditors count £245m in benefits from £241m spent](https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office) (The Guardian)
 - [Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread](https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit) (Bloomberg)
@@ -52,15 +54,12 @@ Updated Friday, December 11, 2026, 09:14 ET. Every headline links to the origina
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
 - [Coinbase, PayPal and 81 more crypto firms PLEDGE quantum-proof plans... with 6.9 MILLION bitcoin sitting EXPOSED](https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps) (CoinDesk)
-- [Azeem Azhar: 🔮 What would it take for orbital data centers to compete with Earth?](https://www.exponentialview.co/p/orbital-data-centers-deep-dive) (Exponential View · Opinion)
 - [TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) (TIME)
 - [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
 - [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
 - [World's most DANGEROUS AI built in ORDINARY, loosely secured OFFICE BUILDINGS... officials WORRY they're wide open to HACKING and ESPIONAGE](https://www.axios.com/2026/12/10/ai-nsa-safety-offices) (Axios)
 - [Anthropic president 'EXTREMELY CONFIDENT' none of her reports is having an AFFAIR with a CHINESE SPY](https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12) (Business Insider)
-- [HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks, far beyond what's disclosed, sources say](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks) (Axios)
 - [DeepSeek eyes a $250 BILLION IPO... nearly TRIPLE its value two months ago, Reuters says](https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports) (Bloomberg)
-- [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
 
 ## Quote of the Day
 
@@ -69,15 +68,15 @@ Updated Friday, December 11, 2026, 09:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- Anthropic: its models now build some upgrades on their own (+18)
-- Nscale pauses Anthropic's $44.6B campus to find the money (+7)
-- Older stories cooling off (-26)
+- Anthropic: its models now build some upgrades on their own (+16)
+- Hacker posts Altman's and Prince Harry's passport files (+8)
+- Older stories cooling off (-27)
 
-Last 24 hours: 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET, 56 at 03:13 ET, 59 at 06:13 ET, 62 at 09:14 ET.
+Last 24 hours: 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET, 62 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 64 at 10:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
