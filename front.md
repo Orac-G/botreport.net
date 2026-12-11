@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 11, 2026, 12:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'](https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/) (Fortune)
 - ['An ALIEN ORACLE': AI's math avalanche adds an ABC CONJECTURE claim... and an ANONYMOUS 4.5 MILLION-line proof](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine · Analysis)
 - [Blumenthal wants Google PROBED: did it use its grip on SCHOOLS to push its AI into CLASSROOMS?](https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html) (New York Times)
 - [Bill Gates warns of AI cyberattacks 'EVERY WEEK'... calls Trump's Huang push 'VERY UNUSUAL'](https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html) (CNBC)
@@ -58,7 +59,6 @@ Updated Friday, December 11, 2026, 12:13 ET. Every headline links to the origina
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
 - [TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) (TIME)
-- [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
 - [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
 
 ## Quote of the Day
@@ -68,15 +68,15 @@ Updated Friday, December 11, 2026, 12:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- Anthropic: its models now build some upgrades on their own (+12)
+- Anthropic: its models now build some upgrades on their own (+13)
 - 'An alien oracle': AI claims the abc conjecture (+9)
-- Older stories cooling off (-22)
+- Older stories cooling off (-28)
 
-Last 24 hours: 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET, 56 at 03:13 ET, 59 at 06:13 ET, 62 at 09:14 ET, 69 at 12:13 ET.
+Last 24 hours: 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET, 62 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 64 at 10:13 ET, 64 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
