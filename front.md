@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Thursday, December 10, 2026, 19:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Seoul PLUNGES 4% at the open and program trading is HALTED... SK hynix down 7% as the AI rout hits Asia](https://www.koreaherald.com/article/10966434) (Korea Herald)
+- [Palantir's NHS data contract TRIPLES in cost to £570 MILLION... auditors count £245m in benefits from £241m spent](https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office) (The Guardian)
 - [Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread](https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit) (Bloomberg)
 - ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - ['This is TORTURE': Mississippi neighbours of xAI's data centre describe life next door](https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center) (PBS NewsHour)
@@ -57,13 +59,8 @@ Updated Thursday, December 10, 2026, 19:13 ET. Every headline links to the origi
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
 - [Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels](https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai) (Blood in the Machine · Opinion)
 - [Nscale PAUSES work on $45 BILLION Anthropic data centre until the MONEY comes through...](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) (CoinDesk)
-- [Democrats plan a SPECIAL JOINT COMMITTEE on AI... to put GUARDRAILS on the industry](https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails) (Bloomberg)
-- [Ransomware gang dumps what it calls 'ALL NVIDIA DATA'... Nvidia blames a THIRD-PARTY SUPPLIER](https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739) (The Register)
 - [AI attacks hit jobless systems in 17+ STATES... SEVEN pulled sites OFFLINE after claims by the DEAD](https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems) (The Guardian)
-- [China unveils SWARM DRONES, uncrewed STEALTH FIGHTERS and ROBOT SOLDIERS... racing to close the gap with the U.S.](https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might) (The Guardian)
-- [AI startup Magic lays off a THIRD of staff and TURNS DOWN a $10 BILLION valuation... to pivot to AI SAFETY](https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12) (Business Insider)
 - [Timothy B. Lee: The AI encryption scare, explained with a minimum of math and jargon](https://www.understandingai.org/p/the-ai-encryption-scare-explained) (Understanding AI · Opinion)
-- [Nvidia's filing: risk warnings jump from THREE to ELEVEN... and its neocloud partners hit DELAYS raising cash](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) (TechCrunch)
 
 ## Quote of the Day
 
@@ -72,15 +69,15 @@ Updated Thursday, December 10, 2026, 19:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 10 in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 10 in 24 hours.**
 
 What moved it:
 
-- One hacker, a free AI tool, 290 targets: CrowdStrike (+12)
-- Microsoft's Smith: AI accident could hit the grid within 60 days (+11)
-- Older stories cooling off (-13)
+- One hacker, a free AI tool, 290 targets: CrowdStrike (+13)
+- Dow sinks 1,586 points, its worst day since Nov. 5 (+8)
+- Older stories cooling off (-11)
 
-Last 24 hours: 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET, 75 at 19:13 ET.
+Last 24 hours: 66 at 23:12 ET, 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET, 74 at 17:14 ET, 73 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
