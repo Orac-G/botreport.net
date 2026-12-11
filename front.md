@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -11,9 +11,9 @@ Updated Friday, December 11, 2026, 08:13 ET. Every headline links to the origina
 ## Top stories
 
 - [Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
+- [AI rout sweeps Asia: Taiwan and Seoul both CRASH more than 5%... SK Hynix down 8%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
 - [Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say](https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/) (Defense One (Nextgov/FCW))
 - ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
-- [Microsoft's Brad Smith: an AI ACCIDENT could hit the GRID in 60 DAYS... 'living on BORROWED TIME'](https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/) (Fortune)
 
 ## All stories (newest first)
 
@@ -24,7 +24,6 @@ Updated Friday, December 11, 2026, 08:13 ET. Every headline links to the origina
 - [Anthropic economists: BETTER-THAN-EVEN odds AI is 'VASTLY MORE CAPABLE than the best humans' by 2028](https://www.anthropic.com/research/working-papers/2026-04) (Anthropic · Preprint)
 - [UK plays MATCHMAKER: a US-CHINA AI safety deal in the NEW YEAR, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china) (Bloomberg)
 - [Burnham's G20 pitch: get TRUMP to back REGULATORS stationed INSIDE the AI labs...](https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7) (Financial Times)
-- [AI rout sweeps Asia: Taiwan and Seoul both CRASH more than 5% at the close... SK Hynix down 8%, SoftBank off 7%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
 - [Jordan Schneider: Angels and AI](https://www.chinatalk.media/p/angels-and-ai) (ChinaTalk · Opinion)
 - [Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...](https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0) (SBS News)
 - ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
@@ -35,6 +34,7 @@ Updated Friday, December 11, 2026, 08:13 ET. Every headline links to the origina
 - [China-linked hackers aimed a FREE AI tool at 290 TARGETS in nearly 60 countries... likely run by ONE operator, CrowdStrike says](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign) (CrowdStrike)
 - [$20 MILLION for 11 DAYS: Nvidia's interim CEO Kress gets a stock bonanza... while Huang drops to a $1 SALARY](https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/) (Fortune)
 - [Meta SHOWS a viral AI rival the DOOR: Instinct BANNED from WhatsApp in the US... as Meta pushes its own Muse](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/) (Engadget)
+- [Microsoft's Brad Smith: an AI ACCIDENT could hit the GRID in 60 DAYS... 'living on BORROWED TIME'](https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/) (Fortune)
 - [14-year Google engineer QUITS over the 'RECKLESS PACE' of AI... and Google's dropped pledge on AI WEAPONS](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) (TechCrunch)
 - [After Huang's CLASSIFIED grilling, a GOP congressman: 'I DON'T THINK HE SHOULD BE CEO'...](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html) (CNBC)
 - [Getty LOSES its UK appeal: an AI model that stores no images is NOT an 'INFRINGING COPY'...](https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion) (The Next Web)
@@ -54,15 +54,12 @@ Updated Friday, December 11, 2026, 08:13 ET. Every headline links to the origina
 - [Coinbase, PayPal and 81 more crypto firms PLEDGE quantum-proof plans... with 6.9 MILLION bitcoin sitting EXPOSED](https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps) (CoinDesk)
 - [Azeem Azhar: 🔮 What would it take for orbital data centers to compete with Earth?](https://www.exponentialview.co/p/orbital-data-centers-deep-dive) (Exponential View · Opinion)
 - [TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) (TIME)
-- [Macron urges Europe: use HOMEGROWN frontier AI for DEFENCE...](https://www.bloomberg.com/news/articles/2026-12-10/macron-urges-use-of-european-ai-frontier-models-for-defense) (Bloomberg)
 - [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
 - [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
 - [World's most DANGEROUS AI built in ORDINARY, loosely secured OFFICE BUILDINGS... officials WORRY they're wide open to HACKING and ESPIONAGE](https://www.axios.com/2026/12/10/ai-nsa-safety-offices) (Axios)
 - [Anthropic president 'EXTREMELY CONFIDENT' none of her reports is having an AFFAIR with a CHINESE SPY](https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12) (Business Insider)
-- [Korea BANS AI exam cheats from college entrance tests for 10 YEARS... lawmakers vote 222-0](https://www.koreaherald.com/article/10966078) (Korea Herald)
 - [HIDDEN AI hacking wave: THOUSANDS of AI-assisted attacks, far beyond what's disclosed, sources say](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks) (Axios)
 - [DeepSeek eyes a $250 BILLION IPO... nearly TRIPLE its value two months ago, Reuters says](https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports) (Bloomberg)
-- [Meta's Louisiana AI data centre funded with JUNK BONDS... $1.49 BILLION at 8.5% interest](https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/) (Fortune)
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
 
 ## Quote of the Day
@@ -72,7 +69,7 @@ Updated Friday, December 11, 2026, 08:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
@@ -80,7 +77,7 @@ What moved it:
 - Nscale pauses Anthropic's $44.6B campus to find the money (+7)
 - Older stories cooling off (-26)
 
-Last 24 hours: 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET, 74 at 17:14 ET, 73 at 20:14 ET, 69 at 23:13 ET, 60 at 02:13 ET, 57 at 05:14 ET, 65 at 08:13 ET.
+Last 24 hours: 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET, 56 at 03:13 ET, 59 at 06:13 ET, 62 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
