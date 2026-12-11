@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 05:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Friday, December 11, 2026, 04:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Anthropic economists: BETTER-THAN-EVEN odds AI is 'VASTLY MORE CAPABLE than the best humans' by 2028](https://www.anthropic.com/research/working-papers/2026-04) (Anthropic · Preprint)
 - [Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say](https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/) (Defense One (Nextgov/FCW))
 - ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - [Microsoft's Brad Smith: an AI ACCIDENT could hit the GRID in 60 DAYS... 'living on BORROWED TIME'](https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/) (Fortune)
-- [$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...](https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/) (CBS News)
 
 ## All stories (newest first)
 
@@ -42,6 +42,7 @@ Updated Friday, December 11, 2026, 04:13 ET. Every headline links to the origina
 - [AI firm found CHINESE CODE on the Air Force's flagship software platform... now access is RESTRICTED, sources say](https://defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say) (Defense News (Reuters))
 - [Zvi Mowshowitz: AI #198: Introduction to Cryptography](https://thezvi.substack.com/p/ai-198-introduction-to-cryptography) (Zvi Mowshowitz · Opinion)
 - [Top Democrat will call RUBIO to TESTIFY on the NVIDIA SCANDAL... and Rubio says he's WILLING](https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/) (Washington Post)
+- [$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...](https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/) (CBS News)
 - [Report: 159,000 FEWER young grads hired in AI-exposed jobs... an $11 BILLION-a-year hit to the economy](https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html) (CNBC · Analysis)
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
@@ -70,15 +71,15 @@ Updated Friday, December 11, 2026, 04:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), up 1 in 24 hours.**
 
 What moved it:
 
+- Anthropic economists: better-than-even odds AI tops us by 2028 (+9)
 - Dow sinks 1,586 points, its worst day since Nov. 5 (+9)
-- Hackers hit Cyber Command, maybe with free AI tool Artex (+7)
-- Older stories cooling off (-16)
+- Older stories cooling off (-17)
 
-Last 24 hours: 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET, 62 at 01:13 ET, 55 at 04:13 ET.
+Last 24 hours: 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET, 74 at 17:14 ET, 73 at 20:14 ET, 69 at 23:13 ET, 60 at 02:13 ET, 57 at 05:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
