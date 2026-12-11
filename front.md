@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 10, 2026, 21:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
 - [Daniel Kokotajlo: On Dwarkesh’s deployment lag proposal](https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal) (AI Futures Project · Opinion)
 - [Seoul PLUNGES 4% at the open and program trading is HALTED... SK hynix down 7% as the AI rout hits Asia](https://www.koreaherald.com/article/10966434) (Korea Herald)
 - [Palantir's NHS data contract TRIPLES in cost to £570 MILLION... auditors count £245m in benefits from £241m spent](https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office) (The Guardian)
@@ -60,7 +61,6 @@ Updated Thursday, December 10, 2026, 21:13 ET. Every headline links to the origi
 - [McKinsey: AI puts $12 TRILLION 'up for grabs' by 2035... and customers, not companies, may pocket it](https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/) (Fortune · Analysis)
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
 - [Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels](https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai) (Blood in the Machine · Opinion)
-- [Nscale PAUSES work on $45 BILLION Anthropic data centre until the MONEY comes through...](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) (CoinDesk)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Thursday, December 10, 2026, 21:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 7 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
 - Hackers hit Cyber Command, maybe with free AI tool Artex (+15)
 - Dow sinks 1,586 points, its worst day since Nov. 5 (+8)
-- Older stories cooling off (-16)
+- Older stories cooling off (-21)
 
-Last 24 hours: 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET.
+Last 24 hours: 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
