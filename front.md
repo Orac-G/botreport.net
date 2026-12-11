@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 11, 2026, 11:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- ['An ALIEN ORACLE': AI's math avalanche adds an ABC CONJECTURE claim... and an ANONYMOUS 4.5 MILLION-line proof](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine · Analysis)
+- [Blumenthal wants Google PROBED: did it use its grip on SCHOOLS to push its AI into CLASSROOMS?](https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html) (New York Times)
 - [Bill Gates warns of AI cyberattacks 'EVERY WEEK'... calls Trump's Huang push 'VERY UNUSUAL'](https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html) (CNBC)
 - [Anthropic co-founder to GIVE his shares to some 20 MILLION American KIDS...](https://www.axios.com/2026/12/11/anthropic-shares-trump-announts) (Axios)
 - [Musk's AI power plants leave a pollution PLUME visible FROM SPACE, Guardian says...](https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution) (The Guardian)
@@ -53,13 +55,11 @@ Updated Friday, December 11, 2026, 11:13 ET. Every headline links to the origina
 - [Top Democrat will call RUBIO to TESTIFY on the NVIDIA SCANDAL... and Rubio says he's WILLING](https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/) (Washington Post)
 - [$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...](https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/) (CBS News)
 - [Report: 159,000 FEWER young grads hired in AI-exposed jobs... an $11 BILLION-a-year hit to the economy](https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html) (CNBC · Analysis)
-- [Dow SINKS 1,586 POINTS, its WORST DAY since Nov. 5... as the AI SELL-OFF deepens](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) (CNBC)
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
 - [TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) (TIME)
 - [ChatGPT spots a man having a STROKE... in the middle of a TECH SUPPORT chat](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o) (BBC)
 - [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
-- [Anthropic president 'EXTREMELY CONFIDENT' none of her reports is having an AFFAIR with a CHINESE SPY](https://www.businessinsider.com/daniela-amodei-confident-staff-no-affair-chinese-spy-anthropic-nvidia-2026-12) (Business Insider)
 
 ## Quote of the Day
 
@@ -68,15 +68,15 @@ Updated Friday, December 11, 2026, 11:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- Anthropic: its models now build some upgrades on their own (+14)
-- Hacker posts Altman's and Prince Harry's passport files (+7)
-- Older stories cooling off (-17)
+- Anthropic: its models now build some upgrades on their own (+12)
+- 'An alien oracle': AI claims the abc conjecture (+9)
+- Older stories cooling off (-22)
 
-Last 24 hours: 73 at 14:15 ET, 74 at 17:14 ET, 73 at 20:14 ET, 69 at 23:13 ET, 60 at 02:13 ET, 57 at 05:14 ET, 65 at 08:13 ET, 66 at 11:13 ET.
+Last 24 hours: 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET, 56 at 03:13 ET, 59 at 06:13 ET, 62 at 09:14 ET, 69 at 12:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
