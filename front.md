@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 18:16 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Thursday, December 10, 2026, 18:16 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread](https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit) (Bloomberg)
+- ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
+- ['This is TORTURE': Mississippi neighbours of xAI's data centre describe life next door](https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center) (PBS NewsHour)
 - [China-linked hackers aimed a FREE AI tool at 290 TARGETS in nearly 60 countries... likely run by ONE operator, CrowdStrike says](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign) (CrowdStrike)
 - [$20 MILLION for 11 DAYS: Nvidia's interim CEO Kress gets a stock bonanza... while Huang drops to a $1 SALARY](https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/) (Fortune)
 - [Meta SHOWS a viral AI rival the DOOR: Instinct BANNED from WhatsApp in the US... as Meta pushes its own Muse](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/) (Engadget)
@@ -52,10 +55,8 @@ Updated Thursday, December 10, 2026, 18:16 ET. Every headline links to the origi
 - [AI 'Godfather' Bengio: today's training methods 'will automatically lead to models that want to HIDE AND CHEAT'...](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322) (ABC (Australia))
 - [McKinsey: AI puts $12 TRILLION 'up for grabs' by 2035... and customers, not companies, may pocket it](https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/) (Fortune · Analysis)
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
-- [TSMC sales SURGE 64% to $17 BILLION in a single month... the AI chip boom ROLLS ON](https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html) (CNBC)
 - [Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels](https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai) (Blood in the Machine · Opinion)
 - [Nscale PAUSES work on $45 BILLION Anthropic data centre until the MONEY comes through...](https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower) (CoinDesk)
-- [Fitch WARNS: AI debt boom raises the risk of financial CONTAGION...](https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns) (Bloomberg)
 - [Democrats plan a SPECIAL JOINT COMMITTEE on AI... to put GUARDRAILS on the industry](https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails) (Bloomberg)
 - [Ransomware gang dumps what it calls 'ALL NVIDIA DATA'... Nvidia blames a THIRD-PARTY SUPPLIER](https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739) (The Register)
 - [AI attacks hit jobless systems in 17+ STATES... SEVEN pulled sites OFFLINE after claims by the DEAD](https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems) (The Guardian)
@@ -71,15 +72,15 @@ Updated Thursday, December 10, 2026, 18:16 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 8 in 24 hours.**
+How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 10 in 24 hours.**
 
 What moved it:
 
-- One hacker, a free AI tool, 290 targets: CrowdStrike (+13)
-- Microsoft's Smith: AI accident could hit the grid within 60 days (+12)
-- Older stories cooling off (-17)
+- One hacker, a free AI tool, 290 targets: CrowdStrike (+12)
+- Microsoft's Smith: AI accident could hit the grid within 60 days (+11)
+- Older stories cooling off (-13)
 
-Last 24 hours: 66 at 21:13 ET, 63 at 00:13 ET, 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET.
+Last 24 hours: 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET, 75 at 19:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

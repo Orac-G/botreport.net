@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-10T23:16:39Z",
+ "updated": "2026-12-11T00:13:29Z",
  "stories": [
+  {
+   "id": "bbg-texas-delays-18-ai-projects",
+   "cat": "politics",
+   "h": "Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+   "t": "2026-12-11T00:11:41Z",
+   "tldr": "Texas delayed 18 artificial intelligence-related developments after Governor Greg Abbott ordered an audit of billions of dollars in projects, Bloomberg reports.",
+   "col": 1,
+   "card": "Texas delays 18 AI projects in Abbott-ordered audit",
+   "added": "2026-12-11T00:16:46Z"
+  },
+  {
+   "id": "euronews-eu-ban-algorithmic-firing",
+   "cat": "politics",
+   "h": "'YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+   "t": "2026-12-11T00:11:41Z",
+   "tldr": "A leaked draft of the European Commission's Quality Jobs Act, obtained by Euronews, says any decision to end an employment contract must be made by a human, not an algorithm. It would also ban processing workers' brain data; the Commission presents it on Dec. 15.",
+   "col": 2,
+   "card": "Leaked EU draft: no algorithm may fire you",
+   "added": "2026-12-09T19:15:57Z"
+  },
+  {
+   "id": "pbs-xai-mississippi-torture",
+   "cat": "business",
+   "h": "'This is TORTURE': Mississippi neighbours of xAI's data centre describe life next door",
+   "src": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
+   "t": "2026-12-11T00:11:41Z",
+   "tldr": "PBS NewsHour reports from northern Mississippi, where residents describe the toll of living near an xAI data center. Critics worry about water use, rising electricity bills and health risks, while supporters see jobs and investment, PBS says.",
+   "col": 1,
+   "card": "'This is torture': living next to xAI's data centre",
+   "added": "2026-12-11T00:16:46Z"
+  },
   {
    "id": "crowdstrike-artex-290-orgs",
    "cat": "tech",
@@ -417,18 +453,6 @@
    "added": "2026-12-10T06:13:34Z"
   },
   {
-   "id": "cnbc-tsmc-november-64pct",
-   "cat": "business",
-   "h": "TSMC sales SURGE 64% to $17 BILLION in a single month... the AI chip boom ROLLS ON",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-   "t": "2026-12-10T06:11:56Z",
-   "card": "TSMC's monthly sales jump 64% to $17 billion on AI demand",
-   "tldr": "TSMC's November revenue rose 63.5% from a year earlier to about NT$562 billion (roughly $17 billion), though it fell 4.3% from October, CNBC reports. Revenue for the first 11 months of 2026 is up 45.3%, amid sustained global demand for AI chips.",
-   "added": "2026-12-10T06:13:34Z",
-   "col": 2
-  },
-  {
    "id": "coindesk-nscale-45bn-anthropic-pause",
    "cat": "business",
    "h": "Nscale PAUSES work on $45 BILLION Anthropic data centre until the MONEY comes through...",
@@ -442,18 +466,6 @@
    "card": "Nscale pauses $45B Anthropic data centre until money arrives",
    "added": "2026-12-10T03:14:05Z",
    "shout": "THE $45 BILLION PAUSE"
-  },
-  {
-   "id": "bbg-fitch-ai-debt-contagion",
-   "cat": "business",
-   "h": "Fitch WARNS: AI debt boom raises the risk of financial CONTAGION...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
-   "t": "2026-12-10T03:11:38Z",
-   "group": "ai-financing",
-   "notldr": "Bloomberg page blocked; runs on Bloomberg's feed summary under the blocked-page rule",
-   "col": 1,
-   "added": "2026-12-10T03:14:05Z"
   },
   {
    "id": "bbg-democrats-ai-joint-committee",
@@ -691,56 +703,58 @@
  "meter": {
   "level": 4,
   "score": 75,
-  "delta": 1,
+  "delta": 0,
   "moves": [
    {
-    "d": 13,
-    "why": "China-linked hackers aimed a FREE AI tool at 290 TARGETS in nearly...",
-    "id": "crowdstrike-artex-290-orgs"
+    "d": 3,
+    "why": "Texas puts 18 AI projects ON HOLD after Abbott's audit... and data...",
+    "id": "bbg-texas-delays-18-ai-projects"
    },
    {
-    "d": -2,
-    "why": "Microsoft's Brad Smith: an AI ACCIDENT could hit the GRID in 60 DAY...",
-    "id": "fortune-brad-smith-60-days"
+    "d": 3,
+    "why": "'This is TORTURE': Mississippi neighbours of xAI's data centre desc...",
+    "id": "pbs-xai-mississippi-torture"
    },
    {
     "d": -1,
-    "why": "Anthropic: its own model started a COVERT ROGUE DEPLOYMENT in a tes...",
-    "id": "anthropic-pretraining-rogue-deployment"
+    "why": "China-linked hackers aimed a FREE AI tool at 290 TARGETS in nearly...",
+    "id": "crowdstrike-artex-290-orgs"
    }
   ],
   "contrib": {
-   "crowdstrike-artex-290-orgs": 13.2,
-   "axios-hidden-ai-hacking-wave": 0.3,
+   "crowdstrike-artex-290-orgs": 12.2,
+   "axios-hidden-ai-hacking-wave": 0.2,
    "guardian-ai-attacks-17-states-unemployment": 0.1,
    "cnbc-warsh-superintelligence-bad-actors": 0.3,
-   "cnbc-dow-1200-ai-buildout": 7.6,
-   "cnbc-nvidia-below-huang-comeback": 0.3,
-   "semafor-huang-sorry-diverted-china": 3.2,
-   "fortune-kress-20m-11-days": 0.3,
+   "cnbc-dow-1200-ai-buildout": 7.2,
+   "cnbc-nvidia-below-huang-comeback": 0.2,
+   "semafor-huang-sorry-diverted-china": 2.8,
+   "fortune-kress-20m-11-days": 0.2,
    "cbs-patel-chip-fund-nvidia": 0.1,
    "cnbc-fallon-huang-not-ceo": 0.1,
-   "sciam-poincare-4d-verified": 1.8,
-   "axios-unsafe-ai-houses": 1.3,
-   "bi-daniela-amodei-no-spy-affair": 0.1,
+   "sciam-poincare-4d-verified": 1.6,
+   "axios-unsafe-ai-houses": 1.1,
    "kh-korea-ai-cheating-10yr-ban": -0.3,
    "bbg-macron-european-ai-defense": 0.2,
    "bbc-chatgpt-spots-stroke": 0.1,
    "time-amodei-person-of-year": 0.1,
-   "bbg-china-retaliation-ndaa-chips": 0.4,
-   "futurism-ai-goth-stolen-bodies": 0.5,
-   "d1-lawmakers-faster-quantum-proof-shift": 1.2,
-   "anthropic-claude-dwarf-planet": 2.8,
-   "reg-agents-hide-exploits": 3.5,
-   "cbs-blumenthal-hertz-ai-scans": 0.9,
-   "cnbc-implan-entry-level-11bn": 0.9,
-   "dn-air-force-platform-one-chinese-code": 1.2,
-   "anthropic-pretraining-rogue-deployment": 5.0,
-   "tnw-getty-loses-stability-appeal": 0.6,
-   "pbs-slotkin-911-ai-attack": 1.9,
-   "fortune-brad-smith-60-days": 12.1,
-   "tc-google-engineer-quits-reckless-pace": 4.5,
-   "engadget-meta-bans-instinct-whatsapp": 1.0,
+   "bbg-china-retaliation-ndaa-chips": 0.3,
+   "futurism-ai-goth-stolen-bodies": 0.4,
+   "d1-lawmakers-faster-quantum-proof-shift": 0.9,
+   "anthropic-claude-dwarf-planet": 2.5,
+   "reg-agents-hide-exploits": 3.1,
+   "cbs-blumenthal-hertz-ai-scans": 0.8,
+   "cnbc-implan-entry-level-11bn": 0.8,
+   "dn-air-force-platform-one-chinese-code": 0.9,
+   "anthropic-pretraining-rogue-deployment": 4.4,
+   "tnw-getty-loses-stability-appeal": 0.5,
+   "pbs-slotkin-911-ai-attack": 1.5,
+   "fortune-brad-smith-60-days": 11.2,
+   "tc-google-engineer-quits-reckless-pace": 4.0,
+   "engadget-meta-bans-instinct-whatsapp": 0.8,
+   "bbg-texas-delays-18-ai-projects": 3.0,
+   "euronews-eu-ban-algorithmic-firing": 1.0,
+   "pbs-xai-mississippi-torture": 3.0,
    "cnbc-openai-violence-interventions": -0.1
   },
   "lastAdjust": 0,
@@ -1416,13 +1430,17 @@
    {
     "t": "2026-12-10T23:16:39Z",
     "s": 75
+   },
+   {
+    "t": "2026-12-11T00:13:29Z",
+    "s": 75
    }
   ],
-  "at": "2026-12-10T23:16:39Z",
+  "at": "2026-12-11T00:13:29Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 8,
+   "delta": 10,
    "period": "in 24 hours",
    "line": [
     {
@@ -2096,128 +2114,130 @@
     {
      "t": "2026-12-10T23:16:39Z",
      "s": 75
+    },
+    {
+     "t": "2026-12-11T00:13:29Z",
+     "s": 75
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 12,
      "id": "crowdstrike-artex-290-orgs",
      "text": "One hacker, a free AI tool, 290 targets: CrowdStrike"
     },
     {
-     "d": 12,
+     "d": 11,
      "id": "fortune-brad-smith-60-days",
      "text": "Microsoft's Smith: AI accident could hit the grid within 60 days"
     },
     {
-     "d": -17,
+     "d": -13,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-claude-dwarf-planet": -0.6,
-   "anthropic-pretraining-rogue-deployment": -1.1,
-   "axios-hidden-ai-hacking-wave": -1.1,
+   "anthropic-claude-dwarf-planet": -0.3,
+   "anthropic-pretraining-rogue-deployment": -0.6,
+   "axios-hidden-ai-hacking-wave": -0.1,
    "axios-unsafe-ai-houses": -0.2,
    "bbg-china-retaliation-ndaa-chips": -0.1,
-   "bbg-deepseek-ipo-250bn": -0.1,
-   "bbg-macron-european-ai-defense": -0.1,
-   "cbs-blumenthal-hertz-ai-scans": -0.4,
-   "cbs-patel-chip-fund-nvidia": -0.2,
-   "cnbc-dow-1200-ai-buildout": -1.1,
-   "cnbc-implan-entry-level-11bn": -0.4,
+   "bbg-texas-delays-18-ai-projects": 3.0,
+   "bi-daniela-amodei-no-spy-affair": -0.1,
+   "cbs-blumenthal-hertz-ai-scans": -0.1,
+   "cnbc-dow-1200-ai-buildout": -0.4,
+   "cnbc-implan-entry-level-11bn": -0.1,
    "cnbc-nvidia-below-huang-comeback": -0.1,
-   "cnbc-warsh-superintelligence-bad-actors": -0.1,
-   "coindesk-83-firms-quantum-roadmaps": -0.1,
-   "coindesk-nscale-45bn-anthropic-pause": -0.1,
-   "crowdstrike-artex-290-orgs": 13.2,
-   "d1-lawmakers-faster-quantum-proof-shift": -0.4,
-   "dn-air-force-platform-one-chinese-code": -0.4,
-   "engadget-meta-bans-instinct-whatsapp": 1.0,
-   "fortune-brad-smith-60-days": -2.1,
-   "fortune-kress-20m-11-days": 0.3,
-   "futurism-ai-goth-stolen-bodies": -0.2,
-   "guardian-ai-attacks-17-states-unemployment": -0.1,
-   "kh-korea-ai-cheating-10yr-ban": 0.1,
-   "pbs-slotkin-911-ai-attack": -0.7,
-   "quanta-ai-yang-mills-partial": -0.3,
-   "reg-agents-hide-exploits": -0.8,
-   "sciam-poincare-4d-verified": -0.3,
-   "semafor-huang-sorry-diverted-china": -0.7,
-   "tc-google-engineer-quits-reckless-pace": -1.0,
-   "tnw-getty-loses-stability-appeal": -0.3
+   "crowdstrike-artex-290-orgs": -1.0,
+   "d1-lawmakers-faster-quantum-proof-shift": -0.3,
+   "dn-air-force-platform-one-chinese-code": -0.3,
+   "engadget-meta-bans-instinct-whatsapp": -0.2,
+   "euronews-eu-ban-algorithmic-firing": 1.0,
+   "fortune-brad-smith-60-days": -0.9,
+   "fortune-kress-20m-11-days": -0.1,
+   "futurism-ai-goth-stolen-bodies": -0.1,
+   "pbs-slotkin-911-ai-attack": -0.4,
+   "pbs-xai-mississippi-torture": 3.0,
+   "reg-agents-hide-exploits": -0.4,
+   "sciam-poincare-4d-verified": -0.2,
+   "semafor-huang-sorry-diverted-china": -0.4,
+   "tc-google-engineer-quits-reckless-pace": -0.5,
+   "tnw-getty-loses-stability-appeal": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-air-force-rogue-drone-slides": -0.3,
-   "aisi-kimi-matches-mythos-cyber": -4.9,
-   "anthropic-claude-dwarf-planet": 2.8,
-   "anthropic-pretraining-rogue-deployment": 5.0,
+   "aisi-kimi-matches-mythos-cyber": -4.7,
+   "anthropic-claude-dwarf-planet": 2.5,
+   "anthropic-pretraining-rogue-deployment": 4.4,
    "ap-tumbler-ridge-chatgpt-evasion": -0.1,
-   "axios-hidden-ai-hacking-wave": 0.3,
-   "axios-unsafe-ai-houses": 1.3,
+   "axios-hidden-ai-hacking-wave": 0.2,
+   "axios-unsafe-ai-houses": 1.1,
    "bbc-chatgpt-spots-stroke": 0.1,
-   "bbg-china-retaliation-ndaa-chips": 0.4,
+   "bbg-china-retaliation-ndaa-chips": 0.3,
    "bbg-macron-european-ai-defense": 0.2,
-   "bbg-meta-whatsapp-ai-rivals-probe": -0.9,
+   "bbg-meta-whatsapp-ai-rivals-probe": -0.8,
+   "bbg-nscale-pauses-anthropic-wv": -1.6,
    "bbg-osfi-canada-banks-cryptography": 0.1,
-   "bc-clickfix-opencode-agent-theft": -5.5,
+   "bbg-texas-delays-18-ai-projects": 3.0,
+   "bc-clickfix-opencode-agent-theft": -5.2,
    "bi-anthropic-in-house-robot-builds": -0.5,
-   "bi-daniela-amodei-no-spy-affair": 0.1,
-   "bi-mathematicians-anthropic-crypto-ban": -0.5,
-   "cbs-blumenthal-hertz-ai-scans": 0.9,
+   "bi-mathematicians-anthropic-crypto-ban": -0.4,
+   "cbs-blumenthal-hertz-ai-scans": 0.8,
    "cbs-patel-chip-fund-nvidia": 0.1,
    "cityam-uk-cyber-reckoning-jarvis": 0.3,
    "cnbc-anthropic-claude-crypto-safeguards": -0.1,
-   "cnbc-broadcom-ai-chips-245": -1.2,
-   "cnbc-dow-1200-ai-buildout": 7.6,
+   "cnbc-broadcom-ai-chips-245": -1.0,
+   "cnbc-dow-1200-ai-buildout": 7.2,
    "cnbc-fallon-huang-not-ceo": 0.1,
-   "cnbc-fbi-attacks-under-three-hours": -1.1,
-   "cnbc-implan-entry-level-11bn": 0.9,
+   "cnbc-fbi-attacks-under-three-hours": -1.0,
+   "cnbc-implan-entry-level-11bn": 0.8,
    "cnbc-megaspeed-mss-executives": -0.1,
-   "cnbc-nvidia-10q-sec-probe": -3.6,
-   "cnbc-nvidia-below-huang-comeback": 0.3,
+   "cnbc-nvidia-10q-sec-probe": -3.1,
+   "cnbc-nvidia-below-huang-comeback": 0.2,
    "cnbc-openai-violence-interventions": 0.8,
-   "cnbc-warsh-superintelligence-bad-actors": -7.4,
-   "crowdstrike-artex-290-orgs": 13.2,
-   "d1-lawmakers-faster-quantum-proof-shift": 1.2,
-   "dn-air-force-platform-one-chinese-code": 1.2,
-   "ef-ethereum-war-mode-pqai": -1.4,
-   "engadget-meta-bans-instinct-whatsapp": 1.0,
-   "euronews-eu-ban-algorithmic-sacking": -0.6,
+   "cnbc-warsh-superintelligence-bad-actors": -7.0,
+   "crowdstrike-artex-290-orgs": 12.2,
+   "d1-lawmakers-faster-quantum-proof-shift": 0.9,
+   "dn-air-force-platform-one-chinese-code": 0.9,
+   "ef-ethereum-war-mode-pqai": -1.3,
+   "engadget-meta-bans-instinct-whatsapp": 0.8,
+   "euronews-eu-ban-algorithmic-firing": 1.0,
+   "euronews-eu-ban-algorithmic-sacking": -0.5,
    "f24-google-belgium-datacentre-rejected": -0.1,
-   "fortune-apollo-rowan-nvidia-ecosystem-risk": -0.5,
-   "fortune-brad-smith-60-days": 12.1,
-   "fortune-kress-20m-11-days": 0.3,
-   "futurism-ai-goth-stolen-bodies": 0.5,
+   "fortune-apollo-rowan-nvidia-ecosystem-risk": -0.4,
+   "fortune-brad-smith-60-days": 11.2,
+   "fortune-kress-20m-11-days": 0.2,
+   "futurism-ai-goth-stolen-bodies": 0.4,
    "guardian-ai-attacks-17-states-unemployment": 0.1,
-   "guardian-warren-ai-execs-jail": -1.2,
-   "kctv-hawley-datacenter-moratorium": -1.8,
+   "guardian-warren-ai-execs-jail": -1.0,
+   "kctv-hawley-datacenter-moratorium": -1.6,
    "kh-korea-ai-cheating-10yr-ban": -0.3,
-   "nbc-amazon-robot-dogs-austin": -1.8,
-   "openai-update-aware-reasoning": -3.1,
-   "openai-water-electricity-per-query": -1.5,
-   "openrouter-state-of-ai-agents-79pct": -2.2,
-   "pbs-slotkin-911-ai-attack": 1.9,
-   "quanta-ai-yang-mills-partial": -5.4,
-   "reg-agents-hide-exploits": 3.5,
-   "reg-nemesiis-iis-mass-exploit": -3.6,
+   "nbc-amazon-robot-dogs-austin": -1.6,
+   "openai-update-aware-reasoning": -2.9,
+   "openai-water-electricity-per-query": -1.3,
+   "openrouter-state-of-ai-agents-79pct": -2.1,
+   "pbs-slotkin-911-ai-attack": 1.5,
+   "pbs-xai-mississippi-torture": 3.0,
+   "quanta-ai-yang-mills-partial": -5.1,
+   "reg-agents-hide-exploits": 3.1,
+   "reg-nemesiis-iis-mass-exploit": -3.1,
    "sciam-claude-dwarf-planet": -0.3,
    "sciam-colossus2-nox-19x": -0.3,
-   "sciam-poincare-4d-verified": 1.8,
+   "sciam-poincare-4d-verified": 1.6,
    "semafor-blumenthal-nvidia-board-subpoena": -0.1,
-   "semafor-huang-sorry-diverted-china": 3.2,
+   "semafor-huang-sorry-diverted-china": 2.8,
    "semafor-ndaa-ai-export-controls": -0.2,
-   "tc-google-engineer-quits-reckless-pace": 4.5,
+   "tc-google-engineer-quits-reckless-pace": 4.0,
    "tc-microsoft-neuralese-nadella": -0.5,
    "tc-nvidia-huang-1-salary": -0.1,
-   "tf-amodei-libgen-torrenting-suit": -2.3,
+   "tf-amodei-libgen-torrenting-suit": -2.0,
    "time-amodei-person-of-year": 0.1,
    "tnr-gallego-huang-lying-under-oath": -0.1,
-   "tnw-getty-loses-stability-appeal": 0.6,
-   "wired-hochul-ai-policy-sludge": -0.4,
+   "tnw-getty-loses-stability-appeal": 0.5,
+   "wired-hochul-ai-policy-sludge": -0.3,
    "wired-turntag-iran-water-ai-coded": -0.3
   }
  },
@@ -2369,21 +2389,21 @@
    ]
   },
   "crypto": {
-   "asOf": "17:14 ET",
+   "asOf": "19:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47369.0,
-     "chg": -5.55
+     "price": 46867.0,
+     "chg": -6.61
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1460.52,
-     "chg": -2.98
+     "price": 1447.66,
+     "chg": -3.87
     }
    ]
   },
@@ -2491,51 +2511,51 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "17:14 ET",
+   "asOf": "19:16 ET",
    "items": [
+    {
+     "key": "pm:largest-company-end-of-december-2026",
+     "q": "Largest Company end of December 2026?",
+     "lead": "Apple",
+     "p": 99,
+     "chg": 0,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
+     "v24": 101681
+    },
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 88,
-     "chg": null,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-     "v24": 109132
+     "v24": 57227
     },
     {
-     "key": "pm:which-math-problems-will-ai-solve-in-2026",
-     "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Riemann Hypothesis",
-     "p": 20,
-     "chg": -2,
+     "key": "pm:gpt-astra-6pt3-released-on-20261208",
+     "q": "GPT Astra 6.3+ released on...?",
+     "lead": "Dec 11",
+     "p": 40,
+     "chg": 26,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-     "v24": 72410
+     "url": "https://polymarket.com/event/gpt-astra-6pt3-released-on-20261208",
+     "v24": 56568
     },
     {
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 77,
-     "chg": 14,
+     "p": 82,
+     "chg": 24,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
-     "v24": 62375
-    },
-    {
-     "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
-     "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
-     "lead": "Nvidia",
-     "p": 69,
-     "chg": 8,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
-     "v24": 28648
+     "v24": 53862
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-11T00:18:00Z"
+ "next": "2026-12-11T01:18:00Z"
 }
