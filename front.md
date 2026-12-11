@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 10, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 10, 2026, 22:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...](https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0) (SBS News)
 - ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
 - [Daniel Kokotajlo: On Dwarkesh’s deployment lag proposal](https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal) (AI Futures Project · Opinion)
 - [Seoul PLUNGES 4% at the open and program trading is HALTED... SK hynix down 7% as the AI rout hits Asia](https://www.koreaherald.com/article/10966434) (Korea Herald)
@@ -58,7 +59,6 @@ Updated Thursday, December 10, 2026, 22:13 ET. Every headline links to the origi
 - [Meta's Louisiana AI data centre funded with JUNK BONDS... $1.49 BILLION at 8.5% interest](https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/) (Fortune)
 - [SpaceX's $50 BILLION Arizona data centre CLEARS key hurdle... after a HIGHLY CONTENTIOUS hearing](https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center) (Bloomberg)
 - [AI 'Godfather' Bengio: today's training methods 'will automatically lead to models that want to HIDE AND CHEAT'...](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322) (ABC (Australia))
-- [McKinsey: AI puts $12 TRILLION 'up for grabs' by 2035... and customers, not companies, may pocket it](https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/) (Fortune · Analysis)
 - [Korean publisher INVENTED a translator, bio and all... the book was really translated by AI](https://www.koreaherald.com/article/10965660) (The Korea Herald)
 - [Brian Merchant: A majority of tech workers say AI is increasing their workloads and stress levels](https://www.bloodinthemachine.com/p/a-majority-of-tech-workers-say-ai) (Blood in the Machine · Opinion)
 
@@ -69,15 +69,15 @@ Updated Thursday, December 10, 2026, 22:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 3 in 24 hours.**
 
 What moved it:
 
 - Hackers hit Cyber Command, maybe with free AI tool Artex (+15)
 - Dow sinks 1,586 points, its worst day since Nov. 5 (+8)
-- Older stories cooling off (-21)
+- Older stories cooling off (-20)
 
-Last 24 hours: 69 at 22:13 ET, 60 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 67 at 10:14 ET, 70 at 13:14 ET, 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET.
+Last 24 hours: 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET, 74 at 17:14 ET, 73 at 20:14 ET, 69 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
