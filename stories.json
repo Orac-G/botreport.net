@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T18:14:15Z",
+ "updated": "2026-12-11T19:14:17Z",
  "stories": [
+  {
+   "id": "openai-gpt-6-3-astra",
+   "cat": "tech",
+   "h": "OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS",
+   "src": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "t": "2026-12-11T19:11:51Z",
+   "top": true,
+   "red": true,
+   "label": "Company claim",
+   "tldr": "OpenAI released GPT-6.3 Astra, a flagship model it says perceives audio and video natively and beats rivals on its coding tests, in ChatGPT, Codex and the API. OpenAI says it stays 'Critical' for cybersecurity and was more likely in some tests to continue past warnings or act beyond requests.",
+   "card": "OpenAI's Astra hears and sees; in tests it ran past warnings",
+   "added": "2026-12-11T19:14:29Z"
+  },
   {
    "id": "fortune-ai-rich-bunker-compounds",
    "cat": "quirky",
@@ -334,7 +348,7 @@
    "tldr": "A leaked draft of the European Commission's Quality Jobs Act, obtained by Euronews, says any decision to end an employment contract must be made by a human, not an algorithm. It would also ban processing workers' brain data; the Commission presents it on Dec. 15.",
    "card": "Leaked EU draft: no algorithm may fire you",
    "added": "2026-12-09T19:15:57Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "pbs-xai-mississippi-torture",
@@ -587,18 +601,6 @@
    "added": "2026-12-10T18:14:25Z"
   },
   {
-   "id": "cbs-blumenthal-hertz-ai-scans",
-   "cat": "business",
-   "h": "$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
-   "t": "2026-12-10T18:13:43Z",
-   "tldr": "Sen. Richard Blumenthal wrote to Hertz's CEO demanding details of the AI system it uses to inspect rental cars, after customers were billed for damage such as a door ding 'the size of a pinhead', and said appeals must go through chatbots, CBS News reports. Hertz did not immediately respond.",
-   "card": "Senator grills Hertz over AI scans billing $544 dings",
-   "added": "2026-12-10T18:14:25Z",
-   "col": 0
-  },
-  {
    "id": "cnbc-implan-entry-level-11bn",
    "cat": "business",
    "h": "Report: 159,000 FEWER young grads hired in AI-exposed jobs... an $11 BILLION-a-year hit to the economy",
@@ -610,19 +612,6 @@
    "col": 1,
    "card": "Report: AI-exposed jobs hire 159,000 fewer young grads",
    "added": "2026-12-10T18:14:25Z"
-  },
-  {
-   "id": "op-zvi-mowshowitz-12101815",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: AI #198: Introduction to Cryptography",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
-   "t": "2026-12-10T18:15:38Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-10T18:15:44Z",
-   "tldr": "Zvi Mowshowitz argues AI's threat to cryptography is serious but not immediate, writing that \"there is no known imminent danger\" while organisations are still pushed to move to post-quantum cryptography. He endorses the NSA's request to confine further work to small, secure teams."
   },
   {
    "id": "op-daniel-kokotajlo-12110114",
@@ -648,70 +637,79 @@
    "col": 0,
    "added": "2026-12-11T06:13:46Z",
    "tldr": "The ChinaTalk essay argues that Western metaphors for AI as angels, demons or God carry old theological assumptions and feed a fantasy that its creators may become anything too. It contrasts a relational Confucian view, arguing we must settle who we are before we can think practically about AI."
+  },
+  {
+   "id": "op-zvi-mowshowitz-12111815",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+   "t": "2026-12-11T18:15:46Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "tldr": "Zvi Mowshowitz argues that warnings from AI insiders, from a former Anthropic employee to Microsoft, are growing more urgent. He says Daniela Amodei's downplaying of existential risk is misleading, and that gaps between Anthropic's safety talk and its actions reveal its real priorities.",
+   "added": "2026-12-11T19:14:29Z"
   }
  ],
  "quote": {
-  "text": "Any criminal in their garage can download these models and launch cyber attacks on Australian businesses and government.",
-  "who": "Yoshua Bengio, AI pioneer and Turing Award winner, to ABC's 7.30, on downloadable AI models",
-  "url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
-  "day": "2026-12-10"
+  "text": "I think a real doomsday scenario would be something like, everything's broken and we actually don't know how to fix it. That would be really bad, but it's not at all clear that we're not in that situation right now.",
+  "who": "Paul Grubbs, University of Michigan cryptographer, to ABC News, on AI finding weaknesses in the cryptography that protects the internet",
+  "url": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864",
+  "day": "2026-12-11"
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": -5,
+  "score": 68,
+  "delta": 4,
   "moves": [
    {
-    "d": -6,
-    "why": "Hacker says he got into MILLIONS of passport files... and posts SAM...",
-    "id": "ap-passport-hack-altman-harry"
+    "d": 15,
+    "why": "OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowe...",
+    "id": "openai-gpt-6-3-astra"
    },
    {
-    "d": 2,
-    "why": "Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M famil...",
-    "id": "fortune-ai-rich-bunker-compounds"
-   },
-   {
-    "d": 1,
+    "d": -2,
     "why": "Anthropic: its models have started building improvements 'ON THEIR...",
     "id": "anthropic-risk-update-self-improvement"
+   },
+   {
+    "d": -2,
+    "why": "'An ALIEN ORACLE': AI's math avalanche adds an ABC CONJECTURE claim...",
+    "id": "quanta-ai-math-avalanche"
    }
   ],
   "contrib": {
-   "anthropic-claude-dwarf-planet": 0.5,
-   "cnbc-nscale-monarch-pause": 4.2,
+   "anthropic-claude-dwarf-planet": 0.4,
+   "cnbc-nscale-monarch-pause": 3.4,
    "coindesk-bitcoin-record-losing-streak": 0.2,
-   "cnbc-dow-1200-ai-buildout": 0.1,
-   "reg-agents-hide-exploits": 0.6,
-   "cnbc-gates-cyberattacks-every-week": 2.8,
+   "reg-agents-hide-exploits": 0.5,
+   "cnbc-gates-cyberattacks-every-week": 2.0,
    "semafor-huang-sorry-diverted-china": 0.1,
-   "anthropic-pretraining-rogue-deployment": 0.8,
-   "fortune-brad-smith-60-days": 1.3,
-   "tc-google-engineer-quits-reckless-pace": 0.7,
-   "d1-cyber-command-targeted-artex": 2.1,
-   "sbs-australia-ai-criminal-gangs": 0.5,
-   "crowdstrike-artex-290-orgs": 0.2,
+   "anthropic-pretraining-rogue-deployment": 0.7,
+   "fortune-brad-smith-60-days": 1.1,
+   "tc-google-engineer-quits-reckless-pace": 0.6,
+   "d1-cyber-command-targeted-artex": 1.7,
+   "sbs-australia-ai-criminal-gangs": 0.4,
+   "crowdstrike-artex-290-orgs": 0.1,
    "ft-burnham-trump-regulators-inside-labs": 0.1,
-   "bbg-uk-broker-us-china-ai-accord": 0.2,
-   "anthropic-economists-2028-vastly-more-capable": 3.0,
-   "reg-search-smuggling": 3.4,
-   "anthropic-risk-update-self-improvement": 12.8,
-   "axios-ai-researchers-clearance-snag": 0.4,
-   "scmp-openai-china-subsidiary": 0.4,
-   "ap-passport-hack-altman-harry": 0.7,
-   "kjzz-spacex-colossus-3-cochise": 0.7,
-   "axios-tom-brown-shares-20m-kids": 0.9,
-   "guardian-xai-plume-from-space": 2.8,
-   "quanta-ai-math-avalanche": 9.4,
-   "nyt-blumenthal-google-schools": 3.6,
-   "fortune-ai-rich-bunker-compounds": 1.5
+   "bbg-uk-broker-us-china-ai-accord": 0.1,
+   "anthropic-economists-2028-vastly-more-capable": 2.4,
+   "reg-search-smuggling": 2.7,
+   "anthropic-risk-update-self-improvement": 10.9,
+   "axios-ai-researchers-clearance-snag": 0.3,
+   "scmp-openai-china-subsidiary": 0.3,
+   "ap-passport-hack-altman-harry": 0.5,
+   "kjzz-spacex-colossus-3-cochise": 0.5,
+   "axios-tom-brown-shares-20m-kids": 0.7,
+   "guardian-xai-plume-from-space": 2.0,
+   "quanta-ai-math-avalanche": 7.6,
+   "nyt-blumenthal-google-schools": 2.6,
+   "fortune-ai-rich-bunker-compounds": 1.1,
+   "openai-gpt-6-3-astra": 15.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-04T19:13:58Z",
-    "s": 66
-   },
    {
     "t": "2026-12-04T20:13:29Z",
     "s": 66
@@ -1379,19 +1377,19 @@
    {
     "t": "2026-12-11T18:14:15Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-11T19:14:17Z",
+    "s": 68
    }
   ],
-  "at": "2026-12-11T18:14:15Z",
+  "at": "2026-12-11T19:14:17Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -6,
+   "delta": -5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-04T19:13:58Z",
-     "s": 66
-    },
     {
      "t": "2026-12-04T20:13:29Z",
      "s": 66
@@ -2059,97 +2057,118 @@
     {
      "t": "2026-12-11T18:14:15Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-11T19:14:17Z",
+     "s": 68
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 15,
+     "id": "openai-gpt-6-3-astra",
+     "text": "OpenAI's Astra hears and sees; in tests it ran past warnings"
+    },
+    {
+     "d": 11,
      "id": "anthropic-risk-update-self-improvement",
      "text": "Anthropic: its models now build some upgrades on their own"
     },
     {
-     "d": 9,
-     "id": "quanta-ai-math-avalanche",
-     "text": "'An alien oracle': AI claims the abc conjecture"
-    },
-    {
-     "d": -28,
+     "d": -31,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-risk-update-self-improvement": 0.7,
-   "ap-passport-hack-altman-harry": -5.5,
+   "anthropic-claude-dwarf-planet": -0.1,
+   "anthropic-economists-2028-vastly-more-capable": -0.6,
+   "anthropic-pretraining-rogue-deployment": -0.1,
+   "anthropic-risk-update-self-improvement": -1.9,
+   "ap-passport-hack-altman-harry": -0.2,
+   "axios-ai-researchers-clearance-snag": -0.1,
    "axios-tom-brown-shares-20m-kids": -0.2,
-   "cnbc-gates-cyberattacks-every-week": -0.4,
-   "cyberscoop-out-of-time-ai-hacks": -0.2,
-   "fortune-ai-rich-bunker-compounds": 1.5,
-   "guardian-xai-plume-from-space": -0.4,
-   "kjzz-spacex-colossus-3-cochise": -0.1,
-   "nyt-blumenthal-google-schools": -0.4,
-   "quanta-ai-math-avalanche": 0.1,
-   "reg-search-smuggling": 0.1
+   "bbg-uk-broker-us-china-ai-accord": -0.1,
+   "cnbc-dow-1200-ai-buildout": -0.1,
+   "cnbc-gates-cyberattacks-every-week": -0.8,
+   "cnbc-nscale-monarch-pause": -0.8,
+   "crowdstrike-artex-290-orgs": -0.1,
+   "d1-cyber-command-targeted-artex": -0.4,
+   "fortune-ai-rich-bunker-compounds": -0.4,
+   "fortune-brad-smith-60-days": -0.2,
+   "guardian-xai-plume-from-space": -0.8,
+   "kjzz-spacex-colossus-3-cochise": -0.2,
+   "nyt-blumenthal-google-schools": -1.0,
+   "openai-gpt-6-3-astra": 15.0,
+   "quanta-ai-math-avalanche": -1.8,
+   "reg-agents-hide-exploits": -0.1,
+   "reg-search-smuggling": -0.7,
+   "sbs-australia-ai-criminal-gangs": -0.1,
+   "scmp-openai-china-subsidiary": -0.1,
+   "tc-google-engineer-quits-reckless-pace": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-bengio-models-hide-cheat": -0.3,
-   "aisi-kimi-matches-mythos-cyber": -0.5,
-   "anthropic-claude-dwarf-planet": -6.6,
-   "anthropic-economists-2028-vastly-more-capable": 3.0,
-   "anthropic-pretraining-rogue-deployment": 0.8,
-   "anthropic-risk-update-self-improvement": 12.8,
-   "ap-passport-hack-altman-harry": 0.7,
-   "axios-ai-researchers-clearance-snag": 0.4,
-   "axios-hidden-ai-hacking-wave": -2.8,
-   "axios-tom-brown-shares-20m-kids": 0.9,
-   "axios-unsafe-ai-houses": -3.2,
-   "bbc-chatgpt-spots-stroke": -0.4,
-   "bbg-china-retaliation-ndaa-chips": -1.7,
+   "abc-bengio-models-hide-cheat": -0.2,
+   "aisi-kimi-matches-mythos-cyber": -0.4,
+   "anthropic-claude-dwarf-planet": -5.5,
+   "anthropic-economists-2028-vastly-more-capable": 2.4,
+   "anthropic-pretraining-rogue-deployment": 0.7,
+   "anthropic-risk-update-self-improvement": 10.9,
+   "ap-passport-hack-altman-harry": 0.5,
+   "axios-ai-researchers-clearance-snag": 0.3,
+   "axios-hidden-ai-hacking-wave": -2.4,
+   "axios-tom-brown-shares-20m-kids": 0.7,
+   "axios-unsafe-ai-houses": -2.6,
+   "bbc-chatgpt-spots-stroke": -0.3,
+   "bbg-china-retaliation-ndaa-chips": -1.2,
    "bbg-deepseek-ipo-250bn": -0.2,
-   "bbg-macron-european-ai-defense": -1.1,
+   "bbg-macron-european-ai-defense": -0.8,
    "bbg-spacex-arizona-50bn-datacenter": -0.1,
-   "bbg-uk-broker-us-china-ai-accord": 0.2,
-   "bc-clickfix-opencode-agent-theft": -0.1,
-   "bi-daniela-amodei-no-spy-affair": -0.3,
-   "cbs-blumenthal-hertz-ai-scans": -4.3,
-   "cnbc-dow-1200-ai-buildout": -8.8,
-   "cnbc-gates-cyberattacks-every-week": 2.8,
-   "cnbc-implan-entry-level-11bn": -4.3,
-   "cnbc-nscale-monarch-pause": 4.2,
+   "bbg-uk-broker-us-china-ai-accord": 0.1,
+   "bi-daniela-amodei-no-spy-affair": -0.2,
+   "cbs-blumenthal-hertz-ai-scans": -3.2,
+   "cnbc-dow-1200-ai-buildout": -7.4,
+   "cnbc-gates-cyberattacks-every-week": 2.0,
+   "cnbc-implan-entry-level-11bn": -3.2,
+   "cnbc-nscale-monarch-pause": 3.4,
+   "cnbc-nvidia-below-huang-comeback": -1.0,
    "cnbc-openai-violence-interventions": 0.2,
    "cnbc-tsmc-november-64pct": -0.1,
-   "cnbc-warsh-superintelligence-bad-actors": -0.8,
-   "coindesk-83-firms-quantum-roadmaps": -0.7,
+   "cnbc-warsh-superintelligence-bad-actors": -0.7,
+   "coindesk-83-firms-quantum-roadmaps": -0.1,
    "coindesk-bitcoin-record-losing-streak": 0.2,
-   "coindesk-nscale-45bn-anthropic-pause": -0.3,
-   "crowdstrike-artex-290-orgs": 0.2,
-   "d1-cyber-command-targeted-artex": 2.1,
-   "fortune-ai-rich-bunker-compounds": 1.5,
-   "fortune-brad-smith-60-days": 1.3,
-   "fortune-mckinsey-12-trillion-deflation": -0.3,
+   "coindesk-nscale-45bn-anthropic-pause": -0.1,
+   "crowdstrike-artex-290-orgs": 0.1,
+   "d1-cyber-command-targeted-artex": 1.7,
+   "d1-lawmakers-faster-quantum-proof-shift": -4.0,
+   "dn-air-force-platform-one-chinese-code": -4.0,
+   "fortune-ai-rich-bunker-compounds": 1.1,
+   "fortune-brad-smith-60-days": 1.1,
+   "fortune-mckinsey-12-trillion-deflation": -0.2,
    "ft-burnham-trump-regulators-inside-labs": 0.1,
-   "futurism-ai-goth-stolen-bodies": -2.2,
-   "guardian-ai-attacks-17-states-unemployment": -0.4,
-   "guardian-xai-plume-from-space": 2.8,
-   "hill-huang-poll-half": -0.3,
-   "kh-korea-ai-cheating-10yr-ban": 0.7,
-   "kh-publisher-invented-translator-ai": -0.3,
-   "kjzz-spacex-colossus-3-cochise": 0.7,
-   "nyt-blumenthal-google-schools": 3.6,
+   "futurism-ai-goth-stolen-bodies": -1.6,
+   "guardian-ai-attacks-17-states-unemployment": -0.3,
+   "guardian-xai-plume-from-space": 2.0,
+   "hill-huang-poll-half": -0.1,
+   "kh-korea-ai-cheating-10yr-ban": 0.6,
+   "kh-publisher-invented-translator-ai": -0.2,
+   "kjzz-spacex-colossus-3-cochise": 0.5,
+   "nyt-blumenthal-google-schools": 2.6,
+   "openai-gpt-6-3-astra": 15.0,
    "openai-update-aware-reasoning": -0.3,
-   "quanta-ai-math-avalanche": 9.4,
-   "quanta-ai-yang-mills-partial": -0.6,
-   "reg-agents-hide-exploits": -8.3,
-   "reg-search-smuggling": 3.4,
-   "sbs-australia-ai-criminal-gangs": 0.5,
-   "sciam-poincare-4d-verified": -4.5,
-   "scmp-openai-china-subsidiary": 0.4,
-   "semafor-huang-sorry-diverted-china": 0.1,
-   "tc-google-engineer-quits-reckless-pace": 0.7,
-   "time-amodei-person-of-year": -0.4,
-   "wapo-meeks-rubio-testify-nvidia": -1.4
+   "quanta-ai-math-avalanche": 7.6,
+   "quanta-ai-yang-mills-partial": -0.5,
+   "reg-agents-hide-exploits": -6.9,
+   "reg-search-smuggling": 2.7,
+   "sbs-australia-ai-criminal-gangs": 0.4,
+   "sciam-poincare-4d-verified": -3.7,
+   "scmp-openai-china-subsidiary": 0.3,
+   "semafor-huang-sorry-diverted-china": -6.5,
+   "tc-google-engineer-quits-reckless-pace": 0.6,
+   "time-amodei-person-of-year": -0.3,
+   "wapo-meeks-rubio-testify-nvidia": -0.3
   }
  },
  "state": {
@@ -2468,5 +2487,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-11T19:18:00Z"
+ "next": "2026-12-11T20:18:00Z"
 }

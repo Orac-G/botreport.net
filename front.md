@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Friday, December 11, 2026, 13:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS](https://openai.com/index/introducing-gpt-6-3-astra/) (OpenAI · Company claim)
 - [Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's](https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626) (AP (via ABC News) · Not yet verified)
 - [Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
 - [AI rout sweeps Asia: Taiwan and Seoul both CRASH more than 5%... SK Hynix down 8%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
-- ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences](https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences) (Zvi Mowshowitz · Opinion)
 - [Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'](https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/) (Fortune)
 - ['An ALIEN ORACLE': AI's math avalanche adds an ABC CONJECTURE claim... and an ANONYMOUS 4.5 MILLION-line proof](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine · Analysis)
 - [Blumenthal wants Google PROBED: did it use its grip on SCHOOLS to push its AI into CLASSROOMS?](https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html) (New York Times)
@@ -38,6 +39,7 @@ Updated Friday, December 11, 2026, 13:14 ET. Every headline links to the origina
 - [Daniel Kokotajlo: On Dwarkesh’s deployment lag proposal](https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal) (AI Futures Project · Opinion)
 - [Palantir's NHS data contract TRIPLES in cost to £570 MILLION... auditors count £245m in benefits from £241m spent](https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office) (The Guardian)
 - [Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread](https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit) (Bloomberg)
+- ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - ['This is TORTURE': Mississippi neighbours of xAI's data centre describe life next door](https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center) (PBS NewsHour)
 - [China-linked hackers aimed a FREE AI tool at 290 TARGETS in nearly 60 countries... likely run by ONE operator, CrowdStrike says](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign) (CrowdStrike)
 - [$20 MILLION for 11 DAYS: Nvidia's interim CEO Kress gets a stock bonanza... while Huang drops to a $1 SALARY](https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/) (Fortune)
@@ -52,9 +54,7 @@ Updated Friday, December 11, 2026, 13:14 ET. Every headline links to the origina
 - [Huang to House Intel: 'I'M SORRY'... admits Nvidia chips 'HAVE BEEN DIVERTED to China'](https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government) (Semafor)
 - [After a CLASSIFIED briefing from OpenAI and Anthropic, lawmakers say the US 'probably' needs to SPEED UP its switch to QUANTUM-PROOF encryption...](https://www.defenseone.com/threats/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417710/) (Defense One)
 - [AI firm found CHINESE CODE on the Air Force's flagship software platform... now access is RESTRICTED, sources say](https://defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say) (Defense News (Reuters))
-- [Zvi Mowshowitz: AI #198: Introduction to Cryptography](https://thezvi.substack.com/p/ai-198-introduction-to-cryptography) (Zvi Mowshowitz · Opinion)
 - [Top Democrat will call RUBIO to TESTIFY on the NVIDIA SCANDAL... and Rubio says he's WILLING](https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/) (Washington Post)
-- [$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...](https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/) (CBS News)
 - [Report: 159,000 FEWER young grads hired in AI-exposed jobs... an $11 BILLION-a-year hit to the economy](https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html) (CNBC · Analysis)
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
@@ -63,20 +63,20 @@ Updated Friday, December 11, 2026, 13:14 ET. Every headline links to the origina
 
 ## Quote of the Day
 
-> “Any criminal in their garage can download these models and launch cyber attacks on Australian businesses and government.”
-> — Yoshua Bengio, AI pioneer and Turing Award winner, to ABC's 7.30, on downloadable AI models ([source](https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322))
+> “I think a real doomsday scenario would be something like, everything's broken and we actually don't know how to fix it. That would be really bad, but it's not at all clear that we're not in that situation right now.”
+> — Paul Grubbs, University of Michigan cryptographer, to ABC News, on AI finding weaknesses in the cryptography that protects the internet ([source](https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- Anthropic: its models now build some upgrades on their own (+13)
-- 'An alien oracle': AI claims the abc conjecture (+9)
-- Older stories cooling off (-28)
+- OpenAI's Astra hears and sees; in tests it ran past warnings (+15)
+- Anthropic: its models now build some upgrades on their own (+11)
+- Older stories cooling off (-31)
 
-Last 24 hours: 71 at 16:14 ET, 75 at 19:13 ET, 71 at 22:13 ET, 62 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 64 at 10:13 ET, 64 at 13:14 ET.
+Last 24 hours: 73 at 14:15 ET, 74 at 17:14 ET, 73 at 20:14 ET, 69 at 23:13 ET, 60 at 02:13 ET, 57 at 05:14 ET, 65 at 08:13 ET, 66 at 11:13 ET, 68 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

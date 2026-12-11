@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-11T18:14:15Z",
- "nextUpdate": "2026-12-11T19:18:00Z",
+ "updated": "2026-12-11T19:14:17Z",
+ "nextUpdate": "2026-12-11T20:18:00Z",
  "lead": [
   {
    "headline": "Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION: Its rating for the risk of AI automating AI research moves from 'low' to 'UNCERTAIN'; misalignment risk rises from 'very low' to 'low'; the next frontier model's pretraining is held until January",
@@ -16,6 +16,14 @@
   }
  ],
  "topLinks": [
+  {
+   "headline": "OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "found": "2026-12-11T19:11:51Z",
+   "section": "tech",
+   "label": "Company claim"
+  },
   {
    "headline": "Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's",
    "source": "AP (via ABC News)",
@@ -37,16 +45,17 @@
    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
    "found": "2026-12-11T06:11:52Z",
    "section": "business"
-  },
-  {
-   "headline": "'YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...",
-   "source": "Euronews",
-   "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
-   "found": "2026-12-11T00:11:41Z",
-   "section": "politics"
   }
  ],
  "stories": [
+  {
+   "headline": "Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences",
+   "source": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+   "found": "2026-12-11T18:15:46Z",
+   "section": "tech",
+   "label": "Opinion"
+  },
   {
    "headline": "Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'",
    "source": "Fortune",
@@ -200,6 +209,13 @@
    "section": "politics"
   },
   {
+   "headline": "'YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+   "found": "2026-12-11T00:11:41Z",
+   "section": "politics"
+  },
+  {
    "headline": "'This is TORTURE': Mississippi neighbours of xAI's data centre describe life next door",
    "source": "PBS NewsHour",
    "url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
@@ -299,26 +315,11 @@
    "section": "military"
   },
   {
-   "headline": "Zvi Mowshowitz: AI #198: Introduction to Cryptography",
-   "source": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
-   "found": "2026-12-10T18:15:38Z",
-   "section": "tech",
-   "label": "Opinion"
-  },
-  {
    "headline": "Top Democrat will call RUBIO to TESTIFY on the NVIDIA SCANDAL... and Rubio says he's WILLING",
    "source": "Washington Post",
    "url": "https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/",
    "found": "2026-12-10T18:13:43Z",
    "section": "politics"
-  },
-  {
-   "headline": "$544 for a 'PINHEAD' ding: Senator DEMANDS Hertz explain its AI damage scanners...",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
-   "found": "2026-12-10T18:13:43Z",
-   "section": "business"
   },
   {
    "headline": "Report: 159,000 FEWER young grads hired in AI-exposed jobs... an $11 BILLION-a-year hit to the economy",
@@ -359,63 +360,67 @@
   }
  ],
  "quoteOfTheDay": {
-  "text": "Any criminal in their garage can download these models and launch cyber attacks on Australian businesses and government.",
-  "who": "Yoshua Bengio, AI pioneer and Turing Award winner, to ABC's 7.30, on downloadable AI models",
-  "url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322"
+  "text": "I think a real doomsday scenario would be something like, everything's broken and we actually don't know how to fix it. That would be really bad, but it's not at all clear that we're not in that situation right now.",
+  "who": "Paul Grubbs, University of Michigan cryptographer, to ABC News, on AI finding weaknesses in the cryptography that protects the internet",
+  "url": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864"
  },
  "skynetOMeter": {
-  "score": 64,
+  "score": 68,
   "outOf": 100,
   "level": 4,
   "levelName": "Feverish",
-  "change": -6,
+  "change": -5,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 13,
+    "points": 15,
+    "story": "OpenAI's Astra hears and sees; in tests it ran past warnings"
+   },
+   {
+    "points": 11,
     "story": "Anthropic: its models now build some upgrades on their own"
    },
    {
-    "points": 9,
-    "story": "'An alien oracle': AI claims the abc conjecture"
-   },
-   {
-    "points": -28,
+    "points": -31,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-10T21:14:02Z",
-    "score": 71
+    "t": "2026-12-10T19:15:27Z",
+    "score": 73
    },
    {
-    "t": "2026-12-11T00:13:29Z",
-    "score": 75
+    "t": "2026-12-10T22:14:05Z",
+    "score": 74
    },
    {
-    "t": "2026-12-11T03:13:52Z",
-    "score": 71
+    "t": "2026-12-11T01:14:49Z",
+    "score": 73
    },
    {
-    "t": "2026-12-11T06:13:33Z",
-    "score": 62
+    "t": "2026-12-11T04:13:11Z",
+    "score": 69
    },
    {
-    "t": "2026-12-11T09:13:29Z",
-    "score": 55
+    "t": "2026-12-11T07:13:21Z",
+    "score": 60
    },
    {
-    "t": "2026-12-11T12:14:45Z",
+    "t": "2026-12-11T10:14:37Z",
+    "score": 57
+   },
+   {
+    "t": "2026-12-11T13:13:35Z",
+    "score": 65
+   },
+   {
+    "t": "2026-12-11T16:13:34Z",
     "score": 66
    },
    {
-    "t": "2026-12-11T15:13:53Z",
-    "score": 64
-   },
-   {
-    "t": "2026-12-11T18:14:15Z",
-    "score": 64
+    "t": "2026-12-11T19:14:17Z",
+    "score": 68
    }
   ],
   "question": "How nervous should humanity be about AI today?",
