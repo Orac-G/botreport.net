@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 10, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 00:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -69,15 +69,15 @@ Updated Thursday, December 10, 2026, 23:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- Hackers hit Cyber Command, maybe with free AI tool Artex (+15)
-- Dow sinks 1,586 points, its worst day since Nov. 5 (+8)
-- Older stories cooling off (-20)
+- Hackers hit Cyber Command, maybe with free AI tool Artex (+10)
+- Dow sinks 1,586 points, its worst day since Nov. 5 (+9)
+- Older stories cooling off (-18)
 
-Last 24 hours: 62 at 02:12 ET, 56 at 05:13 ET, 66 at 08:13 ET, 62 at 11:12 ET, 73 at 14:15 ET, 74 at 17:14 ET, 73 at 20:14 ET, 69 at 23:13 ET.
+Last 24 hours: 59 at 03:13 ET, 66 at 06:14 ET, 63 at 09:13 ET, 70 at 12:14 ET, 72 at 15:13 ET, 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
