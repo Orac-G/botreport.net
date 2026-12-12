@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:14:01Z",
+ "updated": "2026-12-12T04:12:49Z",
  "stories": [
   {
    "id": "gizmodo-copyright-office-shutdown-bill",
@@ -622,60 +622,49 @@
  },
  "meter": {
   "level": 3,
-  "score": 59,
-  "delta": -2,
+  "score": 51,
+  "delta": -8,
   "moves": [
    {
     "d": -7,
-    "why": "OpenAI MISSES its enterprise sales goal by 42%... and lags its Q4 t...",
-    "id": "bbg-openai-misses-enterprise-goal-42pct"
+    "why": "Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF'...",
+    "id": "cnbc-nvidia-10q-white-house-waters-sec"
    },
    {
-    "d": 5,
-    "why": "Goldman weighs cutting junior-banker hiring by AT LEAST 10% as AI a...",
-    "id": "bbg-goldman-junior-banker-hiring-ai"
-   },
-   {
-    "d": 2,
-    "why": "Shutdown deal hands Trump the pick of America's COPYRIGHT CHIEF......",
-    "id": "gizmodo-copyright-office-shutdown-bill"
+    "d": 1,
+    "why": "Anthropic: its models have started building improvements 'ON THEIR...",
+    "id": "anthropic-risk-update-self-improvement"
    }
   ],
   "contrib": {
-   "fortune-brad-smith-60-days": 0.5,
-   "tc-google-engineer-quits-reckless-pace": 0.3,
    "d1-cyber-command-targeted-artex": 0.9,
    "sbs-australia-ai-criminal-gangs": 0.2,
    "crowdstrike-artex-290-orgs": 0.1,
    "anthropic-economists-2028-vastly-more-capable": 1.2,
-   "reg-search-smuggling": 1.3,
-   "anthropic-risk-update-self-improvement": 9.5,
+   "reg-search-smuggling": 1.4,
+   "anthropic-risk-update-self-improvement": 10.5,
    "cnbc-nscale-monarch-pause": 1.7,
    "ap-passport-hack-altman-harry": 0.1,
    "kjzz-spacex-colossus-3-cochise": 0.1,
-   "cnbc-nvidia-10q-white-house-waters-sec": 7.9,
+   "cnbc-nvidia-10q-white-house-waters-sec": 1.0,
    "semafor-lutnick-blame-bessent-nvidia": 0.1,
    "axios-tom-brown-shares-20m-kids": 0.1,
    "guardian-xai-plume-from-space": 0.4,
-   "quanta-ai-math-avalanche": 3.7,
+   "quanta-ai-math-avalanche": 3.8,
    "nyt-blumenthal-google-schools": 0.5,
    "fortune-ai-rich-bunker-compounds": 0.2,
-   "openai-gpt-6-3-astra": 4.7,
-   "banner-maryland-emergency-ai-hack": 5.3,
-   "sciam-cryptographers-letter-ai-codebreaking": 1.0,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.9,
+   "openai-gpt-6-3-astra": 4.8,
+   "banner-maryland-emergency-ai-hack": 5.4,
+   "sciam-cryptographers-letter-ai-codebreaking": 0.9,
+   "fedscoop-trump-memo-ai-cyber-defense": -1.0,
    "hill-unions-ai-freeze": 0.5,
    "bbg-openai-misses-enterprise-goal-42pct": 0.8,
-   "fortune-openai-device-no-2026-reveal": 1.3,
-   "gizmodo-copyright-office-shutdown-bill": 1.7,
-   "bbg-goldman-junior-banker-hiring-ai": 5.1
+   "fortune-openai-device-no-2026-reveal": 1.2,
+   "gizmodo-copyright-office-shutdown-bill": 1.5,
+   "bbg-goldman-junior-banker-hiring-ai": 4.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-05T03:15:07Z",
-    "s": 62
-   },
    {
     "t": "2026-12-05T04:13:47Z",
     "s": 65
@@ -1347,19 +1336,19 @@
    {
     "t": "2026-12-12T03:14:01Z",
     "s": 59
+   },
+   {
+    "t": "2026-12-12T04:12:49Z",
+    "s": 51
    }
   ],
-  "at": "2026-12-12T03:14:01Z",
+  "at": "2026-12-12T04:12:49Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -12,
+   "delta": -18,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-05T03:15:07Z",
-     "s": 62
-    },
     {
      "t": "2026-12-05T04:13:47Z",
      "s": 65
@@ -2031,6 +2020,10 @@
     {
      "t": "2026-12-12T03:14:01Z",
      "s": 59
+    },
+    {
+     "t": "2026-12-12T04:12:49Z",
+     "s": 51
     }
    ],
    "drivers": [
@@ -2040,98 +2033,88 @@
      "text": "Anthropic: its models now build some upgrades on their own"
     },
     {
-     "d": 8,
-     "id": "cnbc-nvidia-10q-white-house-waters-sec",
-     "text": "Nvidia filing: White House staff vouched for Huang's return"
+     "d": 5,
+     "id": "banner-maryland-emergency-ai-hack",
+     "text": "Maryland declares an emergency over an 'AI-assisted' hack"
     },
     {
-     "d": -30,
+     "d": -33,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-economists-2028-vastly-more-capable": -0.1,
-   "anthropic-risk-update-self-improvement": 0.1,
-   "axios-ai-researchers-clearance-snag": -0.1,
-   "axios-tom-brown-shares-20m-kids": -0.1,
-   "banner-maryland-emergency-ai-hack": -0.4,
-   "bbg-goldman-junior-banker-hiring-ai": 5.1,
-   "bbg-openai-misses-enterprise-goal-42pct": -6.8,
-   "cnbc-nscale-monarch-pause": -0.1,
-   "cnbc-nvidia-10q-white-house-waters-sec": 0.1,
-   "fortune-ai-rich-bunker-compounds": -0.1,
-   "fortune-brad-smith-60-days": -0.1,
-   "fortune-openai-device-no-2026-reveal": -0.3,
-   "gizmodo-copyright-office-shutdown-bill": 1.7,
-   "guardian-xai-plume-from-space": -0.1,
-   "hill-unions-ai-freeze": -0.1,
-   "nyt-blumenthal-google-schools": -0.1,
-   "openai-gpt-6-3-astra": -0.4,
-   "quanta-ai-math-avalanche": -0.3,
-   "reg-search-smuggling": -0.1,
-   "sciam-cryptographers-letter-ai-codebreaking": -0.2,
-   "scmp-openai-china-subsidiary": -0.1,
-   "semafor-lutnick-blame-bessent-nvidia": -0.1
+   "anthropic-risk-update-self-improvement": 1.0,
+   "banner-maryland-emergency-ai-hack": 0.1,
+   "bbg-goldman-junior-banker-hiring-ai": -0.5,
+   "cnbc-nvidia-10q-white-house-waters-sec": -6.9,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.1,
+   "fortune-brad-smith-60-days": -0.5,
+   "fortune-openai-device-no-2026-reveal": -0.1,
+   "gizmodo-copyright-office-shutdown-bill": -0.2,
+   "openai-gpt-6-3-astra": 0.1,
+   "quanta-ai-math-avalanche": 0.1,
+   "reg-search-smuggling": 0.1,
+   "sciam-cryptographers-letter-ai-codebreaking": -0.1,
+   "tc-google-engineer-quits-reckless-pace": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "anthropic-claude-dwarf-planet": -2.4,
    "anthropic-economists-2028-vastly-more-capable": 1.2,
-   "anthropic-pretraining-rogue-deployment": -4.3,
-   "anthropic-risk-update-self-improvement": 9.5,
+   "anthropic-pretraining-rogue-deployment": -4.2,
+   "anthropic-risk-update-self-improvement": 10.5,
    "ap-passport-hack-altman-harry": 0.1,
    "axios-hidden-ai-hacking-wave": -0.1,
    "axios-tom-brown-shares-20m-kids": 0.1,
    "axios-unsafe-ai-houses": -1.1,
-   "banner-maryland-emergency-ai-hack": 5.3,
+   "banner-maryland-emergency-ai-hack": 5.4,
    "bbg-china-retaliation-ndaa-chips": -0.2,
-   "bbg-goldman-junior-banker-hiring-ai": 5.1,
+   "bbg-goldman-junior-banker-hiring-ai": 4.6,
    "bbg-openai-misses-enterprise-goal-42pct": 0.8,
-   "bbg-texas-delays-18-ai-projects": -2.1,
+   "bbg-texas-delays-18-ai-projects": -1.8,
    "cbs-blumenthal-hertz-ai-scans": -0.5,
    "cnbc-dow-1200-ai-buildout": -3.0,
    "cnbc-implan-entry-level-11bn": -0.5,
    "cnbc-nscale-monarch-pause": 1.7,
-   "cnbc-nvidia-10q-white-house-waters-sec": 7.9,
+   "cnbc-nvidia-10q-white-house-waters-sec": 1.0,
    "cnbc-nvidia-below-huang-comeback": -0.1,
    "cnbc-warsh-superintelligence-bad-actors": -0.3,
-   "crowdstrike-artex-290-orgs": -1.9,
-   "cyberscoop-out-of-time-ai-hacks": -4.1,
-   "d1-cyber-command-targeted-artex": -10.1,
+   "crowdstrike-artex-290-orgs": -1.8,
+   "cyberscoop-out-of-time-ai-hacks": -3.6,
+   "d1-cyber-command-targeted-artex": -9.8,
    "d1-lawmakers-faster-quantum-proof-shift": -0.6,
    "dn-air-force-platform-one-chinese-code": -0.6,
-   "engadget-meta-bans-instinct-whatsapp": -0.6,
-   "euronews-eu-ban-algorithmic-firing": -0.7,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.9,
+   "engadget-meta-bans-instinct-whatsapp": -0.5,
+   "euronews-eu-ban-algorithmic-firing": -0.6,
+   "fedscoop-trump-memo-ai-cyber-defense": -1.0,
    "fortune-ai-rich-bunker-compounds": 0.2,
-   "fortune-brad-smith-60-days": -6.5,
+   "fortune-brad-smith-60-days": -6.8,
    "fortune-kress-20m-11-days": -0.1,
-   "fortune-openai-device-no-2026-reveal": 1.3,
-   "futurism-ai-goth-stolen-bodies": -0.3,
-   "gizmodo-copyright-office-shutdown-bill": 1.7,
+   "fortune-openai-device-no-2026-reveal": 1.2,
+   "futurism-ai-goth-stolen-bodies": -0.2,
+   "gizmodo-copyright-office-shutdown-bill": 1.5,
    "guardian-ai-attacks-17-states-unemployment": -0.1,
-   "guardian-palantir-nhs-570m": -0.9,
+   "guardian-palantir-nhs-570m": -0.8,
    "guardian-xai-plume-from-space": 0.4,
    "hill-unions-ai-freeze": 0.5,
    "kh-korea-ai-cheating-10yr-ban": 0.3,
-   "kh-kospi-4pct-open-halt": -0.7,
+   "kh-kospi-4pct-open-halt": -0.6,
    "kjzz-spacex-colossus-3-cochise": 0.1,
    "nyt-blumenthal-google-schools": 0.5,
-   "openai-gpt-6-3-astra": 4.7,
-   "pbs-slotkin-911-ai-attack": -1.0,
-   "pbs-xai-mississippi-torture": -2.1,
-   "quanta-ai-math-avalanche": 3.7,
+   "openai-gpt-6-3-astra": 4.8,
+   "pbs-slotkin-911-ai-attack": -0.9,
+   "pbs-xai-mississippi-torture": -1.8,
+   "quanta-ai-math-avalanche": 3.8,
    "reg-agents-hide-exploits": -3.0,
-   "reg-search-smuggling": 1.3,
+   "reg-search-smuggling": 1.4,
    "sbs-australia-ai-criminal-gangs": 0.2,
-   "sciam-cryptographers-letter-ai-codebreaking": 1.0,
+   "sciam-cryptographers-letter-ai-codebreaking": 0.9,
    "sciam-poincare-4d-verified": -1.5,
    "semafor-huang-sorry-diverted-china": -2.7,
    "semafor-lutnick-blame-bessent-nvidia": 0.1,
-   "tc-google-engineer-quits-reckless-pace": -3.6,
-   "time-amodei-person-of-year": -0.1,
+   "tc-google-engineer-quits-reckless-pace": -3.8,
    "tnw-getty-loses-stability-appeal": -0.3
   }
  },
@@ -2451,5 +2434,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T04:18:00Z"
+ "next": "2026-12-12T05:18:00Z"
 }
