@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:13:47Z",
+ "updated": "2026-12-12T06:13:14Z",
  "stories": [
   {
    "id": "bbg-huawei-ascend-1-million",
@@ -613,19 +613,6 @@
    "added": "2026-12-10T15:15:13Z"
   },
   {
-   "id": "op-jordan-schneider-12110515",
-   "cat": "tech",
-   "h": "Jordan Schneider: Angels and AI",
-   "src": "ChinaTalk",
-   "url": "https://www.chinatalk.media/p/angels-and-ai",
-   "t": "2026-12-11T05:15:22Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "added": "2026-12-11T06:13:46Z",
-   "tldr": "The ChinaTalk essay argues that Western metaphors for AI as angels, demons or God carry old theological assumptions and feed a fantasy that its creators may become anything too. It contrasts a relational Confucian view, arguing we must settle who we are before we can think practically about AI."
-  },
-  {
    "id": "op-zvi-mowshowitz-12111815",
    "cat": "tech",
    "h": "Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences",
@@ -637,6 +624,19 @@
    "col": 1,
    "tldr": "Zvi Mowshowitz argues that warnings from AI insiders, from a former Anthropic employee to Microsoft, are growing more urgent. He says Daniela Amodei's downplaying of existential risk is misleading, and that gaps between Anthropic's safety talk and its actions reveal its real priorities.",
    "added": "2026-12-11T19:14:29Z"
+  },
+  {
+   "id": "op-ben-thompson-12120515",
+   "cat": "tech",
+   "h": "Ben Thompson: 2026.50: Apple, Apps, and AI",
+   "src": "Stratechery",
+   "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+   "t": "2026-12-12T05:15:07Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "tldr": "Ben Thompson argues that iOS must be rethought for AI, and that Apple's focus on apps may leave it unprepared for an agentic future. He says Apple's software position is more precarious than the company itself appreciates.",
+   "added": "2026-12-12T06:13:27Z"
   }
  ],
  "quote": {
@@ -647,19 +647,9 @@
  },
  "meter": {
   "level": 3,
-  "score": 50,
-  "delta": -1,
+  "score": 47,
+  "delta": -3,
   "moves": [
-   {
-    "d": 2,
-    "why": "Huawei says its Ascend AI shipments TOPPED 1 MILLION in 2026... mor...",
-    "id": "bbg-huawei-ascend-1-million"
-   },
-   {
-    "d": 2,
-    "why": "'Cash over country': House Intel's Gottheimer says Huang's CLASSIFI...",
-    "id": "cnbc-gottheimer-huang-cash-over-country"
-   },
    {
     "d": -1,
     "why": "Goldman weighs cutting junior-banker hiring by AT LEAST 10% as AI a...",
@@ -667,32 +657,29 @@
    }
   ],
   "contrib": {
-   "d1-cyber-command-targeted-artex": 0.8,
+   "d1-cyber-command-targeted-artex": 0.7,
    "sbs-australia-ai-criminal-gangs": 0.2,
-   "crowdstrike-artex-290-orgs": 0.1,
-   "anthropic-economists-2028-vastly-more-capable": 1.1,
-   "reg-search-smuggling": 1.2,
-   "anthropic-risk-update-self-improvement": 10.4,
-   "cnbc-nscale-monarch-pause": 1.5,
-   "ap-passport-hack-altman-harry": 0.1,
-   "kjzz-spacex-colossus-3-cochise": 0.1,
-   "cnbc-gottheimer-huang-cash-over-country": 2.0,
+   "anthropic-economists-2028-vastly-more-capable": 1.0,
+   "reg-search-smuggling": 1.1,
+   "anthropic-risk-update-self-improvement": 10.6,
+   "cnbc-nscale-monarch-pause": 1.4,
+   "cnbc-gottheimer-huang-cash-over-country": 1.6,
    "cnbc-nvidia-10q-white-house-waters-sec": 0.2,
    "axios-tom-brown-shares-20m-kids": 0.1,
-   "guardian-xai-plume-from-space": 0.3,
-   "quanta-ai-math-avalanche": 3.4,
-   "nyt-blumenthal-google-schools": 0.4,
-   "fortune-ai-rich-bunker-compounds": 0.2,
-   "openai-gpt-6-3-astra": 4.3,
-   "banner-maryland-emergency-ai-hack": 4.9,
-   "sciam-cryptographers-letter-ai-codebreaking": 0.7,
+   "guardian-xai-plume-from-space": 0.2,
+   "quanta-ai-math-avalanche": 3.2,
+   "nyt-blumenthal-google-schools": 0.3,
+   "fortune-ai-rich-bunker-compounds": 0.1,
+   "openai-gpt-6-3-astra": 4.0,
+   "banner-maryland-emergency-ai-hack": 4.5,
+   "sciam-cryptographers-letter-ai-codebreaking": 0.6,
    "fedscoop-trump-memo-ai-cyber-defense": -0.9,
-   "hill-unions-ai-freeze": 0.4,
-   "bbg-openai-misses-enterprise-goal-42pct": 0.6,
-   "fortune-openai-device-no-2026-reveal": 1.0,
-   "gizmodo-copyright-office-shutdown-bill": 1.2,
-   "bbg-goldman-junior-banker-hiring-ai": 3.7,
-   "bbg-huawei-ascend-1-million": 2.0
+   "hill-unions-ai-freeze": 0.3,
+   "bbg-openai-misses-enterprise-goal-42pct": 0.5,
+   "fortune-openai-device-no-2026-reveal": 0.8,
+   "gizmodo-copyright-office-shutdown-bill": 1.0,
+   "bbg-goldman-junior-banker-hiring-ai": 3.1,
+   "bbg-huawei-ascend-1-million": 1.6
   },
   "lastAdjust": 0,
   "history": [
@@ -1367,13 +1354,17 @@
    {
     "t": "2026-12-12T05:13:47Z",
     "s": 50
+   },
+   {
+    "t": "2026-12-12T06:13:14Z",
+    "s": 47
    }
   ],
-  "at": "2026-12-12T05:13:47Z",
+  "at": "2026-12-12T06:13:14Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -14,
+   "delta": -15,
    "period": "in 24 hours",
    "line": [
     {
@@ -2047,103 +2038,107 @@
     {
      "t": "2026-12-12T05:13:47Z",
      "s": 50
+    },
+    {
+     "t": "2026-12-12T06:13:14Z",
+     "s": 47
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 11,
      "id": "anthropic-risk-update-self-improvement",
      "text": "Anthropic: its models now build some upgrades on their own"
     },
     {
-     "d": 5,
+     "d": 4,
      "id": "banner-maryland-emergency-ai-hack",
      "text": "Maryland declares an emergency over an 'AI-assisted' hack"
     },
     {
-     "d": -29,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "anthropic-economists-2028-vastly-more-capable": -0.1,
-   "anthropic-risk-update-self-improvement": -0.1,
-   "banner-maryland-emergency-ai-hack": -0.5,
-   "bbg-goldman-junior-banker-hiring-ai": -0.9,
-   "bbg-huawei-ascend-1-million": 2.0,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.2,
-   "cnbc-gottheimer-huang-cash-over-country": 2.0,
-   "cnbc-nscale-monarch-pause": -0.2,
-   "cnbc-nvidia-10q-white-house-waters-sec": -0.8,
+   "anthropic-risk-update-self-improvement": 0.2,
+   "ap-passport-hack-altman-harry": -0.1,
+   "banner-maryland-emergency-ai-hack": -0.4,
+   "bbg-goldman-junior-banker-hiring-ai": -0.6,
+   "bbg-huawei-ascend-1-million": -0.4,
+   "bbg-openai-misses-enterprise-goal-42pct": -0.1,
+   "cnbc-gottheimer-huang-cash-over-country": -0.4,
+   "cnbc-nscale-monarch-pause": -0.1,
+   "crowdstrike-artex-290-orgs": -0.1,
    "d1-cyber-command-targeted-artex": -0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
+   "fortune-ai-rich-bunker-compounds": -0.1,
    "fortune-openai-device-no-2026-reveal": -0.2,
-   "gizmodo-copyright-office-shutdown-bill": -0.3,
+   "gizmodo-copyright-office-shutdown-bill": -0.2,
    "guardian-xai-plume-from-space": -0.1,
    "hill-unions-ai-freeze": -0.1,
+   "kjzz-spacex-colossus-3-cochise": -0.1,
    "nyt-blumenthal-google-schools": -0.1,
-   "openai-gpt-6-3-astra": -0.5,
-   "quanta-ai-math-avalanche": -0.4,
-   "reg-search-smuggling": -0.2,
-   "sciam-cryptographers-letter-ai-codebreaking": -0.2,
-   "semafor-lutnick-blame-bessent-nvidia": -0.1
+   "openai-gpt-6-3-astra": -0.3,
+   "quanta-ai-math-avalanche": -0.2,
+   "reg-search-smuggling": -0.1,
+   "sciam-cryptographers-letter-ai-codebreaking": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-claude-dwarf-planet": -2.2,
-   "anthropic-economists-2028-vastly-more-capable": 1.1,
-   "anthropic-pretraining-rogue-deployment": -4.0,
-   "anthropic-risk-update-self-improvement": 10.4,
-   "ap-passport-hack-altman-harry": 0.1,
+   "anthropic-claude-dwarf-planet": -2.1,
+   "anthropic-economists-2028-vastly-more-capable": 1.0,
+   "anthropic-pretraining-rogue-deployment": -3.7,
+   "anthropic-risk-update-self-improvement": 10.6,
    "axios-hidden-ai-hacking-wave": -0.1,
    "axios-tom-brown-shares-20m-kids": 0.1,
-   "axios-unsafe-ai-houses": -1.0,
-   "banner-maryland-emergency-ai-hack": 4.9,
-   "bbg-goldman-junior-banker-hiring-ai": 3.7,
-   "bbg-huawei-ascend-1-million": 2.0,
-   "bbg-openai-misses-enterprise-goal-42pct": 0.6,
-   "bbg-texas-delays-18-ai-projects": -1.5,
-   "cbs-blumenthal-hertz-ai-scans": -0.4,
-   "cnbc-dow-1200-ai-buildout": -2.8,
-   "cnbc-gottheimer-huang-cash-over-country": 2.0,
-   "cnbc-implan-entry-level-11bn": -0.4,
-   "cnbc-nscale-monarch-pause": 1.5,
+   "axios-unsafe-ai-houses": -0.9,
+   "banner-maryland-emergency-ai-hack": 4.5,
+   "bbg-goldman-junior-banker-hiring-ai": 3.1,
+   "bbg-huawei-ascend-1-million": 1.6,
+   "bbg-openai-misses-enterprise-goal-42pct": 0.5,
+   "bbg-texas-delays-18-ai-projects": -1.3,
+   "cbs-blumenthal-hertz-ai-scans": -0.3,
+   "cnbc-dow-1200-ai-buildout": -0.7,
+   "cnbc-gottheimer-huang-cash-over-country": 1.6,
+   "cnbc-implan-entry-level-11bn": -0.3,
+   "cnbc-nscale-monarch-pause": 1.4,
    "cnbc-nvidia-10q-white-house-waters-sec": 0.2,
-   "crowdstrike-artex-290-orgs": -0.6,
-   "cyberscoop-out-of-time-ai-hacks": -3.0,
-   "d1-cyber-command-targeted-artex": -9.4,
-   "d1-lawmakers-faster-quantum-proof-shift": -0.5,
-   "dn-air-force-platform-one-chinese-code": -0.5,
-   "engadget-meta-bans-instinct-whatsapp": -0.4,
-   "euronews-eu-ban-algorithmic-firing": -0.5,
+   "cnbc-taiwan-5pct-tsmc-asia-rout": -5.0,
+   "crowdstrike-artex-290-orgs": -0.7,
+   "cyberscoop-out-of-time-ai-hacks": -2.5,
+   "d1-cyber-command-targeted-artex": -8.8,
+   "d1-lawmakers-faster-quantum-proof-shift": -0.4,
+   "dn-air-force-platform-one-chinese-code": -0.4,
+   "engadget-meta-bans-instinct-whatsapp": -0.3,
+   "euronews-eu-ban-algorithmic-firing": -0.4,
    "fedscoop-trump-memo-ai-cyber-defense": -0.9,
-   "fortune-ai-rich-bunker-compounds": 0.2,
-   "fortune-brad-smith-60-days": -6.4,
+   "fortune-ai-rich-bunker-compounds": 0.1,
+   "fortune-brad-smith-60-days": -6.0,
    "fortune-kress-20m-11-days": -0.1,
-   "fortune-openai-device-no-2026-reveal": 1.0,
+   "fortune-openai-device-no-2026-reveal": 0.8,
    "futurism-ai-goth-stolen-bodies": -0.2,
-   "gizmodo-copyright-office-shutdown-bill": 1.2,
-   "guardian-palantir-nhs-570m": -0.6,
-   "guardian-xai-plume-from-space": 0.3,
-   "hill-unions-ai-freeze": 0.4,
+   "gizmodo-copyright-office-shutdown-bill": 1.0,
+   "guardian-palantir-nhs-570m": -0.5,
+   "guardian-xai-plume-from-space": 0.2,
+   "hill-unions-ai-freeze": 0.3,
    "kh-korea-ai-cheating-10yr-ban": 0.3,
-   "kh-kospi-4pct-open-halt": -0.5,
-   "kjzz-spacex-colossus-3-cochise": 0.1,
-   "nyt-blumenthal-google-schools": 0.4,
-   "openai-gpt-6-3-astra": 4.3,
-   "pbs-slotkin-911-ai-attack": -0.8,
-   "pbs-xai-mississippi-torture": -1.5,
-   "quanta-ai-math-avalanche": 3.4,
-   "reg-agents-hide-exploits": -2.8,
-   "reg-search-smuggling": 1.2,
-   "sbs-australia-ai-criminal-gangs": -2.3,
-   "sciam-cryptographers-letter-ai-codebreaking": 0.7,
-   "sciam-poincare-4d-verified": -1.4,
-   "semafor-huang-sorry-diverted-china": -2.5,
-   "tc-google-engineer-quits-reckless-pace": -3.6,
-   "tnw-getty-loses-stability-appeal": -0.3
+   "kh-kospi-4pct-open-halt": -0.2,
+   "nyt-blumenthal-google-schools": 0.3,
+   "openai-gpt-6-3-astra": 4.0,
+   "pbs-slotkin-911-ai-attack": -0.6,
+   "pbs-xai-mississippi-torture": -1.3,
+   "quanta-ai-math-avalanche": 3.2,
+   "reg-agents-hide-exploits": -2.6,
+   "reg-search-smuggling": 1.1,
+   "sbs-australia-ai-criminal-gangs": -2.1,
+   "sciam-cryptographers-letter-ai-codebreaking": 0.6,
+   "sciam-poincare-4d-verified": -1.3,
+   "semafor-huang-sorry-diverted-china": -2.4,
+   "tc-google-engineer-quits-reckless-pace": -3.3,
+   "tnw-getty-loses-stability-appeal": -0.2
   }
  },
  "state": {
@@ -2462,5 +2457,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T06:18:00Z"
+ "next": "2026-12-12T07:18:00Z"
 }

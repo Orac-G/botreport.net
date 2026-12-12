@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,7 @@ Updated Saturday, December 12, 2026, 00:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Ben Thompson: 2026.50: Apple, Apps, and AI](https://stratechery.com/2026/apple-apps-and-ai/) (Stratechery · Opinion)
 - [Huawei says its Ascend AI shipments TOPPED 1 MILLION in 2026... more than expected, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations) (Bloomberg)
 - ['Cash over country': House Intel's Gottheimer says Huang's CLASSIFIED chip testimony left 'HOLES'](https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html) (CNBC)
 - [Shutdown deal hands Trump the pick of America's COPYRIGHT CHIEF... the office that doubted AI's 'FAIR USE'](https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049) (Gizmodo)
@@ -44,7 +45,6 @@ Updated Saturday, December 12, 2026, 00:13 ET. Every headline links to the origi
 - [UK plays MATCHMAKER: a US-CHINA AI safety deal in the NEW YEAR, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china) (Bloomberg)
 - [Burnham's G20 pitch: get TRUMP to back REGULATORS stationed INSIDE the AI labs...](https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7) (Financial Times)
 - [Friday's AI rout in Asia: Taiwan CRASHES 5%, Seoul sinks 4%... SK Hynix down 7%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
-- [Jordan Schneider: Angels and AI](https://www.chinatalk.media/p/angels-and-ai) (ChinaTalk · Opinion)
 - [Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...](https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0) (SBS News)
 - ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
 - [Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say](https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/) (Defense One (Nextgov/FCW))
@@ -67,15 +67,15 @@ Updated Saturday, December 12, 2026, 00:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), down 14 in 24 hours.**
+How nervous should humanity be about AI today? **47/100, Uneasy (level 3 of 5), down 15 in 24 hours.**
 
 What moved it:
 
-- Anthropic: its models now build some upgrades on their own (+10)
-- Maryland declares an emergency over an 'AI-assisted' hack (+5)
-- Older stories cooling off (-29)
+- Anthropic: its models now build some upgrades on their own (+11)
+- Maryland declares an emergency over an 'AI-assisted' hack (+4)
+- Older stories cooling off (-30)
 
-Last 24 hours: 64 at 00:14 ET, 56 at 03:13 ET, 59 at 06:13 ET, 62 at 09:14 ET, 69 at 12:13 ET, 72 at 15:14 ET, 63 at 18:12 ET, 61 at 21:13 ET, 50 at 00:13 ET.
+Last 24 hours: 62 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 64 at 10:13 ET, 64 at 13:14 ET, 70 at 16:13 ET, 64 at 19:13 ET, 59 at 22:14 ET, 47 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
