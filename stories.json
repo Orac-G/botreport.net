@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T23:12:39Z",
+ "updated": "2026-12-12T00:13:36Z",
  "stories": [
+  {
+   "id": "bbg-openai-misses-enterprise-goal-42pct",
+   "cat": "business",
+   "h": "OpenAI MISSES its enterprise sales goal by 42%... and lags its Q4 targets across KEY parts of the business, WSJ says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+   "t": "2026-12-12T00:11:34Z",
+   "red": true,
+   "group": "openai-revenue",
+   "tldr": "OpenAI has lagged on fourth-quarter revenue goals for many key parts of its business, including missing its enterprise product's sales target by 42%, the Wall Street Journal reported, according to Bloomberg.",
+   "col": 0,
+   "card": "OpenAI misses its enterprise sales goal by 42%, WSJ says",
+   "added": "2026-12-12T00:13:42Z"
+  },
   {
    "id": "fedscoop-trump-memo-ai-cyber-defense",
    "cat": "politics",
@@ -601,19 +615,6 @@
    "group": "ai-math-december"
   },
   {
-   "id": "time-amodei-person-of-year",
-   "cat": "business",
-   "h": "TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'",
-   "src": "TIME",
-   "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
-   "t": "2026-12-10T13:11:46Z",
-   "red": true,
-   "tldr": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year for pioneering a new form of intelligence and leading an epoch-defining race. Editor-in-chief Sam Jacobs writes that, by Amodei's own telling, AI could cure cancer and could also wipe us all out.",
-   "card": "TIME names Anthropic's Dario Amodei Person of the Year",
-   "col": 0,
-   "added": "2026-12-10T13:13:42Z"
-  },
-  {
    "id": "op-daniel-kokotajlo-12110114",
    "cat": "tech",
    "h": "Daniel Kokotajlo: On Dwarkesh\u2019s deployment lag proposal",
@@ -660,60 +661,57 @@
  },
  "meter": {
   "level": 4,
-  "score": 63,
-  "delta": -5,
+  "score": 64,
+  "delta": 1,
   "moves": [
    {
-    "d": -5,
+    "d": 8,
+    "why": "OpenAI MISSES its enterprise sales goal by 42%... and lags its Q4 t...",
+    "id": "bbg-openai-misses-enterprise-goal-42pct"
+   },
+   {
+    "d": -1,
     "why": "Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at lea...",
     "id": "banner-maryland-emergency-ai-hack"
    },
    {
-    "d": 1,
-    "why": "Anthropic: its models have started building improvements 'ON THEIR...",
-    "id": "anthropic-risk-update-self-improvement"
+    "d": -1,
+    "why": "OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowe...",
+    "id": "openai-gpt-6-3-astra"
    }
   ],
   "contrib": {
-   "semafor-lutnick-blame-bessent-nvidia": 1.2,
+   "semafor-lutnick-blame-bessent-nvidia": 0.9,
    "cnbc-gates-cyberattacks-every-week": 0.2,
-   "anthropic-pretraining-rogue-deployment": 0.5,
-   "fortune-brad-smith-60-days": 0.8,
+   "anthropic-pretraining-rogue-deployment": 0.4,
+   "fortune-brad-smith-60-days": 0.7,
    "tc-google-engineer-quits-reckless-pace": 0.4,
-   "d1-cyber-command-targeted-artex": 1.2,
+   "d1-cyber-command-targeted-artex": 1.1,
    "sbs-australia-ai-criminal-gangs": 0.3,
    "crowdstrike-artex-290-orgs": 0.1,
-   "bbg-uk-broker-us-china-ai-accord": 0.1,
-   "anthropic-economists-2028-vastly-more-capable": 1.7,
-   "cnbc-nscale-monarch-pause": 2.4,
+   "anthropic-economists-2028-vastly-more-capable": 1.5,
+   "cnbc-nscale-monarch-pause": 2.1,
    "coindesk-bitcoin-record-losing-streak": 0.1,
-   "reg-search-smuggling": 1.9,
-   "anthropic-risk-update-self-improvement": 10.1,
+   "reg-search-smuggling": 1.7,
+   "anthropic-risk-update-self-improvement": 9.4,
    "axios-ai-researchers-clearance-snag": 0.1,
    "scmp-openai-china-subsidiary": 0.1,
    "ap-passport-hack-altman-harry": 0.2,
    "kjzz-spacex-colossus-3-cochise": 0.2,
-   "axios-tom-brown-shares-20m-kids": 0.3,
-   "guardian-xai-plume-from-space": 0.9,
-   "quanta-ai-math-avalanche": 5.4,
-   "nyt-blumenthal-google-schools": 1.2,
-   "fortune-ai-rich-bunker-compounds": 0.5,
-   "openai-gpt-6-3-astra": 6.8,
-   "banner-maryland-emergency-ai-hack": 7.6,
-   "sciam-cryptographers-letter-ai-codebreaking": 2.3,
-   "fedscoop-trump-memo-ai-cyber-defense": 5.3,
-   "hill-unions-ai-freeze": 1.2
+   "axios-tom-brown-shares-20m-kids": 0.2,
+   "guardian-xai-plume-from-space": 0.7,
+   "quanta-ai-math-avalanche": 4.7,
+   "nyt-blumenthal-google-schools": 0.9,
+   "fortune-ai-rich-bunker-compounds": 0.4,
+   "openai-gpt-6-3-astra": 5.9,
+   "banner-maryland-emergency-ai-hack": 6.6,
+   "sciam-cryptographers-letter-ai-codebreaking": 1.8,
+   "fedscoop-trump-memo-ai-cyber-defense": 5.2,
+   "hill-unions-ai-freeze": 0.9,
+   "bbg-openai-misses-enterprise-goal-42pct": 7.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-04T23:13:49Z",
-    "s": 69
-   },
-   {
-    "t": "2026-12-05T00:13:27Z",
-    "s": 66
-   },
    {
     "t": "2026-12-05T01:13:34Z",
     "s": 61
@@ -1381,23 +1379,19 @@
    {
     "t": "2026-12-11T23:12:39Z",
     "s": 63
+   },
+   {
+    "t": "2026-12-12T00:13:36Z",
+    "s": 64
    }
   ],
-  "at": "2026-12-11T23:12:39Z",
+  "at": "2026-12-12T00:13:36Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -12,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-04T23:13:49Z",
-     "s": 69
-    },
-    {
-     "t": "2026-12-05T00:13:27Z",
-     "s": 66
-    },
     {
      "t": "2026-12-05T01:13:34Z",
      "s": 61
@@ -2065,103 +2059,114 @@
     {
      "t": "2026-12-11T23:12:39Z",
      "s": 63
+    },
+    {
+     "t": "2026-12-12T00:13:36Z",
+     "s": 64
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 9,
      "id": "anthropic-risk-update-self-improvement",
      "text": "Anthropic: its models now build some upgrades on their own"
     },
     {
      "d": 8,
-     "id": "banner-maryland-emergency-ai-hack",
-     "text": "Maryland declares an emergency over an 'AI-assisted' hack"
+     "id": "bbg-openai-misses-enterprise-goal-42pct",
+     "text": "OpenAI misses its enterprise sales goal by 42%, WSJ says"
     },
     {
-     "d": -30,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-risk-update-self-improvement": 0.8,
-   "ap-passport-hack-altman-harry": -0.1,
-   "banner-maryland-emergency-ai-hack": -5.4,
-   "cnbc-dow-1200-ai-buildout": -0.1,
-   "cnbc-gates-cyberattacks-every-week": -0.1,
-   "coindesk-bitcoin-record-losing-streak": 0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.5,
-   "guardian-xai-plume-from-space": -0.1,
-   "hill-unions-ai-freeze": -0.1,
-   "kjzz-spacex-colossus-3-cochise": -0.1,
-   "nyt-blumenthal-google-schools": -0.1,
-   "openai-gpt-6-3-astra": 0.1,
-   "quanta-ai-math-avalanche": 0.1,
-   "reg-agents-hide-exploits": -0.3,
-   "sciam-cryptographers-letter-ai-codebreaking": -0.3,
-   "semafor-lutnick-blame-bessent-nvidia": -0.1
+   "anthropic-economists-2028-vastly-more-capable": -0.2,
+   "anthropic-pretraining-rogue-deployment": -0.1,
+   "anthropic-risk-update-self-improvement": -0.7,
+   "axios-tom-brown-shares-20m-kids": -0.1,
+   "banner-maryland-emergency-ai-hack": -1.0,
+   "bbg-openai-misses-enterprise-goal-42pct": 7.5,
+   "bbg-uk-broker-us-china-ai-accord": -0.1,
+   "cnbc-nscale-monarch-pause": -0.3,
+   "d1-cyber-command-targeted-artex": -0.1,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.1,
+   "fortune-ai-rich-bunker-compounds": -0.1,
+   "fortune-brad-smith-60-days": -0.1,
+   "guardian-xai-plume-from-space": -0.2,
+   "hill-unions-ai-freeze": -0.3,
+   "nyt-blumenthal-google-schools": -0.3,
+   "openai-gpt-6-3-astra": -0.9,
+   "quanta-ai-math-avalanche": -0.7,
+   "reg-search-smuggling": -0.2,
+   "sciam-cryptographers-letter-ai-codebreaking": -0.5,
+   "semafor-lutnick-blame-bessent-nvidia": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-claude-dwarf-planet": -3.8,
-   "anthropic-economists-2028-vastly-more-capable": 1.7,
-   "anthropic-pretraining-rogue-deployment": -6.2,
-   "anthropic-risk-update-self-improvement": 10.1,
+   "anthropic-claude-dwarf-planet": -2.9,
+   "anthropic-economists-2028-vastly-more-capable": 1.5,
+   "anthropic-pretraining-rogue-deployment": -4.8,
+   "anthropic-risk-update-self-improvement": 9.4,
    "ap-passport-hack-altman-harry": 0.2,
    "axios-ai-researchers-clearance-snag": 0.1,
-   "axios-hidden-ai-hacking-wave": -1.5,
-   "axios-tom-brown-shares-20m-kids": 0.3,
-   "axios-unsafe-ai-houses": -1.7,
-   "banner-maryland-emergency-ai-hack": 7.6,
+   "axios-hidden-ai-hacking-wave": -0.3,
+   "axios-tom-brown-shares-20m-kids": 0.2,
+   "axios-unsafe-ai-houses": -1.3,
+   "banner-maryland-emergency-ai-hack": 6.6,
    "bbc-chatgpt-spots-stroke": -0.1,
-   "bbg-china-retaliation-ndaa-chips": -0.5,
-   "bbg-deepseek-ipo-250bn": -0.1,
-   "bbg-macron-european-ai-defense": -0.3,
-   "bbg-uk-broker-us-china-ai-accord": 0.1,
+   "bbg-china-retaliation-ndaa-chips": -0.3,
+   "bbg-macron-european-ai-defense": -0.2,
+   "bbg-openai-misses-enterprise-goal-42pct": 7.5,
+   "bbg-texas-delays-18-ai-projects": -3.5,
    "bi-daniela-amodei-no-spy-affair": -0.1,
-   "cbs-blumenthal-hertz-ai-scans": -1.3,
-   "cbs-patel-chip-fund-nvidia": -0.3,
-   "cnbc-dow-1200-ai-buildout": -4.7,
+   "cbs-blumenthal-hertz-ai-scans": -0.9,
+   "cbs-patel-chip-fund-nvidia": -0.1,
+   "cnbc-dow-1200-ai-buildout": -3.7,
    "cnbc-fallon-huang-not-ceo": -0.1,
    "cnbc-gates-cyberattacks-every-week": 0.2,
-   "cnbc-implan-entry-level-11bn": -1.3,
-   "cnbc-nscale-monarch-pause": 2.4,
-   "cnbc-nvidia-below-huang-comeback": -0.4,
+   "cnbc-implan-entry-level-11bn": -0.9,
+   "cnbc-nscale-monarch-pause": 2.1,
+   "cnbc-nvidia-below-huang-comeback": -0.3,
    "cnbc-openai-violence-interventions": 0.1,
-   "cnbc-warsh-superintelligence-bad-actors": -0.4,
-   "coindesk-83-firms-quantum-roadmaps": -0.1,
+   "cnbc-warsh-superintelligence-bad-actors": -0.3,
    "coindesk-bitcoin-record-losing-streak": 0.1,
    "coindesk-nscale-45bn-anthropic-pause": -0.1,
-   "crowdstrike-artex-290-orgs": 0.1,
-   "d1-cyber-command-targeted-artex": 1.2,
-   "d1-lawmakers-faster-quantum-proof-shift": -1.6,
-   "dn-air-force-platform-one-chinese-code": -1.6,
-   "fedscoop-trump-memo-ai-cyber-defense": 5.3,
-   "fortune-ai-rich-bunker-compounds": 0.5,
-   "fortune-brad-smith-60-days": -10.0,
-   "futurism-ai-goth-stolen-bodies": -0.6,
-   "guardian-ai-attacks-17-states-unemployment": -0.2,
-   "guardian-xai-plume-from-space": 0.9,
-   "hill-unions-ai-freeze": 1.2,
-   "kh-korea-ai-cheating-10yr-ban": 0.4,
+   "crowdstrike-artex-290-orgs": -9.4,
+   "d1-cyber-command-targeted-artex": 1.1,
+   "d1-lawmakers-faster-quantum-proof-shift": -1.1,
+   "dn-air-force-platform-one-chinese-code": -1.1,
+   "engadget-meta-bans-instinct-whatsapp": -0.9,
+   "euronews-eu-ban-algorithmic-firing": -1.2,
+   "fedscoop-trump-memo-ai-cyber-defense": 5.2,
+   "fortune-ai-rich-bunker-compounds": 0.4,
+   "fortune-brad-smith-60-days": -7.7,
+   "fortune-kress-20m-11-days": -0.2,
+   "futurism-ai-goth-stolen-bodies": -0.4,
+   "guardian-ai-attacks-17-states-unemployment": -0.1,
+   "guardian-xai-plume-from-space": 0.7,
+   "hill-unions-ai-freeze": 0.9,
+   "kh-korea-ai-cheating-10yr-ban": 0.3,
    "kjzz-spacex-colossus-3-cochise": 0.2,
-   "nyt-blumenthal-google-schools": 1.2,
-   "openai-gpt-6-3-astra": 6.8,
-   "pbs-slotkin-911-ai-attack": -2.5,
-   "quanta-ai-math-avalanche": 5.4,
-   "reg-agents-hide-exploits": -4.7,
-   "reg-search-smuggling": 1.9,
+   "nyt-blumenthal-google-schools": 0.9,
+   "openai-gpt-6-3-astra": 5.9,
+   "pbs-slotkin-911-ai-attack": -1.8,
+   "pbs-xai-mississippi-torture": -3.5,
+   "quanta-ai-math-avalanche": 4.7,
+   "reg-agents-hide-exploits": -3.7,
+   "reg-search-smuggling": 1.7,
    "sbs-australia-ai-criminal-gangs": 0.3,
-   "sciam-cryptographers-letter-ai-codebreaking": 2.3,
-   "sciam-poincare-4d-verified": -2.4,
+   "sciam-cryptographers-letter-ai-codebreaking": 1.8,
+   "sciam-poincare-4d-verified": -1.8,
    "scmp-openai-china-subsidiary": 0.1,
-   "semafor-huang-sorry-diverted-china": -4.2,
-   "semafor-lutnick-blame-bessent-nvidia": 1.2,
-   "tc-google-engineer-quits-reckless-pace": -5.6,
+   "semafor-huang-sorry-diverted-china": -3.3,
+   "semafor-lutnick-blame-bessent-nvidia": 0.9,
+   "tc-google-engineer-quits-reckless-pace": -4.3,
    "time-amodei-person-of-year": -0.1,
-   "tnw-getty-loses-stability-appeal": -0.8
+   "tnw-getty-loses-stability-appeal": -0.6
   }
  },
  "state": {
@@ -2480,5 +2485,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T00:18:00Z"
+ "next": "2026-12-12T01:18:00Z"
 }

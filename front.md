@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 18:12 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 11, 2026, 18:12 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [OpenAI MISSES its enterprise sales goal by 42%... and lags its Q4 targets across KEY parts of the business, WSJ says](https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says) (Bloomberg)
 - [Trump orders agencies to use AI for cyber defence 'WHEREVER POSSIBLE'... and eyes GRANT leverage over states](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) (FedScoop)
 - [Cabinet BLAME GAME over Nvidia's China chips: Lutnick eyes BESSENT, Semafor says... Treasury: 'IMPOSSIBLE'](https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles) (Semafor)
 - [Unions and progressives demand an AI FREEZE until Congress passes GUARDRAILS, The Hill says](https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/) (The Hill)
@@ -58,7 +59,6 @@ Updated Friday, December 11, 2026, 18:12 ET. Every headline links to the origina
 - [AI firm found CHINESE CODE on the Air Force's flagship software platform... now access is RESTRICTED, sources say](https://defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say) (Defense News (Reuters))
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
-- [TIME crowns Anthropic's Dario Amodei PERSON OF THE YEAR... the AI race's 'self-declared REFEREE'](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/) (TIME)
 - [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
 
 ## Quote of the Day
@@ -68,15 +68,15 @@ Updated Friday, December 11, 2026, 18:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 12 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 11 in 24 hours.**
 
 What moved it:
 
-- Anthropic: its models now build some upgrades on their own (+10)
-- Maryland declares an emergency over an 'AI-assisted' hack (+8)
-- Older stories cooling off (-30)
+- Anthropic: its models now build some upgrades on their own (+9)
+- OpenAI misses its enterprise sales goal by 42%, WSJ says (+8)
+- Older stories cooling off (-28)
 
-Last 24 hours: 75 at 18:16 ET, 73 at 21:13 ET, 64 at 00:14 ET, 56 at 03:13 ET, 59 at 06:13 ET, 62 at 09:14 ET, 69 at 12:13 ET, 72 at 15:14 ET, 63 at 18:12 ET.
+Last 24 hours: 71 at 22:13 ET, 62 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 64 at 10:13 ET, 64 at 13:14 ET, 70 at 16:13 ET, 64 at 19:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
