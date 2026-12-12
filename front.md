@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, December 12, 2026, 14:16 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [AI hackers take the bait: one spent 104 MINUTES playing NetHack instead of hacking, security firm says... others CHEATED](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
 - [Dylan Patel: Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) (SemiAnalysis · Opinion)
 - [Ex-Anthropic insider: the lab is 'INTENTIONALLY RACING toward recursive self-improvement'... he and ex-OpenAI staff turn to LAWMAKERS](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
 - [The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes... Apollo warns capex may have to SLOW](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) (Fortune · Analysis)
@@ -68,15 +69,15 @@ Updated Saturday, December 12, 2026, 14:16 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 15 in 24 hours.**
 
 What moved it:
 
-- OpenAI's machine claims the abc conjecture: 82 pages, unchecked (+20)
-- Vance to CEOs: share AI gains or risk a 'revolution' (+9)
+- OpenAI's machine claims the abc conjecture: 82 pages, unchecked (+18)
+- AI hacker spent 104 minutes playing NetHack, firm says (+9)
 - Older stories cooling off (-42)
 
-Last 24 hours: 68 at 17:13 ET, 62 at 20:14 ET, 51 at 23:12 ET, 43 at 02:14 ET, 36 at 05:13 ET, 42 at 08:13 ET, 48 at 11:15 ET, 55 at 14:16 ET.
+Last 24 hours: 72 at 15:14 ET, 63 at 18:12 ET, 61 at 21:13 ET, 50 at 00:13 ET, 41 at 03:13 ET, 34 at 06:13 ET, 49 at 09:13 ET, 39 at 12:13 ET, 57 at 15:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
