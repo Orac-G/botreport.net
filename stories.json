@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T12:14:34Z",
+ "updated": "2026-12-12T13:13:16Z",
  "stories": [
+  {
+   "id": "cbs-amodei-60-minutes-treason",
+   "cat": "tech",
+   "h": "'TREASON against the human race'? Amodei tells 60 Minutes he WORRIES others in AI could...",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+   "t": "2026-12-12T13:12:01Z",
+   "tldr": "In a 60 Minutes preview, Anthropic CEO Dario Amodei said that if Anthropic can't build its next models without them running out of control, \"we shouldn't build it,\" and that he worries others could commit \"treason against the human race.\" The full interview airs Sunday on CBS.",
+   "card": "Amodei on 60 Minutes: if it isn't safe, 'we shouldn't build it'",
+   "col": 2,
+   "added": "2026-12-12T13:13:24Z"
+  },
   {
    "id": "nikkei-us-china-ai-talks-falter",
    "cat": "politics",
@@ -638,19 +650,19 @@
   "day": "2026-12-11"
  },
  "meter": {
-  "level": 2,
-  "score": 39,
-  "delta": 5,
+  "level": 3,
+  "score": 42,
+  "delta": 3,
   "moves": [
    {
-    "d": 7,
-    "why": "Independent scorer: OpenAI's Astra trails Claude's best by ONE POIN...",
-    "id": "aa-gpt-6-3-astra-quarter-cost"
+    "d": 6,
+    "why": "'TREASON against the human race'? Amodei tells 60 Minutes he WORRIE...",
+    "id": "cbs-amodei-60-minutes-treason"
    },
    {
-    "d": 2,
-    "why": "US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs a...",
-    "id": "nikkei-us-china-ai-talks-falter"
+    "d": -2,
+    "why": "Independent scorer: OpenAI's Astra trails Claude's best by ONE POIN...",
+    "id": "aa-gpt-6-3-astra-quarter-cost"
    },
    {
     "d": -1,
@@ -659,30 +671,26 @@
    }
   ],
   "contrib": {
-   "anthropic-economists-2028-vastly-more-capable": 0.6,
-   "reg-search-smuggling": 0.6,
-   "anthropic-risk-update-self-improvement": 1.3,
-   "cnbc-nscale-monarch-pause": 0.8,
-   "quanta-ai-math-avalanche": 1.7,
-   "openai-gpt-6-3-astra": 2.2,
-   "banner-maryland-emergency-ai-hack": 11.5,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.6,
-   "nikkei-us-china-ai-talks-falter": 2.3,
-   "cnbc-gottheimer-huang-cash-over-country": 0.1,
-   "hill-unions-ai-freeze": 0.1,
+   "anthropic-economists-2028-vastly-more-capable": 0.5,
+   "reg-search-smuggling": 0.5,
+   "anthropic-risk-update-self-improvement": 1.1,
+   "cnbc-nscale-monarch-pause": 0.7,
+   "quanta-ai-math-avalanche": 1.5,
+   "openai-gpt-6-3-astra": 1.9,
+   "banner-maryland-emergency-ai-hack": 10.9,
    "bbg-openai-misses-enterprise-goal-42pct": 0.1,
+   "nikkei-us-china-ai-talks-falter": 1.7,
+   "cnbc-gottheimer-huang-cash-over-country": 0.1,
    "fortune-openai-device-no-2026-reveal": 0.2,
-   "gizmodo-copyright-office-shutdown-bill": 0.3,
-   "bbg-goldman-junior-banker-hiring-ai": 0.8,
-   "bbg-huawei-ascend-1-million": 0.4,
-   "aa-gpt-6-3-astra-quarter-cost": 6.8
+   "gizmodo-copyright-office-shutdown-bill": 0.2,
+   "bbg-goldman-junior-banker-hiring-ai": 0.6,
+   "bbg-huawei-ascend-1-million": 0.3,
+   "aa-gpt-6-3-astra-quarter-cost": 5.2,
+   "cbs-amodei-60-minutes-treason": 6.5,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-05T13:13:14Z",
-    "s": 52
-   },
    {
     "t": "2026-12-05T14:16:14Z",
     "s": 51
@@ -1350,19 +1358,19 @@
    {
     "t": "2026-12-12T12:14:34Z",
     "s": 39
+   },
+   {
+    "t": "2026-12-12T13:13:15Z",
+    "s": 42
    }
   ],
-  "at": "2026-12-12T12:14:34Z",
+  "at": "2026-12-12T13:13:15Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -27,
+   "delta": -23,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-05T13:13:14Z",
-     "s": 52
-    },
     {
      "t": "2026-12-05T14:16:14Z",
      "s": 51
@@ -2030,89 +2038,90 @@
     {
      "t": "2026-12-12T12:14:34Z",
      "s": 39
+    },
+    {
+     "t": "2026-12-12T13:13:15Z",
+     "s": 42
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
      "id": "banner-maryland-emergency-ai-hack",
      "text": "Maryland declares an emergency over an 'AI-assisted' hack"
     },
     {
-     "d": 7,
-     "id": "aa-gpt-6-3-astra-quarter-cost",
-     "text": "Tester: Astra trails Claude by 1 point at a quarter of the cost"
+     "d": 6,
+     "id": "cbs-amodei-60-minutes-treason",
+     "text": "Amodei on 60 Minutes: if it isn't safe, 'we shouldn't build it'"
     },
     {
-     "d": -46,
+     "d": -40,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aa-gpt-6-3-astra-quarter-cost": 6.8,
+   "aa-gpt-6-3-astra-quarter-cost": -1.6,
    "anthropic-economists-2028-vastly-more-capable": -0.1,
    "anthropic-risk-update-self-improvement": -0.2,
-   "banner-maryland-emergency-ai-hack": -1.0,
-   "bbg-goldman-junior-banker-hiring-ai": -0.3,
-   "bbg-huawei-ascend-1-million": -0.2,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.1,
-   "cnbc-gottheimer-huang-cash-over-country": -0.5,
+   "banner-maryland-emergency-ai-hack": -0.6,
+   "bbg-goldman-junior-banker-hiring-ai": -0.2,
+   "bbg-huawei-ascend-1-million": -0.1,
+   "cbs-amodei-60-minutes-treason": 6.5,
    "cnbc-nscale-monarch-pause": -0.1,
-   "cnbc-nvidia-10q-white-house-waters-sec": -0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
-   "fortune-openai-device-no-2026-reveal": -0.1,
    "gizmodo-copyright-office-shutdown-bill": -0.1,
-   "nikkei-us-china-ai-talks-falter": 2.3,
-   "openai-gpt-6-3-astra": -0.4,
-   "quanta-ai-math-avalanche": -0.4,
+   "hill-unions-ai-freeze": -0.1,
+   "nikkei-us-china-ai-talks-falter": -0.6,
+   "openai-gpt-6-3-astra": -0.3,
+   "quanta-ai-math-avalanche": -0.2,
    "reg-search-smuggling": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": 6.8,
-   "anthropic-claude-dwarf-planet": -1.0,
-   "anthropic-economists-2028-vastly-more-capable": -5.6,
-   "anthropic-pretraining-rogue-deployment": -1.7,
-   "anthropic-risk-update-self-improvement": -12.7,
-   "axios-ai-researchers-clearance-snag": -1.5,
+   "aa-gpt-6-3-astra-quarter-cost": 5.2,
+   "anthropic-claude-dwarf-planet": -0.9,
+   "anthropic-economists-2028-vastly-more-capable": -5.1,
+   "anthropic-pretraining-rogue-deployment": -1.6,
+   "anthropic-risk-update-self-improvement": -11.5,
+   "axios-ai-researchers-clearance-snag": -1.2,
    "axios-unsafe-ai-houses": -0.4,
-   "banner-maryland-emergency-ai-hack": 11.5,
-   "bbg-goldman-junior-banker-hiring-ai": 0.8,
-   "bbg-huawei-ascend-1-million": 0.4,
+   "banner-maryland-emergency-ai-hack": 10.9,
+   "bbg-goldman-junior-banker-hiring-ai": 0.6,
+   "bbg-huawei-ascend-1-million": 0.3,
    "bbg-openai-misses-enterprise-goal-42pct": 0.1,
-   "bbg-texas-delays-18-ai-projects": -0.3,
-   "bbg-uk-broker-us-china-ai-accord": -0.8,
-   "cnbc-dow-1200-ai-buildout": -0.3,
+   "bbg-texas-delays-18-ai-projects": -0.2,
+   "bbg-uk-broker-us-china-ai-accord": -0.6,
+   "cbs-amodei-60-minutes-treason": 6.5,
+   "cnbc-dow-1200-ai-buildout": -0.1,
    "cnbc-gottheimer-huang-cash-over-country": 0.1,
-   "cnbc-nscale-monarch-pause": 0.8,
+   "cnbc-nscale-monarch-pause": -7.2,
    "cnbc-taiwan-5pct-tsmc-asia-rout": -0.1,
-   "coindesk-bitcoin-record-losing-streak": -3.7,
+   "coindesk-bitcoin-record-losing-streak": -0.7,
    "crowdstrike-artex-290-orgs": -0.3,
-   "cyberscoop-out-of-time-ai-hacks": -0.6,
-   "d1-cyber-command-targeted-artex": -4.4,
+   "cyberscoop-out-of-time-ai-hacks": -0.5,
+   "d1-cyber-command-targeted-artex": -4.0,
    "engadget-meta-bans-instinct-whatsapp": -0.1,
    "euronews-eu-ban-algorithmic-firing": -0.1,
    "fedscoop-trump-memo-ai-cyber-defense": -0.6,
-   "fortune-brad-smith-60-days": -2.8,
+   "fortune-brad-smith-60-days": -2.5,
    "fortune-openai-device-no-2026-reveal": 0.2,
-   "ft-burnham-trump-regulators-inside-labs": -0.5,
-   "gizmodo-copyright-office-shutdown-bill": 0.3,
+   "ft-burnham-trump-regulators-inside-labs": -0.4,
+   "gizmodo-copyright-office-shutdown-bill": 0.2,
    "guardian-palantir-nhs-570m": -0.1,
-   "hill-unions-ai-freeze": 0.1,
    "kh-korea-ai-cheating-10yr-ban": 0.1,
-   "nikkei-us-china-ai-talks-falter": 2.3,
-   "openai-gpt-6-3-astra": 2.2,
-   "pbs-xai-mississippi-torture": -0.3,
-   "quanta-ai-math-avalanche": 1.7,
-   "reg-agents-hide-exploits": -1.2,
-   "reg-search-smuggling": -6.3,
-   "sbs-australia-ai-criminal-gangs": -1.1,
-   "sciam-poincare-4d-verified": -0.6,
-   "scmp-openai-china-subsidiary": -1.5,
-   "semafor-huang-sorry-diverted-china": -1.1,
-   "tc-google-engineer-quits-reckless-pace": -1.5
+   "nikkei-us-china-ai-talks-falter": 1.7,
+   "openai-gpt-6-3-astra": 1.9,
+   "pbs-xai-mississippi-torture": -0.2,
+   "quanta-ai-math-avalanche": 1.5,
+   "reg-agents-hide-exploits": -1.1,
+   "reg-search-smuggling": -5.7,
+   "sbs-australia-ai-criminal-gangs": -1.0,
+   "sciam-poincare-4d-verified": -0.5,
+   "scmp-openai-china-subsidiary": -1.2,
+   "semafor-huang-sorry-diverted-china": -1.0,
+   "tc-google-engineer-quits-reckless-pace": -1.4
   }
  },
  "state": {
@@ -2263,21 +2272,21 @@
    ]
   },
   "crypto": {
-   "asOf": "06:32 ET",
+   "asOf": "08:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47716.0,
-     "chg": 1.68
+     "price": 47729.0,
+     "chg": 2.25
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1463.1,
-     "chg": 0.25
+     "price": 1466.06,
+     "chg": 1.09
     }
    ]
   },
@@ -2385,14 +2394,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "06:32 ET",
+   "asOf": "08:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 44,
-     "chg": -7,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 385864
@@ -2402,7 +2411,7 @@
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 86,
-     "chg": -3,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 127589
@@ -2411,8 +2420,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 74,
-     "chg": -4,
+     "p": 80,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 91582
@@ -2431,5 +2440,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T13:18:00Z"
+ "next": "2026-12-12T14:18:00Z"
 }
