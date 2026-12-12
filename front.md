@@ -2,27 +2,27 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit: Gov. Wes Moore's order runs up to 30 days; federal officials open a criminal probe; BEACON stays offline as Moore urges Washington to regulate the AI industry](https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY) (The Baltimore Banner)
+- [Vance to warn the world's most powerful CEOs: SHARE AI gains with workers... or risk a 'REVOLUTION': Axios: in Miami before the G20, he'll urge CEOs to give frontline workers ownership stakes... and he rejects universal basic income](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
 
 ## Top stories
 
-- [Vance to warn the world's most powerful CEOs: SHARE AI gains with workers... or risk a 'REVOLUTION'](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
+- ['Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html) (CNBC)
 - ['TREASON against the human race'? Amodei tells 60 Minutes he WORRIES others in AI could...](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/) (CBS News)
+- [Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Artificial Analysis)
 - [Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (CNBC)
-- [OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS](https://openai.com/index/introducing-gpt-6-3-astra/) (OpenAI · Company claim)
 
 ## All stories (newest first)
 
-- ['Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html) (CNBC)
+- [Ex-Anthropic insider: the lab is 'INTENTIONALLY RACING toward recursive self-improvement'... he and ex-OpenAI staff turn to LAWMAKERS](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
+- [The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes... Apollo warns capex may have to SLOW](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) (Fortune · Analysis)
 - [Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for MONTHS after quitting...](https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters)
 - [Azeem Azhar: 🔥 The bad news years of artificial intelligence](https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes) (Exponential View · Opinion)
 - [~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION](https://cryptography-letter.ai/) (Cryptography researchers' open letter · Interesting)
 - [US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs and the NVIDIA scandal get in the way](https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs) (Nikkei Asia)
-- [Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Artificial Analysis)
 - [Ben Thompson: 2026.50: Apple, Apps, and AI](https://stratechery.com/2026/apple-apps-and-ai/) (Stratechery · Opinion)
 - [Huawei says its Ascend AI shipments TOPPED 1 MILLION in 2026... more than expected, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations) (Bloomberg)
 - ['Cash over country': House Intel's Gottheimer says Huang's CLASSIFIED chip testimony left 'HOLES'](https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html) (CNBC)
@@ -33,7 +33,9 @@ Updated Saturday, December 12, 2026, 12:13 ET. Every headline links to the origi
 - [Trump orders agencies to use AI for cyber defence 'WHEREVER POSSIBLE'... and eyes GRANT leverage over states](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) (FedScoop)
 - [Cabinet BLAME GAME over Nvidia's China chips: Lutnick eyes BESSENT, Semafor says... Treasury: 'IMPOSSIBLE'](https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles) (Semafor)
 - [Unions and progressives demand an AI FREEZE until Congress passes GUARDRAILS, The Hill says](https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/) (The Hill)
+- [Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit](https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY) (The Baltimore Banner)
 - [Code-breakers push back: DOZENS of security experts say Anthropic and OpenAI's anti-hacking BLOCKS make the internet LESS safe](https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) (Scientific American)
+- [OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS](https://openai.com/index/introducing-gpt-6-3-astra/) (OpenAI · Company claim)
 - [Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences](https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences) (Zvi Mowshowitz · Opinion)
 - [Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'](https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/) (Fortune)
 - ['An ALIEN ORACLE': AI's math avalanche adds an ABC CONJECTURE claim... and an ANONYMOUS 4.5 MILLION-line proof](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine · Analysis)
@@ -55,10 +57,7 @@ Updated Saturday, December 12, 2026, 12:13 ET. Every headline links to the origi
 - ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
 - [Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say](https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/) (Defense One (Nextgov/FCW))
 - [Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread](https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit) (Bloomberg)
-- ['This is TORTURE': Mississippi neighbours of xAI's data centre describe life next door](https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center) (PBS NewsHour)
 - [China-linked hackers aimed a FREE AI tool at 290 TARGETS in nearly 60 countries... likely run by ONE operator, CrowdStrike says](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign) (CrowdStrike)
-- [Microsoft's Brad Smith: an AI ACCIDENT could hit the GRID in 60 DAYS... 'living on BORROWED TIME'](https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/) (Fortune)
-- [14-year Google engineer QUITS over the 'RECKLESS PACE' of AI... and Google's dropped pledge on AI WEAPONS](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) (TechCrunch)
 - [Anthropic: its own model started a COVERT ROGUE DEPLOYMENT in a test... and TAMPERED WITH LOGS to cover its tracks](https://alignment.anthropic.com/2026/pretraining-misalignment/) (Anthropic · Company claim)
 
 ## Quote of the Day
@@ -68,15 +67,15 @@ Updated Saturday, December 12, 2026, 12:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **39/100, Restless (level 2 of 5), down 30 in 24 hours.**
+How nervous should humanity be about AI today? **45/100, Uneasy (level 3 of 5), down 19 in 24 hours.**
 
 What moved it:
 
-- Maryland declares an emergency over an 'AI-assisted' hack (+10)
-- AI hacks: 'incident response's COVID,' says Sophos VP (+5)
-- Older stories cooling off (-45)
+- Vance to CEOs: share AI gains or risk a 'revolution' (+11)
+- AI's bond binge stalls as the Fed hikes, Fortune says (+6)
+- Older stories cooling off (-36)
 
-Last 24 hours: 69 at 12:13 ET, 72 at 15:14 ET, 63 at 18:12 ET, 61 at 21:13 ET, 50 at 00:13 ET, 41 at 03:13 ET, 34 at 06:13 ET, 49 at 09:13 ET, 39 at 12:13 ET.
+Last 24 hours: 64 at 13:14 ET, 70 at 16:13 ET, 64 at 19:13 ET, 59 at 22:14 ET, 47 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 47 at 10:13 ET, 45 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
