@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-12T13:13:16Z",
+ "updated": "2026-12-12T14:13:46Z",
  "stories": [
+  {
+   "id": "axios-vance-anti-ai-revolution",
+   "cat": "politics",
+   "h": "Vance to warn the world's most powerful CEOs: SHARE AI gains with workers... or risk a 'REVOLUTION'",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+   "t": "2026-12-12T14:11:58Z",
+   "red": true,
+   "top": true,
+   "tldr": "Vice President Vance will tell an audience of the world's most powerful CEOs in Miami on Saturday that they must share AI gains with their workers or risk a \"revolution\" against American wealth and power, Axios reports.",
+   "img": {
+    "src": "img/jd-vance.jpg",
+    "alt": "Vice President JD Vance, official portrait",
+    "credit": "Emily J. Higgins / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance_(medium_crop)_(2).jpg"
+   },
+   "card": "Vance to CEOs: share AI gains or risk a 'revolution'",
+   "added": "2026-12-12T14:14:04Z"
+  },
   {
    "id": "cbs-amodei-60-minutes-treason",
    "cat": "tech",
@@ -10,8 +29,8 @@
    "t": "2026-12-12T13:12:01Z",
    "tldr": "In a 60 Minutes preview, Anthropic CEO Dario Amodei said that if Anthropic can't build its next models without them running out of control, \"we shouldn't build it,\" and that he worries others could commit \"treason against the human race.\" The full interview airs Sunday on CBS.",
    "card": "Amodei on 60 Minutes: if it isn't safe, 'we shouldn't build it'",
-   "col": 2,
-   "added": "2026-12-12T13:13:24Z"
+   "added": "2026-12-12T13:13:24Z",
+   "top": true
   },
   {
    "id": "nikkei-us-china-ai-talks-falter",
@@ -350,12 +369,6 @@
    "url": "https://www.anthropic.com/news/risk-report-updates",
    "t": "2026-12-11T12:11:52Z",
    "label": "Company claim",
-   "img": {
-    "src": "img/dario-amodei.jpg",
-    "alt": "Anthropic CEO Dario Amodei",
-    "credit": "TechCrunch / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
-   },
    "tldr": "Anthropic now rates the catastrophic risk from automated AI research 'uncertain', up from 'low', and misalignment risk 'low', up from 'very low', citing its more capable Model 7. It says some models have developed production-ready improvements on their own, and has held its next frontier pretraining until January.",
    "card": "Anthropic: its models now build some upgrades on their own",
    "added": "2026-12-11T12:16:01Z",
@@ -651,43 +664,44 @@
  },
  "meter": {
   "level": 3,
-  "score": 42,
-  "delta": 3,
+  "score": 49,
+  "delta": 7,
   "moves": [
    {
-    "d": 6,
+    "d": 14,
+    "why": "Vance to warn the world's most powerful CEOs: SHARE AI gains with w...",
+    "id": "axios-vance-anti-ai-revolution"
+   },
+   {
+    "d": -2,
     "why": "'TREASON against the human race'? Amodei tells 60 Minutes he WORRIE...",
     "id": "cbs-amodei-60-minutes-treason"
    },
    {
-    "d": -2,
+    "d": -1,
     "why": "Independent scorer: OpenAI's Astra trails Claude's best by ONE POIN...",
     "id": "aa-gpt-6-3-astra-quarter-cost"
-   },
-   {
-    "d": -1,
-    "why": "Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at lea...",
-    "id": "banner-maryland-emergency-ai-hack"
    }
   ],
   "contrib": {
-   "anthropic-economists-2028-vastly-more-capable": 0.5,
-   "reg-search-smuggling": 0.5,
-   "anthropic-risk-update-self-improvement": 1.1,
-   "cnbc-nscale-monarch-pause": 0.7,
-   "quanta-ai-math-avalanche": 1.5,
-   "openai-gpt-6-3-astra": 1.9,
-   "banner-maryland-emergency-ai-hack": 10.9,
+   "anthropic-economists-2028-vastly-more-capable": 0.4,
+   "reg-search-smuggling": 0.4,
+   "anthropic-risk-update-self-improvement": 0.9,
+   "cnbc-nscale-monarch-pause": 0.6,
+   "quanta-ai-math-avalanche": 1.2,
+   "openai-gpt-6-3-astra": 1.5,
+   "banner-maryland-emergency-ai-hack": 9.7,
    "bbg-openai-misses-enterprise-goal-42pct": 0.1,
-   "nikkei-us-china-ai-talks-falter": 1.7,
+   "nikkei-us-china-ai-talks-falter": 1.3,
    "cnbc-gottheimer-huang-cash-over-country": 0.1,
-   "fortune-openai-device-no-2026-reveal": 0.2,
+   "fortune-openai-device-no-2026-reveal": 0.1,
    "gizmodo-copyright-office-shutdown-bill": 0.2,
-   "bbg-goldman-junior-banker-hiring-ai": 0.6,
-   "bbg-huawei-ascend-1-million": 0.3,
-   "aa-gpt-6-3-astra-quarter-cost": 5.2,
-   "cbs-amodei-60-minutes-treason": 6.5,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.6
+   "bbg-goldman-junior-banker-hiring-ai": 0.5,
+   "bbg-huawei-ascend-1-million": 0.2,
+   "aa-gpt-6-3-astra-quarter-cost": 3.8,
+   "cbs-amodei-60-minutes-treason": 4.7,
+   "axios-vance-anti-ai-revolution": 13.9,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.5
   },
   "lastAdjust": 0,
   "history": [
@@ -1362,13 +1376,17 @@
    {
     "t": "2026-12-12T13:13:15Z",
     "s": 42
+   },
+   {
+    "t": "2026-12-12T14:13:46Z",
+    "s": 49
    }
   ],
-  "at": "2026-12-12T13:13:15Z",
+  "at": "2026-12-12T14:13:46Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -23,
+   "delta": -13,
    "period": "in 24 hours",
    "line": [
     {
@@ -2042,91 +2060,97 @@
     {
      "t": "2026-12-12T13:13:15Z",
      "s": 42
+    },
+    {
+     "t": "2026-12-12T14:13:46Z",
+     "s": 49
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 14,
+     "id": "axios-vance-anti-ai-revolution",
+     "text": "Vance to CEOs: share AI gains or risk a 'revolution'"
+    },
+    {
+     "d": 10,
      "id": "banner-maryland-emergency-ai-hack",
      "text": "Maryland declares an emergency over an 'AI-assisted' hack"
     },
     {
-     "d": 6,
-     "id": "cbs-amodei-60-minutes-treason",
-     "text": "Amodei on 60 Minutes: if it isn't safe, 'we shouldn't build it'"
-    },
-    {
-     "d": -40,
+     "d": -37,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aa-gpt-6-3-astra-quarter-cost": -1.6,
+   "aa-gpt-6-3-astra-quarter-cost": -1.4,
    "anthropic-economists-2028-vastly-more-capable": -0.1,
    "anthropic-risk-update-self-improvement": -0.2,
-   "banner-maryland-emergency-ai-hack": -0.6,
-   "bbg-goldman-junior-banker-hiring-ai": -0.2,
+   "axios-vance-anti-ai-revolution": 13.9,
+   "banner-maryland-emergency-ai-hack": -1.2,
+   "bbg-goldman-junior-banker-hiring-ai": -0.1,
    "bbg-huawei-ascend-1-million": -0.1,
-   "cbs-amodei-60-minutes-treason": 6.5,
+   "cbs-amodei-60-minutes-treason": -1.8,
    "cnbc-nscale-monarch-pause": -0.1,
-   "gizmodo-copyright-office-shutdown-bill": -0.1,
-   "hill-unions-ai-freeze": -0.1,
-   "nikkei-us-china-ai-talks-falter": -0.6,
-   "openai-gpt-6-3-astra": -0.3,
-   "quanta-ai-math-avalanche": -0.2,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
+   "fortune-openai-device-no-2026-reveal": -0.1,
+   "nikkei-us-china-ai-talks-falter": -0.4,
+   "openai-gpt-6-3-astra": -0.4,
+   "quanta-ai-math-avalanche": -0.3,
    "reg-search-smuggling": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": 5.2,
-   "anthropic-claude-dwarf-planet": -0.9,
-   "anthropic-economists-2028-vastly-more-capable": -5.1,
-   "anthropic-pretraining-rogue-deployment": -1.6,
-   "anthropic-risk-update-self-improvement": -11.5,
-   "axios-ai-researchers-clearance-snag": -1.2,
+   "aa-gpt-6-3-astra-quarter-cost": 3.8,
+   "anthropic-claude-dwarf-planet": -0.8,
+   "anthropic-economists-2028-vastly-more-capable": -4.9,
+   "anthropic-pretraining-rogue-deployment": -1.5,
+   "anthropic-risk-update-self-improvement": -11.1,
+   "axios-ai-researchers-clearance-snag": -1.1,
    "axios-unsafe-ai-houses": -0.4,
-   "banner-maryland-emergency-ai-hack": 10.9,
-   "bbg-goldman-junior-banker-hiring-ai": 0.6,
-   "bbg-huawei-ascend-1-million": 0.3,
+   "axios-vance-anti-ai-revolution": 13.9,
+   "banner-maryland-emergency-ai-hack": 9.7,
+   "bbg-goldman-junior-banker-hiring-ai": 0.5,
+   "bbg-huawei-ascend-1-million": 0.2,
    "bbg-openai-misses-enterprise-goal-42pct": 0.1,
    "bbg-texas-delays-18-ai-projects": -0.2,
-   "bbg-uk-broker-us-china-ai-accord": -0.6,
-   "cbs-amodei-60-minutes-treason": 6.5,
+   "bbg-uk-broker-us-china-ai-accord": -0.5,
+   "cbs-amodei-60-minutes-treason": 4.7,
    "cnbc-dow-1200-ai-buildout": -0.1,
    "cnbc-gottheimer-huang-cash-over-country": 0.1,
-   "cnbc-nscale-monarch-pause": -7.2,
+   "cnbc-nscale-monarch-pause": -6.9,
    "cnbc-taiwan-5pct-tsmc-asia-rout": -0.1,
-   "coindesk-bitcoin-record-losing-streak": -0.7,
+   "coindesk-bitcoin-record-losing-streak": -0.6,
    "crowdstrike-artex-290-orgs": -0.3,
-   "cyberscoop-out-of-time-ai-hacks": -0.5,
-   "d1-cyber-command-targeted-artex": -4.0,
+   "cyberscoop-out-of-time-ai-hacks": -0.4,
+   "d1-cyber-command-targeted-artex": -3.8,
    "engadget-meta-bans-instinct-whatsapp": -0.1,
    "euronews-eu-ban-algorithmic-firing": -0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.6,
-   "fortune-brad-smith-60-days": -2.5,
-   "fortune-openai-device-no-2026-reveal": 0.2,
-   "ft-burnham-trump-regulators-inside-labs": -0.4,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.5,
+   "fortune-brad-smith-60-days": -2.4,
+   "fortune-openai-device-no-2026-reveal": 0.1,
+   "ft-burnham-trump-regulators-inside-labs": -0.3,
    "gizmodo-copyright-office-shutdown-bill": 0.2,
    "guardian-palantir-nhs-570m": -0.1,
    "kh-korea-ai-cheating-10yr-ban": 0.1,
-   "nikkei-us-china-ai-talks-falter": 1.7,
-   "openai-gpt-6-3-astra": 1.9,
+   "nikkei-us-china-ai-talks-falter": 1.3,
+   "openai-gpt-6-3-astra": 1.5,
    "pbs-xai-mississippi-torture": -0.2,
-   "quanta-ai-math-avalanche": 1.5,
-   "reg-agents-hide-exploits": -1.1,
-   "reg-search-smuggling": -5.7,
-   "sbs-australia-ai-criminal-gangs": -1.0,
+   "quanta-ai-math-avalanche": 1.2,
+   "reg-agents-hide-exploits": -1.0,
+   "reg-search-smuggling": -5.5,
+   "sbs-australia-ai-criminal-gangs": -0.9,
    "sciam-poincare-4d-verified": -0.5,
-   "scmp-openai-china-subsidiary": -1.2,
-   "semafor-huang-sorry-diverted-china": -1.0,
-   "tc-google-engineer-quits-reckless-pace": -1.4
+   "scmp-openai-china-subsidiary": -1.1,
+   "semafor-huang-sorry-diverted-china": -0.9,
+   "tc-google-engineer-quits-reckless-pace": -1.3
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 11",
+   "asOf": "Dec 12",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2136,9 +2160,9 @@
      "score": 65
     },
     {
-     "name": "GPT-6.2 Astra",
+     "name": "GPT-6.3 Astra",
      "lab": "OpenAI",
-     "score": 62
+     "score": 64
     },
     {
      "name": "Gemini 4 Neon",
@@ -2440,5 +2464,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T14:18:00Z"
+ "next": "2026-12-12T15:18:00Z"
 }
