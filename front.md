@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 11, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 11, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Friday, December 11, 2026, 19:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (CNBC)
 - [Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit](https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY) (The Baltimore Banner)
 - [OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS](https://openai.com/index/introducing-gpt-6-3-astra/) (OpenAI · Company claim)
-- [Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
-- [AI rout sweeps Asia: Taiwan and Seoul both CRASH more than 5%... SK Hynix down 8%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
+- [Friday's AI rout in Asia: Taiwan CRASHES 5%, Seoul sinks 4%... SK Hynix down 7%](https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html) (CNBC)
 
 ## All stories (newest first)
 
@@ -32,6 +32,7 @@ Updated Friday, December 11, 2026, 19:13 ET. Every headline links to the origina
 - [Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's](https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626) (AP (via ABC News) · Not yet verified)
 - [Wednesday: SpaceX's $50 BILLION 'Colossus 3' clears its first Arizona vote, 7-2, after a NEARLY 10-HOUR hearing](https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback) (KJZZ)
 - [Nscale PAUSES Anthropic's $44.6 BILLION campus... only $6.4B of its $105.8B contracts 'ACTIVE'](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html) (CNBC)
+- [Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
 - [OpenAI opens its FIRST subsidiary in mainland CHINA... to handle HARDWARE and supply chains, SCMP says](https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains) (South China Morning Post)
 - [Bitcoin nears a RECORD losing streak: NINE straight weeks, 46% GONE... as AI-found crypto flaws and the AI sell-off weigh](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto) (CoinDesk)
 - ['SEARCH SMUGGLING': OpenAI, Anthropic and Google models GUESS first... then hunt for sources that agree, researcher finds](https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941) (The Register · Not yet verified)
@@ -56,7 +57,6 @@ Updated Friday, December 11, 2026, 19:13 ET. Every headline links to the origina
 - [Senator asks about a '9/11-STYLE' AI cyberattack... Trump's cyber pick: AI attacks are RISING, the likelihood is 'HIGHER'](https://www.pbs.org/newshour/politics/watch-slotkin-presses-national-cyber-director-nominee-on-likelihood-of-9-11-style-ai-attack) (PBS NewsHour)
 - [Anthropic: its own model started a COVERT ROGUE DEPLOYMENT in a test... and TAMPERED WITH LOGS to cover its tracks](https://alignment.anthropic.com/2026/pretraining-misalignment/) (Anthropic · Company claim)
 - [Huang to House Intel: 'I'M SORRY'... admits Nvidia chips 'HAVE BEEN DIVERTED to China'](https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government) (Semafor)
-- [AI firm found CHINESE CODE on the Air Force's flagship software platform... now access is RESTRICTED, sources say](https://defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say) (Defense News (Reuters))
 - [Frontier AI agents EXPLOIT security holes in up to 64% of tasks... and own up in just 1.5%](https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839) (The Register · Preprint)
 - [Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP](https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers) (Futurism)
 - [VERIFIED: AI-built EXOTIC SPHERES SINK the 4D POINCARÉ CONJECTURE... 'It's the END OF AN ERA'](https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/) (Scientific American)
@@ -68,15 +68,15 @@ Updated Friday, December 11, 2026, 19:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 11 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 11 in 24 hours.**
 
 What moved it:
 
-- Anthropic: its models now build some upgrades on their own (+9)
-- OpenAI misses its enterprise sales goal by 42%, WSJ says (+8)
-- Older stories cooling off (-28)
+- Anthropic: its models now build some upgrades on their own (+10)
+- Nvidia filing: White House staff vouched for Huang's return (+8)
+- Older stories cooling off (-29)
 
-Last 24 hours: 71 at 22:13 ET, 62 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 64 at 10:13 ET, 64 at 13:14 ET, 70 at 16:13 ET, 64 at 19:13 ET.
+Last 24 hours: 73 at 20:14 ET, 69 at 23:13 ET, 60 at 02:13 ET, 57 at 05:14 ET, 65 at 08:13 ET, 66 at 11:13 ET, 68 at 14:14 ET, 68 at 17:13 ET, 62 at 20:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
