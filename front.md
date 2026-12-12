@@ -2,16 +2,15 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION: Its rating for the risk of AI automating AI research moves from 'low' to 'UNCERTAIN'; misalignment risk rises from 'very low' to 'low'; the next frontier model's pretraining is held until January](https://www.anthropic.com/news/risk-report-updates) (Anthropic · Company claim)
+- [Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit: Gov. Wes Moore's order runs up to 30 days; federal officials open a criminal probe; BEACON stays offline as Moore urges Washington to regulate the AI industry](https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY) (The Baltimore Banner)
 
 ## Top stories
 
 - [Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (CNBC)
-- [Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit](https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY) (The Baltimore Banner)
 - [OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS](https://openai.com/index/introducing-gpt-6-3-astra/) (OpenAI · Company claim)
 
 ## All stories (newest first)
@@ -37,6 +36,7 @@ Updated Saturday, December 12, 2026, 05:13 ET. Every headline links to the origi
 - [Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's](https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626) (AP (via ABC News))
 - [Wednesday: SpaceX's $50 BILLION 'Colossus 3' clears its first Arizona vote, 7-2, after a NEARLY 10-HOUR hearing](https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback) (KJZZ)
 - [Nscale PAUSES Anthropic's $44.6 BILLION campus... only $6.4B of its $105.8B contracts 'ACTIVE'](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html) (CNBC)
+- [Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION](https://www.anthropic.com/news/risk-report-updates) (Anthropic · Company claim)
 - [Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
 - [OpenAI opens its FIRST subsidiary in mainland CHINA... to handle HARDWARE and supply chains, SCMP says](https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains) (South China Morning Post)
 - [Bitcoin nears a RECORD losing streak: NINE straight weeks, 46% GONE... as AI-found crypto flaws and the AI sell-off weigh](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto) (CoinDesk)
@@ -67,15 +67,15 @@ Updated Saturday, December 12, 2026, 05:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **36/100, Restless (level 2 of 5), down 21 in 24 hours.**
+How nervous should humanity be about AI today? **34/100, Restless (level 2 of 5), down 25 in 24 hours.**
 
 What moved it:
 
-- Anthropic: its models now build some upgrades on their own (+11)
-- Maryland declares an emergency over an 'AI-assisted' hack (+3)
-- Older stories cooling off (-35)
+- Maryland declares an emergency over an 'AI-assisted' hack (+12)
+- OpenAI's Astra hears and sees; in tests it ran past warnings (+3)
+- Older stories cooling off (-40)
 
-Last 24 hours: 57 at 05:14 ET, 65 at 08:13 ET, 66 at 11:13 ET, 68 at 14:14 ET, 68 at 17:13 ET, 62 at 20:14 ET, 51 at 23:12 ET, 43 at 02:14 ET, 36 at 05:13 ET.
+Last 24 hours: 59 at 06:13 ET, 62 at 09:14 ET, 69 at 12:13 ET, 72 at 15:14 ET, 63 at 18:12 ET, 61 at 21:13 ET, 50 at 00:13 ET, 41 at 03:13 ET, 34 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

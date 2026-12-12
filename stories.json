@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-12T10:13:02Z",
+ "updated": "2026-12-12T11:13:30Z",
  "stories": [
+  {
+   "id": "banner-maryland-emergency-ai-hack",
+   "cat": "politics",
+   "h": "Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit",
+   "src": "The Baltimore Banner",
+   "url": "https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY",
+   "t": "2026-12-11T20:11:51Z",
+   "red": true,
+   "group": "state-unemployment-ai-attacks",
+   "tldr": "Maryland Gov. Wes Moore declared a state of emergency Friday after what the Banner calls an AI-assisted cyberattack took the state's unemployment portal offline; at least 17 states were hit. Federal officials have opened a criminal investigation, and Moore urged federal regulation of the AI industry.",
+   "img": {
+    "src": "img/wes-moore.jpg",
+    "alt": "Maryland Gov. Wes Moore, official portrait",
+    "credit": "Maryland State Government / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Wes_Moore_Official_Governor_Portrait.jpg"
+   },
+   "card": "Maryland declares an emergency over an 'AI-assisted' hack",
+   "added": "2026-12-11T20:19:33Z",
+   "lead": true,
+   "sub": "Gov. Wes Moore's order runs up to 30 days; federal officials open a criminal probe; BEACON stays offline as Moore urges Washington to regulate the AI industry"
+  },
   {
    "id": "bbg-huawei-ascend-1-million",
    "cat": "business",
@@ -153,26 +174,6 @@
    }
   },
   {
-   "id": "banner-maryland-emergency-ai-hack",
-   "cat": "politics",
-   "h": "Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit",
-   "src": "The Baltimore Banner",
-   "url": "https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY",
-   "t": "2026-12-11T20:11:51Z",
-   "red": true,
-   "top": true,
-   "group": "state-unemployment-ai-attacks",
-   "tldr": "Maryland Gov. Wes Moore declared a state of emergency Friday after what the Banner calls an AI-assisted cyberattack took the state's unemployment portal offline; at least 17 states were hit. Federal officials have opened a criminal investigation, and Moore urged federal regulation of the AI industry.",
-   "img": {
-    "src": "img/wes-moore.jpg",
-    "alt": "Maryland Gov. Wes Moore, official portrait",
-    "credit": "Maryland State Government / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Wes_Moore_Official_Governor_Portrait.jpg"
-   },
-   "card": "Maryland declares an emergency over an 'AI-assisted' hack",
-   "added": "2026-12-11T20:19:33Z"
-  },
-  {
    "id": "sciam-cryptographers-letter-ai-codebreaking",
    "cat": "tech",
    "h": "Code-breakers push back: DOZENS of security experts say Anthropic and OpenAI's anti-hacking BLOCKS make the internet LESS safe",
@@ -302,9 +303,7 @@
   {
    "id": "anthropic-risk-update-self-improvement",
    "cat": "tech",
-   "lead": true,
    "h": "Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION",
-   "sub": "Its rating for the risk of AI automating AI research moves from 'low' to 'UNCERTAIN'; misalignment risk rises from 'very low' to 'low'; the next frontier model's pretraining is held until January",
    "src": "Anthropic",
    "url": "https://www.anthropic.com/news/risk-report-updates",
    "t": "2026-12-11T12:11:52Z",
@@ -317,7 +316,8 @@
    },
    "tldr": "Anthropic now rates the catastrophic risk from automated AI research 'uncertain', up from 'low', and misalignment risk 'low', up from 'very low', citing its more capable Model 7. It says some models have developed production-ready improvements on their own, and has held its next frontier pretraining until January.",
    "card": "Anthropic: its models now build some upgrades on their own",
-   "added": "2026-12-11T12:16:01Z"
+   "added": "2026-12-11T12:16:01Z",
+   "col": 0
   },
   {
    "id": "axios-ai-researchers-clearance-snag",
@@ -507,7 +507,7 @@
    "tldr": "A leaked draft of the European Commission's Quality Jobs Act, obtained by Euronews, says any decision to end an employment contract must be made by a human, not an algorithm. It would also ban processing workers' brain data; the Commission presents it on Dec. 15.",
    "card": "Leaked EU draft: no algorithm may fire you",
    "added": "2026-12-09T19:15:57Z",
-   "col": 0
+   "col": 1
   },
   {
    "id": "pbs-xai-mississippi-torture",
@@ -646,39 +646,40 @@
  },
  "meter": {
   "level": 2,
-  "score": 36,
+  "score": 34,
   "delta": -2,
-  "moves": [],
+  "moves": [
+   {
+    "d": -10,
+    "why": "Anthropic: its models have started building improvements 'ON THEIR...",
+    "id": "anthropic-risk-update-self-improvement"
+   },
+   {
+    "d": 9,
+    "why": "Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at lea...",
+    "id": "banner-maryland-emergency-ai-hack"
+   }
+  ],
   "contrib": {
-   "sbs-australia-ai-criminal-gangs": 0.5,
    "anthropic-economists-2028-vastly-more-capable": 0.7,
-   "reg-search-smuggling": 0.8,
-   "anthropic-risk-update-self-improvement": 11.0,
-   "cnbc-nscale-monarch-pause": 1.0,
-   "quanta-ai-math-avalanche": 2.3,
-   "openai-gpt-6-3-astra": 2.9,
-   "banner-maryland-emergency-ai-hack": 3.2,
-   "sciam-cryptographers-letter-ai-codebreaking": 0.3,
+   "reg-search-smuggling": 0.7,
+   "anthropic-risk-update-self-improvement": 1.5,
+   "cnbc-nscale-monarch-pause": 0.9,
+   "quanta-ai-math-avalanche": 2.1,
+   "openai-gpt-6-3-astra": 2.6,
+   "banner-maryland-emergency-ai-hack": 12.5,
    "fedscoop-trump-memo-ai-cyber-defense": -0.7,
-   "cnbc-gottheimer-huang-cash-over-country": 0.7,
+   "cnbc-gottheimer-huang-cash-over-country": 0.6,
    "cnbc-nvidia-10q-white-house-waters-sec": 0.1,
    "hill-unions-ai-freeze": 0.1,
    "bbg-openai-misses-enterprise-goal-42pct": 0.2,
-   "fortune-openai-device-no-2026-reveal": 0.4,
-   "gizmodo-copyright-office-shutdown-bill": 0.5,
-   "bbg-goldman-junior-banker-hiring-ai": 1.4,
-   "bbg-huawei-ascend-1-million": 0.7
+   "fortune-openai-device-no-2026-reveal": 0.3,
+   "gizmodo-copyright-office-shutdown-bill": 0.4,
+   "bbg-goldman-junior-banker-hiring-ai": 1.1,
+   "bbg-huawei-ascend-1-million": 0.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-05T10:13:43Z",
-    "s": 60
-   },
-   {
-    "t": "2026-12-05T11:13:08Z",
-    "s": 57
-   },
    {
     "t": "2026-12-05T12:13:32Z",
     "s": 55
@@ -1346,23 +1347,19 @@
    {
     "t": "2026-12-12T10:13:02Z",
     "s": 36
+   },
+   {
+    "t": "2026-12-12T11:13:29Z",
+    "s": 34
    }
   ],
-  "at": "2026-12-12T10:13:02Z",
+  "at": "2026-12-12T11:13:29Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -21,
+   "delta": -25,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-05T10:13:43Z",
-     "s": 60
-    },
-    {
-     "t": "2026-12-05T11:13:08Z",
-     "s": 57
-    },
     {
      "t": "2026-12-05T12:13:32Z",
      "s": 55
@@ -2030,87 +2027,88 @@
     {
      "t": "2026-12-12T10:13:02Z",
      "s": 36
+    },
+    {
+     "t": "2026-12-12T11:13:29Z",
+     "s": 34
     }
    ],
    "drivers": [
     {
-     "d": 11,
-     "id": "anthropic-risk-update-self-improvement",
-     "text": "Anthropic: its models now build some upgrades on their own"
-    },
-    {
-     "d": 3,
+     "d": 12,
      "id": "banner-maryland-emergency-ai-hack",
      "text": "Maryland declares an emergency over an 'AI-assisted' hack"
     },
     {
-     "d": -35,
+     "d": 3,
+     "id": "openai-gpt-6-3-astra",
+     "text": "OpenAI's Astra hears and sees; in tests it ran past warnings"
+    },
+    {
+     "d": -40,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-economists-2028-vastly-more-capable": -0.1,
-   "anthropic-risk-update-self-improvement": 0.1,
-   "banner-maryland-emergency-ai-hack": -0.3,
+   "anthropic-risk-update-self-improvement": -9.5,
+   "banner-maryland-emergency-ai-hack": 9.3,
    "bbg-goldman-junior-banker-hiring-ai": -0.3,
-   "bbg-huawei-ascend-1-million": -0.2,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.1,
-   "cnbc-gottheimer-huang-cash-over-country": -0.2,
+   "bbg-huawei-ascend-1-million": -0.1,
+   "cnbc-gottheimer-huang-cash-over-country": -0.1,
    "cnbc-nscale-monarch-pause": -0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
+   "fortune-openai-device-no-2026-reveal": -0.1,
    "gizmodo-copyright-office-shutdown-bill": -0.1,
-   "hill-unions-ai-freeze": -0.1,
    "openai-gpt-6-3-astra": -0.3,
    "quanta-ai-math-avalanche": -0.2,
    "reg-search-smuggling": -0.1,
-   "sbs-australia-ai-criminal-gangs": -0.1
+   "sbs-australia-ai-criminal-gangs": -0.5,
+   "sciam-cryptographers-letter-ai-codebreaking": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-claude-dwarf-planet": -1.5,
-   "anthropic-economists-2028-vastly-more-capable": -8.7,
-   "anthropic-pretraining-rogue-deployment": -2.6,
-   "anthropic-risk-update-self-improvement": 11.0,
-   "axios-hidden-ai-hacking-wave": -0.1,
-   "axios-unsafe-ai-houses": -0.7,
-   "banner-maryland-emergency-ai-hack": 3.2,
-   "bbg-goldman-junior-banker-hiring-ai": 1.4,
-   "bbg-huawei-ascend-1-million": 0.7,
+   "anthropic-claude-dwarf-planet": -1.2,
+   "anthropic-economists-2028-vastly-more-capable": -7.1,
+   "anthropic-pretraining-rogue-deployment": -2.2,
+   "anthropic-risk-update-self-improvement": 1.5,
+   "axios-unsafe-ai-houses": -0.5,
+   "banner-maryland-emergency-ai-hack": 12.5,
+   "bbg-goldman-junior-banker-hiring-ai": 1.1,
+   "bbg-huawei-ascend-1-million": 0.6,
    "bbg-openai-misses-enterprise-goal-42pct": 0.2,
-   "bbg-texas-delays-18-ai-projects": -0.6,
-   "bbg-uk-broker-us-china-ai-accord": -1.5,
-   "cnbc-dow-1200-ai-buildout": -0.5,
-   "cnbc-gottheimer-huang-cash-over-country": 0.7,
-   "cnbc-nscale-monarch-pause": 1.0,
+   "bbg-texas-delays-18-ai-projects": -0.4,
+   "bbg-uk-broker-us-china-ai-accord": -1.1,
+   "cnbc-dow-1200-ai-buildout": -0.2,
+   "cnbc-gottheimer-huang-cash-over-country": 0.6,
+   "cnbc-nscale-monarch-pause": 0.9,
    "cnbc-nvidia-10q-white-house-waters-sec": 0.1,
-   "cnbc-taiwan-5pct-tsmc-asia-rout": -2.2,
-   "crowdstrike-artex-290-orgs": -0.5,
-   "cyberscoop-out-of-time-ai-hacks": -1.1,
-   "d1-cyber-command-targeted-artex": -6.8,
-   "engadget-meta-bans-instinct-whatsapp": -0.2,
-   "euronews-eu-ban-algorithmic-firing": -0.2,
+   "cnbc-taiwan-5pct-tsmc-asia-rout": -0.4,
+   "coindesk-bitcoin-record-losing-streak": -5.2,
+   "crowdstrike-artex-290-orgs": -0.4,
+   "cyberscoop-out-of-time-ai-hacks": -0.8,
+   "d1-cyber-command-targeted-artex": -5.6,
+   "engadget-meta-bans-instinct-whatsapp": -0.1,
+   "euronews-eu-ban-algorithmic-firing": -0.1,
    "fedscoop-trump-memo-ai-cyber-defense": -0.7,
-   "fortune-brad-smith-60-days": -4.3,
-   "fortune-openai-device-no-2026-reveal": 0.4,
-   "ft-burnham-trump-regulators-inside-labs": -0.9,
-   "gizmodo-copyright-office-shutdown-bill": 0.5,
+   "fortune-brad-smith-60-days": -3.5,
+   "fortune-openai-device-no-2026-reveal": 0.3,
+   "ft-burnham-trump-regulators-inside-labs": -0.7,
+   "gizmodo-copyright-office-shutdown-bill": 0.4,
    "guardian-palantir-nhs-570m": -0.2,
    "hill-unions-ai-freeze": 0.1,
    "kh-korea-ai-cheating-10yr-ban": 0.2,
    "kh-kospi-4pct-open-halt": -0.1,
-   "openai-gpt-6-3-astra": 2.9,
-   "pbs-slotkin-911-ai-attack": -0.3,
-   "pbs-xai-mississippi-torture": -0.6,
-   "quanta-ai-math-avalanche": 2.3,
-   "reg-agents-hide-exploits": -1.9,
-   "reg-search-smuggling": 0.8,
-   "sbs-australia-ai-criminal-gangs": -1.2,
-   "sciam-cryptographers-letter-ai-codebreaking": 0.3,
-   "sciam-poincare-4d-verified": -0.9,
-   "semafor-huang-sorry-diverted-china": -1.7,
-   "tc-google-engineer-quits-reckless-pace": -2.4,
+   "openai-gpt-6-3-astra": 2.6,
+   "pbs-slotkin-911-ai-attack": -0.2,
+   "pbs-xai-mississippi-torture": -0.4,
+   "quanta-ai-math-avalanche": 2.1,
+   "reg-agents-hide-exploits": -1.5,
+   "reg-search-smuggling": -8.1,
+   "sbs-australia-ai-criminal-gangs": -1.4,
+   "sciam-poincare-4d-verified": -0.8,
+   "semafor-huang-sorry-diverted-china": -1.4,
+   "tc-google-engineer-quits-reckless-pace": -2.0,
    "tnw-getty-loses-stability-appeal": -0.1
   }
  },
@@ -2262,21 +2260,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:13 ET",
+   "asOf": "06:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47689.0,
-     "chg": 2.67
+     "price": 47727.0,
+     "chg": 1.94
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1466.28,
-     "chg": 2.01
+     "price": 1463.29,
+     "chg": 0.18
     }
    ]
   },
@@ -2384,14 +2382,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:13 ET",
+   "asOf": "06:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 34,
-     "chg": -5,
+     "p": 44,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 385864
@@ -2410,8 +2408,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 70,
-     "chg": -12,
+     "p": 74,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 91582
@@ -2430,5 +2428,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T11:18:00Z"
+ "next": "2026-12-12T12:18:00Z"
 }
