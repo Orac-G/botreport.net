@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-12T15:13:37Z",
+ "updated": "2026-12-12T16:15:02Z",
  "stories": [
+  {
+   "id": "cnbc-incident-response-covid",
+   "cat": "business",
+   "h": "'Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+   "t": "2026-12-12T16:11:52Z",
+   "group": "ai-hacks",
+   "tldr": "CNBC reports that AI-fuelled cyberattacks have security firms stretched: a Sophos vice president has led incident response for 17 straight days, and Sophos opened 12 roles to grow a 33-person team to 50. IBM CEO Arvind Krishna said it's \"time to be worried, but it's not a five-alarm fire.\"",
+   "col": 1,
+   "card": "AI hacks: 'incident response's COVID,' says Sophos VP",
+   "added": "2026-12-12T16:15:07Z"
+  },
   {
    "id": "reuters-boss-huang-longteng",
    "cat": "business",
@@ -594,18 +607,6 @@
    "added": "2026-12-10T20:13:56Z"
   },
   {
-   "id": "futurism-ai-goth-stolen-bodies",
-   "cat": "quirky",
-   "h": "Scammers STEAL real women's videos and AI them into fake GOTH GIRL influencers... TikTok leaves the accounts UP",
-   "src": "Futurism",
-   "url": "https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers",
-   "t": "2026-12-10T15:13:54Z",
-   "col": 2,
-   "card": "Scammers AI-swap real women into fake goth girl influencers",
-   "tldr": "Futurism reports that scammers are taking videos of real women creators and using AI to alter their faces into fake goth girl influencers on TikTok, Instagram and YouTube. YouTube and Meta removed the accounts Futurism flagged; TikTok labelled some videos as AI-generated but left the accounts up.",
-   "added": "2026-12-10T15:15:13Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-12111815",
    "cat": "tech",
    "h": "Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences",
@@ -664,54 +665,46 @@
  },
  "meter": {
   "level": 3,
-  "score": 47,
-  "delta": -2,
+  "score": 48,
+  "delta": 1,
   "moves": [
    {
-    "d": 2,
-    "why": "Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for...",
-    "id": "reuters-boss-huang-longteng"
-   },
-   {
-    "d": -1,
-    "why": "US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs a...",
-    "id": "nikkei-us-china-ai-talks-falter"
+    "d": 6,
+    "why": "'Incident response's COVID': AI hacks keep a Sophos chief on 17 STR...",
+    "id": "cnbc-incident-response-covid"
    },
    {
     "d": -1,
     "why": "Vance to warn the world's most powerful CEOs: SHARE AI gains with w...",
     "id": "axios-vance-anti-ai-revolution"
+   },
+   {
+    "d": -1,
+    "why": "'TREASON against the human race'? Amodei tells 60 Minutes he WORRIE...",
+    "id": "cbs-amodei-60-minutes-treason"
    }
   ],
   "contrib": {
-   "anthropic-economists-2028-vastly-more-capable": 0.4,
    "reg-search-smuggling": 0.4,
-   "anthropic-risk-update-self-improvement": 0.8,
-   "cnbc-nscale-monarch-pause": 0.5,
-   "quanta-ai-math-avalanche": 1.1,
-   "openai-gpt-6-3-astra": 1.4,
-   "banner-maryland-emergency-ai-hack": 9.8,
-   "reuters-boss-huang-longteng": 2.0,
-   "nikkei-us-china-ai-talks-falter": 0.3,
+   "anthropic-risk-update-self-improvement": 0.7,
+   "cnbc-nscale-monarch-pause": 0.4,
+   "quanta-ai-math-avalanche": 1.0,
+   "openai-gpt-6-3-astra": 1.2,
+   "banner-maryland-emergency-ai-hack": 9.4,
    "fortune-openai-device-no-2026-reveal": 0.1,
    "gizmodo-copyright-office-shutdown-bill": 0.1,
-   "bbg-goldman-junior-banker-hiring-ai": 0.4,
+   "bbg-goldman-junior-banker-hiring-ai": 0.3,
    "bbg-huawei-ascend-1-million": 0.2,
-   "aa-gpt-6-3-astra-quarter-cost": 3.1,
-   "cbs-amodei-60-minutes-treason": 3.8,
-   "axios-vance-anti-ai-revolution": 13.0,
+   "reuters-boss-huang-longteng": 1.6,
+   "nikkei-us-china-ai-talks-falter": 0.2,
+   "aa-gpt-6-3-astra-quarter-cost": 2.4,
+   "cbs-amodei-60-minutes-treason": 3.0,
+   "axios-vance-anti-ai-revolution": 11.8,
+   "cnbc-incident-response-covid": 6.0,
    "fedscoop-trump-memo-ai-cyber-defense": -0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-05T15:14:17Z",
-    "s": 51
-   },
-   {
-    "t": "2026-12-05T16:13:09Z",
-    "s": 55
-   },
    {
     "t": "2026-12-05T17:14:24Z",
     "s": 57
@@ -1379,23 +1372,19 @@
    {
     "t": "2026-12-12T15:13:37Z",
     "s": 47
+   },
+   {
+    "t": "2026-12-12T16:15:02Z",
+    "s": 48
    }
   ],
-  "at": "2026-12-12T15:13:37Z",
+  "at": "2026-12-12T16:15:02Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -17,
+   "delta": -18,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-05T15:14:17Z",
-     "s": 51
-    },
-    {
-     "t": "2026-12-05T16:13:09Z",
-     "s": 55
-    },
     {
      "t": "2026-12-05T17:14:24Z",
      "s": 57
@@ -2063,85 +2052,89 @@
     {
      "t": "2026-12-12T15:13:37Z",
      "s": 47
+    },
+    {
+     "t": "2026-12-12T16:15:02Z",
+     "s": 48
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 12,
      "id": "axios-vance-anti-ai-revolution",
      "text": "Vance to CEOs: share AI gains or risk a 'revolution'"
     },
     {
-     "d": 10,
+     "d": 9,
      "id": "banner-maryland-emergency-ai-hack",
      "text": "Maryland declares an emergency over an 'AI-assisted' hack"
     },
     {
-     "d": -40,
+     "d": -39,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "aa-gpt-6-3-astra-quarter-cost": -0.7,
+   "anthropic-economists-2028-vastly-more-capable": -0.4,
    "anthropic-risk-update-self-improvement": -0.1,
-   "axios-vance-anti-ai-revolution": -0.9,
-   "banner-maryland-emergency-ai-hack": 0.1,
+   "axios-vance-anti-ai-revolution": -1.2,
+   "banner-maryland-emergency-ai-hack": -0.4,
    "bbg-goldman-junior-banker-hiring-ai": -0.1,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.1,
-   "cbs-amodei-60-minutes-treason": -0.9,
-   "cnbc-gottheimer-huang-cash-over-country": -0.1,
+   "cbs-amodei-60-minutes-treason": -0.8,
+   "cnbc-incident-response-covid": 6.0,
    "cnbc-nscale-monarch-pause": -0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
-   "gizmodo-copyright-office-shutdown-bill": -0.1,
-   "nikkei-us-china-ai-talks-falter": -1.0,
-   "openai-gpt-6-3-astra": -0.1,
+   "nikkei-us-china-ai-talks-falter": -0.1,
+   "openai-gpt-6-3-astra": -0.2,
    "quanta-ai-math-avalanche": -0.1,
-   "reuters-boss-huang-longteng": 2.0
+   "reuters-boss-huang-longteng": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": 3.1,
-   "anthropic-claude-dwarf-planet": -0.8,
-   "anthropic-economists-2028-vastly-more-capable": -4.5,
-   "anthropic-pretraining-rogue-deployment": -1.4,
-   "anthropic-risk-update-self-improvement": -10.2,
-   "ap-passport-hack-altman-harry": -1.7,
-   "axios-ai-researchers-clearance-snag": -0.9,
+   "aa-gpt-6-3-astra-quarter-cost": 2.4,
+   "anthropic-claude-dwarf-planet": -0.6,
+   "anthropic-economists-2028-vastly-more-capable": -4.1,
+   "anthropic-pretraining-rogue-deployment": -1.1,
+   "anthropic-risk-update-self-improvement": -8.6,
+   "ap-passport-hack-altman-harry": -1.3,
+   "axios-ai-researchers-clearance-snag": -0.6,
+   "axios-tom-brown-shares-20m-kids": -1.6,
    "axios-unsafe-ai-houses": -0.3,
-   "axios-vance-anti-ai-revolution": 13.0,
-   "banner-maryland-emergency-ai-hack": 9.8,
-   "bbg-goldman-junior-banker-hiring-ai": 0.4,
+   "axios-vance-anti-ai-revolution": 11.8,
+   "banner-maryland-emergency-ai-hack": 9.4,
+   "bbg-goldman-junior-banker-hiring-ai": 0.3,
    "bbg-huawei-ascend-1-million": 0.2,
-   "bbg-uk-broker-us-china-ai-accord": -0.4,
-   "cbs-amodei-60-minutes-treason": 3.8,
+   "bbg-uk-broker-us-china-ai-accord": -0.3,
+   "cbs-amodei-60-minutes-treason": 3.0,
    "cnbc-dow-1200-ai-buildout": -0.1,
-   "cnbc-nscale-monarch-pause": -6.4,
-   "cnbc-taiwan-5pct-tsmc-asia-rout": -0.1,
-   "coindesk-bitcoin-record-losing-streak": -0.5,
+   "cnbc-gates-cyberattacks-every-week": -4.9,
+   "cnbc-incident-response-covid": 6.0,
+   "cnbc-nscale-monarch-pause": -5.4,
+   "coindesk-bitcoin-record-losing-streak": -0.4,
    "crowdstrike-artex-290-orgs": -0.2,
-   "cyberscoop-out-of-time-ai-hacks": -0.3,
-   "d1-cyber-command-targeted-artex": -3.5,
+   "cyberscoop-out-of-time-ai-hacks": -0.2,
+   "d1-cyber-command-targeted-artex": -2.9,
    "fedscoop-trump-memo-ai-cyber-defense": -0.4,
-   "fortune-brad-smith-60-days": -2.2,
+   "fortune-brad-smith-60-days": -1.8,
    "fortune-openai-device-no-2026-reveal": 0.1,
-   "ft-burnham-trump-regulators-inside-labs": -0.3,
+   "ft-burnham-trump-regulators-inside-labs": -0.2,
    "gizmodo-copyright-office-shutdown-bill": 0.1,
-   "guardian-palantir-nhs-570m": -0.1,
+   "guardian-xai-plume-from-space": -4.9,
    "kh-korea-ai-cheating-10yr-ban": 0.1,
-   "kjzz-spacex-colossus-3-cochise": -1.7,
-   "nikkei-us-china-ai-talks-falter": 0.3,
-   "openai-gpt-6-3-astra": 1.4,
-   "quanta-ai-math-avalanche": 1.1,
-   "reg-agents-hide-exploits": -1.0,
-   "reg-search-smuggling": -5.0,
-   "reuters-boss-huang-longteng": 2.0,
-   "sbs-australia-ai-criminal-gangs": -0.9,
-   "sciam-poincare-4d-verified": -0.5,
-   "scmp-openai-china-subsidiary": -0.9,
-   "semafor-huang-sorry-diverted-china": -0.9,
-   "tc-google-engineer-quits-reckless-pace": -1.2
+   "kjzz-spacex-colossus-3-cochise": -1.3,
+   "nikkei-us-china-ai-talks-falter": 0.2,
+   "openai-gpt-6-3-astra": 1.2,
+   "quanta-ai-math-avalanche": 1.0,
+   "reg-agents-hide-exploits": -0.8,
+   "reg-search-smuggling": -4.2,
+   "reuters-boss-huang-longteng": 1.6,
+   "sbs-australia-ai-criminal-gangs": -0.7,
+   "sciam-poincare-4d-verified": -0.4,
+   "scmp-openai-china-subsidiary": -0.6,
+   "semafor-huang-sorry-diverted-china": -0.2,
+   "tc-google-engineer-quits-reckless-pace": -1.0
   }
  },
  "state": {
@@ -2460,5 +2453,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T16:18:00Z"
+ "next": "2026-12-12T17:18:00Z"
 }
