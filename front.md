@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -34,7 +34,7 @@ Updated Saturday, December 12, 2026, 01:13 ET. Every headline links to the origi
 - [Bill Gates warns of AI cyberattacks 'EVERY WEEK'... calls Trump's Huang push 'VERY UNUSUAL'](https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html) (CNBC)
 - [Anthropic co-founder to GIVE his shares to some 20 MILLION American KIDS...](https://www.axios.com/2026/12/11/anthropic-shares-trump-announts) (Axios)
 - [Musk's AI power plants leave a pollution PLUME visible FROM SPACE, Guardian says...](https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution) (The Guardian)
-- [Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's](https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626) (AP (via ABC News) · Not yet verified)
+- [Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's](https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626) (AP (via ABC News))
 - [Wednesday: SpaceX's $50 BILLION 'Colossus 3' clears its first Arizona vote, 7-2, after a NEARLY 10-HOUR hearing](https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback) (KJZZ)
 - [Nscale PAUSES Anthropic's $44.6 BILLION campus... only $6.4B of its $105.8B contracts 'ACTIVE'](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html) (CNBC)
 - [Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
@@ -67,15 +67,15 @@ Updated Saturday, December 12, 2026, 01:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **47/100, Uneasy (level 3 of 5), down 15 in 24 hours.**
+How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), down 17 in 24 hours.**
 
 What moved it:
 
 - Anthropic: its models now build some upgrades on their own (+11)
 - Maryland declares an emergency over an 'AI-assisted' hack (+4)
-- Older stories cooling off (-30)
+- Older stories cooling off (-32)
 
-Last 24 hours: 62 at 01:13 ET, 55 at 04:13 ET, 66 at 07:14 ET, 64 at 10:13 ET, 64 at 13:14 ET, 70 at 16:13 ET, 64 at 19:13 ET, 59 at 22:14 ET, 47 at 01:13 ET.
+Last 24 hours: 57 at 05:14 ET, 65 at 08:13 ET, 66 at 11:13 ET, 68 at 14:14 ET, 68 at 17:13 ET, 62 at 20:14 ET, 51 at 23:12 ET, 43 at 02:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
