@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-12T11:13:30Z",
+ "updated": "2026-12-12T12:14:34Z",
  "stories": [
+  {
+   "id": "nikkei-us-china-ai-talks-falter",
+   "cat": "politics",
+   "h": "US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs and the NVIDIA scandal get in the way",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+   "t": "2026-12-12T12:14:13Z",
+   "tldr": "High-level US-China talks on AI safety have stalled under Washington's latest chip export controls and congressional scrutiny of Nvidia and its CEO Jensen Huang, sources told Nikkei Asia. Beijing is wary of a renewed attempt to slow its tech ahead of a Trump-Xi meeting in Miami.",
+   "col": 2,
+   "card": "US-China AI safety talks stall, sources tell Nikkei",
+   "added": "2026-12-12T12:15:38Z"
+  },
+  {
+   "id": "aa-gpt-6-3-astra-quarter-cost",
+   "cat": "tech",
+   "h": "Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost",
+   "src": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "t": "2026-12-12T12:14:13Z",
+   "group": "gpt-6-3-astra",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50859326",
+    "comments": 196
+   },
+   "tldr": "Benchmarking firm Artificial Analysis scores OpenAI's GPT-6.3 Astra at 64 on its Intelligence Index, one point behind Claude Fable 5.2, at $6.13 per task against $26.54. Its hallucination rate rose 5 points to 64%, which the firm puts down to the model abstaining less.",
+   "col": 2,
+   "card": "Tester: Astra trails Claude by 1 point at a quarter of the cost",
+   "added": "2026-12-12T12:15:38Z"
+  },
   {
    "id": "banner-maryland-emergency-ai-hack",
    "cat": "politics",
@@ -198,7 +227,8 @@
    "label": "Company claim",
    "tldr": "OpenAI released GPT-6.3 Astra, a flagship model it says perceives audio and video natively and beats rivals on its coding tests, in ChatGPT, Codex and the API. OpenAI says it stays 'Critical' for cybersecurity and was more likely in some tests to continue past warnings or act beyond requests.",
    "card": "OpenAI's Astra hears and sees; in tests it ran past warnings",
-   "added": "2026-12-11T19:14:29Z"
+   "added": "2026-12-11T19:14:29Z",
+   "group": "gpt-6-3-astra"
   },
   {
    "id": "fortune-ai-rich-bunker-compounds",
@@ -474,18 +504,6 @@
    "col": 1
   },
   {
-   "id": "guardian-palantir-nhs-570m",
-   "cat": "politics",
-   "h": "Palantir's NHS data contract TRIPLES in cost to \u00a3570 MILLION... auditors count \u00a3245m in benefits from \u00a3241m spent",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
-   "t": "2026-12-11T01:13:12Z",
-   "tldr": "The cost of Palantir's controversial NHS medical data contract has more than tripled to \u00a3570m, the Guardian reports. The National Audit Office also found the contract has produced \u00a3245m of benefits from a \u00a3241m cost.",
-   "col": 2,
-   "card": "Palantir's NHS data contract triples in cost to \u00a3570m",
-   "added": "2026-12-11T01:13:26Z"
-  },
-  {
    "id": "bbg-texas-delays-18-ai-projects",
    "cat": "politics",
    "h": "Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread",
@@ -496,18 +514,6 @@
    "col": 1,
    "card": "Texas delays 18 AI projects in Abbott-ordered audit",
    "added": "2026-12-11T00:16:46Z"
-  },
-  {
-   "id": "euronews-eu-ban-algorithmic-firing",
-   "cat": "politics",
-   "h": "'YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...",
-   "src": "Euronews",
-   "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
-   "t": "2026-12-11T00:11:41Z",
-   "tldr": "A leaked draft of the European Commission's Quality Jobs Act, obtained by Euronews, says any decision to end an employment contract must be made by a human, not an algorithm. It would also ban processing workers' brain data; the Commission presents it on Dec. 15.",
-   "card": "Leaked EU draft: no algorithm may fire you",
-   "added": "2026-12-09T19:15:57Z",
-   "col": 1
   },
   {
    "id": "pbs-xai-mississippi-torture",
@@ -534,31 +540,6 @@
    "tldr": "CrowdStrike says China-nexus group Vapor Panda used the freely available Artex agentic hacking framework to target about 290 organizations in nearly 60 countries, likely directed by a single operator. It estimates the compute for one host's nine days cost $1,400 to $2,800 at DeepSeek prices.",
    "card": "One hacker, a free AI tool, 290 targets: CrowdStrike",
    "col": 1,
-   "added": "2026-12-10T23:16:42Z"
-  },
-  {
-   "id": "fortune-kress-20m-11-days",
-   "cat": "business",
-   "h": "$20 MILLION for 11 DAYS: Nvidia's interim CEO Kress gets a stock bonanza... while Huang drops to a $1 SALARY",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/",
-   "t": "2026-12-10T23:16:32Z",
-   "group": "huang-hearing",
-   "tldr": "Nvidia's 8-K shows interim CEO Colette Kress got a $20 million stock grant for her roughly 11 days in charge plus a $15 million retention grant, Fortune reports. Three other executives got $15 million each to stay, while Jensen Huang forfeited $189 million and takes a $1 salary.",
-   "card": "$20M for 11 days: Nvidia's interim CEO payday",
-   "col": 0,
-   "added": "2026-12-10T23:16:42Z"
-  },
-  {
-   "id": "engadget-meta-bans-instinct-whatsapp",
-   "cat": "business",
-   "h": "Meta SHOWS a viral AI rival the DOOR: Instinct BANNED from WhatsApp in the US... as Meta pushes its own Muse",
-   "src": "Engadget",
-   "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-   "t": "2026-12-10T23:16:32Z",
-   "tldr": "From December 14, Meta is restricting AI personal assistant Instinct from WhatsApp in the US and most countries, founder Noah Shinn says; it stays in Europe, Brazil and Turkey. Meta told Engadget general purpose AI assistants are not permitted on the WhatsApp Business API.",
-   "card": "Meta boots viral AI assistant Instinct off WhatsApp",
-   "col": 2,
    "added": "2026-12-10T23:16:42Z"
   },
   {
@@ -646,44 +627,46 @@
  },
  "meter": {
   "level": 2,
-  "score": 34,
-  "delta": -2,
+  "score": 39,
+  "delta": 5,
   "moves": [
    {
-    "d": -10,
-    "why": "Anthropic: its models have started building improvements 'ON THEIR...",
-    "id": "anthropic-risk-update-self-improvement"
+    "d": 7,
+    "why": "Independent scorer: OpenAI's Astra trails Claude's best by ONE POIN...",
+    "id": "aa-gpt-6-3-astra-quarter-cost"
    },
    {
-    "d": 9,
+    "d": 2,
+    "why": "US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs a...",
+    "id": "nikkei-us-china-ai-talks-falter"
+   },
+   {
+    "d": -1,
     "why": "Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at lea...",
     "id": "banner-maryland-emergency-ai-hack"
    }
   ],
   "contrib": {
-   "anthropic-economists-2028-vastly-more-capable": 0.7,
-   "reg-search-smuggling": 0.7,
-   "anthropic-risk-update-self-improvement": 1.5,
-   "cnbc-nscale-monarch-pause": 0.9,
-   "quanta-ai-math-avalanche": 2.1,
-   "openai-gpt-6-3-astra": 2.6,
-   "banner-maryland-emergency-ai-hack": 12.5,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.7,
-   "cnbc-gottheimer-huang-cash-over-country": 0.6,
-   "cnbc-nvidia-10q-white-house-waters-sec": 0.1,
+   "anthropic-economists-2028-vastly-more-capable": 0.6,
+   "reg-search-smuggling": 0.6,
+   "anthropic-risk-update-self-improvement": 1.3,
+   "cnbc-nscale-monarch-pause": 0.8,
+   "quanta-ai-math-avalanche": 1.7,
+   "openai-gpt-6-3-astra": 2.2,
+   "banner-maryland-emergency-ai-hack": 11.5,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.6,
+   "nikkei-us-china-ai-talks-falter": 2.3,
+   "cnbc-gottheimer-huang-cash-over-country": 0.1,
    "hill-unions-ai-freeze": 0.1,
-   "bbg-openai-misses-enterprise-goal-42pct": 0.2,
-   "fortune-openai-device-no-2026-reveal": 0.3,
-   "gizmodo-copyright-office-shutdown-bill": 0.4,
-   "bbg-goldman-junior-banker-hiring-ai": 1.1,
-   "bbg-huawei-ascend-1-million": 0.6
+   "bbg-openai-misses-enterprise-goal-42pct": 0.1,
+   "fortune-openai-device-no-2026-reveal": 0.2,
+   "gizmodo-copyright-office-shutdown-bill": 0.3,
+   "bbg-goldman-junior-banker-hiring-ai": 0.8,
+   "bbg-huawei-ascend-1-million": 0.4,
+   "aa-gpt-6-3-astra-quarter-cost": 6.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-05T12:13:32Z",
-    "s": 55
-   },
    {
     "t": "2026-12-05T13:13:14Z",
     "s": 52
@@ -1351,19 +1334,19 @@
    {
     "t": "2026-12-12T11:13:29Z",
     "s": 34
+   },
+   {
+    "t": "2026-12-12T12:14:34Z",
+    "s": 39
    }
   ],
-  "at": "2026-12-12T11:13:29Z",
+  "at": "2026-12-12T12:14:34Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -25,
+   "delta": -27,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-05T12:13:32Z",
-     "s": 55
-    },
     {
      "t": "2026-12-05T13:13:14Z",
      "s": 52
@@ -2031,6 +2014,10 @@
     {
      "t": "2026-12-12T11:13:29Z",
      "s": 34
+    },
+    {
+     "t": "2026-12-12T12:14:34Z",
+     "s": 39
     }
    ],
    "drivers": [
@@ -2040,76 +2027,80 @@
      "text": "Maryland declares an emergency over an 'AI-assisted' hack"
     },
     {
-     "d": 3,
-     "id": "openai-gpt-6-3-astra",
-     "text": "OpenAI's Astra hears and sees; in tests it ran past warnings"
+     "d": 7,
+     "id": "aa-gpt-6-3-astra-quarter-cost",
+     "text": "Tester: Astra trails Claude by 1 point at a quarter of the cost"
     },
     {
-     "d": -40,
+     "d": -46,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-risk-update-self-improvement": -9.5,
-   "banner-maryland-emergency-ai-hack": 9.3,
+   "aa-gpt-6-3-astra-quarter-cost": 6.8,
+   "anthropic-economists-2028-vastly-more-capable": -0.1,
+   "anthropic-risk-update-self-improvement": -0.2,
+   "banner-maryland-emergency-ai-hack": -1.0,
    "bbg-goldman-junior-banker-hiring-ai": -0.3,
-   "bbg-huawei-ascend-1-million": -0.1,
-   "cnbc-gottheimer-huang-cash-over-country": -0.1,
+   "bbg-huawei-ascend-1-million": -0.2,
+   "bbg-openai-misses-enterprise-goal-42pct": -0.1,
+   "cnbc-gottheimer-huang-cash-over-country": -0.5,
    "cnbc-nscale-monarch-pause": -0.1,
+   "cnbc-nvidia-10q-white-house-waters-sec": -0.1,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
    "fortune-openai-device-no-2026-reveal": -0.1,
    "gizmodo-copyright-office-shutdown-bill": -0.1,
-   "openai-gpt-6-3-astra": -0.3,
-   "quanta-ai-math-avalanche": -0.2,
-   "reg-search-smuggling": -0.1,
-   "sbs-australia-ai-criminal-gangs": -0.5,
-   "sciam-cryptographers-letter-ai-codebreaking": -0.3
+   "nikkei-us-china-ai-talks-falter": 2.3,
+   "openai-gpt-6-3-astra": -0.4,
+   "quanta-ai-math-avalanche": -0.4,
+   "reg-search-smuggling": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-claude-dwarf-planet": -1.2,
-   "anthropic-economists-2028-vastly-more-capable": -7.1,
-   "anthropic-pretraining-rogue-deployment": -2.2,
-   "anthropic-risk-update-self-improvement": 1.5,
-   "axios-unsafe-ai-houses": -0.5,
-   "banner-maryland-emergency-ai-hack": 12.5,
-   "bbg-goldman-junior-banker-hiring-ai": 1.1,
-   "bbg-huawei-ascend-1-million": 0.6,
-   "bbg-openai-misses-enterprise-goal-42pct": 0.2,
-   "bbg-texas-delays-18-ai-projects": -0.4,
-   "bbg-uk-broker-us-china-ai-accord": -1.1,
-   "cnbc-dow-1200-ai-buildout": -0.2,
-   "cnbc-gottheimer-huang-cash-over-country": 0.6,
-   "cnbc-nscale-monarch-pause": 0.9,
-   "cnbc-nvidia-10q-white-house-waters-sec": 0.1,
-   "cnbc-taiwan-5pct-tsmc-asia-rout": -0.4,
-   "coindesk-bitcoin-record-losing-streak": -5.2,
-   "crowdstrike-artex-290-orgs": -0.4,
-   "cyberscoop-out-of-time-ai-hacks": -0.8,
-   "d1-cyber-command-targeted-artex": -5.6,
+   "aa-gpt-6-3-astra-quarter-cost": 6.8,
+   "anthropic-claude-dwarf-planet": -1.0,
+   "anthropic-economists-2028-vastly-more-capable": -5.6,
+   "anthropic-pretraining-rogue-deployment": -1.7,
+   "anthropic-risk-update-self-improvement": -12.7,
+   "axios-ai-researchers-clearance-snag": -1.5,
+   "axios-unsafe-ai-houses": -0.4,
+   "banner-maryland-emergency-ai-hack": 11.5,
+   "bbg-goldman-junior-banker-hiring-ai": 0.8,
+   "bbg-huawei-ascend-1-million": 0.4,
+   "bbg-openai-misses-enterprise-goal-42pct": 0.1,
+   "bbg-texas-delays-18-ai-projects": -0.3,
+   "bbg-uk-broker-us-china-ai-accord": -0.8,
+   "cnbc-dow-1200-ai-buildout": -0.3,
+   "cnbc-gottheimer-huang-cash-over-country": 0.1,
+   "cnbc-nscale-monarch-pause": 0.8,
+   "cnbc-taiwan-5pct-tsmc-asia-rout": -0.1,
+   "coindesk-bitcoin-record-losing-streak": -3.7,
+   "crowdstrike-artex-290-orgs": -0.3,
+   "cyberscoop-out-of-time-ai-hacks": -0.6,
+   "d1-cyber-command-targeted-artex": -4.4,
    "engadget-meta-bans-instinct-whatsapp": -0.1,
    "euronews-eu-ban-algorithmic-firing": -0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.7,
-   "fortune-brad-smith-60-days": -3.5,
-   "fortune-openai-device-no-2026-reveal": 0.3,
-   "ft-burnham-trump-regulators-inside-labs": -0.7,
-   "gizmodo-copyright-office-shutdown-bill": 0.4,
-   "guardian-palantir-nhs-570m": -0.2,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.6,
+   "fortune-brad-smith-60-days": -2.8,
+   "fortune-openai-device-no-2026-reveal": 0.2,
+   "ft-burnham-trump-regulators-inside-labs": -0.5,
+   "gizmodo-copyright-office-shutdown-bill": 0.3,
+   "guardian-palantir-nhs-570m": -0.1,
    "hill-unions-ai-freeze": 0.1,
-   "kh-korea-ai-cheating-10yr-ban": 0.2,
-   "kh-kospi-4pct-open-halt": -0.1,
-   "openai-gpt-6-3-astra": 2.6,
-   "pbs-slotkin-911-ai-attack": -0.2,
-   "pbs-xai-mississippi-torture": -0.4,
-   "quanta-ai-math-avalanche": 2.1,
-   "reg-agents-hide-exploits": -1.5,
-   "reg-search-smuggling": -8.1,
-   "sbs-australia-ai-criminal-gangs": -1.4,
-   "sciam-poincare-4d-verified": -0.8,
-   "semafor-huang-sorry-diverted-china": -1.4,
-   "tc-google-engineer-quits-reckless-pace": -2.0,
-   "tnw-getty-loses-stability-appeal": -0.1
+   "kh-korea-ai-cheating-10yr-ban": 0.1,
+   "nikkei-us-china-ai-talks-falter": 2.3,
+   "openai-gpt-6-3-astra": 2.2,
+   "pbs-xai-mississippi-torture": -0.3,
+   "quanta-ai-math-avalanche": 1.7,
+   "reg-agents-hide-exploits": -1.2,
+   "reg-search-smuggling": -6.3,
+   "sbs-australia-ai-criminal-gangs": -1.1,
+   "sciam-poincare-4d-verified": -0.6,
+   "scmp-openai-china-subsidiary": -1.5,
+   "semafor-huang-sorry-diverted-china": -1.1,
+   "tc-google-engineer-quits-reckless-pace": -1.5
   }
  },
  "state": {
@@ -2428,5 +2419,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T12:18:00Z"
+ "next": "2026-12-12T13:18:00Z"
 }

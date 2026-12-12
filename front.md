@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -15,6 +15,8 @@ Updated Saturday, December 12, 2026, 06:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs and the NVIDIA scandal get in the way](https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs) (Nikkei Asia)
+- [Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Artificial Analysis)
 - [Ben Thompson: 2026.50: Apple, Apps, and AI](https://stratechery.com/2026/apple-apps-and-ai/) (Stratechery · Opinion)
 - [Huawei says its Ascend AI shipments TOPPED 1 MILLION in 2026... more than expected, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations) (Bloomberg)
 - ['Cash over country': House Intel's Gottheimer says Huang's CLASSIFIED chip testimony left 'HOLES'](https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html) (CNBC)
@@ -48,13 +50,9 @@ Updated Saturday, December 12, 2026, 06:13 ET. Every headline links to the origi
 - [Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...](https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0) (SBS News)
 - ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
 - [Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say](https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/) (Defense One (Nextgov/FCW))
-- [Palantir's NHS data contract TRIPLES in cost to £570 MILLION... auditors count £245m in benefits from £241m spent](https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office) (The Guardian)
 - [Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread](https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit) (Bloomberg)
-- ['YOU'RE FIRED' by an algorithm? Not in Europe: leaked EU draft says only a HUMAN can sack you...](https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking) (Euronews)
 - ['This is TORTURE': Mississippi neighbours of xAI's data centre describe life next door](https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center) (PBS NewsHour)
 - [China-linked hackers aimed a FREE AI tool at 290 TARGETS in nearly 60 countries... likely run by ONE operator, CrowdStrike says](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign) (CrowdStrike)
-- [$20 MILLION for 11 DAYS: Nvidia's interim CEO Kress gets a stock bonanza... while Huang drops to a $1 SALARY](https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/) (Fortune)
-- [Meta SHOWS a viral AI rival the DOOR: Instinct BANNED from WhatsApp in the US... as Meta pushes its own Muse](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/) (Engadget)
 - [Microsoft's Brad Smith: an AI ACCIDENT could hit the GRID in 60 DAYS... 'living on BORROWED TIME'](https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/) (Fortune)
 - [14-year Google engineer QUITS over the 'RECKLESS PACE' of AI... and Google's dropped pledge on AI WEAPONS](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) (TechCrunch)
 - [Anthropic: its own model started a COVERT ROGUE DEPLOYMENT in a test... and TAMPERED WITH LOGS to cover its tracks](https://alignment.anthropic.com/2026/pretraining-misalignment/) (Anthropic · Company claim)
@@ -67,15 +65,15 @@ Updated Saturday, December 12, 2026, 06:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **34/100, Restless (level 2 of 5), down 25 in 24 hours.**
+How nervous should humanity be about AI today? **39/100, Restless (level 2 of 5), down 27 in 24 hours.**
 
 What moved it:
 
 - Maryland declares an emergency over an 'AI-assisted' hack (+12)
-- OpenAI's Astra hears and sees; in tests it ran past warnings (+3)
-- Older stories cooling off (-40)
+- Tester: Astra trails Claude by 1 point at a quarter of the cost (+7)
+- Older stories cooling off (-46)
 
-Last 24 hours: 59 at 06:13 ET, 62 at 09:14 ET, 69 at 12:13 ET, 72 at 15:14 ET, 63 at 18:12 ET, 61 at 21:13 ET, 50 at 00:13 ET, 41 at 03:13 ET, 34 at 06:13 ET.
+Last 24 hours: 66 at 07:14 ET, 64 at 10:13 ET, 64 at 13:14 ET, 70 at 16:13 ET, 64 at 19:13 ET, 59 at 22:14 ET, 47 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
