@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:13:04Z",
+ "updated": "2026-12-12T23:12:54Z",
  "stories": [
   {
    "id": "block-ruffing-bitcoin-curve-priority",
@@ -690,47 +690,33 @@
  },
  "meter": {
   "level": 3,
-  "score": 58,
-  "delta": 1,
+  "score": 55,
+  "delta": -3,
   "moves": [
    {
-    "d": 5,
+    "d": -1,
     "why": "Bitcoin cryptographer: the AI labs' code-breaking find makes a NEW...",
     "id": "block-ruffing-bitcoin-curve-priority"
-   },
-   {
-    "d": -2,
-    "why": "OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number...",
-    "id": "openai-erh-schanuel-batch"
-   },
-   {
-    "d": -1,
-    "why": "AI hackers take the bait: one spent 104 MINUTES playing NetHack ins...",
-    "id": "tracebit-agents-play-nethack"
    }
   ],
   "contrib": {
-   "openai-erh-schanuel-batch": 17.7,
-   "openai-abc-conjecture-preprint": 2.1,
    "openai-gpt-6-3-astra": 0.5,
    "banner-maryland-emergency-ai-hack": 0.6,
    "reuters-boss-huang-longteng": 0.3,
-   "aa-gpt-6-3-astra-quarter-cost": 0.5,
-   "cbs-amodei-60-minutes-treason": 0.6,
-   "axios-vance-anti-ai-revolution": 7.8,
-   "cnbc-incident-response-covid": 1.3,
-   "tc-safety-insiders-encode-lawmakers": 2.1,
-   "fortune-ai-debt-bonanza-drying-up": 2.1,
-   "tracebit-agents-play-nethack": 6.9,
-   "block-ruffing-bitcoin-curve-priority": 5.2,
+   "aa-gpt-6-3-astra-quarter-cost": 0.4,
+   "cbs-amodei-60-minutes-treason": 0.5,
+   "axios-vance-anti-ai-revolution": 8.0,
+   "cnbc-incident-response-covid": 1.1,
+   "tc-safety-insiders-encode-lawmakers": 1.7,
+   "fortune-ai-debt-bonanza-drying-up": 1.7,
+   "openai-erh-schanuel-batch": 17.4,
+   "openai-abc-conjecture-preprint": 2.0,
+   "tracebit-agents-play-nethack": 6.4,
+   "block-ruffing-bitcoin-curve-priority": 4.3,
    "fedscoop-trump-memo-ai-cyber-defense": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-05T22:12:59Z",
-    "s": 51
-   },
    {
     "t": "2026-12-05T23:13:15Z",
     "s": 48
@@ -1402,19 +1388,19 @@
    {
     "t": "2026-12-12T22:12:57Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-12T23:12:54Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-12T22:12:57Z",
+  "at": "2026-12-12T23:12:54Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -10,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-05T22:12:59Z",
-     "s": 51
-    },
     {
      "t": "2026-12-05T23:13:15Z",
      "s": 48
@@ -2086,11 +2072,15 @@
     {
      "t": "2026-12-12T22:12:57Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-12T23:12:54Z",
+     "s": 55
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 17,
      "id": "openai-erh-schanuel-batch",
      "text": "OpenAI's machine claims Riemann for every number field"
     },
@@ -2100,70 +2090,65 @@
      "text": "Vance to CEOs: share AI gains or risk a 'revolution'"
     },
     {
-     "d": -36,
+     "d": -33,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aa-gpt-6-3-astra-quarter-cost": -0.2,
-   "axios-vance-anti-ai-revolution": -0.2,
-   "banner-maryland-emergency-ai-hack": -0.1,
-   "block-ruffing-bitcoin-curve-priority": 5.2,
-   "cbs-amodei-60-minutes-treason": -0.2,
-   "cnbc-incident-response-covid": -0.3,
-   "fortune-ai-debt-bonanza-drying-up": -0.5,
-   "nikkei-us-china-ai-talks-falter": -0.1,
-   "openai-abc-conjecture-preprint": -0.3,
-   "openai-erh-schanuel-batch": -1.5,
-   "openai-gpt-6-3-astra": -0.1,
-   "reuters-boss-huang-longteng": -0.1,
-   "tc-safety-insiders-encode-lawmakers": -0.5,
-   "tracebit-agents-play-nethack": -0.9
+   "aa-gpt-6-3-astra-quarter-cost": -0.1,
+   "axios-vance-anti-ai-revolution": 0.2,
+   "block-ruffing-bitcoin-curve-priority": -0.9,
+   "cbs-amodei-60-minutes-treason": -0.1,
+   "cnbc-incident-response-covid": -0.2,
+   "fortune-ai-debt-bonanza-drying-up": -0.4,
+   "openai-abc-conjecture-preprint": -0.1,
+   "openai-erh-schanuel-batch": -0.3,
+   "tc-safety-insiders-encode-lawmakers": -0.4,
+   "tracebit-agents-play-nethack": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": 0.5,
+   "aa-gpt-6-3-astra-quarter-cost": 0.4,
    "anthropic-economists-2028-vastly-more-capable": -2.0,
-   "anthropic-pretraining-rogue-deployment": -0.6,
-   "anthropic-risk-update-self-improvement": -4.6,
+   "anthropic-pretraining-rogue-deployment": -0.5,
+   "anthropic-risk-update-self-improvement": -4.4,
    "ap-passport-hack-altman-harry": -0.3,
-   "axios-ai-researchers-clearance-snag": -0.2,
-   "axios-tom-brown-shares-20m-kids": -0.4,
-   "axios-vance-anti-ai-revolution": 7.8,
-   "banner-maryland-emergency-ai-hack": -8.5,
+   "axios-ai-researchers-clearance-snag": -0.1,
+   "axios-tom-brown-shares-20m-kids": -0.3,
+   "axios-vance-anti-ai-revolution": 8.0,
+   "banner-maryland-emergency-ai-hack": -8.1,
    "bbg-uk-broker-us-china-ai-accord": -0.1,
-   "block-ruffing-bitcoin-curve-priority": 5.2,
-   "cbs-amodei-60-minutes-treason": 0.6,
-   "cnbc-dow-1200-ai-buildout": -0.1,
+   "block-ruffing-bitcoin-curve-priority": 4.3,
+   "cbs-amodei-60-minutes-treason": 0.5,
    "cnbc-gates-cyberattacks-every-week": -0.3,
-   "cnbc-incident-response-covid": 1.3,
-   "cnbc-nscale-monarch-pause": -2.9,
+   "cnbc-incident-response-covid": 1.1,
+   "cnbc-nscale-monarch-pause": -2.8,
+   "coindesk-bitcoin-record-losing-streak": -0.1,
    "crowdstrike-artex-290-orgs": -0.1,
-   "d1-cyber-command-targeted-artex": -1.5,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.6,
-   "fortune-ai-debt-bonanza-drying-up": 2.1,
+   "d1-cyber-command-targeted-artex": -1.4,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.8,
+   "fortune-ai-debt-bonanza-drying-up": 1.7,
    "fortune-ai-rich-bunker-compounds": -0.6,
    "fortune-brad-smith-60-days": -0.9,
-   "guardian-xai-plume-from-space": -1.2,
-   "hill-unions-ai-freeze": -1.6,
+   "guardian-xai-plume-from-space": -1.0,
+   "hill-unions-ai-freeze": -1.4,
    "kjzz-spacex-colossus-3-cochise": -0.3,
-   "nyt-blumenthal-google-schools": -1.5,
-   "openai-abc-conjecture-preprint": 2.1,
-   "openai-erh-schanuel-batch": 17.7,
-   "openai-gpt-6-3-astra": -7.6,
-   "quanta-ai-math-avalanche": -6.4,
-   "reg-agents-hide-exploits": -0.4,
-   "reg-search-smuggling": -2.3,
+   "nyt-blumenthal-google-schools": -1.3,
+   "openai-abc-conjecture-preprint": 2.0,
+   "openai-erh-schanuel-batch": 17.4,
+   "openai-gpt-6-3-astra": -7.3,
+   "quanta-ai-math-avalanche": -6.2,
+   "reg-search-smuggling": -2.2,
    "reuters-boss-huang-longteng": 0.3,
-   "sbs-australia-ai-criminal-gangs": -0.4,
-   "sciam-cryptographers-letter-ai-codebreaking": -3.1,
-   "scmp-openai-china-subsidiary": -0.2,
-   "semafor-lutnick-blame-bessent-nvidia": -1.6,
+   "sbs-australia-ai-criminal-gangs": -0.3,
+   "sciam-cryptographers-letter-ai-codebreaking": -2.6,
+   "scmp-openai-china-subsidiary": -0.1,
+   "semafor-lutnick-blame-bessent-nvidia": -1.4,
    "tc-google-engineer-quits-reckless-pace": -0.5,
-   "tc-safety-insiders-encode-lawmakers": 2.1,
-   "tracebit-agents-play-nethack": 6.9
+   "tc-safety-insiders-encode-lawmakers": 1.7,
+   "tracebit-agents-play-nethack": 6.4
   }
  },
  "state": {
@@ -2314,21 +2299,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:14 ET",
+   "asOf": "18:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47816.0,
-     "chg": 2.38
+     "price": 47514.0,
+     "chg": 1.42
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1463.22,
-     "chg": 1.42
+     "price": 1456.33,
+     "chg": 0.72
     }
    ]
   },
@@ -2436,8 +2421,18 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:14 ET",
+   "asOf": "18:16 ET",
    "items": [
+    {
+     "key": "pm:which-math-problems-will-ai-solve-in-2026",
+     "q": "Which math problems will AI labs announce solving in 2026?",
+     "lead": "Riemann Hypothesis",
+     "p": 98,
+     "chg": 77,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+     "v24": 193653
+    },
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
@@ -2446,41 +2441,31 @@
      "chg": 8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 385864
-    },
-    {
-     "key": "pm:which-company-has-best-ai-model-end-of-2026",
-     "q": "Which company has best AI model end of 2026?",
-     "lead": "Google",
-     "p": 86,
-     "chg": 0,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-     "v24": 127589
+     "v24": 102213
     },
     {
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
      "p": 75,
-     "chg": -6,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
-     "v24": 91582
+     "v24": 78730
     },
     {
-     "key": "pm:largest-company-end-of-december-2026",
-     "q": "Largest Company end of December 2026?",
-     "lead": "Apple",
-     "p": 99,
-     "chg": 0,
+     "key": "pm:which-company-has-best-ai-model-end-of-2026",
+     "q": "Which company has best AI model end of 2026?",
+     "lead": "Google",
+     "p": 86,
+     "chg": -1,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-     "v24": 43292
+     "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+     "v24": 77759
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T23:18:00Z"
+ "next": "2026-12-13T00:18:00Z"
 }
