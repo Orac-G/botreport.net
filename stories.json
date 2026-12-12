@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-12T18:14:07Z",
+ "updated": "2026-12-12T19:16:20Z",
  "stories": [
+  {
+   "id": "openai-abc-conjecture-preprint",
+   "cat": "tech",
+   "h": "OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED",
+   "src": "OpenAI (preprint)",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "t": "2026-12-12T19:11:37Z",
+   "label": "Preprint",
+   "red": true,
+   "top": true,
+   "group": "ai-math-december",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50867875",
+    "comments": 139
+   },
+   "tldr": "OpenAI posted an 82-page manuscript, dated Dec. 11, claiming a proof of the abc conjecture with an explicit bound; its repository says such results come from an unreleased internal model. It is not peer reviewed, and the paper says it was done independently of Anthropic researcher Levent Alp\u00f6ge's claim.",
+   "card": "OpenAI's machine claims the abc conjecture: 82 pages, unchecked",
+   "added": "2026-12-12T19:16:42Z"
+  },
   {
    "id": "tc-safety-insiders-encode-lawmakers",
    "cat": "politics",
@@ -207,7 +226,6 @@
    "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
    "t": "2026-12-12T01:11:58Z",
    "red": true,
-   "top": true,
    "group": "huang-hearing",
    "img": {
     "src": "img/jensen-huang.jpg",
@@ -217,7 +235,8 @@
    },
    "tldr": "Nvidia's quarterly filing says its board got assurances 'through outside legal counsel' from 'senior White House staff' before reinstating Jensen Huang, and discloses a DOJ investigation that includes Huang's actions, CNBC reports. Rep. Maxine Waters on Friday asked the SEC to confirm whether it is investigating the reinstatement.",
    "card": "Nvidia filing: White House staff vouched for Huang's return",
-   "added": "2026-12-12T01:16:41Z"
+   "added": "2026-12-12T01:16:41Z",
+   "col": 0
   },
   {
    "id": "bbg-openai-misses-enterprise-goal-42pct",
@@ -496,7 +515,7 @@
    "t": "2026-12-11T09:11:39Z",
    "group": "uk-ai-broker",
    "tldr": "The UK is engaging American and Chinese officials in an attempt to broker an agreement on AI safety soon in the new year, Bloomberg reports. The deal would involve deep independent access to their technology.",
-   "col": 0,
+   "col": 1,
    "card": "UK seeks a US-China AI safety deal in the new year",
    "added": "2026-12-11T09:13:37Z"
   },
@@ -508,7 +527,7 @@
    "url": "https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7",
    "t": "2026-12-11T07:11:41Z",
    "tldr": "Prime Minister Andy Burnham aims to win Donald Trump's support for regulators inside AI labs, the Financial Times reports. He is keen to push so-called embedded evaluations as he starts trying to broker an agreement at next week's G20 summit.",
-   "col": 0,
+   "col": 1,
    "card": "Burnham wants Trump to back regulators inside the AI labs",
    "added": "2026-12-11T07:13:28Z",
    "group": "uk-ai-broker"
@@ -592,19 +611,6 @@
    "added": "2026-12-10T20:13:56Z"
   },
   {
-   "id": "op-zvi-mowshowitz-12111815",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
-   "t": "2026-12-11T18:15:46Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "tldr": "Zvi Mowshowitz argues that warnings from AI insiders, from a former Anthropic employee to Microsoft, are growing more urgent. He says Daniela Amodei's downplaying of existential risk is misleading, and that gaps between Anthropic's safety talk and its actions reveal its real priorities.",
-   "added": "2026-12-11T19:14:29Z"
-  },
-  {
    "id": "op-ben-thompson-12120515",
    "cat": "tech",
    "h": "Ben Thompson: 2026.50: Apple, Apps, and AI",
@@ -640,61 +646,66 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-12T15:13:42Z"
+  },
+  {
+   "id": "op-dylan-patel-12121815",
+   "cat": "tech",
+   "h": "Dylan Patel: Is the US Running Out of People to Build Datacenters?",
+   "src": "SemiAnalysis",
+   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+   "t": "2026-12-12T18:15:34Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "tldr": "Dylan Patel argues the US has enough skilled workers for the data centre buildout, but shortages are local, so the problem is getting workers to the right sites. He estimates electrician demand peaks near 160,000 against about 260,000 available, and says pay plus housing and apprenticeships can close the gap.",
+   "added": "2026-12-12T19:16:42Z"
   }
  ],
  "quote": {
-  "text": "I think a real doomsday scenario would be something like, everything's broken and we actually don't know how to fix it. That would be really bad, but it's not at all clear that we're not in that situation right now.",
-  "who": "Paul Grubbs, University of Michigan cryptographer, to ABC News, on AI finding weaknesses in the cryptography that protects the internet",
-  "url": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864",
-  "day": "2026-12-11"
+  "text": "if we don't believe that we can build the next generation of AI models \u2026 without it running rogue and going out of control, we shouldn't build it.",
+  "who": "Dario Amodei, Anthropic CEO, in a 60 Minutes preview, on whether AI companies should keep building ever more powerful models",
+  "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
+  "day": "2026-12-12"
  },
  "meter": {
   "level": 3,
-  "score": 45,
-  "delta": 6,
+  "score": 55,
+  "delta": 10,
   "moves": [
    {
-    "d": -9,
-    "why": "Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at lea...",
-    "id": "banner-maryland-emergency-ai-hack"
+    "d": 20,
+    "why": "OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT...",
+    "id": "openai-abc-conjecture-preprint"
    },
    {
-    "d": 8,
+    "d": -2,
     "why": "Vance to warn the world's most powerful CEOs: SHARE AI gains with w...",
     "id": "axios-vance-anti-ai-revolution"
    },
    {
-    "d": 6,
+    "d": -2,
     "why": "The AI borrowing binge hits a WALL: hyperscaler bond sales all but...",
     "id": "fortune-ai-debt-bonanza-drying-up"
    }
   ],
   "contrib": {
-   "cnbc-nscale-monarch-pause": 0.4,
-   "quanta-ai-math-avalanche": 0.8,
-   "openai-gpt-6-3-astra": 1.0,
-   "banner-maryland-emergency-ai-hack": 1.2,
+   "openai-abc-conjecture-preprint": 19.9,
+   "quanta-ai-math-avalanche": 0.2,
+   "openai-gpt-6-3-astra": 0.8,
+   "banner-maryland-emergency-ai-hack": 0.9,
    "bbg-huawei-ascend-1-million": 0.1,
-   "reuters-boss-huang-longteng": 1.0,
+   "reuters-boss-huang-longteng": 0.7,
    "nikkei-us-china-ai-talks-falter": 0.1,
-   "aa-gpt-6-3-astra-quarter-cost": 1.6,
-   "cbs-amodei-60-minutes-treason": 2.0,
-   "axios-vance-anti-ai-revolution": 10.9,
-   "cnbc-incident-response-covid": 3.9,
-   "tc-safety-insiders-encode-lawmakers": 6.2,
-   "fortune-ai-debt-bonanza-drying-up": 6.2,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.3
+   "aa-gpt-6-3-astra-quarter-cost": 1.1,
+   "cbs-amodei-60-minutes-treason": 1.3,
+   "axios-vance-anti-ai-revolution": 9.0,
+   "cnbc-incident-response-covid": 2.7,
+   "tc-safety-insiders-encode-lawmakers": 4.3,
+   "fortune-ai-debt-bonanza-drying-up": 4.3,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-05T18:14:23Z",
-    "s": 60
-   },
-   {
-    "t": "2026-12-05T19:15:02Z",
-    "s": 57
-   },
    {
     "t": "2026-12-05T20:13:14Z",
     "s": 55
@@ -1362,23 +1373,19 @@
    {
     "t": "2026-12-12T18:14:07Z",
     "s": 45
+   },
+   {
+    "t": "2026-12-12T19:16:20Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-12T18:14:07Z",
+  "at": "2026-12-12T19:16:20Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -19,
+   "delta": -13,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-05T18:14:23Z",
-     "s": 60
-    },
-    {
-     "t": "2026-12-05T19:15:02Z",
-     "s": 57
-    },
     {
      "t": "2026-12-05T20:13:14Z",
      "s": 55
@@ -2046,84 +2053,87 @@
     {
      "t": "2026-12-12T18:14:07Z",
      "s": 45
+    },
+    {
+     "t": "2026-12-12T19:16:20Z",
+     "s": 55
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 20,
+     "id": "openai-abc-conjecture-preprint",
+     "text": "OpenAI's machine claims the abc conjecture: 82 pages, unchecked"
+    },
+    {
+     "d": 9,
      "id": "axios-vance-anti-ai-revolution",
      "text": "Vance to CEOs: share AI gains or risk a 'revolution'"
     },
     {
-     "d": 6,
-     "id": "fortune-ai-debt-bonanza-drying-up",
-     "text": "AI's bond binge stalls as the Fed hikes, Fortune says"
-    },
-    {
-     "d": -36,
+     "d": -42,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "aa-gpt-6-3-astra-quarter-cost": -0.5,
-   "anthropic-risk-update-self-improvement": -0.7,
-   "axios-vance-anti-ai-revolution": 7.5,
-   "banner-maryland-emergency-ai-hack": -9.2,
-   "bbg-goldman-junior-banker-hiring-ai": -0.3,
+   "axios-vance-anti-ai-revolution": -1.9,
+   "banner-maryland-emergency-ai-hack": -0.3,
    "cbs-amodei-60-minutes-treason": -0.7,
-   "cnbc-incident-response-covid": -1.5,
+   "cnbc-incident-response-covid": -1.2,
+   "cnbc-nscale-monarch-pause": -0.4,
    "fedscoop-trump-memo-ai-cyber-defense": 0.1,
-   "fortune-ai-debt-bonanza-drying-up": 6.2,
-   "gizmodo-copyright-office-shutdown-bill": -0.1,
-   "nikkei-us-china-ai-talks-falter": -0.1,
+   "fortune-ai-debt-bonanza-drying-up": -1.9,
+   "openai-abc-conjecture-preprint": 19.9,
    "openai-gpt-6-3-astra": -0.2,
-   "quanta-ai-math-avalanche": -0.2,
-   "reuters-boss-huang-longteng": -0.4,
-   "tc-safety-insiders-encode-lawmakers": 6.2
+   "quanta-ai-math-avalanche": -0.6,
+   "reuters-boss-huang-longteng": -0.3,
+   "tc-safety-insiders-encode-lawmakers": -1.9
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": 1.6,
-   "anthropic-claude-dwarf-planet": -0.5,
-   "anthropic-economists-2028-vastly-more-capable": -3.2,
-   "anthropic-pretraining-rogue-deployment": -0.9,
-   "anthropic-risk-update-self-improvement": -7.2,
-   "ap-passport-hack-altman-harry": -0.8,
-   "axios-ai-researchers-clearance-snag": -0.4,
-   "axios-tom-brown-shares-20m-kids": -1.0,
-   "axios-vance-anti-ai-revolution": 10.9,
-   "banner-maryland-emergency-ai-hack": 1.2,
+   "aa-gpt-6-3-astra-quarter-cost": 1.1,
+   "anthropic-claude-dwarf-planet": -0.4,
+   "anthropic-economists-2028-vastly-more-capable": -2.7,
+   "anthropic-pretraining-rogue-deployment": -0.8,
+   "anthropic-risk-update-self-improvement": -6.2,
+   "ap-passport-hack-altman-harry": -0.6,
+   "axios-ai-researchers-clearance-snag": -0.3,
+   "axios-tom-brown-shares-20m-kids": -0.8,
+   "axios-vance-anti-ai-revolution": 9.0,
+   "banner-maryland-emergency-ai-hack": 0.9,
    "bbg-huawei-ascend-1-million": 0.1,
    "bbg-uk-broker-us-china-ai-accord": -0.2,
-   "cbs-amodei-60-minutes-treason": 2.0,
+   "cbs-amodei-60-minutes-treason": 1.3,
    "cnbc-dow-1200-ai-buildout": -0.1,
-   "cnbc-gates-cyberattacks-every-week": -3.0,
-   "cnbc-incident-response-covid": 3.9,
-   "cnbc-nscale-monarch-pause": -4.1,
+   "cnbc-gates-cyberattacks-every-week": -2.3,
+   "cnbc-incident-response-covid": 2.7,
+   "cnbc-nscale-monarch-pause": -3.9,
    "coindesk-bitcoin-record-losing-streak": -0.2,
-   "crowdstrike-artex-290-orgs": -0.2,
-   "d1-cyber-command-targeted-artex": -2.3,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.3,
-   "fortune-ai-debt-bonanza-drying-up": 6.2,
-   "fortune-ai-rich-bunker-compounds": -1.6,
-   "fortune-brad-smith-60-days": -1.4,
+   "crowdstrike-artex-290-orgs": -0.1,
+   "d1-cyber-command-targeted-artex": -1.9,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.2,
+   "fortune-ai-debt-bonanza-drying-up": 4.3,
+   "fortune-ai-rich-bunker-compounds": -1.2,
+   "fortune-brad-smith-60-days": -1.2,
    "ft-burnham-trump-regulators-inside-labs": -0.1,
-   "guardian-xai-plume-from-space": -3.0,
-   "kjzz-spacex-colossus-3-cochise": -0.8,
+   "guardian-xai-plume-from-space": -2.3,
+   "kjzz-spacex-colossus-3-cochise": -0.6,
    "nikkei-us-china-ai-talks-falter": 0.1,
-   "nyt-blumenthal-google-schools": -3.8,
-   "openai-gpt-6-3-astra": 1.0,
-   "quanta-ai-math-avalanche": -9.2,
-   "reg-agents-hide-exploits": -0.6,
-   "reg-search-smuggling": -3.6,
-   "reuters-boss-huang-longteng": 1.0,
-   "sbs-australia-ai-criminal-gangs": -0.6,
-   "scmp-openai-china-subsidiary": -0.4,
+   "nyt-blumenthal-google-schools": -2.9,
+   "openai-abc-conjecture-preprint": 19.9,
+   "openai-gpt-6-3-astra": -10.0,
+   "quanta-ai-math-avalanche": -8.4,
+   "reg-agents-hide-exploits": -0.5,
+   "reg-search-smuggling": -3.1,
+   "reuters-boss-huang-longteng": 0.7,
+   "sbs-australia-ai-criminal-gangs": -0.5,
+   "scmp-openai-china-subsidiary": -0.3,
    "semafor-huang-sorry-diverted-china": -0.1,
-   "tc-google-engineer-quits-reckless-pace": -0.8,
-   "tc-safety-insiders-encode-lawmakers": 6.2
+   "tc-google-engineer-quits-reckless-pace": -0.7,
+   "tc-safety-insiders-encode-lawmakers": 4.3
   }
  },
  "state": {
@@ -2274,21 +2284,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:13 ET",
+   "asOf": "14:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47837.0,
-     "chg": 1.99
+     "price": 47710.0,
+     "chg": 1.92
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1462.88,
-     "chg": 1.16
+     "price": 1460.42,
+     "chg": 0.97
     }
    ]
   },
@@ -2396,14 +2406,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:13 ET",
+   "asOf": "14:16 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 44,
-     "chg": -2,
+     "chg": 6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 385864
@@ -2422,8 +2432,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 78,
-     "chg": 4,
+     "p": 76,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 91582
@@ -2442,5 +2452,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-12T19:18:00Z"
+ "next": "2026-12-12T20:18:00Z"
 }

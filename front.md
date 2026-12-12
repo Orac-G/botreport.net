@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Saturday, December 12, 2026, 13:14 ET. Every headline links to the origi
 
 ## Top stories
 
+- [OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 - ['Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html) (CNBC)
 - ['TREASON against the human race'? Amodei tells 60 Minutes he WORRIES others in AI could...](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/) (CBS News)
 - [Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Artificial Analysis)
-- [Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Dylan Patel: Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) (SemiAnalysis · Opinion)
 - [Ex-Anthropic insider: the lab is 'INTENTIONALLY RACING toward recursive self-improvement'... he and ex-OpenAI staff turn to LAWMAKERS](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
 - [The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes... Apollo warns capex may have to SLOW](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) (Fortune · Analysis)
 - [Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for MONTHS after quitting...](https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters)
@@ -29,6 +30,7 @@ Updated Saturday, December 12, 2026, 13:14 ET. Every headline links to the origi
 - [Shutdown deal hands Trump the pick of America's COPYRIGHT CHIEF... the office that doubted AI's 'FAIR USE'](https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049) (Gizmodo)
 - [Goldman weighs cutting junior-banker hiring by AT LEAST 10% as AI agents do the GRUNT WORK, Bloomberg says](https://bloomberg.com/news/articles/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold) (Bloomberg)
 - [No Jony Ive gadget this year: OpenAI SCRAPS its 2026 reveal... Altman asks reporters NOT TO WRITE about leaks](https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/) (Fortune)
+- [Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (CNBC)
 - [OpenAI MISSES its enterprise sales goal by 42%... and lags its Q4 targets across KEY parts of the business, WSJ says](https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says) (Bloomberg)
 - [Trump orders agencies to use AI for cyber defence 'WHEREVER POSSIBLE'... and eyes GRANT leverage over states](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/) (FedScoop)
 - [Cabinet BLAME GAME over Nvidia's China chips: Lutnick eyes BESSENT, Semafor says... Treasury: 'IMPOSSIBLE'](https://www.semafor.com/article/12/11/2026/lutnicks-bid-to-blame-bessent-on-nvidia-faces-hurdles) (Semafor)
@@ -36,7 +38,6 @@ Updated Saturday, December 12, 2026, 13:14 ET. Every headline links to the origi
 - [Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit](https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY) (The Baltimore Banner)
 - [Code-breakers push back: DOZENS of security experts say Anthropic and OpenAI's anti-hacking BLOCKS make the internet LESS safe](https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) (Scientific American)
 - [OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS](https://openai.com/index/introducing-gpt-6-3-astra/) (OpenAI · Company claim)
-- [Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences](https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences) (Zvi Mowshowitz · Opinion)
 - [Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'](https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/) (Fortune)
 - ['An ALIEN ORACLE': AI's math avalanche adds an ABC CONJECTURE claim... and an ANONYMOUS 4.5 MILLION-line proof](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine · Analysis)
 - [Blumenthal wants Google PROBED: did it use its grip on SCHOOLS to push its AI into CLASSROOMS?](https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html) (New York Times)
@@ -62,20 +63,20 @@ Updated Saturday, December 12, 2026, 13:14 ET. Every headline links to the origi
 
 ## Quote of the Day
 
-> “I think a real doomsday scenario would be something like, everything's broken and we actually don't know how to fix it. That would be really bad, but it's not at all clear that we're not in that situation right now.”
-> — Paul Grubbs, University of Michigan cryptographer, to ABC News, on AI finding weaknesses in the cryptography that protects the internet ([source](https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864))
+> “if we don't believe that we can build the next generation of AI models … without it running rogue and going out of control, we shouldn't build it.”
+> — Dario Amodei, Anthropic CEO, in a 60 Minutes preview, on whether AI companies should keep building ever more powerful models ([source](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **45/100, Uneasy (level 3 of 5), down 19 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
 
 What moved it:
 
-- Vance to CEOs: share AI gains or risk a 'revolution' (+11)
-- AI's bond binge stalls as the Fed hikes, Fortune says (+6)
-- Older stories cooling off (-36)
+- OpenAI's machine claims the abc conjecture: 82 pages, unchecked (+20)
+- Vance to CEOs: share AI gains or risk a 'revolution' (+9)
+- Older stories cooling off (-42)
 
-Last 24 hours: 64 at 13:14 ET, 70 at 16:13 ET, 64 at 19:13 ET, 59 at 22:14 ET, 47 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 47 at 10:13 ET, 45 at 13:14 ET.
+Last 24 hours: 68 at 17:13 ET, 62 at 20:14 ET, 51 at 23:12 ET, 43 at 02:14 ET, 36 at 05:13 ET, 42 at 08:13 ET, 48 at 11:15 ET, 55 at 14:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

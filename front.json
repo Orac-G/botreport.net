@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-12T18:14:07Z",
- "nextUpdate": "2026-12-12T19:18:00Z",
+ "updated": "2026-12-12T19:16:20Z",
+ "nextUpdate": "2026-12-12T20:18:00Z",
  "lead": [
   {
    "headline": "Vance to warn the world's most powerful CEOs: SHARE AI gains with workers... or risk a 'REVOLUTION': Axios: in Miami before the G20, he'll urge CEOs to give frontline workers ownership stakes... and he rejects universal basic income",
@@ -15,6 +15,18 @@
   }
  ],
  "topLinks": [
+  {
+   "headline": "OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED",
+   "source": "OpenAI (preprint)",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "found": "2026-12-12T19:11:37Z",
+   "section": "tech",
+   "label": "Preprint",
+   "hackerNews": {
+    "url": "https://news.ycombinator.com/item?id=50867875",
+    "comments": 139
+   }
+  },
   {
    "headline": "'Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...",
    "source": "CNBC",
@@ -39,16 +51,17 @@
     "url": "https://news.ycombinator.com/item?id=50859326",
     "comments": 196
    }
-  },
-  {
-   "headline": "Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-   "found": "2026-12-12T01:11:58Z",
-   "section": "politics"
   }
  ],
  "stories": [
+  {
+   "headline": "Dylan Patel: Is the US Running Out of People to Build Datacenters?",
+   "source": "SemiAnalysis",
+   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+   "found": "2026-12-12T18:15:34Z",
+   "section": "tech",
+   "label": "Opinion"
+  },
   {
    "headline": "Ex-Anthropic insider: the lab is 'INTENTIONALLY RACING toward recursive self-improvement'... he and ex-OpenAI staff turn to LAWMAKERS",
    "source": "TechCrunch",
@@ -138,6 +151,13 @@
    "section": "business"
   },
   {
+   "headline": "Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "found": "2026-12-12T01:11:58Z",
+   "section": "politics"
+  },
+  {
    "headline": "OpenAI MISSES its enterprise sales goal by 42%... and lags its Q4 targets across KEY parts of the business, WSJ says",
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
@@ -186,14 +206,6 @@
    "found": "2026-12-11T19:11:51Z",
    "section": "tech",
    "label": "Company claim"
-  },
-  {
-   "headline": "Zvi Mowshowitz: Pivots, Warnings and Revealed Preferences",
-   "source": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
-   "found": "2026-12-11T18:15:46Z",
-   "section": "tech",
-   "label": "Opinion"
   },
   {
    "headline": "Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'",
@@ -356,67 +368,63 @@
   }
  ],
  "quoteOfTheDay": {
-  "text": "I think a real doomsday scenario would be something like, everything's broken and we actually don't know how to fix it. That would be really bad, but it's not at all clear that we're not in that situation right now.",
-  "who": "Paul Grubbs, University of Michigan cryptographer, to ABC News, on AI finding weaknesses in the cryptography that protects the internet",
-  "url": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864"
+  "text": "if we don't believe that we can build the next generation of AI models … without it running rogue and going out of control, we shouldn't build it.",
+  "who": "Dario Amodei, Anthropic CEO, in a 60 Minutes preview, on whether AI companies should keep building ever more powerful models",
+  "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/"
  },
  "skynetOMeter": {
-  "score": 45,
+  "score": 55,
   "outOf": 100,
   "level": 3,
   "levelName": "Uneasy",
-  "change": -19,
+  "change": -13,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 11,
+    "points": 20,
+    "story": "OpenAI's machine claims the abc conjecture: 82 pages, unchecked"
+   },
+   {
+    "points": 9,
     "story": "Vance to CEOs: share AI gains or risk a 'revolution'"
    },
    {
-    "points": 6,
-    "story": "AI's bond binge stalls as the Fed hikes, Fortune says"
-   },
-   {
-    "points": -36,
+    "points": -42,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-11T18:14:15Z",
-    "score": 64
+    "t": "2026-12-11T22:13:33Z",
+    "score": 68
    },
    {
-    "t": "2026-12-11T21:13:26Z",
-    "score": 70
+    "t": "2026-12-12T01:14:03Z",
+    "score": 62
    },
    {
-    "t": "2026-12-12T00:13:36Z",
-    "score": 64
+    "t": "2026-12-12T04:12:49Z",
+    "score": 51
    },
    {
-    "t": "2026-12-12T03:14:01Z",
-    "score": 59
+    "t": "2026-12-12T07:14:05Z",
+    "score": 43
    },
    {
-    "t": "2026-12-12T06:13:14Z",
-    "score": 47
+    "t": "2026-12-12T10:13:02Z",
+    "score": 36
    },
    {
-    "t": "2026-12-12T09:12:58Z",
-    "score": 38
+    "t": "2026-12-12T13:13:15Z",
+    "score": 42
    },
    {
-    "t": "2026-12-12T12:14:34Z",
-    "score": 39
+    "t": "2026-12-12T16:15:02Z",
+    "score": 48
    },
    {
-    "t": "2026-12-12T15:13:37Z",
-    "score": 47
-   },
-   {
-    "t": "2026-12-12T18:14:07Z",
-    "score": 45
+    "t": "2026-12-12T19:16:20Z",
+    "score": 55
    }
   ],
   "question": "How nervous should humanity be about AI today?",
