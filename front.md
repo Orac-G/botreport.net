@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 11:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -68,15 +68,15 @@ Updated Saturday, December 12, 2026, 11:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **48/100, Uneasy (level 3 of 5), down 18 in 24 hours.**
+How nervous should humanity be about AI today? **39/100, Restless (level 2 of 5), down 30 in 24 hours.**
 
 What moved it:
 
-- Vance to CEOs: share AI gains or risk a 'revolution' (+12)
-- Maryland declares an emergency over an 'AI-assisted' hack (+9)
-- Older stories cooling off (-39)
+- Maryland declares an emergency over an 'AI-assisted' hack (+10)
+- AI hacks: 'incident response's COVID,' says Sophos VP (+5)
+- Older stories cooling off (-45)
 
-Last 24 hours: 68 at 14:14 ET, 68 at 17:13 ET, 62 at 20:14 ET, 51 at 23:12 ET, 43 at 02:14 ET, 36 at 05:13 ET, 42 at 08:13 ET, 48 at 11:15 ET.
+Last 24 hours: 69 at 12:13 ET, 72 at 15:14 ET, 63 at 18:12 ET, 61 at 21:13 ET, 50 at 00:13 ET, 41 at 03:13 ET, 34 at 06:13 ET, 49 at 09:13 ET, 39 at 12:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
