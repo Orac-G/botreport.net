@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:13:26Z",
+ "updated": "2026-12-13T17:12:52Z",
  "stories": [
   {
    "id": "nbc-kennedy-rubio-bessent-nvidia",
@@ -636,9 +636,9 @@
   "day": "2026-12-12"
  },
  "meter": {
-  "level": 3,
-  "score": 40,
-  "delta": -3,
+  "level": 2,
+  "score": 38,
+  "delta": -2,
   "moves": [
    {
     "d": -1,
@@ -652,23 +652,18 @@
    }
   ],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 10.9,
+   "sciam-math-war-openai-anthropic": 11.0,
    "mit-lean-check-openai-riemann": 0.4,
    "openai-erh-schanuel-batch": 0.2,
    "openai-abc-conjecture-preprint": 0.1,
-   "tracebit-agents-play-nethack": 1.1,
-   "abc-albanese-g20-ai-accelerant": 0.1,
-   "aljazeera-grok-deepfakes-arab-women": 4.2,
-   "fortune-gptzero-ai-op-eds": 1.4,
-   "nbc-kennedy-rubio-bessent-nvidia": 1.8,
-   "physicstoday-theory-ai-existential-crisis": 9.9
+   "tracebit-agents-play-nethack": 1.0,
+   "aljazeera-grok-deepfakes-arab-women": 3.4,
+   "fortune-gptzero-ai-op-eds": 1.1,
+   "nbc-kennedy-rubio-bessent-nvidia": 1.4,
+   "physicstoday-theory-ai-existential-crisis": 9.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T16:13:53Z",
-    "s": 47
-   },
    {
     "t": "2026-12-06T17:14:12Z",
     "s": 46
@@ -1340,19 +1335,19 @@
    {
     "t": "2026-12-13T16:13:26Z",
     "s": 40
+   },
+   {
+    "t": "2026-12-13T17:12:52Z",
+    "s": 38
    }
   ],
-  "at": "2026-12-13T16:13:26Z",
+  "at": "2026-12-13T17:12:52Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T16:13:53Z",
-     "s": 47
-    },
     {
      "t": "2026-12-06T17:14:12Z",
      "s": 46
@@ -2024,6 +2019,10 @@
     {
      "t": "2026-12-13T16:13:26Z",
      "s": 40
+    },
+    {
+     "t": "2026-12-13T17:12:52Z",
+     "s": 38
     }
    ],
    "drivers": [
@@ -2033,55 +2032,52 @@
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
     {
-     "d": 10,
+     "d": 9,
      "id": "physicstoday-theory-ai-existential-crisis",
      "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
     },
     {
-     "d": -29,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-grok-deepfakes-arab-women": -0.9,
+   "abc-albanese-g20-ai-accelerant": -0.1,
+   "aljazeera-grok-deepfakes-arab-women": -0.8,
    "fortune-gptzero-ai-op-eds": -0.3,
-   "mit-lean-check-openai-riemann": -0.1,
    "nbc-kennedy-rubio-bessent-nvidia": -0.4,
-   "physicstoday-theory-ai-existential-crisis": -0.9,
+   "physicstoday-theory-ai-existential-crisis": -0.8,
    "sciam-math-war-openai-anthropic": 0.1,
    "tracebit-agents-play-nethack": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -2.8,
-   "abc-albanese-g20-ai-accelerant": 0.1,
-   "aljazeera-grok-deepfakes-arab-women": 4.2,
+   "aa-gpt-6-3-astra-quarter-cost": -2.3,
+   "aljazeera-grok-deepfakes-arab-women": 3.4,
    "anthropic-risk-update-self-improvement": -0.8,
-   "axios-vance-anti-ai-revolution": -4.4,
-   "banner-maryland-emergency-ai-hack": -1.6,
+   "axios-vance-anti-ai-revolution": -3.6,
+   "banner-maryland-emergency-ai-hack": -1.5,
    "bbg-goldman-junior-banker-hiring-ai": -0.3,
    "bbg-huawei-ascend-1-million": -0.2,
-   "cbs-amodei-60-minutes-treason": -3.5,
-   "cnbc-incident-response-covid": -7.0,
+   "cbs-amodei-60-minutes-treason": -2.9,
+   "cnbc-incident-response-covid": -5.8,
    "cnbc-nscale-monarch-pause": -0.5,
    "fedscoop-trump-memo-ai-cyber-defense": 0.4,
-   "fortune-gptzero-ai-op-eds": 1.4,
-   "fortune-openai-device-no-2026-reveal": -0.1,
+   "fortune-gptzero-ai-op-eds": 1.1,
    "gizmodo-copyright-office-shutdown-bill": -0.1,
    "mit-lean-check-openai-riemann": 0.4,
-   "nbc-kennedy-rubio-bessent-nvidia": 1.8,
+   "nbc-kennedy-rubio-bessent-nvidia": 1.4,
    "nikkei-us-china-ai-talks-falter": -0.2,
    "openai-abc-conjecture-preprint": 0.1,
    "openai-erh-schanuel-batch": 0.2,
-   "openai-gpt-6-3-astra": -1.4,
-   "physicstoday-theory-ai-existential-crisis": 9.9,
+   "openai-gpt-6-3-astra": -1.3,
+   "physicstoday-theory-ai-existential-crisis": 9.1,
    "quanta-ai-math-avalanche": -1.1,
-   "reg-search-smuggling": -0.4,
-   "reuters-boss-huang-longteng": -1.9,
-   "sciam-math-war-openai-anthropic": 10.9,
-   "tracebit-agents-play-nethack": 1.1
+   "reuters-boss-huang-longteng": -1.5,
+   "sciam-math-war-openai-anthropic": 11.0,
+   "tracebit-agents-play-nethack": 1.0
   }
  },
  "state": {
@@ -2232,21 +2228,21 @@
    ]
   },
   "crypto": {
-   "asOf": "10:14 ET",
+   "asOf": "12:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47996.0,
-     "chg": -0.22
+     "price": 47623.0,
+     "chg": -0.4
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1484.42,
-     "chg": 0.71
+     "price": 1468.97,
+     "chg": 0.43
     }
    ]
   },
@@ -2354,12 +2350,12 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "10:14 ET",
+   "asOf": "12:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Hodge Conjecture",
+     "lead": "Strong Goldbach Conjecture",
      "p": 5,
      "chg": 3,
      "src": "Polymarket",
@@ -2371,7 +2367,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 40,
-     "chg": -5,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 102213
@@ -2380,8 +2376,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 76,
-     "chg": -1,
+     "p": 75,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 78730
@@ -2391,7 +2387,7 @@
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 88,
-     "chg": 2,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 77759
@@ -2400,5 +2396,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T17:18:00Z"
+ "next": "2026-12-13T18:18:00Z"
 }
