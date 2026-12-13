@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:12:58Z",
+ "updated": "2026-12-13T11:13:25Z",
  "stories": [
   {
    "id": "abc-albanese-g20-ai-accelerant",
@@ -349,7 +349,7 @@
    "red": true,
    "group": "openai-revenue",
    "tldr": "OpenAI has lagged on fourth-quarter revenue goals for many key parts of its business, including missing its enterprise product's sales target by 42%, the Wall Street Journal reported, according to Bloomberg.",
-   "col": 0,
+   "col": 1,
    "card": "OpenAI misses its enterprise sales goal by 42%, WSJ says",
    "added": "2026-12-12T00:13:42Z"
   },
@@ -567,36 +567,6 @@
    "added": "2026-12-11T13:13:45Z"
   },
   {
-   "id": "coindesk-bitcoin-record-losing-streak",
-   "cat": "business",
-   "h": "Bitcoin nears a RECORD losing streak: NINE straight weeks, 46% GONE... as AI-found crypto flaws and the AI sell-off weigh",
-   "src": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
-   "t": "2026-12-11T11:11:46Z",
-   "saga": "ai-financing",
-   "tldr": "Bitcoin has fallen for nine straight weeks, losing about 46% of its value, and a Sunday close below $46,492 would set a record 10th weekly loss, CoinDesk reports. It cites the AI tech sell-off and disclosures from OpenAI and Anthropic that their models found weaknesses in internet cryptography.",
-   "col": 1,
-   "card": "Bitcoin's nine-week slide nears a record: 46% gone",
-   "added": "2026-12-11T11:13:43Z"
-  },
-  {
-   "id": "reg-search-smuggling",
-   "cat": "tech",
-   "h": "'SEARCH SMUGGLING': OpenAI, Anthropic and Google models GUESS first... then hunt for sources that agree, researcher finds",
-   "src": "The Register",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
-   "t": "2026-12-11T11:11:46Z",
-   "label": "Not yet verified",
-   "tldr": "Wharton fellow Dan Shapiro tested 11 Anthropic, OpenAI and Google models over 1,075 runs and says more than half of agent runs seeded web searches with a guessed answer, The Register reports. He says larger models were no better, and that having the model read his post fixed it.",
-   "col": 1,
-   "card": "Researcher: AI models guess first, then find sources to agree",
-   "added": "2026-12-11T11:13:43Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50863065",
-    "comments": 203
-   }
-  },
-  {
    "id": "int-63e9e78e",
    "cat": "tech",
    "h": "~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION",
@@ -666,26 +636,22 @@
   "day": "2026-12-12"
  },
  "meter": {
-  "level": 2,
-  "score": 20,
-  "delta": -2,
+  "level": 1,
+  "score": 19,
+  "delta": -1,
   "moves": [],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 4.8,
-   "mit-lean-check-openai-riemann": 1.1,
+   "sciam-math-war-openai-anthropic": 4.3,
+   "mit-lean-check-openai-riemann": 1.0,
    "openai-erh-schanuel-batch": 0.4,
    "openai-abc-conjecture-preprint": 0.3,
-   "tracebit-agents-play-nethack": 2.7,
-   "block-ruffing-bitcoin-curve-priority": 0.5,
-   "nyt-jensen-huang-lookalike-contest": 0.3,
-   "abc-albanese-g20-ai-accelerant": 0.4
+   "tracebit-agents-play-nethack": 2.4,
+   "block-ruffing-bitcoin-curve-priority": 0.4,
+   "nyt-jensen-huang-lookalike-contest": 0.2,
+   "abc-albanese-g20-ai-accelerant": 0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T11:12:41Z",
-    "s": 30
-   },
    {
     "t": "2026-12-06T12:14:35Z",
     "s": 28
@@ -1353,19 +1319,19 @@
    {
     "t": "2026-12-13T10:12:58Z",
     "s": 20
+   },
+   {
+    "t": "2026-12-13T11:13:25Z",
+    "s": 19
    }
   ],
-  "at": "2026-12-13T10:12:58Z",
+  "at": "2026-12-13T11:13:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -16,
+   "delta": -15,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T11:12:41Z",
-     "s": 30
-    },
     {
      "t": "2026-12-06T12:14:35Z",
      "s": 28
@@ -2033,21 +1999,25 @@
     {
      "t": "2026-12-13T10:12:58Z",
      "s": 20
+    },
+    {
+     "t": "2026-12-13T11:13:25Z",
+     "s": 19
     }
    ],
    "drivers": [
     {
-     "d": 5,
+     "d": 4,
      "id": "sciam-math-war-openai-anthropic",
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
     {
-     "d": 3,
+     "d": 2,
      "id": "tracebit-agents-play-nethack",
      "text": "AI hacker spent 104 minutes playing NetHack, firm says"
     },
     {
-     "d": -24,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
@@ -2056,40 +2026,37 @@
    "abc-albanese-g20-ai-accelerant": -0.1,
    "block-ruffing-bitcoin-curve-priority": -0.1,
    "mit-lean-check-openai-riemann": -0.1,
-   "openai-abc-conjecture-preprint": -0.1,
-   "openai-erh-schanuel-batch": -0.1,
+   "nyt-jensen-huang-lookalike-contest": -0.1,
    "sciam-math-war-openai-anthropic": -0.5,
    "tracebit-agents-play-nethack": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": 0.4,
-   "anthropic-economists-2028-vastly-more-capable": -0.8,
-   "anthropic-risk-update-self-improvement": -1.8,
-   "banner-maryland-emergency-ai-hack": -3.5,
-   "bbg-goldman-junior-banker-hiring-ai": -1.5,
-   "bbg-huawei-ascend-1-million": -0.8,
+   "abc-albanese-g20-ai-accelerant": 0.3,
+   "anthropic-economists-2028-vastly-more-capable": -0.7,
+   "anthropic-risk-update-self-improvement": -1.6,
+   "banner-maryland-emergency-ai-hack": -3.2,
+   "bbg-goldman-junior-banker-hiring-ai": -1.2,
+   "bbg-huawei-ascend-1-million": -0.6,
    "bbg-openai-misses-enterprise-goal-42pct": -0.2,
-   "block-ruffing-bitcoin-curve-priority": 0.5,
-   "cnbc-gottheimer-huang-cash-over-country": -0.8,
-   "cnbc-nscale-monarch-pause": -1.1,
+   "block-ruffing-bitcoin-curve-priority": 0.4,
+   "cnbc-gottheimer-huang-cash-over-country": -0.6,
+   "cnbc-nscale-monarch-pause": -1.0,
    "cnbc-nvidia-10q-white-house-waters-sec": -0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.8,
-   "fortune-openai-device-no-2026-reveal": -0.4,
-   "gizmodo-copyright-office-shutdown-bill": -0.5,
-   "hill-unions-ai-freeze": -0.2,
-   "mit-lean-check-openai-riemann": 1.1,
-   "nyt-jensen-huang-lookalike-contest": 0.3,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.7,
+   "fortune-openai-device-no-2026-reveal": -0.3,
+   "gizmodo-copyright-office-shutdown-bill": -0.4,
+   "hill-unions-ai-freeze": -0.1,
+   "mit-lean-check-openai-riemann": 1.0,
+   "nyt-jensen-huang-lookalike-contest": 0.2,
    "openai-abc-conjecture-preprint": 0.3,
    "openai-erh-schanuel-batch": 0.4,
-   "openai-gpt-6-3-astra": -3.1,
-   "quanta-ai-math-avalanche": -2.5,
-   "reg-search-smuggling": -0.9,
-   "sbs-australia-ai-criminal-gangs": -0.6,
-   "sciam-cryptographers-letter-ai-codebreaking": -0.3,
-   "sciam-math-war-openai-anthropic": 4.8,
-   "tracebit-agents-play-nethack": 2.7
+   "openai-gpt-6-3-astra": -2.8,
+   "quanta-ai-math-avalanche": -2.3,
+   "reg-search-smuggling": -0.8,
+   "sciam-math-war-openai-anthropic": 4.3,
+   "tracebit-agents-play-nethack": 2.4
   }
  },
  "state": {
@@ -2240,21 +2207,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:13 ET",
+   "asOf": "06:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48233.0,
-     "chg": 1.18
+     "price": 47663.0,
+     "chg": -0.18
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1485.49,
-     "chg": 1.36
+     "price": 1473.26,
+     "chg": 0.65
     }
    ]
   },
@@ -2362,14 +2329,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:13 ET",
+   "asOf": "06:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Collatz Conjecture",
+     "lead": "Hodge Conjecture",
      "p": 5,
-     "chg": 1,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 193653
@@ -2378,8 +2345,8 @@
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 44,
-     "chg": 9,
+     "p": 40,
+     "chg": -5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 102213
@@ -2389,7 +2356,7 @@
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
      "p": 76,
-     "chg": 6,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 78730
@@ -2408,5 +2375,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T11:18:00Z"
+ "next": "2026-12-13T12:18:00Z"
 }

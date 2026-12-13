@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 05:12 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -57,8 +57,6 @@ Updated Sunday, December 13, 2026, 05:12 ET. Every headline links to the origina
 - [Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION](https://www.anthropic.com/news/risk-report-updates) (Anthropic · Company claim)
 - [Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
 - [OpenAI opens its FIRST subsidiary in mainland CHINA... to handle HARDWARE and supply chains, SCMP says](https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains) (South China Morning Post)
-- [Bitcoin nears a RECORD losing streak: NINE straight weeks, 46% GONE... as AI-found crypto flaws and the AI sell-off weigh](https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto) (CoinDesk)
-- ['SEARCH SMUGGLING': OpenAI, Anthropic and Google models GUESS first... then hunt for sources that agree, researcher finds](https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941) (The Register · Not yet verified)
 
 ## Quote of the Day
 
@@ -67,15 +65,15 @@ Updated Sunday, December 13, 2026, 05:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **20/100, Restless (level 2 of 5), down 16 in 24 hours.**
+How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 15 in 24 hours.**
 
 What moved it:
 
-- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+5)
-- AI hacker spent 104 minutes playing NetHack, firm says (+3)
-- Older stories cooling off (-24)
+- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+4)
+- AI hacker spent 104 minutes playing NetHack, firm says (+2)
+- Older stories cooling off (-21)
 
-Last 24 hours: 36 at 05:13 ET, 42 at 08:13 ET, 48 at 11:15 ET, 55 at 14:16 ET, 58 at 17:12 ET, 47 at 20:13 ET, 40 at 23:12 ET, 26 at 02:13 ET, 20 at 05:12 ET.
+Last 24 hours: 34 at 06:13 ET, 49 at 09:13 ET, 39 at 12:13 ET, 57 at 15:14 ET, 55 at 18:12 ET, 45 at 21:13 ET, 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
