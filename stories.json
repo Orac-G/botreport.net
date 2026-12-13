@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-13T14:13:46Z",
+ "updated": "2026-12-13T15:14:03Z",
  "stories": [
+  {
+   "id": "nbc-kennedy-rubio-bessent-nvidia",
+   "cat": "politics",
+   "h": "Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not sex, it's NATIONAL SECURITY'",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
+   "t": "2026-12-13T15:13:47Z",
+   "group": "huang-hearing",
+   "top": true,
+   "img": {
+    "src": "img/scott-bessent.jpg",
+    "alt": "Treasury Secretary Scott Bessent",
+    "credit": "U.S. Department of the Treasury / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Treasury_Secretary_Scott_Bessent_(borderless)_(cropped).jpg"
+   },
+   "tldr": "Sen. John Kennedy said the Senate may ask Treasury Secretary Scott Bessent and Secretary of State Marco Rubio to testify about the Nvidia scandal, NBC News reports. Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee this week.",
+   "card": "Kennedy: Senate may call Rubio and Bessent over Nvidia",
+   "added": "2026-12-13T15:14:13Z"
+  },
+  {
+   "id": "physicstoday-theory-ai-existential-crisis",
+   "cat": "tech",
+   "h": "Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)",
+   "src": "Physics Today",
+   "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
+   "t": "2026-12-13T15:13:47Z",
+   "tldr": "Frontier AI models solved 49 of 50 expert-level problems set by 31 theorists in the TheoPhysEval benchmark, Physics Today reports; the best scored 98% with online access. KU Leuven's Thomas Van Riet says he doesn't know anyone who hasn't been in some form of existential crisis.",
+   "col": 2,
+   "card": "AI cracks 49 of 50 expert physics problems: 'existential crisis'",
+   "added": "2026-12-13T15:14:13Z"
+  },
   {
    "id": "aljazeera-grok-deepfakes-arab-women",
    "cat": "quirky",
@@ -157,7 +188,7 @@
    "tldr": "Former Anthropic and OpenAI safety staff have joined the nonprofit Encode to push bills such as California's SB 27 to slow frontier AI, TechCrunch reports. Ex-Anthropic researcher Gavin Weinberg says Claude led about 26% of Anthropic's R&D by August, up from 1% in February.",
    "card": "Ex-Anthropic insider: lab 'racing' toward self-improvement",
    "added": "2026-12-12T18:14:15Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "fortune-ai-debt-bonanza-drying-up",
@@ -267,12 +298,6 @@
    "t": "2026-12-11T20:11:51Z",
    "group": "state-unemployment-ai-attacks",
    "tldr": "Maryland Gov. Wes Moore declared a state of emergency Friday after what the Banner calls an AI-assisted cyberattack took the state's unemployment portal offline; at least 17 states were hit. Federal officials have opened a criminal investigation, and Moore urged federal regulation of the AI industry.",
-   "img": {
-    "src": "img/wes-moore.jpg",
-    "alt": "Maryland Gov. Wes Moore, official portrait",
-    "credit": "Maryland State Government / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Wes_Moore_Official_Governor_Portrait.jpg"
-   },
    "card": "Maryland declares an emergency over an 'AI-assisted' hack",
    "added": "2026-12-11T20:19:33Z",
    "col": 2
@@ -529,19 +554,6 @@
    "added": "2026-12-11T16:14:47Z"
   },
   {
-   "id": "ap-passport-hack-altman-harry",
-   "cat": "tech",
-   "h": "Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's",
-   "src": "AP (via ABC News)",
-   "url": "https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626",
-   "t": "2026-12-11T15:11:45Z",
-   "red": true,
-   "tldr": "Self-described ethical hacker Eaton Zveare says he got into immigration systems in six countries and has published passport and visa images of figures including Sam Altman, Prince Harry and Narendra Modi, the AP reports; it has not verified them. Nigeria confirmed a breach and Britain says it is investigating.",
-   "card": "Hacker posts Altman's and Prince Harry's passport files",
-   "added": "2026-12-11T15:14:10Z",
-   "col": 1
-  },
-  {
    "id": "anthropic-risk-update-self-improvement",
    "cat": "tech",
    "h": "Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION",
@@ -553,19 +565,6 @@
    "card": "Anthropic: its models now build some upgrades on their own",
    "added": "2026-12-11T12:16:01Z",
    "col": 2
-  },
-  {
-   "id": "cnbc-nscale-monarch-pause",
-   "cat": "business",
-   "h": "Nscale PAUSES Anthropic's $44.6 BILLION campus... only $6.4B of its $105.8B contracts 'ACTIVE'",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-   "t": "2026-12-11T13:11:52Z",
-   "saga": "ai-financing",
-   "tldr": "Nvidia-backed Nscale has paused construction of its 8-gigawatt Monarch campus in West Virginia, where Anthropic agreed a lease worth up to $44.6 billion, while it secures financing, CNBC reports. Nscale expects financing in the first quarter of 2027 and calls reports it is selling the site false.",
-   "card": "Nscale pauses Anthropic's $44.6B campus to find the money",
-   "col": 2,
-   "added": "2026-12-11T13:13:45Z"
   },
   {
    "id": "int-63e9e78e",
@@ -637,36 +636,37 @@
   "day": "2026-12-12"
  },
  "meter": {
-  "level": 2,
-  "score": 34,
-  "delta": 7,
+  "level": 3,
+  "score": 43,
+  "delta": 9,
   "moves": [
    {
-    "d": 7,
-    "why": "'They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al...",
-    "id": "aljazeera-grok-deepfakes-arab-women"
+    "d": 11,
+    "why": "Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS...",
+    "id": "physicstoday-theory-ai-existential-crisis"
    },
    {
     "d": 2,
-    "why": "A detector flags ONE IN EIGHT guest op-eds at top papers as partly...",
-    "id": "fortune-gptzero-ai-op-eds"
+    "why": "Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not...",
+    "id": "nbc-kennedy-rubio-bessent-nvidia"
    },
    {
-    "d": -1,
-    "why": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theori...",
-    "id": "sciam-math-war-openai-anthropic"
+    "d": -2,
+    "why": "'They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al...",
+    "id": "aljazeera-grok-deepfakes-arab-women"
    }
   ],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 12.1,
-   "mit-lean-check-openai-riemann": 0.6,
+   "sciam-math-war-openai-anthropic": 10.8,
+   "mit-lean-check-openai-riemann": 0.5,
    "openai-erh-schanuel-batch": 0.2,
-   "openai-abc-conjecture-preprint": 0.2,
-   "tracebit-agents-play-nethack": 1.5,
-   "nyt-jensen-huang-lookalike-contest": 0.1,
+   "openai-abc-conjecture-preprint": 0.1,
+   "tracebit-agents-play-nethack": 1.2,
    "abc-albanese-g20-ai-accelerant": 0.1,
-   "aljazeera-grok-deepfakes-arab-women": 7.1,
-   "fortune-gptzero-ai-op-eds": 2.4
+   "aljazeera-grok-deepfakes-arab-women": 5.1,
+   "fortune-gptzero-ai-op-eds": 1.7,
+   "nbc-kennedy-rubio-bessent-nvidia": 2.2,
+   "physicstoday-theory-ai-existential-crisis": 10.8
   },
   "lastAdjust": 0,
   "history": [
@@ -1341,13 +1341,17 @@
    {
     "t": "2026-12-13T14:13:46Z",
     "s": 34
+   },
+   {
+    "t": "2026-12-13T15:14:03Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-13T14:13:46Z",
+  "at": "2026-12-13T15:14:03Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -15,
+   "delta": -4,
    "period": "in 24 hours",
    "line": [
     {
@@ -2021,64 +2025,70 @@
     {
      "t": "2026-12-13T14:13:46Z",
      "s": 34
+    },
+    {
+     "t": "2026-12-13T15:14:03Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
+     "id": "physicstoday-theory-ai-existential-crisis",
+     "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
+    },
+    {
+     "d": 11,
      "id": "sciam-math-war-openai-anthropic",
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
     {
-     "d": 7,
-     "id": "aljazeera-grok-deepfakes-arab-women",
-     "text": "Grok deepfakes hit Arab women; the trail leads to Telegram"
-    },
-    {
-     "d": -34,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-albanese-g20-ai-accelerant": -0.1,
-   "aljazeera-grok-deepfakes-arab-women": 7.1,
-   "fortune-gptzero-ai-op-eds": 2.4,
+   "aljazeera-grok-deepfakes-arab-women": -2.0,
+   "fortune-gptzero-ai-op-eds": -0.7,
    "mit-lean-check-openai-riemann": -0.1,
-   "openai-erh-schanuel-batch": -0.1,
+   "nbc-kennedy-rubio-bessent-nvidia": 2.2,
+   "nyt-jensen-huang-lookalike-contest": -0.1,
+   "openai-abc-conjecture-preprint": -0.1,
+   "physicstoday-theory-ai-existential-crisis": 10.8,
    "sciam-math-war-openai-anthropic": -1.3,
    "tracebit-agents-play-nethack": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -4.4,
+   "aa-gpt-6-3-astra-quarter-cost": -3.6,
    "abc-albanese-g20-ai-accelerant": 0.1,
-   "aljazeera-grok-deepfakes-arab-women": 7.1,
-   "anthropic-economists-2028-vastly-more-capable": -0.5,
-   "anthropic-risk-update-self-improvement": -1.0,
-   "axios-vance-anti-ai-revolution": -6.9,
-   "banner-maryland-emergency-ai-hack": -2.0,
-   "bbg-goldman-junior-banker-hiring-ai": -0.5,
-   "bbg-huawei-ascend-1-million": -0.3,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.1,
-   "cbs-amodei-60-minutes-treason": -5.5,
-   "cnbc-gottheimer-huang-cash-over-country": -0.1,
+   "aljazeera-grok-deepfakes-arab-women": 5.1,
+   "anthropic-economists-2028-vastly-more-capable": -0.4,
+   "anthropic-risk-update-self-improvement": -0.9,
+   "axios-vance-anti-ai-revolution": -5.6,
+   "banner-maryland-emergency-ai-hack": -1.8,
+   "bbg-goldman-junior-banker-hiring-ai": -0.4,
+   "bbg-huawei-ascend-1-million": -0.2,
+   "cbs-amodei-60-minutes-treason": -4.5,
    "cnbc-nscale-monarch-pause": -0.6,
    "fedscoop-trump-memo-ai-cyber-defense": 0.5,
-   "fortune-gptzero-ai-op-eds": 2.4,
+   "fortune-gptzero-ai-op-eds": 1.7,
    "fortune-openai-device-no-2026-reveal": -0.1,
-   "gizmodo-copyright-office-shutdown-bill": -0.2,
-   "mit-lean-check-openai-riemann": 0.6,
-   "nikkei-us-china-ai-talks-falter": -1.5,
-   "nyt-jensen-huang-lookalike-contest": 0.1,
-   "openai-abc-conjecture-preprint": 0.2,
+   "gizmodo-copyright-office-shutdown-bill": -0.1,
+   "mit-lean-check-openai-riemann": 0.5,
+   "nbc-kennedy-rubio-bessent-nvidia": 2.2,
+   "nikkei-us-china-ai-talks-falter": -0.3,
+   "openai-abc-conjecture-preprint": 0.1,
    "openai-erh-schanuel-batch": 0.2,
-   "openai-gpt-6-3-astra": -1.8,
-   "quanta-ai-math-avalanche": -1.4,
+   "openai-gpt-6-3-astra": -1.6,
+   "physicstoday-theory-ai-existential-crisis": 10.8,
+   "quanta-ai-math-avalanche": -1.3,
    "reg-search-smuggling": -0.5,
-   "sciam-math-war-openai-anthropic": 12.1,
-   "tracebit-agents-play-nethack": 1.5
+   "reuters-boss-huang-longteng": -2.4,
+   "sciam-math-war-openai-anthropic": 10.8,
+   "tracebit-agents-play-nethack": 1.2
   }
  },
  "state": {
@@ -2229,21 +2239,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:13 ET",
+   "asOf": "10:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47716.0,
-     "chg": -0.05
+     "price": 47996.0,
+     "chg": -0.22
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1472.53,
-     "chg": 0.4
+     "price": 1484.42,
+     "chg": 0.71
     }
    ]
   },
@@ -2351,7 +2361,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:13 ET",
+   "asOf": "10:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
@@ -2397,5 +2407,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T15:18:00Z"
+ "next": "2026-12-13T16:18:00Z"
 }

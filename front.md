@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Sunday, December 13, 2026, 09:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not sex, it's NATIONAL SECURITY'](https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201) (NBC News)
 - [Albanese to AI's bosses at the G20: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938) (ABC News (Australia))
 - [AI hackers take the bait: one PLAYED NETHACK for 104 MINUTES instead of hacking, security firm says](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
-- [Ex-safety staff turn to LAWMAKERS to rein in old labs... one: Anthropic is 'INTENTIONALLY RACING'](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
 - [The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) (Fortune · Analysis)
 
 ## All stories (newest first)
 
+- [Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)](https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them) (Physics Today)
 - [Scott Aaronson: The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) (Shtetl-Optimized · Opinion)
 - ['They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al Jazeera follows the trail to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 - [A detector flags ONE IN EIGHT guest op-eds at top papers as partly AI... at the Journal, 24% in November](https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/) (Fortune · Company claim)
@@ -28,6 +29,7 @@ Updated Sunday, December 13, 2026, 09:13 ET. Every headline links to the origina
 - [OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number field... and SCHANUEL too](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 - [OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 - [Dylan Patel: Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) (SemiAnalysis · Opinion)
+- [Ex-safety staff turn to LAWMAKERS to rein in old labs... one: Anthropic is 'INTENTIONALLY RACING'](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
 - ['Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html) (CNBC)
 - [Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for MONTHS after quitting...](https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters)
 - [Vance tells the world's most powerful CEOs to SHARE the prosperity... his prepared warning: or risk a 'REVOLUTION'](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
@@ -54,8 +56,6 @@ Updated Sunday, December 13, 2026, 09:13 ET. Every headline links to the origina
 - [Bill Gates warns of AI cyberattacks 'EVERY WEEK'... calls Trump's Huang push 'VERY UNUSUAL'](https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html) (CNBC)
 - [Anthropic co-founder to GIVE his shares to some 20 MILLION American KIDS...](https://www.axios.com/2026/12/11/anthropic-shares-trump-announts) (Axios)
 - [Musk's AI power plants leave a pollution PLUME visible FROM SPACE, Guardian says...](https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution) (The Guardian)
-- [Hacker says he got into MILLIONS of passport files... and posts SAM ALTMAN's and Prince Harry's](https://abcnews.com/Business/wireStory/celebrities-politicians-tech-leaders-caught-huge-passport-hack-138845626) (AP (via ABC News))
-- [Nscale PAUSES Anthropic's $44.6 BILLION campus... only $6.4B of its $105.8B contracts 'ACTIVE'](https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html) (CNBC)
 - [Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION](https://www.anthropic.com/news/risk-report-updates) (Anthropic · Company claim)
 
 ## Quote of the Day
@@ -65,15 +65,15 @@ Updated Sunday, December 13, 2026, 09:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **34/100, Restless (level 2 of 5), down 15 in 24 hours.**
+How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+12)
-- Grok deepfakes hit Arab women; the trail leads to Telegram (+7)
-- Older stories cooling off (-34)
+- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+11)
+- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+11)
+- Older stories cooling off (-26)
 
-Last 24 hours: 49 at 09:13 ET, 39 at 12:13 ET, 57 at 15:14 ET, 55 at 18:12 ET, 45 at 21:13 ET, 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET, 34 at 09:13 ET.
+Last 24 hours: 45 at 13:14 ET, 57 at 16:13 ET, 49 at 19:14 ET, 43 at 22:13 ET, 28 at 01:12 ET, 22 at 04:13 ET, 28 at 07:14 ET, 43 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
