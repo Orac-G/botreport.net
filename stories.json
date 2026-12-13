@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:14:03Z",
+ "updated": "2026-12-13T16:13:26Z",
  "stories": [
   {
    "id": "nbc-kennedy-rubio-bessent-nvidia",
@@ -637,43 +637,34 @@
  },
  "meter": {
   "level": 3,
-  "score": 43,
-  "delta": 9,
+  "score": 40,
+  "delta": -3,
   "moves": [
    {
-    "d": 11,
-    "why": "Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS...",
-    "id": "physicstoday-theory-ai-existential-crisis"
-   },
-   {
-    "d": 2,
-    "why": "Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not...",
-    "id": "nbc-kennedy-rubio-bessent-nvidia"
-   },
-   {
-    "d": -2,
+    "d": -1,
     "why": "'They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al...",
     "id": "aljazeera-grok-deepfakes-arab-women"
+   },
+   {
+    "d": -1,
+    "why": "Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS...",
+    "id": "physicstoday-theory-ai-existential-crisis"
    }
   ],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 10.8,
-   "mit-lean-check-openai-riemann": 0.5,
+   "sciam-math-war-openai-anthropic": 10.9,
+   "mit-lean-check-openai-riemann": 0.4,
    "openai-erh-schanuel-batch": 0.2,
    "openai-abc-conjecture-preprint": 0.1,
-   "tracebit-agents-play-nethack": 1.2,
+   "tracebit-agents-play-nethack": 1.1,
    "abc-albanese-g20-ai-accelerant": 0.1,
-   "aljazeera-grok-deepfakes-arab-women": 5.1,
-   "fortune-gptzero-ai-op-eds": 1.7,
-   "nbc-kennedy-rubio-bessent-nvidia": 2.2,
-   "physicstoday-theory-ai-existential-crisis": 10.8
+   "aljazeera-grok-deepfakes-arab-women": 4.2,
+   "fortune-gptzero-ai-op-eds": 1.4,
+   "nbc-kennedy-rubio-bessent-nvidia": 1.8,
+   "physicstoday-theory-ai-existential-crisis": 9.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T15:15:14Z",
-    "s": 49
-   },
    {
     "t": "2026-12-06T16:13:53Z",
     "s": 47
@@ -1345,19 +1336,19 @@
    {
     "t": "2026-12-13T15:14:03Z",
     "s": 43
+   },
+   {
+    "t": "2026-12-13T16:13:26Z",
+    "s": 40
    }
   ],
-  "at": "2026-12-13T15:14:03Z",
+  "at": "2026-12-13T16:13:26Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T15:15:14Z",
-     "s": 49
-    },
     {
      "t": "2026-12-06T16:13:53Z",
      "s": 47
@@ -2029,66 +2020,68 @@
     {
      "t": "2026-12-13T15:14:03Z",
      "s": 43
+    },
+    {
+     "t": "2026-12-13T16:13:26Z",
+     "s": 40
     }
    ],
    "drivers": [
-    {
-     "d": 11,
-     "id": "physicstoday-theory-ai-existential-crisis",
-     "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
-    },
     {
      "d": 11,
      "id": "sciam-math-war-openai-anthropic",
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
     {
-     "d": -26,
+     "d": 10,
+     "id": "physicstoday-theory-ai-existential-crisis",
+     "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
+    },
+    {
+     "d": -29,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-grok-deepfakes-arab-women": -2.0,
-   "fortune-gptzero-ai-op-eds": -0.7,
+   "aljazeera-grok-deepfakes-arab-women": -0.9,
+   "fortune-gptzero-ai-op-eds": -0.3,
    "mit-lean-check-openai-riemann": -0.1,
-   "nbc-kennedy-rubio-bessent-nvidia": 2.2,
-   "nyt-jensen-huang-lookalike-contest": -0.1,
-   "openai-abc-conjecture-preprint": -0.1,
-   "physicstoday-theory-ai-existential-crisis": 10.8,
-   "sciam-math-war-openai-anthropic": -1.3,
-   "tracebit-agents-play-nethack": -0.3
+   "nbc-kennedy-rubio-bessent-nvidia": -0.4,
+   "physicstoday-theory-ai-existential-crisis": -0.9,
+   "sciam-math-war-openai-anthropic": 0.1,
+   "tracebit-agents-play-nethack": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -3.6,
+   "aa-gpt-6-3-astra-quarter-cost": -2.8,
    "abc-albanese-g20-ai-accelerant": 0.1,
-   "aljazeera-grok-deepfakes-arab-women": 5.1,
-   "anthropic-economists-2028-vastly-more-capable": -0.4,
-   "anthropic-risk-update-self-improvement": -0.9,
-   "axios-vance-anti-ai-revolution": -5.6,
-   "banner-maryland-emergency-ai-hack": -1.8,
-   "bbg-goldman-junior-banker-hiring-ai": -0.4,
+   "aljazeera-grok-deepfakes-arab-women": 4.2,
+   "anthropic-risk-update-self-improvement": -0.8,
+   "axios-vance-anti-ai-revolution": -4.4,
+   "banner-maryland-emergency-ai-hack": -1.6,
+   "bbg-goldman-junior-banker-hiring-ai": -0.3,
    "bbg-huawei-ascend-1-million": -0.2,
-   "cbs-amodei-60-minutes-treason": -4.5,
-   "cnbc-nscale-monarch-pause": -0.6,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.5,
-   "fortune-gptzero-ai-op-eds": 1.7,
+   "cbs-amodei-60-minutes-treason": -3.5,
+   "cnbc-incident-response-covid": -7.0,
+   "cnbc-nscale-monarch-pause": -0.5,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.4,
+   "fortune-gptzero-ai-op-eds": 1.4,
    "fortune-openai-device-no-2026-reveal": -0.1,
    "gizmodo-copyright-office-shutdown-bill": -0.1,
-   "mit-lean-check-openai-riemann": 0.5,
-   "nbc-kennedy-rubio-bessent-nvidia": 2.2,
-   "nikkei-us-china-ai-talks-falter": -0.3,
+   "mit-lean-check-openai-riemann": 0.4,
+   "nbc-kennedy-rubio-bessent-nvidia": 1.8,
+   "nikkei-us-china-ai-talks-falter": -0.2,
    "openai-abc-conjecture-preprint": 0.1,
    "openai-erh-schanuel-batch": 0.2,
-   "openai-gpt-6-3-astra": -1.6,
-   "physicstoday-theory-ai-existential-crisis": 10.8,
-   "quanta-ai-math-avalanche": -1.3,
-   "reg-search-smuggling": -0.5,
-   "reuters-boss-huang-longteng": -2.4,
-   "sciam-math-war-openai-anthropic": 10.8,
-   "tracebit-agents-play-nethack": 1.2
+   "openai-gpt-6-3-astra": -1.4,
+   "physicstoday-theory-ai-existential-crisis": 9.9,
+   "quanta-ai-math-avalanche": -1.1,
+   "reg-search-smuggling": -0.4,
+   "reuters-boss-huang-longteng": -1.9,
+   "sciam-math-war-openai-anthropic": 10.9,
+   "tracebit-agents-play-nethack": 1.1
   }
  },
  "state": {
@@ -2407,5 +2400,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T16:18:00Z"
+ "next": "2026-12-13T17:18:00Z"
 }
