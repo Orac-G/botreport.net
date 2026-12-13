@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:13:12Z",
+ "updated": "2026-12-13T10:12:58Z",
  "stories": [
   {
    "id": "abc-albanese-g20-ai-accelerant",
@@ -588,26 +588,13 @@
    "t": "2026-12-11T11:11:46Z",
    "label": "Not yet verified",
    "tldr": "Wharton fellow Dan Shapiro tested 11 Anthropic, OpenAI and Google models over 1,075 runs and says more than half of agent runs seeded web searches with a guessed answer, The Register reports. He says larger models were no better, and that having the model read his post fixed it.",
-   "col": 2,
+   "col": 1,
    "card": "Researcher: AI models guess first, then find sources to agree",
    "added": "2026-12-11T11:13:43Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50863065",
     "comments": 203
    }
-  },
-  {
-   "id": "anthropic-economists-2028-vastly-more-capable",
-   "cat": "tech",
-   "h": "Anthropic economists: BETTER-THAN-EVEN odds AI is 'VASTLY MORE CAPABLE than the best humans' by 2028",
-   "src": "Anthropic",
-   "url": "https://www.anthropic.com/research/working-papers/2026-04",
-   "t": "2026-12-11T10:11:39Z",
-   "label": "Preprint",
-   "tldr": "Five Anthropic economists and a Stanford researcher guess there is a better than even chance AI will be vastly more capable than the best humans at most cognitive tasks by the end of 2028, absent efforts to pace progress. Their model puts that in 69% of cases.",
-   "card": "Anthropic economists: better-than-even odds AI tops us by 2028",
-   "added": "2026-12-11T10:14:49Z",
-   "col": 1
   },
   {
    "id": "int-63e9e78e",
@@ -680,25 +667,21 @@
  },
  "meter": {
   "level": 2,
-  "score": 22,
+  "score": 20,
   "delta": -2,
   "moves": [],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 5.3,
-   "mit-lean-check-openai-riemann": 1.2,
-   "openai-erh-schanuel-batch": 0.5,
-   "openai-abc-conjecture-preprint": 0.4,
-   "tracebit-agents-play-nethack": 3.0,
-   "block-ruffing-bitcoin-curve-priority": 0.6,
+   "sciam-math-war-openai-anthropic": 4.8,
+   "mit-lean-check-openai-riemann": 1.1,
+   "openai-erh-schanuel-batch": 0.4,
+   "openai-abc-conjecture-preprint": 0.3,
+   "tracebit-agents-play-nethack": 2.7,
+   "block-ruffing-bitcoin-curve-priority": 0.5,
    "nyt-jensen-huang-lookalike-contest": 0.3,
-   "abc-albanese-g20-ai-accelerant": 0.5
+   "abc-albanese-g20-ai-accelerant": 0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T10:12:45Z",
-    "s": 32
-   },
    {
     "t": "2026-12-06T11:12:41Z",
     "s": 30
@@ -1366,19 +1349,19 @@
    {
     "t": "2026-12-13T09:13:12Z",
     "s": 22
+   },
+   {
+    "t": "2026-12-13T10:12:58Z",
+    "s": 20
    }
   ],
-  "at": "2026-12-13T09:13:12Z",
+  "at": "2026-12-13T10:12:58Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -16,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T10:12:45Z",
-     "s": 32
-    },
     {
      "t": "2026-12-06T11:12:41Z",
      "s": 30
@@ -2046,6 +2029,10 @@
     {
      "t": "2026-12-13T09:13:12Z",
      "s": 22
+    },
+    {
+     "t": "2026-12-13T10:12:58Z",
+     "s": 20
     }
    ],
    "drivers": [
@@ -2067,43 +2054,42 @@
   },
   "change": {
    "abc-albanese-g20-ai-accelerant": -0.1,
-   "block-ruffing-bitcoin-curve-priority": -0.2,
-   "fortune-ai-debt-bonanza-drying-up": -0.3,
+   "block-ruffing-bitcoin-curve-priority": -0.1,
    "mit-lean-check-openai-riemann": -0.1,
-   "nyt-jensen-huang-lookalike-contest": -0.1,
+   "openai-abc-conjecture-preprint": -0.1,
+   "openai-erh-schanuel-batch": -0.1,
    "sciam-math-war-openai-anthropic": -0.5,
-   "tc-safety-insiders-encode-lawmakers": -0.3,
    "tracebit-agents-play-nethack": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": 0.5,
-   "anthropic-economists-2028-vastly-more-capable": -0.9,
-   "anthropic-risk-update-self-improvement": -2.0,
-   "banner-maryland-emergency-ai-hack": -3.8,
-   "bbg-goldman-junior-banker-hiring-ai": -1.8,
-   "bbg-huawei-ascend-1-million": -1.0,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.3,
-   "block-ruffing-bitcoin-curve-priority": 0.6,
-   "cnbc-gottheimer-huang-cash-over-country": -1.0,
-   "cnbc-nscale-monarch-pause": -1.2,
+   "abc-albanese-g20-ai-accelerant": 0.4,
+   "anthropic-economists-2028-vastly-more-capable": -0.8,
+   "anthropic-risk-update-self-improvement": -1.8,
+   "banner-maryland-emergency-ai-hack": -3.5,
+   "bbg-goldman-junior-banker-hiring-ai": -1.5,
+   "bbg-huawei-ascend-1-million": -0.8,
+   "bbg-openai-misses-enterprise-goal-42pct": -0.2,
+   "block-ruffing-bitcoin-curve-priority": 0.5,
+   "cnbc-gottheimer-huang-cash-over-country": -0.8,
+   "cnbc-nscale-monarch-pause": -1.1,
    "cnbc-nvidia-10q-white-house-waters-sec": -0.1,
    "fedscoop-trump-memo-ai-cyber-defense": 0.8,
-   "fortune-openai-device-no-2026-reveal": -0.5,
-   "gizmodo-copyright-office-shutdown-bill": -0.6,
+   "fortune-openai-device-no-2026-reveal": -0.4,
+   "gizmodo-copyright-office-shutdown-bill": -0.5,
    "hill-unions-ai-freeze": -0.2,
-   "mit-lean-check-openai-riemann": 1.2,
+   "mit-lean-check-openai-riemann": 1.1,
    "nyt-jensen-huang-lookalike-contest": 0.3,
-   "openai-abc-conjecture-preprint": 0.4,
-   "openai-erh-schanuel-batch": 0.5,
-   "openai-gpt-6-3-astra": -3.4,
-   "quanta-ai-math-avalanche": -2.7,
-   "reg-search-smuggling": -1.0,
+   "openai-abc-conjecture-preprint": 0.3,
+   "openai-erh-schanuel-batch": 0.4,
+   "openai-gpt-6-3-astra": -3.1,
+   "quanta-ai-math-avalanche": -2.5,
+   "reg-search-smuggling": -0.9,
    "sbs-australia-ai-criminal-gangs": -0.6,
-   "sciam-cryptographers-letter-ai-codebreaking": -0.4,
-   "sciam-math-war-openai-anthropic": 5.3,
-   "tracebit-agents-play-nethack": 3.0
+   "sciam-cryptographers-letter-ai-codebreaking": -0.3,
+   "sciam-math-war-openai-anthropic": 4.8,
+   "tracebit-agents-play-nethack": 2.7
   }
  },
  "state": {
@@ -2422,5 +2408,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T10:18:00Z"
+ "next": "2026-12-13T11:18:00Z"
 }
