@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:13:00Z",
+ "updated": "2026-12-13T07:13:11Z",
  "stories": [
   {
    "id": "abc-albanese-g20-ai-accelerant",
@@ -706,7 +706,7 @@
  },
  "meter": {
   "level": 2,
-  "score": 28,
+  "score": 26,
   "delta": -2,
   "moves": [
    {
@@ -716,28 +716,19 @@
    }
   ],
   "contrib": {
-   "nyt-jensen-huang-lookalike-contest": 0.6,
-   "abc-albanese-g20-ai-accelerant": 1.0,
-   "cnbc-incident-response-covid": 0.1,
-   "tc-safety-insiders-encode-lawmakers": 0.5,
-   "fortune-ai-debt-bonanza-drying-up": 0.5,
-   "sciam-math-war-openai-anthropic": 7.1,
-   "mit-lean-check-openai-riemann": 1.6,
+   "tc-safety-insiders-encode-lawmakers": 0.4,
+   "fortune-ai-debt-bonanza-drying-up": 0.4,
+   "sciam-math-war-openai-anthropic": 6.4,
+   "mit-lean-check-openai-riemann": 1.4,
    "openai-erh-schanuel-batch": 0.6,
    "openai-abc-conjecture-preprint": 0.5,
-   "tracebit-agents-play-nethack": 4.0,
-   "block-ruffing-bitcoin-curve-priority": 1.2
+   "tracebit-agents-play-nethack": 3.6,
+   "block-ruffing-bitcoin-curve-priority": 1.0,
+   "nyt-jensen-huang-lookalike-contest": 0.5,
+   "abc-albanese-g20-ai-accelerant": 0.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T06:13:05Z",
-    "s": 34
-   },
-   {
-    "t": "2026-12-06T07:12:53Z",
-    "s": 38
-   },
    {
     "t": "2026-12-06T08:12:31Z",
     "s": 35
@@ -1405,23 +1396,19 @@
    {
     "t": "2026-12-13T06:12:59Z",
     "s": 28
+   },
+   {
+    "t": "2026-12-13T07:13:11Z",
+    "s": 26
    }
   ],
-  "at": "2026-12-13T06:12:59Z",
+  "at": "2026-12-13T07:13:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -19,
+   "delta": -17,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T06:13:05Z",
-     "s": 34
-    },
-    {
-     "t": "2026-12-06T07:12:53Z",
-     "s": 38
-    },
     {
      "t": "2026-12-06T08:12:31Z",
      "s": 35
@@ -2089,11 +2076,15 @@
     {
      "t": "2026-12-13T06:12:59Z",
      "s": 28
+    },
+    {
+     "t": "2026-12-13T07:13:11Z",
+     "s": 26
     }
    ],
    "drivers": [
     {
-     "d": 7,
+     "d": 6,
      "id": "sciam-math-war-openai-anthropic",
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
@@ -2103,18 +2094,18 @@
      "text": "AI hacker spent 104 minutes playing NetHack, firm says"
     },
     {
-     "d": -30,
+     "d": -27,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-albanese-g20-ai-accelerant": -0.2,
-   "block-ruffing-bitcoin-curve-priority": -0.3,
+   "block-ruffing-bitcoin-curve-priority": -0.2,
+   "cnbc-incident-response-covid": -0.1,
    "fortune-ai-debt-bonanza-drying-up": -0.1,
-   "mit-lean-check-openai-riemann": -0.1,
-   "nyt-jensen-huang-lookalike-contest": -0.2,
-   "openai-erh-schanuel-batch": -0.1,
+   "mit-lean-check-openai-riemann": -0.2,
+   "nyt-jensen-huang-lookalike-contest": -0.1,
    "sciam-math-war-openai-anthropic": -0.7,
    "tc-safety-insiders-encode-lawmakers": -0.1,
    "tracebit-agents-play-nethack": -0.4
@@ -2122,40 +2113,37 @@
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": 1.0,
-   "anthropic-economists-2028-vastly-more-capable": -1.1,
-   "anthropic-risk-update-self-improvement": -2.5,
-   "axios-tom-brown-shares-20m-kids": -0.1,
-   "banner-maryland-emergency-ai-hack": -4.9,
-   "bbg-goldman-junior-banker-hiring-ai": -3.3,
-   "bbg-huawei-ascend-1-million": -1.8,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.6,
-   "block-ruffing-bitcoin-curve-priority": 1.2,
-   "cnbc-gottheimer-huang-cash-over-country": -1.8,
-   "cnbc-incident-response-covid": 0.1,
-   "cnbc-nscale-monarch-pause": -1.6,
-   "cnbc-nvidia-10q-white-house-waters-sec": -0.2,
-   "d1-cyber-command-targeted-artex": -0.8,
-   "fedscoop-trump-memo-ai-cyber-defense": 1.0,
-   "fortune-ai-debt-bonanza-drying-up": 0.5,
+   "abc-albanese-g20-ai-accelerant": 0.8,
+   "anthropic-economists-2028-vastly-more-capable": -1.0,
+   "anthropic-risk-update-self-improvement": -2.3,
+   "banner-maryland-emergency-ai-hack": -4.5,
+   "bbg-goldman-junior-banker-hiring-ai": -2.7,
+   "bbg-huawei-ascend-1-million": -1.5,
+   "bbg-openai-misses-enterprise-goal-42pct": -0.5,
+   "block-ruffing-bitcoin-curve-priority": 1.0,
+   "cnbc-gottheimer-huang-cash-over-country": -1.5,
+   "cnbc-nscale-monarch-pause": -1.4,
+   "cnbc-nvidia-10q-white-house-waters-sec": -0.1,
+   "d1-cyber-command-targeted-artex": -0.7,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.9,
+   "fortune-ai-debt-bonanza-drying-up": 0.4,
    "fortune-ai-rich-bunker-compounds": -0.1,
-   "fortune-openai-device-no-2026-reveal": -0.9,
-   "gizmodo-copyright-office-shutdown-bill": -1.1,
-   "guardian-xai-plume-from-space": -0.3,
+   "fortune-openai-device-no-2026-reveal": -0.7,
+   "gizmodo-copyright-office-shutdown-bill": -0.9,
    "hill-unions-ai-freeze": -0.3,
-   "mit-lean-check-openai-riemann": 1.6,
+   "mit-lean-check-openai-riemann": 1.4,
    "nyt-blumenthal-google-schools": -0.3,
-   "nyt-jensen-huang-lookalike-contest": 0.6,
+   "nyt-jensen-huang-lookalike-contest": 0.5,
    "openai-abc-conjecture-preprint": 0.5,
    "openai-erh-schanuel-batch": 0.6,
-   "openai-gpt-6-3-astra": -4.4,
-   "quanta-ai-math-avalanche": -3.5,
-   "reg-search-smuggling": -1.2,
+   "openai-gpt-6-3-astra": -4.0,
+   "quanta-ai-math-avalanche": -3.2,
+   "reg-search-smuggling": -1.1,
    "sbs-australia-ai-criminal-gangs": -0.2,
-   "sciam-cryptographers-letter-ai-codebreaking": -0.7,
-   "sciam-math-war-openai-anthropic": 7.1,
-   "tc-safety-insiders-encode-lawmakers": 0.5,
-   "tracebit-agents-play-nethack": 4.0
+   "sciam-cryptographers-letter-ai-codebreaking": -0.5,
+   "sciam-math-war-openai-anthropic": 6.4,
+   "tc-safety-insiders-encode-lawmakers": 0.4,
+   "tracebit-agents-play-nethack": 3.6
   }
  },
  "state": {
@@ -2306,21 +2294,21 @@
    ]
   },
   "crypto": {
-   "asOf": "00:14 ET",
+   "asOf": "02:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48401.0,
-     "chg": 1.61
+     "price": 48416.0,
+     "chg": 1.78
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1486.21,
-     "chg": 1.83
+     "price": 1488.05,
+     "chg": 1.78
     }
    ]
   },
@@ -2428,7 +2416,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "00:14 ET",
+   "asOf": "02:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
@@ -2455,7 +2443,7 @@
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
      "p": 76,
-     "chg": 6,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 78730
@@ -2474,5 +2462,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T07:18:00Z"
+ "next": "2026-12-13T08:18:00Z"
 }
