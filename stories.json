@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:14:48Z",
+ "updated": "2026-12-13T13:12:55Z",
  "stories": [
   {
    "id": "sciam-math-war-openai-anthropic",
@@ -530,30 +530,6 @@
    "col": 2
   },
   {
-   "id": "axios-ai-researchers-clearance-snag",
-   "cat": "politics",
-   "h": "Axios: MANY top AI researchers face clearance hurdles... backgrounds, 'UNCONVENTIONAL LIFESTYLES'",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
-   "t": "2026-12-11T12:11:52Z",
-   "tldr": "Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of US security clearance because of their backgrounds or unconventional lifestyles, Axios reports.",
-   "card": "Axios: many top AI researchers face security-clearance hurdles",
-   "added": "2026-12-11T12:16:01Z",
-   "col": 1
-  },
-  {
-   "id": "scmp-openai-china-subsidiary",
-   "cat": "business",
-   "h": "OpenAI opens its FIRST subsidiary in mainland CHINA... to handle HARDWARE and supply chains, SCMP says",
-   "src": "South China Morning Post",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
-   "t": "2026-12-11T12:11:52Z",
-   "tldr": "OpenAI has established its first subsidiary in mainland China, focused on supply chain management and hardware-related operations, the South China Morning Post reports.",
-   "col": 1,
-   "card": "OpenAI opens its first mainland China subsidiary, SCMP says",
-   "added": "2026-12-11T12:16:01Z"
-  },
-  {
    "id": "cnbc-nscale-monarch-pause",
    "cat": "business",
    "h": "Nscale PAUSES Anthropic's $44.6 BILLION campus... only $6.4B of its $105.8B contracts 'ACTIVE'",
@@ -637,23 +613,16 @@
  },
  "meter": {
   "level": 2,
-  "score": 28,
-  "delta": 9,
-  "moves": [
-   {
-    "d": 9,
-    "why": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theori...",
-    "id": "sciam-math-war-openai-anthropic"
-   }
-  ],
+  "score": 27,
+  "delta": -1,
+  "moves": [],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 13.7,
-   "mit-lean-check-openai-riemann": 0.8,
+   "sciam-math-war-openai-anthropic": 13.4,
+   "mit-lean-check-openai-riemann": 0.7,
    "openai-erh-schanuel-batch": 0.3,
    "openai-abc-conjecture-preprint": 0.2,
-   "tracebit-agents-play-nethack": 2.0,
-   "block-ruffing-bitcoin-curve-priority": 0.3,
-   "nyt-jensen-huang-lookalike-contest": 0.2,
+   "tracebit-agents-play-nethack": 1.8,
+   "nyt-jensen-huang-lookalike-contest": 0.1,
    "abc-albanese-g20-ai-accelerant": 0.2
   },
   "lastAdjust": 0,
@@ -1329,13 +1298,17 @@
    {
     "t": "2026-12-13T12:14:48Z",
     "s": 28
+   },
+   {
+    "t": "2026-12-13T13:12:55Z",
+    "s": 27
    }
   ],
-  "at": "2026-12-13T12:14:48Z",
+  "at": "2026-12-13T13:12:55Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -11,
+   "delta": -15,
    "period": "in 24 hours",
    "line": [
     {
@@ -2009,11 +1982,15 @@
     {
      "t": "2026-12-13T12:14:48Z",
      "s": 28
+    },
+    {
+     "t": "2026-12-13T13:12:55Z",
+     "s": 27
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 13,
      "id": "sciam-math-war-openai-anthropic",
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
@@ -2023,48 +2000,45 @@
      "text": "AI hacker spent 104 minutes playing NetHack, firm says"
     },
     {
-     "d": -27,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-albanese-g20-ai-accelerant": -0.1,
-   "block-ruffing-bitcoin-curve-priority": -0.1,
-   "mit-lean-check-openai-riemann": -0.2,
-   "openai-abc-conjecture-preprint": -0.1,
-   "openai-erh-schanuel-batch": -0.1,
-   "sciam-math-war-openai-anthropic": 9.4,
-   "tracebit-agents-play-nethack": -0.4
+   "block-ruffing-bitcoin-curve-priority": -0.3,
+   "mit-lean-check-openai-riemann": -0.1,
+   "nyt-jensen-huang-lookalike-contest": -0.1,
+   "sciam-math-war-openai-anthropic": -0.3,
+   "tracebit-agents-play-nethack": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -7.3,
+   "aa-gpt-6-3-astra-quarter-cost": -5.7,
    "abc-albanese-g20-ai-accelerant": 0.2,
-   "anthropic-economists-2028-vastly-more-capable": -0.6,
-   "anthropic-risk-update-self-improvement": -1.4,
-   "banner-maryland-emergency-ai-hack": -2.7,
-   "bbg-goldman-junior-banker-hiring-ai": -0.9,
-   "bbg-huawei-ascend-1-million": -0.5,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.2,
-   "block-ruffing-bitcoin-curve-priority": 0.3,
+   "anthropic-economists-2028-vastly-more-capable": -0.5,
+   "anthropic-risk-update-self-improvement": -1.2,
+   "banner-maryland-emergency-ai-hack": -2.3,
+   "bbg-goldman-junior-banker-hiring-ai": -0.7,
+   "bbg-huawei-ascend-1-million": -0.4,
+   "bbg-openai-misses-enterprise-goal-42pct": -0.1,
+   "cbs-amodei-60-minutes-treason": -7.1,
    "cnbc-gottheimer-huang-cash-over-country": -0.1,
-   "cnbc-nscale-monarch-pause": -0.8,
+   "cnbc-nscale-monarch-pause": -0.7,
    "fedscoop-trump-memo-ai-cyber-defense": 0.6,
    "fortune-openai-device-no-2026-reveal": -0.2,
-   "gizmodo-copyright-office-shutdown-bill": -0.3,
-   "hill-unions-ai-freeze": -0.1,
-   "mit-lean-check-openai-riemann": 0.8,
-   "nikkei-us-china-ai-talks-falter": -2.4,
-   "nyt-jensen-huang-lookalike-contest": 0.2,
+   "gizmodo-copyright-office-shutdown-bill": -0.2,
+   "mit-lean-check-openai-riemann": 0.7,
+   "nikkei-us-china-ai-talks-falter": -1.9,
+   "nyt-jensen-huang-lookalike-contest": 0.1,
    "openai-abc-conjecture-preprint": 0.2,
    "openai-erh-schanuel-batch": 0.3,
-   "openai-gpt-6-3-astra": -2.4,
-   "quanta-ai-math-avalanche": -1.9,
-   "reg-search-smuggling": -0.7,
-   "sciam-math-war-openai-anthropic": 13.7,
-   "tracebit-agents-play-nethack": 2.0
+   "openai-gpt-6-3-astra": -2.1,
+   "quanta-ai-math-avalanche": -1.6,
+   "reg-search-smuggling": -0.6,
+   "sciam-math-war-openai-anthropic": 13.4,
+   "tracebit-agents-play-nethack": 1.8
   }
  },
  "state": {
@@ -2215,21 +2189,21 @@
    ]
   },
   "crypto": {
-   "asOf": "06:13 ET",
+   "asOf": "08:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47663.0,
-     "chg": -0.18
+     "price": 47716.0,
+     "chg": -0.05
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1473.26,
-     "chg": 0.65
+     "price": 1472.53,
+     "chg": 0.4
     }
    ]
   },
@@ -2337,14 +2311,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "06:13 ET",
+   "asOf": "08:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Hodge Conjecture",
      "p": 5,
-     "chg": 2,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 193653
@@ -2364,7 +2338,7 @@
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
      "p": 76,
-     "chg": 2,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 78730
@@ -2373,8 +2347,8 @@
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
-     "p": 86,
-     "chg": null,
+     "p": 88,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 77759
@@ -2383,5 +2357,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T13:18:00Z"
+ "next": "2026-12-13T14:18:00Z"
 }
