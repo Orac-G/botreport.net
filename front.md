@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,24 +10,27 @@ Updated Sunday, December 13, 2026, 14:15 ET. Every headline links to the origina
 
 ## Top stories
 
+- [OpenAI tells Albanese: 'NO EVIDENCE' its models hit Australia... Amodei and Pichai queue up too](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226) (ABC News (Australia))
 - [Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not sex, it's NATIONAL SECURITY'](https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201) (NBC News)
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
-- [Albanese to AI's bosses at the G20: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938) (ABC News (Australia))
-- [AI hackers take the bait: one PLAYED NETHACK for 104 MINUTES instead of hacking, security firm says](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
 
 ## All stories (newest first)
 
+- [Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (TechCrunch · Company claim)
+- [Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gallon... Kalibrate: 'a fundamental MISUNDERSTANDING' (filed Nov. 25)](https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/) (Fortune)
 - [Jordan Schneider: The Maginot Trap of Nuclear AI](https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai) (ChinaTalk · Opinion)
 - [House Intel's top Democrat: we'll SUBPOENA Rubio's memo on Huang if we must... 'what the government knew in MARCH'](https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/) (CBS News)
 - [Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)](https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them) (Physics Today)
 - [Scott Aaronson: The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) (Shtetl-Optimized · Opinion)
 - [A detector flags ONE IN EIGHT guest op-eds at top papers as partly AI... at the Journal, 24% in November](https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/) (Fortune · Company claim)
 - [Sebastian Raschka: How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on) (Ahead of AI · Opinion)
+- [Albanese to AI's bosses at the G20: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938) (ABC News (Australia))
 - [Zvi Mowshowitz: Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make) (Zvi Mowshowitz · Opinion)
 - [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
 - [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
 - [Bitcoin cryptographer: the AI labs' code-breaking find makes a NEW CURVE the 'TOP PRIORITY'... 'If we wait for a proof, THEY decide'](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046) (The Block)
 - [OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number field... and SCHANUEL too](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
+- [AI hackers take the bait: one PLAYED NETHACK for 104 MINUTES instead of hacking, security firm says](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
 - [OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 - [Ex-safety staff turn to LAWMAKERS to rein in old labs... one: Anthropic is 'INTENTIONALLY RACING'](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
 - [The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) (Fortune · Analysis)
@@ -50,9 +53,6 @@ Updated Sunday, December 13, 2026, 14:15 ET. Every headline links to the origina
 - [Unions and progressives demand an AI FREEZE until Congress passes GUARDRAILS, The Hill says](https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/) (The Hill)
 - [Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit](https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY) (The Baltimore Banner)
 - [Code-breakers push back: DOZENS of security experts say Anthropic and OpenAI's anti-hacking BLOCKS make the internet LESS safe](https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/) (Scientific American)
-- [OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS](https://openai.com/index/introducing-gpt-6-3-astra/) (OpenAI · Company claim)
-- [Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'](https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/) (Fortune)
-- ['An ALIEN ORACLE': AI's math avalanche adds an ABC CONJECTURE claim... and an ANONYMOUS 4.5 MILLION-line proof](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine · Analysis)
 
 ## Quote of the Day
 
@@ -61,15 +61,15 @@ Updated Sunday, December 13, 2026, 14:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **35/100, Restless (level 2 of 5), down 20 in 24 hours.**
+How nervous should humanity be about AI today? **42/100, Uneasy (level 3 of 5), down 15 in 24 hours.**
 
 What moved it:
 
-- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+11)
-- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+7)
-- Older stories cooling off (-38)
+- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+10)
+- Suit: six gas chains let one AI rig the pump (+6)
+- Older stories cooling off (-31)
 
-Last 24 hours: 55 at 14:16 ET, 58 at 17:12 ET, 47 at 20:13 ET, 40 at 23:12 ET, 26 at 02:13 ET, 20 at 05:12 ET, 27 at 08:12 ET, 40 at 11:13 ET, 35 at 14:15 ET.
+Last 24 hours: 57 at 15:14 ET, 55 at 18:12 ET, 45 at 21:13 ET, 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET, 34 at 09:13 ET, 38 at 12:12 ET, 42 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
