@@ -17,6 +17,7 @@ Updated Sunday, December 13, 2026, 13:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Jordan Schneider: The Maginot Trap of Nuclear AI](https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai) (ChinaTalk · Opinion)
 - [House Intel's top Democrat: we'll SUBPOENA Rubio's memo on Huang if we must... 'what the government knew in MARCH'](https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/) (CBS News)
 - [Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)](https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them) (Physics Today)
 - [Scott Aaronson: The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) (Shtetl-Optimized · Opinion)
