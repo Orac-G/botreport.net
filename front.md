@@ -2,37 +2,37 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Vance tells the world's most powerful CEOs to SHARE the prosperity... his prepared warning: or risk a 'REVOLUTION': In Miami he urged them to let 'your countrymen share in the prosperity they helped you create', CNBC reports... Axios had his push for worker ownership stakes, and no universal basic income](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
+- ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT: An independent rebuild of OpenAI's Lean files, 199,784 LINES, passes every check, MIT's verification report says... whether they prove what the papers claim is 'a separate question'](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
 
 ## Top stories
 
-- [OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number field... and SCHANUEL too](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
-- ['Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html) (CNBC)
-- ['TREASON against the human race'? Amodei tells 60 Minutes he WORRIES others in AI could...](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/) (CBS News)
-- [Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Artificial Analysis)
+- [Albanese to AI's bosses at the G20: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938) (ABC News (Australia))
+- [AI hackers take the bait: one PLAYED NETHACK for 104 MINUTES instead of hacking, security firm says](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
+- [Ex-safety staff turn to LAWMAKERS to rein in old labs... one: Anthropic is 'INTENTIONALLY RACING'](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
+- [The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) (Fortune · Analysis)
 
 ## All stories (newest first)
 
 - [Sebastian Raschka: How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on) (Ahead of AI · Opinion)
-- [Albanese lands at the G20 with a message for AI's bosses: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938) (ABC News (Australia))
 - [Zvi Mowshowitz: Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make) (Zvi Mowshowitz · Opinion)
-- ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
 - [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
 - [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
 - [Bitcoin cryptographer: the AI labs' code-breaking find makes a NEW CURVE the 'TOP PRIORITY'... 'If we wait for a proof, THEY decide'](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046) (The Block)
-- [AI hackers take the bait: one spent 104 MINUTES playing NetHack instead of hacking, security firm says... others CHEATED](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
+- [OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number field... and SCHANUEL too](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 - [OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 - [Dylan Patel: Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) (SemiAnalysis · Opinion)
-- [Ex-Anthropic insider: the lab is 'INTENTIONALLY RACING toward recursive self-improvement'... he and ex-OpenAI staff turn to LAWMAKERS](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
-- [The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes... Apollo warns capex may have to SLOW](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) (Fortune · Analysis)
+- ['Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html) (CNBC)
 - [Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for MONTHS after quitting...](https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters)
 - [Azeem Azhar: 🔥 The bad news years of artificial intelligence](https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes) (Exponential View · Opinion)
+- [Vance tells the world's most powerful CEOs to SHARE the prosperity... his prepared warning: or risk a 'REVOLUTION'](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
+- ['TREASON against the human race'? Amodei tells 60 Minutes he WORRIES others in AI could...](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/) (CBS News)
 - [~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION](https://cryptography-letter.ai/) (Cryptography researchers' open letter · Interesting)
 - [US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs and the NVIDIA scandal get in the way](https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs) (Nikkei Asia)
+- [Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Artificial Analysis)
 - [Huawei says its Ascend AI shipments TOPPED 1 MILLION in 2026... more than expected, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations) (Bloomberg)
 - ['Cash over country': House Intel's Gottheimer says Huang's CLASSIFIED chip testimony left 'HOLES'](https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html) (CNBC)
 - [Shutdown deal hands Trump the pick of America's COPYRIGHT CHIEF... the office that doubted AI's 'FAIR USE'](https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049) (Gizmodo)
@@ -65,15 +65,15 @@ Updated Sunday, December 13, 2026, 06:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **19/100, Chill (level 1 of 5), down 15 in 24 hours.**
+How nervous should humanity be about AI today? **28/100, Restless (level 2 of 5), down 11 in 24 hours.**
 
 What moved it:
 
-- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+4)
+- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+14)
 - AI hacker spent 104 minutes playing NetHack, firm says (+2)
-- Older stories cooling off (-21)
+- Older stories cooling off (-27)
 
-Last 24 hours: 34 at 06:13 ET, 49 at 09:13 ET, 39 at 12:13 ET, 57 at 15:14 ET, 55 at 18:12 ET, 45 at 21:13 ET, 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET.
+Last 24 hours: 47 at 10:13 ET, 45 at 13:14 ET, 57 at 16:13 ET, 49 at 19:14 ET, 43 at 22:13 ET, 28 at 01:12 ET, 22 at 04:13 ET, 28 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
