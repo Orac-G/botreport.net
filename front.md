@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 00:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 13, 2026, 00:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Sebastian Raschka: How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on) (Ahead of AI · Opinion)
 - [Albanese lands at the G20 with a message for AI's bosses: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938) (ABC News (Australia))
 - [Zvi Mowshowitz: Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make) (Zvi Mowshowitz · Opinion)
 - ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
@@ -32,7 +33,6 @@ Updated Sunday, December 13, 2026, 00:14 ET. Every headline links to the origina
 - [Azeem Azhar: 🔥 The bad news years of artificial intelligence](https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes) (Exponential View · Opinion)
 - [~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION](https://cryptography-letter.ai/) (Cryptography researchers' open letter · Interesting)
 - [US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs and the NVIDIA scandal get in the way](https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs) (Nikkei Asia)
-- [Ben Thompson: 2026.50: Apple, Apps, and AI](https://stratechery.com/2026/apple-apps-and-ai/) (Stratechery · Opinion)
 - [Huawei says its Ascend AI shipments TOPPED 1 MILLION in 2026... more than expected, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations) (Bloomberg)
 - ['Cash over country': House Intel's Gottheimer says Huang's CLASSIFIED chip testimony left 'HOLES'](https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html) (CNBC)
 - [Shutdown deal hands Trump the pick of America's COPYRIGHT CHIEF... the office that doubted AI's 'FAIR USE'](https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049) (Gizmodo)
@@ -70,15 +70,15 @@ Updated Sunday, December 13, 2026, 00:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **30/100, Restless (level 2 of 5), down 20 in 24 hours.**
+How nervous should humanity be about AI today? **28/100, Restless (level 2 of 5), down 19 in 24 hours.**
 
 What moved it:
 
-- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+8)
+- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+7)
 - AI hacker spent 104 minutes playing NetHack, firm says (+4)
-- Older stories cooling off (-32)
+- Older stories cooling off (-30)
 
-Last 24 hours: 41 at 03:13 ET, 34 at 06:13 ET, 49 at 09:13 ET, 39 at 12:13 ET, 57 at 15:14 ET, 55 at 18:12 ET, 45 at 21:13 ET, 30 at 00:14 ET.
+Last 24 hours: 47 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 47 at 10:13 ET, 45 at 13:14 ET, 57 at 16:13 ET, 49 at 19:14 ET, 43 at 22:13 ET, 28 at 01:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:14:03Z",
+ "updated": "2026-12-13T06:13:00Z",
  "stories": [
   {
    "id": "abc-albanese-g20-ai-accelerant",
@@ -636,19 +636,6 @@
    "group": "uk-ai-broker"
   },
   {
-   "id": "op-ben-thompson-12120515",
-   "cat": "tech",
-   "h": "Ben Thompson: 2026.50: Apple, Apps, and AI",
-   "src": "Stratechery",
-   "url": "https://stratechery.com/2026/apple-apps-and-ai/",
-   "t": "2026-12-12T05:15:07Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "tldr": "Ben Thompson argues that iOS must be rethought for AI, and that Apple's focus on apps may leave it unprepared for an agentic future. He says Apple's software position is more precarious than the company itself appreciates.",
-   "added": "2026-12-12T06:13:27Z"
-  },
-  {
    "id": "int-63e9e78e",
    "cat": "tech",
    "h": "~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION",
@@ -696,6 +683,19 @@
    "opinion": true,
    "col": 1,
    "added": "2026-12-13T01:31:28Z"
+  },
+  {
+   "id": "op-sebastian-raschka-12130515",
+   "cat": "tech",
+   "h": "Sebastian Raschka: How US and Chinese LLMs Build on Each Other",
+   "src": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "t": "2026-12-13T05:15:18Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "tldr": "Raschka argues that US and Chinese open-weight models would not be this good without each other. He traces architectural ideas between labs, such as rotary position embeddings, proposed by Shenzhen-affiliated authors and credited in Meta's LLaMA paper.",
+   "added": "2026-12-13T06:13:15Z"
   }
  ],
  "quote": {
@@ -706,27 +706,27 @@
  },
  "meter": {
   "level": 2,
-  "score": 30,
-  "delta": -10,
+  "score": 28,
+  "delta": -2,
   "moves": [
    {
-    "d": -9,
-    "why": "Vance tells the world's most powerful CEOs to SHARE the prosperity....",
-    "id": "axios-vance-anti-ai-revolution"
+    "d": -1,
+    "why": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theori...",
+    "id": "sciam-math-war-openai-anthropic"
    }
   ],
   "contrib": {
-   "nyt-jensen-huang-lookalike-contest": 0.8,
-   "abc-albanese-g20-ai-accelerant": 1.2,
+   "nyt-jensen-huang-lookalike-contest": 0.6,
+   "abc-albanese-g20-ai-accelerant": 1.0,
    "cnbc-incident-response-covid": 0.1,
-   "tc-safety-insiders-encode-lawmakers": 0.6,
-   "fortune-ai-debt-bonanza-drying-up": 0.6,
-   "sciam-math-war-openai-anthropic": 7.8,
-   "mit-lean-check-openai-riemann": 1.7,
-   "openai-erh-schanuel-batch": 0.7,
+   "tc-safety-insiders-encode-lawmakers": 0.5,
+   "fortune-ai-debt-bonanza-drying-up": 0.5,
+   "sciam-math-war-openai-anthropic": 7.1,
+   "mit-lean-check-openai-riemann": 1.6,
+   "openai-erh-schanuel-batch": 0.6,
    "openai-abc-conjecture-preprint": 0.5,
-   "tracebit-agents-play-nethack": 4.4,
-   "block-ruffing-bitcoin-curve-priority": 1.5
+   "tracebit-agents-play-nethack": 4.0,
+   "block-ruffing-bitcoin-curve-priority": 1.2
   },
   "lastAdjust": 0,
   "history": [
@@ -1401,13 +1401,17 @@
    {
     "t": "2026-12-13T05:14:03Z",
     "s": 30
+   },
+   {
+    "t": "2026-12-13T06:12:59Z",
+    "s": 28
    }
   ],
-  "at": "2026-12-13T05:14:03Z",
+  "at": "2026-12-13T06:12:59Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -20,
+   "delta": -19,
    "period": "in 24 hours",
    "line": [
     {
@@ -2081,11 +2085,15 @@
     {
      "t": "2026-12-13T05:14:03Z",
      "s": 30
+    },
+    {
+     "t": "2026-12-13T06:12:59Z",
+     "s": 28
     }
    ],
    "drivers": [
     {
-     "d": 8,
+     "d": 7,
      "id": "sciam-math-war-openai-anthropic",
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
@@ -2095,62 +2103,59 @@
      "text": "AI hacker spent 104 minutes playing NetHack, firm says"
     },
     {
-     "d": -32,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-albanese-g20-ai-accelerant": -0.2,
-   "axios-vance-anti-ai-revolution": -9.2,
-   "block-ruffing-bitcoin-curve-priority": -0.2,
+   "block-ruffing-bitcoin-curve-priority": -0.3,
    "fortune-ai-debt-bonanza-drying-up": -0.1,
    "mit-lean-check-openai-riemann": -0.1,
-   "nyt-jensen-huang-lookalike-contest": -0.1,
-   "openai-abc-conjecture-preprint": -0.1,
-   "sciam-math-war-openai-anthropic": -0.1,
-   "tc-safety-insiders-encode-lawmakers": -0.1
+   "nyt-jensen-huang-lookalike-contest": -0.2,
+   "openai-erh-schanuel-batch": -0.1,
+   "sciam-math-war-openai-anthropic": -0.7,
+   "tc-safety-insiders-encode-lawmakers": -0.1,
+   "tracebit-agents-play-nethack": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": 1.2,
-   "anthropic-economists-2028-vastly-more-capable": -1.2,
-   "anthropic-risk-update-self-improvement": -2.7,
-   "ap-passport-hack-altman-harry": -0.1,
+   "abc-albanese-g20-ai-accelerant": 1.0,
+   "anthropic-economists-2028-vastly-more-capable": -1.1,
+   "anthropic-risk-update-self-improvement": -2.5,
    "axios-tom-brown-shares-20m-kids": -0.1,
-   "banner-maryland-emergency-ai-hack": -5.2,
-   "bbg-goldman-junior-banker-hiring-ai": -4.0,
-   "bbg-huawei-ascend-1-million": -2.1,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.7,
-   "block-ruffing-bitcoin-curve-priority": 1.5,
-   "cnbc-gottheimer-huang-cash-over-country": -2.1,
+   "banner-maryland-emergency-ai-hack": -4.9,
+   "bbg-goldman-junior-banker-hiring-ai": -3.3,
+   "bbg-huawei-ascend-1-million": -1.8,
+   "bbg-openai-misses-enterprise-goal-42pct": -0.6,
+   "block-ruffing-bitcoin-curve-priority": 1.2,
+   "cnbc-gottheimer-huang-cash-over-country": -1.8,
    "cnbc-incident-response-covid": 0.1,
-   "cnbc-nscale-monarch-pause": -1.7,
+   "cnbc-nscale-monarch-pause": -1.6,
    "cnbc-nvidia-10q-white-house-waters-sec": -0.2,
-   "crowdstrike-artex-290-orgs": -0.1,
    "d1-cyber-command-targeted-artex": -0.8,
    "fedscoop-trump-memo-ai-cyber-defense": 1.0,
-   "fortune-ai-debt-bonanza-drying-up": 0.6,
-   "fortune-ai-rich-bunker-compounds": -0.2,
-   "fortune-openai-device-no-2026-reveal": -1.1,
-   "gizmodo-copyright-office-shutdown-bill": -1.3,
+   "fortune-ai-debt-bonanza-drying-up": 0.5,
+   "fortune-ai-rich-bunker-compounds": -0.1,
+   "fortune-openai-device-no-2026-reveal": -0.9,
+   "gizmodo-copyright-office-shutdown-bill": -1.1,
    "guardian-xai-plume-from-space": -0.3,
-   "hill-unions-ai-freeze": -0.4,
-   "kjzz-spacex-colossus-3-cochise": -0.1,
-   "mit-lean-check-openai-riemann": 1.7,
-   "nyt-blumenthal-google-schools": -0.4,
-   "nyt-jensen-huang-lookalike-contest": 0.8,
+   "hill-unions-ai-freeze": -0.3,
+   "mit-lean-check-openai-riemann": 1.6,
+   "nyt-blumenthal-google-schools": -0.3,
+   "nyt-jensen-huang-lookalike-contest": 0.6,
    "openai-abc-conjecture-preprint": 0.5,
-   "openai-erh-schanuel-batch": 0.7,
-   "openai-gpt-6-3-astra": -4.7,
-   "quanta-ai-math-avalanche": -3.7,
-   "reg-search-smuggling": -1.3,
+   "openai-erh-schanuel-batch": 0.6,
+   "openai-gpt-6-3-astra": -4.4,
+   "quanta-ai-math-avalanche": -3.5,
+   "reg-search-smuggling": -1.2,
    "sbs-australia-ai-criminal-gangs": -0.2,
-   "sciam-cryptographers-letter-ai-codebreaking": -0.8,
-   "sciam-math-war-openai-anthropic": 7.8,
-   "tc-safety-insiders-encode-lawmakers": 0.6,
-   "tracebit-agents-play-nethack": 4.4
+   "sciam-cryptographers-letter-ai-codebreaking": -0.7,
+   "sciam-math-war-openai-anthropic": 7.1,
+   "tc-safety-insiders-encode-lawmakers": 0.5,
+   "tracebit-agents-play-nethack": 4.0
   }
  },
  "state": {
@@ -2469,5 +2474,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T06:18:00Z"
+ "next": "2026-12-13T07:18:00Z"
 }
