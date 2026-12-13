@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:13:05Z",
+ "updated": "2026-12-13T03:13:47Z",
  "stories": [
   {
    "id": "abc-albanese-g20-ai-accelerant",
@@ -44,7 +44,7 @@
    },
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50870672",
-    "comments": 7
+    "comments": 118
    },
    "col": 0,
    "card": "OpenAI's Riemann proofs pass every Lean check in a rebuild",
@@ -425,7 +425,7 @@
    "col": 2,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50857431",
-    "comments": 960
+    "comments": 968
    }
   },
   {
@@ -593,7 +593,7 @@
    "added": "2026-12-11T11:13:43Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50863065",
-    "comments": 194
+    "comments": 200
    }
   },
   {
@@ -706,52 +706,34 @@
  },
  "meter": {
   "level": 3,
-  "score": 45,
+  "score": 43,
   "delta": -2,
   "moves": [
-   {
-    "d": 2,
-    "why": "Albanese lands at the G20 with a message for AI's bosses: be 'A SOL...",
-    "id": "abc-albanese-g20-ai-accelerant"
-   },
    {
     "d": -1,
     "why": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theori...",
     "id": "sciam-math-war-openai-anthropic"
-   },
-   {
-    "d": -1,
-    "why": "'Incident response's COVID': AI hacks keep a Sophos chief on 17 STR...",
-    "id": "cnbc-incident-response-covid"
    }
   ],
   "contrib": {
-   "nyt-jensen-huang-lookalike-contest": 1.3,
+   "nyt-jensen-huang-lookalike-contest": 1.1,
    "aa-gpt-6-3-astra-quarter-cost": 0.2,
    "cbs-amodei-60-minutes-treason": 0.3,
-   "axios-vance-anti-ai-revolution": 8.8,
-   "abc-albanese-g20-ai-accelerant": 2.1,
-   "cnbc-incident-response-covid": 0.2,
-   "tc-safety-insiders-encode-lawmakers": 1.0,
-   "fortune-ai-debt-bonanza-drying-up": 1.0,
-   "sciam-math-war-openai-anthropic": 9.3,
-   "mit-lean-check-openai-riemann": 2.1,
+   "axios-vance-anti-ai-revolution": 9.0,
+   "abc-albanese-g20-ai-accelerant": 1.7,
+   "cnbc-incident-response-covid": 0.1,
+   "tc-safety-insiders-encode-lawmakers": 0.8,
+   "fortune-ai-debt-bonanza-drying-up": 0.8,
+   "sciam-math-war-openai-anthropic": 8.6,
+   "mit-lean-check-openai-riemann": 1.9,
    "openai-erh-schanuel-batch": 0.8,
-   "openai-abc-conjecture-preprint": 0.7,
-   "tracebit-agents-play-nethack": 5.2,
-   "block-ruffing-bitcoin-curve-priority": 2.5,
+   "openai-abc-conjecture-preprint": 0.6,
+   "tracebit-agents-play-nethack": 4.8,
+   "block-ruffing-bitcoin-curve-priority": 2.0,
    "fedscoop-trump-memo-ai-cyber-defense": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T02:13:28Z",
-    "s": 41
-   },
-   {
-    "t": "2026-12-06T03:13:01Z",
-    "s": 39
-   },
    {
     "t": "2026-12-06T04:12:40Z",
     "s": 37
@@ -1419,23 +1401,19 @@
    {
     "t": "2026-12-13T02:13:05Z",
     "s": 45
+   },
+   {
+    "t": "2026-12-13T03:13:47Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-13T02:13:05Z",
+  "at": "2026-12-13T03:13:47Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -16,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T02:13:28Z",
-     "s": 41
-    },
-    {
-     "t": "2026-12-06T03:13:01Z",
-     "s": 39
-    },
     {
      "t": "2026-12-06T04:12:40Z",
      "s": 37
@@ -2103,18 +2081,22 @@
     {
      "t": "2026-12-13T02:13:05Z",
      "s": 45
+    },
+    {
+     "t": "2026-12-13T03:13:47Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
      "d": 9,
-     "id": "sciam-math-war-openai-anthropic",
-     "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
+     "id": "axios-vance-anti-ai-revolution",
+     "text": "Vance to CEOs: share AI gains or risk a 'revolution'"
     },
     {
      "d": 9,
-     "id": "axios-vance-anti-ai-revolution",
-     "text": "Vance to CEOs: share AI gains or risk a 'revolution'"
+     "id": "sciam-math-war-openai-anthropic",
+     "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
     {
      "d": -34,
@@ -2123,68 +2105,62 @@
    ]
   },
   "change": {
-   "aa-gpt-6-3-astra-quarter-cost": -0.1,
-   "abc-albanese-g20-ai-accelerant": 2.1,
+   "abc-albanese-g20-ai-accelerant": -0.4,
    "axios-vance-anti-ai-revolution": 0.2,
-   "banner-maryland-emergency-ai-hack": -0.5,
    "block-ruffing-bitcoin-curve-priority": -0.5,
-   "cbs-amodei-60-minutes-treason": -0.1,
-   "cnbc-incident-response-covid": -0.6,
+   "cnbc-incident-response-covid": -0.1,
    "fortune-ai-debt-bonanza-drying-up": -0.2,
    "mit-lean-check-openai-riemann": -0.2,
-   "nyt-jensen-huang-lookalike-contest": -0.3,
-   "openai-erh-schanuel-batch": -0.1,
-   "reuters-boss-huang-longteng": -0.1,
-   "sciam-math-war-openai-anthropic": -0.9,
+   "nyt-jensen-huang-lookalike-contest": -0.2,
+   "openai-abc-conjecture-preprint": -0.1,
+   "sciam-math-war-openai-anthropic": -0.7,
    "tc-safety-insiders-encode-lawmakers": -0.2,
-   "tracebit-agents-play-nethack": -0.5
+   "tracebit-agents-play-nethack": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "aa-gpt-6-3-astra-quarter-cost": 0.2,
-   "abc-albanese-g20-ai-accelerant": 2.1,
-   "anthropic-economists-2028-vastly-more-capable": -1.6,
-   "anthropic-pretraining-rogue-deployment": -0.4,
-   "anthropic-risk-update-self-improvement": -3.6,
-   "ap-passport-hack-altman-harry": -0.2,
-   "axios-ai-researchers-clearance-snag": -0.1,
+   "abc-albanese-g20-ai-accelerant": 1.7,
+   "anthropic-economists-2028-vastly-more-capable": -1.4,
+   "anthropic-risk-update-self-improvement": -3.1,
+   "ap-passport-hack-altman-harry": -0.1,
    "axios-tom-brown-shares-20m-kids": -0.2,
-   "axios-vance-anti-ai-revolution": 8.8,
-   "banner-maryland-emergency-ai-hack": -7.0,
-   "bbg-openai-misses-enterprise-goal-42pct": -1.3,
-   "block-ruffing-bitcoin-curve-priority": 2.5,
+   "axios-vance-anti-ai-revolution": 9.0,
+   "banner-maryland-emergency-ai-hack": -6.1,
+   "bbg-goldman-junior-banker-hiring-ai": -5.8,
+   "bbg-openai-misses-enterprise-goal-42pct": -1.0,
+   "block-ruffing-bitcoin-curve-priority": 2.0,
    "cbs-amodei-60-minutes-treason": 0.3,
-   "cnbc-gates-cyberattacks-every-week": -0.1,
-   "cnbc-incident-response-covid": 0.2,
-   "cnbc-nscale-monarch-pause": -2.2,
-   "cnbc-nvidia-10q-white-house-waters-sec": -1.6,
+   "cnbc-incident-response-covid": 0.1,
+   "cnbc-nscale-monarch-pause": -1.9,
+   "cnbc-nvidia-10q-white-house-waters-sec": -1.2,
    "crowdstrike-artex-290-orgs": -0.1,
-   "d1-cyber-command-targeted-artex": -1.1,
-   "fedscoop-trump-memo-ai-cyber-defense": 1.0,
-   "fortune-ai-debt-bonanza-drying-up": 1.0,
-   "fortune-ai-rich-bunker-compounds": -0.3,
-   "fortune-brad-smith-60-days": -0.7,
-   "fortune-openai-device-no-2026-reveal": -2.0,
-   "guardian-xai-plume-from-space": -0.6,
-   "hill-unions-ai-freeze": -0.8,
-   "kjzz-spacex-colossus-3-cochise": -0.2,
-   "mit-lean-check-openai-riemann": 2.1,
-   "nyt-blumenthal-google-schools": -0.7,
-   "nyt-jensen-huang-lookalike-contest": 1.3,
-   "openai-abc-conjecture-preprint": 0.7,
+   "d1-cyber-command-targeted-artex": -1.0,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.9,
+   "fortune-ai-debt-bonanza-drying-up": 0.8,
+   "fortune-ai-rich-bunker-compounds": -0.2,
+   "fortune-brad-smith-60-days": -0.6,
+   "fortune-openai-device-no-2026-reveal": -1.5,
+   "gizmodo-copyright-office-shutdown-bill": -1.9,
+   "guardian-xai-plume-from-space": -0.5,
+   "hill-unions-ai-freeze": -0.6,
+   "kjzz-spacex-colossus-3-cochise": -0.1,
+   "mit-lean-check-openai-riemann": 1.9,
+   "nyt-blumenthal-google-schools": -0.6,
+   "nyt-jensen-huang-lookalike-contest": 1.1,
+   "openai-abc-conjecture-preprint": 0.6,
    "openai-erh-schanuel-batch": 0.8,
-   "openai-gpt-6-3-astra": -6.2,
-   "quanta-ai-math-avalanche": -4.9,
-   "reg-search-smuggling": -1.8,
-   "sbs-australia-ai-criminal-gangs": -0.3,
-   "sciam-cryptographers-letter-ai-codebreaking": -1.5,
-   "sciam-math-war-openai-anthropic": 9.3,
-   "scmp-openai-china-subsidiary": -0.1,
+   "openai-gpt-6-3-astra": -5.4,
+   "quanta-ai-math-avalanche": -4.3,
+   "reg-search-smuggling": -1.5,
+   "sbs-australia-ai-criminal-gangs": -0.2,
+   "sciam-cryptographers-letter-ai-codebreaking": -1.2,
+   "sciam-math-war-openai-anthropic": 8.6,
    "semafor-lutnick-blame-bessent-nvidia": -0.2,
-   "tc-google-engineer-quits-reckless-pace": -0.4,
-   "tc-safety-insiders-encode-lawmakers": 1.0,
-   "tracebit-agents-play-nethack": 5.2
+   "tc-google-engineer-quits-reckless-pace": -0.3,
+   "tc-safety-insiders-encode-lawmakers": 0.8,
+   "tracebit-agents-play-nethack": 4.8
   }
  },
  "state": {
@@ -2335,21 +2311,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:13 ET",
+   "asOf": "22:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47719.0,
-     "chg": 1.02
+     "price": 47992.0,
+     "chg": 1.28
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1462.82,
-     "chg": 0.66
+     "price": 1472.15,
+     "chg": 1.19
     }
    ]
   },
@@ -2457,14 +2433,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:13 ET",
+   "asOf": "22:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
      "p": ">99",
-     "chg": 78,
+     "chg": 81,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 193653
@@ -2474,7 +2450,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 44,
-     "chg": 8,
+     "chg": 9,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 102213
@@ -2483,7 +2459,7 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 79,
+     "p": 78,
      "chg": 8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
@@ -2503,5 +2479,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T03:18:00Z"
+ "next": "2026-12-13T04:18:00Z"
 }
