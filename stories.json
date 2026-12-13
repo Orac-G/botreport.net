@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:13:07Z",
+ "updated": "2026-12-13T09:13:12Z",
  "stories": [
   {
    "id": "abc-albanese-g20-ai-accelerant",
@@ -425,7 +425,7 @@
    "col": 2,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50857431",
-    "comments": 970
+    "comments": 976
    }
   },
   {
@@ -593,7 +593,7 @@
    "added": "2026-12-11T11:13:43Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50863065",
-    "comments": 200
+    "comments": 203
    }
   },
   {
@@ -608,19 +608,6 @@
    "card": "Anthropic economists: better-than-even odds AI tops us by 2028",
    "added": "2026-12-11T10:14:49Z",
    "col": 1
-  },
-  {
-   "id": "bbg-uk-broker-us-china-ai-accord",
-   "cat": "politics",
-   "h": "UK plays MATCHMAKER: a US-CHINA AI safety deal in the NEW YEAR, Bloomberg says...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china",
-   "t": "2026-12-11T09:11:39Z",
-   "group": "uk-ai-broker",
-   "tldr": "The UK is engaging American and Chinese officials in an attempt to broker an agreement on AI safety soon in the new year, Bloomberg reports. The deal would involve deep independent access to their technology.",
-   "col": 1,
-   "card": "UK seeks a US-China AI safety deal in the new year",
-   "added": "2026-12-11T09:13:37Z"
   },
   {
    "id": "int-63e9e78e",
@@ -693,33 +680,21 @@
  },
  "meter": {
   "level": 2,
-  "score": 24,
+  "score": 22,
   "delta": -2,
-  "moves": [
-   {
-    "d": -1,
-    "why": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theori...",
-    "id": "sciam-math-war-openai-anthropic"
-   }
-  ],
+  "moves": [],
   "contrib": {
-   "tc-safety-insiders-encode-lawmakers": 0.3,
-   "fortune-ai-debt-bonanza-drying-up": 0.3,
-   "sciam-math-war-openai-anthropic": 5.8,
-   "mit-lean-check-openai-riemann": 1.3,
+   "sciam-math-war-openai-anthropic": 5.3,
+   "mit-lean-check-openai-riemann": 1.2,
    "openai-erh-schanuel-batch": 0.5,
    "openai-abc-conjecture-preprint": 0.4,
-   "tracebit-agents-play-nethack": 3.3,
-   "block-ruffing-bitcoin-curve-priority": 0.8,
-   "nyt-jensen-huang-lookalike-contest": 0.4,
-   "abc-albanese-g20-ai-accelerant": 0.6
+   "tracebit-agents-play-nethack": 3.0,
+   "block-ruffing-bitcoin-curve-priority": 0.6,
+   "nyt-jensen-huang-lookalike-contest": 0.3,
+   "abc-albanese-g20-ai-accelerant": 0.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T09:12:47Z",
-    "s": 33
-   },
    {
     "t": "2026-12-06T10:12:45Z",
     "s": 32
@@ -1387,19 +1362,19 @@
    {
     "t": "2026-12-13T08:13:07Z",
     "s": 24
+   },
+   {
+    "t": "2026-12-13T09:13:12Z",
+    "s": 22
    }
   ],
-  "at": "2026-12-13T08:13:07Z",
+  "at": "2026-12-13T09:13:12Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -17,
+   "delta": -16,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T09:12:47Z",
-     "s": 33
-    },
     {
      "t": "2026-12-06T10:12:45Z",
      "s": 32
@@ -2067,11 +2042,15 @@
     {
      "t": "2026-12-13T08:13:07Z",
      "s": 24
+    },
+    {
+     "t": "2026-12-13T09:13:12Z",
+     "s": 22
     }
    ],
    "drivers": [
     {
-     "d": 6,
+     "d": 5,
      "id": "sciam-math-war-openai-anthropic",
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
@@ -2081,55 +2060,50 @@
      "text": "AI hacker spent 104 minutes playing NetHack, firm says"
     },
     {
-     "d": -26,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-albanese-g20-ai-accelerant": -0.2,
+   "abc-albanese-g20-ai-accelerant": -0.1,
    "block-ruffing-bitcoin-curve-priority": -0.2,
-   "fortune-ai-debt-bonanza-drying-up": -0.1,
+   "fortune-ai-debt-bonanza-drying-up": -0.3,
    "mit-lean-check-openai-riemann": -0.1,
    "nyt-jensen-huang-lookalike-contest": -0.1,
-   "openai-abc-conjecture-preprint": -0.1,
-   "openai-erh-schanuel-batch": -0.1,
-   "sciam-math-war-openai-anthropic": -0.6,
-   "tc-safety-insiders-encode-lawmakers": -0.1,
+   "sciam-math-war-openai-anthropic": -0.5,
+   "tc-safety-insiders-encode-lawmakers": -0.3,
    "tracebit-agents-play-nethack": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": 0.6,
+   "abc-albanese-g20-ai-accelerant": 0.5,
    "anthropic-economists-2028-vastly-more-capable": -0.9,
-   "anthropic-risk-update-self-improvement": -2.1,
-   "banner-maryland-emergency-ai-hack": -4.2,
-   "bbg-goldman-junior-banker-hiring-ai": -2.3,
-   "bbg-huawei-ascend-1-million": -1.2,
-   "bbg-openai-misses-enterprise-goal-42pct": -0.4,
-   "block-ruffing-bitcoin-curve-priority": 0.8,
-   "cnbc-gottheimer-huang-cash-over-country": -1.2,
-   "cnbc-nscale-monarch-pause": -1.3,
+   "anthropic-risk-update-self-improvement": -2.0,
+   "banner-maryland-emergency-ai-hack": -3.8,
+   "bbg-goldman-junior-banker-hiring-ai": -1.8,
+   "bbg-huawei-ascend-1-million": -1.0,
+   "bbg-openai-misses-enterprise-goal-42pct": -0.3,
+   "block-ruffing-bitcoin-curve-priority": 0.6,
+   "cnbc-gottheimer-huang-cash-over-country": -1.0,
+   "cnbc-nscale-monarch-pause": -1.2,
    "cnbc-nvidia-10q-white-house-waters-sec": -0.1,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.9,
-   "fortune-ai-debt-bonanza-drying-up": 0.3,
-   "fortune-ai-rich-bunker-compounds": -0.1,
-   "fortune-openai-device-no-2026-reveal": -0.6,
-   "gizmodo-copyright-office-shutdown-bill": -0.8,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.8,
+   "fortune-openai-device-no-2026-reveal": -0.5,
+   "gizmodo-copyright-office-shutdown-bill": -0.6,
    "hill-unions-ai-freeze": -0.2,
-   "mit-lean-check-openai-riemann": 1.3,
-   "nyt-jensen-huang-lookalike-contest": 0.4,
+   "mit-lean-check-openai-riemann": 1.2,
+   "nyt-jensen-huang-lookalike-contest": 0.3,
    "openai-abc-conjecture-preprint": 0.4,
    "openai-erh-schanuel-batch": 0.5,
-   "openai-gpt-6-3-astra": -3.7,
-   "quanta-ai-math-avalanche": -3.0,
-   "reg-search-smuggling": -1.1,
-   "sbs-australia-ai-criminal-gangs": -0.7,
+   "openai-gpt-6-3-astra": -3.4,
+   "quanta-ai-math-avalanche": -2.7,
+   "reg-search-smuggling": -1.0,
+   "sbs-australia-ai-criminal-gangs": -0.6,
    "sciam-cryptographers-letter-ai-codebreaking": -0.4,
-   "sciam-math-war-openai-anthropic": 5.8,
-   "tc-safety-insiders-encode-lawmakers": 0.3,
-   "tracebit-agents-play-nethack": 3.3
+   "sciam-math-war-openai-anthropic": 5.3,
+   "tracebit-agents-play-nethack": 3.0
   }
  },
  "state": {
@@ -2280,21 +2254,21 @@
    ]
   },
   "crypto": {
-   "asOf": "02:13 ET",
+   "asOf": "04:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48416.0,
-     "chg": 1.78
+     "price": 48233.0,
+     "chg": 1.18
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1488.05,
-     "chg": 1.78
+     "price": 1485.49,
+     "chg": 1.36
     }
    ]
   },
@@ -2402,14 +2376,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "02:13 ET",
+   "asOf": "04:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Riemann Hypothesis",
-     "p": ">99",
-     "chg": 81,
+     "lead": "Collatz Conjecture",
+     "p": 5,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 193653
@@ -2429,7 +2403,7 @@
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
      "p": 76,
-     "chg": 3,
+     "chg": 6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 78730
@@ -2448,5 +2422,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T09:18:00Z"
+ "next": "2026-12-13T10:18:00Z"
 }
