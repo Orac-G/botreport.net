@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-13T00:14:33Z",
+ "updated": "2026-12-13T01:13:33Z",
  "stories": [
+  {
+   "id": "sciam-math-war-openai-anthropic",
+   "cat": "tech",
+   "h": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+   "t": "2026-12-13T01:11:44Z",
+   "group": "ai-math-december",
+   "tldr": "Scientific American reports outside mathematicians have verified some of OpenAI's newly released Lean proofs, including a Riemann hypothesis expansion that preempts a claim by Anthropic's Levent Alp\u00f6ge, who has shared no proofs. Number theorist David Loeffler says decades of the field's work 'might just have turned out to be irrelevant'.",
+   "col": 0,
+   "card": "'Math war': OpenAI's proofs pre-empt an Anthropic claim",
+   "added": "2026-12-13T01:13:41Z"
+  },
   {
    "id": "mit-lean-check-openai-riemann",
    "cat": "tech",
@@ -60,7 +73,7 @@
    "red": true,
    "top": true,
    "group": "ai-math-december",
-   "tldr": "OpenAI posted papers dated Dec. 11 claiming proofs of the extended Riemann hypothesis for every number field and of Schanuel's conjecture, from an unreleased internal model. OpenAI says Lean checks the Riemann result; no outside mathematician has confirmed it, and the paper cites Alp\u00f6ge's earlier Claude-aided claim.",
+   "tldr": "OpenAI posted papers dated Dec. 11 claiming proofs of the extended Riemann hypothesis for every number field and of Schanuel's conjecture, from an unreleased model. Scientific American reports outside mathematicians have verified some of the proofs, including the Riemann result, and that bugs found in others may be easily fixable.",
    "card": "OpenAI's machine claims Riemann for every number field",
    "added": "2026-12-12T21:14:03Z"
   },
@@ -410,7 +423,7 @@
    "url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
    "t": "2026-12-11T18:11:45Z",
    "tldr": "A Compass real estate agent told Fortune that Anthropic and OpenAI employees are keener than most to buy or build multigenerational Bay Area compounds, often with $10 million to $20 million budgets. She said some purchases have a 'doomsday shadow': buyers want 'somewhere safe in case the world implodes.'",
-   "col": 0,
+   "col": 1,
    "card": "AI's new rich want compounds: 'a bunker situation', agent says",
    "added": "2026-12-11T18:14:28Z"
   },
@@ -668,41 +681,41 @@
  },
  "meter": {
   "level": 3,
-  "score": 49,
-  "delta": -6,
+  "score": 47,
+  "delta": -2,
   "moves": [
    {
-    "d": -15,
-    "why": "OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number...",
-    "id": "openai-erh-schanuel-batch"
+    "d": 10,
+    "why": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theori...",
+    "id": "sciam-math-war-openai-anthropic"
    },
    {
-    "d": 10,
+    "d": -8,
     "why": "OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent reb...",
     "id": "mit-lean-check-openai-riemann"
    },
    {
-    "d": 2,
-    "why": "San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LE...",
-    "id": "nyt-jensen-huang-lookalike-contest"
+    "d": -2,
+    "why": "OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number...",
+    "id": "openai-erh-schanuel-batch"
    }
   ],
   "contrib": {
-   "openai-gpt-6-3-astra": 0.5,
    "banner-maryland-emergency-ai-hack": 0.5,
-   "nyt-jensen-huang-lookalike-contest": 2.0,
+   "nyt-jensen-huang-lookalike-contest": 1.6,
    "reuters-boss-huang-longteng": 0.1,
-   "aa-gpt-6-3-astra-quarter-cost": 0.4,
-   "cbs-amodei-60-minutes-treason": 0.5,
-   "axios-vance-anti-ai-revolution": 8.5,
-   "cnbc-incident-response-covid": 0.9,
-   "tc-safety-insiders-encode-lawmakers": 1.5,
-   "fortune-ai-debt-bonanza-drying-up": 1.5,
-   "mit-lean-check-openai-riemann": 9.9,
-   "openai-erh-schanuel-batch": 2.4,
-   "openai-abc-conjecture-preprint": 0.8,
-   "tracebit-agents-play-nethack": 6.2,
-   "block-ruffing-bitcoin-curve-priority": 3.7,
+   "aa-gpt-6-3-astra-quarter-cost": 0.3,
+   "cbs-amodei-60-minutes-treason": 0.4,
+   "axios-vance-anti-ai-revolution": 8.6,
+   "cnbc-incident-response-covid": 0.8,
+   "tc-safety-insiders-encode-lawmakers": 1.2,
+   "fortune-ai-debt-bonanza-drying-up": 1.2,
+   "sciam-math-war-openai-anthropic": 10.2,
+   "mit-lean-check-openai-riemann": 2.3,
+   "openai-erh-schanuel-batch": 0.9,
+   "openai-abc-conjecture-preprint": 0.7,
+   "tracebit-agents-play-nethack": 5.7,
+   "block-ruffing-bitcoin-curve-priority": 3.0,
    "fedscoop-trump-memo-ai-cyber-defense": -0.1
   },
   "lastAdjust": 0,
@@ -1378,9 +1391,13 @@
    {
     "t": "2026-12-13T00:14:32Z",
     "s": 49
+   },
+   {
+    "t": "2026-12-13T01:13:33Z",
+    "s": 47
    }
   ],
-  "at": "2026-12-13T00:14:32Z",
+  "at": "2026-12-13T01:13:33Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
@@ -2058,84 +2075,91 @@
     {
      "t": "2026-12-13T00:14:32Z",
      "s": 49
+    },
+    {
+     "t": "2026-12-13T01:13:33Z",
+     "s": 47
     }
    ],
    "drivers": [
     {
      "d": 10,
-     "id": "mit-lean-check-openai-riemann",
-     "text": "OpenAI's Riemann proofs pass every Lean check in a rebuild"
+     "id": "sciam-math-war-openai-anthropic",
+     "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
     {
-     "d": 8,
+     "d": 9,
      "id": "axios-vance-anti-ai-revolution",
      "text": "Vance to CEOs: share AI gains or risk a 'revolution'"
     },
     {
-     "d": -33,
+     "d": -34,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-vance-anti-ai-revolution": 0.5,
-   "banner-maryland-emergency-ai-hack": -0.1,
-   "block-ruffing-bitcoin-curve-priority": -0.6,
-   "cnbc-incident-response-covid": -0.2,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
-   "fortune-ai-debt-bonanza-drying-up": -0.2,
-   "mit-lean-check-openai-riemann": 9.9,
-   "nyt-jensen-huang-lookalike-contest": 2.0,
-   "openai-abc-conjecture-preprint": -1.2,
-   "openai-erh-schanuel-batch": -15.0,
-   "reuters-boss-huang-longteng": -0.2,
-   "tc-safety-insiders-encode-lawmakers": -0.2,
-   "tracebit-agents-play-nethack": -0.2
+   "aa-gpt-6-3-astra-quarter-cost": -0.1,
+   "axios-vance-anti-ai-revolution": 0.1,
+   "block-ruffing-bitcoin-curve-priority": -0.7,
+   "cbs-amodei-60-minutes-treason": -0.1,
+   "cnbc-incident-response-covid": -0.1,
+   "fortune-ai-debt-bonanza-drying-up": -0.3,
+   "mit-lean-check-openai-riemann": -7.6,
+   "nyt-jensen-huang-lookalike-contest": -0.4,
+   "openai-abc-conjecture-preprint": -0.1,
+   "openai-erh-schanuel-batch": -1.5,
+   "openai-gpt-6-3-astra": -0.5,
+   "sciam-math-war-openai-anthropic": 10.2,
+   "tc-safety-insiders-encode-lawmakers": -0.3,
+   "tracebit-agents-play-nethack": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": 0.4,
-   "anthropic-economists-2028-vastly-more-capable": -1.8,
+   "aa-gpt-6-3-astra-quarter-cost": 0.3,
+   "anthropic-economists-2028-vastly-more-capable": -1.7,
    "anthropic-pretraining-rogue-deployment": -0.5,
-   "anthropic-risk-update-self-improvement": -4.1,
+   "anthropic-risk-update-self-improvement": -3.9,
    "ap-passport-hack-altman-harry": -0.2,
    "axios-ai-researchers-clearance-snag": -0.1,
-   "axios-tom-brown-shares-20m-kids": -0.3,
-   "axios-vance-anti-ai-revolution": 8.5,
-   "banner-maryland-emergency-ai-hack": -7.6,
-   "bbg-openai-misses-enterprise-goal-42pct": -1.8,
-   "block-ruffing-bitcoin-curve-priority": 3.7,
-   "cbs-amodei-60-minutes-treason": 0.5,
-   "cnbc-gates-cyberattacks-every-week": -0.2,
-   "cnbc-incident-response-covid": 0.9,
-   "cnbc-nscale-monarch-pause": -2.6,
+   "axios-tom-brown-shares-20m-kids": -0.2,
+   "axios-vance-anti-ai-revolution": 8.6,
+   "banner-maryland-emergency-ai-hack": -7.1,
+   "bbg-openai-misses-enterprise-goal-42pct": -1.5,
+   "block-ruffing-bitcoin-curve-priority": 3.0,
+   "cbs-amodei-60-minutes-treason": 0.4,
+   "cnbc-gates-cyberattacks-every-week": -0.1,
+   "cnbc-incident-response-covid": 0.8,
+   "cnbc-nscale-monarch-pause": -2.4,
+   "cnbc-nvidia-10q-white-house-waters-sec": -1.9,
    "coindesk-bitcoin-record-losing-streak": -0.1,
    "crowdstrike-artex-290-orgs": -0.1,
-   "d1-cyber-command-targeted-artex": -1.3,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.9,
-   "fortune-ai-debt-bonanza-drying-up": 1.5,
-   "fortune-ai-rich-bunker-compounds": -0.5,
+   "d1-cyber-command-targeted-artex": -1.2,
+   "fedscoop-trump-memo-ai-cyber-defense": 1.0,
+   "fortune-ai-debt-bonanza-drying-up": 1.2,
+   "fortune-ai-rich-bunker-compounds": -0.4,
    "fortune-brad-smith-60-days": -0.8,
-   "guardian-xai-plume-from-space": -0.9,
-   "hill-unions-ai-freeze": -1.2,
+   "guardian-xai-plume-from-space": -0.7,
+   "hill-unions-ai-freeze": -1.0,
    "kjzz-spacex-colossus-3-cochise": -0.2,
-   "mit-lean-check-openai-riemann": 9.9,
-   "nyt-blumenthal-google-schools": -1.1,
-   "nyt-jensen-huang-lookalike-contest": 2.0,
-   "openai-abc-conjecture-preprint": 0.8,
-   "openai-erh-schanuel-batch": 2.4,
+   "mit-lean-check-openai-riemann": 2.3,
+   "nyt-blumenthal-google-schools": -0.9,
+   "nyt-jensen-huang-lookalike-contest": 1.6,
+   "openai-abc-conjecture-preprint": 0.7,
+   "openai-erh-schanuel-batch": 0.9,
    "openai-gpt-6-3-astra": -6.7,
-   "quanta-ai-math-avalanche": -5.7,
-   "reg-search-smuggling": -2.0,
+   "quanta-ai-math-avalanche": -5.4,
+   "reg-search-smuggling": -1.9,
    "reuters-boss-huang-longteng": 0.1,
    "sbs-australia-ai-criminal-gangs": -0.3,
-   "sciam-cryptographers-letter-ai-codebreaking": -2.2,
+   "sciam-cryptographers-letter-ai-codebreaking": -1.8,
+   "sciam-math-war-openai-anthropic": 10.2,
    "scmp-openai-china-subsidiary": -0.1,
-   "semafor-lutnick-blame-bessent-nvidia": -1.2,
-   "tc-google-engineer-quits-reckless-pace": -0.5,
-   "tc-safety-insiders-encode-lawmakers": 1.5,
-   "tracebit-agents-play-nethack": 6.2
+   "semafor-lutnick-blame-bessent-nvidia": -0.2,
+   "tc-google-engineer-quits-reckless-pace": -0.4,
+   "tc-safety-insiders-encode-lawmakers": 1.2,
+   "tracebit-agents-play-nethack": 5.7
   }
  },
  "state": {
@@ -2286,21 +2310,21 @@
    ]
   },
   "crypto": {
-   "asOf": "18:16 ET",
+   "asOf": "20:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47514.0,
-     "chg": 1.42
+     "price": 47719.0,
+     "chg": 1.02
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1456.33,
-     "chg": 0.72
+     "price": 1462.82,
+     "chg": 0.66
     }
    ]
   },
@@ -2408,14 +2432,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "18:16 ET",
+   "asOf": "20:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Riemann Hypothesis",
-     "p": 98,
-     "chg": 77,
+     "p": ">99",
+     "chg": 78,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 193653
@@ -2434,8 +2458,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 75,
-     "chg": null,
+     "p": 79,
+     "chg": 8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 78730
@@ -2445,7 +2469,7 @@
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 86,
-     "chg": -1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 77759
@@ -2454,5 +2478,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T01:18:00Z"
+ "next": "2026-12-13T02:18:00Z"
 }
