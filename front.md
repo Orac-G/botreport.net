@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -61,7 +61,6 @@ Updated Sunday, December 13, 2026, 02:13 ET. Every headline links to the origina
 - ['SEARCH SMUGGLING': OpenAI, Anthropic and Google models GUESS first... then hunt for sources that agree, researcher finds](https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941) (The Register · Not yet verified)
 - [Anthropic economists: BETTER-THAN-EVEN odds AI is 'VASTLY MORE CAPABLE than the best humans' by 2028](https://www.anthropic.com/research/working-papers/2026-04) (Anthropic · Preprint)
 - [UK plays MATCHMAKER: a US-CHINA AI safety deal in the NEW YEAR, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china) (Bloomberg)
-- [Burnham's G20 pitch: get TRUMP to back REGULATORS stationed INSIDE the AI labs...](https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7) (Financial Times)
 
 ## Quote of the Day
 
@@ -70,15 +69,15 @@ Updated Sunday, December 13, 2026, 02:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **26/100, Restless (level 2 of 5), down 17 in 24 hours.**
+How nervous should humanity be about AI today? **24/100, Restless (level 2 of 5), down 17 in 24 hours.**
 
 What moved it:
 
 - 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+6)
-- AI hacker spent 104 minutes playing NetHack, firm says (+4)
-- Older stories cooling off (-27)
+- AI hacker spent 104 minutes playing NetHack, firm says (+3)
+- Older stories cooling off (-26)
 
-Last 24 hours: 43 at 02:14 ET, 36 at 05:13 ET, 42 at 08:13 ET, 48 at 11:15 ET, 55 at 14:16 ET, 58 at 17:12 ET, 47 at 20:13 ET, 40 at 23:12 ET, 26 at 02:13 ET.
+Last 24 hours: 34 at 06:13 ET, 49 at 09:13 ET, 39 at 12:13 ET, 57 at 15:14 ET, 55 at 18:12 ET, 45 at 21:13 ET, 30 at 00:14 ET, 24 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
