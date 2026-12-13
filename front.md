@@ -17,6 +17,7 @@ Updated Sunday, December 13, 2026, 09:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Scott Aaronson: The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) (Shtetl-Optimized · Opinion)
 - ['They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al Jazeera follows the trail to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 - [A detector flags ONE IN EIGHT guest op-eds at top papers as partly AI... at the Journal, 24% in November](https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/) (Fortune · Company claim)
 - [Sebastian Raschka: How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on) (Ahead of AI · Opinion)
@@ -29,7 +30,6 @@ Updated Sunday, December 13, 2026, 09:13 ET. Every headline links to the origina
 - [Dylan Patel: Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) (SemiAnalysis · Opinion)
 - ['Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html) (CNBC)
 - [Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for MONTHS after quitting...](https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters)
-- [Azeem Azhar: 🔥 The bad news years of artificial intelligence](https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes) (Exponential View · Opinion)
 - [Vance tells the world's most powerful CEOs to SHARE the prosperity... his prepared warning: or risk a 'REVOLUTION'](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
 - ['TREASON against the human race'? Amodei tells 60 Minutes he WORRIES others in AI could...](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/) (CBS News)
 - [~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION](https://cryptography-letter.ai/) (Cryptography researchers' open letter · Interesting)
