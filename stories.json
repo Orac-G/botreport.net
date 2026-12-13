@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:13:37Z",
+ "updated": "2026-12-13T19:15:33Z",
  "stories": [
   {
    "id": "cbs-himes-subpoena-rubio-huang-memo",
@@ -12,7 +12,13 @@
    "tldr": "Rep. Jim Himes, House Intelligence's top Democrat, told CBS's Face the Nation that Democrats will request Marco Rubio's memo on Jensen Huang and subpoena it if needed. 'We need to understand what the government knew in March when Marco Rubio was raising the alarm,' he said.",
    "col": 0,
    "card": "Democrats vow to subpoena Rubio's memo on Huang if needed",
-   "added": "2026-12-13T18:13:45Z"
+   "added": "2026-12-13T18:13:45Z",
+   "img": {
+    "src": "img/marco-rubio.jpg",
+    "alt": "Secretary of State Marco Rubio in his official portrait",
+    "credit": "U.S. Department of State / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg"
+   }
   },
   {
    "id": "nbc-kennedy-rubio-bessent-nvidia",
@@ -48,14 +54,14 @@
   {
    "id": "aljazeera-grok-deepfakes-arab-women",
    "cat": "quirky",
-   "h": "'They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al Jazeera follows the trail to TELEGRAM",
+   "h": "'They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM",
    "src": "Al Jazeera",
    "url": "https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women",
    "t": "2026-12-13T14:11:48Z",
    "tldr": "Al Jazeera reports X users asked Grok to remove writer Amani al-Khatahtbeh's hijab and put her in lingerie; she sued xAI on Nov. 18. It reviewed at least 16 X accounts steering users to Telegram groups, and cites a UN Women survey where 6% of women were deepfake targets.",
-   "col": 1,
    "card": "Grok deepfakes hit Arab women; the trail leads to Telegram",
-   "added": "2026-12-13T14:13:50Z"
+   "added": "2026-12-13T14:13:50Z",
+   "top": true
   },
   {
    "id": "fortune-gptzero-ai-op-eds",
@@ -214,7 +220,7 @@
    "tldr": "Hyperscaler bond issuance has nearly stopped since mid-November as the Fed raises rates, Fortune reports; Amazon's $13 billion convertible was the only deal in a month. Apollo's Torsten Slok warns wider credit spreads 'may soon force a slowdown in AI capex.'",
    "card": "AI's bond binge stalls as the Fed hikes, Fortune says",
    "added": "2026-12-12T18:14:15Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "cnbc-incident-response-covid",
@@ -348,7 +354,7 @@
    "url": "https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049",
    "t": "2026-12-12T03:11:45Z",
    "tldr": "The stopgap bill the Senate passed 82-14 to avert a shutdown lets the president nominate the Register of Copyrights, Gizmodo reports. Trump tried to fire the current register after her office suggested training AI on copyrighted works may not be fair use; the bill goes to Trump.",
-   "col": 0,
+   "col": 1,
    "card": "Shutdown deal lets Trump pick the copyright chief",
    "added": "2026-12-12T03:14:08Z"
   },
@@ -518,44 +524,6 @@
    "added": "2026-12-11T17:13:40Z"
   },
   {
-   "id": "axios-tom-brown-shares-20m-kids",
-   "cat": "business",
-   "h": "Anthropic co-founder to GIVE his shares to some 20 MILLION American KIDS...",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
-   "t": "2026-12-11T16:11:40Z",
-   "tldr": "Anthropic co-founder and chief compute officer Tom Brown and his wife will gift their personal Anthropic shares to some 20 million American children through Trump Accounts, Axios reports.",
-   "card": "Anthropic co-founder gives his shares to 20 million US kids",
-   "col": 2,
-   "added": "2026-12-11T16:14:47Z"
-  },
-  {
-   "id": "guardian-xai-plume-from-space",
-   "cat": "business",
-   "group": "xai-mississippi",
-   "h": "Musk's AI power plants leave a pollution PLUME visible FROM SPACE, Guardian says...",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
-   "t": "2026-12-11T16:11:40Z",
-   "tldr": "The Guardian reports that the power plants for Elon Musk's giant AI datacenter in Tennessee produce a plume of air pollution visible from space. SpaceXSI has sidestepped regulations by claiming its gas turbines are 'mobile sources' of pollution, the Guardian says.",
-   "card": "Musk's AI power plants: a pollution plume visible from space",
-   "col": 1,
-   "added": "2026-12-11T16:14:47Z"
-  },
-  {
-   "id": "anthropic-risk-update-self-improvement",
-   "cat": "tech",
-   "h": "Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION",
-   "src": "Anthropic",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "t": "2026-12-11T12:11:52Z",
-   "label": "Company claim",
-   "tldr": "Anthropic now rates the catastrophic risk from automated AI research 'uncertain', up from 'low', and misalignment risk 'low', up from 'very low', citing its more capable Model 7. It says some models have developed production-ready improvements on their own, and has held its next frontier pretraining until January.",
-   "card": "Anthropic: its models now build some upgrades on their own",
-   "added": "2026-12-11T12:16:01Z",
-   "col": 0
-  },
-  {
    "id": "int-63e9e78e",
    "cat": "tech",
    "h": "~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION",
@@ -566,19 +534,6 @@
    "interesting": true,
    "col": 1,
    "added": "2026-12-12T12:57:14Z"
-  },
-  {
-   "id": "op-dylan-patel-12121815",
-   "cat": "tech",
-   "h": "Dylan Patel: Is the US Running Out of People to Build Datacenters?",
-   "src": "SemiAnalysis",
-   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
-   "t": "2026-12-12T18:15:34Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "tldr": "Dylan Patel argues the US has enough skilled workers for the data centre buildout, but shortages are local, so the problem is getting workers to the right sites. He estimates electrician demand peaks near 160,000 against about 260,000 available, and says pay plus housing and apprenticeships can close the gap.",
-   "added": "2026-12-12T19:16:42Z"
   },
   {
    "id": "op-zvi-mowshowitz-12130114",
@@ -627,30 +582,21 @@
    "label": "Opinion",
    "opinion": true,
    "col": 0,
-   "added": "2026-12-13T18:14:58Z"
+   "added": "2026-12-13T18:14:58Z",
+   "tldr": "Joseph Getto argues in ChinaTalk that AI-nuclear policy fixates on a rogue, Terminator-style machine while the likelier danger is human miscalculation fed by AI advice that keeps recommending escalation. He says the answer is routine governance, such as testing, disclosure and bias audits, alongside arms control."
   }
  ],
  "quote": {
-  "text": "if we don't believe that we can build the next generation of AI models \u2026 without it running rogue and going out of control, we shouldn't build it.",
-  "who": "Dario Amodei, Anthropic CEO, in a 60 Minutes preview, on whether AI companies should keep building ever more powerful models",
-  "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
-  "day": "2026-12-12"
+  "text": "We need to understand what the government knew in March when Marco Rubio was raising the alarm about this relationship.",
+  "who": "Rep. Jim Himes, top Democrat on the House Intelligence Committee, on Face the Nation, on seeking Rubio's memo on Jensen Huang",
+  "url": "https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/",
+  "day": "2026-12-13"
  },
  "meter": {
   "level": 2,
-  "score": 37,
-  "delta": -1,
+  "score": 35,
+  "delta": -2,
   "moves": [
-   {
-    "d": 2,
-    "why": "House Intel's top Democrat: we'll SUBPOENA Rubio's memo on Huang if...",
-    "id": "cbs-himes-subpoena-rubio-huang-memo"
-   },
-   {
-    "d": -1,
-    "why": "Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not...",
-    "id": "nbc-kennedy-rubio-bessent-nvidia"
-   },
    {
     "d": -1,
     "why": "Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS...",
@@ -659,26 +605,18 @@
   ],
   "contrib": {
    "sciam-math-war-openai-anthropic": 10.9,
-   "mit-lean-check-openai-riemann": 0.4,
+   "mit-lean-check-openai-riemann": 0.3,
    "openai-erh-schanuel-batch": 0.1,
    "openai-abc-conjecture-preprint": 0.1,
-   "tracebit-agents-play-nethack": 0.9,
-   "aljazeera-grok-deepfakes-arab-women": 2.7,
-   "fortune-gptzero-ai-op-eds": 0.9,
-   "cbs-himes-subpoena-rubio-huang-memo": 2.3,
-   "nbc-kennedy-rubio-bessent-nvidia": 0.3,
-   "physicstoday-theory-ai-existential-crisis": 8.2
+   "tracebit-agents-play-nethack": 0.8,
+   "aljazeera-grok-deepfakes-arab-women": 2.2,
+   "fortune-gptzero-ai-op-eds": 0.7,
+   "cbs-himes-subpoena-rubio-huang-memo": 1.8,
+   "nbc-kennedy-rubio-bessent-nvidia": 0.2,
+   "physicstoday-theory-ai-existential-crisis": 7.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T18:15:25Z",
-    "s": 43
-   },
-   {
-    "t": "2026-12-06T19:14:37Z",
-    "s": 41
-   },
    {
     "t": "2026-12-06T20:14:21Z",
     "s": 43
@@ -1346,23 +1284,19 @@
    {
     "t": "2026-12-13T18:13:37Z",
     "s": 37
+   },
+   {
+    "t": "2026-12-13T19:15:33Z",
+    "s": 35
    }
   ],
-  "at": "2026-12-13T18:13:37Z",
+  "at": "2026-12-13T19:15:33Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -20,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T18:15:25Z",
-     "s": 43
-    },
-    {
-     "t": "2026-12-06T19:14:37Z",
-     "s": 41
-    },
     {
      "t": "2026-12-06T20:14:21Z",
      "s": 43
@@ -2030,6 +1964,10 @@
     {
      "t": "2026-12-13T18:13:37Z",
      "s": 37
+    },
+    {
+     "t": "2026-12-13T19:15:33Z",
+     "s": 35
     }
    ],
    "drivers": [
@@ -2039,53 +1977,51 @@
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "physicstoday-theory-ai-existential-crisis",
      "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
     },
     {
-     "d": -27,
+     "d": -38,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-grok-deepfakes-arab-women": -0.7,
-   "cbs-himes-subpoena-rubio-huang-memo": 2.3,
+   "aljazeera-grok-deepfakes-arab-women": -0.5,
+   "cbs-himes-subpoena-rubio-huang-memo": -0.5,
    "fortune-gptzero-ai-op-eds": -0.2,
-   "nbc-kennedy-rubio-bessent-nvidia": -1.1,
-   "openai-erh-schanuel-batch": -0.1,
-   "physicstoday-theory-ai-existential-crisis": -0.9,
-   "sciam-math-war-openai-anthropic": -0.1,
+   "mit-lean-check-openai-riemann": -0.1,
+   "nbc-kennedy-rubio-bessent-nvidia": -0.1,
+   "physicstoday-theory-ai-existential-crisis": -0.8,
    "tracebit-agents-play-nethack": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -1.7,
-   "aljazeera-grok-deepfakes-arab-women": 2.7,
-   "axios-vance-anti-ai-revolution": -2.7,
-   "banner-maryland-emergency-ai-hack": -1.2,
+   "aa-gpt-6-3-astra-quarter-cost": -1.2,
+   "aljazeera-grok-deepfakes-arab-women": 2.2,
+   "axios-vance-anti-ai-revolution": -2.0,
+   "banner-maryland-emergency-ai-hack": -1.0,
    "bbg-huawei-ascend-1-million": -0.1,
-   "cbs-amodei-60-minutes-treason": -2.1,
-   "cbs-himes-subpoena-rubio-huang-memo": 2.3,
-   "cnbc-incident-response-covid": -4.2,
-   "cnbc-nscale-monarch-pause": -0.4,
+   "cbs-amodei-60-minutes-treason": -1.6,
+   "cbs-himes-subpoena-rubio-huang-memo": 1.8,
+   "cnbc-incident-response-covid": -3.1,
    "fedscoop-trump-memo-ai-cyber-defense": 0.3,
-   "fortune-ai-debt-bonanza-drying-up": -6.7,
-   "fortune-gptzero-ai-op-eds": 0.9,
-   "mit-lean-check-openai-riemann": 0.4,
-   "nbc-kennedy-rubio-bessent-nvidia": 0.3,
+   "fortune-ai-debt-bonanza-drying-up": -4.9,
+   "fortune-gptzero-ai-op-eds": 0.7,
+   "mit-lean-check-openai-riemann": 0.3,
+   "nbc-kennedy-rubio-bessent-nvidia": 0.2,
    "nikkei-us-china-ai-talks-falter": -0.1,
-   "openai-abc-conjecture-preprint": 0.1,
+   "openai-abc-conjecture-preprint": -14.5,
    "openai-erh-schanuel-batch": 0.1,
-   "openai-gpt-6-3-astra": -1.1,
-   "physicstoday-theory-ai-existential-crisis": 8.2,
-   "quanta-ai-math-avalanche": -0.9,
-   "reuters-boss-huang-longteng": -1.1,
+   "openai-gpt-6-3-astra": -0.9,
+   "physicstoday-theory-ai-existential-crisis": 7.4,
+   "quanta-ai-math-avalanche": -0.2,
+   "reuters-boss-huang-longteng": -0.8,
    "sciam-math-war-openai-anthropic": 10.9,
-   "tc-safety-insiders-encode-lawmakers": -6.7,
-   "tracebit-agents-play-nethack": 0.9
+   "tc-safety-insiders-encode-lawmakers": -4.9,
+   "tracebit-agents-play-nethack": 0.8
   }
  },
  "state": {
@@ -2236,21 +2172,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:13 ET",
+   "asOf": "13:31 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47623.0,
-     "chg": -0.4
+     "price": 48034.0,
+     "chg": 0.65
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1468.97,
-     "chg": 0.43
+     "price": 1476.75,
+     "chg": 1.17
     }
    ]
   },
@@ -2358,14 +2294,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:13 ET",
+   "asOf": "13:31 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Strong Goldbach Conjecture",
-     "p": 5,
-     "chg": 3,
+     "p": 6,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 193653
@@ -2385,7 +2321,7 @@
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
      "p": 75,
-     "chg": -4,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 78730
@@ -2394,8 +2330,8 @@
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
-     "p": 88,
-     "chg": 3,
+     "p": 90,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 77759
@@ -2404,5 +2340,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T19:18:00Z"
+ "next": "2026-12-13T20:18:00Z"
 }
