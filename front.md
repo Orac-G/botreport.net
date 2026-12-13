@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 08:12 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Sunday, December 13, 2026, 08:12 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- ['They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al Jazeera follows the trail to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
+- [A detector flags ONE IN EIGHT guest op-eds at top papers as partly AI... at the Journal, 24% in November](https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/) (Fortune · Company claim)
 - [Sebastian Raschka: How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on) (Ahead of AI · Opinion)
 - [Zvi Mowshowitz: Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make) (Zvi Mowshowitz · Opinion)
 - [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
@@ -63,15 +65,15 @@ Updated Sunday, December 13, 2026, 08:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **27/100, Restless (level 2 of 5), down 15 in 24 hours.**
+How nervous should humanity be about AI today? **34/100, Restless (level 2 of 5), down 15 in 24 hours.**
 
 What moved it:
 
-- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+13)
-- AI hacker spent 104 minutes playing NetHack, firm says (+2)
-- Older stories cooling off (-30)
+- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+12)
+- Grok deepfakes hit Arab women; the trail leads to Telegram (+7)
+- Older stories cooling off (-34)
 
-Last 24 hours: 42 at 08:13 ET, 48 at 11:15 ET, 55 at 14:16 ET, 58 at 17:12 ET, 47 at 20:13 ET, 40 at 23:12 ET, 26 at 02:13 ET, 20 at 05:12 ET, 27 at 08:12 ET.
+Last 24 hours: 49 at 09:13 ET, 39 at 12:13 ET, 57 at 15:14 ET, 55 at 18:12 ET, 45 at 21:13 ET, 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET, 34 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
