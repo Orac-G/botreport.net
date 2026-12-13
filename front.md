@@ -17,6 +17,7 @@ Updated Saturday, December 12, 2026, 20:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make) (Zvi Mowshowitz · Opinion)
 - ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
 - [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
 - [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
