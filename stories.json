@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-13T22:13:39Z",
+ "updated": "2026-12-13T23:13:43Z",
  "stories": [
+  {
+   "id": "abc-raimondo-lutnick-china-laughing",
+   "cat": "politics",
+   "h": "'China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHISTICATED AI chip' go to China... Lutnick fires back: best chips to China are 'ILLEGAL'",
+   "src": "ABC News",
+   "url": "https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963",
+   "t": "2026-12-13T23:11:51Z",
+   "group": "huang-hearing",
+   "tldr": "Former Commerce Secretary Gina Raimondo told ABC's This Week that Howard Lutnick let China gain ground in AI by rolling back her export controls: \"China's laughing at us.\" Lutnick, due before the Senate Banking Committee on Thursday, replied that selling America's best chips to China is now illegal.",
+   "img": {
+    "src": "img/howard-lutnick.jpg",
+    "alt": "Commerce Secretary Howard Lutnick in his official portrait",
+    "credit": "Daniel Torok / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
+   },
+   "col": 0,
+   "card": "Raimondo on Lutnick's chip record: 'China's laughing at us'",
+   "added": "2026-12-13T23:13:51Z"
+  },
   {
    "id": "abc-altman-albanese-no-evidence",
    "cat": "politics",
@@ -422,12 +441,6 @@
    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
    "t": "2026-12-12T02:11:37Z",
    "tldr": "OpenAI told Fortune it no longer plans to reveal its first consumer device, designed with Jony Ive, in 2026, and declined to say why. On a press call, Sam Altman said leaks 'could start to happen' and asked reporters not to write about them.",
-   "img": {
-    "src": "img/jony-ive.jpg",
-    "alt": "Jony Ive",
-    "credit": "Marcus Dawes / CC BY-SA 3.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jonathan_Ive_(OTRS).jpg"
-   },
    "col": 2,
    "card": "No Ive gadget in 2026; Altman asks press to skip the leaks",
    "added": "2026-12-12T02:13:54Z"
@@ -441,12 +454,6 @@
    "t": "2026-12-12T01:11:58Z",
    "red": true,
    "group": "huang-hearing",
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
    "tldr": "Nvidia's quarterly filing says its board got assurances 'through outside legal counsel' from 'senior White House staff' before reinstating Jensen Huang, and discloses a DOJ investigation that includes Huang's actions, CNBC reports. Rep. Maxine Waters on Friday asked the SEC to confirm whether it is investigating the reinstatement.",
    "card": "Nvidia filing: White House staff vouched for Huang's return",
    "added": "2026-12-12T01:16:41Z",
@@ -551,12 +558,22 @@
  "meter": {
   "level": 2,
   "score": 36,
-  "delta": -3,
+  "delta": 0,
   "moves": [
+   {
+    "d": 2,
+    "why": "'China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHI...",
+    "id": "abc-raimondo-lutnick-china-laughing"
+   },
    {
     "d": -1,
     "why": "Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gall...",
     "id": "fortune-kalibrate-ai-gas-prices-suit"
+   },
+   {
+    "d": -1,
+    "why": "Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS...",
+    "id": "physicstoday-theory-ai-existential-crisis"
    }
   ],
   "contrib": {
@@ -564,26 +581,19 @@
    "mit-lean-check-openai-riemann": 0.2,
    "openai-erh-schanuel-batch": 0.1,
    "openai-abc-conjecture-preprint": 0.1,
-   "tracebit-agents-play-nethack": 0.6,
-   "aljazeera-grok-deepfakes-arab-women": 1.1,
-   "fortune-gptzero-ai-op-eds": 0.4,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.9,
+   "tracebit-agents-play-nethack": 0.5,
+   "aljazeera-grok-deepfakes-arab-women": 0.9,
+   "fortune-gptzero-ai-op-eds": 0.3,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.7,
    "nbc-kennedy-rubio-bessent-nvidia": 0.1,
-   "physicstoday-theory-ai-existential-crisis": 5.2,
-   "abc-altman-albanese-no-evidence": 1.5,
-   "tc-anthropic-490k-users-want-safety": 1.5,
-   "fortune-kalibrate-ai-gas-prices-suit": 4.4
+   "physicstoday-theory-ai-existential-crisis": 4.6,
+   "abc-altman-albanese-no-evidence": 1.2,
+   "tc-anthropic-490k-users-want-safety": 1.2,
+   "fortune-kalibrate-ai-gas-prices-suit": 3.5,
+   "abc-raimondo-lutnick-china-laughing": 2.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T22:13:42Z",
-    "s": 45
-   },
-   {
-    "t": "2026-12-06T23:13:31Z",
-    "s": 44
-   },
    {
     "t": "2026-12-07T00:13:49Z",
     "s": 43
@@ -1251,23 +1261,19 @@
    {
     "t": "2026-12-13T22:13:39Z",
     "s": 36
+   },
+   {
+    "t": "2026-12-13T23:13:43Z",
+    "s": 36
    }
   ],
-  "at": "2026-12-13T22:13:39Z",
+  "at": "2026-12-13T23:13:43Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -22,
+   "delta": -19,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T22:13:42Z",
-     "s": 45
-    },
-    {
-     "t": "2026-12-06T23:13:31Z",
-     "s": 44
-    },
     {
      "t": "2026-12-07T00:13:49Z",
      "s": 43
@@ -1935,6 +1941,10 @@
     {
      "t": "2026-12-13T22:13:39Z",
      "s": 36
+    },
+    {
+     "t": "2026-12-13T23:13:43Z",
+     "s": 36
     }
    ],
    "drivers": [
@@ -1949,47 +1959,50 @@
      "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
     },
     {
-     "d": -37,
+     "d": -34,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-altman-albanese-no-evidence": -0.3,
+   "abc-raimondo-lutnick-china-laughing": 2.3,
    "aljazeera-grok-deepfakes-arab-women": -0.2,
    "cbs-himes-subpoena-rubio-huang-memo": -0.2,
-   "fortune-kalibrate-ai-gas-prices-suit": -1.0,
-   "physicstoday-theory-ai-existential-crisis": -0.5,
-   "sciam-math-war-openai-anthropic": 0.1,
-   "tc-anthropic-490k-users-want-safety": -0.3
+   "fortune-gptzero-ai-op-eds": -0.1,
+   "fortune-kalibrate-ai-gas-prices-suit": -0.9,
+   "physicstoday-theory-ai-existential-crisis": -0.6,
+   "tc-anthropic-490k-users-want-safety": -0.3,
+   "tracebit-agents-play-nethack": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -0.6,
-   "abc-altman-albanese-no-evidence": 1.5,
-   "aljazeera-grok-deepfakes-arab-women": 1.1,
-   "axios-vance-anti-ai-revolution": -0.9,
-   "banner-maryland-emergency-ai-hack": -0.7,
-   "block-ruffing-bitcoin-curve-priority": -6.0,
-   "cbs-amodei-60-minutes-treason": -0.7,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.9,
-   "cnbc-incident-response-covid": -1.5,
+   "aa-gpt-6-3-astra-quarter-cost": -0.5,
+   "abc-altman-albanese-no-evidence": 1.2,
+   "abc-raimondo-lutnick-china-laughing": 2.3,
+   "aljazeera-grok-deepfakes-arab-women": 0.9,
+   "axios-vance-anti-ai-revolution": -0.8,
+   "banner-maryland-emergency-ai-hack": -0.6,
+   "block-ruffing-bitcoin-curve-priority": -5.0,
+   "cbs-amodei-60-minutes-treason": -0.6,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.7,
+   "cnbc-incident-response-covid": -1.2,
    "fedscoop-trump-memo-ai-cyber-defense": 0.2,
-   "fortune-ai-debt-bonanza-drying-up": -2.4,
-   "fortune-gptzero-ai-op-eds": 0.4,
-   "fortune-kalibrate-ai-gas-prices-suit": 4.4,
+   "fortune-ai-debt-bonanza-drying-up": -2.0,
+   "fortune-gptzero-ai-op-eds": 0.3,
+   "fortune-kalibrate-ai-gas-prices-suit": 3.5,
    "mit-lean-check-openai-riemann": 0.2,
    "nbc-kennedy-rubio-bessent-nvidia": 0.1,
-   "openai-abc-conjecture-preprint": -2.4,
-   "openai-erh-schanuel-batch": -12.3,
+   "openai-abc-conjecture-preprint": -2.2,
+   "openai-erh-schanuel-batch": -11.6,
    "openai-gpt-6-3-astra": -0.6,
-   "physicstoday-theory-ai-existential-crisis": 5.2,
-   "reuters-boss-huang-longteng": -0.4,
+   "physicstoday-theory-ai-existential-crisis": 4.6,
+   "reuters-boss-huang-longteng": -0.3,
    "sciam-math-war-openai-anthropic": 10.3,
-   "tc-anthropic-490k-users-want-safety": 1.5,
-   "tc-safety-insiders-encode-lawmakers": -2.4,
-   "tracebit-agents-play-nethack": -7.3
+   "tc-anthropic-490k-users-want-safety": 1.2,
+   "tc-safety-insiders-encode-lawmakers": -2.0,
+   "tracebit-agents-play-nethack": -6.9
   }
  },
  "state": {
@@ -2308,5 +2321,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T23:18:00Z"
+ "next": "2026-12-14T00:18:00Z"
 }
