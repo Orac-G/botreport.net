@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-12T23:12:54Z",
+ "updated": "2026-12-13T00:14:33Z",
  "stories": [
+  {
+   "id": "mit-lean-check-openai-riemann",
+   "cat": "tech",
+   "h": "OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'",
+   "src": "MIT Mathematics (verification report)",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "t": "2026-12-13T00:11:47Z",
+   "group": "ai-math-december",
+   "tldr": "An independent verification report on MIT's mathematics site says OpenAI's Lean files for its Riemann hypothesis results, 199,784 lines across 1,081 modules, pass every check using only Lean's standard axioms. The report says whether the Lean statements match what the papers claim is a separate question it does not settle.",
+   "img": {
+    "src": "img/bernhard-riemann.jpg",
+    "alt": "Bernhard Riemann, portrait photograph, circa 1850s",
+    "credit": "Unknown author / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bernhard_Riemann_2.jpg"
+   },
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50870672",
+    "comments": 7
+   },
+   "col": 0,
+   "card": "OpenAI's Riemann proofs pass every Lean check in a rebuild",
+   "added": "2026-12-13T00:14:40Z"
+  },
+  {
+   "id": "nyt-jensen-huang-lookalike-contest",
+   "cat": "quirky",
+   "h": "San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize",
+   "src": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+   "t": "2026-12-13T00:11:47Z",
+   "tldr": "A dozen people donned leather jackets in San Francisco on Saturday to look most like Nvidia's embattled chief executive, whom The New York Times calls a local hero who has become a pop-culture figure. The cash prize was $100, the Times reports.",
+   "col": 1,
+   "card": "A dozen leather jackets vie to be San Francisco's Jensen Huang",
+   "added": "2026-12-13T00:14:40Z"
+  },
   {
    "id": "block-ruffing-bitcoin-curve-priority",
    "cat": "tech",
@@ -114,7 +149,7 @@
   {
    "id": "axios-vance-anti-ai-revolution",
    "cat": "politics",
-   "h": "Vance to warn the world's most powerful CEOs: SHARE AI gains with workers... or risk a 'REVOLUTION'",
+   "h": "Vance tells the world's most powerful CEOs to SHARE the prosperity... his prepared warning: or risk a 'REVOLUTION'",
    "src": "Axios",
    "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
    "t": "2026-12-12T14:11:58Z",
@@ -129,7 +164,7 @@
    "card": "Vance to CEOs: share AI gains or risk a 'revolution'",
    "added": "2026-12-12T14:14:04Z",
    "lead": true,
-   "sub": "Axios: in Miami before the G20, he'll urge CEOs to give frontline workers ownership stakes... and he rejects universal basic income"
+   "sub": "In Miami he urged them to let 'your countrymen share in the prosperity they helped you create', CNBC reports... Axios had his push for worker ownership stakes, and no universal basic income"
   },
   {
    "id": "cbs-amodei-60-minutes-treason",
@@ -334,13 +369,7 @@
    "tldr": "A coalition of labour and progressive groups is calling on the incoming leaders of the next Congress to enact a freeze on artificial intelligence development until lawmakers pass safety guardrails, The Hill reports.",
    "col": 1,
    "card": "Unions and progressives demand an AI freeze, The Hill says",
-   "added": "2026-12-11T22:13:48Z",
-   "img": {
-    "src": "img/united-states-capitol.jpg",
-    "alt": "The United States Capitol in Washington",
-    "credit": "Martin Falbisoner / CC BY-SA 3.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
-   }
+   "added": "2026-12-11T22:13:48Z"
   },
   {
    "id": "sciam-cryptographers-letter-ai-codebreaking",
@@ -408,7 +437,7 @@
    "t": "2026-12-11T17:11:45Z",
    "tldr": "Senator Richard Blumenthal urged federal agencies to investigate a potential Google school-tech 'monopoly', The New York Times reports. He wants them to examine whether Google exploited its large presence in US schools to push its AI into classrooms.",
    "card": "Senator wants Google probed over AI pushed into classrooms",
-   "col": 0,
+   "col": 1,
    "added": "2026-12-11T17:13:40Z"
   },
   {
@@ -459,7 +488,7 @@
    "tldr": "Self-described ethical hacker Eaton Zveare says he got into immigration systems in six countries and has published passport and visa images of figures including Sam Altman, Prince Harry and Narendra Modi, the AP reports; it has not verified them. Nigeria confirmed a breach and Britain says it is investigating.",
    "card": "Hacker posts Altman's and Prince Harry's passport files",
    "added": "2026-12-11T15:14:10Z",
-   "col": 0
+   "col": 1
   },
   {
    "id": "anthropic-risk-update-self-improvement",
@@ -552,7 +581,7 @@
    "tldr": "Five Anthropic economists and a Stanford researcher guess there is a better than even chance AI will be vastly more capable than the best humans at most cognitive tasks by the end of 2028, absent efforts to pace progress. Their model puts that in 69% of cases.",
    "card": "Anthropic economists: better-than-even odds AI tops us by 2028",
    "added": "2026-12-11T10:14:49Z",
-   "col": 2
+   "col": 1
   },
   {
    "id": "bbg-uk-broker-us-china-ai-accord",
@@ -579,57 +608,6 @@
    "card": "Burnham wants Trump to back regulators inside the AI labs",
    "added": "2026-12-11T07:13:28Z",
    "group": "uk-ai-broker"
-  },
-  {
-   "id": "sbs-australia-ai-criminal-gangs",
-   "cat": "politics",
-   "h": "Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...",
-   "src": "SBS News",
-   "url": "https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0",
-   "t": "2026-12-11T04:13:06Z",
-   "group": "ai-hacks",
-   "tldr": "Hackers hit more than a dozen Australian businesses and services this week, including Woolworths and the Attorney-General's Department; Home Affairs Minister Tony Burke called it \"AI in the hands of these criminal gangs\", SBS News reports. Albanese plans to raise it with Amodei, Pichai and Altman in the US.",
-   "col": 1,
-   "card": "Australia's hacking wave: 'AI in the hands of criminal gangs'",
-   "added": "2026-12-11T04:13:16Z"
-  },
-  {
-   "id": "cyberscoop-out-of-time-ai-hacks",
-   "cat": "politics",
-   "h": "'I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...",
-   "src": "CyberScoop",
-   "url": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
-   "t": "2026-12-11T03:11:46Z",
-   "tldr": "At a House Homeland Security hearing, Dragos founder Rob Lee said he helped build a national response plan for a major AI-enabled crisis across critical infrastructure, but the government keeps deferring such plans: \"I just think we're out of time,\" CyberScoop reports. Other witnesses urged mandatory cyber rules.",
-   "card": "Dragos founder to Congress on AI hacks: 'we're out of time'",
-   "col": 1,
-   "added": "2026-12-11T03:14:00Z"
-  },
-  {
-   "id": "d1-cyber-command-targeted-artex",
-   "cat": "military",
-   "h": "Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say",
-   "src": "Defense One (Nextgov/FCW)",
-   "url": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
-   "t": "2026-12-11T02:11:47Z",
-   "red": true,
-   "group": "ai-hacks",
-   "tldr": "US Cyber Command was targeted by foreign hackers who may have used a derivative of the AI hacking framework Artex, two people familiar told Nextgov/FCW, with Chinese government-linked hackers suspected by one. It is unclear what data, if any, was accessed; Cyber Command did not comment.",
-   "card": "Hackers hit Cyber Command, maybe with free AI tool Artex",
-   "added": "2026-12-11T02:13:07Z",
-   "col": 1
-  },
-  {
-   "id": "bbg-texas-delays-18-ai-projects",
-   "cat": "politics",
-   "h": "Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
-   "t": "2026-12-11T00:11:41Z",
-   "tldr": "Texas delayed 18 artificial intelligence-related developments after Governor Greg Abbott ordered an audit of billions of dollars in projects, Bloomberg reports.",
-   "col": 1,
-   "card": "Texas delays 18 AI projects in Abbott-ordered audit",
-   "added": "2026-12-11T00:16:46Z"
   },
   {
    "id": "op-ben-thompson-12120515",
@@ -690,41 +668,45 @@
  },
  "meter": {
   "level": 3,
-  "score": 55,
-  "delta": -3,
+  "score": 49,
+  "delta": -6,
   "moves": [
    {
-    "d": -1,
-    "why": "Bitcoin cryptographer: the AI labs' code-breaking find makes a NEW...",
-    "id": "block-ruffing-bitcoin-curve-priority"
+    "d": -15,
+    "why": "OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number...",
+    "id": "openai-erh-schanuel-batch"
+   },
+   {
+    "d": 10,
+    "why": "OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent reb...",
+    "id": "mit-lean-check-openai-riemann"
+   },
+   {
+    "d": 2,
+    "why": "San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LE...",
+    "id": "nyt-jensen-huang-lookalike-contest"
    }
   ],
   "contrib": {
    "openai-gpt-6-3-astra": 0.5,
-   "banner-maryland-emergency-ai-hack": 0.6,
-   "reuters-boss-huang-longteng": 0.3,
+   "banner-maryland-emergency-ai-hack": 0.5,
+   "nyt-jensen-huang-lookalike-contest": 2.0,
+   "reuters-boss-huang-longteng": 0.1,
    "aa-gpt-6-3-astra-quarter-cost": 0.4,
    "cbs-amodei-60-minutes-treason": 0.5,
-   "axios-vance-anti-ai-revolution": 8.0,
-   "cnbc-incident-response-covid": 1.1,
-   "tc-safety-insiders-encode-lawmakers": 1.7,
-   "fortune-ai-debt-bonanza-drying-up": 1.7,
-   "openai-erh-schanuel-batch": 17.4,
-   "openai-abc-conjecture-preprint": 2.0,
-   "tracebit-agents-play-nethack": 6.4,
-   "block-ruffing-bitcoin-curve-priority": 4.3,
-   "fedscoop-trump-memo-ai-cyber-defense": -0.2
+   "axios-vance-anti-ai-revolution": 8.5,
+   "cnbc-incident-response-covid": 0.9,
+   "tc-safety-insiders-encode-lawmakers": 1.5,
+   "fortune-ai-debt-bonanza-drying-up": 1.5,
+   "mit-lean-check-openai-riemann": 9.9,
+   "openai-erh-schanuel-batch": 2.4,
+   "openai-abc-conjecture-preprint": 0.8,
+   "tracebit-agents-play-nethack": 6.2,
+   "block-ruffing-bitcoin-curve-priority": 3.7,
+   "fedscoop-trump-memo-ai-cyber-defense": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-05T23:13:15Z",
-    "s": 48
-   },
-   {
-    "t": "2026-12-06T00:12:58Z",
-    "s": 46
-   },
    {
     "t": "2026-12-06T01:13:55Z",
     "s": 43
@@ -1392,23 +1374,19 @@
    {
     "t": "2026-12-12T23:12:54Z",
     "s": 55
+   },
+   {
+    "t": "2026-12-13T00:14:32Z",
+    "s": 49
    }
   ],
-  "at": "2026-12-12T23:12:54Z",
+  "at": "2026-12-13T00:14:32Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -15,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-05T23:13:15Z",
-     "s": 48
-    },
-    {
-     "t": "2026-12-06T00:12:58Z",
-     "s": 46
-    },
     {
      "t": "2026-12-06T01:13:55Z",
      "s": 43
@@ -2076,13 +2054,17 @@
     {
      "t": "2026-12-12T23:12:54Z",
      "s": 55
+    },
+    {
+     "t": "2026-12-13T00:14:32Z",
+     "s": 49
     }
    ],
    "drivers": [
     {
-     "d": 17,
-     "id": "openai-erh-schanuel-batch",
-     "text": "OpenAI's machine claims Riemann for every number field"
+     "d": 10,
+     "id": "mit-lean-check-openai-riemann",
+     "text": "OpenAI's Riemann proofs pass every Lean check in a rebuild"
     },
     {
      "d": 8,
@@ -2096,59 +2078,64 @@
    ]
   },
   "change": {
-   "aa-gpt-6-3-astra-quarter-cost": -0.1,
-   "axios-vance-anti-ai-revolution": 0.2,
-   "block-ruffing-bitcoin-curve-priority": -0.9,
-   "cbs-amodei-60-minutes-treason": -0.1,
+   "axios-vance-anti-ai-revolution": 0.5,
+   "banner-maryland-emergency-ai-hack": -0.1,
+   "block-ruffing-bitcoin-curve-priority": -0.6,
    "cnbc-incident-response-covid": -0.2,
-   "fortune-ai-debt-bonanza-drying-up": -0.4,
-   "openai-abc-conjecture-preprint": -0.1,
-   "openai-erh-schanuel-batch": -0.3,
-   "tc-safety-insiders-encode-lawmakers": -0.4,
-   "tracebit-agents-play-nethack": -0.5
+   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
+   "fortune-ai-debt-bonanza-drying-up": -0.2,
+   "mit-lean-check-openai-riemann": 9.9,
+   "nyt-jensen-huang-lookalike-contest": 2.0,
+   "openai-abc-conjecture-preprint": -1.2,
+   "openai-erh-schanuel-batch": -15.0,
+   "reuters-boss-huang-longteng": -0.2,
+   "tc-safety-insiders-encode-lawmakers": -0.2,
+   "tracebit-agents-play-nethack": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "aa-gpt-6-3-astra-quarter-cost": 0.4,
-   "anthropic-economists-2028-vastly-more-capable": -2.0,
+   "anthropic-economists-2028-vastly-more-capable": -1.8,
    "anthropic-pretraining-rogue-deployment": -0.5,
-   "anthropic-risk-update-self-improvement": -4.4,
-   "ap-passport-hack-altman-harry": -0.3,
+   "anthropic-risk-update-self-improvement": -4.1,
+   "ap-passport-hack-altman-harry": -0.2,
    "axios-ai-researchers-clearance-snag": -0.1,
    "axios-tom-brown-shares-20m-kids": -0.3,
-   "axios-vance-anti-ai-revolution": 8.0,
-   "banner-maryland-emergency-ai-hack": -8.1,
-   "bbg-uk-broker-us-china-ai-accord": -0.1,
-   "block-ruffing-bitcoin-curve-priority": 4.3,
+   "axios-vance-anti-ai-revolution": 8.5,
+   "banner-maryland-emergency-ai-hack": -7.6,
+   "bbg-openai-misses-enterprise-goal-42pct": -1.8,
+   "block-ruffing-bitcoin-curve-priority": 3.7,
    "cbs-amodei-60-minutes-treason": 0.5,
-   "cnbc-gates-cyberattacks-every-week": -0.3,
-   "cnbc-incident-response-covid": 1.1,
-   "cnbc-nscale-monarch-pause": -2.8,
+   "cnbc-gates-cyberattacks-every-week": -0.2,
+   "cnbc-incident-response-covid": 0.9,
+   "cnbc-nscale-monarch-pause": -2.6,
    "coindesk-bitcoin-record-losing-streak": -0.1,
    "crowdstrike-artex-290-orgs": -0.1,
-   "d1-cyber-command-targeted-artex": -1.4,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.8,
-   "fortune-ai-debt-bonanza-drying-up": 1.7,
-   "fortune-ai-rich-bunker-compounds": -0.6,
-   "fortune-brad-smith-60-days": -0.9,
-   "guardian-xai-plume-from-space": -1.0,
-   "hill-unions-ai-freeze": -1.4,
-   "kjzz-spacex-colossus-3-cochise": -0.3,
-   "nyt-blumenthal-google-schools": -1.3,
-   "openai-abc-conjecture-preprint": 2.0,
-   "openai-erh-schanuel-batch": 17.4,
-   "openai-gpt-6-3-astra": -7.3,
-   "quanta-ai-math-avalanche": -6.2,
-   "reg-search-smuggling": -2.2,
-   "reuters-boss-huang-longteng": 0.3,
+   "d1-cyber-command-targeted-artex": -1.3,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.9,
+   "fortune-ai-debt-bonanza-drying-up": 1.5,
+   "fortune-ai-rich-bunker-compounds": -0.5,
+   "fortune-brad-smith-60-days": -0.8,
+   "guardian-xai-plume-from-space": -0.9,
+   "hill-unions-ai-freeze": -1.2,
+   "kjzz-spacex-colossus-3-cochise": -0.2,
+   "mit-lean-check-openai-riemann": 9.9,
+   "nyt-blumenthal-google-schools": -1.1,
+   "nyt-jensen-huang-lookalike-contest": 2.0,
+   "openai-abc-conjecture-preprint": 0.8,
+   "openai-erh-schanuel-batch": 2.4,
+   "openai-gpt-6-3-astra": -6.7,
+   "quanta-ai-math-avalanche": -5.7,
+   "reg-search-smuggling": -2.0,
+   "reuters-boss-huang-longteng": 0.1,
    "sbs-australia-ai-criminal-gangs": -0.3,
-   "sciam-cryptographers-letter-ai-codebreaking": -2.6,
+   "sciam-cryptographers-letter-ai-codebreaking": -2.2,
    "scmp-openai-china-subsidiary": -0.1,
-   "semafor-lutnick-blame-bessent-nvidia": -1.4,
+   "semafor-lutnick-blame-bessent-nvidia": -1.2,
    "tc-google-engineer-quits-reckless-pace": -0.5,
-   "tc-safety-insiders-encode-lawmakers": 1.7,
-   "tracebit-agents-play-nethack": 6.4
+   "tc-safety-insiders-encode-lawmakers": 1.5,
+   "tracebit-agents-play-nethack": 6.2
   }
  },
  "state": {
@@ -2467,5 +2454,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T00:18:00Z"
+ "next": "2026-12-13T01:18:00Z"
 }

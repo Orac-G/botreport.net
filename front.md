@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 12, 2026, 18:12 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 12, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Vance to warn the world's most powerful CEOs: SHARE AI gains with workers... or risk a 'REVOLUTION': Axios: in Miami before the G20, he'll urge CEOs to give frontline workers ownership stakes... and he rejects universal basic income](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
+- [Vance tells the world's most powerful CEOs to SHARE the prosperity... his prepared warning: or risk a 'REVOLUTION': In Miami he urged them to let 'your countrymen share in the prosperity they helped you create', CNBC reports... Axios had his push for worker ownership stakes, and no universal basic income](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
 
 ## Top stories
 
@@ -17,6 +17,8 @@ Updated Saturday, December 12, 2026, 18:12 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
+- [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
 - [Bitcoin cryptographer: the AI labs' code-breaking find makes a NEW CURVE the 'TOP PRIORITY'... 'If we wait for a proof, THEY decide'](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046) (The Block)
 - [AI hackers take the bait: one spent 104 MINUTES playing NetHack instead of hacking, security firm says... others CHEATED](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
 - [OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
@@ -57,10 +59,6 @@ Updated Saturday, December 12, 2026, 18:12 ET. Every headline links to the origi
 - [Anthropic economists: BETTER-THAN-EVEN odds AI is 'VASTLY MORE CAPABLE than the best humans' by 2028](https://www.anthropic.com/research/working-papers/2026-04) (Anthropic · Preprint)
 - [UK plays MATCHMAKER: a US-CHINA AI safety deal in the NEW YEAR, Bloomberg says...](https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china) (Bloomberg)
 - [Burnham's G20 pitch: get TRUMP to back REGULATORS stationed INSIDE the AI labs...](https://www.ft.com/content/90999f44-d001-4975-9561-ded00c2f49b7) (Financial Times)
-- [Australia's HACKING WAVE: 'AI in the HANDS of these CRIMINAL GANGS,' says minister...](https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0) (SBS News)
-- ['I just think we're OUT OF TIME': expert tells Congress the US keeps PUTTING OFF its plan for an AI-enabled crisis...](https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/) (CyberScoop)
-- [Hackers went after US CYBER COMMAND... possibly with a copy of free AI tool ARTEX, sources say](https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/) (Defense One (Nextgov/FCW))
-- [Texas puts 18 AI projects ON HOLD after Abbott's audit... and data centre JITTERS spread](https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit) (Bloomberg)
 
 ## Quote of the Day
 
@@ -69,15 +67,15 @@ Updated Saturday, December 12, 2026, 18:12 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 8 in 24 hours.**
+How nervous should humanity be about AI today? **49/100, Uneasy (level 3 of 5), down 15 in 24 hours.**
 
 What moved it:
 
-- OpenAI's machine claims Riemann for every number field (+17)
+- OpenAI's Riemann proofs pass every Lean check in a rebuild (+10)
 - Vance to CEOs: share AI gains or risk a 'revolution' (+8)
 - Older stories cooling off (-33)
 
-Last 24 hours: 61 at 21:13 ET, 50 at 00:13 ET, 41 at 03:13 ET, 34 at 06:13 ET, 49 at 09:13 ET, 39 at 12:13 ET, 57 at 15:14 ET, 55 at 18:12 ET.
+Last 24 hours: 59 at 22:14 ET, 47 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 47 at 10:13 ET, 45 at 13:14 ET, 57 at 16:13 ET, 49 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
