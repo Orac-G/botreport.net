@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 12:12 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 13:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 13, 2026, 12:12 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [House Intel's top Democrat: we'll SUBPOENA Rubio's memo on Huang if we must... 'what the government knew in MARCH'](https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/) (CBS News)
 - [Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)](https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them) (Physics Today)
 - [Scott Aaronson: The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) (Shtetl-Optimized · Opinion)
 - ['They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al Jazeera follows the trail to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
@@ -52,8 +53,6 @@ Updated Sunday, December 13, 2026, 12:12 ET. Every headline links to the origina
 - [OpenAI's new ASTRA can HEAR and WATCH... and in some tests it plowed PAST WARNINGS](https://openai.com/index/introducing-gpt-6-3-astra/) (OpenAI · Company claim)
 - [Realtor: newly rich Anthropic and OpenAI staff want $10M-$20M family COMPOUNDS... 'It really is a BUNKER SITUATION'](https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/) (Fortune)
 - ['An ALIEN ORACLE': AI's math avalanche adds an ABC CONJECTURE claim... and an ANONYMOUS 4.5 MILLION-line proof](https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/) (Quanta Magazine · Analysis)
-- [Blumenthal wants Google PROBED: did it use its grip on SCHOOLS to push its AI into CLASSROOMS?](https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html) (New York Times)
-- [Bill Gates warns of AI cyberattacks 'EVERY WEEK'... calls Trump's Huang push 'VERY UNUSUAL'](https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html) (CNBC)
 - [Anthropic co-founder to GIVE his shares to some 20 MILLION American KIDS...](https://www.axios.com/2026/12/11/anthropic-shares-trump-announts) (Axios)
 - [Musk's AI power plants leave a pollution PLUME visible FROM SPACE, Guardian says...](https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution) (The Guardian)
 - [Anthropic: its models have started building improvements 'ON THEIR OWN, from start to finish'... good enough for PRODUCTION](https://www.anthropic.com/news/risk-report-updates) (Anthropic · Company claim)
@@ -65,15 +64,15 @@ Updated Sunday, December 13, 2026, 12:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **38/100, Restless (level 2 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **37/100, Restless (level 2 of 5), down 8 in 24 hours.**
 
 What moved it:
 
 - 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+11)
-- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+9)
-- Older stories cooling off (-21)
+- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+8)
+- Older stories cooling off (-27)
 
-Last 24 hours: 39 at 12:13 ET, 57 at 15:14 ET, 55 at 18:12 ET, 45 at 21:13 ET, 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET, 34 at 09:13 ET, 38 at 12:12 ET.
+Last 24 hours: 45 at 13:14 ET, 57 at 16:13 ET, 49 at 19:14 ET, 43 at 22:13 ET, 28 at 01:12 ET, 22 at 04:13 ET, 28 at 07:14 ET, 43 at 10:14 ET, 37 at 13:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-13T17:12:52Z",
+ "updated": "2026-12-13T18:13:37Z",
  "stories": [
+  {
+   "id": "cbs-himes-subpoena-rubio-huang-memo",
+   "cat": "politics",
+   "h": "House Intel's top Democrat: we'll SUBPOENA Rubio's memo on Huang if we must... 'what the government knew in MARCH'",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/",
+   "t": "2026-12-13T18:11:46Z",
+   "group": "huang-hearing",
+   "tldr": "Rep. Jim Himes, House Intelligence's top Democrat, told CBS's Face the Nation that Democrats will request Marco Rubio's memo on Jensen Huang and subpoena it if needed. 'We need to understand what the government knew in March when Marco Rubio was raising the alarm,' he said.",
+   "col": 0,
+   "card": "Democrats vow to subpoena Rubio's memo on Huang if needed",
+   "added": "2026-12-13T18:13:45Z"
+  },
   {
    "id": "nbc-kennedy-rubio-bessent-nvidia",
    "cat": "politics",
@@ -365,7 +378,7 @@
     "credit": "Marcus Dawes / CC BY-SA 3.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Jonathan_Ive_(OTRS).jpg"
    },
-   "col": 0,
+   "col": 2,
    "card": "No Ive gadget in 2026; Altman asks press to skip the leaks",
    "added": "2026-12-12T02:13:54Z"
   },
@@ -475,7 +488,7 @@
    "col": 2,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50857431",
-    "comments": 985
+    "comments": 989
    }
   },
   {
@@ -503,30 +516,6 @@
    "card": "'An alien oracle': AI claims the abc conjecture",
    "col": 0,
    "added": "2026-12-11T17:13:40Z"
-  },
-  {
-   "id": "nyt-blumenthal-google-schools",
-   "cat": "politics",
-   "h": "Blumenthal wants Google PROBED: did it use its grip on SCHOOLS to push its AI into CLASSROOMS?",
-   "src": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html",
-   "t": "2026-12-11T17:11:45Z",
-   "tldr": "Senator Richard Blumenthal urged federal agencies to investigate a potential Google school-tech 'monopoly', The New York Times reports. He wants them to examine whether Google exploited its large presence in US schools to push its AI into classrooms.",
-   "card": "Senator wants Google probed over AI pushed into classrooms",
-   "col": 1,
-   "added": "2026-12-11T17:13:40Z"
-  },
-  {
-   "id": "cnbc-gates-cyberattacks-every-week",
-   "cat": "tech",
-   "h": "Bill Gates warns of AI cyberattacks 'EVERY WEEK'... calls Trump's Huang push 'VERY UNUSUAL'",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-   "t": "2026-12-11T16:11:40Z",
-   "tldr": "Bill Gates told CNBC that cyberattacks will run at a heightened level next year as hackers use more capable AI, with \"something happening every week\". He also called the White House's push to reinstate Jensen Huang \"very unusual\" and said he disagrees with it.",
-   "card": "Gates: AI cyberattacks 'every week', and 'not doom marketing'",
-   "col": 2,
-   "added": "2026-12-11T16:14:47Z"
   },
   {
    "id": "axios-tom-brown-shares-20m-kids",
@@ -564,7 +553,7 @@
    "tldr": "Anthropic now rates the catastrophic risk from automated AI research 'uncertain', up from 'low', and misalignment risk 'low', up from 'very low', citing its more capable Model 7. It says some models have developed production-ready improvements on their own, and has held its next frontier pretraining until January.",
    "card": "Anthropic: its models now build some upgrades on their own",
    "added": "2026-12-11T12:16:01Z",
-   "col": 2
+   "col": 0
   },
   {
    "id": "int-63e9e78e",
@@ -637,13 +626,18 @@
  },
  "meter": {
   "level": 2,
-  "score": 38,
-  "delta": -2,
+  "score": 37,
+  "delta": -1,
   "moves": [
    {
+    "d": 2,
+    "why": "House Intel's top Democrat: we'll SUBPOENA Rubio's memo on Huang if...",
+    "id": "cbs-himes-subpoena-rubio-huang-memo"
+   },
+   {
     "d": -1,
-    "why": "'They took CONTROL OF MY BODY': Grok deepfakes hit Arab women... Al...",
-    "id": "aljazeera-grok-deepfakes-arab-women"
+    "why": "Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not...",
+    "id": "nbc-kennedy-rubio-bessent-nvidia"
    },
    {
     "d": -1,
@@ -652,22 +646,19 @@
    }
   ],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 11.0,
+   "sciam-math-war-openai-anthropic": 10.9,
    "mit-lean-check-openai-riemann": 0.4,
-   "openai-erh-schanuel-batch": 0.2,
+   "openai-erh-schanuel-batch": 0.1,
    "openai-abc-conjecture-preprint": 0.1,
-   "tracebit-agents-play-nethack": 1.0,
-   "aljazeera-grok-deepfakes-arab-women": 3.4,
-   "fortune-gptzero-ai-op-eds": 1.1,
-   "nbc-kennedy-rubio-bessent-nvidia": 1.4,
-   "physicstoday-theory-ai-existential-crisis": 9.1
+   "tracebit-agents-play-nethack": 0.9,
+   "aljazeera-grok-deepfakes-arab-women": 2.7,
+   "fortune-gptzero-ai-op-eds": 0.9,
+   "cbs-himes-subpoena-rubio-huang-memo": 2.3,
+   "nbc-kennedy-rubio-bessent-nvidia": 0.3,
+   "physicstoday-theory-ai-existential-crisis": 8.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-06T17:14:12Z",
-    "s": 46
-   },
    {
     "t": "2026-12-06T18:15:25Z",
     "s": 43
@@ -1339,19 +1330,19 @@
    {
     "t": "2026-12-13T17:12:52Z",
     "s": 38
+   },
+   {
+    "t": "2026-12-13T18:13:37Z",
+    "s": 37
    }
   ],
-  "at": "2026-12-13T17:12:52Z",
+  "at": "2026-12-13T18:13:37Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-06T17:14:12Z",
-     "s": 46
-    },
     {
      "t": "2026-12-06T18:15:25Z",
      "s": 43
@@ -2023,6 +2014,10 @@
     {
      "t": "2026-12-13T17:12:52Z",
      "s": 38
+    },
+    {
+     "t": "2026-12-13T18:13:37Z",
+     "s": 37
     }
    ],
    "drivers": [
@@ -2032,52 +2027,53 @@
      "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
     },
     {
-     "d": 9,
+     "d": 8,
      "id": "physicstoday-theory-ai-existential-crisis",
      "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
     },
     {
-     "d": -21,
+     "d": -27,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-albanese-g20-ai-accelerant": -0.1,
-   "aljazeera-grok-deepfakes-arab-women": -0.8,
-   "fortune-gptzero-ai-op-eds": -0.3,
-   "nbc-kennedy-rubio-bessent-nvidia": -0.4,
-   "physicstoday-theory-ai-existential-crisis": -0.8,
-   "sciam-math-war-openai-anthropic": 0.1,
+   "aljazeera-grok-deepfakes-arab-women": -0.7,
+   "cbs-himes-subpoena-rubio-huang-memo": 2.3,
+   "fortune-gptzero-ai-op-eds": -0.2,
+   "nbc-kennedy-rubio-bessent-nvidia": -1.1,
+   "openai-erh-schanuel-batch": -0.1,
+   "physicstoday-theory-ai-existential-crisis": -0.9,
+   "sciam-math-war-openai-anthropic": -0.1,
    "tracebit-agents-play-nethack": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -2.3,
-   "aljazeera-grok-deepfakes-arab-women": 3.4,
-   "anthropic-risk-update-self-improvement": -0.8,
-   "axios-vance-anti-ai-revolution": -3.6,
-   "banner-maryland-emergency-ai-hack": -1.5,
-   "bbg-goldman-junior-banker-hiring-ai": -0.3,
-   "bbg-huawei-ascend-1-million": -0.2,
-   "cbs-amodei-60-minutes-treason": -2.9,
-   "cnbc-incident-response-covid": -5.8,
-   "cnbc-nscale-monarch-pause": -0.5,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.4,
-   "fortune-gptzero-ai-op-eds": 1.1,
-   "gizmodo-copyright-office-shutdown-bill": -0.1,
+   "aa-gpt-6-3-astra-quarter-cost": -1.7,
+   "aljazeera-grok-deepfakes-arab-women": 2.7,
+   "axios-vance-anti-ai-revolution": -2.7,
+   "banner-maryland-emergency-ai-hack": -1.2,
+   "bbg-huawei-ascend-1-million": -0.1,
+   "cbs-amodei-60-minutes-treason": -2.1,
+   "cbs-himes-subpoena-rubio-huang-memo": 2.3,
+   "cnbc-incident-response-covid": -4.2,
+   "cnbc-nscale-monarch-pause": -0.4,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.3,
+   "fortune-ai-debt-bonanza-drying-up": -6.7,
+   "fortune-gptzero-ai-op-eds": 0.9,
    "mit-lean-check-openai-riemann": 0.4,
-   "nbc-kennedy-rubio-bessent-nvidia": 1.4,
-   "nikkei-us-china-ai-talks-falter": -0.2,
+   "nbc-kennedy-rubio-bessent-nvidia": 0.3,
+   "nikkei-us-china-ai-talks-falter": -0.1,
    "openai-abc-conjecture-preprint": 0.1,
-   "openai-erh-schanuel-batch": 0.2,
-   "openai-gpt-6-3-astra": -1.3,
-   "physicstoday-theory-ai-existential-crisis": 9.1,
-   "quanta-ai-math-avalanche": -1.1,
-   "reuters-boss-huang-longteng": -1.5,
-   "sciam-math-war-openai-anthropic": 11.0,
-   "tracebit-agents-play-nethack": 1.0
+   "openai-erh-schanuel-batch": 0.1,
+   "openai-gpt-6-3-astra": -1.1,
+   "physicstoday-theory-ai-existential-crisis": 8.2,
+   "quanta-ai-math-avalanche": -0.9,
+   "reuters-boss-huang-longteng": -1.1,
+   "sciam-math-war-openai-anthropic": 10.9,
+   "tc-safety-insiders-encode-lawmakers": -6.7,
+   "tracebit-agents-play-nethack": 0.9
   }
  },
  "state": {
@@ -2396,5 +2392,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-13T18:18:00Z"
+ "next": "2026-12-13T19:18:00Z"
 }
