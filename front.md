@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, December 14, 2026, 15:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Oracle beats, jumps 6% after hours... but its AI BACKLOG SHRINKS 4%, to $638 BILLION](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (CNBC)
+- [Perplexity says it's now worth $35 BILLION with Nvidia in the round... and 74% of its tokens go to AGENT TASKS](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/) (TechCrunch · Company claim)
 - [Finland's president predicts an 'AI CATASTROPHE' within SIX MONTHS... labs must stop frontier models going 'RAMPANT', he tells leaders in Miami](https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/) (Politico Europe)
 - [UK watchdog ORDERS Meta to keep RIVAL AI AGENTS on WhatsApp... on the same fees as before its own bot arrived](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk) (Competition and Markets Authority)
 - [Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals who just 'fix the bug'? Asked about Huang and Zuckerberg: 'PEOPLE LIKE THAT'](https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/) (Fortune)
@@ -61,7 +63,6 @@ Updated Monday, December 14, 2026, 15:13 ET. Every headline links to the origina
 - ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
 - [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
 - [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
-- [OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number field... and SCHANUEL too](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 
 ## Quote of the Day
 
@@ -70,15 +71,15 @@ Updated Monday, December 14, 2026, 15:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 28 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 29 in 24 hours.**
 
 What moved it:
 
 - Meta's plan: buy millions of books, cut the spines, feed the AI (+9)
-- MIT mathematician: all 41 of Claude's proofs check out (+9)
-- Everything else (+10)
+- MIT mathematician: all 41 of Claude's proofs check out (+8)
+- Everything else (+12)
 
-Last 24 hours: 42 at 15:13 ET, 36 at 18:13 ET, 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET, 59 at 06:13 ET, 54 at 09:13 ET, 66 at 12:14 ET, 70 at 15:13 ET.
+Last 24 hours: 36 at 19:13 ET, 35 at 22:13 ET, 37 at 01:13 ET, 50 at 04:13 ET, 57 at 07:15 ET, 51 at 10:13 ET, 67 at 13:14 ET, 68 at 16:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
