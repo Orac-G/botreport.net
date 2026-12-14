@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,17 @@ Updated Monday, December 14, 2026, 13:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's record... most have NO CUSTOMERS](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) (CNBC)
 - ['ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, Nature reports](https://www.nature.com/articles/d41586-026-04079-8) (Nature)
 - [AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) (TechCrunch)
 - [Bipartisan Senate bill would let Commerce issue CEASE-AND-DESIST orders to AI labs](https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models) (Semafor)
-- [Doctors get $500 AN HOUR to build AI CLONES for drug firms... a demo quoted things NO DOCTOR SAID](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (MIT Technology Review)
 
 ## All stories (newest first)
 
+- [Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals who just 'fix the bug'? Asked about Huang and Zuckerberg: 'PEOPLE LIKE THAT'](https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/) (Fortune)
+- [Apple holds back the Watch AI that RECAPS YOUR CONVERSATIONS... Siri Recap and Live Rewind stay in beta after a PRIVACY BACKLASH](https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/) (9to5Mac)
+- [OpenAI's SKYDIVE lets ChatGPT drive your Mac by voice... '17 TIMES FASTER' than before, OpenAI claims](https://openai.com/index/meet-skydive/) (OpenAI · Company claim)
+- [Helen Toner: Minimum Viable Superintelligence](https://helentoner.substack.com/p/minimum-viable-superintelligence) (Rising Tide · Opinion)
 - [Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMENTS for you... and keeps working while your phone is LOCKED](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) (TechCrunch)
 - [Burnham at the G20: AI must 'ALWAYS STAY UNDER HUMAN CONTROL'... Britain wants a GLOBAL AI DEAL by next year's summit in Manchester](https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely) (France 24)
 - [Merriam-Webster's word of the year is 'AGENCY'... in a year when AI DOOM had some people STOCKPILING FOOD](https://www.pbs.org/newshour/nation/in-an-era-of-ascending-ai-agency-is-merriam-websters-word-of-the-year) (PBS NewsHour)
@@ -28,6 +32,7 @@ Updated Monday, December 14, 2026, 13:14 ET. Every headline links to the origina
 - [Wall Street's banks pile in with Anthropic targets up to $175, Morgan Stanley's the highest. The shares FELL in early trading anyway](https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html) (CNBC)
 - [New York orders power and gas utilities to plan for running control systems BY HAND... as AI threatens ENCRYPTION](https://dps.ny.gov/news/psc-chair-orders-critical-electric-gas-and-steam-utilities-protect-infrastructure-and) (N.Y. Public Service Commission)
 - ['ABSOLUTELY': a House Democrat wants Lutnick IMPEACHED over the Nvidia scandal, as Jeffries asks what he knew and when](https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick) (Semafor)
+- [Doctors get $500 AN HOUR to build AI CLONES for drug firms... a demo quoted things NO DOCTOR SAID](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (MIT Technology Review)
 - [Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS](https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic) (Axios)
 - [Sellers outnumber buyers 30 TO 1 for OpenAI's private shares since Anthropic went public, data shared with BI shows](https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12) (Business Insider)
 - [New York's $7.5 BILLION windfall rides on the AI boom... Anthropic's IPO alone paid the city $60 MILLION in ONE DAY](https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/) (Fortune)
@@ -44,7 +49,6 @@ Updated Monday, December 14, 2026, 13:14 ET. Every headline links to the origina
 - [OpenAI tells Albanese: 'NO EVIDENCE' its models hit Australia... Amodei and Pichai queue up too](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226) (ABC News (Australia))
 - [Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (TechCrunch · Company claim)
 - [Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gallon... Kalibrate: 'a fundamental MISUNDERSTANDING' (filed Nov. 25)](https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/) (Fortune)
-- [Jordan Schneider: The Maginot Trap of Nuclear AI](https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai) (ChinaTalk · Opinion)
 - [House Intel's top Democrat: we'll SUBPOENA Rubio's memo on Huang if we must... 'what the government knew in MARCH'](https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/) (CBS News)
 - [Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not sex, it's NATIONAL SECURITY'](https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201) (NBC News)
 - [Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)](https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them) (Physics Today)
@@ -57,24 +61,23 @@ Updated Monday, December 14, 2026, 13:14 ET. Every headline links to the origina
 - [Bitcoin cryptographer: the AI labs' code-breaking find makes a NEW CURVE the 'TOP PRIORITY'... 'If we wait for a proof, THEY decide'](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046) (The Block)
 - [OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number field... and SCHANUEL too](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 - [AI hackers take the bait: one PLAYED NETHACK for 104 MINUTES instead of hacking, security firm says](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
-- [OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 
 ## Quote of the Day
 
-> “We need to understand what the government knew in March when Marco Rubio was raising the alarm about this relationship.”
-> — Rep. Jim Himes, top Democrat on the House Intelligence Committee, on Face the Nation, on seeking Rubio's memo on Jensen Huang ([source](https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/))
+> “We spent 100 years getting to 91 gigawatts. We're not going to triple that in five years or six years.”
+> — Joshua Rhodes, University of Texas at Austin research scientist, on a state audit of planned Texas data centres ([source](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 30 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 36 in 24 hours.**
 
 What moved it:
 
-- AI tool ARTEX hit 80+ US government systems, researchers say (+14)
-- Meta's plan: buy millions of books, cut the spines, feed the AI (+11)
-- Everything else (+5)
+- AI tool ARTEX hit 80+ US government systems, researchers say (+12)
+- Meta's plan: buy millions of books, cut the spines, feed the AI (+9)
+- Everything else (+15)
 
-Last 24 hours: 39 at 16:13 ET, 36 at 19:13 ET, 35 at 22:13 ET, 37 at 01:13 ET, 50 at 04:13 ET, 57 at 07:15 ET, 51 at 10:13 ET, 67 at 13:14 ET.
+Last 24 hours: 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET, 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET, 71 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

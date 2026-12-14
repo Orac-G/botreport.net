@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-14T18:14:15Z",
+ "updated": "2026-12-14T19:15:11Z",
  "stories": [
+  {
+   "id": "cnbc-texas-audit-184gw-data-centres",
+   "cat": "business",
+   "h": "Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's record... most have NO CUSTOMERS",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+   "t": "2026-12-14T19:15:01Z",
+   "top": true,
+   "tldr": "An ERCOT and Public Utility Commission audit found planned Texas data centres expect 184 gigawatts of peak demand by 2032, about double the grid's 91 GW record, and two-thirds have no contracted customers, CNBC reports. The projects total about $4 trillion; Governor-elect Gina Hinojosa wants a moratorium.",
+   "card": "Texas data centres want double the grid; most have no customers",
+   "added": "2026-12-14T19:15:26Z"
+  },
+  {
+   "id": "fortune-amodei-dont-know-how-they-work",
+   "cat": "tech",
+   "h": "Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals who just 'fix the bug'? Asked about Huang and Zuckerberg: 'PEOPLE LIKE THAT'",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/",
+   "t": "2026-12-14T19:15:01Z",
+   "group": "amodei-60-minutes",
+   "tldr": "Anthropic CEO Dario Amodei told 60 Minutes \"we don't know how they work,\" likening model-building to growing a plant, and criticised rivals who think \"if there's a bug in it, you fix the bug,\" Fortune reports. Asked if he meant Jensen Huang and Mark Zuckerberg, he said \"People like that.\"",
+   "card": "Amodei: 'We don't know how they work'... and a jab at rivals",
+   "col": 0,
+   "added": "2026-12-14T19:15:26Z"
+  },
+  {
+   "id": "9to5mac-apple-watch-recap-rewind-delay",
+   "cat": "tech",
+   "h": "Apple holds back the Watch AI that RECAPS YOUR CONVERSATIONS... Siri Recap and Live Rewind stay in beta after a PRIVACY BACKLASH",
+   "src": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+   "t": "2026-12-14T19:15:01Z",
+   "tldr": "Apple is delaying the public release of Siri Recap and Live Rewind, Apple Watch features that summarise or replay nearby conversations, to \"refine them and address feedback,\" 9to5Mac reports. They were left out of today's watchOS 27.3 and stay in beta after facing privacy backlash.",
+   "card": "Apple shelves the Watch AI that recaps your conversations",
+   "col": 2,
+   "added": "2026-12-14T19:15:26Z"
+  },
+  {
+   "id": "openai-skydive-computer-use",
+   "cat": "tech",
+   "label": "Company claim",
+   "h": "OpenAI's SKYDIVE lets ChatGPT drive your Mac by voice... '17 TIMES FASTER' than before, OpenAI claims",
+   "src": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive/",
+   "t": "2026-12-14T19:15:01Z",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50895017",
+    "comments": 5
+   },
+   "tldr": "OpenAI launched Skydive, a ChatGPT macOS feature that operates a computer by voice or text, which it says responds 17 times faster than its previous computer-use tool, cutting benchmark tasks from about 11 minutes to 2. It is rolling out to Pro and Business Premium users; Windows is planned.",
+   "card": "OpenAI's Skydive drives your Mac '17 times faster', it claims",
+   "col": 1,
+   "added": "2026-12-14T19:15:26Z"
+  },
   {
    "id": "nature-alien-genius-openai-maths",
    "cat": "tech",
@@ -198,7 +252,7 @@
    "tldr": "Startups such as Brox pay doctors to train AI clones that drug companies, Pfizer among them, interview instead of real physicians, MIT Technology Review reports. Brox claims 87% accuracy; a Columbia study found clones barely beat generic AI, and a demo report quoted things no doctor said.",
    "card": "Drug firms now interview AI CLONES of doctors",
    "added": "2026-12-14T10:14:11Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "axios-nsa-delayed-encryption-warnings",
@@ -414,13 +468,7 @@
    "tldr": "Rep. Jim Himes, House Intelligence's top Democrat, told CBS's Face the Nation that Democrats will request Marco Rubio's memo on Jensen Huang and subpoena it if needed. 'We need to understand what the government knew in March when Marco Rubio was raising the alarm,' he said.",
    "col": 0,
    "card": "Democrats vow to subpoena Rubio's memo on Huang if needed",
-   "added": "2026-12-13T18:13:45Z",
-   "img": {
-    "src": "img/marco-rubio.jpg",
-    "alt": "Secretary of State Marco Rubio in his official portrait",
-    "credit": "U.S. Department of State / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(cropped)(2).jpg"
-   }
+   "added": "2026-12-13T18:13:45Z"
   },
   {
    "id": "nbc-kennedy-rubio-bessent-nvidia",
@@ -569,37 +617,6 @@
    "col": 2
   },
   {
-   "id": "openai-abc-conjecture-preprint",
-   "cat": "tech",
-   "h": "OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED",
-   "src": "OpenAI (preprint)",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "t": "2026-12-12T19:11:37Z",
-   "label": "Preprint",
-   "group": "ai-math-december",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50867875",
-    "comments": 139
-   },
-   "tldr": "OpenAI posted an 82-page manuscript, dated Dec. 11, claiming a proof of the abc conjecture with an explicit bound; its repository says such results come from an unreleased internal model. It is not peer reviewed, and the paper says it was done independently of Anthropic researcher Levent Alp\u00f6ge's claim.",
-   "card": "OpenAI's machine claims the abc conjecture: 82 pages, unchecked",
-   "added": "2026-12-12T19:16:42Z",
-   "col": 1
-  },
-  {
-   "id": "op-jordan-schneider-12131814",
-   "cat": "tech",
-   "h": "Jordan Schneider: The Maginot Trap of Nuclear AI",
-   "src": "ChinaTalk",
-   "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
-   "t": "2026-12-13T18:14:49Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-13T18:14:58Z",
-   "tldr": "Joseph Getto argues in ChinaTalk that AI-nuclear policy fixates on a rogue, Terminator-style machine while the likelier danger is human miscalculation fed by AI advice that keeps recommending escalation. He says the answer is routine governance, such as testing, disclosure and bias audits, alongside arms control."
-  },
-  {
    "id": "op-zvi-mowshowitz-12140114",
    "cat": "tech",
    "h": "Zvi Mowshowitz: Risk Rises For Anthropic\u2019s Model 7",
@@ -635,60 +652,76 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-14T15:13:59Z"
+  },
+  {
+   "id": "op-helen-toner-12141824",
+   "cat": "tech",
+   "h": "Helen Toner: Minimum Viable Superintelligence",
+   "src": "Rising Tide",
+   "url": "https://helentoner.substack.com/p/minimum-viable-superintelligence",
+   "t": "2026-12-14T18:24:02Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "tldr": "Toner argues that conservative extrapolation from today's AI points to a \"minimum viable superintelligence\": faster, longer-working, self-improving systems that coordinate many copies, superhuman but not all-powerful. Because it needs no major breakthroughs, she says it deserves serious planning now rather than waiting for a clear AGI milestone.",
+   "added": "2026-12-14T19:15:26Z"
   }
  ],
  "quote": {
-  "text": "We need to understand what the government knew in March when Marco Rubio was raising the alarm about this relationship.",
-  "who": "Rep. Jim Himes, top Democrat on the House Intelligence Committee, on Face the Nation, on seeking Rubio's memo on Jensen Huang",
-  "url": "https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/",
-  "day": "2026-12-13"
+  "text": "We spent 100 years getting to 91 gigawatts. We're not going to triple that in five years or six years.",
+  "who": "Joshua Rhodes, University of Texas at Austin research scientist, on a state audit of planned Texas data centres",
+  "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+  "day": "2026-12-14"
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": 1,
+  "score": 71,
+  "delta": 4,
   "moves": [
    {
-    "d": 10,
-    "why": "'ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, N...",
-    "id": "nature-alien-genius-openai-maths"
+    "d": 6,
+    "why": "Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's...",
+    "id": "cnbc-texas-audit-184gw-data-centres"
    },
    {
-    "d": -2,
-    "why": "AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Micros...",
-    "id": "tc-artex-nemesiis-gov-hacks"
+    "d": 4,
+    "why": "Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals w...",
+    "id": "fortune-amodei-dont-know-how-they-work"
    },
    {
-    "d": -1,
-    "why": "Meta planned to SCAN AND DESTROY MILLIONS of books for AI... 'Buyin...",
-    "id": "404-meta-project-vellum-books"
+    "d": 4,
+    "why": "OpenAI's SKYDIVE lets ChatGPT drive your Mac by voice... '17 TIMES...",
+    "id": "openai-skydive-computer-use"
    }
   ],
   "contrib": {
-   "physicstoday-theory-ai-existential-crisis": 0.3,
-   "reuters-asia-ai-trade-governments-step-in": 0.3,
+   "physicstoday-theory-ai-existential-crisis": 0.2,
+   "reuters-asia-ai-trade-governments-step-in": 0.2,
    "bbg-anthropic-shares-lockup-jitters": 0.1,
-   "kt-korea-free-ai-agents-for-all": 0.3,
-   "reg-wikimedia-ai-tripled-hardware-bills": 0.3,
-   "fortune-nyc-ai-tax-windfall": 0.4,
-   "binja-ai-agent-hdcp-keys": 3.1,
-   "semafor-banks-kim-ai-cease-desist": 0.7,
-   "semafor-democrats-impeach-lutnick": 0.2,
-   "mittr-doctor-ai-clones": 0.7,
-   "nypsc-utilities-manual-control-ai-crypto": 3.1,
-   "axios-nsa-delayed-encryption-warnings": 0.2,
-   "bi-openai-secondary-shares-sellers": 0.7,
-   "cnbc-brad-smith-act-before-catastrophe": 0.3,
-   "cnbc-anthropic-coverage-shares-fall": 0.3,
-   "deepseek-v41-flash-1214-ascend": 1.3,
-   "semafor-openai-texas-wilks-primrose": 0.4,
-   "bbg-trm-crypto-hacks-9-billion": 4.4,
-   "pbs-merriam-webster-agency-woty": 0.7,
-   "404-meta-project-vellum-books": 11.1,
-   "tc-artex-nemesiis-gov-hacks": 14.3,
-   "tc-google-gemini-agent-launch": 3.3,
-   "f24-burnham-g20-human-control": 1.1,
-   "nature-alien-genius-openai-maths": 9.7
+   "kt-korea-free-ai-agents-for-all": 0.2,
+   "reg-wikimedia-ai-tripled-hardware-bills": 0.2,
+   "fortune-nyc-ai-tax-windfall": 0.3,
+   "binja-ai-agent-hdcp-keys": 2.4,
+   "semafor-banks-kim-ai-cease-desist": 0.5,
+   "fortune-amodei-dont-know-how-they-work": 3.8,
+   "mittr-doctor-ai-clones": 0.5,
+   "nypsc-utilities-manual-control-ai-crypto": 2.5,
+   "axios-nsa-delayed-encryption-warnings": 0.1,
+   "bi-openai-secondary-shares-sellers": 0.5,
+   "cnbc-brad-smith-act-before-catastrophe": 0.2,
+   "cnbc-anthropic-coverage-shares-fall": 0.2,
+   "deepseek-v41-flash-1214-ascend": 0.9,
+   "semafor-openai-texas-wilks-primrose": 0.3,
+   "bbg-trm-crypto-hacks-9-billion": 3.5,
+   "pbs-merriam-webster-agency-woty": 0.5,
+   "404-meta-project-vellum-books": 9.4,
+   "tc-artex-nemesiis-gov-hacks": 11.9,
+   "tc-google-gemini-agent-launch": 2.3,
+   "f24-burnham-g20-human-control": 0.8,
+   "nature-alien-genius-openai-maths": 7.8,
+   "cnbc-texas-audit-184gw-data-centres": 6.3,
+   "9to5mac-apple-watch-recap-rewind-delay": 1.3,
+   "openai-skydive-computer-use": 3.8
   },
   "lastAdjust": 0,
   "history": [
@@ -1363,13 +1396,17 @@
    {
     "t": "2026-12-14T18:14:15Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-14T19:15:11Z",
+    "s": 71
    }
   ],
-  "at": "2026-12-14T18:14:15Z",
+  "at": "2026-12-14T19:15:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 30,
+   "delta": 36,
    "period": "in 24 hours",
    "line": [
     {
@@ -2043,85 +2080,97 @@
     {
      "t": "2026-12-14T18:14:15Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-14T19:15:11Z",
+     "s": 71
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 12,
      "id": "tc-artex-nemesiis-gov-hacks",
      "text": "AI tool ARTEX hit 80+ US government systems, researchers say"
     },
     {
-     "d": 11,
+     "d": 9,
      "id": "404-meta-project-vellum-books",
      "text": "Meta's plan: buy millions of books, cut the spines, feed the AI"
     },
     {
-     "d": 5,
+     "d": 15,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -1.2,
-   "bbg-trm-crypto-hacks-9-billion": -0.7,
+   "404-meta-project-vellum-books": -1.7,
+   "9to5mac-apple-watch-recap-rewind-delay": 1.3,
+   "axios-nsa-delayed-encryption-warnings": -0.1,
+   "bbg-trm-crypto-hacks-9-billion": -0.9,
    "bi-openai-secondary-shares-sellers": -0.2,
-   "binja-ai-agent-hdcp-keys": -0.5,
-   "cbs-amodei-extinction-much-lower-10pct": -0.2,
-   "cnbc-anthropic-coverage-shares-fall": -0.2,
-   "cnbc-brad-smith-act-before-catastrophe": -0.2,
+   "binja-ai-agent-hdcp-keys": -0.7,
+   "cnbc-anthropic-coverage-shares-fall": -0.1,
+   "cnbc-brad-smith-act-before-catastrophe": -0.1,
+   "cnbc-texas-audit-184gw-data-centres": 6.3,
    "deepseek-v41-flash-1214-ascend": -0.4,
    "f24-burnham-g20-human-control": -0.3,
+   "fortune-amodei-dont-know-how-they-work": 3.8,
    "fortune-nyc-ai-tax-windfall": -0.1,
    "kt-korea-free-ai-agents-for-all": -0.1,
    "mittr-doctor-ai-clones": -0.2,
-   "nature-alien-genius-openai-maths": 9.7,
-   "nypsc-utilities-manual-control-ai-crypto": -0.5,
+   "nature-alien-genius-openai-maths": -1.9,
+   "nypsc-utilities-manual-control-ai-crypto": -0.6,
+   "openai-skydive-computer-use": 3.8,
    "pbs-merriam-webster-agency-woty": -0.2,
    "physicstoday-theory-ai-existential-crisis": -0.1,
    "reg-wikimedia-ai-tripled-hardware-bills": -0.1,
+   "reuters-asia-ai-trade-governments-step-in": -0.1,
    "semafor-banks-kim-ai-cease-desist": -0.2,
-   "semafor-democrats-impeach-lutnick": -0.1,
-   "semafor-openai-texas-wilks-primrose": -0.2,
-   "tc-artex-nemesiis-gov-hacks": -1.7,
+   "semafor-democrats-impeach-lutnick": -0.2,
+   "semafor-openai-texas-wilks-primrose": -0.1,
+   "tc-artex-nemesiis-gov-hacks": -2.4,
    "tc-google-gemini-agent-launch": -1.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 11.1,
-   "aljazeera-grok-deepfakes-arab-women": -2.9,
-   "axios-nsa-delayed-encryption-warnings": 0.2,
+   "404-meta-project-vellum-books": 9.4,
+   "9to5mac-apple-watch-recap-rewind-delay": 1.3,
+   "aljazeera-grok-deepfakes-arab-women": -2.4,
+   "axios-nsa-delayed-encryption-warnings": 0.1,
    "bbg-anthropic-shares-lockup-jitters": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": 4.4,
-   "bi-openai-secondary-shares-sellers": 0.7,
-   "binja-ai-agent-hdcp-keys": 3.1,
-   "cbs-himes-subpoena-rubio-huang-memo": -2.5,
-   "cnbc-anthropic-coverage-shares-fall": 0.3,
-   "cnbc-brad-smith-act-before-catastrophe": 0.3,
-   "deepseek-v41-flash-1214-ascend": 1.3,
-   "f24-burnham-g20-human-control": 1.1,
-   "fortune-gptzero-ai-op-eds": -1.0,
-   "fortune-nyc-ai-tax-windfall": 0.4,
-   "kt-korea-free-ai-agents-for-all": 0.3,
+   "bbg-trm-crypto-hacks-9-billion": 3.5,
+   "bi-openai-secondary-shares-sellers": 0.5,
+   "binja-ai-agent-hdcp-keys": 2.4,
+   "cbs-himes-subpoena-rubio-huang-memo": -2.0,
+   "cnbc-anthropic-coverage-shares-fall": 0.2,
+   "cnbc-brad-smith-act-before-catastrophe": 0.2,
+   "cnbc-texas-audit-184gw-data-centres": 6.3,
+   "deepseek-v41-flash-1214-ascend": 0.9,
+   "f24-burnham-g20-human-control": 0.8,
+   "fortune-amodei-dont-know-how-they-work": 3.8,
+   "fortune-gptzero-ai-op-eds": -0.8,
+   "fortune-nyc-ai-tax-windfall": 0.3,
+   "kt-korea-free-ai-agents-for-all": 0.2,
    "mit-lean-check-openai-riemann": -0.4,
-   "mittr-doctor-ai-clones": 0.7,
-   "nature-alien-genius-openai-maths": 9.7,
+   "mittr-doctor-ai-clones": 0.5,
+   "nature-alien-genius-openai-maths": 7.8,
    "nbc-kennedy-rubio-bessent-nvidia": -0.3,
-   "nypsc-utilities-manual-control-ai-crypto": 3.1,
+   "nypsc-utilities-manual-control-ai-crypto": 2.5,
    "openai-abc-conjecture-preprint": -0.1,
-   "openai-erh-schanuel-batch": -0.2,
-   "pbs-merriam-webster-agency-woty": 0.7,
-   "physicstoday-theory-ai-existential-crisis": -8.5,
-   "reg-wikimedia-ai-tripled-hardware-bills": 0.3,
-   "reuters-asia-ai-trade-governments-step-in": 0.3,
-   "sciam-math-war-openai-anthropic": -1.7,
-   "semafor-banks-kim-ai-cease-desist": 0.7,
-   "semafor-democrats-impeach-lutnick": 0.2,
-   "semafor-openai-texas-wilks-primrose": 0.4,
-   "tc-artex-nemesiis-gov-hacks": 14.3,
-   "tc-google-gemini-agent-launch": 3.3,
-   "tracebit-agents-play-nethack": -1.0
+   "openai-erh-schanuel-batch": -0.1,
+   "openai-skydive-computer-use": 3.8,
+   "pbs-merriam-webster-agency-woty": 0.5,
+   "physicstoday-theory-ai-existential-crisis": -7.8,
+   "reg-wikimedia-ai-tripled-hardware-bills": 0.2,
+   "reuters-asia-ai-trade-governments-step-in": 0.2,
+   "sciam-math-war-openai-anthropic": -1.6,
+   "semafor-banks-kim-ai-cease-desist": 0.5,
+   "semafor-openai-texas-wilks-primrose": 0.3,
+   "tc-artex-nemesiis-gov-hacks": 11.9,
+   "tc-google-gemini-agent-launch": 2.3,
+   "tracebit-agents-play-nethack": -0.9
   }
  },
  "state": {
@@ -2440,5 +2489,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T19:18:00Z"
+ "next": "2026-12-14T20:18:00Z"
 }
