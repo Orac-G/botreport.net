@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:13:20Z",
+ "updated": "2026-12-14T02:13:36Z",
  "stories": [
   {
    "id": "abc-raimondo-lutnick-china-laughing",
@@ -459,20 +459,6 @@
    "col": 0
   },
   {
-   "id": "bbg-openai-misses-enterprise-goal-42pct",
-   "cat": "business",
-   "h": "OpenAI MISSES its enterprise sales goal by 42%... and lags its Q4 targets across KEY parts of the business, WSJ says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-   "t": "2026-12-12T00:11:34Z",
-   "red": true,
-   "group": "openai-revenue",
-   "tldr": "OpenAI has lagged on fourth-quarter revenue goals for many key parts of its business, including missing its enterprise product's sales target by 42%, the Wall Street Journal reported, according to Bloomberg.",
-   "col": 0,
-   "card": "OpenAI misses its enterprise sales goal by 42%, WSJ says",
-   "added": "2026-12-12T00:13:42Z"
-  },
-  {
    "id": "int-63e9e78e",
    "cat": "tech",
    "h": "~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION",
@@ -483,18 +469,6 @@
    "interesting": true,
    "col": 2,
    "added": "2026-12-12T12:57:14Z"
-  },
-  {
-   "id": "op-zvi-mowshowitz-12130114",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: Alignment: Fake It Until You Make It",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
-   "t": "2026-12-13T01:14:54Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "added": "2026-12-13T01:31:28Z"
   },
   {
    "id": "op-sebastian-raschka-12130515",
@@ -533,6 +507,18 @@
    "col": 0,
    "added": "2026-12-13T18:14:58Z",
    "tldr": "Joseph Getto argues in ChinaTalk that AI-nuclear policy fixates on a rogue, Terminator-style machine while the likelier danger is human miscalculation fed by AI advice that keeps recommending escalation. He says the answer is routine governance, such as testing, disclosure and bias audits, alongside arms control."
+  },
+  {
+   "id": "op-zvi-mowshowitz-12140114",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: Risk Rises For Anthropic\u2019s Model 7",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+   "t": "2026-12-14T01:14:45Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-14T02:13:43Z"
   }
  ],
  "quote": {
@@ -543,24 +529,22 @@
  },
  "meter": {
   "level": 2,
-  "score": 33,
-  "delta": -3,
+  "score": 31,
+  "delta": -2,
   "moves": [],
   "contrib": {
-   "tracebit-agents-play-nethack": 0.4,
    "sciam-math-war-openai-anthropic": 0.7,
    "mit-lean-check-openai-riemann": 0.2,
    "openai-erh-schanuel-batch": 0.1,
-   "aljazeera-grok-deepfakes-arab-women": 0.6,
+   "aljazeera-grok-deepfakes-arab-women": 0.5,
    "fortune-gptzero-ai-op-eds": 0.2,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.5,
-   "nbc-kennedy-rubio-bessent-nvidia": 0.1,
-   "physicstoday-theory-ai-existential-crisis": 3.8,
-   "abc-altman-albanese-no-evidence": 0.8,
-   "tc-anthropic-490k-users-want-safety": 0.8,
-   "fortune-kalibrate-ai-gas-prices-suit": 2.3,
-   "abc-raimondo-lutnick-china-laughing": 11.1,
-   "nyt-un-report-ai-child-harm": 1.9
+   "cbs-himes-subpoena-rubio-huang-memo": 0.4,
+   "physicstoday-theory-ai-existential-crisis": 3.4,
+   "abc-altman-albanese-no-evidence": 0.6,
+   "tc-anthropic-490k-users-want-safety": 0.6,
+   "fortune-kalibrate-ai-gas-prices-suit": 1.8,
+   "abc-raimondo-lutnick-china-laughing": 11.0,
+   "nyt-un-report-ai-child-harm": 1.5
   },
   "lastAdjust": 0,
   "history": [
@@ -1235,9 +1219,13 @@
    {
     "t": "2026-12-14T01:13:20Z",
     "s": 33
+   },
+   {
+    "t": "2026-12-14T02:13:35Z",
+    "s": 31
    }
   ],
-  "at": "2026-12-14T01:13:20Z",
+  "at": "2026-12-14T02:13:35Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
@@ -1915,6 +1903,10 @@
     {
      "t": "2026-12-14T01:13:20Z",
      "s": 33
+    },
+    {
+     "t": "2026-12-14T02:13:35Z",
+     "s": 31
     }
    ],
    "drivers": [
@@ -1924,58 +1916,55 @@
      "text": "Raimondo on Lutnick's chip record: 'China's laughing at us'"
     },
     {
-     "d": 4,
+     "d": 3,
      "id": "physicstoday-theory-ai-existential-crisis",
      "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
     },
     {
-     "d": -29,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-altman-albanese-no-evidence": -0.1,
+   "abc-altman-albanese-no-evidence": -0.2,
    "abc-raimondo-lutnick-china-laughing": -0.1,
    "aljazeera-grok-deepfakes-arab-women": -0.1,
    "cbs-himes-subpoena-rubio-huang-memo": -0.1,
    "fortune-kalibrate-ai-gas-prices-suit": -0.5,
+   "nbc-kennedy-rubio-bessent-nvidia": -0.1,
    "nyt-un-report-ai-child-harm": -0.4,
-   "openai-abc-conjecture-preprint": -0.1,
-   "physicstoday-theory-ai-existential-crisis": -0.3,
-   "sciam-math-war-openai-anthropic": -0.1,
-   "tc-anthropic-490k-users-want-safety": -0.1,
-   "tracebit-agents-play-nethack": -0.1
+   "physicstoday-theory-ai-existential-crisis": -0.4,
+   "tc-anthropic-490k-users-want-safety": -0.2,
+   "tracebit-agents-play-nethack": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "aa-gpt-6-3-astra-quarter-cost": -0.3,
-   "abc-altman-albanese-no-evidence": 0.8,
-   "abc-raimondo-lutnick-china-laughing": 11.1,
-   "aljazeera-grok-deepfakes-arab-women": 0.6,
-   "axios-vance-anti-ai-revolution": -0.5,
-   "banner-maryland-emergency-ai-hack": -0.5,
-   "block-ruffing-bitcoin-curve-priority": -3.3,
-   "cbs-amodei-60-minutes-treason": -0.4,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.5,
-   "cnbc-incident-response-covid": -0.8,
+   "abc-albanese-g20-ai-accelerant": -2.2,
+   "abc-altman-albanese-no-evidence": 0.6,
+   "abc-raimondo-lutnick-china-laughing": 11.0,
+   "aljazeera-grok-deepfakes-arab-women": 0.5,
+   "axios-vance-anti-ai-revolution": -0.4,
+   "block-ruffing-bitcoin-curve-priority": -2.7,
+   "cbs-amodei-60-minutes-treason": -0.3,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.4,
+   "cnbc-incident-response-covid": -0.2,
    "fedscoop-trump-memo-ai-cyber-defense": 0.1,
-   "fortune-ai-debt-bonanza-drying-up": -1.3,
+   "fortune-ai-debt-bonanza-drying-up": -1.1,
    "fortune-gptzero-ai-op-eds": 0.2,
-   "fortune-kalibrate-ai-gas-prices-suit": 2.3,
-   "mit-lean-check-openai-riemann": -2.2,
-   "nbc-kennedy-rubio-bessent-nvidia": 0.1,
-   "nyt-jensen-huang-lookalike-contest": -1.7,
-   "nyt-un-report-ai-child-harm": 1.9,
-   "openai-abc-conjecture-preprint": -0.8,
-   "openai-erh-schanuel-batch": -0.9,
-   "physicstoday-theory-ai-existential-crisis": 3.8,
-   "reuters-boss-huang-longteng": -0.1,
-   "sciam-math-war-openai-anthropic": -10.3,
-   "tc-anthropic-490k-users-want-safety": 0.8,
-   "tc-safety-insiders-encode-lawmakers": -1.3,
-   "tracebit-agents-play-nethack": -5.8
+   "fortune-kalibrate-ai-gas-prices-suit": 1.8,
+   "mit-lean-check-openai-riemann": -2.0,
+   "nyt-jensen-huang-lookalike-contest": -1.4,
+   "nyt-un-report-ai-child-harm": 1.5,
+   "openai-abc-conjecture-preprint": -0.7,
+   "openai-erh-schanuel-batch": -0.8,
+   "physicstoday-theory-ai-existential-crisis": 3.4,
+   "sciam-math-war-openai-anthropic": -9.3,
+   "tc-anthropic-490k-users-want-safety": 0.6,
+   "tc-safety-insiders-encode-lawmakers": -1.1,
+   "tracebit-agents-play-nethack": -5.6
   }
  },
  "state": {
@@ -2126,21 +2115,21 @@
    ]
   },
   "crypto": {
-   "asOf": "19:13 ET",
+   "asOf": "21:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47714.0,
-     "chg": 0.14
+     "price": 47253.0,
+     "chg": -1.33
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1472.13,
-     "chg": 0.87
+     "price": 1462.86,
+     "chg": -0.27
     }
    ]
   },
@@ -2248,14 +2237,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "19:13 ET",
+   "asOf": "21:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
      "lead": "Strong Goldbach Conjecture",
      "p": 6,
-     "chg": 4,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 281049
@@ -2274,8 +2263,8 @@
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
-     "p": 89,
-     "chg": 4,
+     "p": 88,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 81608
@@ -2294,5 +2283,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T02:18:00Z"
+ "next": "2026-12-14T03:18:00Z"
 }

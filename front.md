@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -15,6 +15,7 @@ Updated Sunday, December 13, 2026, 20:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: Risk Rises For Anthropic’s Model 7](https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7) (Zvi Mowshowitz · Opinion)
 - [The U.N. maps how AI could HARM CHILDREN... a new report meant to guide SAFETY RULES, the Times reports](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) (New York Times)
 - [Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (TechCrunch · Company claim)
 - [Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gallon... Kalibrate: 'a fundamental MISUNDERSTANDING' (filed Nov. 25)](https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/) (Fortune)
@@ -26,7 +27,6 @@ Updated Sunday, December 13, 2026, 20:13 ET. Every headline links to the origina
 - [A detector flags ONE IN EIGHT guest op-eds at top papers as partly AI... at the Journal, 24% in November](https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/) (Fortune · Company claim)
 - [Sebastian Raschka: How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on) (Ahead of AI · Opinion)
 - [Albanese to AI's bosses at the G20: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938) (ABC News (Australia))
-- [Zvi Mowshowitz: Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make) (Zvi Mowshowitz · Opinion)
 - ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
 - [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
 - [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
@@ -49,7 +49,6 @@ Updated Sunday, December 13, 2026, 20:13 ET. Every headline links to the origina
 - [Goldman weighs cutting junior-banker hiring by AT LEAST 10% as AI agents do the GRUNT WORK, Bloomberg says](https://bloomberg.com/news/articles/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold) (Bloomberg)
 - [No Jony Ive gadget this year: OpenAI SCRAPS its 2026 reveal... Altman asks reporters NOT TO WRITE about leaks](https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/) (Fortune)
 - [Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (CNBC)
-- [OpenAI MISSES its enterprise sales goal by 42%... and lags its Q4 targets across KEY parts of the business, WSJ says](https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says) (Bloomberg)
 
 ## Quote of the Day
 
@@ -58,15 +57,15 @@ Updated Sunday, December 13, 2026, 20:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **33/100, Restless (level 2 of 5), down 14 in 24 hours.**
+How nervous should humanity be about AI today? **31/100, Restless (level 2 of 5), down 14 in 24 hours.**
 
 What moved it:
 
 - Raimondo on Lutnick's chip record: 'China's laughing at us' (+11)
-- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+4)
-- Older stories cooling off (-29)
+- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+3)
+- Older stories cooling off (-28)
 
-Last 24 hours: 47 at 20:13 ET, 40 at 23:12 ET, 26 at 02:13 ET, 20 at 05:12 ET, 27 at 08:12 ET, 40 at 11:13 ET, 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET.
+Last 24 hours: 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET, 34 at 09:13 ET, 38 at 12:12 ET, 42 at 15:13 ET, 36 at 18:13 ET, 31 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
