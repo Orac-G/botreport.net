@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,8 @@ Updated Monday, December 14, 2026, 02:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [New York's $7.5 BILLION windfall rides on the AI boom... Anthropic's IPO alone paid the city $60 MILLION in ONE DAY](https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/) (Fortune)
+- [Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection keys... then cracked 12 from 303 MONITORS (Dec. 10)](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) (Binary Ninja · Company claim)
 - [Seoul switches on FREE, UNLIMITED AI agents for the whole country... they'll MAKE YOUR CALLS, fetch government papers and book your train](https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use) (Korea Times)
 - [Wikipedia's owner: AI TRIPLED our hardware bills in a year... even big companies now 'STRUGGLING TO COMPETE with tech giants'](https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307) (The Register)
 - [Foreigners YANK $151 BILLION from Korean stocks, $112 BILLION from Taiwan... now governments PROP UP the AI trade](https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in) (Reuters (Korea Times))
@@ -58,15 +60,15 @@ Updated Monday, December 14, 2026, 02:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **44/100, Uneasy (level 3 of 5), up 18 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), up 30 in 24 hours.**
 
 What moved it:
 
-- Raimondo on Lutnick's chip record: 'China's laughing at us' (+9)
-- Seoul gives everyone a free AI agent that makes your calls (+6)
-- Everything else (+3)
+- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+13)
+- Raimondo on Lutnick's chip record: 'China's laughing at us' (+8)
+- Everything else (+9)
 
-Last 24 hours: 20 at 05:12 ET, 27 at 08:12 ET, 40 at 11:13 ET, 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET.
+Last 24 hours: 19 at 06:13 ET, 34 at 09:13 ET, 38 at 12:12 ET, 42 at 15:13 ET, 36 at 18:13 ET, 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
