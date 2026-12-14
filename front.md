@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 14, 2026, 05:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [New York orders power and gas utilities to plan for running control systems BY HAND... as AI threatens ENCRYPTION](https://dps.ny.gov/news/psc-chair-orders-critical-electric-gas-and-steam-utilities-protect-infrastructure-and) (N.Y. Public Service Commission)
 - ['ABSOLUTELY': a House Democrat wants Lutnick IMPEACHED over the Nvidia scandal, as Jeffries asks what he knew and when](https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick) (Semafor)
 - [Doctors get $500 AN HOUR to build AI CLONES of themselves for drug firms... in one test, the report quoted things NO DOCTOR SAID](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (MIT Technology Review)
 - [Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS](https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic) (Axios)
@@ -56,7 +57,6 @@ Updated Monday, December 14, 2026, 05:13 ET. Every headline links to the origina
 - [US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs and the NVIDIA scandal get in the way](https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs) (Nikkei Asia)
 - [Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Artificial Analysis)
 - [Huawei says its Ascend AI shipments TOPPED 1 MILLION in 2026... more than expected, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations) (Bloomberg)
-- [Goldman weighs cutting junior-banker hiring by AT LEAST 10% as AI agents do the GRUNT WORK, Bloomberg says](https://bloomberg.com/news/articles/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold) (Bloomberg)
 
 ## Quote of the Day
 
@@ -65,15 +65,15 @@ Updated Monday, December 14, 2026, 05:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 40 in 24 hours.**
+How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), up 40 in 24 hours.**
 
 What moved it:
 
-- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+9)
-- Raimondo on Lutnick's chip record: 'China's laughing at us' (+7)
+- New York tells utilities: plan to run control systems by hand (+8)
+- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+8)
 - Everything else (+24)
 
-Last 24 hours: 27 at 08:12 ET, 40 at 11:13 ET, 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET, 60 at 05:13 ET.
+Last 24 hours: 19 at 06:13 ET, 34 at 09:13 ET, 38 at 12:12 ET, 42 at 15:13 ET, 36 at 18:13 ET, 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET, 59 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
