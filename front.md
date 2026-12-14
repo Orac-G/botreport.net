@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,8 @@ Updated Monday, December 14, 2026, 01:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Seoul switches on FREE, UNLIMITED AI agents for the whole country... they'll MAKE YOUR CALLS, fetch government papers and book your train](https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use) (Korea Times)
+- [Wikipedia's owner: AI TRIPLED our hardware bills in a year... even big companies now 'STRUGGLING TO COMPETE with tech giants'](https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307) (The Register)
 - [Foreigners YANK $151 BILLION from Korean stocks, $112 BILLION from Taiwan... now governments PROP UP the AI trade](https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in) (Reuters (Korea Times))
 - [Anthropic shares SLIP overnight as insiders' LOCKUP nears its end... and OpenAI's new model piles on, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model) (Bloomberg)
 - [Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (Simon Willison · Opinion)
@@ -56,15 +58,15 @@ Updated Monday, December 14, 2026, 01:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **37/100, Restless (level 2 of 5), up 9 in 24 hours.**
+How nervous should humanity be about AI today? **44/100, Uneasy (level 3 of 5), up 18 in 24 hours.**
 
 What moved it:
 
-- Raimondo on Lutnick's chip record: 'China's laughing at us' (+10)
-- $151B out of Korea, $112B out of Taiwan... states prop up AI (+7)
-- Older stories cooling off (-8)
+- Raimondo on Lutnick's chip record: 'China's laughing at us' (+9)
+- Seoul gives everyone a free AI agent that makes your calls (+6)
+- Everything else (+3)
 
-Last 24 hours: 22 at 04:13 ET, 28 at 07:14 ET, 43 at 10:14 ET, 37 at 13:13 ET, 39 at 16:13 ET, 36 at 19:13 ET, 35 at 22:13 ET, 37 at 01:13 ET.
+Last 24 hours: 20 at 05:12 ET, 27 at 08:12 ET, 40 at 11:13 ET, 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

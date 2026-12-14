@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T06:13:11Z",
+ "updated": "2026-12-14T07:13:17Z",
  "stories": [
+  {
+   "id": "kt-korea-free-ai-agents-for-all",
+   "cat": "politics",
+   "h": "Seoul switches on FREE, UNLIMITED AI agents for the whole country... they'll MAKE YOUR CALLS, fetch government papers and book your train",
+   "src": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use",
+   "t": "2026-12-14T07:11:46Z",
+   "tldr": "South Korea's science ministry unveiled free, unlimited AI agent services from SK Telecom, KT and Kakao, rolling out nationwide on Tuesday by phone, text, KakaoTalk and TV. With user approval they can make calls, obtain public documents and book KTX tickets; public testing runs to Dec. 30.",
+   "col": 1,
+   "card": "Seoul gives everyone a free AI agent that makes your calls",
+   "added": "2026-12-14T07:13:27Z"
+  },
+  {
+   "id": "reg-wikimedia-ai-tripled-hardware-bills",
+   "cat": "business",
+   "h": "Wikipedia's owner: AI TRIPLED our hardware bills in a year... even big companies now 'STRUGGLING TO COMPETE with tech giants'",
+   "src": "The Register",
+   "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+   "t": "2026-12-14T07:11:46Z",
+   "tldr": "The Wikimedia Foundation says AI tripled its hardware bills in a year, The Register reports, warning that the world is now one where even large, for-profit companies are struggling to compete with tech giants for hardware.",
+   "col": 0,
+   "card": "Wikipedia's owner: AI tripled our hardware bills in a year",
+   "added": "2026-12-14T07:13:27Z"
+  },
   {
    "id": "reuters-asia-ai-trade-governments-step-in",
    "cat": "business",
@@ -515,38 +539,39 @@
   "day": "2026-12-13"
  },
  "meter": {
-  "level": 2,
-  "score": 37,
-  "delta": 6,
+  "level": 3,
+  "score": 44,
+  "delta": 7,
   "moves": [
    {
-    "d": 7,
+    "d": 6,
+    "why": "Seoul switches on FREE, UNLIMITED AI agents for the whole country.....",
+    "id": "kt-korea-free-ai-agents-for-all"
+   },
+   {
+    "d": 6,
+    "why": "Wikipedia's owner: AI TRIPLED our hardware bills in a year... even...",
+    "id": "reg-wikimedia-ai-tripled-hardware-bills"
+   },
+   {
+    "d": -2,
     "why": "Foreigners YANK $151 BILLION from Korean stocks, $112 BILLION from...",
     "id": "reuters-asia-ai-trade-governments-step-in"
-   },
-   {
-    "d": 2,
-    "why": "Anthropic shares SLIP overnight as insiders' LOCKUP nears its end.....",
-    "id": "bbg-anthropic-shares-lockup-jitters"
-   },
-   {
-    "d": -1,
-    "why": "Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief'...",
-    "id": "cbs-amodei-extinction-much-lower-10pct"
    }
   ],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 0.4,
+   "physicstoday-theory-ai-existential-crisis": 1.7,
    "cbs-himes-subpoena-rubio-huang-memo": 0.1,
-   "physicstoday-theory-ai-existential-crisis": 2.0,
    "abc-altman-albanese-no-evidence": 0.2,
    "tc-anthropic-490k-users-want-safety": 0.2,
-   "fortune-kalibrate-ai-gas-prices-suit": 0.7,
-   "abc-raimondo-lutnick-china-laughing": 9.7,
-   "nyt-un-report-ai-child-harm": 0.6,
-   "cbs-amodei-extinction-much-lower-10pct": 3.5,
-   "reuters-asia-ai-trade-governments-step-in": 6.9,
-   "bbg-anthropic-shares-lockup-jitters": 2.3
+   "fortune-kalibrate-ai-gas-prices-suit": 0.5,
+   "abc-raimondo-lutnick-china-laughing": 8.9,
+   "nyt-un-report-ai-child-harm": 0.4,
+   "cbs-amodei-extinction-much-lower-10pct": 2.5,
+   "reuters-asia-ai-trade-governments-step-in": 5.0,
+   "bbg-anthropic-shares-lockup-jitters": 1.7,
+   "kt-korea-free-ai-agents-for-all": 6.4,
+   "reg-wikimedia-ai-tripled-hardware-bills": 6.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1221,13 +1246,17 @@
    {
     "t": "2026-12-14T06:13:11Z",
     "s": 37
+   },
+   {
+    "t": "2026-12-14T07:13:17Z",
+    "s": 44
    }
   ],
-  "at": "2026-12-14T06:13:11Z",
+  "at": "2026-12-14T07:13:17Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 9,
+   "delta": 18,
    "period": "in 24 hours",
    "line": [
     {
@@ -1901,63 +1930,66 @@
     {
      "t": "2026-12-14T06:13:11Z",
      "s": 37
+    },
+    {
+     "t": "2026-12-14T07:13:17Z",
+     "s": 44
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 9,
      "id": "abc-raimondo-lutnick-china-laughing",
      "text": "Raimondo on Lutnick's chip record: 'China's laughing at us'"
     },
     {
-     "d": 7,
-     "id": "reuters-asia-ai-trade-governments-step-in",
-     "text": "$151B out of Korea, $112B out of Taiwan... states prop up AI"
+     "d": 6,
+     "id": "kt-korea-free-ai-agents-for-all",
+     "text": "Seoul gives everyone a free AI agent that makes your calls"
     },
     {
-     "d": -8,
-     "text": "Older stories cooling off"
+     "d": 3,
+     "text": "Everything else"
     }
    ]
   },
   "change": {
-   "abc-altman-albanese-no-evidence": -0.1,
    "abc-raimondo-lutnick-china-laughing": -0.8,
-   "bbg-anthropic-shares-lockup-jitters": 2.3,
-   "cbs-amodei-extinction-much-lower-10pct": -1.1,
-   "cbs-himes-subpoena-rubio-huang-memo": -0.1,
+   "bbg-anthropic-shares-lockup-jitters": -0.6,
+   "cbs-amodei-extinction-much-lower-10pct": -1.0,
    "fortune-kalibrate-ai-gas-prices-suit": -0.2,
-   "mit-lean-check-openai-riemann": -0.1,
+   "kt-korea-free-ai-agents-for-all": 6.4,
    "nyt-un-report-ai-child-harm": -0.2,
-   "physicstoday-theory-ai-existential-crisis": -0.4,
-   "reuters-asia-ai-trade-governments-step-in": 6.9,
-   "sciam-math-war-openai-anthropic": -0.1,
-   "tc-anthropic-490k-users-want-safety": -0.1
+   "physicstoday-theory-ai-existential-crisis": -0.3,
+   "reg-wikimedia-ai-tripled-hardware-bills": 6.4,
+   "reuters-asia-ai-trade-governments-step-in": -1.9,
+   "sciam-math-war-openai-anthropic": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": -1.0,
+   "abc-albanese-g20-ai-accelerant": -0.8,
    "abc-altman-albanese-no-evidence": 0.2,
-   "abc-raimondo-lutnick-china-laughing": 9.7,
-   "bbg-anthropic-shares-lockup-jitters": 2.3,
-   "block-ruffing-bitcoin-curve-priority": -1.2,
-   "cbs-amodei-extinction-much-lower-10pct": 3.5,
+   "abc-raimondo-lutnick-china-laughing": 8.9,
+   "bbg-anthropic-shares-lockup-jitters": 1.7,
+   "block-ruffing-bitcoin-curve-priority": -1.0,
+   "cbs-amodei-extinction-much-lower-10pct": 2.5,
    "cbs-himes-subpoena-rubio-huang-memo": 0.1,
-   "cnbc-incident-response-covid": -0.1,
-   "fortune-ai-debt-bonanza-drying-up": -0.5,
-   "fortune-kalibrate-ai-gas-prices-suit": 0.7,
-   "mit-lean-check-openai-riemann": -1.6,
-   "nyt-jensen-huang-lookalike-contest": -0.6,
-   "nyt-un-report-ai-child-harm": 0.6,
-   "openai-abc-conjecture-preprint": -0.5,
+   "fortune-ai-debt-bonanza-drying-up": -0.4,
+   "fortune-kalibrate-ai-gas-prices-suit": 0.5,
+   "kt-korea-free-ai-agents-for-all": 6.4,
+   "mit-lean-check-openai-riemann": -1.4,
+   "nyt-jensen-huang-lookalike-contest": -0.5,
+   "nyt-un-report-ai-child-harm": 0.4,
+   "openai-abc-conjecture-preprint": -0.4,
    "openai-erh-schanuel-batch": -0.6,
-   "physicstoday-theory-ai-existential-crisis": 2.0,
-   "reuters-asia-ai-trade-governments-step-in": 6.9,
-   "sciam-math-war-openai-anthropic": -6.7,
+   "physicstoday-theory-ai-existential-crisis": 1.7,
+   "reg-wikimedia-ai-tripled-hardware-bills": 6.4,
+   "reuters-asia-ai-trade-governments-step-in": 5.0,
+   "sciam-math-war-openai-anthropic": -6.4,
    "tc-anthropic-490k-users-want-safety": 0.2,
-   "tc-safety-insiders-encode-lawmakers": -0.5,
-   "tracebit-agents-play-nethack": -4.0
+   "tc-safety-insiders-encode-lawmakers": -0.4,
+   "tracebit-agents-play-nethack": -3.6
   }
  },
  "state": {
@@ -2276,5 +2308,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T07:18:00Z"
+ "next": "2026-12-14T08:18:00Z"
 }
