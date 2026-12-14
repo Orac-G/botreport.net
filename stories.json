@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14T13:13:19Z",
+ "updated": "2026-12-14T14:13:54Z",
  "stories": [
+  {
+   "id": "bbg-trm-crypto-hacks-9-billion",
+   "cat": "tech",
+   "h": "Record year for crypto thieves: nearly $9 BILLION stolen as AI speeds up the attacks, TRM says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
+   "t": "2026-12-14T14:11:57Z",
+   "tldr": "Crypto hacks stole nearly $9 billion this year, a record, as AI use intensified the scale and speed of attacks, according to a new TRM Labs report, Bloomberg reports.",
+   "col": 2,
+   "card": "Crypto thieves' record year: nearly $9B stolen, TRM says",
+   "added": "2026-12-14T14:14:19Z"
+  },
   {
    "id": "deepseek-v41-flash-1214-ascend",
    "cat": "tech",
@@ -12,7 +24,11 @@
    "tldr": "DeepSeek released V4.1-Flash-1214 on Monday, saying it was trained jointly on Nvidia and Huawei Ascend 950DT chips and is stronger at long computer-use tasks and building projects. The 763-billion-parameter model's weights are free to download under the MIT licence; API pricing is unchanged, DeepSeek says.",
    "col": 2,
    "card": "DeepSeek's free 763B model was trained partly on Huawei chips",
-   "added": "2026-12-14T13:13:36Z"
+   "added": "2026-12-14T13:13:36Z",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50889013",
+    "comments": 213
+   }
   },
   {
    "id": "semafor-openai-texas-wilks-primrose",
@@ -92,14 +108,14 @@
   {
    "id": "mittr-doctor-ai-clones",
    "cat": "quirky",
-   "h": "Doctors get $500 AN HOUR to build AI CLONES of themselves for drug firms... in one test, the report quoted things NO DOCTOR SAID",
+   "h": "Doctors get $500 AN HOUR to build AI CLONES for drug firms... a demo quoted things NO DOCTOR SAID",
    "src": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
    "t": "2026-12-14T10:11:47Z",
    "tldr": "Startups such as Brox pay doctors to train AI clones that drug companies, Pfizer among them, interview instead of real physicians, MIT Technology Review reports. Brox claims 87% accuracy; a Columbia study found clones barely beat generic AI, and a demo report quoted things no doctor said.",
-   "col": 2,
    "card": "Drug firms now interview AI CLONES of doctors",
-   "added": "2026-12-14T10:14:11Z"
+   "added": "2026-12-14T10:14:11Z",
+   "top": true
   },
   {
    "id": "axios-nsa-delayed-encryption-warnings",
@@ -158,7 +174,7 @@
    "added": "2026-12-14T08:13:38Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50869724",
-    "comments": 207
+    "comments": 218
    }
   },
   {
@@ -365,7 +381,7 @@
    "tldr": "Al Jazeera reports X users asked Grok to remove writer Amani al-Khatahtbeh's hijab and put her in lingerie; she sued xAI on Nov. 18. It reviewed at least 16 X accounts steering users to Telegram groups, and cites a UN Women survey where 6% of women were deepfake targets.",
    "card": "Grok deepfakes hit Arab women; the trail leads to Telegram",
    "added": "2026-12-13T14:13:50Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "fortune-gptzero-ai-op-eds",
@@ -559,31 +575,6 @@
    "col": 1
   },
   {
-   "id": "cbs-amodei-60-minutes-treason",
-   "cat": "tech",
-   "h": "'TREASON against the human race'? Amodei tells 60 Minutes he WORRIES others in AI could...",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
-   "t": "2026-12-12T13:12:01Z",
-   "tldr": "In a 60 Minutes preview, Anthropic CEO Dario Amodei said that if Anthropic can't build its next models without them running out of control, \"we shouldn't build it,\" and that he worries others could commit \"treason against the human race.\" The full interview airs Sunday on CBS.",
-   "card": "Amodei on 60 Minutes: if it isn't safe, 'we shouldn't build it'",
-   "added": "2026-12-12T13:13:24Z",
-   "col": 1,
-   "group": "amodei-60-minutes"
-  },
-  {
-   "id": "nikkei-us-china-ai-talks-falter",
-   "cat": "politics",
-   "h": "US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs and the NVIDIA scandal get in the way",
-   "src": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
-   "t": "2026-12-12T12:14:13Z",
-   "tldr": "High-level US-China talks on AI safety have stalled under Washington's latest chip export controls and congressional scrutiny of Nvidia and its CEO Jensen Huang, sources told Nikkei Asia. Beijing is wary of a renewed attempt to slow its tech ahead of a Trump-Xi meeting in Miami.",
-   "col": 2,
-   "card": "US-China AI safety talks stall, sources tell Nikkei",
-   "added": "2026-12-12T12:15:38Z"
-  },
-  {
    "id": "op-scott-aaronson-12131415",
    "cat": "tech",
    "h": "Scott Aaronson: The Superhuman Era in Quantum Computing Theory",
@@ -642,53 +633,49 @@
  },
  "meter": {
   "level": 3,
-  "score": 57,
-  "delta": 0,
+  "score": 54,
+  "delta": -3,
   "moves": [
    {
-    "d": 5,
-    "why": "DeepSeek drops a free 763-BILLION-parameter model... trained partly...",
-    "id": "deepseek-v41-flash-1214-ascend"
+    "d": 9,
+    "why": "Record year for crypto thieves: nearly $9 BILLION stolen as AI spee...",
+    "id": "bbg-trm-crypto-hacks-9-billion"
    },
    {
-    "d": 2,
-    "why": "OpenAI's next Texas data centres sit on a FRACKING BILLIONAIRE fami...",
-    "id": "semafor-openai-texas-wilks-primrose"
+    "d": -7,
+    "why": "'China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHI...",
+    "id": "abc-raimondo-lutnick-china-laughing"
    },
    {
     "d": -1,
-    "why": "New York orders power and gas utilities to plan for running control...",
-    "id": "nypsc-utilities-manual-control-ai-crypto"
+    "why": "DeepSeek drops a free 763-BILLION-parameter model... trained partly...",
+    "id": "deepseek-v41-flash-1214-ascend"
    }
   ],
   "contrib": {
-   "physicstoday-theory-ai-existential-crisis": 0.7,
-   "abc-raimondo-lutnick-china-laughing": 7.1,
+   "physicstoday-theory-ai-existential-crisis": 0.6,
    "nyt-un-report-ai-child-harm": 0.1,
-   "cbs-amodei-extinction-much-lower-10pct": 0.5,
-   "reuters-asia-ai-trade-governments-step-in": 1.0,
+   "cbs-amodei-extinction-much-lower-10pct": 0.4,
+   "reuters-asia-ai-trade-governments-step-in": 0.9,
    "bbg-anthropic-shares-lockup-jitters": 0.3,
-   "kt-korea-free-ai-agents-for-all": 1.3,
-   "reg-wikimedia-ai-tripled-hardware-bills": 1.3,
-   "fortune-nyc-ai-tax-windfall": 1.7,
-   "binja-ai-agent-hdcp-keys": 6.9,
-   "semafor-banks-kim-ai-cease-desist": 2.6,
-   "semafor-democrats-impeach-lutnick": 0.9,
-   "mittr-doctor-ai-clones": 2.6,
-   "nypsc-utilities-manual-control-ai-crypto": 6.9,
-   "axios-nsa-delayed-encryption-warnings": 0.7,
-   "bi-openai-secondary-shares-sellers": 2.6,
-   "cnbc-brad-smith-act-before-catastrophe": 1.4,
-   "cnbc-anthropic-coverage-shares-fall": 1.4,
-   "deepseek-v41-flash-1214-ascend": 5.2,
-   "semafor-openai-texas-wilks-primrose": 1.7
+   "kt-korea-free-ai-agents-for-all": 1.1,
+   "reg-wikimedia-ai-tripled-hardware-bills": 1.1,
+   "fortune-nyc-ai-tax-windfall": 1.4,
+   "binja-ai-agent-hdcp-keys": 6.5,
+   "semafor-banks-kim-ai-cease-desist": 2.2,
+   "semafor-democrats-impeach-lutnick": 0.7,
+   "mittr-doctor-ai-clones": 2.2,
+   "nypsc-utilities-manual-control-ai-crypto": 6.5,
+   "axios-nsa-delayed-encryption-warnings": 0.5,
+   "bi-openai-secondary-shares-sellers": 2.2,
+   "cnbc-brad-smith-act-before-catastrophe": 1.2,
+   "cnbc-anthropic-coverage-shares-fall": 1.2,
+   "deepseek-v41-flash-1214-ascend": 4.4,
+   "semafor-openai-texas-wilks-primrose": 1.5,
+   "bbg-trm-crypto-hacks-9-billion": 9.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-07T13:14:46Z",
-    "s": 59
-   },
    {
     "t": "2026-12-07T14:14:01Z",
     "s": 63
@@ -1360,19 +1347,19 @@
    {
     "t": "2026-12-14T13:13:18Z",
     "s": 57
+   },
+   {
+    "t": "2026-12-14T14:13:54Z",
+    "s": 54
    }
   ],
-  "at": "2026-12-14T13:13:18Z",
+  "at": "2026-12-14T14:13:54Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 30,
+   "delta": 20,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-07T13:14:46Z",
-     "s": 59
-    },
     {
      "t": "2026-12-07T14:14:01Z",
      "s": 63
@@ -2044,81 +2031,87 @@
     {
      "t": "2026-12-14T13:13:18Z",
      "s": 57
+    },
+    {
+     "t": "2026-12-14T14:13:54Z",
+     "s": 54
     }
    ],
    "drivers": [
     {
-     "d": 7,
-     "id": "abc-raimondo-lutnick-china-laughing",
-     "text": "Raimondo on Lutnick's chip record: 'China's laughing at us'"
+     "d": 9,
+     "id": "bbg-trm-crypto-hacks-9-billion",
+     "text": "Crypto thieves' record year: nearly $9B stolen, TRM says"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "binja-ai-agent-hdcp-keys",
      "text": "Researcher: my AI agent cracked 12 HDMI keys from 303 monitors"
     },
     {
-     "d": 16,
+     "d": 5,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "abc-raimondo-lutnick-china-laughing": -0.1,
-   "axios-nsa-delayed-encryption-warnings": -0.1,
-   "bbg-anthropic-shares-lockup-jitters": -0.1,
-   "bi-openai-secondary-shares-sellers": -0.7,
-   "binja-ai-agent-hdcp-keys": -0.8,
-   "cbs-amodei-extinction-much-lower-10pct": -0.2,
-   "cnbc-anthropic-coverage-shares-fall": -0.3,
-   "cnbc-brad-smith-act-before-catastrophe": -0.3,
-   "deepseek-v41-flash-1214-ascend": 5.2,
-   "fortune-nyc-ai-tax-windfall": -0.4,
-   "kt-korea-free-ai-agents-for-all": -0.3,
-   "mittr-doctor-ai-clones": -0.7,
-   "nypsc-utilities-manual-control-ai-crypto": -0.9,
+   "abc-raimondo-lutnick-china-laughing": -7.1,
+   "axios-nsa-delayed-encryption-warnings": -0.2,
+   "bbg-trm-crypto-hacks-9-billion": 9.2,
+   "bi-openai-secondary-shares-sellers": -0.4,
+   "binja-ai-agent-hdcp-keys": -0.4,
+   "cbs-amodei-extinction-much-lower-10pct": -0.1,
+   "cnbc-anthropic-coverage-shares-fall": -0.2,
+   "cnbc-brad-smith-act-before-catastrophe": -0.2,
+   "deepseek-v41-flash-1214-ascend": -0.8,
+   "fortune-nyc-ai-tax-windfall": -0.3,
+   "kt-korea-free-ai-agents-for-all": -0.2,
+   "mittr-doctor-ai-clones": -0.4,
+   "nypsc-utilities-manual-control-ai-crypto": -0.4,
    "physicstoday-theory-ai-existential-crisis": -0.1,
-   "reg-wikimedia-ai-tripled-hardware-bills": -0.3,
-   "reuters-asia-ai-trade-governments-step-in": -0.3,
-   "semafor-banks-kim-ai-cease-desist": -0.7,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.2,
+   "reuters-asia-ai-trade-governments-step-in": -0.1,
+   "semafor-banks-kim-ai-cease-desist": -0.4,
    "semafor-democrats-impeach-lutnick": -0.2,
-   "semafor-openai-texas-wilks-primrose": 1.7
+   "semafor-openai-texas-wilks-primrose": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "abc-albanese-g20-ai-accelerant": -0.2,
-   "abc-raimondo-lutnick-china-laughing": 7.1,
-   "axios-nsa-delayed-encryption-warnings": 0.7,
+   "aljazeera-grok-deepfakes-arab-women": -7.6,
+   "axios-nsa-delayed-encryption-warnings": 0.5,
    "bbg-anthropic-shares-lockup-jitters": 0.3,
-   "bi-openai-secondary-shares-sellers": 2.6,
-   "binja-ai-agent-hdcp-keys": 6.9,
-   "cbs-amodei-extinction-much-lower-10pct": 0.5,
-   "cnbc-anthropic-coverage-shares-fall": 1.4,
-   "cnbc-brad-smith-act-before-catastrophe": 1.4,
-   "deepseek-v41-flash-1214-ascend": 5.2,
-   "fortune-nyc-ai-tax-windfall": 1.7,
-   "kt-korea-free-ai-agents-for-all": 1.3,
-   "mit-lean-check-openai-riemann": -0.8,
-   "mittr-doctor-ai-clones": 2.6,
-   "nypsc-utilities-manual-control-ai-crypto": 6.9,
+   "bbg-trm-crypto-hacks-9-billion": 9.2,
+   "bi-openai-secondary-shares-sellers": 2.2,
+   "binja-ai-agent-hdcp-keys": 6.5,
+   "cbs-amodei-extinction-much-lower-10pct": 0.4,
+   "cnbc-anthropic-coverage-shares-fall": 1.2,
+   "cnbc-brad-smith-act-before-catastrophe": 1.2,
+   "deepseek-v41-flash-1214-ascend": 4.4,
+   "fortune-gptzero-ai-op-eds": -2.5,
+   "fortune-nyc-ai-tax-windfall": 1.4,
+   "kt-korea-free-ai-agents-for-all": 1.1,
+   "mit-lean-check-openai-riemann": -0.6,
+   "mittr-doctor-ai-clones": 2.2,
+   "nypsc-utilities-manual-control-ai-crypto": 6.5,
    "nyt-jensen-huang-lookalike-contest": -0.1,
    "nyt-un-report-ai-child-harm": 0.1,
    "openai-abc-conjecture-preprint": -0.2,
    "openai-erh-schanuel-batch": -0.3,
-   "physicstoday-theory-ai-existential-crisis": 0.7,
-   "reg-wikimedia-ai-tripled-hardware-bills": 1.3,
-   "reuters-asia-ai-trade-governments-step-in": 1.0,
-   "sciam-math-war-openai-anthropic": -3.4,
-   "semafor-banks-kim-ai-cease-desist": 2.6,
-   "semafor-democrats-impeach-lutnick": 0.9,
-   "semafor-openai-texas-wilks-primrose": 1.7,
-   "tracebit-agents-play-nethack": -1.9
+   "physicstoday-theory-ai-existential-crisis": 0.6,
+   "reg-wikimedia-ai-tripled-hardware-bills": 1.1,
+   "reuters-asia-ai-trade-governments-step-in": 0.9,
+   "sciam-math-war-openai-anthropic": -2.8,
+   "semafor-banks-kim-ai-cease-desist": 2.2,
+   "semafor-democrats-impeach-lutnick": 0.7,
+   "semafor-openai-texas-wilks-primrose": 1.5,
+   "tracebit-agents-play-nethack": -1.6
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 13",
+   "asOf": "Dec 14",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2264,21 +2257,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:16 ET",
+   "asOf": "09:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46736.0,
-     "chg": -1.93
+     "price": 46912.0,
+     "chg": -2.0
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1448.5,
-     "chg": -1.57
+     "price": 1454.86,
+     "chg": -1.85
     }
    ]
   },
@@ -2386,7 +2379,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:16 ET",
+   "asOf": "09:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
@@ -2413,7 +2406,7 @@
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
      "p": 88,
-     "chg": -1,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 81608
@@ -2423,7 +2416,7 @@
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 58,
-     "chg": -4,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 50431
@@ -2432,5 +2425,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T14:18:00Z"
+ "next": "2026-12-14T15:18:00Z"
 }
