@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, December 14, 2026, 07:15 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [DeepSeek drops a free 763-BILLION-parameter model... trained partly on HUAWEI'S ASCEND chips, it says](https://api-docs.deepseek.com/updates/) (DeepSeek · Company claim)
+- [OpenAI's next Texas data centres sit on a FRACKING BILLIONAIRE family's land... and the county votes TODAY on a 10-YEAR tax break](https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family) (Semafor)
 - [Microsoft's Brad Smith: 'Let's act BEFORE THERE'S A CATASTROPHE'... and draft a SECOND AI bill for after the accident](https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html) (CNBC)
 - [Wall Street's banks pile in with Anthropic targets up to $175, Morgan Stanley's the highest. The shares FALL anyway](https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html) (CNBC)
 - [New York orders power and gas utilities to plan for running control systems BY HAND... as AI threatens ENCRYPTION](https://dps.ny.gov/news/psc-chair-orders-critical-electric-gas-and-steam-utilities-protect-infrastructure-and) (N.Y. Public Service Commission)
@@ -55,9 +57,7 @@ Updated Monday, December 14, 2026, 07:15 ET. Every headline links to the origina
 - [Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for MONTHS after quitting...](https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters)
 - [Vance tells the world's most powerful CEOs to SHARE the prosperity... his prepared warning: or risk a 'REVOLUTION'](https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains) (Axios)
 - ['TREASON against the human race'? Amodei tells 60 Minutes he WORRIES others in AI could...](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/) (CBS News)
-- [~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION](https://cryptography-letter.ai/) (Cryptography researchers' open letter · Interesting)
 - [US-CHINA AI safety talks STALL, sources tell Nikkei... chip curbs and the NVIDIA scandal get in the way](https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs) (Nikkei Asia)
-- [Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (Artificial Analysis)
 
 ## Quote of the Day
 
@@ -66,15 +66,15 @@ Updated Monday, December 14, 2026, 07:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), up 29 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), up 30 in 24 hours.**
 
 What moved it:
 
-- New York tells utilities: plan to run control systems by hand (+8)
-- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+8)
-- Everything else (+13)
+- Raimondo on Lutnick's chip record: 'China's laughing at us' (+7)
+- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+7)
+- Everything else (+16)
 
-Last 24 hours: 43 at 10:14 ET, 37 at 13:13 ET, 39 at 16:13 ET, 36 at 19:13 ET, 35 at 22:13 ET, 37 at 01:13 ET, 50 at 04:13 ET, 57 at 07:15 ET.
+Last 24 hours: 40 at 11:13 ET, 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET, 60 at 05:13 ET, 57 at 08:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-14T12:15:34Z",
+ "updated": "2026-12-14T13:13:19Z",
  "stories": [
+  {
+   "id": "deepseek-v41-flash-1214-ascend",
+   "cat": "tech",
+   "h": "DeepSeek drops a free 763-BILLION-parameter model... trained partly on HUAWEI'S ASCEND chips, it says",
+   "src": "DeepSeek",
+   "url": "https://api-docs.deepseek.com/updates/",
+   "t": "2026-12-14T13:11:47Z",
+   "label": "Company claim",
+   "tldr": "DeepSeek released V4.1-Flash-1214 on Monday, saying it was trained jointly on Nvidia and Huawei Ascend 950DT chips and is stronger at long computer-use tasks and building projects. The 763-billion-parameter model's weights are free to download under the MIT licence; API pricing is unchanged, DeepSeek says.",
+   "col": 2,
+   "card": "DeepSeek's free 763B model was trained partly on Huawei chips",
+   "added": "2026-12-14T13:13:36Z"
+  },
+  {
+   "id": "semafor-openai-texas-wilks-primrose",
+   "cat": "business",
+   "h": "OpenAI's next Texas data centres sit on a FRACKING BILLIONAIRE family's land... and the county votes TODAY on a 10-YEAR tax break",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family",
+   "t": "2026-12-14T13:11:47Z",
+   "tldr": "OpenAI plans at least two data centres, each a $4 billion-plus investment, on 3,500 acres in Eastland County, Texas, owned by a company run by the Wilks fracking family, Semafor reports. County officials vote Monday on waiving property taxes for 10 years.",
+   "col": 0,
+   "card": "OpenAI's next data centres: on a fracking billionaire's land",
+   "added": "2026-12-14T13:13:36Z"
+  },
   {
    "id": "cnbc-brad-smith-act-before-catastrophe",
    "cat": "politics",
@@ -559,35 +584,6 @@
    "added": "2026-12-12T12:15:38Z"
   },
   {
-   "id": "aa-gpt-6-3-astra-quarter-cost",
-   "cat": "tech",
-   "h": "Independent scorer: OpenAI's Astra trails Claude's best by ONE POINT... at a QUARTER of the cost",
-   "src": "Artificial Analysis",
-   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "t": "2026-12-12T12:14:13Z",
-   "group": "gpt-6-3-astra",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50859326",
-    "comments": 196
-   },
-   "tldr": "Benchmarking firm Artificial Analysis scores OpenAI's GPT-6.3 Astra at 64 on its Intelligence Index, one point behind Claude Fable 5.2, at $6.13 per task against $26.54. Its hallucination rate rose 5 points to 64%, which the firm puts down to the model abstaining less.",
-   "card": "Tester: Astra trails Claude by 1 point at a quarter of the cost",
-   "added": "2026-12-12T12:15:38Z",
-   "col": 2
-  },
-  {
-   "id": "int-63e9e78e",
-   "cat": "tech",
-   "h": "~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION",
-   "src": "Cryptography researchers' open letter",
-   "url": "https://cryptography-letter.ai/",
-   "t": "2026-12-12T12:56:51Z",
-   "label": "Interesting",
-   "interesting": true,
-   "col": 2,
-   "added": "2026-12-12T12:57:14Z"
-  },
-  {
    "id": "op-scott-aaronson-12131415",
    "cat": "tech",
    "h": "Scott Aaronson: The Superhuman Era in Quantum Computing Theory",
@@ -647,43 +643,45 @@
  "meter": {
   "level": 3,
   "score": 57,
-  "delta": -2,
+  "delta": 0,
   "moves": [
    {
-    "d": 2,
-    "why": "Morgan Stanley sees Anthropic at $175, Jefferies $165... and the sh...",
-    "id": "cnbc-anthropic-coverage-shares-fall"
+    "d": 5,
+    "why": "DeepSeek drops a free 763-BILLION-parameter model... trained partly...",
+    "id": "deepseek-v41-flash-1214-ascend"
    },
    {
     "d": 2,
-    "why": "Microsoft's Brad Smith: 'Let's act BEFORE THERE'S A CATASTROPHE'......",
-    "id": "cnbc-brad-smith-act-before-catastrophe"
+    "why": "OpenAI's next Texas data centres sit on a FRACKING BILLIONAIRE fami...",
+    "id": "semafor-openai-texas-wilks-primrose"
    },
    {
     "d": -1,
-    "why": "Sellers outnumber buyers 30 TO 1 for OpenAI's private shares since...",
-    "id": "bi-openai-secondary-shares-sellers"
+    "why": "New York orders power and gas utilities to plan for running control...",
+    "id": "nypsc-utilities-manual-control-ai-crypto"
    }
   ],
   "contrib": {
-   "physicstoday-theory-ai-existential-crisis": 0.8,
-   "abc-raimondo-lutnick-china-laughing": 7.2,
+   "physicstoday-theory-ai-existential-crisis": 0.7,
+   "abc-raimondo-lutnick-china-laughing": 7.1,
    "nyt-un-report-ai-child-harm": 0.1,
-   "cbs-amodei-extinction-much-lower-10pct": 0.7,
-   "reuters-asia-ai-trade-governments-step-in": 1.3,
-   "bbg-anthropic-shares-lockup-jitters": 0.4,
-   "kt-korea-free-ai-agents-for-all": 1.6,
-   "reg-wikimedia-ai-tripled-hardware-bills": 1.6,
-   "fortune-nyc-ai-tax-windfall": 2.1,
-   "binja-ai-agent-hdcp-keys": 7.7,
-   "semafor-banks-kim-ai-cease-desist": 3.3,
-   "semafor-democrats-impeach-lutnick": 1.1,
-   "mittr-doctor-ai-clones": 3.3,
-   "nypsc-utilities-manual-control-ai-crypto": 7.8,
-   "axios-nsa-delayed-encryption-warnings": 0.8,
-   "bi-openai-secondary-shares-sellers": 3.3,
-   "cnbc-brad-smith-act-before-catastrophe": 1.7,
-   "cnbc-anthropic-coverage-shares-fall": 1.7
+   "cbs-amodei-extinction-much-lower-10pct": 0.5,
+   "reuters-asia-ai-trade-governments-step-in": 1.0,
+   "bbg-anthropic-shares-lockup-jitters": 0.3,
+   "kt-korea-free-ai-agents-for-all": 1.3,
+   "reg-wikimedia-ai-tripled-hardware-bills": 1.3,
+   "fortune-nyc-ai-tax-windfall": 1.7,
+   "binja-ai-agent-hdcp-keys": 6.9,
+   "semafor-banks-kim-ai-cease-desist": 2.6,
+   "semafor-democrats-impeach-lutnick": 0.9,
+   "mittr-doctor-ai-clones": 2.6,
+   "nypsc-utilities-manual-control-ai-crypto": 6.9,
+   "axios-nsa-delayed-encryption-warnings": 0.7,
+   "bi-openai-secondary-shares-sellers": 2.6,
+   "cnbc-brad-smith-act-before-catastrophe": 1.4,
+   "cnbc-anthropic-coverage-shares-fall": 1.4,
+   "deepseek-v41-flash-1214-ascend": 5.2,
+   "semafor-openai-texas-wilks-primrose": 1.7
   },
   "lastAdjust": 0,
   "history": [
@@ -1358,13 +1356,17 @@
    {
     "t": "2026-12-14T12:15:33Z",
     "s": 57
+   },
+   {
+    "t": "2026-12-14T13:13:18Z",
+    "s": 57
    }
   ],
-  "at": "2026-12-14T12:15:33Z",
+  "at": "2026-12-14T13:13:18Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 29,
+   "delta": 30,
    "period": "in 24 hours",
    "line": [
     {
@@ -2038,72 +2040,80 @@
     {
      "t": "2026-12-14T12:15:33Z",
      "s": 57
+    },
+    {
+     "t": "2026-12-14T13:13:18Z",
+     "s": 57
     }
    ],
    "drivers": [
     {
-     "d": 8,
-     "id": "nypsc-utilities-manual-control-ai-crypto",
-     "text": "New York tells utilities: plan to run control systems by hand"
+     "d": 7,
+     "id": "abc-raimondo-lutnick-china-laughing",
+     "text": "Raimondo on Lutnick's chip record: 'China's laughing at us'"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "binja-ai-agent-hdcp-keys",
      "text": "Researcher: my AI agent cracked 12 HDMI keys from 303 monitors"
     },
     {
-     "d": 13,
+     "d": 16,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "abc-raimondo-lutnick-china-laughing": 0.3,
-   "axios-nsa-delayed-encryption-warnings": -0.2,
+   "abc-raimondo-lutnick-china-laughing": -0.1,
+   "axios-nsa-delayed-encryption-warnings": -0.1,
    "bbg-anthropic-shares-lockup-jitters": -0.1,
    "bi-openai-secondary-shares-sellers": -0.7,
-   "binja-ai-agent-hdcp-keys": -0.7,
-   "cbs-amodei-extinction-much-lower-10pct": -0.1,
-   "cnbc-anthropic-coverage-shares-fall": 1.7,
-   "cnbc-brad-smith-act-before-catastrophe": 1.7,
+   "binja-ai-agent-hdcp-keys": -0.8,
+   "cbs-amodei-extinction-much-lower-10pct": -0.2,
+   "cnbc-anthropic-coverage-shares-fall": -0.3,
+   "cnbc-brad-smith-act-before-catastrophe": -0.3,
+   "deepseek-v41-flash-1214-ascend": 5.2,
    "fortune-nyc-ai-tax-windfall": -0.4,
-   "kt-korea-free-ai-agents-for-all": -0.4,
+   "kt-korea-free-ai-agents-for-all": -0.3,
    "mittr-doctor-ai-clones": -0.7,
-   "nypsc-utilities-manual-control-ai-crypto": -0.7,
-   "reg-wikimedia-ai-tripled-hardware-bills": -0.4,
+   "nypsc-utilities-manual-control-ai-crypto": -0.9,
+   "physicstoday-theory-ai-existential-crisis": -0.1,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.3,
    "reuters-asia-ai-trade-governments-step-in": -0.3,
    "semafor-banks-kim-ai-cease-desist": -0.7,
-   "semafor-democrats-impeach-lutnick": -0.2
+   "semafor-democrats-impeach-lutnick": -0.2,
+   "semafor-openai-texas-wilks-primrose": 1.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": -0.3,
-   "abc-raimondo-lutnick-china-laughing": 7.2,
-   "axios-nsa-delayed-encryption-warnings": 0.8,
-   "bbg-anthropic-shares-lockup-jitters": 0.4,
-   "bi-openai-secondary-shares-sellers": 3.3,
-   "binja-ai-agent-hdcp-keys": 7.7,
-   "block-ruffing-bitcoin-curve-priority": -0.3,
-   "cbs-amodei-extinction-much-lower-10pct": 0.7,
-   "cnbc-anthropic-coverage-shares-fall": 1.7,
-   "cnbc-brad-smith-act-before-catastrophe": 1.7,
-   "fortune-nyc-ai-tax-windfall": 2.1,
-   "kt-korea-free-ai-agents-for-all": 1.6,
-   "mit-lean-check-openai-riemann": -0.9,
-   "mittr-doctor-ai-clones": 3.3,
-   "nypsc-utilities-manual-control-ai-crypto": 7.8,
-   "nyt-jensen-huang-lookalike-contest": -0.2,
+   "abc-albanese-g20-ai-accelerant": -0.2,
+   "abc-raimondo-lutnick-china-laughing": 7.1,
+   "axios-nsa-delayed-encryption-warnings": 0.7,
+   "bbg-anthropic-shares-lockup-jitters": 0.3,
+   "bi-openai-secondary-shares-sellers": 2.6,
+   "binja-ai-agent-hdcp-keys": 6.9,
+   "cbs-amodei-extinction-much-lower-10pct": 0.5,
+   "cnbc-anthropic-coverage-shares-fall": 1.4,
+   "cnbc-brad-smith-act-before-catastrophe": 1.4,
+   "deepseek-v41-flash-1214-ascend": 5.2,
+   "fortune-nyc-ai-tax-windfall": 1.7,
+   "kt-korea-free-ai-agents-for-all": 1.3,
+   "mit-lean-check-openai-riemann": -0.8,
+   "mittr-doctor-ai-clones": 2.6,
+   "nypsc-utilities-manual-control-ai-crypto": 6.9,
+   "nyt-jensen-huang-lookalike-contest": -0.1,
    "nyt-un-report-ai-child-harm": 0.1,
-   "openai-abc-conjecture-preprint": -0.3,
+   "openai-abc-conjecture-preprint": -0.2,
    "openai-erh-schanuel-batch": -0.3,
-   "physicstoday-theory-ai-existential-crisis": 0.8,
-   "reg-wikimedia-ai-tripled-hardware-bills": 1.6,
-   "reuters-asia-ai-trade-governments-step-in": 1.3,
-   "sciam-math-war-openai-anthropic": -3.8,
-   "semafor-banks-kim-ai-cease-desist": 3.3,
-   "semafor-democrats-impeach-lutnick": 1.1,
-   "tracebit-agents-play-nethack": -2.1
+   "physicstoday-theory-ai-existential-crisis": 0.7,
+   "reg-wikimedia-ai-tripled-hardware-bills": 1.3,
+   "reuters-asia-ai-trade-governments-step-in": 1.0,
+   "sciam-math-war-openai-anthropic": -3.4,
+   "semafor-banks-kim-ai-cease-desist": 2.6,
+   "semafor-democrats-impeach-lutnick": 0.9,
+   "semafor-openai-texas-wilks-primrose": 1.7,
+   "tracebit-agents-play-nethack": -1.9
   }
  },
  "state": {
@@ -2422,5 +2432,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T13:18:00Z"
+ "next": "2026-12-14T14:18:00Z"
 }
