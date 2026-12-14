@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 14, 2026, 17:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Trump says he's OPEN to waiving executive privilege so Lutnick can testify on CHIP EXPORTS TO CHINA](https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/) (The Hill)
 - [Cloudflare's $8.6 BILLION mystery client: an unnamed 'leading U.S.-based AI company' rents its CPUs for SEVEN YEARS](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm) (Cloudflare (SEC filing))
 - [NOBODY IN THE CAB: Kodiak's robot semis now haul IKEA freight Dallas to Houston EVERY DAY](https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea) (Kodiak AI · Company claim)
 - [Oracle beats, jumps 6% after hours... but its AI BACKLOG SHRINKS 4%, to $638 BILLION](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (CNBC)
@@ -61,8 +62,6 @@ Updated Monday, December 14, 2026, 17:14 ET. Every headline links to the origina
 - [Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)](https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them) (Physics Today)
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 - [A detector flags ONE IN EIGHT guest op-eds at top papers as partly AI... at the Journal, 24% in November](https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/) (Fortune · Company claim)
-- ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
-- [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
 
 ## Quote of the Day
 
@@ -71,15 +70,15 @@ Updated Monday, December 14, 2026, 17:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 31 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 29 in 24 hours.**
 
 What moved it:
 
 - Meta's plan: buy millions of books, cut the spines, feed the AI (+9)
-- MIT mathematician: all 41 of Claude's proofs check out (+8)
-- Everything else (+14)
+- MIT mathematician: all 41 of Claude's proofs check out (+7)
+- Everything else (+13)
 
-Last 24 hours: 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET, 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET, 71 at 14:15 ET, 67 at 17:13 ET.
+Last 24 hours: 36 at 18:13 ET, 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET, 59 at 06:13 ET, 54 at 09:13 ET, 66 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
