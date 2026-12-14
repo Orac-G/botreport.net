@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Monday, December 14, 2026, 11:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) (TechCrunch)
 - [Bipartisan Senate bill would let Commerce issue CEASE-AND-DESIST orders to AI labs](https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models) (Semafor)
 - [Doctors get $500 AN HOUR to build AI CLONES for drug firms... a demo quoted things NO DOCTOR SAID](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (MIT Technology Review)
 - [Foreigners YANK $151 BILLION from Korea, $112 BILLION from Taiwan... governments PROP UP AI trade](https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in) (Reuters (Korea Times))
-- [Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/) (CBS News)
 
 ## All stories (newest first)
 
+- [Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMENTS for you... and keeps working while your phone is LOCKED](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) (TechCrunch)
+- [Burnham at the G20: AI must 'ALWAYS STAY UNDER HUMAN CONTROL'... Britain wants a GLOBAL AI DEAL by next year's summit in Manchester](https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely) (France 24)
 - [Merriam-Webster's word of the year is 'AGENCY'... in a year when AI DOOM had some people STOCKPILING FOOD](https://www.pbs.org/newshour/nation/in-an-era-of-ascending-ai-agency-is-merriam-websters-word-of-the-year) (PBS NewsHour)
 - [Nathan Lambert: Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek) (Interconnects · Opinion)
 - [Record year for crypto thieves: nearly $9 BILLION stolen as AI speeds up the attacks, TRM says](https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says) (Bloomberg)
@@ -34,6 +36,7 @@ Updated Monday, December 14, 2026, 11:13 ET. Every headline links to the origina
 - [Wikipedia's owner: AI TRIPLED our hardware bills in a year... even big companies now 'STRUGGLING TO COMPETE with tech giants'](https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307) (The Register)
 - [Overnight jitters: Anthropic shares SLIPPED as insiders' LOCKUP nears its end... and OpenAI's new model piled on, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model) (Bloomberg)
 - [Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (Simon Willison · Opinion)
+- [Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/) (CBS News)
 - [Zvi Mowshowitz: Risk Rises For Anthropic’s Model 7](https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7) (Zvi Mowshowitz · Opinion)
 - [The U.N. maps how AI could HARM CHILDREN... a new report meant to guide SAFETY RULES, the Times reports](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) (New York Times)
 - ['China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHISTICATED AI chip' go to China... Lutnick fires back: best chips to China are 'ILLEGAL'](https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963) (ABC News)
@@ -56,8 +59,6 @@ Updated Monday, December 14, 2026, 11:13 ET. Every headline links to the origina
 - [OpenAI's machine says it PROVED the ABC CONJECTURE... 82 pages, NOT YET CHECKED](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
 - [Ex-safety staff turn to LAWMAKERS to rein in old labs... one: Anthropic is 'INTENTIONALLY RACING'](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) (TechCrunch)
 - [The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) (Fortune · Analysis)
-- ['Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...](https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html) (CNBC)
-- [Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for MONTHS after quitting...](https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html) (Reuters)
 
 ## Quote of the Day
 
@@ -66,15 +67,14 @@ Updated Monday, December 14, 2026, 11:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), up 17 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 28 in 24 hours.**
 
 What moved it:
 
-- Meta's plan: buy millions of books, cut the spines, feed the AI (+16)
-- Crypto thieves' record year: nearly $9B stolen, TRM says (+7)
-- Older stories cooling off (-6)
+- AI tool ARTEX hit 80+ US government systems, researchers say (+16)
+- Meta's plan: buy millions of books, cut the spines, feed the AI (+12)
 
-Last 24 hours: 40 at 11:13 ET, 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET, 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET.
+Last 24 hours: 42 at 15:13 ET, 36 at 18:13 ET, 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET, 59 at 06:13 ET, 54 at 09:13 ET, 66 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

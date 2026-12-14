@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-14T16:13:19Z",
+ "updated": "2026-12-14T17:14:25Z",
  "stories": [
+  {
+   "id": "tc-artex-nemesiis-gov-hacks",
+   "cat": "tech",
+   "h": "AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "t": "2026-12-14T17:11:53Z",
+   "group": "ai-hacks",
+   "top": true,
+   "red": true,
+   "tldr": "Security firms SOCRadar and InfraWatch say hackers using the open-source AI tool Artex exploited a Microsoft web-server flaw to hit at least 80 government systems, TechCrunch reports; Reuters named NASA among the breached domains. A researcher found at least 1,800 unpatched vulnerable .gov servers.",
+   "card": "AI tool ARTEX hit 80+ US government systems, researchers say",
+   "added": "2026-12-14T17:14:35Z"
+  },
+  {
+   "id": "tc-google-gemini-agent-launch",
+   "cat": "tech",
+   "h": "Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMENTS for you... and keeps working while your phone is LOCKED",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "t": "2026-12-14T17:11:53Z",
+   "tldr": "Google launched a Gemini agent that keeps one continuous thread, works across Gmail, Calendar and Drive, places orders and can call businesses to check stock or book appointments, TechCrunch reports. It is rolling out in the U.S., Canada, Australia and South Korea, with more countries next year.",
+   "card": "Google's Gemini Agent will phone businesses for you",
+   "col": 1,
+   "added": "2026-12-14T17:14:35Z"
+  },
+  {
+   "id": "f24-burnham-g20-human-control",
+   "cat": "politics",
+   "h": "Burnham at the G20: AI must 'ALWAYS STAY UNDER HUMAN CONTROL'... Britain wants a GLOBAL AI DEAL by next year's summit in Manchester",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
+   "t": "2026-12-14T17:11:53Z",
+   "group": "g20-miami-ai",
+   "tldr": "UK prime minister Andy Burnham wants a global AI deal by next November's G20 summit in Manchester and said AI should \"always stay under human control,\" France 24 reports. Canada's Mark Carney separately proposed pre-release model testing and a Technology Stability Board.",
+   "card": "Burnham: AI must 'always stay under human control'",
+   "col": 2,
+   "added": "2026-12-14T17:14:35Z"
+  },
   {
    "id": "404-meta-project-vellum-books",
    "cat": "tech",
@@ -284,7 +323,6 @@
    "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/",
    "t": "2026-12-14T03:11:35Z",
    "group": "amodei-60-minutes",
-   "top": true,
    "img": {
     "src": "img/dario-amodei.jpg",
     "alt": "Anthropic CEO Dario Amodei (2023 photo)",
@@ -293,7 +331,8 @@
    },
    "tldr": "Anthropic CEO Dario Amodei told 60 Minutes the chance of AI wiping out humanity is \"much lower\" than the more-than-10% figure his alignment science lead Evan Hubinger gave in September, CBS News reports. He said regulation is needed: \"We need a speed limit on it.\"",
    "card": "Amodei: doom odds 'much lower' than 10%... 'need a speed limit'",
-   "added": "2026-12-14T03:13:57Z"
+   "added": "2026-12-14T03:13:57Z",
+   "col": 0
   },
   {
    "id": "nyt-un-report-ai-child-harm",
@@ -560,32 +599,6 @@
    "col": 1
   },
   {
-   "id": "cnbc-incident-response-covid",
-   "cat": "business",
-   "h": "'Incident response's COVID': AI hacks keep a Sophos chief on 17 STRAIGHT DAYS...",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
-   "t": "2026-12-12T16:11:52Z",
-   "group": "ai-hacks",
-   "tldr": "CNBC reports that AI-fuelled cyberattacks have security firms stretched: a Sophos vice president has led incident response for 17 straight days, and Sophos opened 12 roles to grow a 33-person team to 50. IBM CEO Arvind Krishna said it's \"time to be worried, but it's not a five-alarm fire.\"",
-   "card": "AI hacks: 'incident response's COVID,' says Sophos VP",
-   "added": "2026-12-12T16:15:07Z",
-   "col": 0
-  },
-  {
-   "id": "reuters-boss-huang-longteng",
-   "cat": "business",
-   "h": "Reuters: 'BOSS HUANG' still RAN a Megaspeed-linked Chinese firm for MONTHS after quitting...",
-   "src": "Reuters",
-   "url": "https://www.cnbc.com/2026/12/12/alice-huang-megaspeed-china.html",
-   "t": "2026-12-12T15:13:23Z",
-   "group": "huang-hearing",
-   "tldr": "Reuters reports that Alice Huang, who left her Megaspeed executive job in August 2025, effectively controlled the affiliated Chinese firm Shanghai Longteng until May 2026, when a rival ousted her in a dispute over the company seal. Longteng staff promoted export-controlled Nvidia B300 chips; Huang has not been charged.",
-   "card": "Reuters: 'Boss Huang' ran Megaspeed's Chinese twin for months",
-   "col": 0,
-   "added": "2026-12-12T15:13:42Z"
-  },
-  {
    "id": "op-jordan-schneider-12131814",
    "cat": "tech",
    "h": "Jordan Schneider: The Maginot Trap of Nuclear AI",
@@ -643,59 +656,54 @@
   "day": "2026-12-13"
  },
  "meter": {
-  "level": 3,
-  "score": 57,
-  "delta": 6,
+  "level": 4,
+  "score": 66,
+  "delta": 9,
   "moves": [
    {
     "d": 16,
+    "why": "AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Micros...",
+    "id": "tc-artex-nemesiis-gov-hacks"
+   },
+   {
+    "d": 4,
+    "why": "Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMEN...",
+    "id": "tc-google-gemini-agent-launch"
+   },
+   {
+    "d": -4,
     "why": "Meta planned to SCAN AND DESTROY MILLIONS of books for AI... 'Buyin...",
     "id": "404-meta-project-vellum-books"
-   },
-   {
-    "d": -2,
-    "why": "Record year for crypto thieves: nearly $9 BILLION stolen as AI spee...",
-    "id": "bbg-trm-crypto-hacks-9-billion"
-   },
-   {
-    "d": -1,
-    "why": "New York orders power and gas utilities to plan for running control...",
-    "id": "nypsc-utilities-manual-control-ai-crypto"
    }
   ],
   "contrib": {
-   "physicstoday-theory-ai-existential-crisis": 0.5,
-   "cbs-amodei-extinction-much-lower-10pct": 0.3,
-   "reuters-asia-ai-trade-governments-step-in": 0.5,
-   "bbg-anthropic-shares-lockup-jitters": 0.2,
-   "kt-korea-free-ai-agents-for-all": 0.7,
-   "reg-wikimedia-ai-tripled-hardware-bills": 0.7,
-   "fortune-nyc-ai-tax-windfall": 0.8,
-   "binja-ai-agent-hdcp-keys": 4.9,
-   "semafor-banks-kim-ai-cease-desist": 1.3,
-   "semafor-democrats-impeach-lutnick": 0.4,
-   "mittr-doctor-ai-clones": 1.3,
-   "nypsc-utilities-manual-control-ai-crypto": 4.9,
-   "axios-nsa-delayed-encryption-warnings": 0.3,
-   "bi-openai-secondary-shares-sellers": 1.3,
-   "cnbc-brad-smith-act-before-catastrophe": 0.7,
-   "cnbc-anthropic-coverage-shares-fall": 0.7,
-   "deepseek-v41-flash-1214-ascend": 2.6,
-   "semafor-openai-texas-wilks-primrose": 0.9,
-   "bbg-trm-crypto-hacks-9-billion": 7.0,
-   "pbs-merriam-webster-agency-woty": 1.4,
-   "404-meta-project-vellum-books": 15.8
+   "physicstoday-theory-ai-existential-crisis": 0.4,
+   "cbs-amodei-extinction-much-lower-10pct": 0.2,
+   "reuters-asia-ai-trade-governments-step-in": 0.3,
+   "bbg-anthropic-shares-lockup-jitters": 0.1,
+   "kt-korea-free-ai-agents-for-all": 0.4,
+   "reg-wikimedia-ai-tripled-hardware-bills": 0.4,
+   "fortune-nyc-ai-tax-windfall": 0.5,
+   "binja-ai-agent-hdcp-keys": 3.6,
+   "semafor-banks-kim-ai-cease-desist": 0.9,
+   "semafor-democrats-impeach-lutnick": 0.3,
+   "mittr-doctor-ai-clones": 0.9,
+   "nypsc-utilities-manual-control-ai-crypto": 3.6,
+   "axios-nsa-delayed-encryption-warnings": 0.2,
+   "bi-openai-secondary-shares-sellers": 0.9,
+   "cnbc-brad-smith-act-before-catastrophe": 0.5,
+   "cnbc-anthropic-coverage-shares-fall": 0.5,
+   "deepseek-v41-flash-1214-ascend": 1.7,
+   "semafor-openai-texas-wilks-primrose": 0.6,
+   "bbg-trm-crypto-hacks-9-billion": 5.1,
+   "pbs-merriam-webster-agency-woty": 0.9,
+   "404-meta-project-vellum-books": 12.3,
+   "tc-artex-nemesiis-gov-hacks": 16.0,
+   "tc-google-gemini-agent-launch": 4.3,
+   "f24-burnham-g20-human-control": 1.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-07T16:13:44Z",
-    "s": 60
-   },
-   {
-    "t": "2026-12-07T17:13:49Z",
-    "s": 58
-   },
    {
     "t": "2026-12-07T18:14:08Z",
     "s": 54
@@ -1363,23 +1371,19 @@
    {
     "t": "2026-12-14T16:13:19Z",
     "s": 57
+   },
+   {
+    "t": "2026-12-14T17:14:25Z",
+    "s": 66
    }
   ],
-  "at": "2026-12-14T16:13:19Z",
+  "at": "2026-12-14T17:14:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 17,
+   "delta": 28,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-07T16:13:44Z",
-     "s": 60
-    },
-    {
-     "t": "2026-12-07T17:13:49Z",
-     "s": 58
-    },
     {
      "t": "2026-12-07T18:14:08Z",
      "s": 54
@@ -2047,80 +2051,86 @@
     {
      "t": "2026-12-14T16:13:19Z",
      "s": 57
+    },
+    {
+     "t": "2026-12-14T17:14:25Z",
+     "s": 66
     }
    ],
    "drivers": [
     {
      "d": 16,
+     "id": "tc-artex-nemesiis-gov-hacks",
+     "text": "AI tool ARTEX hit 80+ US government systems, researchers say"
+    },
+    {
+     "d": 12,
      "id": "404-meta-project-vellum-books",
      "text": "Meta's plan: buy millions of books, cut the spines, feed the AI"
-    },
-    {
-     "d": 7,
-     "id": "bbg-trm-crypto-hacks-9-billion",
-     "text": "Crypto thieves' record year: nearly $9B stolen, TRM says"
-    },
-    {
-     "d": -6,
-     "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": 15.8,
-   "axios-nsa-delayed-encryption-warnings": -0.2,
-   "bbg-trm-crypto-hacks-9-billion": -1.6,
-   "bi-openai-secondary-shares-sellers": -0.5,
-   "binja-ai-agent-hdcp-keys": -1.1,
+   "404-meta-project-vellum-books": -3.5,
+   "axios-nsa-delayed-encryption-warnings": -0.1,
+   "bbg-anthropic-shares-lockup-jitters": -0.1,
+   "bbg-trm-crypto-hacks-9-billion": -1.9,
+   "bi-openai-secondary-shares-sellers": -0.4,
+   "binja-ai-agent-hdcp-keys": -1.3,
    "cbs-amodei-extinction-much-lower-10pct": -0.1,
-   "cnbc-anthropic-coverage-shares-fall": -0.3,
-   "cnbc-brad-smith-act-before-catastrophe": -0.3,
-   "deepseek-v41-flash-1214-ascend": -1.0,
+   "cnbc-anthropic-coverage-shares-fall": -0.2,
+   "cnbc-brad-smith-act-before-catastrophe": -0.2,
+   "deepseek-v41-flash-1214-ascend": -0.9,
+   "f24-burnham-g20-human-control": 1.4,
    "fortune-nyc-ai-tax-windfall": -0.3,
-   "kt-korea-free-ai-agents-for-all": -0.2,
-   "mittr-doctor-ai-clones": -0.5,
-   "nypsc-utilities-manual-control-ai-crypto": -1.2,
+   "kt-korea-free-ai-agents-for-all": -0.3,
+   "mittr-doctor-ai-clones": -0.4,
+   "nypsc-utilities-manual-control-ai-crypto": -1.3,
    "pbs-merriam-webster-agency-woty": -0.5,
    "physicstoday-theory-ai-existential-crisis": -0.1,
-   "reg-wikimedia-ai-tripled-hardware-bills": -0.2,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.3,
    "reuters-asia-ai-trade-governments-step-in": -0.2,
-   "semafor-banks-kim-ai-cease-desist": -0.5,
-   "semafor-democrats-impeach-lutnick": -0.2,
-   "semafor-openai-texas-wilks-primrose": -0.3
+   "semafor-banks-kim-ai-cease-desist": -0.4,
+   "semafor-democrats-impeach-lutnick": -0.1,
+   "semafor-openai-texas-wilks-primrose": -0.3,
+   "tc-artex-nemesiis-gov-hacks": 16.0,
+   "tc-google-gemini-agent-launch": 4.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 15.8,
-   "abc-albanese-g20-ai-accelerant": -0.1,
-   "aljazeera-grok-deepfakes-arab-women": -4.5,
-   "axios-nsa-delayed-encryption-warnings": 0.3,
-   "bbg-anthropic-shares-lockup-jitters": 0.2,
-   "bbg-trm-crypto-hacks-9-billion": 7.0,
-   "bi-openai-secondary-shares-sellers": 1.3,
-   "binja-ai-agent-hdcp-keys": 4.9,
-   "cbs-amodei-extinction-much-lower-10pct": 0.3,
-   "cnbc-anthropic-coverage-shares-fall": 0.7,
-   "cnbc-brad-smith-act-before-catastrophe": 0.7,
-   "deepseek-v41-flash-1214-ascend": 2.6,
-   "fortune-gptzero-ai-op-eds": -1.5,
-   "fortune-nyc-ai-tax-windfall": 0.8,
-   "kt-korea-free-ai-agents-for-all": 0.7,
-   "mit-lean-check-openai-riemann": -0.5,
-   "mittr-doctor-ai-clones": 1.3,
-   "nbc-kennedy-rubio-bessent-nvidia": -1.9,
-   "nypsc-utilities-manual-control-ai-crypto": 4.9,
+   "404-meta-project-vellum-books": 12.3,
+   "aljazeera-grok-deepfakes-arab-women": -3.7,
+   "axios-nsa-delayed-encryption-warnings": 0.2,
+   "bbg-anthropic-shares-lockup-jitters": 0.1,
+   "bbg-trm-crypto-hacks-9-billion": 5.1,
+   "bi-openai-secondary-shares-sellers": 0.9,
+   "binja-ai-agent-hdcp-keys": 3.6,
+   "cbs-amodei-extinction-much-lower-10pct": 0.2,
+   "cnbc-anthropic-coverage-shares-fall": 0.5,
+   "cnbc-brad-smith-act-before-catastrophe": 0.5,
+   "deepseek-v41-flash-1214-ascend": 1.7,
+   "f24-burnham-g20-human-control": 1.4,
+   "fortune-gptzero-ai-op-eds": -1.2,
+   "fortune-nyc-ai-tax-windfall": 0.5,
+   "kt-korea-free-ai-agents-for-all": 0.4,
+   "mit-lean-check-openai-riemann": -0.4,
+   "mittr-doctor-ai-clones": 0.9,
+   "nbc-kennedy-rubio-bessent-nvidia": -1.6,
+   "nypsc-utilities-manual-control-ai-crypto": 3.6,
    "openai-abc-conjecture-preprint": -0.1,
    "openai-erh-schanuel-batch": -0.2,
-   "pbs-merriam-webster-agency-woty": 1.4,
-   "physicstoday-theory-ai-existential-crisis": -10.2,
-   "reg-wikimedia-ai-tripled-hardware-bills": 0.7,
-   "reuters-asia-ai-trade-governments-step-in": 0.5,
-   "sciam-math-war-openai-anthropic": -2.1,
-   "semafor-banks-kim-ai-cease-desist": 1.3,
-   "semafor-democrats-impeach-lutnick": 0.4,
-   "semafor-openai-texas-wilks-primrose": 0.9,
-   "tracebit-agents-play-nethack": -1.2
+   "pbs-merriam-webster-agency-woty": 0.9,
+   "physicstoday-theory-ai-existential-crisis": -9.4,
+   "reg-wikimedia-ai-tripled-hardware-bills": 0.4,
+   "reuters-asia-ai-trade-governments-step-in": 0.3,
+   "sciam-math-war-openai-anthropic": -1.9,
+   "semafor-banks-kim-ai-cease-desist": 0.9,
+   "semafor-democrats-impeach-lutnick": 0.3,
+   "semafor-openai-texas-wilks-primrose": 0.6,
+   "tc-artex-nemesiis-gov-hacks": 16.0,
+   "tc-google-gemini-agent-launch": 4.3,
+   "tracebit-agents-play-nethack": -1.1
   }
  },
  "state": {
@@ -2439,5 +2449,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T17:18:00Z"
+ "next": "2026-12-14T18:18:00Z"
 }
