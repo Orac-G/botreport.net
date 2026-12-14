@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,6 +10,7 @@ Updated Sunday, December 13, 2026, 21:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/) (CBS News)
 - [OpenAI tells Albanese: 'NO EVIDENCE' its models hit Australia... Amodei and Pichai queue up too](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226) (ABC News (Australia))
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
@@ -48,7 +49,6 @@ Updated Sunday, December 13, 2026, 21:13 ET. Every headline links to the origina
 - [Shutdown deal hands Trump the pick of America's COPYRIGHT CHIEF... the office that doubted AI's 'FAIR USE'](https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049) (Gizmodo)
 - [Goldman weighs cutting junior-banker hiring by AT LEAST 10% as AI agents do the GRUNT WORK, Bloomberg says](https://bloomberg.com/news/articles/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold) (Bloomberg)
 - [No Jony Ive gadget this year: OpenAI SCRAPS its 2026 reveal... Altman asks reporters NOT TO WRITE about leaks](https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/) (Fortune)
-- [Nvidia filing: Huang's return came with 'SENIOR WHITE HOUSE STAFF' assurances... Waters asks the SEC](https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html) (CNBC)
 
 ## Quote of the Day
 
@@ -57,15 +57,15 @@ Updated Sunday, December 13, 2026, 21:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **31/100, Restless (level 2 of 5), down 14 in 24 hours.**
+How nervous should humanity be about AI today? **35/100, Restless (level 2 of 5), down 8 in 24 hours.**
 
 What moved it:
 
-- Raimondo on Lutnick's chip record: 'China's laughing at us' (+11)
-- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+3)
-- Older stories cooling off (-28)
+- Raimondo on Lutnick's chip record: 'China's laughing at us' (+10)
+- Amodei: doom odds 'much lower' than 10%... 'need a speed limit' (+7)
+- Older stories cooling off (-25)
 
-Last 24 hours: 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET, 34 at 09:13 ET, 38 at 12:12 ET, 42 at 15:13 ET, 36 at 18:13 ET, 31 at 21:13 ET.
+Last 24 hours: 43 at 22:13 ET, 28 at 01:12 ET, 22 at 04:13 ET, 28 at 07:14 ET, 43 at 10:14 ET, 37 at 13:13 ET, 39 at 16:13 ET, 36 at 19:13 ET, 35 at 22:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
