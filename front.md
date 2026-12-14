@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,6 +10,7 @@ Updated Monday, December 14, 2026, 03:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Foreigners YANK $151 BILLION from Korea, $112 BILLION from Taiwan... governments PROP UP AI trade](https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in) (Reuters (Korea Times))
 - [Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/) (CBS News)
 - [OpenAI tells Albanese: 'NO EVIDENCE' its models hit Australia... Amodei and Pichai queue up too](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226) (ABC News (Australia))
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
@@ -20,7 +21,6 @@ Updated Monday, December 14, 2026, 03:13 ET. Every headline links to the origina
 - [Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection keys... then cracked 12 from 303 MONITORS (Dec. 10)](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) (Binary Ninja · Company claim)
 - [Seoul switches on FREE, UNLIMITED AI agents for the whole country... they'll MAKE YOUR CALLS, fetch government papers and book your train](https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use) (Korea Times)
 - [Wikipedia's owner: AI TRIPLED our hardware bills in a year... even big companies now 'STRUGGLING TO COMPETE with tech giants'](https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307) (The Register)
-- [Foreigners YANK $151 BILLION from Korean stocks, $112 BILLION from Taiwan... now governments PROP UP the AI trade](https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in) (Reuters (Korea Times))
 - [Anthropic shares SLIP overnight as insiders' LOCKUP nears its end... and OpenAI's new model piles on, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model) (Bloomberg)
 - [Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (Simon Willison · Opinion)
 - [Zvi Mowshowitz: Risk Rises For Anthropic’s Model 7](https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7) (Zvi Mowshowitz · Opinion)
@@ -60,15 +60,15 @@ Updated Monday, December 14, 2026, 03:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), up 30 in 24 hours.**
+How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), up 28 in 24 hours.**
 
 What moved it:
 
-- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+13)
+- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+12)
 - Raimondo on Lutnick's chip record: 'China's laughing at us' (+8)
-- Everything else (+9)
+- Everything else (+8)
 
-Last 24 hours: 19 at 06:13 ET, 34 at 09:13 ET, 38 at 12:12 ET, 42 at 15:13 ET, 36 at 18:13 ET, 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET.
+Last 24 hours: 28 at 07:14 ET, 43 at 10:14 ET, 37 at 13:13 ET, 39 at 16:13 ET, 36 at 19:13 ET, 35 at 22:13 ET, 37 at 01:13 ET, 50 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

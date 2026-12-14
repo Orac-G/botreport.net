@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:13:23Z",
+ "updated": "2026-12-14T09:13:57Z",
  "stories": [
   {
    "id": "fortune-nyc-ai-tax-windfall",
@@ -53,14 +53,14 @@
   {
    "id": "reuters-asia-ai-trade-governments-step-in",
    "cat": "business",
-   "h": "Foreigners YANK $151 BILLION from Korean stocks, $112 BILLION from Taiwan... now governments PROP UP the AI trade",
+   "h": "Foreigners YANK $151 BILLION from Korea, $112 BILLION from Taiwan... governments PROP UP AI trade",
    "src": "Reuters (Korea Times)",
    "url": "https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in",
    "t": "2026-12-14T06:11:40Z",
    "tldr": "Foreign investors have pulled about $151 billion from South Korean stocks and $112 billion from Taiwanese stocks this year, Reuters reports, citing LSEG, as the Kospi fell about 40% from its peak. Taiwan has activated a $15 billion stabilization fund and South Korea is expanding its $8 billion fund.",
-   "col": 0,
    "card": "$151B out of Korea, $112B out of Taiwan... states prop up AI",
-   "added": "2026-12-14T06:13:26Z"
+   "added": "2026-12-14T06:13:26Z",
+   "top": true
   },
   {
    "id": "bbg-anthropic-shares-lockup-jitters",
@@ -565,40 +565,39 @@
  },
  "meter": {
   "level": 3,
-  "score": 54,
-  "delta": 10,
+  "score": 50,
+  "delta": -4,
   "moves": [
    {
-    "d": 13,
-    "why": "Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection k...",
-    "id": "binja-ai-agent-hdcp-keys"
-   },
-   {
-    "d": 6,
+    "d": -1,
     "why": "New York's $7.5 BILLION windfall rides on the AI boom... Anthropic'...",
     "id": "fortune-nyc-ai-tax-windfall"
    },
    {
-    "d": -2,
+    "d": -1,
+    "why": "Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection k...",
+    "id": "binja-ai-agent-hdcp-keys"
+   },
+   {
+    "d": -1,
     "why": "Seoul switches on FREE, UNLIMITED AI agents for the whole country.....",
     "id": "kt-korea-free-ai-agents-for-all"
    }
   ],
   "contrib": {
-   "physicstoday-theory-ai-existential-crisis": 1.3,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.1,
+   "physicstoday-theory-ai-existential-crisis": 1.2,
    "abc-altman-albanese-no-evidence": 0.1,
    "tc-anthropic-490k-users-want-safety": 0.1,
    "fortune-kalibrate-ai-gas-prices-suit": 0.3,
-   "abc-raimondo-lutnick-china-laughing": 7.7,
-   "nyt-un-report-ai-child-harm": 0.3,
-   "cbs-amodei-extinction-much-lower-10pct": 1.7,
-   "reuters-asia-ai-trade-governments-step-in": 3.5,
-   "bbg-anthropic-shares-lockup-jitters": 1.2,
-   "kt-korea-free-ai-agents-for-all": 4.4,
-   "reg-wikimedia-ai-tripled-hardware-bills": 4.4,
-   "fortune-nyc-ai-tax-windfall": 5.5,
-   "binja-ai-agent-hdcp-keys": 13.0
+   "abc-raimondo-lutnick-china-laughing": 8.1,
+   "nyt-un-report-ai-child-harm": 0.2,
+   "cbs-amodei-extinction-much-lower-10pct": 1.5,
+   "reuters-asia-ai-trade-governments-step-in": 2.9,
+   "bbg-anthropic-shares-lockup-jitters": 1.0,
+   "kt-korea-free-ai-agents-for-all": 3.7,
+   "reg-wikimedia-ai-tripled-hardware-bills": 3.7,
+   "fortune-nyc-ai-tax-windfall": 4.7,
+   "binja-ai-agent-hdcp-keys": 12.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1273,13 +1272,17 @@
    {
     "t": "2026-12-14T08:13:23Z",
     "s": 54
+   },
+   {
+    "t": "2026-12-14T09:13:57Z",
+    "s": 50
    }
   ],
-  "at": "2026-12-14T08:13:23Z",
+  "at": "2026-12-14T09:13:57Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 30,
+   "delta": 28,
    "period": "in 24 hours",
    "line": [
     {
@@ -1953,11 +1956,15 @@
     {
      "t": "2026-12-14T08:13:23Z",
      "s": 54
+    },
+    {
+     "t": "2026-12-14T09:13:57Z",
+     "s": 50
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 12,
      "id": "binja-ai-agent-hdcp-keys",
      "text": "Researcher: my AI agent cracked 12 HDMI keys from 303 monitors"
     },
@@ -1967,53 +1974,48 @@
      "text": "Raimondo on Lutnick's chip record: 'China's laughing at us'"
     },
     {
-     "d": 9,
+     "d": 8,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "abc-altman-albanese-no-evidence": -0.1,
-   "abc-raimondo-lutnick-china-laughing": -1.2,
-   "bbg-anthropic-shares-lockup-jitters": -0.5,
-   "binja-ai-agent-hdcp-keys": 13.0,
-   "cbs-amodei-extinction-much-lower-10pct": -0.8,
-   "fortune-kalibrate-ai-gas-prices-suit": -0.2,
-   "fortune-nyc-ai-tax-windfall": 5.5,
-   "kt-korea-free-ai-agents-for-all": -2.0,
+   "abc-raimondo-lutnick-china-laughing": 0.4,
+   "bbg-anthropic-shares-lockup-jitters": -0.2,
+   "binja-ai-agent-hdcp-keys": -0.7,
+   "cbs-amodei-extinction-much-lower-10pct": -0.2,
+   "cbs-himes-subpoena-rubio-huang-memo": -0.1,
+   "fortune-nyc-ai-tax-windfall": -0.8,
+   "kt-korea-free-ai-agents-for-all": -0.7,
    "nyt-un-report-ai-child-harm": -0.1,
-   "physicstoday-theory-ai-existential-crisis": -0.4,
-   "reg-wikimedia-ai-tripled-hardware-bills": -2.0,
-   "reuters-asia-ai-trade-governments-step-in": -1.5,
-   "tc-anthropic-490k-users-want-safety": -0.1
+   "physicstoday-theory-ai-existential-crisis": -0.1,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.7,
+   "reuters-asia-ai-trade-governments-step-in": -0.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": -0.6,
+   "abc-albanese-g20-ai-accelerant": -0.5,
    "abc-altman-albanese-no-evidence": 0.1,
-   "abc-raimondo-lutnick-china-laughing": 7.7,
-   "bbg-anthropic-shares-lockup-jitters": 1.2,
-   "binja-ai-agent-hdcp-keys": 13.0,
-   "block-ruffing-bitcoin-curve-priority": -0.8,
-   "cbs-amodei-extinction-much-lower-10pct": 1.7,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.1,
-   "fortune-ai-debt-bonanza-drying-up": -0.3,
+   "abc-raimondo-lutnick-china-laughing": 8.1,
+   "bbg-anthropic-shares-lockup-jitters": 1.0,
+   "binja-ai-agent-hdcp-keys": 12.3,
+   "block-ruffing-bitcoin-curve-priority": -0.6,
+   "cbs-amodei-extinction-much-lower-10pct": 1.5,
    "fortune-kalibrate-ai-gas-prices-suit": 0.3,
-   "fortune-nyc-ai-tax-windfall": 5.5,
-   "kt-korea-free-ai-agents-for-all": 4.4,
-   "mit-lean-check-openai-riemann": -1.3,
-   "nyt-jensen-huang-lookalike-contest": -0.4,
-   "nyt-un-report-ai-child-harm": 0.3,
+   "fortune-nyc-ai-tax-windfall": 4.7,
+   "kt-korea-free-ai-agents-for-all": 3.7,
+   "mit-lean-check-openai-riemann": -1.2,
+   "nyt-jensen-huang-lookalike-contest": -0.3,
+   "nyt-un-report-ai-child-harm": 0.2,
    "openai-abc-conjecture-preprint": -0.4,
    "openai-erh-schanuel-batch": -0.5,
-   "physicstoday-theory-ai-existential-crisis": 1.3,
-   "reg-wikimedia-ai-tripled-hardware-bills": 4.4,
-   "reuters-asia-ai-trade-governments-step-in": 3.5,
-   "sciam-math-war-openai-anthropic": -5.8,
+   "physicstoday-theory-ai-existential-crisis": 1.2,
+   "reg-wikimedia-ai-tripled-hardware-bills": 3.7,
+   "reuters-asia-ai-trade-governments-step-in": 2.9,
+   "sciam-math-war-openai-anthropic": -5.3,
    "tc-anthropic-490k-users-want-safety": 0.1,
-   "tc-safety-insiders-encode-lawmakers": -0.3,
-   "tracebit-agents-play-nethack": -3.3
+   "tracebit-agents-play-nethack": -3.0
   }
  },
  "state": {
@@ -2164,21 +2166,21 @@
    ]
   },
   "crypto": {
-   "asOf": "03:13 ET",
+   "asOf": "03:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47293.0,
-     "chg": -2.53
+     "price": 47294.0,
+     "chg": -2.48
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1486.1,
-     "chg": -0.33
+     "price": 1484.78,
+     "chg": -0.3
     }
    ]
   },
@@ -2286,7 +2288,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "03:13 ET",
+   "asOf": "03:19 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
@@ -2332,5 +2334,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T09:18:00Z"
+ "next": "2026-12-14T10:18:00Z"
 }
