@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:13:29Z",
+ "updated": "2026-12-14T01:13:20Z",
  "stories": [
   {
    "id": "abc-raimondo-lutnick-china-laughing",
@@ -384,19 +384,6 @@
    "col": 2
   },
   {
-   "id": "banner-maryland-emergency-ai-hack",
-   "cat": "politics",
-   "h": "Maryland declares an EMERGENCY over an 'AI-ASSISTED' hack... at least 17 STATES' jobless systems hit",
-   "src": "The Baltimore Banner",
-   "url": "https://thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY",
-   "t": "2026-12-11T20:11:51Z",
-   "group": "state-unemployment-ai-attacks",
-   "tldr": "Maryland Gov. Wes Moore declared a state of emergency Friday after what the Banner calls an AI-assisted cyberattack took the state's unemployment portal offline; at least 17 states were hit. Federal officials have opened a criminal investigation, and Moore urged federal regulation of the AI industry.",
-   "card": "Maryland declares an emergency over an 'AI-assisted' hack",
-   "added": "2026-12-11T20:19:33Z",
-   "col": 2
-  },
-  {
    "id": "bbg-huawei-ascend-1-million",
    "cat": "business",
    "h": "Huawei says its Ascend AI shipments TOPPED 1 MILLION in 2026... more than expected, Bloomberg reports",
@@ -486,19 +473,6 @@
    "added": "2026-12-12T00:13:42Z"
   },
   {
-   "id": "fedscoop-trump-memo-ai-cyber-defense",
-   "cat": "politics",
-   "h": "Trump orders agencies to use AI for cyber defence 'WHEREVER POSSIBLE'... and eyes GRANT leverage over states",
-   "src": "FedScoop",
-   "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
-   "t": "2026-12-11T22:11:41Z",
-   "red": true,
-   "tldr": "President Trump signed a national security memorandum Friday directing agencies to use AI in cyber defence 'wherever possible' and to harden or retire outdated systems, FedScoop reports. The National Security Council will run a 30-day review of incident reporting and consider using federal grants to push states on cybersecurity.",
-   "col": 2,
-   "card": "Trump orders AI cyber defence 'wherever possible'",
-   "added": "2026-12-11T22:13:48Z"
-  },
-  {
    "id": "int-63e9e78e",
    "cat": "tech",
    "h": "~160 CRYPTOGRAPHERS ask Anthropic and OpenAI to LIFT curbs on using AI to probe ENCRYPTION",
@@ -507,7 +481,7 @@
    "t": "2026-12-12T12:56:51Z",
    "label": "Interesting",
    "interesting": true,
-   "col": 1,
+   "col": 2,
    "added": "2026-12-12T12:57:14Z"
   },
   {
@@ -569,52 +543,27 @@
  },
  "meter": {
   "level": 2,
-  "score": 36,
-  "delta": 0,
-  "moves": [
-   {
-    "d": -10,
-    "why": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theori...",
-    "id": "sciam-math-war-openai-anthropic"
-   },
-   {
-    "d": 9,
-    "why": "'China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHI...",
-    "id": "abc-raimondo-lutnick-china-laughing"
-   },
-   {
-    "d": 2,
-    "why": "The U.N. maps how AI could HARM CHILDREN... a new report meant to g...",
-    "id": "nyt-un-report-ai-child-harm"
-   }
-  ],
+  "score": 33,
+  "delta": -3,
+  "moves": [],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 0.8,
+   "tracebit-agents-play-nethack": 0.4,
+   "sciam-math-war-openai-anthropic": 0.7,
    "mit-lean-check-openai-riemann": 0.2,
    "openai-erh-schanuel-batch": 0.1,
-   "openai-abc-conjecture-preprint": 0.1,
-   "tracebit-agents-play-nethack": 0.5,
-   "aljazeera-grok-deepfakes-arab-women": 0.7,
+   "aljazeera-grok-deepfakes-arab-women": 0.6,
    "fortune-gptzero-ai-op-eds": 0.2,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.6,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.5,
    "nbc-kennedy-rubio-bessent-nvidia": 0.1,
-   "physicstoday-theory-ai-existential-crisis": 4.1,
-   "abc-altman-albanese-no-evidence": 0.9,
-   "tc-anthropic-490k-users-want-safety": 0.9,
-   "fortune-kalibrate-ai-gas-prices-suit": 2.8,
-   "abc-raimondo-lutnick-china-laughing": 11.2,
-   "nyt-un-report-ai-child-harm": 2.3
+   "physicstoday-theory-ai-existential-crisis": 3.8,
+   "abc-altman-albanese-no-evidence": 0.8,
+   "tc-anthropic-490k-users-want-safety": 0.8,
+   "fortune-kalibrate-ai-gas-prices-suit": 2.3,
+   "abc-raimondo-lutnick-china-laughing": 11.1,
+   "nyt-un-report-ai-child-harm": 1.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-07T00:13:49Z",
-    "s": 43
-   },
-   {
-    "t": "2026-12-07T01:13:11Z",
-    "s": 41
-   },
    {
     "t": "2026-12-07T02:13:52Z",
     "s": 55
@@ -1282,23 +1231,19 @@
    {
     "t": "2026-12-14T00:13:23Z",
     "s": 36
+   },
+   {
+    "t": "2026-12-14T01:13:20Z",
+    "s": 33
    }
   ],
-  "at": "2026-12-14T00:13:23Z",
+  "at": "2026-12-14T01:13:20Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -13,
+   "delta": -14,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-07T00:13:49Z",
-     "s": 43
-    },
-    {
-     "t": "2026-12-07T01:13:11Z",
-     "s": 41
-    },
     {
      "t": "2026-12-07T02:13:52Z",
      "s": 55
@@ -1966,6 +1911,10 @@
     {
      "t": "2026-12-14T00:13:23Z",
      "s": 36
+    },
+    {
+     "t": "2026-12-14T01:13:20Z",
+     "s": 33
     }
    ],
    "drivers": [
@@ -1980,53 +1929,53 @@
      "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
     },
     {
-     "d": -28,
+     "d": -29,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-altman-albanese-no-evidence": -0.3,
-   "abc-raimondo-lutnick-china-laughing": 8.9,
-   "aljazeera-grok-deepfakes-arab-women": -0.2,
+   "abc-altman-albanese-no-evidence": -0.1,
+   "abc-raimondo-lutnick-china-laughing": -0.1,
+   "aljazeera-grok-deepfakes-arab-women": -0.1,
    "cbs-himes-subpoena-rubio-huang-memo": -0.1,
-   "fortune-gptzero-ai-op-eds": -0.1,
-   "fortune-kalibrate-ai-gas-prices-suit": -0.7,
-   "nyt-un-report-ai-child-harm": 2.3,
-   "physicstoday-theory-ai-existential-crisis": -0.5,
-   "sciam-math-war-openai-anthropic": -9.5,
-   "tc-anthropic-490k-users-want-safety": -0.3
+   "fortune-kalibrate-ai-gas-prices-suit": -0.5,
+   "nyt-un-report-ai-child-harm": -0.4,
+   "openai-abc-conjecture-preprint": -0.1,
+   "physicstoday-theory-ai-existential-crisis": -0.3,
+   "sciam-math-war-openai-anthropic": -0.1,
+   "tc-anthropic-490k-users-want-safety": -0.1,
+   "tracebit-agents-play-nethack": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -0.4,
-   "abc-altman-albanese-no-evidence": 0.9,
-   "abc-raimondo-lutnick-china-laughing": 11.2,
-   "aljazeera-grok-deepfakes-arab-women": 0.7,
-   "axios-vance-anti-ai-revolution": -0.6,
-   "banner-maryland-emergency-ai-hack": -0.6,
-   "block-ruffing-bitcoin-curve-priority": -4.0,
-   "cbs-amodei-60-minutes-treason": -0.5,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.6,
-   "cnbc-incident-response-covid": -1.0,
-   "fedscoop-trump-memo-ai-cyber-defense": 0.2,
-   "fortune-ai-debt-bonanza-drying-up": -1.6,
+   "aa-gpt-6-3-astra-quarter-cost": -0.3,
+   "abc-altman-albanese-no-evidence": 0.8,
+   "abc-raimondo-lutnick-china-laughing": 11.1,
+   "aljazeera-grok-deepfakes-arab-women": 0.6,
+   "axios-vance-anti-ai-revolution": -0.5,
+   "banner-maryland-emergency-ai-hack": -0.5,
+   "block-ruffing-bitcoin-curve-priority": -3.3,
+   "cbs-amodei-60-minutes-treason": -0.4,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.5,
+   "cnbc-incident-response-covid": -0.8,
+   "fedscoop-trump-memo-ai-cyber-defense": 0.1,
+   "fortune-ai-debt-bonanza-drying-up": -1.3,
    "fortune-gptzero-ai-op-eds": 0.2,
-   "fortune-kalibrate-ai-gas-prices-suit": 2.8,
-   "mit-lean-check-openai-riemann": -10.5,
+   "fortune-kalibrate-ai-gas-prices-suit": 2.3,
+   "mit-lean-check-openai-riemann": -2.2,
    "nbc-kennedy-rubio-bessent-nvidia": 0.1,
-   "nyt-jensen-huang-lookalike-contest": -2.1,
-   "nyt-un-report-ai-child-harm": 2.3,
-   "openai-abc-conjecture-preprint": -0.7,
-   "openai-erh-schanuel-batch": -2.5,
-   "openai-gpt-6-3-astra": -0.5,
-   "physicstoday-theory-ai-existential-crisis": 4.1,
+   "nyt-jensen-huang-lookalike-contest": -1.7,
+   "nyt-un-report-ai-child-harm": 1.9,
+   "openai-abc-conjecture-preprint": -0.8,
+   "openai-erh-schanuel-batch": -0.9,
+   "physicstoday-theory-ai-existential-crisis": 3.8,
    "reuters-boss-huang-longteng": -0.1,
-   "sciam-math-war-openai-anthropic": 0.8,
-   "tc-anthropic-490k-users-want-safety": 0.9,
-   "tc-safety-insiders-encode-lawmakers": -1.6,
-   "tracebit-agents-play-nethack": -6.2
+   "sciam-math-war-openai-anthropic": -10.3,
+   "tc-anthropic-490k-users-want-safety": 0.8,
+   "tc-safety-insiders-encode-lawmakers": -1.3,
+   "tracebit-agents-play-nethack": -5.8
   }
  },
  "state": {
@@ -2345,5 +2294,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T01:18:00Z"
+ "next": "2026-12-14T02:18:00Z"
 }
