@@ -2,31 +2,32 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 13, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 13, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT: An independent rebuild of OpenAI's Lean files, 199,784 LINES, passes every check, MIT's verification report says... whether they prove what the papers claim is 'a separate question'](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
+- ['China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHISTICATED AI chip' go to China... Lutnick fires back: best chips to China are 'ILLEGAL': Raimondo on ABC's This Week: Lutnick ROLLED BACK her export controls... he faces the Senate Banking Committee on THURSDAY](https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963) (ABC News)
 
 ## Top stories
 
 - [OpenAI tells Albanese: 'NO EVIDENCE' its models hit Australia... Amodei and Pichai queue up too](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226) (ABC News (Australia))
-- [Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not sex, it's NATIONAL SECURITY'](https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201) (NBC News)
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
 ## All stories (newest first)
 
-- ['China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHISTICATED AI chip' go to China... Lutnick fires back: best chips to China are 'ILLEGAL'](https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963) (ABC News)
+- [The U.N. maps how AI could HARM CHILDREN... a new report meant to guide SAFETY RULES, the Times reports](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) (New York Times)
 - [Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (TechCrunch · Company claim)
 - [Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gallon... Kalibrate: 'a fundamental MISUNDERSTANDING' (filed Nov. 25)](https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/) (Fortune)
 - [Jordan Schneider: The Maginot Trap of Nuclear AI](https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai) (ChinaTalk · Opinion)
 - [House Intel's top Democrat: we'll SUBPOENA Rubio's memo on Huang if we must... 'what the government knew in MARCH'](https://www.cbsnews.com/video/rep-himes-says-democrats-will-subpoena-marco-rubio-if-necessary-for-memo-on-jensen-huang/) (CBS News)
+- [Kennedy: Senate may call RUBIO and BESSENT over Nvidia... 'it's not sex, it's NATIONAL SECURITY'](https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201) (NBC News)
 - [Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)](https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them) (Physics Today)
 - [Scott Aaronson: The Superhuman Era in Quantum Computing Theory](https://scottaaronson.blog/?p=10487) (Shtetl-Optimized · Opinion)
 - [A detector flags ONE IN EIGHT guest op-eds at top papers as partly AI... at the Journal, 24% in November](https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/) (Fortune · Company claim)
 - [Sebastian Raschka: How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on) (Ahead of AI · Opinion)
 - [Albanese to AI's bosses at the G20: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE](https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938) (ABC News (Australia))
 - [Zvi Mowshowitz: Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make) (Zvi Mowshowitz · Opinion)
+- ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
 - [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
 - [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
 - [Bitcoin cryptographer: the AI labs' code-breaking find makes a NEW CURVE the 'TOP PRIORITY'... 'If we wait for a proof, THEY decide'](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046) (The Block)
@@ -59,15 +60,15 @@ Updated Sunday, December 13, 2026, 18:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **36/100, Restless (level 2 of 5), down 19 in 24 hours.**
+How nervous should humanity be about AI today? **36/100, Restless (level 2 of 5), down 13 in 24 hours.**
 
 What moved it:
 
-- 'Math war': OpenAI's proofs pre-empt an Anthropic claim (+10)
-- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+5)
-- Older stories cooling off (-34)
+- Raimondo on Lutnick's chip record: 'China's laughing at us' (+11)
+- AI cracks 49 of 50 expert physics problems: 'existential crisis' (+4)
+- Older stories cooling off (-28)
 
-Last 24 hours: 45 at 21:13 ET, 30 at 00:14 ET, 24 at 03:13 ET, 19 at 06:13 ET, 34 at 09:13 ET, 38 at 12:12 ET, 42 at 15:13 ET, 36 at 18:13 ET.
+Last 24 hours: 49 at 19:14 ET, 43 at 22:13 ET, 28 at 01:12 ET, 22 at 04:13 ET, 28 at 07:14 ET, 43 at 10:14 ET, 37 at 13:13 ET, 39 at 16:13 ET, 36 at 19:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

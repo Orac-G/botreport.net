@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:13:43Z",
+ "updated": "2026-12-14T00:13:29Z",
  "stories": [
   {
    "id": "abc-raimondo-lutnick-china-laughing",
@@ -16,9 +16,22 @@
     "credit": "Daniel Torok / Public domain",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
    },
-   "col": 0,
    "card": "Raimondo on Lutnick's chip record: 'China's laughing at us'",
-   "added": "2026-12-13T23:13:51Z"
+   "added": "2026-12-13T23:13:51Z",
+   "lead": true,
+   "sub": "Raimondo on ABC's This Week: Lutnick ROLLED BACK her export controls... he faces the Senate Banking Committee on THURSDAY"
+  },
+  {
+   "id": "nyt-un-report-ai-child-harm",
+   "cat": "politics",
+   "h": "The U.N. maps how AI could HARM CHILDREN... a new report meant to guide SAFETY RULES, the Times reports",
+   "src": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
+   "t": "2026-12-14T00:11:52Z",
+   "tldr": "The New York Times reports that a new United Nations report outlines artificial intelligence's potential to harm children. The report is intended to guide the development of AI safety regulations for children.",
+   "col": 2,
+   "card": "A U.N. report maps how AI could harm children",
+   "added": "2026-12-14T00:13:33Z"
   },
   {
    "id": "abc-altman-albanese-no-evidence",
@@ -91,7 +104,6 @@
    "url": "https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201",
    "t": "2026-12-13T15:13:47Z",
    "group": "huang-hearing",
-   "top": true,
    "img": {
     "src": "img/scott-bessent.jpg",
     "alt": "Treasury Secretary Scott Bessent",
@@ -100,7 +112,8 @@
    },
    "tldr": "Sen. John Kennedy said the Senate may ask Treasury Secretary Scott Bessent and Secretary of State Marco Rubio to testify about the Nvidia scandal, NBC News reports. Commerce Secretary Howard Lutnick is set to testify before the Senate Banking Committee this week.",
    "card": "Kennedy: Senate may call Rubio and Bessent over Nvidia",
-   "added": "2026-12-13T15:14:13Z"
+   "added": "2026-12-13T15:14:13Z",
+   "col": 0
   },
   {
    "id": "physicstoday-theory-ai-existential-crisis",
@@ -150,14 +163,13 @@
    "tldr": "Scientific American reports outside mathematicians have verified some of OpenAI's newly released Lean proofs, including a Riemann hypothesis expansion that preempts a claim by Anthropic's Levent Alp\u00f6ge, who has shared no proofs. Number theorist David Loeffler says decades of the field's work 'might just have turned out to be irrelevant'.",
    "card": "'Math war': OpenAI's proofs pre-empt an Anthropic claim",
    "added": "2026-12-13T01:13:41Z",
-   "lead": true,
    "img": {
     "src": "img/bernhard-riemann.jpg",
     "alt": "Bernhard Riemann, portrait photograph, circa 1850s",
     "credit": "Unknown author / Public domain",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Bernhard_Riemann_2.jpg"
    },
-   "sub": "An independent rebuild of OpenAI's Lean files, 199,784 LINES, passes every check, MIT's verification report says... whether they prove what the papers claim is 'a separate question'"
+   "col": 1
   },
   {
    "id": "abc-albanese-g20-ai-accelerant",
@@ -417,7 +429,7 @@
    "url": "https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049",
    "t": "2026-12-12T03:11:45Z",
    "tldr": "The stopgap bill the Senate passed 82-14 to avert a shutdown lets the president nominate the Register of Copyrights, Gizmodo reports. Trump tried to fire the current register after her office suggested training AI on copyrighted works may not be fair use; the bill goes to Trump.",
-   "col": 1,
+   "col": 2,
    "card": "Shutdown deal lets Trump pick the copyright chief",
    "added": "2026-12-12T03:14:08Z"
   },
@@ -561,36 +573,37 @@
   "delta": 0,
   "moves": [
    {
-    "d": 2,
+    "d": -10,
+    "why": "'MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theori...",
+    "id": "sciam-math-war-openai-anthropic"
+   },
+   {
+    "d": 9,
     "why": "'China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHI...",
     "id": "abc-raimondo-lutnick-china-laughing"
    },
    {
-    "d": -1,
-    "why": "Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gall...",
-    "id": "fortune-kalibrate-ai-gas-prices-suit"
-   },
-   {
-    "d": -1,
-    "why": "Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS...",
-    "id": "physicstoday-theory-ai-existential-crisis"
+    "d": 2,
+    "why": "The U.N. maps how AI could HARM CHILDREN... a new report meant to g...",
+    "id": "nyt-un-report-ai-child-harm"
    }
   ],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 10.3,
+   "sciam-math-war-openai-anthropic": 0.8,
    "mit-lean-check-openai-riemann": 0.2,
    "openai-erh-schanuel-batch": 0.1,
    "openai-abc-conjecture-preprint": 0.1,
    "tracebit-agents-play-nethack": 0.5,
-   "aljazeera-grok-deepfakes-arab-women": 0.9,
-   "fortune-gptzero-ai-op-eds": 0.3,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.7,
+   "aljazeera-grok-deepfakes-arab-women": 0.7,
+   "fortune-gptzero-ai-op-eds": 0.2,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.6,
    "nbc-kennedy-rubio-bessent-nvidia": 0.1,
-   "physicstoday-theory-ai-existential-crisis": 4.6,
-   "abc-altman-albanese-no-evidence": 1.2,
-   "tc-anthropic-490k-users-want-safety": 1.2,
-   "fortune-kalibrate-ai-gas-prices-suit": 3.5,
-   "abc-raimondo-lutnick-china-laughing": 2.3
+   "physicstoday-theory-ai-existential-crisis": 4.1,
+   "abc-altman-albanese-no-evidence": 0.9,
+   "tc-anthropic-490k-users-want-safety": 0.9,
+   "fortune-kalibrate-ai-gas-prices-suit": 2.8,
+   "abc-raimondo-lutnick-china-laughing": 11.2,
+   "nyt-un-report-ai-child-harm": 2.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1265,13 +1278,17 @@
    {
     "t": "2026-12-13T23:13:43Z",
     "s": 36
+   },
+   {
+    "t": "2026-12-14T00:13:23Z",
+    "s": 36
    }
   ],
-  "at": "2026-12-13T23:13:43Z",
+  "at": "2026-12-14T00:13:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -19,
+   "delta": -13,
    "period": "in 24 hours",
    "line": [
     {
@@ -1945,64 +1962,71 @@
     {
      "t": "2026-12-13T23:13:43Z",
      "s": 36
+    },
+    {
+     "t": "2026-12-14T00:13:23Z",
+     "s": 36
     }
    ],
    "drivers": [
     {
-     "d": 10,
-     "id": "sciam-math-war-openai-anthropic",
-     "text": "'Math war': OpenAI's proofs pre-empt an Anthropic claim"
+     "d": 11,
+     "id": "abc-raimondo-lutnick-china-laughing",
+     "text": "Raimondo on Lutnick's chip record: 'China's laughing at us'"
     },
     {
-     "d": 5,
+     "d": 4,
      "id": "physicstoday-theory-ai-existential-crisis",
      "text": "AI cracks 49 of 50 expert physics problems: 'existential crisis'"
     },
     {
-     "d": -34,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-altman-albanese-no-evidence": -0.3,
-   "abc-raimondo-lutnick-china-laughing": 2.3,
+   "abc-raimondo-lutnick-china-laughing": 8.9,
    "aljazeera-grok-deepfakes-arab-women": -0.2,
-   "cbs-himes-subpoena-rubio-huang-memo": -0.2,
+   "cbs-himes-subpoena-rubio-huang-memo": -0.1,
    "fortune-gptzero-ai-op-eds": -0.1,
-   "fortune-kalibrate-ai-gas-prices-suit": -0.9,
-   "physicstoday-theory-ai-existential-crisis": -0.6,
-   "tc-anthropic-490k-users-want-safety": -0.3,
-   "tracebit-agents-play-nethack": -0.1
+   "fortune-kalibrate-ai-gas-prices-suit": -0.7,
+   "nyt-un-report-ai-child-harm": 2.3,
+   "physicstoday-theory-ai-existential-crisis": -0.5,
+   "sciam-math-war-openai-anthropic": -9.5,
+   "tc-anthropic-490k-users-want-safety": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aa-gpt-6-3-astra-quarter-cost": -0.5,
-   "abc-altman-albanese-no-evidence": 1.2,
-   "abc-raimondo-lutnick-china-laughing": 2.3,
-   "aljazeera-grok-deepfakes-arab-women": 0.9,
-   "axios-vance-anti-ai-revolution": -0.8,
+   "aa-gpt-6-3-astra-quarter-cost": -0.4,
+   "abc-altman-albanese-no-evidence": 0.9,
+   "abc-raimondo-lutnick-china-laughing": 11.2,
+   "aljazeera-grok-deepfakes-arab-women": 0.7,
+   "axios-vance-anti-ai-revolution": -0.6,
    "banner-maryland-emergency-ai-hack": -0.6,
-   "block-ruffing-bitcoin-curve-priority": -5.0,
-   "cbs-amodei-60-minutes-treason": -0.6,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.7,
-   "cnbc-incident-response-covid": -1.2,
+   "block-ruffing-bitcoin-curve-priority": -4.0,
+   "cbs-amodei-60-minutes-treason": -0.5,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.6,
+   "cnbc-incident-response-covid": -1.0,
    "fedscoop-trump-memo-ai-cyber-defense": 0.2,
-   "fortune-ai-debt-bonanza-drying-up": -2.0,
-   "fortune-gptzero-ai-op-eds": 0.3,
-   "fortune-kalibrate-ai-gas-prices-suit": 3.5,
-   "mit-lean-check-openai-riemann": 0.2,
+   "fortune-ai-debt-bonanza-drying-up": -1.6,
+   "fortune-gptzero-ai-op-eds": 0.2,
+   "fortune-kalibrate-ai-gas-prices-suit": 2.8,
+   "mit-lean-check-openai-riemann": -10.5,
    "nbc-kennedy-rubio-bessent-nvidia": 0.1,
-   "openai-abc-conjecture-preprint": -2.2,
-   "openai-erh-schanuel-batch": -11.6,
-   "openai-gpt-6-3-astra": -0.6,
-   "physicstoday-theory-ai-existential-crisis": 4.6,
-   "reuters-boss-huang-longteng": -0.3,
-   "sciam-math-war-openai-anthropic": 10.3,
-   "tc-anthropic-490k-users-want-safety": 1.2,
-   "tc-safety-insiders-encode-lawmakers": -2.0,
-   "tracebit-agents-play-nethack": -6.9
+   "nyt-jensen-huang-lookalike-contest": -2.1,
+   "nyt-un-report-ai-child-harm": 2.3,
+   "openai-abc-conjecture-preprint": -0.7,
+   "openai-erh-schanuel-batch": -2.5,
+   "openai-gpt-6-3-astra": -0.5,
+   "physicstoday-theory-ai-existential-crisis": 4.1,
+   "reuters-boss-huang-longteng": -0.1,
+   "sciam-math-war-openai-anthropic": 0.8,
+   "tc-anthropic-490k-users-want-safety": 0.9,
+   "tc-safety-insiders-encode-lawmakers": -1.6,
+   "tracebit-agents-play-nethack": -6.2
   }
  },
  "state": {
@@ -2153,21 +2177,21 @@
    ]
   },
   "crypto": {
-   "asOf": "17:13 ET",
+   "asOf": "19:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47740.0,
-     "chg": -0.49
+     "price": 47714.0,
+     "chg": 0.14
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1469.9,
-     "chg": 0.17
+     "price": 1472.13,
+     "chg": 0.87
     }
    ]
   },
@@ -2275,7 +2299,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "17:13 ET",
+   "asOf": "19:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
@@ -2291,8 +2315,8 @@
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 40,
-     "chg": -3,
+     "p": 42,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 94726
@@ -2301,8 +2325,8 @@
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "Google",
-     "p": 88,
-     "chg": 3,
+     "p": 89,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 81608
@@ -2321,5 +2345,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T00:18:00Z"
+ "next": "2026-12-14T01:18:00Z"
 }
