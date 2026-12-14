@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T05:14:18Z",
+ "updated": "2026-12-14T06:13:11Z",
  "stories": [
+  {
+   "id": "reuters-asia-ai-trade-governments-step-in",
+   "cat": "business",
+   "h": "Foreigners YANK $151 BILLION from Korean stocks, $112 BILLION from Taiwan... now governments PROP UP the AI trade",
+   "src": "Reuters (Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in",
+   "t": "2026-12-14T06:11:40Z",
+   "tldr": "Foreign investors have pulled about $151 billion from South Korean stocks and $112 billion from Taiwanese stocks this year, Reuters reports, citing LSEG, as the Kospi fell about 40% from its peak. Taiwan has activated a $15 billion stabilization fund and South Korea is expanding its $8 billion fund.",
+   "col": 0,
+   "card": "$151B out of Korea, $112B out of Taiwan... states prop up AI",
+   "added": "2026-12-14T06:13:26Z"
+  },
+  {
+   "id": "bbg-anthropic-shares-lockup-jitters",
+   "cat": "business",
+   "h": "Anthropic shares SLIP overnight as insiders' LOCKUP nears its end... and OpenAI's new model piles on, Bloomberg says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+   "t": "2026-12-14T06:11:40Z",
+   "tldr": "Anthropic shares fell in overnight trading ahead of the expiry of post-IPO lockup restrictions that could unleash fresh selling pressure, Bloomberg reports, while rival OpenAI heightened competition with a new model launch.",
+   "col": 2,
+   "card": "Anthropic shares slip as the insider lockup nears its end",
+   "added": "2026-12-14T06:13:26Z"
+  },
   {
    "id": "abc-raimondo-lutnick-china-laughing",
    "cat": "politics",
@@ -434,19 +458,6 @@
    "added": "2026-12-12T12:57:14Z"
   },
   {
-   "id": "op-sebastian-raschka-12130515",
-   "cat": "tech",
-   "h": "Sebastian Raschka: How US and Chinese LLMs Build on Each Other",
-   "src": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-   "t": "2026-12-13T05:15:18Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "tldr": "Raschka argues that US and Chinese open-weight models would not be this good without each other. He traces architectural ideas between labs, such as rotary position embeddings, proposed by Shenzhen-affiliated authors and credited in Meta's LLaMA paper.",
-   "added": "2026-12-13T06:13:15Z"
-  },
-  {
    "id": "op-scott-aaronson-12131415",
    "cat": "tech",
    "h": "Scott Aaronson: The Superhuman Era in Quantum Computing Theory",
@@ -482,6 +493,19 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-14T02:13:43Z"
+  },
+  {
+   "id": "op-simon-willison-12140515",
+   "cat": "tech",
+   "h": "Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "src": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "t": "2026-12-14T05:15:23Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "tldr": "Willison argues that OpenAI's GPT-6.3 Astra is strong at video creation and 3D modeling, after testing it on 2D animation, a redesign of his Battle Drones game and a Blender video. He says it shows a dry sense of humor and a noticeable preferred aesthetic in game projects.",
+   "added": "2026-12-14T06:13:26Z"
   }
  ],
  "quote": {
@@ -492,9 +516,19 @@
  },
  "meter": {
   "level": 2,
-  "score": 31,
-  "delta": -2,
+  "score": 37,
+  "delta": 6,
   "moves": [
+   {
+    "d": 7,
+    "why": "Foreigners YANK $151 BILLION from Korean stocks, $112 BILLION from...",
+    "id": "reuters-asia-ai-trade-governments-step-in"
+   },
+   {
+    "d": 2,
+    "why": "Anthropic shares SLIP overnight as insiders' LOCKUP nears its end.....",
+    "id": "bbg-anthropic-shares-lockup-jitters"
+   },
    {
     "d": -1,
     "why": "Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief'...",
@@ -502,23 +536,20 @@
    }
   ],
   "contrib": {
-   "sciam-math-war-openai-anthropic": 0.5,
-   "mit-lean-check-openai-riemann": 0.1,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.2,
-   "physicstoday-theory-ai-existential-crisis": 2.4,
-   "abc-altman-albanese-no-evidence": 0.3,
-   "tc-anthropic-490k-users-want-safety": 0.3,
-   "fortune-kalibrate-ai-gas-prices-suit": 0.9,
-   "abc-raimondo-lutnick-china-laughing": 10.5,
-   "nyt-un-report-ai-child-harm": 0.8,
-   "cbs-amodei-extinction-much-lower-10pct": 4.6
+   "sciam-math-war-openai-anthropic": 0.4,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.1,
+   "physicstoday-theory-ai-existential-crisis": 2.0,
+   "abc-altman-albanese-no-evidence": 0.2,
+   "tc-anthropic-490k-users-want-safety": 0.2,
+   "fortune-kalibrate-ai-gas-prices-suit": 0.7,
+   "abc-raimondo-lutnick-china-laughing": 9.7,
+   "nyt-un-report-ai-child-harm": 0.6,
+   "cbs-amodei-extinction-much-lower-10pct": 3.5,
+   "reuters-asia-ai-trade-governments-step-in": 6.9,
+   "bbg-anthropic-shares-lockup-jitters": 2.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-07T06:12:29Z",
-    "s": 52
-   },
    {
     "t": "2026-12-07T07:14:01Z",
     "s": 45
@@ -1186,19 +1217,19 @@
    {
     "t": "2026-12-14T05:14:18Z",
     "s": 31
+   },
+   {
+    "t": "2026-12-14T06:13:11Z",
+    "s": 37
    }
   ],
-  "at": "2026-12-14T05:14:18Z",
+  "at": "2026-12-14T06:13:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 1,
+   "delta": 9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-07T06:12:29Z",
-     "s": 52
-    },
     {
      "t": "2026-12-07T07:14:01Z",
      "s": 45
@@ -1866,6 +1897,10 @@
     {
      "t": "2026-12-14T05:14:18Z",
      "s": 31
+    },
+    {
+     "t": "2026-12-14T06:13:11Z",
+     "s": 37
     }
    ],
    "drivers": [
@@ -1875,49 +1910,54 @@
      "text": "Raimondo on Lutnick's chip record: 'China's laughing at us'"
     },
     {
-     "d": 5,
-     "id": "cbs-amodei-extinction-much-lower-10pct",
-     "text": "Amodei: doom odds 'much lower' than 10%... 'need a speed limit'"
+     "d": 7,
+     "id": "reuters-asia-ai-trade-governments-step-in",
+     "text": "$151B out of Korea, $112B out of Taiwan... states prop up AI"
     },
     {
-     "d": -14,
+     "d": -8,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-altman-albanese-no-evidence": -0.1,
-   "abc-raimondo-lutnick-china-laughing": 0.1,
-   "aljazeera-grok-deepfakes-arab-women": -0.3,
+   "abc-raimondo-lutnick-china-laughing": -0.8,
+   "bbg-anthropic-shares-lockup-jitters": 2.3,
    "cbs-amodei-extinction-much-lower-10pct": -1.1,
-   "fortune-gptzero-ai-op-eds": -0.1,
+   "cbs-himes-subpoena-rubio-huang-memo": -0.1,
    "fortune-kalibrate-ai-gas-prices-suit": -0.2,
+   "mit-lean-check-openai-riemann": -0.1,
    "nyt-un-report-ai-child-harm": -0.2,
-   "physicstoday-theory-ai-existential-crisis": -0.3,
+   "physicstoday-theory-ai-existential-crisis": -0.4,
+   "reuters-asia-ai-trade-governments-step-in": 6.9,
+   "sciam-math-war-openai-anthropic": -0.1,
    "tc-anthropic-490k-users-want-safety": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": -1.2,
-   "abc-altman-albanese-no-evidence": 0.3,
-   "abc-raimondo-lutnick-china-laughing": 10.5,
-   "block-ruffing-bitcoin-curve-priority": -1.5,
-   "cbs-amodei-extinction-much-lower-10pct": 4.6,
-   "cbs-himes-subpoena-rubio-huang-memo": 0.2,
+   "abc-albanese-g20-ai-accelerant": -1.0,
+   "abc-altman-albanese-no-evidence": 0.2,
+   "abc-raimondo-lutnick-china-laughing": 9.7,
+   "bbg-anthropic-shares-lockup-jitters": 2.3,
+   "block-ruffing-bitcoin-curve-priority": -1.2,
+   "cbs-amodei-extinction-much-lower-10pct": 3.5,
+   "cbs-himes-subpoena-rubio-huang-memo": 0.1,
    "cnbc-incident-response-covid": -0.1,
-   "fortune-ai-debt-bonanza-drying-up": -0.6,
-   "fortune-kalibrate-ai-gas-prices-suit": 0.9,
+   "fortune-ai-debt-bonanza-drying-up": -0.5,
+   "fortune-kalibrate-ai-gas-prices-suit": 0.7,
    "mit-lean-check-openai-riemann": -1.6,
-   "nyt-jensen-huang-lookalike-contest": -0.8,
-   "nyt-un-report-ai-child-harm": 0.8,
+   "nyt-jensen-huang-lookalike-contest": -0.6,
+   "nyt-un-report-ai-child-harm": 0.6,
    "openai-abc-conjecture-preprint": -0.5,
-   "openai-erh-schanuel-batch": -0.7,
-   "physicstoday-theory-ai-existential-crisis": 2.4,
-   "sciam-math-war-openai-anthropic": -7.3,
-   "tc-anthropic-490k-users-want-safety": 0.3,
-   "tc-safety-insiders-encode-lawmakers": -0.6,
-   "tracebit-agents-play-nethack": -4.4
+   "openai-erh-schanuel-batch": -0.6,
+   "physicstoday-theory-ai-existential-crisis": 2.0,
+   "reuters-asia-ai-trade-governments-step-in": 6.9,
+   "sciam-math-war-openai-anthropic": -6.7,
+   "tc-anthropic-490k-users-want-safety": 0.2,
+   "tc-safety-insiders-encode-lawmakers": -0.5,
+   "tracebit-agents-play-nethack": -4.0
   }
  },
  "state": {
@@ -2068,21 +2108,21 @@
    ]
   },
   "crypto": {
-   "asOf": "23:12 ET",
+   "asOf": "01:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47349.0,
-     "chg": -1.18
+     "price": 47542.0,
+     "chg": -1.86
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1472.75,
-     "chg": 0.15
+     "price": 1485.43,
+     "chg": -0.17
     }
    ]
   },
@@ -2190,7 +2230,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "23:12 ET",
+   "asOf": "01:13 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
@@ -2226,8 +2266,8 @@
      "key": "pm:p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
-     "p": 57,
-     "chg": -6,
+     "p": 56,
+     "chg": -7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 50431
@@ -2236,5 +2276,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T06:18:00Z"
+ "next": "2026-12-14T07:18:00Z"
 }
