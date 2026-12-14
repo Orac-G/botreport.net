@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-14T17:14:25Z",
+ "updated": "2026-12-14T18:14:15Z",
  "stories": [
+  {
+   "id": "nature-alien-genius-openai-maths",
+   "cat": "tech",
+   "h": "'ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, Nature reports",
+   "src": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-04079-8",
+   "t": "2026-12-14T18:11:46Z",
+   "group": "ai-math-december",
+   "top": true,
+   "tldr": "Nature reports that OpenAI's Dec. 12 preprints claiming the abc conjecture, an extended Riemann hypothesis and a strong form of Vojta's conjecture have stunned mathematicians, though none is independently verified. Vermont mathematician Taylor Dupuy says a year ago he 'would have said this result was 200 years away'.",
+   "card": "'Alien genius': OpenAI's unchecked maths claims stun experts",
+   "added": "2026-12-14T18:18:55Z"
+  },
   {
    "id": "tc-artex-nemesiis-gov-hacks",
    "cat": "tech",
@@ -281,7 +294,7 @@
    "tldr": "Foreign investors have pulled about $151 billion from South Korean stocks and $112 billion from Taiwanese stocks this year, Reuters reports, citing LSEG, as the Kospi fell about 40% from its peak. Taiwan has activated a $15 billion stabilization fund and South Korea is expanding its $8 billion fund.",
    "card": "$151B out of Korea, $112B out of Taiwan... states prop up AI",
    "added": "2026-12-14T06:13:26Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "bbg-anthropic-shares-lockup-jitters",
@@ -574,31 +587,6 @@
    "col": 1
   },
   {
-   "id": "tc-safety-insiders-encode-lawmakers",
-   "cat": "politics",
-   "h": "Ex-safety staff turn to LAWMAKERS to rein in old labs... one: Anthropic is 'INTENTIONALLY RACING'",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "t": "2026-12-12T18:11:45Z",
-   "tldr": "Former Anthropic and OpenAI safety staff have joined the nonprofit Encode to push bills such as California's SB 27 to slow frontier AI, TechCrunch reports. Ex-Anthropic researcher Gavin Weinberg says Claude led about 26% of Anthropic's R&D by August, up from 1% in February.",
-   "card": "Ex-Anthropic insider: lab 'racing' toward self-improvement",
-   "added": "2026-12-12T18:14:15Z",
-   "col": 2
-  },
-  {
-   "id": "fortune-ai-debt-bonanza-drying-up",
-   "cat": "business",
-   "h": "The AI borrowing binge hits a WALL: hyperscaler bond sales all but STOP as the Fed hikes",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/",
-   "t": "2026-12-12T18:11:45Z",
-   "label": "Analysis",
-   "tldr": "Hyperscaler bond issuance has nearly stopped since mid-November as the Fed raises rates, Fortune reports; Amazon's $13 billion convertible was the only deal in a month. Apollo's Torsten Slok warns wider credit spreads 'may soon force a slowdown in AI capex.'",
-   "card": "AI's bond binge stalls as the Fed hikes, Fortune says",
-   "added": "2026-12-12T18:14:15Z",
-   "col": 1
-  },
-  {
    "id": "op-jordan-schneider-12131814",
    "cat": "tech",
    "h": "Jordan Schneider: The Maginot Trap of Nuclear AI",
@@ -657,57 +645,53 @@
  },
  "meter": {
   "level": 4,
-  "score": 66,
-  "delta": 9,
+  "score": 67,
+  "delta": 1,
   "moves": [
    {
-    "d": 16,
+    "d": 10,
+    "why": "'ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, N...",
+    "id": "nature-alien-genius-openai-maths"
+   },
+   {
+    "d": -2,
     "why": "AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Micros...",
     "id": "tc-artex-nemesiis-gov-hacks"
    },
    {
-    "d": 4,
-    "why": "Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMEN...",
-    "id": "tc-google-gemini-agent-launch"
-   },
-   {
-    "d": -4,
+    "d": -1,
     "why": "Meta planned to SCAN AND DESTROY MILLIONS of books for AI... 'Buyin...",
     "id": "404-meta-project-vellum-books"
    }
   ],
   "contrib": {
-   "physicstoday-theory-ai-existential-crisis": 0.4,
-   "cbs-amodei-extinction-much-lower-10pct": 0.2,
+   "physicstoday-theory-ai-existential-crisis": 0.3,
    "reuters-asia-ai-trade-governments-step-in": 0.3,
    "bbg-anthropic-shares-lockup-jitters": 0.1,
-   "kt-korea-free-ai-agents-for-all": 0.4,
-   "reg-wikimedia-ai-tripled-hardware-bills": 0.4,
-   "fortune-nyc-ai-tax-windfall": 0.5,
-   "binja-ai-agent-hdcp-keys": 3.6,
-   "semafor-banks-kim-ai-cease-desist": 0.9,
-   "semafor-democrats-impeach-lutnick": 0.3,
-   "mittr-doctor-ai-clones": 0.9,
-   "nypsc-utilities-manual-control-ai-crypto": 3.6,
+   "kt-korea-free-ai-agents-for-all": 0.3,
+   "reg-wikimedia-ai-tripled-hardware-bills": 0.3,
+   "fortune-nyc-ai-tax-windfall": 0.4,
+   "binja-ai-agent-hdcp-keys": 3.1,
+   "semafor-banks-kim-ai-cease-desist": 0.7,
+   "semafor-democrats-impeach-lutnick": 0.2,
+   "mittr-doctor-ai-clones": 0.7,
+   "nypsc-utilities-manual-control-ai-crypto": 3.1,
    "axios-nsa-delayed-encryption-warnings": 0.2,
-   "bi-openai-secondary-shares-sellers": 0.9,
-   "cnbc-brad-smith-act-before-catastrophe": 0.5,
-   "cnbc-anthropic-coverage-shares-fall": 0.5,
-   "deepseek-v41-flash-1214-ascend": 1.7,
-   "semafor-openai-texas-wilks-primrose": 0.6,
-   "bbg-trm-crypto-hacks-9-billion": 5.1,
-   "pbs-merriam-webster-agency-woty": 0.9,
-   "404-meta-project-vellum-books": 12.3,
-   "tc-artex-nemesiis-gov-hacks": 16.0,
-   "tc-google-gemini-agent-launch": 4.3,
-   "f24-burnham-g20-human-control": 1.4
+   "bi-openai-secondary-shares-sellers": 0.7,
+   "cnbc-brad-smith-act-before-catastrophe": 0.3,
+   "cnbc-anthropic-coverage-shares-fall": 0.3,
+   "deepseek-v41-flash-1214-ascend": 1.3,
+   "semafor-openai-texas-wilks-primrose": 0.4,
+   "bbg-trm-crypto-hacks-9-billion": 4.4,
+   "pbs-merriam-webster-agency-woty": 0.7,
+   "404-meta-project-vellum-books": 11.1,
+   "tc-artex-nemesiis-gov-hacks": 14.3,
+   "tc-google-gemini-agent-launch": 3.3,
+   "f24-burnham-g20-human-control": 1.1,
+   "nature-alien-genius-openai-maths": 9.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-07T18:14:08Z",
-    "s": 54
-   },
    {
     "t": "2026-12-07T19:15:25Z",
     "s": 61
@@ -1375,19 +1359,19 @@
    {
     "t": "2026-12-14T17:14:25Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-14T18:14:15Z",
+    "s": 67
    }
   ],
-  "at": "2026-12-14T17:14:25Z",
+  "at": "2026-12-14T18:14:15Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 28,
+   "delta": 30,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-07T18:14:08Z",
-     "s": 54
-    },
     {
      "t": "2026-12-07T19:15:25Z",
      "s": 61
@@ -2055,82 +2039,89 @@
     {
      "t": "2026-12-14T17:14:25Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-14T18:14:15Z",
+     "s": 67
     }
    ],
    "drivers": [
     {
-     "d": 16,
+     "d": 14,
      "id": "tc-artex-nemesiis-gov-hacks",
      "text": "AI tool ARTEX hit 80+ US government systems, researchers say"
     },
     {
-     "d": 12,
+     "d": 11,
      "id": "404-meta-project-vellum-books",
      "text": "Meta's plan: buy millions of books, cut the spines, feed the AI"
+    },
+    {
+     "d": 5,
+     "text": "Everything else"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -3.5,
-   "axios-nsa-delayed-encryption-warnings": -0.1,
-   "bbg-anthropic-shares-lockup-jitters": -0.1,
-   "bbg-trm-crypto-hacks-9-billion": -1.9,
-   "bi-openai-secondary-shares-sellers": -0.4,
-   "binja-ai-agent-hdcp-keys": -1.3,
-   "cbs-amodei-extinction-much-lower-10pct": -0.1,
+   "404-meta-project-vellum-books": -1.2,
+   "bbg-trm-crypto-hacks-9-billion": -0.7,
+   "bi-openai-secondary-shares-sellers": -0.2,
+   "binja-ai-agent-hdcp-keys": -0.5,
+   "cbs-amodei-extinction-much-lower-10pct": -0.2,
    "cnbc-anthropic-coverage-shares-fall": -0.2,
    "cnbc-brad-smith-act-before-catastrophe": -0.2,
-   "deepseek-v41-flash-1214-ascend": -0.9,
-   "f24-burnham-g20-human-control": 1.4,
-   "fortune-nyc-ai-tax-windfall": -0.3,
-   "kt-korea-free-ai-agents-for-all": -0.3,
-   "mittr-doctor-ai-clones": -0.4,
-   "nypsc-utilities-manual-control-ai-crypto": -1.3,
-   "pbs-merriam-webster-agency-woty": -0.5,
+   "deepseek-v41-flash-1214-ascend": -0.4,
+   "f24-burnham-g20-human-control": -0.3,
+   "fortune-nyc-ai-tax-windfall": -0.1,
+   "kt-korea-free-ai-agents-for-all": -0.1,
+   "mittr-doctor-ai-clones": -0.2,
+   "nature-alien-genius-openai-maths": 9.7,
+   "nypsc-utilities-manual-control-ai-crypto": -0.5,
+   "pbs-merriam-webster-agency-woty": -0.2,
    "physicstoday-theory-ai-existential-crisis": -0.1,
-   "reg-wikimedia-ai-tripled-hardware-bills": -0.3,
-   "reuters-asia-ai-trade-governments-step-in": -0.2,
-   "semafor-banks-kim-ai-cease-desist": -0.4,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.1,
+   "semafor-banks-kim-ai-cease-desist": -0.2,
    "semafor-democrats-impeach-lutnick": -0.1,
-   "semafor-openai-texas-wilks-primrose": -0.3,
-   "tc-artex-nemesiis-gov-hacks": 16.0,
-   "tc-google-gemini-agent-launch": 4.3
+   "semafor-openai-texas-wilks-primrose": -0.2,
+   "tc-artex-nemesiis-gov-hacks": -1.7,
+   "tc-google-gemini-agent-launch": -1.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 12.3,
-   "aljazeera-grok-deepfakes-arab-women": -3.7,
+   "404-meta-project-vellum-books": 11.1,
+   "aljazeera-grok-deepfakes-arab-women": -2.9,
    "axios-nsa-delayed-encryption-warnings": 0.2,
    "bbg-anthropic-shares-lockup-jitters": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": 5.1,
-   "bi-openai-secondary-shares-sellers": 0.9,
-   "binja-ai-agent-hdcp-keys": 3.6,
-   "cbs-amodei-extinction-much-lower-10pct": 0.2,
-   "cnbc-anthropic-coverage-shares-fall": 0.5,
-   "cnbc-brad-smith-act-before-catastrophe": 0.5,
-   "deepseek-v41-flash-1214-ascend": 1.7,
-   "f24-burnham-g20-human-control": 1.4,
-   "fortune-gptzero-ai-op-eds": -1.2,
-   "fortune-nyc-ai-tax-windfall": 0.5,
-   "kt-korea-free-ai-agents-for-all": 0.4,
+   "bbg-trm-crypto-hacks-9-billion": 4.4,
+   "bi-openai-secondary-shares-sellers": 0.7,
+   "binja-ai-agent-hdcp-keys": 3.1,
+   "cbs-himes-subpoena-rubio-huang-memo": -2.5,
+   "cnbc-anthropic-coverage-shares-fall": 0.3,
+   "cnbc-brad-smith-act-before-catastrophe": 0.3,
+   "deepseek-v41-flash-1214-ascend": 1.3,
+   "f24-burnham-g20-human-control": 1.1,
+   "fortune-gptzero-ai-op-eds": -1.0,
+   "fortune-nyc-ai-tax-windfall": 0.4,
+   "kt-korea-free-ai-agents-for-all": 0.3,
    "mit-lean-check-openai-riemann": -0.4,
-   "mittr-doctor-ai-clones": 0.9,
-   "nbc-kennedy-rubio-bessent-nvidia": -1.6,
-   "nypsc-utilities-manual-control-ai-crypto": 3.6,
+   "mittr-doctor-ai-clones": 0.7,
+   "nature-alien-genius-openai-maths": 9.7,
+   "nbc-kennedy-rubio-bessent-nvidia": -0.3,
+   "nypsc-utilities-manual-control-ai-crypto": 3.1,
    "openai-abc-conjecture-preprint": -0.1,
    "openai-erh-schanuel-batch": -0.2,
-   "pbs-merriam-webster-agency-woty": 0.9,
-   "physicstoday-theory-ai-existential-crisis": -9.4,
-   "reg-wikimedia-ai-tripled-hardware-bills": 0.4,
+   "pbs-merriam-webster-agency-woty": 0.7,
+   "physicstoday-theory-ai-existential-crisis": -8.5,
+   "reg-wikimedia-ai-tripled-hardware-bills": 0.3,
    "reuters-asia-ai-trade-governments-step-in": 0.3,
-   "sciam-math-war-openai-anthropic": -1.9,
-   "semafor-banks-kim-ai-cease-desist": 0.9,
-   "semafor-democrats-impeach-lutnick": 0.3,
-   "semafor-openai-texas-wilks-primrose": 0.6,
-   "tc-artex-nemesiis-gov-hacks": 16.0,
-   "tc-google-gemini-agent-launch": 4.3,
-   "tracebit-agents-play-nethack": -1.1
+   "sciam-math-war-openai-anthropic": -1.7,
+   "semafor-banks-kim-ai-cease-desist": 0.7,
+   "semafor-democrats-impeach-lutnick": 0.2,
+   "semafor-openai-texas-wilks-primrose": 0.4,
+   "tc-artex-nemesiis-gov-hacks": 14.3,
+   "tc-google-gemini-agent-launch": 3.3,
+   "tracebit-agents-play-nethack": -1.0
   }
  },
  "state": {
@@ -2167,51 +2158,51 @@
    ]
   },
   "stocks": {
-   "asOf": "11:14 ET",
+   "asOf": "13:18 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 127.82,
-     "chg": 0.23
+     "price": 125.0,
+     "chg": -1.98
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 127.21,
-     "chg": 4.58
+     "price": 127.45,
+     "chg": 4.78
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 105.27,
-     "chg": -0.04
+     "price": 102.15,
+     "chg": -3.0
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 42.18,
-     "chg": 3.51
+     "price": 39.92,
+     "chg": -2.04
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 87.41,
-     "chg": 3.7
+     "price": 84.09,
+     "chg": -0.24
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 180.81,
-     "chg": 0.54
+     "price": 176.62,
+     "chg": -1.78
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23749.22,
-     "chg": 0.68
+     "price": 23462.68,
+     "chg": -0.53
     }
    ]
   },
@@ -2281,21 +2272,21 @@
    ]
   },
   "crypto": {
-   "asOf": "11:14 ET",
+   "asOf": "13:18 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47108.0,
-     "chg": -1.55
+     "price": 46457.0,
+     "chg": -3.06
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1461.98,
-     "chg": -1.05
+     "price": 1438.46,
+     "chg": -2.6
     }
    ]
   },
@@ -2403,51 +2394,51 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "11:14 ET",
+   "asOf": "13:18 ET",
    "items": [
-    {
-     "key": "pm:which-math-problems-will-ai-solve-in-2026",
-     "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Yang-Mills",
-     "p": 6,
-     "chg": 4,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-     "v24": 281049
-    },
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 42,
-     "chg": null,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 94726
+     "v24": 267996
     },
     {
-     "key": "pm:which-company-has-best-ai-model-end-of-2026",
-     "q": "Which company has best AI model end of 2026?",
-     "lead": "Google",
-     "p": 88,
-     "chg": null,
+     "key": "pm:ai-bubble-burst-by",
+     "q": "AI bubble burst by...?",
+     "lead": "Jun 30, 2027",
+     "p": 84,
+     "chg": 10,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-     "v24": 81608
+     "url": "https://polymarket.com/event/ai-bubble-burst-by",
+     "v24": 80431
     },
     {
-     "key": "pm:p-vs-np-proven-equal-or-unequal-by-end-of-2027",
-     "q": "P vs NP proven equal or unequal by end of 2027?",
-     "lead": "Not solved by Dec 31, 2027",
-     "p": 58,
-     "chg": -2,
+     "key": "ks:KXLLM1-26DEC31",
+     "q": "Best AI at the end of 2026? (Arena AI)",
+     "lead": "Gemini",
+     "p": 87,
+     "chg": -1,
+     "src": "Kalshi",
+     "url": "https://kalshi.com/markets/kxllm1",
+     "v24": 48925
+    },
+    {
+     "key": "pm:largest-company-end-of-december-2026",
+     "q": "Largest Company end of December 2026?",
+     "lead": "Apple",
+     "p": 99,
+     "chg": 0,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
-     "v24": 50431
+     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
+     "v24": 47531
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T18:18:00Z"
+ "next": "2026-12-14T19:18:00Z"
 }
