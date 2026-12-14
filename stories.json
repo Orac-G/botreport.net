@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-14T14:13:54Z",
+ "updated": "2026-12-14T15:13:52Z",
  "stories": [
+  {
+   "id": "pbs-merriam-webster-agency-woty",
+   "cat": "quirky",
+   "h": "Merriam-Webster's word of the year is 'AGENCY'... in a year when AI DOOM had some people STOCKPILING FOOD",
+   "src": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/nation/in-an-era-of-ascending-ai-agency-is-merriam-websters-word-of-the-year",
+   "t": "2026-12-14T15:11:52Z",
+   "tldr": "Merriam-Webster named \"agency\" its 2026 word of the year on Monday, after a year of AI doomsday scenarios that prompted some people to stockpile food, water and generators, PBS NewsHour reports. Editor at large Peter Sokolowski said the word \"captures both fresh anxieties, and it contains a new resolve.\"",
+   "col": 1,
+   "card": "Word of the year: 'agency', after a year of AI doom stockpiling",
+   "added": "2026-12-14T15:13:59Z"
+  },
   {
    "id": "bbg-trm-crypto-hacks-9-billion",
    "cat": "tech",
@@ -27,7 +39,7 @@
    "added": "2026-12-14T13:13:36Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50889013",
-    "comments": 213
+    "comments": 344
    }
   },
   {
@@ -174,7 +186,7 @@
    "added": "2026-12-14T08:13:38Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50869724",
-    "comments": 218
+    "comments": 221
    }
   },
   {
@@ -562,31 +574,6 @@
    "added": "2026-12-12T15:13:42Z"
   },
   {
-   "id": "axios-vance-anti-ai-revolution",
-   "cat": "politics",
-   "h": "Vance tells the world's most powerful CEOs to SHARE the prosperity... his prepared warning: or risk a 'REVOLUTION'",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
-   "t": "2026-12-12T14:11:58Z",
-   "red": true,
-   "tldr": "Vice President Vance will tell an audience of the world's most powerful CEOs in Miami on Saturday that they must share AI gains with their workers or risk a \"revolution\" against American wealth and power, Axios reports.",
-   "card": "Vance to CEOs: share AI gains or risk a 'revolution'",
-   "added": "2026-12-12T14:14:04Z",
-   "col": 1
-  },
-  {
-   "id": "op-scott-aaronson-12131415",
-   "cat": "tech",
-   "h": "Scott Aaronson: The Superhuman Era in Quantum Computing Theory",
-   "src": "Shtetl-Optimized",
-   "url": "https://scottaaronson.blog/?p=10487",
-   "t": "2026-12-13T14:15:11Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-13T14:15:21Z"
-  },
-  {
    "id": "op-jordan-schneider-12131814",
    "cat": "tech",
    "h": "Jordan Schneider: The Maginot Trap of Nuclear AI",
@@ -623,6 +610,18 @@
    "col": 0,
    "tldr": "Willison argues that OpenAI's GPT-6.3 Astra is strong at video creation and 3D modeling, after testing it on 2D animation, a redesign of his Battle Drones game and a Blender video. He says it shows a dry sense of humor and a noticeable preferred aesthetic in game projects.",
    "added": "2026-12-14T06:13:26Z"
+  },
+  {
+   "id": "op-nathan-lambert-12141416",
+   "cat": "tech",
+   "h": "Nathan Lambert: Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+   "src": "Interconnects",
+   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "t": "2026-12-14T14:16:04Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-14T15:13:59Z"
   }
  ],
  "quote": {
@@ -633,57 +632,49 @@
  },
  "meter": {
   "level": 3,
-  "score": 54,
+  "score": 51,
   "delta": -3,
   "moves": [
    {
-    "d": 9,
-    "why": "Record year for crypto thieves: nearly $9 BILLION stolen as AI spee...",
-    "id": "bbg-trm-crypto-hacks-9-billion"
-   },
-   {
-    "d": -7,
-    "why": "'China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHI...",
-    "id": "abc-raimondo-lutnick-china-laughing"
+    "d": 2,
+    "why": "Merriam-Webster's word of the year is 'AGENCY'... in a year when AI...",
+    "id": "pbs-merriam-webster-agency-woty"
    },
    {
     "d": -1,
     "why": "DeepSeek drops a free 763-BILLION-parameter model... trained partly...",
     "id": "deepseek-v41-flash-1214-ascend"
+   },
+   {
+    "d": -1,
+    "why": "Record year for crypto thieves: nearly $9 BILLION stolen as AI spee...",
+    "id": "bbg-trm-crypto-hacks-9-billion"
    }
   ],
   "contrib": {
    "physicstoday-theory-ai-existential-crisis": 0.6,
-   "nyt-un-report-ai-child-harm": 0.1,
    "cbs-amodei-extinction-much-lower-10pct": 0.4,
-   "reuters-asia-ai-trade-governments-step-in": 0.9,
-   "bbg-anthropic-shares-lockup-jitters": 0.3,
-   "kt-korea-free-ai-agents-for-all": 1.1,
-   "reg-wikimedia-ai-tripled-hardware-bills": 1.1,
-   "fortune-nyc-ai-tax-windfall": 1.4,
-   "binja-ai-agent-hdcp-keys": 6.5,
-   "semafor-banks-kim-ai-cease-desist": 2.2,
-   "semafor-democrats-impeach-lutnick": 0.7,
-   "mittr-doctor-ai-clones": 2.2,
-   "nypsc-utilities-manual-control-ai-crypto": 6.5,
+   "reuters-asia-ai-trade-governments-step-in": 0.7,
+   "bbg-anthropic-shares-lockup-jitters": 0.2,
+   "kt-korea-free-ai-agents-for-all": 0.9,
+   "reg-wikimedia-ai-tripled-hardware-bills": 0.9,
+   "fortune-nyc-ai-tax-windfall": 1.1,
+   "binja-ai-agent-hdcp-keys": 6.0,
+   "semafor-banks-kim-ai-cease-desist": 1.8,
+   "semafor-democrats-impeach-lutnick": 0.6,
+   "mittr-doctor-ai-clones": 1.8,
+   "nypsc-utilities-manual-control-ai-crypto": 6.1,
    "axios-nsa-delayed-encryption-warnings": 0.5,
-   "bi-openai-secondary-shares-sellers": 2.2,
-   "cnbc-brad-smith-act-before-catastrophe": 1.2,
-   "cnbc-anthropic-coverage-shares-fall": 1.2,
-   "deepseek-v41-flash-1214-ascend": 4.4,
-   "semafor-openai-texas-wilks-primrose": 1.5,
-   "bbg-trm-crypto-hacks-9-billion": 9.2
+   "bi-openai-secondary-shares-sellers": 1.8,
+   "cnbc-brad-smith-act-before-catastrophe": 1.0,
+   "cnbc-anthropic-coverage-shares-fall": 1.0,
+   "deepseek-v41-flash-1214-ascend": 3.6,
+   "semafor-openai-texas-wilks-primrose": 1.2,
+   "bbg-trm-crypto-hacks-9-billion": 8.6,
+   "pbs-merriam-webster-agency-woty": 1.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-07T14:14:01Z",
-    "s": 63
-   },
-   {
-    "t": "2026-12-07T15:13:35Z",
-    "s": 60
-   },
    {
     "t": "2026-12-07T16:13:44Z",
     "s": 60
@@ -1351,23 +1342,19 @@
    {
     "t": "2026-12-14T14:13:54Z",
     "s": 54
+   },
+   {
+    "t": "2026-12-14T15:13:52Z",
+    "s": 51
    }
   ],
-  "at": "2026-12-14T14:13:54Z",
+  "at": "2026-12-14T15:13:52Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 20,
+   "delta": 8,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-07T14:14:01Z",
-     "s": 63
-    },
-    {
-     "t": "2026-12-07T15:13:35Z",
-     "s": 60
-    },
     {
      "t": "2026-12-07T16:13:44Z",
      "s": 60
@@ -2035,6 +2022,10 @@
     {
      "t": "2026-12-14T14:13:54Z",
      "s": 54
+    },
+    {
+     "t": "2026-12-14T15:13:52Z",
+     "s": 51
     }
    ],
    "drivers": [
@@ -2045,22 +2036,20 @@
     },
     {
      "d": 6,
-     "id": "binja-ai-agent-hdcp-keys",
-     "text": "Researcher: my AI agent cracked 12 HDMI keys from 303 monitors"
+     "id": "nypsc-utilities-manual-control-ai-crypto",
+     "text": "New York tells utilities: plan to run control systems by hand"
     },
     {
-     "d": 5,
-     "text": "Everything else"
+     "d": -7,
+     "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-raimondo-lutnick-china-laughing": -7.1,
-   "axios-nsa-delayed-encryption-warnings": -0.2,
-   "bbg-trm-crypto-hacks-9-billion": 9.2,
+   "bbg-anthropic-shares-lockup-jitters": -0.1,
+   "bbg-trm-crypto-hacks-9-billion": -0.6,
    "bi-openai-secondary-shares-sellers": -0.4,
-   "binja-ai-agent-hdcp-keys": -0.4,
-   "cbs-amodei-extinction-much-lower-10pct": -0.1,
+   "binja-ai-agent-hdcp-keys": -0.5,
    "cnbc-anthropic-coverage-shares-fall": -0.2,
    "cnbc-brad-smith-act-before-catastrophe": -0.2,
    "deepseek-v41-flash-1214-ascend": -0.8,
@@ -2068,45 +2057,46 @@
    "kt-korea-free-ai-agents-for-all": -0.2,
    "mittr-doctor-ai-clones": -0.4,
    "nypsc-utilities-manual-control-ai-crypto": -0.4,
-   "physicstoday-theory-ai-existential-crisis": -0.1,
+   "nyt-un-report-ai-child-harm": -0.1,
+   "pbs-merriam-webster-agency-woty": 1.9,
    "reg-wikimedia-ai-tripled-hardware-bills": -0.2,
-   "reuters-asia-ai-trade-governments-step-in": -0.1,
+   "reuters-asia-ai-trade-governments-step-in": -0.2,
    "semafor-banks-kim-ai-cease-desist": -0.4,
-   "semafor-democrats-impeach-lutnick": -0.2,
-   "semafor-openai-texas-wilks-primrose": -0.2
+   "semafor-democrats-impeach-lutnick": -0.1,
+   "semafor-openai-texas-wilks-primrose": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": -0.2,
-   "aljazeera-grok-deepfakes-arab-women": -7.6,
+   "abc-albanese-g20-ai-accelerant": -0.1,
+   "aljazeera-grok-deepfakes-arab-women": -5.5,
    "axios-nsa-delayed-encryption-warnings": 0.5,
-   "bbg-anthropic-shares-lockup-jitters": 0.3,
-   "bbg-trm-crypto-hacks-9-billion": 9.2,
-   "bi-openai-secondary-shares-sellers": 2.2,
-   "binja-ai-agent-hdcp-keys": 6.5,
+   "bbg-anthropic-shares-lockup-jitters": 0.2,
+   "bbg-trm-crypto-hacks-9-billion": 8.6,
+   "bi-openai-secondary-shares-sellers": 1.8,
+   "binja-ai-agent-hdcp-keys": 6.0,
    "cbs-amodei-extinction-much-lower-10pct": 0.4,
-   "cnbc-anthropic-coverage-shares-fall": 1.2,
-   "cnbc-brad-smith-act-before-catastrophe": 1.2,
-   "deepseek-v41-flash-1214-ascend": 4.4,
-   "fortune-gptzero-ai-op-eds": -2.5,
-   "fortune-nyc-ai-tax-windfall": 1.4,
-   "kt-korea-free-ai-agents-for-all": 1.1,
-   "mit-lean-check-openai-riemann": -0.6,
-   "mittr-doctor-ai-clones": 2.2,
-   "nypsc-utilities-manual-control-ai-crypto": 6.5,
-   "nyt-jensen-huang-lookalike-contest": -0.1,
-   "nyt-un-report-ai-child-harm": 0.1,
+   "cnbc-anthropic-coverage-shares-fall": 1.0,
+   "cnbc-brad-smith-act-before-catastrophe": 1.0,
+   "deepseek-v41-flash-1214-ascend": 3.6,
+   "fortune-gptzero-ai-op-eds": -1.8,
+   "fortune-nyc-ai-tax-windfall": 1.1,
+   "kt-korea-free-ai-agents-for-all": 0.9,
+   "mit-lean-check-openai-riemann": -0.5,
+   "mittr-doctor-ai-clones": 1.8,
+   "nbc-kennedy-rubio-bessent-nvidia": -2.3,
+   "nypsc-utilities-manual-control-ai-crypto": 6.1,
    "openai-abc-conjecture-preprint": -0.2,
-   "openai-erh-schanuel-batch": -0.3,
-   "physicstoday-theory-ai-existential-crisis": 0.6,
-   "reg-wikimedia-ai-tripled-hardware-bills": 1.1,
-   "reuters-asia-ai-trade-governments-step-in": 0.9,
-   "sciam-math-war-openai-anthropic": -2.8,
-   "semafor-banks-kim-ai-cease-desist": 2.2,
-   "semafor-democrats-impeach-lutnick": 0.7,
-   "semafor-openai-texas-wilks-primrose": 1.5,
-   "tracebit-agents-play-nethack": -1.6
+   "openai-erh-schanuel-batch": -0.2,
+   "pbs-merriam-webster-agency-woty": 1.9,
+   "physicstoday-theory-ai-existential-crisis": -11.1,
+   "reg-wikimedia-ai-tripled-hardware-bills": 0.9,
+   "reuters-asia-ai-trade-governments-step-in": 0.7,
+   "sciam-math-war-openai-anthropic": -2.3,
+   "semafor-banks-kim-ai-cease-desist": 1.8,
+   "semafor-democrats-impeach-lutnick": 0.6,
+   "semafor-openai-texas-wilks-primrose": 1.2,
+   "tracebit-agents-play-nethack": -1.3
   }
  },
  "state": {
@@ -2425,5 +2415,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T15:18:00Z"
+ "next": "2026-12-14T16:18:00Z"
 }
