@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-14T21:13:55Z",
+ "updated": "2026-12-14T22:14:17Z",
  "stories": [
+  {
+   "id": "sec-cloudflare-86b-mystery-ai-lab",
+   "cat": "business",
+   "h": "Cloudflare's $8.6 BILLION mystery client: an unnamed 'leading U.S.-based AI company' rents its CPUs for SEVEN YEARS",
+   "src": "Cloudflare (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+   "t": "2026-12-14T22:11:36Z",
+   "tldr": "Cloudflare says it signed a seven-year agreement worth more than $8.6 billion with an unnamed \"leading U.S.-based AI company,\" including a $7.9 billion contract for CPU compute, according to its SEC filing. It expects about $2.3 billion in extra capital spending, with capacity arriving from mid-2027.",
+   "card": "Cloudflare's $8.6 billion deal with an unnamed AI lab",
+   "col": 1,
+   "added": "2026-12-14T22:14:30Z"
+  },
+  {
+   "id": "kodiak-driverless-ikea-daily-texas",
+   "cat": "tech",
+   "h": "NOBODY IN THE CAB: Kodiak's robot semis now haul IKEA freight Dallas to Houston EVERY DAY",
+   "src": "Kodiak AI",
+   "label": "Company claim",
+   "url": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea",
+   "t": "2026-12-14T22:11:36Z",
+   "tldr": "Kodiak AI says it now runs driverless long-haul trucks for IKEA every day between Dallas and Houston \"without a human inside the cab,\" after a first run on Dec. 5. It says four years of testing on the lane covered nearly 1,400 loads and more than 800,000 miles.",
+   "card": "Kodiak's robot semis now haul IKEA freight with no one aboard",
+   "col": 0,
+   "img": {
+    "src": "img/kodiak-truck.jpg",
+    "alt": "A red Kodiak self-driving truck parked on a street, pictured in 2023",
+    "credit": "Votpuske / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kodiak_Robotics_self-driving_truck_01.jpg"
+   },
+   "added": "2026-12-14T22:14:30Z"
+  },
   {
    "id": "cnbc-oracle-q2-backlog-shrinks",
    "cat": "business",
@@ -599,36 +630,6 @@
    "col": 1
   },
   {
-   "id": "abc-albanese-g20-ai-accelerant",
-   "cat": "politics",
-   "h": "Albanese to AI's bosses at the G20: be 'A SOLUTION, NOT AN ACCELERANT' to the HACKING WAVE",
-   "src": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
-   "t": "2026-12-13T02:11:00Z",
-   "group": "ai-hacks",
-   "tldr": "Australian PM Anthony Albanese, landing in Miami for the G20, said AI companies must \"be a solution, not an accelerant\" to a global hacking wave, ABC News reports. He will meet Amodei, Altman and Pichai and push for access to their frontier models to detect hacks.",
-   "card": "Albanese to AI's bosses: 'a solution, not an accelerant'",
-   "added": "2026-12-13T02:13:13Z",
-   "col": 0
-  },
-  {
-   "id": "mit-lean-check-openai-riemann",
-   "cat": "tech",
-   "h": "OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'",
-   "src": "MIT Mathematics (verification report)",
-   "url": "https://math.mit.edu/~drew/erh/",
-   "t": "2026-12-13T00:11:47Z",
-   "group": "ai-math-december",
-   "tldr": "An independent verification report on MIT's mathematics site says OpenAI's Lean files for its Riemann hypothesis results, 199,784 lines across 1,081 modules, pass every check using only Lean's standard axioms. The report says whether the Lean statements match what the papers claim is a separate question it does not settle.",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50870672",
-    "comments": 144
-   },
-   "col": 1,
-   "card": "OpenAI's Riemann proofs pass every Lean check in a rebuild",
-   "added": "2026-12-13T00:14:40Z"
-  },
-  {
    "id": "nyt-jensen-huang-lookalike-contest",
    "cat": "quirky",
    "h": "San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize",
@@ -699,56 +700,58 @@
  },
  "meter": {
   "level": 4,
-  "score": 68,
-  "delta": -2,
+  "score": 67,
+  "delta": -1,
   "moves": [
    {
+    "d": 4,
+    "why": "NOBODY IN THE CAB: Kodiak's robot semis now haul IKEA freight Dalla...",
+    "id": "kodiak-driverless-ikea-daily-texas"
+   },
+   {
     "d": 1,
-    "why": "Oracle beats, jumps 6% after hours... but its AI BACKLOG SHRINKS fo...",
-    "id": "cnbc-oracle-q2-backlog-shrinks"
+    "why": "Cloudflare's $8.6 BILLION mystery client: an unnamed 'leading U.S.-...",
+    "id": "sec-cloudflare-86b-mystery-ai-lab"
+   },
+   {
+    "d": -1,
+    "why": "'I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's...",
+    "id": "sciam-anthropic-41-proofs-verified"
    }
   ],
   "contrib": {
-   "kt-korea-free-ai-agents-for-all": 0.2,
-   "reg-wikimedia-ai-tripled-hardware-bills": 0.2,
    "fortune-nyc-ai-tax-windfall": 0.2,
-   "binja-ai-agent-hdcp-keys": 2.1,
+   "binja-ai-agent-hdcp-keys": 1.9,
    "semafor-banks-kim-ai-cease-desist": 0.3,
-   "fortune-amodei-dont-know-how-they-work": 2.6,
+   "fortune-amodei-dont-know-how-they-work": 2.1,
    "tc-perplexity-35b-nvidia": 0.3,
    "mittr-doctor-ai-clones": 0.3,
-   "nypsc-utilities-manual-control-ai-crypto": 2.1,
+   "nypsc-utilities-manual-control-ai-crypto": 1.9,
    "axios-nsa-delayed-encryption-warnings": 0.1,
    "bi-openai-secondary-shares-sellers": 0.3,
-   "cnbc-brad-smith-act-before-catastrophe": 0.2,
-   "cnbc-anthropic-coverage-shares-fall": 0.2,
-   "deepseek-v41-flash-1214-ascend": 0.6,
+   "cnbc-brad-smith-act-before-catastrophe": 0.1,
+   "cnbc-anthropic-coverage-shares-fall": 0.1,
+   "deepseek-v41-flash-1214-ascend": 0.5,
    "semafor-openai-texas-wilks-primrose": 0.2,
-   "bbg-trm-crypto-hacks-9-billion": 3.0,
+   "bbg-trm-crypto-hacks-9-billion": 2.8,
    "pbs-merriam-webster-agency-woty": 0.3,
-   "404-meta-project-vellum-books": 9.3,
-   "tc-artex-nemesiis-gov-hacks": 6.0,
-   "tc-google-gemini-agent-launch": 1.6,
-   "f24-burnham-g20-human-control": 0.5,
-   "sciam-anthropic-41-proofs-verified": 8.5,
-   "nature-alien-genius-openai-maths": 1.7,
-   "cnbc-texas-audit-184gw-data-centres": 5.4,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.9,
-   "openai-skydive-computer-use": 2.6,
-   "politico-stubb-ai-catastrophe-6-months": 6.0,
-   "cma-meta-whatsapp-ai-rivals-interim": 1.1,
-   "cnbc-oracle-q2-backlog-shrinks": 1.4
+   "404-meta-project-vellum-books": 9.0,
+   "tc-artex-nemesiis-gov-hacks": 5.5,
+   "tc-google-gemini-agent-launch": 1.3,
+   "f24-burnham-g20-human-control": 0.4,
+   "sciam-anthropic-41-proofs-verified": 7.7,
+   "nature-alien-genius-openai-maths": 1.5,
+   "cnbc-texas-audit-184gw-data-centres": 4.9,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.7,
+   "openai-skydive-computer-use": 2.1,
+   "politico-stubb-ai-catastrophe-6-months": 5.5,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.9,
+   "cnbc-oracle-q2-backlog-shrinks": 1.1,
+   "sec-cloudflare-86b-mystery-ai-lab": 1.4,
+   "kodiak-driverless-ikea-daily-texas": 4.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-07T21:13:59Z",
-    "s": 58
-   },
-   {
-    "t": "2026-12-07T22:13:31Z",
-    "s": 55
-   },
    {
     "t": "2026-12-07T23:13:30Z",
     "s": 58
@@ -1416,23 +1419,19 @@
    {
     "t": "2026-12-14T21:13:55Z",
     "s": 68
+   },
+   {
+    "t": "2026-12-14T22:13:58Z",
+    "s": 67
    }
   ],
-  "at": "2026-12-14T21:13:55Z",
+  "at": "2026-12-14T22:13:58Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 29,
+   "delta": 31,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-07T21:13:59Z",
-     "s": 58
-    },
-    {
-     "t": "2026-12-07T22:13:31Z",
-     "s": 55
-    },
     {
      "t": "2026-12-07T23:13:30Z",
      "s": 58
@@ -2100,6 +2099,10 @@
     {
      "t": "2026-12-14T21:13:55Z",
      "s": 68
+    },
+    {
+     "t": "2026-12-14T22:13:58Z",
+     "s": 67
     }
    ],
    "drivers": [
@@ -2114,82 +2117,81 @@
      "text": "MIT mathematician: all 41 of Claude's proofs check out"
     },
     {
-     "d": 12,
+     "d": 14,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": 0.3,
-   "9to5mac-apple-watch-recap-rewind-delay": -0.1,
+   "404-meta-project-vellum-books": -0.3,
+   "9to5mac-apple-watch-recap-rewind-delay": -0.2,
    "bbg-trm-crypto-hacks-9-billion": -0.2,
-   "bi-openai-secondary-shares-sellers": -0.1,
-   "binja-ai-agent-hdcp-keys": -0.1,
+   "binja-ai-agent-hdcp-keys": -0.2,
    "cma-meta-whatsapp-ai-rivals-interim": -0.2,
-   "cnbc-oracle-q2-backlog-shrinks": 1.4,
-   "cnbc-texas-audit-184gw-data-centres": -0.3,
+   "cnbc-anthropic-coverage-shares-fall": -0.1,
+   "cnbc-brad-smith-act-before-catastrophe": -0.1,
+   "cnbc-oracle-q2-backlog-shrinks": -0.3,
+   "cnbc-texas-audit-184gw-data-centres": -0.5,
    "deepseek-v41-flash-1214-ascend": -0.1,
    "f24-burnham-g20-human-control": -0.1,
-   "fortune-amodei-dont-know-how-they-work": -0.4,
-   "mittr-doctor-ai-clones": -0.1,
-   "nature-alien-genius-openai-maths": -0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -0.1,
-   "openai-skydive-computer-use": -0.4,
-   "pbs-merriam-webster-agency-woty": -0.1,
-   "physicstoday-theory-ai-existential-crisis": -0.2,
-   "politico-stubb-ai-catastrophe-6-months": -0.3,
-   "reuters-asia-ai-trade-governments-step-in": -0.1,
-   "sciam-anthropic-41-proofs-verified": -0.3,
-   "semafor-banks-kim-ai-cease-desist": -0.1,
-   "tc-artex-nemesiis-gov-hacks": -0.3,
-   "tc-google-gemini-agent-launch": -0.3,
-   "tc-perplexity-35b-nvidia": 0.3
+   "fortune-amodei-dont-know-how-they-work": -0.5,
+   "kodiak-driverless-ikea-daily-texas": 4.1,
+   "kt-korea-free-ai-agents-for-all": -0.2,
+   "nature-alien-genius-openai-maths": -0.2,
+   "nypsc-utilities-manual-control-ai-crypto": -0.2,
+   "openai-skydive-computer-use": -0.5,
+   "politico-stubb-ai-catastrophe-6-months": -0.5,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.2,
+   "sciam-anthropic-41-proofs-verified": -0.8,
+   "sec-cloudflare-86b-mystery-ai-lab": 1.4,
+   "tc-artex-nemesiis-gov-hacks": -0.5,
+   "tc-google-gemini-agent-launch": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 9.3,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.9,
-   "abc-altman-albanese-no-evidence": -1.9,
-   "aljazeera-grok-deepfakes-arab-women": -1.4,
+   "404-meta-project-vellum-books": 9.0,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.7,
+   "abc-altman-albanese-no-evidence": -1.6,
+   "aljazeera-grok-deepfakes-arab-women": -1.2,
    "axios-nsa-delayed-encryption-warnings": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": 3.0,
+   "bbg-trm-crypto-hacks-9-billion": 2.8,
    "bi-openai-secondary-shares-sellers": 0.3,
-   "binja-ai-agent-hdcp-keys": 2.1,
-   "cbs-himes-subpoena-rubio-huang-memo": -1.2,
-   "cma-meta-whatsapp-ai-rivals-interim": 1.1,
-   "cnbc-anthropic-coverage-shares-fall": 0.2,
-   "cnbc-brad-smith-act-before-catastrophe": 0.2,
-   "cnbc-oracle-q2-backlog-shrinks": 1.4,
-   "cnbc-texas-audit-184gw-data-centres": 5.4,
-   "deepseek-v41-flash-1214-ascend": 0.6,
-   "f24-burnham-g20-human-control": 0.5,
-   "fortune-amodei-dont-know-how-they-work": 2.6,
-   "fortune-gptzero-ai-op-eds": -0.5,
-   "fortune-kalibrate-ai-gas-prices-suit": -5.8,
+   "binja-ai-agent-hdcp-keys": 1.9,
+   "cbs-himes-subpoena-rubio-huang-memo": -1.0,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.9,
+   "cnbc-anthropic-coverage-shares-fall": 0.1,
+   "cnbc-brad-smith-act-before-catastrophe": 0.1,
+   "cnbc-oracle-q2-backlog-shrinks": 1.1,
+   "cnbc-texas-audit-184gw-data-centres": 4.9,
+   "deepseek-v41-flash-1214-ascend": 0.5,
+   "f24-burnham-g20-human-control": 0.4,
+   "fortune-amodei-dont-know-how-they-work": 2.1,
+   "fortune-gptzero-ai-op-eds": -0.4,
+   "fortune-kalibrate-ai-gas-prices-suit": -4.7,
    "fortune-nyc-ai-tax-windfall": 0.2,
-   "kt-korea-free-ai-agents-for-all": 0.2,
-   "mit-lean-check-openai-riemann": -0.3,
+   "kodiak-driverless-ikea-daily-texas": 4.1,
+   "mit-lean-check-openai-riemann": -0.2,
    "mittr-doctor-ai-clones": 0.3,
-   "nature-alien-genius-openai-maths": 1.7,
-   "nbc-kennedy-rubio-bessent-nvidia": -0.2,
-   "nypsc-utilities-manual-control-ai-crypto": 2.1,
+   "nature-alien-genius-openai-maths": 1.5,
+   "nbc-kennedy-rubio-bessent-nvidia": -0.1,
+   "nypsc-utilities-manual-control-ai-crypto": 1.9,
    "openai-abc-conjecture-preprint": -0.1,
    "openai-erh-schanuel-batch": -0.1,
-   "openai-skydive-computer-use": 2.6,
+   "openai-skydive-computer-use": 2.1,
    "pbs-merriam-webster-agency-woty": 0.3,
-   "physicstoday-theory-ai-existential-crisis": -6.1,
-   "politico-stubb-ai-catastrophe-6-months": 6.0,
-   "reg-wikimedia-ai-tripled-hardware-bills": 0.2,
-   "sciam-anthropic-41-proofs-verified": 8.5,
-   "sciam-math-war-openai-anthropic": -1.2,
+   "physicstoday-theory-ai-existential-crisis": -5.6,
+   "politico-stubb-ai-catastrophe-6-months": 5.5,
+   "sciam-anthropic-41-proofs-verified": 7.7,
+   "sciam-math-war-openai-anthropic": -1.1,
+   "sec-cloudflare-86b-mystery-ai-lab": 1.4,
    "semafor-banks-kim-ai-cease-desist": 0.3,
    "semafor-openai-texas-wilks-primrose": 0.2,
-   "tc-anthropic-490k-users-want-safety": -1.9,
-   "tc-artex-nemesiis-gov-hacks": 6.0,
-   "tc-google-gemini-agent-launch": 1.6,
+   "tc-anthropic-490k-users-want-safety": -1.6,
+   "tc-artex-nemesiis-gov-hacks": 5.5,
+   "tc-google-gemini-agent-launch": 1.3,
    "tc-perplexity-35b-nvidia": 0.3,
-   "tracebit-agents-play-nethack": -0.7
+   "tracebit-agents-play-nethack": -0.6
   }
  },
  "state": {
@@ -2226,51 +2228,51 @@
    ]
   },
   "stocks": {
-   "asOf": "15:13 ET",
+   "asOf": "Close Dec 14",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 125.69,
-     "chg": -1.45
+     "price": 123.62,
+     "chg": -3.07
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 126.94,
-     "chg": 4.36
+     "price": 123.21,
+     "chg": 1.29
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 104.61,
-     "chg": -0.66
+     "price": 102.03,
+     "chg": -3.11
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 40.19,
-     "chg": -1.39
+     "price": 39.55,
+     "chg": -2.94
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 85.93,
-     "chg": 1.95
+     "price": 84.4,
+     "chg": 0.13
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 176.67,
-     "chg": -1.76
+     "price": 175.89,
+     "chg": -2.19
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23447.47,
-     "chg": -0.6
+     "price": 23308.75,
+     "chg": -1.18
     }
    ]
   },
@@ -2340,21 +2342,21 @@
    ]
   },
   "crypto": {
-   "asOf": "15:13 ET",
+   "asOf": "17:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46623.0,
-     "chg": -2.61
+     "price": 46383.0,
+     "chg": -2.8
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1442.23,
-     "chg": -2.11
+     "price": 1424.64,
+     "chg": -3.05
     }
    ]
   },
@@ -2462,14 +2464,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "15:13 ET",
+   "asOf": "17:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 42,
-     "chg": 1,
+     "p": 34,
+     "chg": -7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 267996
@@ -2479,7 +2481,7 @@
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
      "p": 84,
-     "chg": 9,
+     "chg": 10,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 80431
@@ -2489,7 +2491,7 @@
      "q": "Best AI at the end of 2026? (Arena AI)",
      "lead": "Gemini",
      "p": 87,
-     "chg": 0,
+     "chg": -1,
      "src": "Kalshi",
      "url": "https://kalshi.com/markets/kxllm1",
      "v24": 48925
@@ -2498,8 +2500,8 @@
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 99,
-     "chg": 0,
+     "p": 98,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 47531
@@ -2508,5 +2510,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T22:18:00Z"
+ "next": "2026-12-14T23:18:00Z"
 }
