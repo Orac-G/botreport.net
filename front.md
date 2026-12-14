@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,17 @@ Updated Monday, December 14, 2026, 04:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Bipartisan Senate bill would let Commerce issue CEASE-AND-DESIST orders to AI labs](https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models) (Semafor)
 - [Foreigners YANK $151 BILLION from Korea, $112 BILLION from Taiwan... governments PROP UP AI trade](https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in) (Reuters (Korea Times))
 - [Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/) (CBS News)
-- [OpenAI tells Albanese: 'NO EVIDENCE' its models hit Australia... Amodei and Pichai queue up too](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226) (ABC News (Australia))
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
 ## All stories (newest first)
 
+- ['ABSOLUTELY': a House Democrat wants Lutnick IMPEACHED over the Nvidia scandal, as Jeffries asks what he knew and when](https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick) (Semafor)
+- [Doctors get $500 AN HOUR to build AI CLONES of themselves for drug firms... in one test, the report quoted things NO DOCTOR SAID](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (MIT Technology Review)
+- [Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS](https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic) (Axios)
+- [Sellers outnumber buyers 30 TO 1 for OpenAI's private shares since Anthropic went public, data shared with BI shows](https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12) (Business Insider)
 - [New York's $7.5 BILLION windfall rides on the AI boom... Anthropic's IPO alone paid the city $60 MILLION in ONE DAY](https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/) (Fortune)
 - [Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection keys... then cracked 12 from 303 MONITORS (Dec. 10)](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) (Binary Ninja · Company claim)
 - [Seoul switches on FREE, UNLIMITED AI agents for the whole country... they'll MAKE YOUR CALLS, fetch government papers and book your train](https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use) (Korea Times)
@@ -25,6 +29,7 @@ Updated Monday, December 14, 2026, 04:13 ET. Every headline links to the origina
 - [Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (Simon Willison · Opinion)
 - [Zvi Mowshowitz: Risk Rises For Anthropic’s Model 7](https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7) (Zvi Mowshowitz · Opinion)
 - [The U.N. maps how AI could HARM CHILDREN... a new report meant to guide SAFETY RULES, the Times reports](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) (New York Times)
+- [OpenAI tells Albanese: 'NO EVIDENCE' its models hit Australia... Amodei and Pichai queue up too](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226) (ABC News (Australia))
 - [Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (TechCrunch · Company claim)
 - [Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gallon... Kalibrate: 'a fundamental MISUNDERSTANDING' (filed Nov. 25)](https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/) (Fortune)
 - [Jordan Schneider: The Maginot Trap of Nuclear AI](https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai) (ChinaTalk · Opinion)
@@ -60,15 +65,15 @@ Updated Monday, December 14, 2026, 04:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), up 28 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 40 in 24 hours.**
 
 What moved it:
 
-- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+12)
-- Raimondo on Lutnick's chip record: 'China's laughing at us' (+8)
-- Everything else (+8)
+- Researcher: my AI agent cracked 12 HDMI keys from 303 monitors (+9)
+- Raimondo on Lutnick's chip record: 'China's laughing at us' (+7)
+- Everything else (+24)
 
-Last 24 hours: 28 at 07:14 ET, 43 at 10:14 ET, 37 at 13:13 ET, 39 at 16:13 ET, 36 at 19:13 ET, 35 at 22:13 ET, 37 at 01:13 ET, 50 at 04:13 ET.
+Last 24 hours: 27 at 08:12 ET, 40 at 11:13 ET, 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET, 60 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

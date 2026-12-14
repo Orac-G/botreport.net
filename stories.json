@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-14T09:13:57Z",
+ "updated": "2026-12-14T10:13:55Z",
  "stories": [
+  {
+   "id": "semafor-banks-kim-ai-cease-desist",
+   "cat": "politics",
+   "h": "Bipartisan Senate bill would let Commerce issue CEASE-AND-DESIST orders to AI labs",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+   "t": "2026-12-14T10:11:47Z",
+   "top": true,
+   "tldr": "Senators Jim Banks, an Indiana Republican, and Andy Kim, a New Jersey Democrat, introduced a bill letting Commerce examine big closed-model AI developers and issue temporary cease-and-desist orders over imminent national security threats, Semafor reports. It covers developers with over $500 million in revenue or $1 billion in compute spending.",
+   "card": "New Senate bill: Commerce could ORDER AI labs to stop",
+   "added": "2026-12-14T10:14:11Z"
+  },
+  {
+   "id": "semafor-democrats-impeach-lutnick",
+   "cat": "politics",
+   "h": "'ABSOLUTELY': a House Democrat wants Lutnick IMPEACHED over the Nvidia scandal, as Jeffries asks what he knew and when",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick",
+   "t": "2026-12-14T10:11:47Z",
+   "group": "huang-hearing",
+   "tldr": "Arizona Democrat Yassamin Ansari said Commerce Secretary Howard Lutnick \"absolutely\" should be impeached over the Nvidia scandal, Semafor reports. House Minority Leader Hakeem Jeffries stopped short, saying he wants to know \"what Secretary Lutnick knew, when did he know it\"; Jamie Raskin was more cautious.",
+   "col": 0,
+   "card": "A House Democrat: impeach Lutnick? 'ABSOLUTELY'",
+   "added": "2026-12-14T10:14:11Z"
+  },
+  {
+   "id": "mittr-doctor-ai-clones",
+   "cat": "quirky",
+   "h": "Doctors get $500 AN HOUR to build AI CLONES of themselves for drug firms... in one test, the report quoted things NO DOCTOR SAID",
+   "src": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "t": "2026-12-14T10:11:47Z",
+   "tldr": "Startups such as Brox pay doctors to train AI clones that drug companies, Pfizer among them, interview instead of real physicians, MIT Technology Review reports. Brox claims 87% accuracy; a Columbia study found clones barely beat generic AI, and a demo report quoted things no doctor said.",
+   "col": 2,
+   "card": "Drug firms now interview AI CLONES of doctors",
+   "added": "2026-12-14T10:14:11Z"
+  },
+  {
+   "id": "axios-nsa-delayed-encryption-warnings",
+   "cat": "tech",
+   "h": "Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+   "t": "2026-12-14T10:11:47Z",
+   "group": "ai-encryption-scare",
+   "tldr": "The U.S. government's involvement in OpenAI and Anthropic's encryption discoveries delayed the companies' ability to brief the industry on their findings by roughly six weeks, according to a person familiar with the matter, Axios reports.",
+   "img": {
+    "src": "img/nsa-headquarters.jpg",
+    "alt": "Aerial view of National Security Agency headquarters at Fort Meade, Maryland",
+    "credit": "National Security Agency / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
+   },
+   "col": 1,
+   "card": "NSA held up the labs' encryption warnings, Axios says",
+   "added": "2026-12-14T10:14:11Z"
+  },
+  {
+   "id": "bi-openai-secondary-shares-sellers",
+   "cat": "business",
+   "h": "Sellers outnumber buyers 30 TO 1 for OpenAI's private shares since Anthropic went public, data shared with BI shows",
+   "src": "Business Insider",
+   "url": "https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12",
+   "t": "2026-12-14T10:11:47Z",
+   "tldr": "Sell interest in OpenAI's secondary shares has outweighed buy interest by roughly 30 to 1 since Anthropic went public, according to data shared with Business Insider.",
+   "col": 0,
+   "card": "OpenAI private shares: 30 SELLERS for every buyer",
+   "added": "2026-12-14T10:14:11Z"
+  },
   {
    "id": "fortune-nyc-ai-tax-windfall",
    "cat": "business",
@@ -133,7 +201,6 @@
    "url": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226",
    "t": "2026-12-13T20:11:49Z",
    "group": "ai-hacks",
-   "top": true,
    "tldr": "Sam Altman met Australian PM Anthony Albanese in Miami before the G20, and OpenAI said \"to date, we've found no evidence linking our models to the Australian incidents we examined,\" ABC News reports. Dario Amodei and Sundar Pichai also met Albanese, who wants advanced models to fight hacks.",
    "img": {
     "src": "img/sam-altman.jpg",
@@ -142,7 +209,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
    },
    "card": "OpenAI to Albanese: 'no evidence' its models hit Australia",
-   "added": "2026-12-13T20:19:02Z"
+   "added": "2026-12-13T20:19:02Z",
+   "col": 0
   },
   {
    "id": "tc-anthropic-490k-users-want-safety",
@@ -255,12 +323,6 @@
    "tldr": "Scientific American reports outside mathematicians have verified some of OpenAI's newly released Lean proofs, including a Riemann hypothesis expansion that preempts a claim by Anthropic's Levent Alp\u00f6ge, who has shared no proofs. Number theorist David Loeffler says decades of the field's work 'might just have turned out to be irrelevant'.",
    "card": "'Math war': OpenAI's proofs pre-empt an Anthropic claim",
    "added": "2026-12-13T01:13:41Z",
-   "img": {
-    "src": "img/bernhard-riemann.jpg",
-    "alt": "Bernhard Riemann, portrait photograph, circa 1850s",
-    "credit": "Unknown author / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Bernhard_Riemann_2.jpg"
-   },
    "col": 1
   },
   {
@@ -564,51 +626,48 @@
   "day": "2026-12-13"
  },
  "meter": {
-  "level": 3,
-  "score": 50,
-  "delta": -4,
+  "level": 4,
+  "score": 60,
+  "delta": 10,
   "moves": [
    {
-    "d": -1,
-    "why": "New York's $7.5 BILLION windfall rides on the AI boom... Anthropic'...",
-    "id": "fortune-nyc-ai-tax-windfall"
+    "d": 5,
+    "why": "Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPT...",
+    "id": "axios-nsa-delayed-encryption-warnings"
    },
    {
-    "d": -1,
-    "why": "Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection k...",
-    "id": "binja-ai-agent-hdcp-keys"
+    "d": 5,
+    "why": "Sellers outnumber buyers 30 TO 1 for OpenAI's private shares since...",
+    "id": "bi-openai-secondary-shares-sellers"
    },
    {
-    "d": -1,
-    "why": "Seoul switches on FREE, UNLIMITED AI agents for the whole country.....",
-    "id": "kt-korea-free-ai-agents-for-all"
+    "d": 5,
+    "why": "Doctors get $500 AN HOUR to build AI CLONES of themselves for drug...",
+    "id": "mittr-doctor-ai-clones"
    }
   ],
   "contrib": {
-   "physicstoday-theory-ai-existential-crisis": 1.2,
+   "physicstoday-theory-ai-existential-crisis": 0.9,
    "abc-altman-albanese-no-evidence": 0.1,
    "tc-anthropic-490k-users-want-safety": 0.1,
-   "fortune-kalibrate-ai-gas-prices-suit": 0.3,
-   "abc-raimondo-lutnick-china-laughing": 8.1,
+   "fortune-kalibrate-ai-gas-prices-suit": 0.2,
+   "abc-raimondo-lutnick-china-laughing": 6.7,
    "nyt-un-report-ai-child-harm": 0.2,
-   "cbs-amodei-extinction-much-lower-10pct": 1.5,
-   "reuters-asia-ai-trade-governments-step-in": 2.9,
-   "bbg-anthropic-shares-lockup-jitters": 1.0,
-   "kt-korea-free-ai-agents-for-all": 3.7,
-   "reg-wikimedia-ai-tripled-hardware-bills": 3.7,
-   "fortune-nyc-ai-tax-windfall": 4.7,
-   "binja-ai-agent-hdcp-keys": 12.3
+   "cbs-amodei-extinction-much-lower-10pct": 1.0,
+   "reuters-asia-ai-trade-governments-step-in": 2.0,
+   "bbg-anthropic-shares-lockup-jitters": 0.7,
+   "kt-korea-free-ai-agents-for-all": 2.5,
+   "reg-wikimedia-ai-tripled-hardware-bills": 2.5,
+   "fortune-nyc-ai-tax-windfall": 3.1,
+   "binja-ai-agent-hdcp-keys": 9.2,
+   "semafor-banks-kim-ai-cease-desist": 4.9,
+   "semafor-democrats-impeach-lutnick": 1.6,
+   "mittr-doctor-ai-clones": 4.9,
+   "axios-nsa-delayed-encryption-warnings": 4.9,
+   "bi-openai-secondary-shares-sellers": 4.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-07T09:14:15Z",
-    "s": 54
-   },
-   {
-    "t": "2026-12-07T10:13:43Z",
-    "s": 54
-   },
    {
     "t": "2026-12-07T11:13:19Z",
     "s": 55
@@ -1276,23 +1335,19 @@
    {
     "t": "2026-12-14T09:13:57Z",
     "s": 50
+   },
+   {
+    "t": "2026-12-14T10:13:55Z",
+    "s": 60
    }
   ],
-  "at": "2026-12-14T09:13:57Z",
+  "at": "2026-12-14T10:13:55Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 28,
+   "delta": 40,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-07T09:14:15Z",
-     "s": 54
-    },
-    {
-     "t": "2026-12-07T10:13:43Z",
-     "s": 54
-    },
     {
      "t": "2026-12-07T11:13:19Z",
      "s": 55
@@ -1960,62 +2015,75 @@
     {
      "t": "2026-12-14T09:13:57Z",
      "s": 50
+    },
+    {
+     "t": "2026-12-14T10:13:55Z",
+     "s": 60
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 9,
      "id": "binja-ai-agent-hdcp-keys",
      "text": "Researcher: my AI agent cracked 12 HDMI keys from 303 monitors"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "abc-raimondo-lutnick-china-laughing",
      "text": "Raimondo on Lutnick's chip record: 'China's laughing at us'"
     },
     {
-     "d": 8,
+     "d": 24,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "abc-raimondo-lutnick-china-laughing": 0.4,
-   "bbg-anthropic-shares-lockup-jitters": -0.2,
-   "binja-ai-agent-hdcp-keys": -0.7,
-   "cbs-amodei-extinction-much-lower-10pct": -0.2,
-   "cbs-himes-subpoena-rubio-huang-memo": -0.1,
-   "fortune-nyc-ai-tax-windfall": -0.8,
-   "kt-korea-free-ai-agents-for-all": -0.7,
-   "nyt-un-report-ai-child-harm": -0.1,
-   "physicstoday-theory-ai-existential-crisis": -0.1,
-   "reg-wikimedia-ai-tripled-hardware-bills": -0.7,
-   "reuters-asia-ai-trade-governments-step-in": -0.6
+   "abc-raimondo-lutnick-china-laughing": -1.4,
+   "axios-nsa-delayed-encryption-warnings": 4.9,
+   "bbg-anthropic-shares-lockup-jitters": -0.3,
+   "bi-openai-secondary-shares-sellers": 4.9,
+   "binja-ai-agent-hdcp-keys": -3.1,
+   "cbs-amodei-extinction-much-lower-10pct": -0.5,
+   "fortune-kalibrate-ai-gas-prices-suit": -0.1,
+   "fortune-nyc-ai-tax-windfall": -1.6,
+   "kt-korea-free-ai-agents-for-all": -1.2,
+   "mittr-doctor-ai-clones": 4.9,
+   "physicstoday-theory-ai-existential-crisis": -0.3,
+   "reg-wikimedia-ai-tripled-hardware-bills": -1.2,
+   "reuters-asia-ai-trade-governments-step-in": -0.9,
+   "semafor-banks-kim-ai-cease-desist": 4.9,
+   "semafor-democrats-impeach-lutnick": 1.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-albanese-g20-ai-accelerant": -0.5,
+   "abc-albanese-g20-ai-accelerant": -0.4,
    "abc-altman-albanese-no-evidence": 0.1,
-   "abc-raimondo-lutnick-china-laughing": 8.1,
-   "bbg-anthropic-shares-lockup-jitters": 1.0,
-   "binja-ai-agent-hdcp-keys": 12.3,
-   "block-ruffing-bitcoin-curve-priority": -0.6,
-   "cbs-amodei-extinction-much-lower-10pct": 1.5,
-   "fortune-kalibrate-ai-gas-prices-suit": 0.3,
-   "fortune-nyc-ai-tax-windfall": 4.7,
-   "kt-korea-free-ai-agents-for-all": 3.7,
-   "mit-lean-check-openai-riemann": -1.2,
+   "abc-raimondo-lutnick-china-laughing": 6.7,
+   "axios-nsa-delayed-encryption-warnings": 4.9,
+   "bbg-anthropic-shares-lockup-jitters": 0.7,
+   "bi-openai-secondary-shares-sellers": 4.9,
+   "binja-ai-agent-hdcp-keys": 9.2,
+   "block-ruffing-bitcoin-curve-priority": -0.5,
+   "cbs-amodei-extinction-much-lower-10pct": 1.0,
+   "fortune-kalibrate-ai-gas-prices-suit": 0.2,
+   "fortune-nyc-ai-tax-windfall": 3.1,
+   "kt-korea-free-ai-agents-for-all": 2.5,
+   "mit-lean-check-openai-riemann": -1.1,
+   "mittr-doctor-ai-clones": 4.9,
    "nyt-jensen-huang-lookalike-contest": -0.3,
    "nyt-un-report-ai-child-harm": 0.2,
-   "openai-abc-conjecture-preprint": -0.4,
-   "openai-erh-schanuel-batch": -0.5,
-   "physicstoday-theory-ai-existential-crisis": 1.2,
-   "reg-wikimedia-ai-tripled-hardware-bills": 3.7,
-   "reuters-asia-ai-trade-governments-step-in": 2.9,
-   "sciam-math-war-openai-anthropic": -5.3,
+   "openai-abc-conjecture-preprint": -0.3,
+   "openai-erh-schanuel-batch": -0.4,
+   "physicstoday-theory-ai-existential-crisis": 0.9,
+   "reg-wikimedia-ai-tripled-hardware-bills": 2.5,
+   "reuters-asia-ai-trade-governments-step-in": 2.0,
+   "sciam-math-war-openai-anthropic": -4.7,
+   "semafor-banks-kim-ai-cease-desist": 4.9,
+   "semafor-democrats-impeach-lutnick": 1.6,
    "tc-anthropic-490k-users-want-safety": 0.1,
-   "tracebit-agents-play-nethack": -3.0
+   "tracebit-agents-play-nethack": -2.7
   }
  },
  "state": {
@@ -2166,21 +2234,21 @@
    ]
   },
   "crypto": {
-   "asOf": "03:19 ET",
+   "asOf": "05:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47294.0,
-     "chg": -2.48
+     "price": 46900.0,
+     "chg": -2.27
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1484.78,
-     "chg": -0.3
+     "price": 1459.81,
+     "chg": -1.52
     }
    ]
   },
@@ -2288,14 +2356,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "03:19 ET",
+   "asOf": "05:14 ET",
    "items": [
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Strong Goldbach Conjecture",
-     "p": 6,
-     "chg": 3,
+     "lead": "Hodge Conjecture",
+     "p": 5,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 281049
@@ -2305,7 +2373,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 42,
-     "chg": -2,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 94726
@@ -2324,8 +2392,8 @@
      "key": "pm:p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
-     "p": 56,
-     "chg": -7,
+     "p": 57,
+     "chg": -5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 50431
@@ -2334,5 +2402,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-14T10:18:00Z"
+ "next": "2026-12-14T11:18:00Z"
 }
