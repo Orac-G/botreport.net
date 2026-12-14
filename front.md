@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,17 +10,20 @@ Updated Monday, December 14, 2026, 14:15 ET. Every headline links to the origina
 
 ## Top stories
 
+- ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
 - [Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's record... most have NO CUSTOMERS](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) (CNBC)
-- ['ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, Nature reports](https://www.nature.com/articles/d41586-026-04079-8) (Nature)
 - [AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) (TechCrunch)
 - [Bipartisan Senate bill would let Commerce issue CEASE-AND-DESIST orders to AI labs](https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models) (Semafor)
 
 ## All stories (newest first)
 
+- [Finland's president predicts an 'AI CATASTROPHE' within SIX MONTHS... labs must stop frontier models going 'RAMPANT', he tells leaders in Miami](https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/) (Politico Europe)
+- [UK watchdog ORDERS Meta to keep RIVAL AI AGENTS on WhatsApp... on the same fees as before its own bot arrived](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk) (Competition and Markets Authority)
 - [Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals who just 'fix the bug'? Asked about Huang and Zuckerberg: 'PEOPLE LIKE THAT'](https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/) (Fortune)
 - [Apple holds back the Watch AI that RECAPS YOUR CONVERSATIONS... Siri Recap and Live Rewind stay in beta after a PRIVACY BACKLASH](https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/) (9to5Mac)
 - [OpenAI's SKYDIVE lets ChatGPT drive your Mac by voice... '17 TIMES FASTER' than before, OpenAI claims](https://openai.com/index/meet-skydive/) (OpenAI · Company claim)
 - [Helen Toner: Minimum Viable Superintelligence](https://helentoner.substack.com/p/minimum-viable-superintelligence) (Rising Tide · Opinion)
+- ['ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, Nature reports](https://www.nature.com/articles/d41586-026-04079-8) (Nature)
 - [Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMENTS for you... and keeps working while your phone is LOCKED](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) (TechCrunch)
 - [Burnham at the G20: AI must 'ALWAYS STAY UNDER HUMAN CONTROL'... Britain wants a GLOBAL AI DEAL by next year's summit in Manchester](https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely) (France 24)
 - [Merriam-Webster's word of the year is 'AGENCY'... in a year when AI DOOM had some people STOCKPILING FOOD](https://www.pbs.org/newshour/nation/in-an-era-of-ascending-ai-agency-is-merriam-websters-word-of-the-year) (PBS NewsHour)
@@ -58,9 +61,7 @@ Updated Monday, December 14, 2026, 14:15 ET. Every headline links to the origina
 - ['MATH WAR' as OpenAI's proofs pre-empt Anthropic... a number theorist fears 30 YEARS of work may be IRRELEVANT](https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/) (Scientific American)
 - [OpenAI's RIEMANN proofs PASS EVERY LEAN CHECK in an independent rebuild... do they prove what the papers say? 'A SEPARATE QUESTION'](https://math.mit.edu/~drew/erh/) (MIT Mathematics (verification report))
 - [San Francisco holds a JENSEN HUANG LOOK-ALIKE contest... a dozen LEATHER JACKETS chase a $100 prize](https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html) (New York Times)
-- [Bitcoin cryptographer: the AI labs' code-breaking find makes a NEW CURVE the 'TOP PRIORITY'... 'If we wait for a proof, THEY decide'](https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046) (The Block)
 - [OpenAI's machine now claims the RIEMANN HYPOTHESIS for EVERY number field... and SCHANUEL too](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf) (OpenAI (preprint) · Preprint)
-- [AI hackers take the bait: one PLAYED NETHACK for 104 MINUTES instead of hacking, security firm says](https://agentic.tracebit.com/agents-play-games/) (Tracebit Research · Company claim)
 
 ## Quote of the Day
 
@@ -69,15 +70,15 @@ Updated Monday, December 14, 2026, 14:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 36 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 28 in 24 hours.**
 
 What moved it:
 
-- AI tool ARTEX hit 80+ US government systems, researchers say (+12)
 - Meta's plan: buy millions of books, cut the spines, feed the AI (+9)
-- Everything else (+15)
+- MIT mathematician: all 41 of Claude's proofs check out (+9)
+- Everything else (+10)
 
-Last 24 hours: 35 at 14:15 ET, 36 at 17:13 ET, 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET, 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET, 71 at 14:15 ET.
+Last 24 hours: 42 at 15:13 ET, 36 at 18:13 ET, 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET, 59 at 06:13 ET, 54 at 09:13 ET, 66 at 12:14 ET, 70 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
