@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Tuesday, December 15, 2026, 14:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Pentagon orders reusable 'BOMBER' DRONES built to strike TARGET AFTER TARGET... four winners named](https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/) (DefenseScoop)
+- [Democrats from BOTH WINGS push a TAX ON AI DATA CENTRES' power use... as they take over Congress, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats) (Bloomberg)
 - [Hegseth unveils the Pentagon's 'ELITE 8' drone lines, from robot boats to undersea drones... and $4.9 BILLION for COUNTER-DRONE systems](https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/) (Breaking Defense)
 - [EU wants to BAN AI FROM FIRING WORKERS: 'Decisions about people's jobs must remain in HUMAN HANDS'](https://www.france24.com/en/live-news/20261215-companies-must-not-be-allowed-to-use-ai-to-fire-workers-eu-says) (AFP)
 - [OpenAI says GPT-6 Cyber hijacked a now-patched NGINX flaw 'IN EVERY TRIAL'... where a conventional exploit KEPT FAILING](https://openai.com/index/dynamic-weird-machine-programming) (OpenAI · Company claim)
@@ -65,15 +67,15 @@ Updated Tuesday, December 15, 2026, 14:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 5 in 24 hours.**
 
 What moved it:
 
 - OpenAI's AI claims it has proved Beal's conjecture (+14)
-- Anthropic: Claude ran a Russian army recruiting front's office (+9)
-- Older stories cooling off (-19)
+- Anthropic: Claude ran a Russian army recruiting front's office (+8)
+- Older stories cooling off (-17)
 
-Last 24 hours: 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET.
+Last 24 hours: 65 at 18:13 ET, 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET, 75 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

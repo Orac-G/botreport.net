@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-15T19:14:36Z",
+ "updated": "2026-12-15T20:13:53Z",
  "stories": [
+  {
+   "id": "ds-pentagon-drone-bomber-winners",
+   "cat": "military",
+   "h": "Pentagon orders reusable 'BOMBER' DRONES built to strike TARGET AFTER TARGET... four winners named",
+   "src": "DefenseScoop",
+   "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+   "t": "2026-12-15T20:13:38Z",
+   "group": "drone-dominance",
+   "tldr": "Achiever UA, KrateoSky, Swarm Defense and UA Defense Tech won the Pentagon's Gauntlet 2.5 drone 'bomber' competition, sharing about $32 million in prototype orders, DefenseScoop reports. The reusable drones are to carry several warheads, strike multiple targets and use automated target recognition.",
+   "col": 0,
+   "card": "Pentagon orders reusable bomber drones for repeat strikes",
+   "added": "2026-12-15T20:13:59Z"
+  },
+  {
+   "id": "bbg-democrats-ai-data-center-energy-tax",
+   "cat": "politics",
+   "h": "Democrats from BOTH WINGS push a TAX ON AI DATA CENTRES' power use... as they take over Congress, Bloomberg reports",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats",
+   "t": "2026-12-15T20:13:38Z",
+   "tldr": "Democrats from both the party's progressive and moderate camps are joining a push to tax AI data centers on their energy usage, Bloomberg reports. The idea is building momentum as the party takes control of Congress next year.",
+   "col": 2,
+   "card": "Democrats push a tax on AI data centres' energy use",
+   "added": "2026-12-15T20:13:59Z"
+  },
   {
    "id": "bd-hegseth-elite-8-drone-lines",
    "cat": "military",
@@ -17,7 +42,8 @@
    },
    "col": 0,
    "card": "Hegseth's 'Elite 8': $4.9B just for counter-drone systems",
-   "added": "2026-12-15T19:14:56Z"
+   "added": "2026-12-15T19:14:56Z",
+   "group": "drone-dominance"
   },
   {
    "id": "afp-eu-ban-ai-firing-workers",
@@ -621,72 +647,63 @@
  "meter": {
   "level": 4,
   "score": 75,
-  "delta": 2,
+  "delta": 0,
   "moves": [
    {
-    "d": 7,
+    "d": 5,
+    "why": "Pentagon orders reusable 'BOMBER' DRONES built to strike TARGET AFT...",
+    "id": "ds-pentagon-drone-bomber-winners"
+   },
+   {
+    "d": 1,
+    "why": "Democrats from BOTH WINGS push a TAX ON AI DATA CENTRES' power use....",
+    "id": "bbg-democrats-ai-data-center-energy-tax"
+   },
+   {
+    "d": -1,
     "why": "OpenAI says GPT-6 Cyber hijacked a now-patched NGINX flaw 'IN EVERY...",
     "id": "openai-gpt6-cyber-nginx-every-trial"
-   },
-   {
-    "d": 3,
-    "why": "Hegseth unveils the Pentagon's 'ELITE 8' drone lines, from robot bo...",
-    "id": "bd-hegseth-elite-8-drone-lines"
-   },
-   {
-    "d": -2,
-    "why": "OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993......",
-    "id": "openai-beals-conjecture-proof"
    }
   ],
   "contrib": {
-   "bbg-trm-crypto-hacks-9-billion": 0.2,
    "404-meta-project-vellum-books": 0.2,
-   "record-radnet-ai-driven-intrusions": 4.1,
+   "record-radnet-ai-driven-intrusions": 3.7,
    "tc-artex-nemesiis-gov-hacks": 0.1,
-   "openai-beals-conjecture-proof": 14.0,
-   "sciam-openai-catalan-constant-irrational": 1.0,
-   "sciam-anthropic-41-proofs-verified": 0.1,
+   "openai-beals-conjecture-proof": 13.6,
+   "sciam-openai-catalan-constant-irrational": 0.9,
    "cnbc-texas-audit-184gw-data-centres": 0.3,
-   "politico-stubb-ai-catastrophe-6-months": 0.4,
-   "kh-ai-callers-batter-call-centres": 0.8,
-   "cnbc-nvidia-halts-china-compliant-chips": 2.0,
-   "ft-nvidia-amazon-delay-chip-payments": 0.3,
-   "bbg-anthropic-pays-terawulf-bond-interest": 0.1,
-   "kh-skt-ai-blocks-chey-divorce-korean": 1.0,
+   "politico-stubb-ai-catastrophe-6-months": 0.3,
+   "kh-ai-callers-batter-call-centres": 0.7,
+   "cnbc-nvidia-halts-china-compliant-chips": 1.8,
+   "ft-nvidia-amazon-delay-chip-payments": 0.2,
+   "kh-skt-ai-blocks-chey-divorce-korean": 0.9,
    "kh-samsung-bans-smart-glasses-chip-fabs": 0.2,
-   "afp-burnham-months-weeks-dangerous-incident": 1.4,
-   "bbg-trump-xi-ai-guardrails": 0.2,
+   "afp-burnham-months-weeks-dangerous-incident": 1.3,
+   "bbg-trump-xi-ai-guardrails": 0.1,
    "theblock-buterin-ethereum-160-bit-ai": 0.1,
-   "wired-nano-banana-3-strip-selfie": 1.8,
-   "axios-openai-federal-global-ai-agency": 0.6,
+   "wired-nano-banana-3-strip-selfie": 1.6,
+   "axios-openai-federal-global-ai-agency": 0.5,
    "ap-pope-ban-lethal-autonomous-weapons": 0.2,
    "guardian-hassabis-no10-defence-ai": 0.2,
-   "abcau-esafety-csam-ai-gaps": 0.6,
-   "anthropic-43000-agents-26pct-rd": 4.6,
-   "bbc-tesla-self-driving-eu-approval": 1.0,
+   "abcau-esafety-csam-ai-gaps": 0.5,
+   "anthropic-43000-agents-26pct-rd": 4.2,
+   "bbc-tesla-self-driving-eu-approval": 0.8,
    "bbg-halter-ai-cows-53b": 0.3,
-   "bbg-g20-super-intelligence-footnote": 0.4,
-   "wrap-nyt-google-ai-licensing": 0.4,
-   "openai-no-full-rsi-research-intelligence": 3.6,
-   "anthropic-claude-russia-army-recruiting": 8.7,
-   "cnbc-davies-anthropic-stock-blacklist": 0.8,
-   "google-gemini-4-science-enzymes": 2.4,
-   "bd-hegseth-elite-8-drone-lines": 3.1,
-   "afp-eu-ban-ai-firing-workers": 1.0,
-   "openai-gpt6-cyber-nginx-every-trial": 7.2,
-   "fortune-jack-clark-libertarian-streak": 1.0
+   "bbg-g20-super-intelligence-footnote": 0.3,
+   "wrap-nyt-google-ai-licensing": 0.3,
+   "openai-no-full-rsi-research-intelligence": 3.3,
+   "anthropic-claude-russia-army-recruiting": 8.3,
+   "cnbc-davies-anthropic-stock-blacklist": 0.7,
+   "google-gemini-4-science-enzymes": 2.0,
+   "bd-hegseth-elite-8-drone-lines": 2.5,
+   "afp-eu-ban-ai-firing-workers": 0.8,
+   "openai-gpt6-cyber-nginx-every-trial": 6.5,
+   "fortune-jack-clark-libertarian-streak": 0.8,
+   "ds-pentagon-drone-bomber-winners": 5.2,
+   "bbg-democrats-ai-data-center-energy-tax": 1.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T19:14:40Z",
-    "s": 73
-   },
-   {
-    "t": "2026-12-08T20:13:30Z",
-    "s": 73
-   },
    {
     "t": "2026-12-08T21:13:26Z",
     "s": 71
@@ -1354,23 +1371,19 @@
    {
     "t": "2026-12-15T19:14:36Z",
     "s": 75
+   },
+   {
+    "t": "2026-12-15T20:13:48Z",
+    "s": 75
    }
   ],
-  "at": "2026-12-15T19:14:36Z",
+  "at": "2026-12-15T20:13:48Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 4,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T19:14:40Z",
-     "s": 73
-    },
-    {
-     "t": "2026-12-08T20:13:30Z",
-     "s": 73
-    },
     {
      "t": "2026-12-08T21:13:26Z",
      "s": 71
@@ -2038,6 +2051,10 @@
     {
      "t": "2026-12-15T19:14:36Z",
      "s": 75
+    },
+    {
+     "t": "2026-12-15T20:13:48Z",
+     "s": 75
     }
    ],
    "drivers": [
@@ -2047,108 +2064,112 @@
      "text": "OpenAI's AI claims it has proved Beal's conjecture"
     },
     {
-     "d": 9,
+     "d": 8,
      "id": "anthropic-claude-russia-army-recruiting",
      "text": "Anthropic: Claude ran a Russian army recruiting front's office"
     },
     {
-     "d": -19,
+     "d": -17,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -0.1,
-   "abcau-esafety-csam-ai-gaps": -0.2,
-   "afp-burnham-months-weeks-dangerous-incident": -0.4,
-   "afp-eu-ban-ai-firing-workers": 1.0,
-   "anthropic-43000-agents-26pct-rd": -1.0,
-   "anthropic-claude-russia-army-recruiting": -1.4,
-   "ap-pope-ban-lethal-autonomous-weapons": -0.1,
-   "axios-openai-federal-global-ai-agency": -0.2,
-   "bbc-tesla-self-driving-eu-approval": -0.3,
+   "abcau-esafety-csam-ai-gaps": -0.1,
+   "afp-burnham-months-weeks-dangerous-incident": -0.1,
+   "afp-eu-ban-ai-firing-workers": -0.2,
+   "anthropic-43000-agents-26pct-rd": -0.4,
+   "anthropic-claude-russia-army-recruiting": -0.4,
+   "axios-openai-federal-global-ai-agency": -0.1,
+   "bbc-tesla-self-driving-eu-approval": -0.2,
    "bbg-anthropic-pays-terawulf-bond-interest": -0.1,
-   "bbg-g20-super-intelligence-footnote": -0.2,
-   "bbg-halter-ai-cows-53b": -0.1,
-   "bd-hegseth-elite-8-drone-lines": 3.1,
-   "cnbc-davies-anthropic-stock-blacklist": -0.3,
-   "cnbc-nvidia-erases-huang-return-gains": -0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": -0.5,
-   "cnbc-texas-audit-184gw-data-centres": -0.1,
-   "fortune-jack-clark-libertarian-streak": 1.0,
-   "google-gemini-4-science-enzymes": -0.9,
-   "guardian-hassabis-no10-defence-ai": -0.1,
-   "kh-ai-callers-batter-call-centres": -0.2,
-   "kh-samsung-bans-smart-glasses-chip-fabs": -0.1,
-   "kh-skt-ai-blocks-chey-divorce-korean": -0.2,
-   "openai-beals-conjecture-proof": -2.0,
-   "openai-gpt6-cyber-nginx-every-trial": 7.2,
-   "openai-no-full-rsi-research-intelligence": -0.8,
-   "record-radnet-ai-driven-intrusions": -0.9,
-   "sciam-openai-catalan-constant-irrational": -0.2,
-   "wired-nano-banana-3-strip-selfie": -0.4,
-   "wrap-nyt-google-ai-licensing": -0.2
+   "bbg-democrats-ai-data-center-energy-tax": 1.0,
+   "bbg-g20-super-intelligence-footnote": -0.1,
+   "bbg-trm-crypto-hacks-9-billion": -0.2,
+   "bbg-trump-xi-ai-guardrails": -0.1,
+   "bd-hegseth-elite-8-drone-lines": -0.6,
+   "cnbc-davies-anthropic-stock-blacklist": -0.1,
+   "cnbc-nvidia-halts-china-compliant-chips": -0.2,
+   "ds-pentagon-drone-bomber-winners": 5.2,
+   "fortune-jack-clark-libertarian-streak": -0.2,
+   "ft-nvidia-amazon-delay-chip-payments": -0.1,
+   "google-gemini-4-science-enzymes": -0.4,
+   "kh-ai-callers-batter-call-centres": -0.1,
+   "kh-skt-ai-blocks-chey-divorce-korean": -0.1,
+   "openai-beals-conjecture-proof": -0.4,
+   "openai-gpt6-cyber-nginx-every-trial": -0.7,
+   "openai-no-full-rsi-research-intelligence": -0.3,
+   "politico-stubb-ai-catastrophe-6-months": -0.1,
+   "record-radnet-ai-driven-intrusions": -0.4,
+   "sciam-anthropic-41-proofs-verified": -0.1,
+   "sciam-openai-catalan-constant-irrational": -0.1,
+   "wired-nano-banana-3-strip-selfie": -0.2,
+   "wrap-nyt-google-ai-licensing": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": -5.8,
-   "abcau-esafety-csam-ai-gaps": 0.6,
-   "afp-burnham-months-weeks-dangerous-incident": 1.4,
-   "afp-eu-ban-ai-firing-workers": 1.0,
-   "anthropic-43000-agents-26pct-rd": 4.6,
-   "anthropic-claude-russia-army-recruiting": 8.7,
+   "404-meta-project-vellum-books": -4.0,
+   "9to5mac-apple-watch-recap-rewind-delay": -1.1,
+   "abcau-esafety-csam-ai-gaps": 0.5,
+   "afp-burnham-months-weeks-dangerous-incident": 1.3,
+   "afp-eu-ban-ai-firing-workers": 0.8,
+   "anthropic-43000-agents-26pct-rd": 4.2,
+   "anthropic-claude-russia-army-recruiting": 8.3,
    "ap-pope-ban-lethal-autonomous-weapons": 0.2,
-   "axios-nsa-delayed-encryption-warnings": -0.2,
-   "axios-openai-federal-global-ai-agency": 0.6,
-   "bbc-tesla-self-driving-eu-approval": 1.0,
-   "bbg-anthropic-pays-terawulf-bond-interest": 0.1,
+   "axios-nsa-delayed-encryption-warnings": -0.1,
+   "axios-openai-federal-global-ai-agency": 0.5,
+   "bbc-tesla-self-driving-eu-approval": 0.8,
    "bbg-anthropic-shares-lockup-jitters": -0.1,
-   "bbg-g20-super-intelligence-footnote": 0.4,
+   "bbg-democrats-ai-data-center-energy-tax": 1.0,
+   "bbg-g20-super-intelligence-footnote": 0.3,
    "bbg-halter-ai-cows-53b": 0.3,
-   "bbg-trm-crypto-hacks-9-billion": -4.6,
-   "bbg-trump-xi-ai-guardrails": 0.2,
-   "bd-hegseth-elite-8-drone-lines": 3.1,
-   "bi-openai-secondary-shares-sellers": -0.6,
-   "binja-ai-agent-hdcp-keys": -3.3,
-   "cnbc-anthropic-coverage-shares-fall": -0.3,
-   "cnbc-brad-smith-act-before-catastrophe": -0.3,
-   "cnbc-davies-anthropic-stock-blacklist": 0.8,
-   "cnbc-nvidia-halts-china-compliant-chips": 2.0,
-   "cnbc-texas-audit-184gw-data-centres": 0.3,
-   "deepseek-v41-flash-1214-ascend": -1.3,
-   "f24-burnham-g20-human-control": -1.1,
-   "fortune-jack-clark-libertarian-streak": 1.0,
-   "fortune-nyc-ai-tax-windfall": -0.4,
-   "ft-nvidia-amazon-delay-chip-payments": 0.3,
-   "google-gemini-4-science-enzymes": 2.4,
+   "bbg-trm-crypto-hacks-9-billion": -3.3,
+   "bbg-trump-xi-ai-guardrails": 0.1,
+   "bd-hegseth-elite-8-drone-lines": 2.5,
+   "bi-openai-secondary-shares-sellers": -0.4,
+   "binja-ai-agent-hdcp-keys": -2.3,
+   "cma-meta-whatsapp-ai-rivals-interim": -1.3,
+   "cnbc-anthropic-coverage-shares-fall": -0.2,
+   "cnbc-brad-smith-act-before-catastrophe": -0.2,
+   "cnbc-davies-anthropic-stock-blacklist": 0.7,
+   "cnbc-nvidia-halts-china-compliant-chips": 1.8,
+   "cnbc-texas-audit-184gw-data-centres": -5.7,
+   "deepseek-v41-flash-1214-ascend": -0.8,
+   "ds-pentagon-drone-bomber-winners": 5.2,
+   "f24-burnham-g20-human-control": -0.7,
+   "fortune-amodei-dont-know-how-they-work": -3.2,
+   "fortune-jack-clark-libertarian-streak": 0.8,
+   "fortune-nyc-ai-tax-windfall": -0.3,
+   "ft-nvidia-amazon-delay-chip-payments": 0.2,
+   "google-gemini-4-science-enzymes": 2.0,
    "guardian-hassabis-no10-defence-ai": 0.2,
-   "kh-ai-callers-batter-call-centres": 0.8,
+   "kh-ai-callers-batter-call-centres": 0.7,
    "kh-samsung-bans-smart-glasses-chip-fabs": 0.2,
-   "kh-skt-ai-blocks-chey-divorce-korean": 1.0,
-   "kt-korea-free-ai-agents-for-all": -0.3,
-   "mittr-doctor-ai-clones": -0.6,
-   "nature-alien-genius-openai-maths": -10.6,
-   "nypsc-utilities-manual-control-ai-crypto": -3.4,
-   "openai-beals-conjecture-proof": 14.0,
-   "openai-gpt6-cyber-nginx-every-trial": 7.2,
-   "openai-no-full-rsi-research-intelligence": 3.6,
-   "pbs-merriam-webster-agency-woty": -0.7,
-   "physicstoday-theory-ai-existential-crisis": -0.3,
-   "politico-stubb-ai-catastrophe-6-months": 0.4,
-   "record-radnet-ai-driven-intrusions": 4.1,
-   "reg-wikimedia-ai-tripled-hardware-bills": -0.3,
-   "reuters-asia-ai-trade-governments-step-in": -0.3,
-   "sciam-anthropic-41-proofs-verified": 0.1,
-   "sciam-openai-catalan-constant-irrational": 1.0,
-   "semafor-banks-kim-ai-cease-desist": -0.6,
-   "semafor-democrats-impeach-lutnick": -0.2,
-   "semafor-openai-texas-wilks-primrose": -0.4,
-   "tc-artex-nemesiis-gov-hacks": -9.3,
-   "tc-google-gemini-agent-launch": -3.2,
+   "kh-skt-ai-blocks-chey-divorce-korean": 0.9,
+   "kt-korea-free-ai-agents-for-all": -0.2,
+   "mittr-doctor-ai-clones": -0.4,
+   "nature-alien-genius-openai-maths": -1.9,
+   "nypsc-utilities-manual-control-ai-crypto": -2.4,
+   "openai-beals-conjecture-proof": 13.6,
+   "openai-gpt6-cyber-nginx-every-trial": 6.5,
+   "openai-no-full-rsi-research-intelligence": 3.3,
+   "openai-skydive-computer-use": -3.2,
+   "pbs-merriam-webster-agency-woty": -0.4,
+   "physicstoday-theory-ai-existential-crisis": -0.2,
+   "politico-stubb-ai-catastrophe-6-months": -6.4,
+   "record-radnet-ai-driven-intrusions": 3.7,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.2,
+   "reuters-asia-ai-trade-governments-step-in": -0.2,
+   "sciam-anthropic-41-proofs-verified": -9.4,
+   "sciam-openai-catalan-constant-irrational": 0.9,
+   "semafor-banks-kim-ai-cease-desist": -0.4,
+   "semafor-openai-texas-wilks-primrose": -0.3,
+   "tc-artex-nemesiis-gov-hacks": -6.5,
+   "tc-google-gemini-agent-launch": -2.0,
    "theblock-buterin-ethereum-160-bit-ai": 0.1,
-   "wired-nano-banana-3-strip-selfie": 1.8,
-   "wrap-nyt-google-ai-licensing": 0.4
+   "wired-nano-banana-3-strip-selfie": 1.6,
+   "wrap-nyt-google-ai-licensing": 0.3
   }
  },
  "state": {
@@ -2467,5 +2488,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T20:18:00Z"
+ "next": "2026-12-15T21:18:00Z"
 }
