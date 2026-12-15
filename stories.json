@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-15T10:13:53Z",
+ "updated": "2026-12-15T11:13:20Z",
  "stories": [
+  {
+   "id": "cnbc-nvidia-halts-china-compliant-chips",
+   "cat": "politics",
+   "h": "Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say",
+   "sub": "The L20, RTX Pro 5000 and RTX Pro 6000D among them; December RTX Pro 5500 deliveries cancelled. China brought in $11.05 BILLION last quarter",
+   "src": "CNBC (Reuters)",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+   "t": "2026-12-15T11:11:47Z",
+   "top": true,
+   "red": true,
+   "group": "huang-hearing",
+   "tldr": "Nvidia has told Chinese customers it is suspending shipments of four AI chips US export rules allow it to sell there, including the L20 and RTX Pro 6000D, Reuters reports, citing two people familiar with the matter. They did not say why or for how long.",
+   "card": "Nvidia freezes China sales of chips it's allowed to sell",
+   "added": "2026-12-15T11:13:31Z"
+  },
   {
    "id": "cnbc-nvidia-erases-huang-return-gains",
    "cat": "business",
@@ -9,7 +24,6 @@
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
    "t": "2026-12-15T10:11:38Z",
-   "top": true,
    "group": "huang-hearing",
    "img": {
     "src": "img/jensen-huang.jpg",
@@ -19,7 +33,8 @@
    },
    "tldr": "Nvidia shares fell 3.1% on Monday to close at $123.62, their lowest since May 2025, erasing all gains since the company announced Jensen Huang's return as CEO, CNBC reports. The board is still investigating Huang's relationship with a former Megaspeed executive, and lawmakers are questioning how export-controlled chips reached China.",
    "card": "Nvidia's Huang comeback rally is wiped out",
-   "added": "2026-12-15T10:13:58Z"
+   "added": "2026-12-15T10:13:58Z",
+   "col": 0
   },
   {
    "id": "wired-nano-banana-3-strip-selfie",
@@ -528,19 +543,6 @@
    "added": "2026-12-14T12:16:53Z"
   },
   {
-   "id": "cnbc-anthropic-coverage-shares-fall",
-   "cat": "business",
-   "h": "Wall Street's banks pile in with Anthropic targets up to $175, Morgan Stanley's the highest. The shares FELL in early trading anyway",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
-   "t": "2026-12-14T12:11:53Z",
-   "group": "anthropic-stock",
-   "tldr": "Anthropic shares fell in extended trading on Monday after several brokerages began covering the stock, CNBC reports, with Morgan Stanley at $175, Jefferies at $165, RBC at $154 and Barclays at $148. Oracle rose ahead of earnings due after the bell.",
-   "col": 2,
-   "card": "Banks see Anthropic at up to $175... early trade fell anyway",
-   "added": "2026-12-14T12:16:53Z"
-  },
-  {
    "id": "nypsc-utilities-manual-control-ai-crypto",
    "cat": "tech",
    "h": "New York orders power and gas utilities to plan for running control systems BY HAND... as AI threatens ENCRYPTION",
@@ -552,18 +554,6 @@
    "col": 1,
    "card": "New York tells utilities: plan to run control systems by hand",
    "added": "2026-12-14T11:13:28Z"
-  },
-  {
-   "id": "mittr-doctor-ai-clones",
-   "cat": "quirky",
-   "h": "Doctors get $500 AN HOUR to build AI CLONES for drug firms... a demo quoted things NO DOCTOR SAID",
-   "src": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "t": "2026-12-14T10:11:47Z",
-   "tldr": "Startups such as Brox pay doctors to train AI clones that drug companies, Pfizer among them, interview instead of real physicians, MIT Technology Review reports. Brox claims 87% accuracy; a Columbia study found clones barely beat generic AI, and a demo report quoted things no doctor said.",
-   "card": "Drug firms now interview AI CLONES of doctors",
-   "added": "2026-12-14T10:14:11Z",
-   "col": 2
   },
   {
    "id": "axios-nsa-delayed-encryption-warnings",
@@ -655,63 +645,58 @@
  },
  "meter": {
   "level": 4,
-  "score": 62,
-  "delta": 1,
+  "score": 64,
+  "delta": 2,
   "moves": [
    {
-    "d": 8,
-    "why": "Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN i...",
-    "id": "wired-nano-banana-3-strip-selfie"
+    "d": 14,
+    "why": "Nvidia FREEZES China shipments of four chips it is ALLOWED to sell...",
+    "id": "cnbc-nvidia-halts-china-compliant-chips"
    },
    {
-    "d": 5,
+    "d": -4,
     "why": "Nvidia's HUANG COMEBACK RALLY is gone: shares close at their LOWEST...",
     "id": "cnbc-nvidia-erases-huang-return-gains"
    },
    {
-    "d": -4,
-    "why": "Nvidia tells Amazon it can PAY FOR ITS CHIPS UP TO A YEAR LATE... a...",
-    "id": "ft-nvidia-amazon-delay-chip-payments"
+    "d": -1,
+    "why": "Britain's PM: the world may be 'MONTHS, POSSIBLY WEEKS, AWAY from q...",
+    "id": "afp-burnham-months-weeks-dangerous-incident"
    }
   ],
   "contrib": {
    "binja-ai-agent-hdcp-keys": 0.5,
-   "nypsc-utilities-manual-control-ai-crypto": 0.6,
-   "bbg-trm-crypto-hacks-9-billion": 0.8,
-   "404-meta-project-vellum-books": 1.0,
-   "tc-artex-nemesiis-gov-hacks": 1.6,
-   "sciam-anthropic-41-proofs-verified": 2.2,
+   "nypsc-utilities-manual-control-ai-crypto": 0.5,
+   "bbg-trm-crypto-hacks-9-billion": 0.7,
+   "404-meta-project-vellum-books": 0.8,
+   "tc-artex-nemesiis-gov-hacks": 1.3,
+   "sciam-anthropic-41-proofs-verified": 1.9,
    "nature-alien-genius-openai-maths": 0.4,
-   "cnbc-texas-audit-184gw-data-centres": 1.4,
-   "cnbc-nvidia-erases-huang-return-gains": 4.7,
-   "ft-nvidia-amazon-delay-chip-payments": 1.1,
-   "scmp-hygon-new-ai-chip-supernode": 0.3,
+   "cnbc-texas-audit-184gw-data-centres": 1.2,
+   "politico-stubb-ai-catastrophe-6-months": 1.3,
+   "cnbc-oracle-q2-backlog-shrinks": 0.1,
+   "cnbc-nvidia-halts-china-compliant-chips": 13.6,
+   "ft-nvidia-amazon-delay-chip-payments": 0.9,
+   "cnbc-nvidia-erases-huang-return-gains": 0.4,
+   "scmp-hygon-new-ai-chip-supernode": 0.2,
    "bbg-lettall-chairman-quits-chip-smuggling": 0.1,
    "cnbc-huang-skips-g20-dinner": 0.1,
-   "openai-skydive-computer-use": 0.1,
-   "politico-stubb-ai-catastrophe-6-months": 1.6,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.1,
-   "cnbc-oracle-q2-backlog-shrinks": 0.1,
    "sec-cloudflare-86b-mystery-ai-lab": 0.1,
-   "kodiak-driverless-ikea-daily-texas": 0.3,
+   "kodiak-driverless-ikea-daily-texas": 0.2,
    "hill-trump-waive-privilege-lutnick": 0.1,
-   "afp-burnham-months-weeks-dangerous-incident": 12.6,
-   "tc-oracle-resold-microsoft-gpus": 0.2,
-   "kh-ai-callers-batter-call-centres": 3.5,
-   "caixin-bytedance-doubao-phone-agent-off": 0.9,
-   "bbg-openai-chinese-ad-firms": 0.4,
-   "bbg-anthropic-pays-terawulf-bond-interest": 1.5,
-   "kh-skt-ai-blocks-chey-divorce-korean": 4.4,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 2.4,
-   "theblock-buterin-ethereum-160-bit-ai": 1.0,
-   "wired-nano-banana-3-strip-selfie": 7.9
+   "afp-burnham-months-weeks-dangerous-incident": 11.4,
+   "tc-oracle-resold-microsoft-gpus": 0.1,
+   "kh-ai-callers-batter-call-centres": 3.0,
+   "caixin-bytedance-doubao-phone-agent-off": 0.7,
+   "bbg-openai-chinese-ad-firms": 0.3,
+   "bbg-anthropic-pays-terawulf-bond-interest": 1.1,
+   "kh-skt-ai-blocks-chey-divorce-korean": 3.8,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 1.8,
+   "theblock-buterin-ethereum-160-bit-ai": 0.8,
+   "wired-nano-banana-3-strip-selfie": 6.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T11:13:06Z",
-    "s": 57
-   },
    {
     "t": "2026-12-08T12:14:25Z",
     "s": 59
@@ -1379,19 +1364,19 @@
    {
     "t": "2026-12-15T10:13:53Z",
     "s": 62
+   },
+   {
+    "t": "2026-12-15T11:13:20Z",
+    "s": 64
    }
   ],
-  "at": "2026-12-15T10:13:53Z",
+  "at": "2026-12-15T11:13:20Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T11:13:06Z",
-     "s": 57
-    },
     {
      "t": "2026-12-08T12:14:25Z",
      "s": 59
@@ -2059,104 +2044,101 @@
     {
      "t": "2026-12-15T10:13:53Z",
      "s": 62
+    },
+    {
+     "t": "2026-12-15T11:13:20Z",
+     "s": 64
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 14,
+     "id": "cnbc-nvidia-halts-china-compliant-chips",
+     "text": "Nvidia freezes China sales of chips it's allowed to sell"
+    },
+    {
+     "d": 11,
      "id": "afp-burnham-months-weeks-dangerous-incident",
      "text": "UK PM: 'months, possibly weeks' from a dangerous AI incident"
     },
     {
-     "d": 8,
-     "id": "wired-nano-banana-3-strip-selfie",
-     "text": "Google's Nano Banana 3 undressed a selfie, no prompt needed"
-    },
-    {
-     "d": -19,
+     "d": -20,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -0.1,
-   "9to5mac-apple-watch-recap-rewind-delay": -0.1,
+   "404-meta-project-vellum-books": -0.2,
    "afp-burnham-months-weeks-dangerous-incident": -1.2,
-   "afp-g20-leaders-press-trump-rein-ai": -0.1,
    "bbg-anthropic-pays-terawulf-bond-interest": -0.4,
-   "bbg-lettall-chairman-quits-chip-smuggling": -0.1,
    "bbg-openai-chinese-ad-firms": -0.1,
    "bbg-trm-crypto-hacks-9-billion": -0.1,
-   "binja-ai-agent-hdcp-keys": -0.1,
-   "caixin-bytedance-doubao-phone-agent-off": -0.3,
-   "cnbc-nvidia-erases-huang-return-gains": 4.7,
+   "caixin-bytedance-doubao-phone-agent-off": -0.2,
+   "cma-meta-whatsapp-ai-rivals-interim": -0.1,
+   "cnbc-nvidia-erases-huang-return-gains": -4.3,
+   "cnbc-nvidia-halts-china-compliant-chips": 13.6,
    "cnbc-texas-audit-184gw-data-centres": -0.2,
-   "ft-nvidia-amazon-delay-chip-payments": -4.0,
-   "hill-trump-waive-privilege-lutnick": -0.1,
-   "kh-ai-callers-batter-call-centres": -0.6,
-   "kh-samsung-bans-smart-glasses-chip-fabs": -0.7,
-   "kh-skt-ai-blocks-chey-divorce-korean": -0.7,
+   "ft-nvidia-amazon-delay-chip-payments": -0.2,
+   "kh-ai-callers-batter-call-centres": -0.5,
+   "kh-samsung-bans-smart-glasses-chip-fabs": -0.6,
+   "kh-skt-ai-blocks-chey-divorce-korean": -0.6,
    "kodiak-driverless-ikea-daily-texas": -0.1,
-   "nature-alien-genius-openai-maths": -0.1,
+   "nypsc-utilities-manual-control-ai-crypto": -0.1,
    "openai-skydive-computer-use": -0.1,
-   "politico-stubb-ai-catastrophe-6-months": -0.2,
+   "politico-stubb-ai-catastrophe-6-months": -0.3,
    "sciam-anthropic-41-proofs-verified": -0.3,
-   "scmp-hygon-new-ai-chip-supernode": -0.7,
-   "tc-artex-nemesiis-gov-hacks": -0.2,
+   "scmp-hygon-new-ai-chip-supernode": -0.1,
+   "tc-artex-nemesiis-gov-hacks": -0.3,
    "tc-oracle-resold-microsoft-gpus": -0.1,
-   "theblock-buterin-ethereum-160-bit-ai": -0.3,
-   "wired-nano-banana-3-strip-selfie": 7.9
+   "theblock-buterin-ethereum-160-bit-ai": -0.2,
+   "wired-nano-banana-3-strip-selfie": -1.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 1.0,
-   "abc-altman-albanese-no-evidence": -0.1,
+   "404-meta-project-vellum-books": 0.8,
    "abc-raimondo-lutnick-china-laughing": -0.1,
-   "afp-burnham-months-weeks-dangerous-incident": 12.6,
-   "axios-nsa-delayed-encryption-warnings": -5.3,
-   "bbg-anthropic-pays-terawulf-bond-interest": 1.5,
-   "bbg-anthropic-shares-lockup-jitters": -0.7,
+   "afp-burnham-months-weeks-dangerous-incident": 11.4,
+   "axios-nsa-delayed-encryption-warnings": -1.1,
+   "bbg-anthropic-pays-terawulf-bond-interest": 1.1,
+   "bbg-anthropic-shares-lockup-jitters": -0.6,
    "bbg-lettall-chairman-quits-chip-smuggling": 0.1,
-   "bbg-openai-chinese-ad-firms": 0.4,
-   "bbg-trm-crypto-hacks-9-billion": 0.8,
-   "bi-openai-secondary-shares-sellers": -5.3,
-   "binja-ai-agent-hdcp-keys": -9.3,
-   "caixin-bytedance-doubao-phone-agent-off": 0.9,
-   "cbs-amodei-extinction-much-lower-10pct": -1.0,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.1,
+   "bbg-openai-chinese-ad-firms": 0.3,
+   "bbg-trm-crypto-hacks-9-billion": 0.7,
+   "bi-openai-secondary-shares-sellers": -4.3,
+   "binja-ai-agent-hdcp-keys": -8.5,
+   "caixin-bytedance-doubao-phone-agent-off": 0.7,
+   "cbs-amodei-extinction-much-lower-10pct": -0.9,
    "cnbc-huang-skips-g20-dinner": 0.1,
-   "cnbc-nvidia-erases-huang-return-gains": 4.7,
+   "cnbc-nvidia-erases-huang-return-gains": 0.4,
+   "cnbc-nvidia-halts-china-compliant-chips": 13.6,
    "cnbc-oracle-q2-backlog-shrinks": 0.1,
-   "cnbc-texas-audit-184gw-data-centres": 1.4,
-   "fortune-kalibrate-ai-gas-prices-suit": -0.2,
-   "fortune-nyc-ai-tax-windfall": -3.3,
-   "ft-nvidia-amazon-delay-chip-payments": 1.1,
+   "cnbc-texas-audit-184gw-data-centres": 1.2,
+   "fortune-nyc-ai-tax-windfall": -2.7,
+   "ft-nvidia-amazon-delay-chip-payments": 0.9,
    "hill-trump-waive-privilege-lutnick": 0.1,
-   "kh-ai-callers-batter-call-centres": 3.5,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 2.4,
-   "kh-skt-ai-blocks-chey-divorce-korean": 4.4,
-   "kodiak-driverless-ikea-daily-texas": 0.3,
-   "kt-korea-free-ai-agents-for-all": -2.6,
-   "mittr-doctor-ai-clones": -5.3,
+   "kh-ai-callers-batter-call-centres": 3.0,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 1.8,
+   "kh-skt-ai-blocks-chey-divorce-korean": 3.8,
+   "kodiak-driverless-ikea-daily-texas": 0.2,
+   "kt-korea-free-ai-agents-for-all": -2.2,
+   "mittr-doctor-ai-clones": -4.3,
    "nature-alien-genius-openai-maths": 0.4,
-   "nypsc-utilities-manual-control-ai-crypto": 0.6,
-   "nyt-un-report-ai-child-harm": -0.2,
-   "openai-skydive-computer-use": 0.1,
-   "physicstoday-theory-ai-existential-crisis": -1.0,
-   "politico-stubb-ai-catastrophe-6-months": 1.6,
-   "reg-wikimedia-ai-tripled-hardware-bills": -2.6,
-   "reuters-asia-ai-trade-governments-step-in": -2.1,
-   "sciam-anthropic-41-proofs-verified": 2.2,
-   "scmp-hygon-new-ai-chip-supernode": 0.3,
+   "nypsc-utilities-manual-control-ai-crypto": -8.6,
+   "nyt-un-report-ai-child-harm": -0.1,
+   "physicstoday-theory-ai-existential-crisis": -0.9,
+   "politico-stubb-ai-catastrophe-6-months": 1.3,
+   "reg-wikimedia-ai-tripled-hardware-bills": -2.2,
+   "reuters-asia-ai-trade-governments-step-in": -1.7,
+   "sciam-anthropic-41-proofs-verified": 1.9,
+   "scmp-hygon-new-ai-chip-supernode": 0.2,
    "sec-cloudflare-86b-mystery-ai-lab": 0.1,
-   "semafor-banks-kim-ai-cease-desist": -5.3,
-   "semafor-democrats-impeach-lutnick": -1.8,
-   "tc-anthropic-490k-users-want-safety": -0.1,
-   "tc-artex-nemesiis-gov-hacks": 1.6,
-   "tc-oracle-resold-microsoft-gpus": 0.2,
-   "theblock-buterin-ethereum-160-bit-ai": 1.0,
-   "wired-nano-banana-3-strip-selfie": 7.9
+   "semafor-banks-kim-ai-cease-desist": -4.3,
+   "semafor-democrats-impeach-lutnick": -1.4,
+   "tc-artex-nemesiis-gov-hacks": 1.3,
+   "tc-oracle-resold-microsoft-gpus": 0.1,
+   "theblock-buterin-ethereum-160-bit-ai": 0.8,
+   "wired-nano-banana-3-strip-selfie": 6.7
   }
  },
  "state": {
@@ -2307,21 +2289,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:14 ET",
+   "asOf": "06:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44632.0,
-     "chg": -4.88
+     "price": 45367.0,
+     "chg": -3.23
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1371.88,
-     "chg": -6.53
+     "price": 1385.71,
+     "chg": -4.72
     }
    ]
   },
@@ -2429,7 +2411,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:14 ET",
+   "asOf": "06:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2445,8 +2427,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 89,
-     "chg": 8,
+     "p": 88,
+     "chg": 10,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 80431
@@ -2475,5 +2457,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T11:18:00Z"
+ "next": "2026-12-15T12:18:00Z"
 }
