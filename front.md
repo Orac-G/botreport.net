@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 12:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Tuesday, December 15, 2026, 12:15 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 - [Tesla's SELF-DRIVING system wins approval for the WHOLE EU... as campaigners raise SAFETY CONCERNS](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo) (BBC)
-- [Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... and Claude LED 26% of its AI R&D](https://www.anthropic.com/institute/scaling-agents) (Anthropic · Company claim)
 - [Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI](https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915) (AP (ABC News))
 - [Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) (CNBC (Reuters))
 
 ## All stories (newest first)
 
+- [Trump's cyber chief pick helped the Pentagon BLACKLIST ANTHROPIC... then reported owning its STOCK, CNBC finds](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) (CNBC)
+- [Google says Gemini 4 built enzymes that fix CO2 FASTER THAN NATURE'S... in early lab tests](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) (Google · Company claim)
 - [Radiology giant RadNet tells the SEC of a rise in 'AI-DRIVEN' hacking... THREE BREACHES since October, patient data likely EXPOSED](https://therecord.media/radnet-radiology-company-reports-cyberattacks) (The Record)
 - [Trump says he and Xi will discuss AI 'GUARDRAILS'... as G20 leaders WARN of the risks](https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks) (Bloomberg)
 - [OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER build superintelligence' than lose control](https://openai.com/index/preserving-human-understanding/) (OpenAI · Company claim)
@@ -25,6 +27,7 @@ Updated Tuesday, December 15, 2026, 12:15 ET. Every headline links to the origin
 - [Scott Aaronson: Statement from Cryptographers](https://scottaaronson.blog/?p=10494) (Shtetl-Optimized · Opinion)
 - [OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathematician calls the proof 'BORDERLINE UNREADABLE'](https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) (Scientific American · Not yet verified)
 - [AI for COWS is now a $5.3 BILLION business: Halter raises $255 million, with Thiel's VC fund in the round](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows) (Bloomberg)
+- [Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... and Claude LED 26% of its AI R&D](https://www.anthropic.com/institute/scaling-agents) (Anthropic · Company claim)
 - [OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT'](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies) (Axios)
 - [DeepMind's HASSABIS privately urged No 10 to put MORE AI into Britain's DEFENCE, Guardian reports](https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence) (The Guardian)
 - [Australia's eSafety: Discord and Snap DIDN'T TEST whether their AI could make CHILD ABUSE MATERIAL](https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282) (ABC (Australia))
@@ -49,7 +52,6 @@ Updated Tuesday, December 15, 2026, 12:15 ET. Every headline links to the origin
 - ['A RECIPE FOR DISASTER': Lula and G20 leaders press Trump to REIN IN AI at his own resort](https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html) (AFP)
 - [Trump says he's OPEN to waiving executive privilege so Lutnick can testify on CHIP EXPORTS TO CHINA](https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/) (The Hill)
 - [Cloudflare's $8.6 BILLION mystery client: an unnamed 'leading U.S.-based AI company' rents its CPUs for SEVEN YEARS](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm) (Cloudflare (SEC filing))
-- [NOBODY IN THE CAB: Kodiak's robot semis now haul IKEA freight Dallas to Houston EVERY DAY](https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea) (Kodiak AI · Company claim)
 - [Oracle beats and shares RISE after hours... but its AI BACKLOG SHRINKS 4%, to $638 BILLION](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (CNBC)
 - [Perplexity says it's now worth $35 BILLION with Nvidia in the round... and 74% of its tokens go to AGENT TASKS](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/) (TechCrunch · Company claim)
 - ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
@@ -57,10 +59,7 @@ Updated Tuesday, December 15, 2026, 12:15 ET. Every headline links to the origin
 - [UK watchdog ORDERS Meta to keep RIVAL AI AGENTS on WhatsApp... on the same fees as before its own bot arrived](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk) (Competition and Markets Authority)
 - [Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's record... most have NO CUSTOMERS](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) (CNBC)
 - [Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals who just 'fix the bug'? Asked about Huang and Zuckerberg: 'PEOPLE LIKE THAT'](https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/) (Fortune)
-- [Apple holds back the Watch AI that RECAPS YOUR CONVERSATIONS... Siri Recap and Live Rewind stay in beta after a PRIVACY BACKLASH](https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/) (9to5Mac)
-- [OpenAI's SKYDIVE lets ChatGPT drive your Mac by voice... '17 TIMES FASTER' than before, OpenAI claims](https://openai.com/index/meet-skydive/) (OpenAI · Company claim)
 - [Helen Toner: Minimum Viable Superintelligence](https://helentoner.substack.com/p/minimum-viable-superintelligence) (Rising Tide · Opinion)
-- ['ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, Nature reports](https://www.nature.com/articles/d41586-026-04079-8) (Nature)
 - [AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) (TechCrunch)
 
 ## Quote of the Day
@@ -70,15 +69,15 @@ Updated Tuesday, December 15, 2026, 12:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 6 in 24 hours.**
 
 What moved it:
 
-- OpenAI's AI claims it has proved Beal's conjecture (+19)
-- Anthropic: 43,000 agents at work, 5,300 humans (+7)
-- Older stories cooling off (-21)
+- OpenAI's AI claims it has proved Beal's conjecture (+16)
+- Anthropic: Claude ran a Russian army recruiting front's office (+10)
+- Older stories cooling off (-20)
 
-Last 24 hours: 70 at 15:13 ET, 65 at 18:13 ET, 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET.
+Last 24 hours: 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
