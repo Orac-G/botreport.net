@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 10:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 15, 2026, 09:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Bloomberg: G20 calls AI 'SUPER INTELLIGENCE'... 'OUT OF RESPECT FOR THE US PRESIDENCY'](https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us) (Bloomberg)
+- [Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a source says](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/) (TheWrap)
+- [Scott Aaronson: Statement from Cryptographers](https://scottaaronson.blog/?p=10494) (Shtetl-Optimized · Opinion)
 - [OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathematician calls the proof 'BORDERLINE UNREADABLE'](https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) (Scientific American · Not yet verified)
 - [AI for COWS is now a $5.3 BILLION business: Halter raises $255 million, with Thiel's VC fund in the round](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows) (Bloomberg)
 - [DeepMind's HASSABIS privately urged No 10 to put MORE AI into Britain's DEFENCE, Guardian reports](https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence) (The Guardian)
@@ -58,9 +61,6 @@ Updated Tuesday, December 15, 2026, 09:14 ET. Every headline links to the origin
 - [Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMENTS for you... and keeps working while your phone is LOCKED](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) (TechCrunch)
 - [Burnham at the G20: AI must 'ALWAYS STAY UNDER HUMAN CONTROL'... Britain wants a GLOBAL AI DEAL by next year's summit in Manchester](https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely) (France 24)
 - [Meta planned to SCAN AND DESTROY MILLIONS of books for AI... 'Buying a book, CUTTING OFF THE SPINE, scanning pages: FINE,' unsealed slides say](https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/) (404 Media)
-- [Nathan Lambert: Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek) (Interconnects · Opinion)
-- [Record year for crypto thieves: nearly $9 BILLION stolen as AI speeds up the attacks, TRM says](https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says) (Bloomberg)
-- [DeepSeek drops a free 763-BILLION-parameter model... trained partly on HUAWEI'S ASCEND chips, it says](https://api-docs.deepseek.com/updates/) (DeepSeek · Company claim)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Tuesday, December 15, 2026, 09:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 18 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 20 in 24 hours.**
 
 What moved it:
 
 - OpenAI asks Washington for an AI agency to keep AI in check (+12)
 - Anthropic: 43,000 agents at work, 5,300 humans (+9)
-- Older stories cooling off (-3)
+- Older stories cooling off (-1)
 
-Last 24 hours: 66 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET.
+Last 24 hours: 67 at 13:14 ET, 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

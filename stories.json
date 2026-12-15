@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T14:14:32Z",
+ "updated": "2026-12-15T15:13:57Z",
  "stories": [
+  {
+   "id": "bbg-g20-super-intelligence-footnote",
+   "cat": "politics",
+   "h": "Bloomberg: G20 calls AI 'SUPER INTELLIGENCE'... 'OUT OF RESPECT FOR THE US PRESIDENCY'",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us",
+   "t": "2026-12-15T15:11:48Z",
+   "tldr": "Bloomberg reports that the most notable part of the G20 communique is a footnote. It says that 'out of respect for the US presidency' the leaders agree to refer to artificial intelligence by the term favored by the US: 'Super Intelligence'.",
+   "col": 2,
+   "card": "G20 renames AI 'Super Intelligence' out of respect for the US",
+   "added": "2026-12-15T15:18:05Z"
+  },
+  {
+   "id": "wrap-nyt-google-ai-licensing",
+   "cat": "business",
+   "h": "Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a source says",
+   "src": "TheWrap",
+   "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
+   "t": "2026-12-15T15:11:48Z",
+   "tldr": "The New York Times signed a multiyear deal letting Google show summaries and excerpts of its journalism in AI products, TheWrap reports; terms were not disclosed. A person familiar says Google may also train models on it, while the Times sues OpenAI, Microsoft, Perplexity and Grok's maker.",
+   "col": 2,
+   "card": "NYT licenses its journalism to Google's AI",
+   "added": "2026-12-15T15:18:05Z"
+  },
   {
    "id": "bbc-tesla-self-driving-eu-approval",
    "cat": "tech",
@@ -586,47 +610,6 @@
    "col": 0
   },
   {
-   "id": "bbg-trm-crypto-hacks-9-billion",
-   "cat": "tech",
-   "h": "Record year for crypto thieves: nearly $9 BILLION stolen as AI speeds up the attacks, TRM says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
-   "t": "2026-12-14T14:11:57Z",
-   "tldr": "Crypto hacks stole nearly $9 billion this year, a record, as AI use intensified the scale and speed of attacks, according to a new TRM Labs report, Bloomberg reports.",
-   "col": 2,
-   "card": "Crypto thieves' record year: nearly $9B stolen, TRM says",
-   "added": "2026-12-14T14:14:19Z"
-  },
-  {
-   "id": "deepseek-v41-flash-1214-ascend",
-   "cat": "tech",
-   "h": "DeepSeek drops a free 763-BILLION-parameter model... trained partly on HUAWEI'S ASCEND chips, it says",
-   "src": "DeepSeek",
-   "url": "https://api-docs.deepseek.com/updates/",
-   "t": "2026-12-14T13:11:47Z",
-   "label": "Company claim",
-   "tldr": "DeepSeek released V4.1-Flash-1214 on Monday, saying it was trained jointly on Nvidia and Huawei Ascend 950DT chips and is stronger at long computer-use tasks and building projects. The 763-billion-parameter model's weights are free to download under the MIT licence; API pricing is unchanged, DeepSeek says.",
-   "col": 2,
-   "card": "DeepSeek's free 763B model was trained partly on Huawei chips",
-   "added": "2026-12-14T13:13:36Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50889013",
-    "comments": 873
-   }
-  },
-  {
-   "id": "op-nathan-lambert-12141416",
-   "cat": "tech",
-   "h": "Nathan Lambert: Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
-   "src": "Interconnects",
-   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-   "t": "2026-12-14T14:16:04Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-14T15:13:59Z"
-  },
-  {
    "id": "op-helen-toner-12141824",
    "cat": "tech",
    "h": "Helen Toner: Minimum Viable Superintelligence",
@@ -663,6 +646,18 @@
    "col": 2,
    "tldr": "Zvi Mowshowitz argues that OpenAI's system card for GPT-6.3 Astra shows capabilities improving while alignment looks static at best. He says the bigger problem is what the card leaves out, including undisclosed critical-threshold results and no external evaluations.",
    "added": "2026-12-15T06:13:45Z"
+  },
+  {
+   "id": "op-scott-aaronson-12151416",
+   "cat": "tech",
+   "h": "Scott Aaronson: Statement from Cryptographers",
+   "src": "Shtetl-Optimized",
+   "url": "https://scottaaronson.blog/?p=10494",
+   "t": "2026-12-15T14:16:06Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-15T15:18:05Z"
   }
  ],
  "quote": {
@@ -673,56 +668,57 @@
  },
  "meter": {
   "level": 4,
-  "score": 72,
-  "delta": 0,
+  "score": 71,
+  "delta": -1,
   "moves": [
    {
-    "d": 8,
-    "why": "OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathemat...",
-    "id": "sciam-openai-catalan-constant-irrational"
+    "d": 1,
+    "why": "Bloomberg: G20 calls AI 'SUPER INTELLIGENCE'... 'OUT OF RESPECT FOR...",
+    "id": "bbg-g20-super-intelligence-footnote"
    },
    {
-    "d": -5,
-    "why": "Nvidia FREEZES China shipments of four chips it is ALLOWED to sell...",
-    "id": "cnbc-nvidia-halts-china-compliant-chips"
+    "d": 1,
+    "why": "Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a sou...",
+    "id": "wrap-nyt-google-ai-licensing"
    },
    {
-    "d": 4,
-    "why": "Tesla's SELF-DRIVING system wins approval for the WHOLE EU... as ca...",
-    "id": "bbc-tesla-self-driving-eu-approval"
+    "d": -1,
+    "why": "Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... a...",
+    "id": "anthropic-43000-agents-26pct-rd"
    }
   ],
   "contrib": {
-   "nypsc-utilities-manual-control-ai-crypto": 0.3,
-   "bbg-trm-crypto-hacks-9-billion": 0.4,
-   "404-meta-project-vellum-books": 0.5,
+   "nypsc-utilities-manual-control-ai-crypto": 0.2,
+   "bbg-trm-crypto-hacks-9-billion": 0.3,
+   "404-meta-project-vellum-books": 0.4,
    "tc-artex-nemesiis-gov-hacks": 0.7,
-   "sciam-openai-catalan-constant-irrational": 8.1,
-   "sciam-anthropic-41-proofs-verified": 0.3,
+   "sciam-openai-catalan-constant-irrational": 7.6,
+   "sciam-anthropic-41-proofs-verified": 0.2,
    "nature-alien-genius-openai-maths": 0.1,
-   "cnbc-texas-audit-184gw-data-centres": 0.7,
+   "cnbc-texas-audit-184gw-data-centres": 0.6,
    "politico-stubb-ai-catastrophe-6-months": 0.7,
-   "cnbc-nvidia-halts-china-compliant-chips": 4.1,
+   "cnbc-nvidia-halts-china-compliant-chips": 3.8,
    "ft-nvidia-amazon-delay-chip-payments": 0.5,
    "cnbc-nvidia-erases-huang-return-gains": 0.1,
    "scmp-hygon-new-ai-chip-supernode": 0.1,
-   "afp-burnham-months-weeks-dangerous-incident": 2.9,
-   "tc-oracle-resold-microsoft-gpus": 0.1,
-   "kh-ai-callers-batter-call-centres": 1.6,
-   "caixin-bytedance-doubao-phone-agent-off": 0.3,
+   "kh-ai-callers-batter-call-centres": 1.5,
+   "caixin-bytedance-doubao-phone-agent-off": 0.2,
    "bbg-openai-chinese-ad-firms": 0.1,
    "bbg-anthropic-pays-terawulf-bond-interest": 0.4,
-   "kh-skt-ai-blocks-chey-divorce-korean": 2.0,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 0.7,
-   "theblock-buterin-ethereum-160-bit-ai": 0.3,
-   "wired-nano-banana-3-strip-selfie": 3.7,
-   "axios-openai-federal-global-ai-agency": 11.5,
-   "ap-pope-ban-lethal-autonomous-weapons": 5.4,
-   "guardian-hassabis-no10-defence-ai": 0.7,
-   "abcau-esafety-csam-ai-gaps": 2.2,
-   "anthropic-43000-agents-26pct-rd": 9.3,
-   "bbc-tesla-self-driving-eu-approval": 3.5,
-   "bbg-halter-ai-cows-53b": 1.2
+   "kh-skt-ai-blocks-chey-divorce-korean": 1.9,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.6,
+   "afp-burnham-months-weeks-dangerous-incident": 2.7,
+   "theblock-buterin-ethereum-160-bit-ai": 0.2,
+   "wired-nano-banana-3-strip-selfie": 3.4,
+   "axios-openai-federal-global-ai-agency": 11.7,
+   "ap-pope-ban-lethal-autonomous-weapons": 5.5,
+   "guardian-hassabis-no10-defence-ai": 0.6,
+   "abcau-esafety-csam-ai-gaps": 1.8,
+   "anthropic-43000-agents-26pct-rd": 8.7,
+   "bbc-tesla-self-driving-eu-approval": 2.9,
+   "bbg-halter-ai-cows-53b": 1.0,
+   "bbg-g20-super-intelligence-footnote": 1.2,
+   "wrap-nyt-google-ai-licensing": 1.2
   },
   "lastAdjust": 0,
   "history": [
@@ -1397,13 +1393,17 @@
    {
     "t": "2026-12-15T14:14:31Z",
     "s": 72
+   },
+   {
+    "t": "2026-12-15T15:13:57Z",
+    "s": 71
    }
   ],
-  "at": "2026-12-15T14:14:31Z",
+  "at": "2026-12-15T15:13:57Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 18,
+   "delta": 20,
    "period": "in 24 hours",
    "line": [
     {
@@ -2077,6 +2077,10 @@
     {
      "t": "2026-12-15T14:14:31Z",
      "s": 72
+    },
+    {
+     "t": "2026-12-15T15:13:57Z",
+     "s": 71
     }
    ],
    "drivers": [
@@ -2091,87 +2095,89 @@
      "text": "Anthropic: 43,000 agents at work, 5,300 humans"
     },
     {
-     "d": -3,
+     "d": -1,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abcau-esafety-csam-ai-gaps": -0.6,
-   "afp-burnham-months-weeks-dangerous-incident": -0.4,
-   "anthropic-43000-agents-26pct-rd": -1.3,
-   "ap-pope-ban-lethal-autonomous-weapons": -0.3,
-   "axios-openai-federal-global-ai-agency": -0.8,
-   "bbc-tesla-self-driving-eu-approval": 3.5,
-   "bbg-anthropic-pays-terawulf-bond-interest": -0.2,
-   "bbg-halter-ai-cows-53b": 1.2,
-   "binja-ai-agent-hdcp-keys": -0.3,
-   "cnbc-nvidia-erases-huang-return-gains": -0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": -5.3,
-   "ft-nvidia-amazon-delay-chip-payments": -0.1,
-   "guardian-hassabis-no10-defence-ai": -0.2,
-   "kh-ai-callers-batter-call-centres": -0.3,
-   "kh-samsung-bans-smart-glasses-chip-fabs": -0.2,
-   "kh-skt-ai-blocks-chey-divorce-korean": -0.3,
-   "nature-alien-genius-openai-maths": -0.1,
-   "politico-stubb-ai-catastrophe-6-months": -0.1,
-   "sciam-anthropic-41-proofs-verified": -0.9,
-   "sciam-openai-catalan-constant-irrational": 8.1,
-   "tc-artex-nemesiis-gov-hacks": -0.1,
+   "404-meta-project-vellum-books": -0.1,
+   "abcau-esafety-csam-ai-gaps": -0.4,
+   "afp-burnham-months-weeks-dangerous-incident": -0.2,
+   "anthropic-43000-agents-26pct-rd": -0.6,
+   "ap-pope-ban-lethal-autonomous-weapons": 0.1,
+   "axios-openai-federal-global-ai-agency": 0.2,
+   "bbc-tesla-self-driving-eu-approval": -0.6,
+   "bbg-g20-super-intelligence-footnote": 1.2,
+   "bbg-halter-ai-cows-53b": -0.2,
+   "bbg-trm-crypto-hacks-9-billion": -0.1,
+   "caixin-bytedance-doubao-phone-agent-off": -0.1,
+   "cnbc-nvidia-halts-china-compliant-chips": -0.3,
+   "cnbc-texas-audit-184gw-data-centres": -0.1,
+   "guardian-hassabis-no10-defence-ai": -0.1,
+   "kh-ai-callers-batter-call-centres": -0.1,
+   "kh-samsung-bans-smart-glasses-chip-fabs": -0.1,
+   "kh-skt-ai-blocks-chey-divorce-korean": -0.1,
+   "nypsc-utilities-manual-control-ai-crypto": -0.1,
+   "sciam-anthropic-41-proofs-verified": -0.1,
+   "sciam-openai-catalan-constant-irrational": -0.5,
+   "tc-oracle-resold-microsoft-gpus": -0.1,
    "theblock-buterin-ethereum-160-bit-ai": -0.1,
-   "wired-nano-banana-3-strip-selfie": -0.5
+   "wired-nano-banana-3-strip-selfie": -0.3,
+   "wrap-nyt-google-ai-licensing": 1.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 0.5,
-   "abcau-esafety-csam-ai-gaps": 2.2,
-   "afp-burnham-months-weeks-dangerous-incident": 2.9,
-   "anthropic-43000-agents-26pct-rd": 9.3,
-   "ap-pope-ban-lethal-autonomous-weapons": 5.4,
+   "404-meta-project-vellum-books": 0.4,
+   "abcau-esafety-csam-ai-gaps": 1.8,
+   "afp-burnham-months-weeks-dangerous-incident": 2.7,
+   "anthropic-43000-agents-26pct-rd": 8.7,
+   "ap-pope-ban-lethal-autonomous-weapons": 5.5,
    "axios-nsa-delayed-encryption-warnings": -0.5,
-   "axios-openai-federal-global-ai-agency": 11.5,
-   "bbc-tesla-self-driving-eu-approval": 3.5,
+   "axios-openai-federal-global-ai-agency": 11.7,
+   "bbc-tesla-self-driving-eu-approval": 2.9,
    "bbg-anthropic-pays-terawulf-bond-interest": 0.4,
-   "bbg-anthropic-shares-lockup-jitters": -0.3,
-   "bbg-halter-ai-cows-53b": 1.2,
+   "bbg-anthropic-shares-lockup-jitters": -0.2,
+   "bbg-g20-super-intelligence-footnote": 1.2,
+   "bbg-halter-ai-cows-53b": 1.0,
    "bbg-openai-chinese-ad-firms": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": -8.8,
-   "bi-openai-secondary-shares-sellers": -2.2,
-   "binja-ai-agent-hdcp-keys": -6.4,
-   "caixin-bytedance-doubao-phone-agent-off": 0.3,
+   "bbg-trm-crypto-hacks-9-billion": -8.3,
+   "bi-openai-secondary-shares-sellers": -1.8,
+   "binja-ai-agent-hdcp-keys": -6.0,
+   "caixin-bytedance-doubao-phone-agent-off": 0.2,
    "cbs-amodei-extinction-much-lower-10pct": -0.4,
-   "cnbc-anthropic-coverage-shares-fall": -1.2,
-   "cnbc-brad-smith-act-before-catastrophe": -1.2,
+   "cnbc-anthropic-coverage-shares-fall": -1.0,
+   "cnbc-brad-smith-act-before-catastrophe": -1.0,
    "cnbc-nvidia-erases-huang-return-gains": 0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": 4.1,
-   "cnbc-texas-audit-184gw-data-centres": 0.7,
-   "deepseek-v41-flash-1214-ascend": -4.4,
-   "fortune-nyc-ai-tax-windfall": -1.4,
+   "cnbc-nvidia-halts-china-compliant-chips": 3.8,
+   "cnbc-texas-audit-184gw-data-centres": 0.6,
+   "deepseek-v41-flash-1214-ascend": -3.6,
+   "fortune-nyc-ai-tax-windfall": -1.1,
    "ft-nvidia-amazon-delay-chip-payments": 0.5,
-   "guardian-hassabis-no10-defence-ai": 0.7,
-   "kh-ai-callers-batter-call-centres": 1.6,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 0.7,
-   "kh-skt-ai-blocks-chey-divorce-korean": 2.0,
-   "kt-korea-free-ai-agents-for-all": -1.1,
-   "mittr-doctor-ai-clones": -2.2,
+   "guardian-hassabis-no10-defence-ai": 0.6,
+   "kh-ai-callers-batter-call-centres": 1.5,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.6,
+   "kh-skt-ai-blocks-chey-divorce-korean": 1.9,
+   "kt-korea-free-ai-agents-for-all": -0.9,
+   "mittr-doctor-ai-clones": -1.8,
    "nature-alien-genius-openai-maths": 0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -6.2,
-   "nyt-un-report-ai-child-harm": -0.1,
+   "nypsc-utilities-manual-control-ai-crypto": -5.9,
+   "pbs-merriam-webster-agency-woty": -1.9,
    "physicstoday-theory-ai-existential-crisis": -0.6,
    "politico-stubb-ai-catastrophe-6-months": 0.7,
-   "reg-wikimedia-ai-tripled-hardware-bills": -1.1,
-   "reuters-asia-ai-trade-governments-step-in": -0.9,
-   "sciam-anthropic-41-proofs-verified": 0.3,
-   "sciam-openai-catalan-constant-irrational": 8.1,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.9,
+   "reuters-asia-ai-trade-governments-step-in": -0.7,
+   "sciam-anthropic-41-proofs-verified": 0.2,
+   "sciam-openai-catalan-constant-irrational": 7.6,
    "scmp-hygon-new-ai-chip-supernode": 0.1,
-   "semafor-banks-kim-ai-cease-desist": -2.2,
-   "semafor-democrats-impeach-lutnick": -0.7,
-   "semafor-openai-texas-wilks-primrose": -1.5,
+   "semafor-banks-kim-ai-cease-desist": -1.8,
+   "semafor-democrats-impeach-lutnick": -0.6,
+   "semafor-openai-texas-wilks-primrose": -1.2,
    "tc-artex-nemesiis-gov-hacks": 0.7,
-   "tc-oracle-resold-microsoft-gpus": 0.1,
-   "theblock-buterin-ethereum-160-bit-ai": 0.3,
-   "wired-nano-banana-3-strip-selfie": 3.7
+   "theblock-buterin-ethereum-160-bit-ai": 0.2,
+   "wired-nano-banana-3-strip-selfie": 3.4,
+   "wrap-nyt-google-ai-licensing": 1.2
   }
  },
  "state": {
@@ -2208,51 +2214,51 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 14",
+   "asOf": "10:18 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 123.62,
-     "chg": -3.07
+     "price": 120.49,
+     "chg": -2.53
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 123.21,
-     "chg": 1.29
+     "price": 130.4,
+     "chg": 5.84
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 102.03,
-     "chg": -3.11
+     "price": 106.05,
+     "chg": 3.94
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 39.55,
-     "chg": -2.94
+     "price": 40.06,
+     "chg": 1.29
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 84.4,
-     "chg": 0.13
+     "price": 84.37,
+     "chg": -0.04
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 175.89,
-     "chg": -2.19
+     "price": 178.46,
+     "chg": 1.46
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23308.75,
-     "chg": -1.18
+     "price": 23332.52,
+     "chg": 0.1
     }
    ]
   },
@@ -2322,21 +2328,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:14 ET",
+   "asOf": "10:18 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45813.0,
-     "chg": -2.0
+     "price": 44659.0,
+     "chg": -5.04
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1402.44,
-     "chg": -3.1
+     "price": 1372.41,
+     "chg": -6.52
     }
    ]
   },
@@ -2444,51 +2450,51 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:14 ET",
+   "asOf": "10:18 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 34,
-     "chg": -8,
+     "p": 40,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 267996
+     "v24": 332035
+    },
+    {
+     "key": "pm:which-math-problems-will-ai-solve-in-2026",
+     "q": "Which math problems will AI labs announce solving in 2026?",
+     "lead": "Beal's Conjecture",
+     "p": ">99",
+     "chg": 96,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+     "v24": 124979
     },
     {
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 86,
-     "chg": 8,
+     "p": 94,
+     "chg": 16,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
-     "v24": 80431
+     "v24": 103661
     },
     {
-     "key": "ks:KXLLM1-26DEC31",
-     "q": "Best AI at the end of 2026? (Arena AI)",
-     "lead": "Gemini",
-     "p": 88,
-     "chg": 0,
-     "src": "Kalshi",
-     "url": "https://kalshi.com/markets/kxllm1",
-     "v24": 48925
-    },
-    {
-     "key": "pm:largest-company-end-of-december-2026",
-     "q": "Largest Company end of December 2026?",
-     "lead": "Apple",
-     "p": 99,
-     "chg": 0,
+     "key": "pm:p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+     "q": "P vs NP proven equal or unequal by end of 2027?",
+     "lead": "Not solved by Dec 31, 2027",
+     "p": 57,
+     "chg": -1,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-     "v24": 47531
+     "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+     "v24": 64066
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T15:18:00Z"
+ "next": "2026-12-15T16:18:00Z"
 }
