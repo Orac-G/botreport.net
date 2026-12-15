@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 14, 2026, 20:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Dean Ball: Is Insurance the Answer?](https://www.hyperdimensional.co/p/is-insurance-the-answer) (Hyperdimensional · Opinion)
 - [Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch · Company claim)
 - [Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvidia's board lawyer as the White House REASSURED it about HUANG](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (New York Times)
 - [Trump says he's OPEN to waiving executive privilege so Lutnick can testify on CHIP EXPORTS TO CHINA](https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/) (The Hill)
@@ -54,7 +55,6 @@ Updated Monday, December 14, 2026, 20:13 ET. Every headline links to the origina
 - [Overnight jitters: Anthropic shares SLIPPED as insiders' LOCKUP nears its end... and OpenAI's new model piled on, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model) (Bloomberg)
 - [Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (Simon Willison · Opinion)
 - [Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/) (CBS News)
-- [Zvi Mowshowitz: Risk Rises For Anthropic’s Model 7](https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7) (Zvi Mowshowitz · Opinion)
 - [The U.N. maps how AI could HARM CHILDREN... a new report meant to guide SAFETY RULES, the Times reports](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) (New York Times)
 - ['China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHISTICATED AI chip' go to China... Lutnick fires back: best chips to China are 'ILLEGAL'](https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963) (ABC News)
 - [Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (TechCrunch · Company claim)
@@ -69,15 +69,15 @@ Updated Monday, December 14, 2026, 20:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 30 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 29 in 24 hours.**
 
 What moved it:
 
 - Meta's plan: buy millions of books, cut the spines, feed the AI (+9)
 - Times: Trump aides talked to Nvidia's board lawyer about Huang (+8)
-- Everything else (+13)
+- Everything else (+12)
 
-Last 24 hours: 33 at 20:13 ET, 33 at 23:12 ET, 44 at 02:13 ET, 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET, 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET.
+Last 24 hours: 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET, 59 at 06:13 ET, 54 at 09:13 ET, 66 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 60 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

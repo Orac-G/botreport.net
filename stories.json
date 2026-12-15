@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:13:19Z",
+ "updated": "2026-12-15T02:13:24Z",
  "stories": [
   {
    "id": "tc-oracle-resold-microsoft-gpus",
@@ -93,7 +93,7 @@
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
    "t": "2026-12-14T21:11:47Z",
-   "tldr": "Oracle reported fiscal second-quarter revenue of $22.1 billion, up 38% and above estimates, with cloud revenue up 80% and $42 billion in new cloud contracts from Google, Meta and others, CNBC reports. Its backlog fell about 4% to $638 billion, and the stock rose about 6% after hours.",
+   "tldr": "Oracle reported fiscal second-quarter revenue of $22.1 billion, up 38% and above estimates, with cloud revenue up 80% and $42 billion in new cloud contracts from Google, Meta and others, CNBC reports. Its backlog fell about 4% to $638 billion, and the stock rose about 1% in extended trading.",
    "col": 1,
    "card": "Oracle beats estimates, but its AI backlog shrinks 4%",
    "added": "2026-12-14T21:14:12Z",
@@ -614,18 +614,6 @@
    "col": 2
   },
   {
-   "id": "op-zvi-mowshowitz-12140114",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: Risk Rises For Anthropic\u2019s Model 7",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
-   "t": "2026-12-14T01:14:45Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-14T02:13:43Z"
-  },
-  {
    "id": "op-simon-willison-12140515",
    "cat": "tech",
    "h": "Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -662,6 +650,18 @@
    "col": 1,
    "tldr": "Toner argues that conservative extrapolation from today's AI points to a \"minimum viable superintelligence\": faster, longer-working, self-improving systems that coordinate many copies, superhuman but not all-powerful. Because it needs no major breakthroughs, she says it deserves serious planning now rather than waiting for a clear AGI milestone.",
    "added": "2026-12-14T19:15:26Z"
+  },
+  {
+   "id": "op-dean-ball-12150114",
+   "cat": "tech",
+   "h": "Dean Ball: Is Insurance the Answer?",
+   "src": "Hyperdimensional",
+   "url": "https://www.hyperdimensional.co/p/is-insurance-the-answer",
+   "t": "2026-12-15T01:14:49Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-15T01:14:56Z"
   }
  ],
  "quote": {
@@ -672,51 +672,41 @@
  },
  "meter": {
   "level": 4,
-  "score": 63,
-  "delta": -2,
-  "moves": [
-   {
-    "d": 2,
-    "why": "Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rente...",
-    "id": "tc-oracle-resold-microsoft-gpus"
-   }
-  ],
+  "score": 60,
+  "delta": -3,
+  "moves": [],
   "contrib": {
-   "binja-ai-agent-hdcp-keys": 1.5,
+   "binja-ai-agent-hdcp-keys": 1.4,
    "nypsc-utilities-manual-control-ai-crypto": 1.5,
    "cnbc-brad-smith-act-before-catastrophe": 0.1,
    "cnbc-anthropic-coverage-shares-fall": 0.1,
-   "deepseek-v41-flash-1214-ascend": 0.3,
+   "deepseek-v41-flash-1214-ascend": 0.2,
    "semafor-openai-texas-wilks-primrose": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": 2.2,
-   "pbs-merriam-webster-agency-woty": 0.2,
-   "404-meta-project-vellum-books": 9.0,
-   "tc-artex-nemesiis-gov-hacks": 4.3,
-   "tc-google-gemini-agent-launch": 0.7,
-   "afp-g20-leaders-press-trump-rein-ai": 1.2,
+   "bbg-trm-crypto-hacks-9-billion": 2.1,
+   "pbs-merriam-webster-agency-woty": 0.1,
+   "404-meta-project-vellum-books": 9.2,
+   "tc-artex-nemesiis-gov-hacks": 4.1,
+   "tc-google-gemini-agent-launch": 0.6,
+   "afp-g20-leaders-press-trump-rein-ai": 1.0,
    "f24-burnham-g20-human-control": 0.1,
-   "sciam-anthropic-41-proofs-verified": 6.1,
-   "nature-alien-genius-openai-maths": 1.2,
-   "cnbc-texas-audit-184gw-data-centres": 3.9,
-   "nyt-clayton-sims-reassured-nvidia-huang": 7.5,
-   "fortune-amodei-dont-know-how-they-work": 0.3,
+   "sciam-anthropic-41-proofs-verified": 5.8,
+   "nature-alien-genius-openai-maths": 1.1,
+   "cnbc-texas-audit-184gw-data-centres": 3.7,
+   "nyt-clayton-sims-reassured-nvidia-huang": 7.7,
+   "fortune-amodei-dont-know-how-they-work": 0.2,
    "tc-perplexity-35b-nvidia": 0.1,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.4,
-   "openai-skydive-computer-use": 1.2,
-   "politico-stubb-ai-catastrophe-6-months": 4.4,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.5,
-   "cnbc-oracle-q2-backlog-shrinks": 0.6,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.8,
-   "kodiak-driverless-ikea-daily-texas": 2.3,
-   "hill-trump-waive-privilege-lutnick": 1.0,
-   "tc-oracle-resold-microsoft-gpus": 1.6
+   "9to5mac-apple-watch-recap-rewind-delay": 0.3,
+   "openai-skydive-computer-use": 1.0,
+   "politico-stubb-ai-catastrophe-6-months": 4.1,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.4,
+   "cnbc-oracle-q2-backlog-shrinks": 0.5,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.7,
+   "kodiak-driverless-ikea-daily-texas": 2.0,
+   "hill-trump-waive-privilege-lutnick": 0.8,
+   "tc-oracle-resold-microsoft-gpus": 1.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T01:14:08Z",
-    "s": 52
-   },
    {
     "t": "2026-12-08T02:14:25Z",
     "s": 56
@@ -1388,19 +1378,19 @@
    {
     "t": "2026-12-15T01:13:19Z",
     "s": 63
+   },
+   {
+    "t": "2026-12-15T02:13:24Z",
+    "s": 60
    }
   ],
-  "at": "2026-12-15T01:13:19Z",
+  "at": "2026-12-15T02:13:24Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 30,
+   "delta": 29,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T01:14:08Z",
-     "s": 52
-    },
     {
      "t": "2026-12-08T02:14:25Z",
      "s": 56
@@ -2072,6 +2062,10 @@
     {
      "t": "2026-12-15T01:13:19Z",
      "s": 63
+    },
+    {
+     "t": "2026-12-15T02:13:24Z",
+     "s": 60
     }
    ],
    "drivers": [
@@ -2086,7 +2080,7 @@
      "text": "Times: Trump aides talked to Nvidia's board lawyer about Huang"
     },
     {
-     "d": 13,
+     "d": 12,
      "text": "Everything else"
     }
    ]
@@ -2094,74 +2088,71 @@
   "change": {
    "404-meta-project-vellum-books": 0.2,
    "9to5mac-apple-watch-recap-rewind-delay": -0.1,
-   "afp-g20-leaders-press-trump-rein-ai": -0.3,
+   "afp-g20-leaders-press-trump-rein-ai": -0.2,
    "bbg-trm-crypto-hacks-9-billion": -0.1,
-   "bi-openai-secondary-shares-sellers": -0.2,
    "binja-ai-agent-hdcp-keys": -0.1,
    "cma-meta-whatsapp-ai-rivals-interim": -0.1,
    "cnbc-oracle-q2-backlog-shrinks": -0.1,
-   "cnbc-texas-audit-184gw-data-centres": -0.3,
+   "cnbc-texas-audit-184gw-data-centres": -0.2,
+   "deepseek-v41-flash-1214-ascend": -0.1,
    "fortune-amodei-dont-know-how-they-work": -0.1,
    "hill-trump-waive-privilege-lutnick": -0.2,
-   "kodiak-driverless-ikea-daily-texas": -0.5,
-   "mittr-doctor-ai-clones": -0.2,
+   "kodiak-driverless-ikea-daily-texas": -0.3,
    "nature-alien-genius-openai-maths": -0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -0.1,
-   "nyt-clayton-sims-reassured-nvidia-huang": 0.1,
+   "nyt-clayton-sims-reassured-nvidia-huang": 0.2,
    "openai-skydive-computer-use": -0.2,
-   "politico-stubb-ai-catastrophe-6-months": -0.2,
-   "sciam-anthropic-41-proofs-verified": -0.4,
+   "pbs-merriam-webster-agency-woty": -0.1,
+   "politico-stubb-ai-catastrophe-6-months": -0.3,
+   "sciam-anthropic-41-proofs-verified": -0.3,
    "sec-cloudflare-86b-mystery-ai-lab": -0.1,
-   "semafor-banks-kim-ai-cease-desist": -0.2,
-   "tc-artex-nemesiis-gov-hacks": -0.3,
-   "tc-google-gemini-agent-launch": -0.2,
-   "tc-oracle-resold-microsoft-gpus": 1.6
+   "tc-artex-nemesiis-gov-hacks": -0.2,
+   "tc-google-gemini-agent-launch": -0.1,
+   "tc-oracle-resold-microsoft-gpus": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 9.0,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.4,
-   "abc-altman-albanese-no-evidence": -0.8,
-   "abc-raimondo-lutnick-china-laughing": -1.6,
-   "afp-g20-leaders-press-trump-rein-ai": 1.2,
-   "aljazeera-grok-deepfakes-arab-women": -0.6,
-   "bbg-trm-crypto-hacks-9-billion": 2.2,
-   "binja-ai-agent-hdcp-keys": 1.5,
-   "cbs-himes-subpoena-rubio-huang-memo": -0.5,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.5,
+   "404-meta-project-vellum-books": 9.2,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.3,
+   "abc-altman-albanese-no-evidence": -0.7,
+   "abc-raimondo-lutnick-china-laughing": -1.3,
+   "afp-g20-leaders-press-trump-rein-ai": 1.0,
+   "aljazeera-grok-deepfakes-arab-women": -0.5,
+   "bbg-trm-crypto-hacks-9-billion": 2.1,
+   "binja-ai-agent-hdcp-keys": 1.4,
+   "cbs-himes-subpoena-rubio-huang-memo": -0.4,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.4,
    "cnbc-anthropic-coverage-shares-fall": 0.1,
    "cnbc-brad-smith-act-before-catastrophe": 0.1,
-   "cnbc-oracle-q2-backlog-shrinks": 0.6,
-   "cnbc-texas-audit-184gw-data-centres": 3.9,
-   "deepseek-v41-flash-1214-ascend": 0.3,
+   "cnbc-oracle-q2-backlog-shrinks": 0.5,
+   "cnbc-texas-audit-184gw-data-centres": 3.7,
+   "deepseek-v41-flash-1214-ascend": 0.2,
    "f24-burnham-g20-human-control": 0.1,
-   "fortune-amodei-dont-know-how-they-work": 0.3,
+   "fortune-amodei-dont-know-how-they-work": 0.2,
    "fortune-gptzero-ai-op-eds": -0.2,
-   "fortune-kalibrate-ai-gas-prices-suit": -2.4,
-   "hill-trump-waive-privilege-lutnick": 1.0,
-   "kodiak-driverless-ikea-daily-texas": 2.3,
+   "fortune-kalibrate-ai-gas-prices-suit": -2.0,
+   "hill-trump-waive-privilege-lutnick": 0.8,
+   "kodiak-driverless-ikea-daily-texas": 2.0,
    "mit-lean-check-openai-riemann": -0.2,
-   "nature-alien-genius-openai-maths": 1.2,
+   "nature-alien-genius-openai-maths": 1.1,
    "nbc-kennedy-rubio-bessent-nvidia": -0.1,
    "nypsc-utilities-manual-control-ai-crypto": 1.5,
-   "nyt-clayton-sims-reassured-nvidia-huang": 7.5,
-   "nyt-un-report-ai-child-harm": -2.1,
+   "nyt-clayton-sims-reassured-nvidia-huang": 7.7,
+   "nyt-un-report-ai-child-harm": -1.7,
    "openai-erh-schanuel-batch": -0.1,
-   "openai-skydive-computer-use": 1.2,
-   "pbs-merriam-webster-agency-woty": 0.2,
-   "physicstoday-theory-ai-existential-crisis": -4.1,
-   "politico-stubb-ai-catastrophe-6-months": 4.4,
-   "sciam-anthropic-41-proofs-verified": 6.1,
-   "sciam-math-war-openai-anthropic": -0.8,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.8,
+   "openai-skydive-computer-use": 1.0,
+   "pbs-merriam-webster-agency-woty": 0.1,
+   "physicstoday-theory-ai-existential-crisis": -3.7,
+   "politico-stubb-ai-catastrophe-6-months": 4.1,
+   "sciam-anthropic-41-proofs-verified": 5.8,
+   "sciam-math-war-openai-anthropic": -0.7,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.7,
    "semafor-openai-texas-wilks-primrose": 0.1,
-   "tc-anthropic-490k-users-want-safety": -0.8,
-   "tc-artex-nemesiis-gov-hacks": 4.3,
-   "tc-google-gemini-agent-launch": 0.7,
-   "tc-oracle-resold-microsoft-gpus": 1.6,
-   "tc-perplexity-35b-nvidia": 0.1,
-   "tracebit-agents-play-nethack": -0.5
+   "tc-anthropic-490k-users-want-safety": -0.7,
+   "tc-artex-nemesiis-gov-hacks": 4.1,
+   "tc-google-gemini-agent-launch": 0.6,
+   "tc-oracle-resold-microsoft-gpus": 1.3,
+   "tc-perplexity-35b-nvidia": 0.1
   }
  },
  "state": {
@@ -2312,21 +2303,21 @@
    ]
   },
   "crypto": {
-   "asOf": "19:14 ET",
+   "asOf": "21:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45749.0,
-     "chg": -4.12
+     "price": 45618.0,
+     "chg": -3.47
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1386.77,
-     "chg": -5.8
+     "price": 1390.75,
+     "chg": -4.93
     }
    ]
   },
@@ -2434,7 +2425,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "19:14 ET",
+   "asOf": "21:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2450,8 +2441,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 86,
-     "chg": 12,
+     "p": 90,
+     "chg": 16,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 80431
@@ -2461,7 +2452,7 @@
      "q": "Best AI at the end of 2026? (Arena AI)",
      "lead": "Gemini",
      "p": 87,
-     "chg": -1,
+     "chg": 0,
      "src": "Kalshi",
      "url": "https://kalshi.com/markets/kxllm1",
      "v24": 48925
@@ -2480,5 +2471,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T02:18:00Z"
+ "next": "2026-12-15T03:18:00Z"
 }
