@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 12:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT': Altman and Brockman take it to Congress and the Trump administration today, Axios reports... the agency could inspect AI development and make labs fix risks before going further](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies) (Axios)
+- [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way: A 45-page manuscript from an unnamed internal OpenAI model, posted to its GitHub math repository today... 'We prove Beal's conjecture,' it says; no outside number theorist has checked it yet](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 
 ## Top stories
 
@@ -17,12 +17,15 @@ Updated Tuesday, December 15, 2026, 11:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Radiology giant RadNet tells the SEC of a rise in 'AI-DRIVEN' hacking... THREE BREACHES since October, patient data likely EXPOSED](https://therecord.media/radnet-radiology-company-reports-cyberattacks) (The Record)
+- [Trump says he and Xi will discuss AI 'GUARDRAILS'... as G20 leaders WARN of the risks](https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks) (Bloomberg)
 - [OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER build superintelligence' than lose control](https://openai.com/index/preserving-human-understanding/) (OpenAI · Company claim)
 - [Bloomberg: G20 calls AI 'SUPER INTELLIGENCE'... 'OUT OF RESPECT FOR THE US PRESIDENCY'](https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us) (Bloomberg)
 - [Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a source says](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/) (TheWrap)
 - [Scott Aaronson: Statement from Cryptographers](https://scottaaronson.blog/?p=10494) (Shtetl-Optimized · Opinion)
 - [OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathematician calls the proof 'BORDERLINE UNREADABLE'](https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) (Scientific American · Not yet verified)
 - [AI for COWS is now a $5.3 BILLION business: Halter raises $255 million, with Thiel's VC fund in the round](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows) (Bloomberg)
+- [OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT'](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies) (Axios)
 - [DeepMind's HASSABIS privately urged No 10 to put MORE AI into Britain's DEFENCE, Guardian reports](https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence) (The Guardian)
 - [Australia's eSafety: Discord and Snap DIDN'T TEST whether their AI could make CHILD ABUSE MATERIAL](https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282) (ABC (Australia))
 - [Nvidia's HUANG COMEBACK RALLY is gone: shares close at their LOWEST since May 2025](https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html) (CNBC)
@@ -59,8 +62,6 @@ Updated Tuesday, December 15, 2026, 11:13 ET. Every headline links to the origin
 - [Helen Toner: Minimum Viable Superintelligence](https://helentoner.substack.com/p/minimum-viable-superintelligence) (Rising Tide · Opinion)
 - ['ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, Nature reports](https://www.nature.com/articles/d41586-026-04079-8) (Nature)
 - [AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) (TechCrunch)
-- [Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMENTS for you... and keeps working while your phone is LOCKED](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) (TechCrunch)
-- [Burnham at the G20: AI must 'ALWAYS STAY UNDER HUMAN CONTROL'... Britain wants a GLOBAL AI DEAL by next year's summit in Manchester](https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely) (France 24)
 
 ## Quote of the Day
 
@@ -69,15 +70,15 @@ Updated Tuesday, December 15, 2026, 11:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 11 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- Anthropic: 43,000 agents at work, 5,300 humans (+9)
-- AI claims a famous constant is irrational; proof 'unreadable' (+8)
-- Older stories cooling off (-6)
+- OpenAI's AI claims it has proved Beal's conjecture (+19)
+- Anthropic: 43,000 agents at work, 5,300 humans (+7)
+- Older stories cooling off (-21)
 
-Last 24 hours: 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET.
+Last 24 hours: 70 at 15:13 ET, 65 at 18:13 ET, 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-15T16:13:58Z",
+ "updated": "2026-12-15T17:15:23Z",
  "stories": [
+  {
+   "id": "openai-beals-conjecture-proof",
+   "cat": "tech",
+   "h": "OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way",
+   "sub": "A 45-page manuscript from an unnamed internal OpenAI model, posted to its GitHub math repository today... 'We prove Beal's conjecture,' it says; no outside number theorist has checked it yet",
+   "src": "OpenAI",
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "t": "2026-12-15T17:14:55Z",
+   "lead": true,
+   "red": true,
+   "group": "ai-math-december",
+   "label": "Not yet verified",
+   "tldr": "OpenAI posted a 45-page manuscript, credited to an unnamed internal model, whose abstract says: \"We prove Beal's conjecture,\" the 1993 problem on sums of powers, and that the equal-exponent case gives a new proof of Fermat's Last Theorem. OpenAI's repository says its results are at different stages of verification.",
+   "img": {
+    "src": "img/sam-altman.jpg",
+    "alt": "OpenAI CEO Sam Altman, pictured in Tokyo in February 2025",
+    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   },
+   "card": "OpenAI's AI claims it has proved Beal's conjecture",
+   "added": "2026-12-15T17:15:46Z"
+  },
+  {
+   "id": "record-radnet-ai-driven-intrusions",
+   "cat": "tech",
+   "h": "Radiology giant RadNet tells the SEC of a rise in 'AI-DRIVEN' hacking... THREE BREACHES since October, patient data likely EXPOSED",
+   "src": "The Record",
+   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+   "t": "2026-12-15T17:14:55Z",
+   "group": "ai-hacks",
+   "tldr": "RadNet told the SEC it is seeing \"a recent increase in AI-driven attempted cybersecurity intrusions\" and listed three incidents, in October, November and December, hitting it and its DeepHealth subsidiary, The Record reports. Each likely exposed patient data; RadNet has not said how many people were affected.",
+   "col": 0,
+   "card": "RadNet tells the SEC of 'AI-driven' hacks: 3 breaches",
+   "added": "2026-12-15T17:15:46Z"
+  },
+  {
+   "id": "bbg-trump-xi-ai-guardrails",
+   "cat": "politics",
+   "h": "Trump says he and Xi will discuss AI 'GUARDRAILS'... as G20 leaders WARN of the risks",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks",
+   "t": "2026-12-15T17:14:55Z",
+   "group": "g20-miami-ai",
+   "tldr": "President Donald Trump said he and Chinese President Xi Jinping will discuss potential \"guardrails\" on artificial intelligence, Bloomberg reports, as G20 leaders warn of the technology's risks.",
+   "col": 2,
+   "added": "2026-12-15T17:15:46Z"
+  },
   {
    "id": "openai-no-full-rsi-research-intelligence",
    "cat": "tech",
@@ -100,22 +147,14 @@
    "id": "axios-openai-federal-global-ai-agency",
    "cat": "politics",
    "h": "OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT'",
-   "sub": "Altman and Brockman take it to Congress and the Trump administration today, Axios reports... the agency could inspect AI development and make labs fix risks before going further",
    "src": "Axios",
    "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
    "t": "2026-12-15T12:14:36Z",
-   "lead": true,
-   "red": true,
    "tldr": "OpenAI is pitching Congress and the Trump administration on a new federal AI agency, with a companion international body, Axios reports. Sam Altman and Greg Brockman are in Washington on Tuesday; OpenAI says the agency could inspect AI development and require companies to resolve risks before proceeding.",
-   "img": {
-    "src": "img/sam-altman.jpg",
-    "alt": "OpenAI CEO Sam Altman, pictured in Tokyo in February 2025",
-    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
-   },
    "card": "OpenAI asks Washington for an AI agency to keep AI in check",
    "added": "2026-12-15T12:16:18Z",
-   "group": "openai-control-dec15"
+   "group": "openai-control-dec15",
+   "col": 0
   },
   {
    "id": "ap-pope-ban-lethal-autonomous-weapons",
@@ -584,35 +623,6 @@
    "col": 0
   },
   {
-   "id": "tc-google-gemini-agent-launch",
-   "cat": "tech",
-   "h": "Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMENTS for you... and keeps working while your phone is LOCKED",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "t": "2026-12-14T17:11:53Z",
-   "tldr": "Google launched a Gemini agent that keeps one continuous thread, works across Gmail, Calendar and Drive, places orders and can call businesses to check stock or book appointments, TechCrunch reports. It is rolling out in the U.S., Canada, Australia and South Korea, with more countries next year.",
-   "card": "Google's Gemini Agent will phone businesses for you",
-   "col": 1,
-   "added": "2026-12-14T17:14:35Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50893169",
-    "comments": 239
-   }
-  },
-  {
-   "id": "f24-burnham-g20-human-control",
-   "cat": "politics",
-   "h": "Burnham at the G20: AI must 'ALWAYS STAY UNDER HUMAN CONTROL'... Britain wants a GLOBAL AI DEAL by next year's summit in Manchester",
-   "src": "France 24",
-   "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
-   "t": "2026-12-14T17:11:53Z",
-   "group": "g20-miami-ai",
-   "tldr": "UK prime minister Andy Burnham wants a global AI deal by next November's G20 summit in Manchester and said AI should \"always stay under human control,\" France 24 reports. Canada's Mark Carney separately proposed pre-release model testing and a Technology Stability Board.",
-   "card": "Burnham: AI must 'always stay under human control'",
-   "col": 2,
-   "added": "2026-12-14T17:14:35Z"
-  },
-  {
    "id": "op-helen-toner-12141824",
    "cat": "tech",
    "h": "Helen Toner: Minimum Viable Superintelligence",
@@ -671,65 +681,62 @@
  },
  "meter": {
   "level": 4,
-  "score": 68,
-  "delta": -3,
+  "score": 71,
+  "delta": 3,
   "moves": [
    {
-    "d": 7,
-    "why": "OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER bu...",
-    "id": "openai-no-full-rsi-research-intelligence"
+    "d": 19,
+    "why": "OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993......",
+    "id": "openai-beals-conjecture-proof"
    },
    {
-    "d": -5,
-    "why": "Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... an...",
-    "id": "ap-pope-ban-lethal-autonomous-weapons"
+    "d": 6,
+    "why": "Radiology giant RadNet tells the SEC of a rise in 'AI-DRIVEN' hacki...",
+    "id": "record-radnet-ai-driven-intrusions"
    },
    {
-    "d": -4,
-    "why": "OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should...",
-    "id": "axios-openai-federal-global-ai-agency"
+    "d": -6,
+    "why": "OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathemat...",
+    "id": "sciam-openai-catalan-constant-irrational"
    }
   ],
   "contrib": {
-   "nypsc-utilities-manual-control-ai-crypto": 0.2,
    "bbg-trm-crypto-hacks-9-billion": 0.3,
-   "404-meta-project-vellum-books": 0.4,
-   "tc-artex-nemesiis-gov-hacks": 0.7,
-   "sciam-openai-catalan-constant-irrational": 7.7,
-   "sciam-anthropic-41-proofs-verified": 0.2,
+   "404-meta-project-vellum-books": 0.3,
+   "record-radnet-ai-driven-intrusions": 6.2,
+   "tc-artex-nemesiis-gov-hacks": 0.1,
+   "openai-beals-conjecture-proof": 18.7,
+   "sciam-openai-catalan-constant-irrational": 1.5,
+   "sciam-anthropic-41-proofs-verified": 0.1,
    "nature-alien-genius-openai-maths": 0.1,
-   "cnbc-texas-audit-184gw-data-centres": 0.6,
-   "politico-stubb-ai-catastrophe-6-months": 0.7,
-   "cnbc-nvidia-halts-china-compliant-chips": 3.9,
-   "ft-nvidia-amazon-delay-chip-payments": 0.5,
+   "cnbc-texas-audit-184gw-data-centres": 0.5,
+   "politico-stubb-ai-catastrophe-6-months": 0.5,
+   "cnbc-nvidia-halts-china-compliant-chips": 3.1,
+   "ft-nvidia-amazon-delay-chip-payments": 0.4,
    "cnbc-nvidia-erases-huang-return-gains": 0.1,
-   "scmp-hygon-new-ai-chip-supernode": 0.1,
-   "kh-ai-callers-batter-call-centres": 1.5,
-   "caixin-bytedance-doubao-phone-agent-off": 0.2,
+   "kh-ai-callers-batter-call-centres": 1.2,
+   "caixin-bytedance-doubao-phone-agent-off": 0.1,
    "bbg-openai-chinese-ad-firms": 0.1,
-   "bbg-anthropic-pays-terawulf-bond-interest": 0.3,
-   "kh-skt-ai-blocks-chey-divorce-korean": 1.9,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 0.5,
-   "afp-burnham-months-weeks-dangerous-incident": 2.7,
+   "bbg-anthropic-pays-terawulf-bond-interest": 0.2,
+   "kh-skt-ai-blocks-chey-divorce-korean": 1.5,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.4,
+   "afp-burnham-months-weeks-dangerous-incident": 2.2,
+   "bbg-trump-xi-ai-guardrails": 0.3,
    "theblock-buterin-ethereum-160-bit-ai": 0.2,
-   "wired-nano-banana-3-strip-selfie": 3.4,
-   "axios-openai-federal-global-ai-agency": 7.2,
-   "ap-pope-ban-lethal-autonomous-weapons": 0.6,
-   "guardian-hassabis-no10-defence-ai": 0.6,
-   "abcau-esafety-csam-ai-gaps": 1.7,
-   "anthropic-43000-agents-26pct-rd": 8.8,
-   "bbc-tesla-self-driving-eu-approval": 2.6,
-   "bbg-halter-ai-cows-53b": 0.9,
-   "bbg-g20-super-intelligence-footnote": 1.1,
-   "wrap-nyt-google-ai-licensing": 1.1,
-   "openai-no-full-rsi-research-intelligence": 6.9
+   "wired-nano-banana-3-strip-selfie": 2.8,
+   "axios-openai-federal-global-ai-agency": 1.2,
+   "ap-pope-ban-lethal-autonomous-weapons": 0.4,
+   "guardian-hassabis-no10-defence-ai": 0.4,
+   "abcau-esafety-csam-ai-gaps": 1.2,
+   "anthropic-43000-agents-26pct-rd": 7.0,
+   "bbc-tesla-self-driving-eu-approval": 1.8,
+   "bbg-halter-ai-cows-53b": 0.6,
+   "bbg-g20-super-intelligence-footnote": 0.8,
+   "wrap-nyt-google-ai-licensing": 0.8,
+   "openai-no-full-rsi-research-intelligence": 5.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T17:14:00Z",
-    "s": 65
-   },
    {
     "t": "2026-12-08T18:14:02Z",
     "s": 63
@@ -1397,19 +1404,19 @@
    {
     "t": "2026-12-15T16:13:58Z",
     "s": 68
+   },
+   {
+    "t": "2026-12-15T17:15:23Z",
+    "s": 71
    }
   ],
-  "at": "2026-12-15T16:13:58Z",
+  "at": "2026-12-15T17:15:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 11,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T17:14:00Z",
-     "s": 65
-    },
     {
      "t": "2026-12-08T18:14:02Z",
      "s": 63
@@ -2077,93 +2084,118 @@
     {
      "t": "2026-12-15T16:13:58Z",
      "s": 68
+    },
+    {
+     "t": "2026-12-15T17:15:23Z",
+     "s": 71
     }
    ],
    "drivers": [
     {
-     "d": 9,
+     "d": 19,
+     "id": "openai-beals-conjecture-proof",
+     "text": "OpenAI's AI claims it has proved Beal's conjecture"
+    },
+    {
+     "d": 7,
      "id": "anthropic-43000-agents-26pct-rd",
      "text": "Anthropic: 43,000 agents at work, 5,300 humans"
     },
     {
-     "d": 8,
-     "id": "sciam-openai-catalan-constant-irrational",
-     "text": "AI claims a famous constant is irrational; proof 'unreadable'"
-    },
-    {
-     "d": -6,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abcau-esafety-csam-ai-gaps": -0.1,
-   "anthropic-43000-agents-26pct-rd": 0.1,
-   "ap-pope-ban-lethal-autonomous-weapons": -4.9,
-   "axios-openai-federal-global-ai-agency": -4.5,
-   "bbc-tesla-self-driving-eu-approval": -0.3,
+   "404-meta-project-vellum-books": -0.1,
+   "abcau-esafety-csam-ai-gaps": -0.5,
+   "afp-burnham-months-weeks-dangerous-incident": -0.5,
+   "anthropic-43000-agents-26pct-rd": -1.8,
+   "ap-pope-ban-lethal-autonomous-weapons": -0.2,
+   "axios-openai-federal-global-ai-agency": -6.0,
+   "bbc-tesla-self-driving-eu-approval": -0.8,
    "bbg-anthropic-pays-terawulf-bond-interest": -0.1,
-   "bbg-g20-super-intelligence-footnote": -0.1,
-   "bbg-halter-ai-cows-53b": -0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": 0.1,
+   "bbg-g20-super-intelligence-footnote": -0.3,
+   "bbg-halter-ai-cows-53b": -0.3,
+   "bbg-trump-xi-ai-guardrails": 0.3,
+   "caixin-bytedance-doubao-phone-agent-off": -0.1,
+   "cnbc-nvidia-halts-china-compliant-chips": -0.8,
+   "cnbc-texas-audit-184gw-data-centres": -0.1,
+   "ft-nvidia-amazon-delay-chip-payments": -0.1,
+   "guardian-hassabis-no10-defence-ai": -0.2,
+   "kh-ai-callers-batter-call-centres": -0.3,
    "kh-samsung-bans-smart-glasses-chip-fabs": -0.1,
-   "openai-no-full-rsi-research-intelligence": 6.9,
-   "sciam-openai-catalan-constant-irrational": 0.1,
-   "wrap-nyt-google-ai-licensing": -0.1
+   "kh-skt-ai-blocks-chey-divorce-korean": -0.4,
+   "nypsc-utilities-manual-control-ai-crypto": -0.2,
+   "openai-beals-conjecture-proof": 18.7,
+   "openai-no-full-rsi-research-intelligence": -1.4,
+   "politico-stubb-ai-catastrophe-6-months": -0.2,
+   "record-radnet-ai-driven-intrusions": 6.2,
+   "sciam-anthropic-41-proofs-verified": -0.1,
+   "sciam-openai-catalan-constant-irrational": -6.2,
+   "scmp-hygon-new-ai-chip-supernode": -0.1,
+   "tc-artex-nemesiis-gov-hacks": -0.6,
+   "wired-nano-banana-3-strip-selfie": -0.6,
+   "wrap-nyt-google-ai-licensing": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": -9.0,
-   "abcau-esafety-csam-ai-gaps": 1.7,
-   "afp-burnham-months-weeks-dangerous-incident": 2.7,
-   "anthropic-43000-agents-26pct-rd": 8.8,
-   "ap-pope-ban-lethal-autonomous-weapons": 0.6,
-   "axios-nsa-delayed-encryption-warnings": -0.4,
-   "axios-openai-federal-global-ai-agency": 7.2,
-   "bbc-tesla-self-driving-eu-approval": 2.6,
-   "bbg-anthropic-pays-terawulf-bond-interest": 0.3,
-   "bbg-anthropic-shares-lockup-jitters": -0.2,
-   "bbg-g20-super-intelligence-footnote": 1.1,
-   "bbg-halter-ai-cows-53b": 0.9,
+   "404-meta-project-vellum-books": -7.0,
+   "abcau-esafety-csam-ai-gaps": 1.2,
+   "afp-burnham-months-weeks-dangerous-incident": 2.2,
+   "anthropic-43000-agents-26pct-rd": 7.0,
+   "ap-pope-ban-lethal-autonomous-weapons": 0.4,
+   "axios-nsa-delayed-encryption-warnings": -0.2,
+   "axios-openai-federal-global-ai-agency": 1.2,
+   "bbc-tesla-self-driving-eu-approval": 1.8,
+   "bbg-anthropic-pays-terawulf-bond-interest": 0.2,
+   "bbg-anthropic-shares-lockup-jitters": -0.1,
+   "bbg-g20-super-intelligence-footnote": 0.8,
+   "bbg-halter-ai-cows-53b": 0.6,
    "bbg-openai-chinese-ad-firms": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": -7.2,
-   "bi-openai-secondary-shares-sellers": -1.4,
-   "binja-ai-agent-hdcp-keys": -5.2,
-   "caixin-bytedance-doubao-phone-agent-off": 0.2,
-   "cbs-amodei-extinction-much-lower-10pct": -0.3,
-   "cnbc-anthropic-coverage-shares-fall": -0.7,
-   "cnbc-brad-smith-act-before-catastrophe": -0.7,
+   "bbg-trm-crypto-hacks-9-billion": -5.5,
+   "bbg-trump-xi-ai-guardrails": 0.3,
+   "bi-openai-secondary-shares-sellers": -1.0,
+   "binja-ai-agent-hdcp-keys": -4.1,
+   "caixin-bytedance-doubao-phone-agent-off": 0.1,
+   "cbs-amodei-extinction-much-lower-10pct": -0.2,
+   "cnbc-anthropic-coverage-shares-fall": -0.5,
+   "cnbc-brad-smith-act-before-catastrophe": -0.5,
    "cnbc-nvidia-erases-huang-return-gains": 0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": 3.9,
-   "cnbc-texas-audit-184gw-data-centres": 0.6,
-   "deepseek-v41-flash-1214-ascend": -2.8,
-   "fortune-nyc-ai-tax-windfall": -0.9,
-   "ft-nvidia-amazon-delay-chip-payments": 0.5,
-   "guardian-hassabis-no10-defence-ai": 0.6,
-   "kh-ai-callers-batter-call-centres": 1.5,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 0.5,
-   "kh-skt-ai-blocks-chey-divorce-korean": 1.9,
-   "kt-korea-free-ai-agents-for-all": -0.7,
-   "mittr-doctor-ai-clones": -1.4,
+   "cnbc-nvidia-halts-china-compliant-chips": 3.1,
+   "cnbc-texas-audit-184gw-data-centres": 0.5,
+   "deepseek-v41-flash-1214-ascend": -1.9,
+   "f24-burnham-g20-human-control": -1.6,
+   "fortune-nyc-ai-tax-windfall": -0.6,
+   "ft-nvidia-amazon-delay-chip-payments": 0.4,
+   "guardian-hassabis-no10-defence-ai": 0.4,
+   "kh-ai-callers-batter-call-centres": 1.2,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.4,
+   "kh-skt-ai-blocks-chey-divorce-korean": 1.5,
+   "kt-korea-free-ai-agents-for-all": -0.5,
+   "mittr-doctor-ai-clones": -1.0,
    "nature-alien-genius-openai-maths": 0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -5.1,
-   "openai-no-full-rsi-research-intelligence": 6.9,
-   "pbs-merriam-webster-agency-woty": -1.5,
-   "physicstoday-theory-ai-existential-crisis": -0.5,
-   "politico-stubb-ai-catastrophe-6-months": 0.7,
-   "reg-wikimedia-ai-tripled-hardware-bills": -0.7,
-   "reuters-asia-ai-trade-governments-step-in": -0.6,
-   "sciam-anthropic-41-proofs-verified": 0.2,
-   "sciam-openai-catalan-constant-irrational": 7.7,
-   "scmp-hygon-new-ai-chip-supernode": 0.1,
-   "semafor-banks-kim-ai-cease-desist": -1.4,
-   "semafor-democrats-impeach-lutnick": -0.5,
-   "semafor-openai-texas-wilks-primrose": -0.9,
-   "tc-artex-nemesiis-gov-hacks": 0.7,
+   "nypsc-utilities-manual-control-ai-crypto": -4.1,
+   "openai-beals-conjecture-proof": 18.7,
+   "openai-no-full-rsi-research-intelligence": 5.5,
+   "pbs-merriam-webster-agency-woty": -1.0,
+   "physicstoday-theory-ai-existential-crisis": -0.4,
+   "politico-stubb-ai-catastrophe-6-months": 0.5,
+   "record-radnet-ai-driven-intrusions": 6.2,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.5,
+   "reuters-asia-ai-trade-governments-step-in": -0.4,
+   "sciam-anthropic-41-proofs-verified": 0.1,
+   "sciam-openai-catalan-constant-irrational": 1.5,
+   "semafor-banks-kim-ai-cease-desist": -1.0,
+   "semafor-democrats-impeach-lutnick": -0.3,
+   "semafor-openai-texas-wilks-primrose": -0.6,
+   "tc-artex-nemesiis-gov-hacks": -11.4,
+   "tc-google-gemini-agent-launch": -4.9,
    "theblock-buterin-ethereum-160-bit-ai": 0.2,
-   "wired-nano-banana-3-strip-selfie": 3.4,
-   "wrap-nyt-google-ai-licensing": 1.1
+   "wired-nano-banana-3-strip-selfie": 2.8,
+   "wrap-nyt-google-ai-licensing": 0.8
   }
  },
  "state": {
@@ -2200,51 +2232,51 @@
    ]
   },
   "stocks": {
-   "asOf": "10:18 ET",
+   "asOf": "12:15 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 120.49,
-     "chg": -2.53
+     "price": 121.14,
+     "chg": -2.01
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 130.4,
-     "chg": 5.84
+     "price": 129.28,
+     "chg": 4.93
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 106.05,
-     "chg": 3.94
+     "price": 110.17,
+     "chg": 7.97
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 40.06,
-     "chg": 1.29
+     "price": 41.28,
+     "chg": 4.37
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 84.37,
-     "chg": -0.04
+     "price": 85.77,
+     "chg": 1.62
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 178.46,
-     "chg": 1.46
+     "price": 180.38,
+     "chg": 2.55
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23332.52,
-     "chg": 0.1
+     "price": 23310.3,
+     "chg": 0.01
     }
    ]
   },
@@ -2314,21 +2346,21 @@
    ]
   },
   "crypto": {
-   "asOf": "10:18 ET",
+   "asOf": "12:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44659.0,
-     "chg": -5.04
+     "price": 44988.0,
+     "chg": -3.61
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1372.41,
-     "chg": -6.52
+     "price": 1387.52,
+     "chg": -3.96
     }
    ]
   },
@@ -2436,7 +2468,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "10:18 ET",
+   "asOf": "12:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2451,9 +2483,9 @@
     {
      "key": "pm:which-math-problems-will-ai-solve-in-2026",
      "q": "Which math problems will AI labs announce solving in 2026?",
-     "lead": "Beal's Conjecture",
-     "p": ">99",
-     "chg": 96,
+     "lead": "Ramsey Number R(5,5)",
+     "p": 10,
+     "chg": 6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
      "v24": 124979
@@ -2462,8 +2494,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 94,
-     "chg": 16,
+     "p": 92,
+     "chg": 8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 103661
@@ -2482,5 +2514,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T17:18:00Z"
+ "next": "2026-12-15T18:18:00Z"
 }
