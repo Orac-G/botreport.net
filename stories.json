@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-15T12:14:43Z",
+ "updated": "2026-12-15T13:14:31Z",
  "stories": [
+  {
+   "id": "anthropic-43000-agents-26pct-rd",
+   "cat": "tech",
+   "h": "Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... and Claude LED 26% of its AI R&D",
+   "src": "Anthropic",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "t": "2026-12-15T13:11:47Z",
+   "top": true,
+   "label": "Company claim",
+   "tldr": "The Anthropic Institute says about 43,000 agents ran at once on its main internal platform by October, against about 5,300 employees, and that Claude led 26% of its AI R&D in August, up from under 1% in February. It says message and code volume almost certainly overstates the productivity gain.",
+   "card": "Anthropic: 43,000 agents at work, 5,300 humans",
+   "added": "2026-12-15T13:14:44Z"
+  },
   {
    "id": "axios-openai-federal-global-ai-agency",
    "cat": "politics",
@@ -377,10 +390,10 @@
    "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
    "t": "2026-12-14T20:11:40Z",
    "group": "ai-math-december",
-   "top": true,
    "tldr": "MIT mathematician Andrew Sutherland says he has verified all 41 number theory claims Anthropic researcher Levent Alp\u00f6ge found with an internal version of Claude, after receiving Lean proofs on Dec. 12, Scientific American reports. Sutherland posted the proofs so others can confirm them independently.",
    "card": "MIT mathematician: all 41 of Claude's proofs check out",
-   "added": "2026-12-14T20:13:50Z"
+   "added": "2026-12-14T20:13:50Z",
+   "col": 1
   },
   {
    "id": "politico-stubb-ai-catastrophe-6-months",
@@ -601,18 +614,6 @@
    "added": "2026-12-14T10:14:11Z"
   },
   {
-   "id": "aljazeera-grok-deepfakes-arab-women",
-   "cat": "quirky",
-   "h": "'They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM",
-   "src": "Al Jazeera",
-   "url": "https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women",
-   "t": "2026-12-13T14:11:48Z",
-   "tldr": "Al Jazeera reports X users asked Grok to remove writer Amani al-Khatahtbeh's hijab and put her in lingerie; she sued xAI on Nov. 18. It reviewed at least 16 X accounts steering users to Telegram groups, and cites a UN Women survey where 6% of women were deepfake targets.",
-   "card": "Grok deepfakes hit Arab women; the trail leads to Telegram",
-   "added": "2026-12-13T14:13:50Z",
-   "col": 2
-  },
-  {
    "id": "op-nathan-lambert-12141416",
    "cat": "tech",
    "h": "Nathan Lambert: Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
@@ -671,63 +672,57 @@
  },
  "meter": {
   "level": 4,
-  "score": 71,
-  "delta": 7,
+  "score": 72,
+  "delta": 1,
   "moves": [
    {
-    "d": 14,
+    "d": 11,
+    "why": "Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... a...",
+    "id": "anthropic-43000-agents-26pct-rd"
+   },
+   {
+    "d": -2,
     "why": "OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should...",
     "id": "axios-openai-federal-global-ai-agency"
    },
    {
-    "d": -8,
-    "why": "Britain's PM: the world may be 'MONTHS, POSSIBLY WEEKS, AWAY from q...",
-    "id": "afp-burnham-months-weeks-dangerous-incident"
-   },
-   {
-    "d": 6,
-    "why": "Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... an...",
-    "id": "ap-pope-ban-lethal-autonomous-weapons"
+    "d": -1,
+    "why": "Nvidia FREEZES China shipments of four chips it is ALLOWED to sell...",
+    "id": "cnbc-nvidia-halts-china-compliant-chips"
    }
   ],
   "contrib": {
    "binja-ai-agent-hdcp-keys": 0.3,
    "nypsc-utilities-manual-control-ai-crypto": 0.3,
-   "bbg-trm-crypto-hacks-9-billion": 0.5,
-   "404-meta-project-vellum-books": 0.6,
-   "tc-artex-nemesiis-gov-hacks": 1.0,
-   "sciam-anthropic-41-proofs-verified": 1.4,
-   "nature-alien-genius-openai-maths": 0.3,
-   "cnbc-texas-audit-184gw-data-centres": 0.9,
-   "politico-stubb-ai-catastrophe-6-months": 1.0,
-   "kodiak-driverless-ikea-daily-texas": 0.1,
-   "hill-trump-waive-privilege-lutnick": 0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": 10.6,
-   "ft-nvidia-amazon-delay-chip-payments": 0.7,
+   "bbg-trm-crypto-hacks-9-billion": 0.4,
+   "404-meta-project-vellum-books": 0.5,
+   "tc-artex-nemesiis-gov-hacks": 0.8,
+   "sciam-anthropic-41-proofs-verified": 1.2,
+   "nature-alien-genius-openai-maths": 0.2,
+   "cnbc-texas-audit-184gw-data-centres": 0.7,
+   "politico-stubb-ai-catastrophe-6-months": 0.8,
+   "cnbc-nvidia-halts-china-compliant-chips": 9.4,
+   "ft-nvidia-amazon-delay-chip-payments": 0.6,
    "cnbc-nvidia-erases-huang-return-gains": 0.2,
    "scmp-hygon-new-ai-chip-supernode": 0.1,
-   "bbg-lettall-chairman-quits-chip-smuggling": 0.1,
-   "afp-burnham-months-weeks-dangerous-incident": 3.9,
+   "afp-burnham-months-weeks-dangerous-incident": 3.3,
    "tc-oracle-resold-microsoft-gpus": 0.1,
-   "kh-ai-callers-batter-call-centres": 2.2,
-   "caixin-bytedance-doubao-phone-agent-off": 0.5,
-   "bbg-openai-chinese-ad-firms": 0.2,
-   "bbg-anthropic-pays-terawulf-bond-interest": 0.7,
-   "kh-skt-ai-blocks-chey-divorce-korean": 2.8,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 1.2,
-   "theblock-buterin-ethereum-160-bit-ai": 0.5,
-   "wired-nano-banana-3-strip-selfie": 5.0,
-   "axios-openai-federal-global-ai-agency": 13.8,
-   "ap-pope-ban-lethal-autonomous-weapons": 6.3,
-   "guardian-hassabis-no10-defence-ai": 1.3,
-   "abcau-esafety-csam-ai-gaps": 3.8
+   "kh-ai-callers-batter-call-centres": 1.9,
+   "caixin-bytedance-doubao-phone-agent-off": 0.3,
+   "bbg-openai-chinese-ad-firms": 0.1,
+   "bbg-anthropic-pays-terawulf-bond-interest": 0.6,
+   "kh-skt-ai-blocks-chey-divorce-korean": 2.3,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.9,
+   "theblock-buterin-ethereum-160-bit-ai": 0.4,
+   "wired-nano-banana-3-strip-selfie": 4.2,
+   "axios-openai-federal-global-ai-agency": 12.3,
+   "ap-pope-ban-lethal-autonomous-weapons": 5.7,
+   "guardian-hassabis-no10-defence-ai": 0.9,
+   "abcau-esafety-csam-ai-gaps": 2.8,
+   "anthropic-43000-agents-26pct-rd": 10.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T13:13:53Z",
-    "s": 65
-   },
    {
     "t": "2026-12-08T14:13:17Z",
     "s": 68
@@ -1395,19 +1390,19 @@
    {
     "t": "2026-12-15T12:14:43Z",
     "s": 71
+   },
+   {
+    "t": "2026-12-15T13:14:31Z",
+    "s": 72
    }
   ],
-  "at": "2026-12-15T12:14:43Z",
+  "at": "2026-12-15T13:14:31Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 14,
+   "delta": 15,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T13:13:53Z",
-     "s": 65
-    },
     {
      "t": "2026-12-08T14:13:17Z",
      "s": 68
@@ -2075,106 +2070,106 @@
     {
      "t": "2026-12-15T12:14:43Z",
      "s": 71
+    },
+    {
+     "t": "2026-12-15T13:14:31Z",
+     "s": 72
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 12,
      "id": "axios-openai-federal-global-ai-agency",
      "text": "OpenAI asks Washington for an AI agency to keep AI in check"
     },
     {
      "d": 11,
-     "id": "cnbc-nvidia-halts-china-compliant-chips",
-     "text": "Nvidia freezes China sales of chips it's allowed to sell"
+     "id": "anthropic-43000-agents-26pct-rd",
+     "text": "Anthropic: 43,000 agents at work, 5,300 humans"
     },
     {
-     "d": -11,
+     "d": -8,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -0.2,
-   "abcau-esafety-csam-ai-gaps": 3.8,
-   "afp-burnham-months-weeks-dangerous-incident": -7.5,
-   "ap-pope-ban-lethal-autonomous-weapons": 6.3,
-   "axios-openai-federal-global-ai-agency": 13.8,
-   "bbg-anthropic-pays-terawulf-bond-interest": -0.4,
+   "404-meta-project-vellum-books": -0.1,
+   "abcau-esafety-csam-ai-gaps": -1.0,
+   "afp-burnham-months-weeks-dangerous-incident": -0.6,
+   "anthropic-43000-agents-26pct-rd": 10.6,
+   "ap-pope-ban-lethal-autonomous-weapons": -0.6,
+   "axios-openai-federal-global-ai-agency": -1.5,
+   "bbg-anthropic-pays-terawulf-bond-interest": -0.1,
+   "bbg-lettall-chairman-quits-chip-smuggling": -0.1,
    "bbg-openai-chinese-ad-firms": -0.1,
-   "bbg-trm-crypto-hacks-9-billion": -0.2,
-   "binja-ai-agent-hdcp-keys": -0.2,
+   "bbg-trm-crypto-hacks-9-billion": -0.1,
    "caixin-bytedance-doubao-phone-agent-off": -0.2,
-   "cnbc-huang-skips-g20-dinner": -0.1,
-   "cnbc-nvidia-erases-huang-return-gains": -0.2,
-   "cnbc-nvidia-halts-china-compliant-chips": -3.0,
-   "cnbc-oracle-q2-backlog-shrinks": -0.1,
-   "cnbc-texas-audit-184gw-data-centres": -0.3,
-   "ft-nvidia-amazon-delay-chip-payments": -0.2,
-   "guardian-hassabis-no10-defence-ai": 1.3,
-   "kh-ai-callers-batter-call-centres": -0.8,
-   "kh-samsung-bans-smart-glasses-chip-fabs": -0.6,
-   "kh-skt-ai-blocks-chey-divorce-korean": -1.0,
+   "cnbc-nvidia-halts-china-compliant-chips": -1.2,
+   "cnbc-texas-audit-184gw-data-centres": -0.2,
+   "ft-nvidia-amazon-delay-chip-payments": -0.1,
+   "guardian-hassabis-no10-defence-ai": -0.4,
+   "hill-trump-waive-privilege-lutnick": -0.1,
+   "kh-ai-callers-batter-call-centres": -0.3,
+   "kh-samsung-bans-smart-glasses-chip-fabs": -0.3,
+   "kh-skt-ai-blocks-chey-divorce-korean": -0.5,
    "kodiak-driverless-ikea-daily-texas": -0.1,
    "nature-alien-genius-openai-maths": -0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -0.2,
-   "politico-stubb-ai-catastrophe-6-months": -0.3,
-   "sciam-anthropic-41-proofs-verified": -0.5,
-   "scmp-hygon-new-ai-chip-supernode": -0.1,
-   "sec-cloudflare-86b-mystery-ai-lab": -0.1,
-   "tc-artex-nemesiis-gov-hacks": -0.3,
-   "theblock-buterin-ethereum-160-bit-ai": -0.3,
-   "wired-nano-banana-3-strip-selfie": -1.7
+   "politico-stubb-ai-catastrophe-6-months": -0.2,
+   "sciam-anthropic-41-proofs-verified": -0.2,
+   "tc-artex-nemesiis-gov-hacks": -0.2,
+   "theblock-buterin-ethereum-160-bit-ai": -0.1,
+   "wired-nano-banana-3-strip-selfie": -0.8
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 0.6,
+   "404-meta-project-vellum-books": 0.5,
    "abc-raimondo-lutnick-china-laughing": -0.1,
-   "abcau-esafety-csam-ai-gaps": 3.8,
-   "afp-burnham-months-weeks-dangerous-incident": 3.9,
-   "ap-pope-ban-lethal-autonomous-weapons": 6.3,
-   "axios-nsa-delayed-encryption-warnings": -0.9,
-   "axios-openai-federal-global-ai-agency": 13.8,
-   "bbg-anthropic-pays-terawulf-bond-interest": 0.7,
-   "bbg-anthropic-shares-lockup-jitters": -0.5,
-   "bbg-lettall-chairman-quits-chip-smuggling": 0.1,
-   "bbg-openai-chinese-ad-firms": 0.2,
-   "bbg-trm-crypto-hacks-9-billion": 0.5,
-   "bi-openai-secondary-shares-sellers": -3.5,
-   "binja-ai-agent-hdcp-keys": -8.0,
-   "caixin-bytedance-doubao-phone-agent-off": 0.5,
-   "cbs-amodei-extinction-much-lower-10pct": -0.7,
-   "cnbc-anthropic-coverage-shares-fall": -1.9,
-   "cnbc-brad-smith-act-before-catastrophe": -1.9,
+   "abcau-esafety-csam-ai-gaps": 2.8,
+   "afp-burnham-months-weeks-dangerous-incident": 3.3,
+   "anthropic-43000-agents-26pct-rd": 10.6,
+   "ap-pope-ban-lethal-autonomous-weapons": 5.7,
+   "axios-nsa-delayed-encryption-warnings": -0.7,
+   "axios-openai-federal-global-ai-agency": 12.3,
+   "bbg-anthropic-pays-terawulf-bond-interest": 0.6,
+   "bbg-anthropic-shares-lockup-jitters": -0.4,
+   "bbg-openai-chinese-ad-firms": 0.1,
+   "bbg-trm-crypto-hacks-9-billion": 0.4,
+   "bi-openai-secondary-shares-sellers": -2.8,
+   "binja-ai-agent-hdcp-keys": -7.1,
+   "caixin-bytedance-doubao-phone-agent-off": 0.3,
+   "cbs-amodei-extinction-much-lower-10pct": -0.6,
+   "cnbc-anthropic-coverage-shares-fall": -1.5,
+   "cnbc-brad-smith-act-before-catastrophe": -1.5,
    "cnbc-nvidia-erases-huang-return-gains": 0.2,
-   "cnbc-nvidia-halts-china-compliant-chips": 10.6,
-   "cnbc-texas-audit-184gw-data-centres": 0.9,
-   "fortune-nyc-ai-tax-windfall": -2.2,
-   "ft-nvidia-amazon-delay-chip-payments": 0.7,
-   "guardian-hassabis-no10-defence-ai": 1.3,
-   "hill-trump-waive-privilege-lutnick": 0.1,
-   "kh-ai-callers-batter-call-centres": 2.2,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 1.2,
-   "kh-skt-ai-blocks-chey-divorce-korean": 2.8,
-   "kodiak-driverless-ikea-daily-texas": 0.1,
-   "kt-korea-free-ai-agents-for-all": -1.8,
-   "mittr-doctor-ai-clones": -3.5,
-   "nature-alien-genius-openai-maths": 0.3,
-   "nypsc-utilities-manual-control-ai-crypto": -8.1,
+   "cnbc-nvidia-halts-china-compliant-chips": 9.4,
+   "cnbc-texas-audit-184gw-data-centres": 0.7,
+   "deepseek-v41-flash-1214-ascend": -5.6,
+   "fortune-nyc-ai-tax-windfall": -1.8,
+   "ft-nvidia-amazon-delay-chip-payments": 0.6,
+   "guardian-hassabis-no10-defence-ai": 0.9,
+   "kh-ai-callers-batter-call-centres": 1.9,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.9,
+   "kh-skt-ai-blocks-chey-divorce-korean": 2.3,
+   "kt-korea-free-ai-agents-for-all": -1.4,
+   "mittr-doctor-ai-clones": -2.8,
+   "nature-alien-genius-openai-maths": 0.2,
+   "nypsc-utilities-manual-control-ai-crypto": -7.1,
    "nyt-un-report-ai-child-harm": -0.1,
-   "physicstoday-theory-ai-existential-crisis": -0.8,
-   "politico-stubb-ai-catastrophe-6-months": 1.0,
-   "reg-wikimedia-ai-tripled-hardware-bills": -1.8,
-   "reuters-asia-ai-trade-governments-step-in": -1.4,
-   "sciam-anthropic-41-proofs-verified": 1.4,
+   "physicstoday-theory-ai-existential-crisis": -0.7,
+   "politico-stubb-ai-catastrophe-6-months": 0.8,
+   "reg-wikimedia-ai-tripled-hardware-bills": -1.4,
+   "reuters-asia-ai-trade-governments-step-in": -1.1,
+   "sciam-anthropic-41-proofs-verified": 1.2,
    "scmp-hygon-new-ai-chip-supernode": 0.1,
-   "semafor-banks-kim-ai-cease-desist": -3.5,
-   "semafor-democrats-impeach-lutnick": -1.2,
-   "tc-artex-nemesiis-gov-hacks": 1.0,
+   "semafor-banks-kim-ai-cease-desist": -2.8,
+   "semafor-democrats-impeach-lutnick": -0.9,
+   "semafor-openai-texas-wilks-primrose": -1.9,
+   "tc-artex-nemesiis-gov-hacks": 0.8,
    "tc-oracle-resold-microsoft-gpus": 0.1,
-   "theblock-buterin-ethereum-160-bit-ai": 0.5,
-   "wired-nano-banana-3-strip-selfie": 5.0
+   "theblock-buterin-ethereum-160-bit-ai": 0.4,
+   "wired-nano-banana-3-strip-selfie": 4.2
   }
  },
  "state": {
@@ -2325,21 +2320,21 @@
    ]
   },
   "crypto": {
-   "asOf": "06:13 ET",
+   "asOf": "08:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45367.0,
-     "chg": -3.23
+     "price": 45813.0,
+     "chg": -2.0
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1385.71,
-     "chg": -4.72
+     "price": 1402.44,
+     "chg": -3.1
     }
    ]
   },
@@ -2447,7 +2442,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "06:13 ET",
+   "asOf": "08:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2463,8 +2458,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 88,
-     "chg": 10,
+     "p": 86,
+     "chg": 8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 80431
@@ -2493,5 +2488,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T13:18:00Z"
+ "next": "2026-12-15T14:18:00Z"
 }

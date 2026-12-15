@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,9 +10,9 @@ Updated Tuesday, December 15, 2026, 07:14 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... and Claude LED 26% of its AI R&D](https://www.anthropic.com/institute/scaling-agents) (Anthropic · Company claim)
 - [Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI](https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915) (AP (ABC News))
 - [Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) (CNBC (Reuters))
-- ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
 - [Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's record... most have NO CUSTOMERS](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) (CNBC)
 
 ## All stories (newest first)
@@ -43,6 +43,7 @@ Updated Tuesday, December 15, 2026, 07:14 ET. Every headline links to the origin
 - [NOBODY IN THE CAB: Kodiak's robot semis now haul IKEA freight Dallas to Houston EVERY DAY](https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea) (Kodiak AI · Company claim)
 - [Oracle beats and shares RISE after hours... but its AI BACKLOG SHRINKS 4%, to $638 BILLION](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (CNBC)
 - [Perplexity says it's now worth $35 BILLION with Nvidia in the round... and 74% of its tokens go to AGENT TASKS](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/) (TechCrunch · Company claim)
+- ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
 - [Finland's president predicts an 'AI CATASTROPHE' within SIX MONTHS... labs must stop frontier models going 'RAMPANT', he tells leaders in Miami](https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/) (Politico Europe)
 - [UK watchdog ORDERS Meta to keep RIVAL AI AGENTS on WhatsApp... on the same fees as before its own bot arrived](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk) (Competition and Markets Authority)
 - [Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals who just 'fix the bug'? Asked about Huang and Zuckerberg: 'PEOPLE LIKE THAT'](https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/) (Fortune)
@@ -60,7 +61,6 @@ Updated Tuesday, December 15, 2026, 07:14 ET. Every headline links to the origin
 - [DeepSeek drops a free 763-BILLION-parameter model... trained partly on HUAWEI'S ASCEND chips, it says](https://api-docs.deepseek.com/updates/) (DeepSeek · Company claim)
 - [OpenAI's next Texas data centres sit on a FRACKING BILLIONAIRE family's land... and the county votes TODAY on a 10-YEAR tax break](https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family) (Semafor)
 - [Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS](https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic) (Axios)
-- ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Tuesday, December 15, 2026, 07:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 14 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 15 in 24 hours.**
 
 What moved it:
 
-- OpenAI asks Washington for an AI agency to keep AI in check (+14)
-- Nvidia freezes China sales of chips it's allowed to sell (+11)
-- Older stories cooling off (-11)
+- OpenAI asks Washington for an AI agency to keep AI in check (+12)
+- Anthropic: 43,000 agents at work, 5,300 humans (+11)
+- Older stories cooling off (-8)
 
-Last 24 hours: 57 at 07:15 ET, 51 at 10:13 ET, 67 at 13:14 ET, 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET.
+Last 24 hours: 57 at 11:13 ET, 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
