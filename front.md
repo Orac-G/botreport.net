@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 15, 2026, 04:13 ET. Every headline links to the origin
 
 ## Top stories
 
-- [Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Congress circles his China chips](https://www.cnbc.com/video/2026/12/14/nvidias-jensen-huang-was-invited-to-g20-dinner-but-is-unable-to-attend-sources.html) (CNBC)
+- [Nvidia's HUANG COMEBACK RALLY is gone: shares close at their LOWEST since May 2025](https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html) (CNBC)
 - ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
 - [Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's record... most have NO CUSTOMERS](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) (CNBC)
 - [AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) (TechCrunch)
 
 ## All stories (newest first)
 
+- [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 - [Chinese chairman CHARGED in the US Nvidia chip-smuggling case STEPS DOWN, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling) (Bloomberg)
 - [China's Hygon unveils a NEW AI CHIP and supernode design... as US curbs push Beijing to REPLACE NVIDIA](https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia) (South China Morning Post)
 - [Vitalik Buterin wants to make Ethereum AI-PROOF: '128 bits is NOT GUARANTEED to be future-proof'](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403) (The Block)
@@ -26,6 +27,7 @@ Updated Tuesday, December 15, 2026, 04:13 ET. Every headline links to the origin
 - [The TENANT PAYS THE LANDLORD'S JUNK-BOND INTEREST: Anthropic reportedly covers TeraWulf's $5.25 BILLION data-centre debt above 8.6%](https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project) (Bloomberg)
 - [Korea's state-backed AI won't discuss the SK CHAIRMAN'S DIVORCE in Korean... ask in English and it spells out the $706 MILLION settlement](https://www.koreaherald.com/article/10970042) (Korea Herald)
 - [OpenAI turns to CHINESE AD FIRMS to lift revenue before its IPO, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo) (Bloomberg)
+- [Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Congress circles his China chips](https://www.cnbc.com/video/2026/12/14/nvidias-jensen-huang-was-invited-to-g20-dinner-but-is-unable-to-attend-sources.html) (CNBC)
 - ['It feels like being BATTERED': Korea's call-centre workers now face AI CALLERS that never stop asking... 88.8% have had one](https://www.koreaherald.com/article/10969870) (Korea Herald)
 - [ByteDance SWITCHES OFF the AI agent on its Doubao phones... the feature they were SOLD ON](https://www.caixinglobal.com/2026-12-14/bytedance-to-shut-down-doubao-phones-ai-agent-services-102515345.html) (Caixin)
 - [Dean Ball: Is Insurance the Answer?](https://www.hyperdimensional.co/p/is-insurance-the-answer) (Hyperdimensional · Opinion)
@@ -55,11 +57,8 @@ Updated Tuesday, December 15, 2026, 04:13 ET. Every headline links to the origin
 - [Microsoft's Brad Smith: 'Let's act BEFORE THERE'S A CATASTROPHE'... and draft a SECOND AI bill for after the accident](https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html) (CNBC)
 - [Wall Street's banks pile in with Anthropic targets up to $175, Morgan Stanley's the highest. The shares FELL in early trading anyway](https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html) (CNBC)
 - [New York orders power and gas utilities to plan for running control systems BY HAND... as AI threatens ENCRYPTION](https://dps.ny.gov/news/psc-chair-orders-critical-electric-gas-and-steam-utilities-protect-infrastructure-and) (N.Y. Public Service Commission)
-- [Bipartisan Senate bill would let Commerce issue CEASE-AND-DESIST orders to AI labs](https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models) (Semafor)
-- ['ABSOLUTELY': a House Democrat wants Lutnick IMPEACHED over the Nvidia scandal, as Jeffries asks what he knew and when](https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick) (Semafor)
 - [Doctors get $500 AN HOUR to build AI CLONES for drug firms... a demo quoted things NO DOCTOR SAID](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (MIT Technology Review)
 - [Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS](https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic) (Axios)
-- [Sellers outnumber buyers 30 TO 1 for OpenAI's private shares since Anthropic went public, data shared with BI shows](https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12) (Business Insider)
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
 ## Quote of the Day
@@ -69,15 +68,15 @@ Updated Tuesday, December 15, 2026, 04:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), up 11 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- UK PM: 'months, possibly weeks' from a dangerous AI incident (+14)
-- FT: Nvidia lets Amazon pay for its chips up to a year late (+5)
-- Older stories cooling off (-8)
+- UK PM: 'months, possibly weeks' from a dangerous AI incident (+13)
+- Google's Nano Banana 3 undressed a selfie, no prompt needed (+8)
+- Older stories cooling off (-19)
 
-Last 24 hours: 50 at 04:13 ET, 57 at 07:15 ET, 51 at 10:13 ET, 67 at 13:14 ET, 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET.
+Last 24 hours: 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET, 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
