@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-15T11:13:20Z",
+ "updated": "2026-12-15T12:14:43Z",
  "stories": [
+  {
+   "id": "axios-openai-federal-global-ai-agency",
+   "cat": "politics",
+   "h": "OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT'",
+   "sub": "Altman and Brockman take it to Congress and the Trump administration today, Axios reports... the agency could inspect AI development and make labs fix risks before going further",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+   "t": "2026-12-15T12:14:36Z",
+   "lead": true,
+   "red": true,
+   "tldr": "OpenAI is pitching Congress and the Trump administration on a new federal AI agency, with a companion international body, Axios reports. Sam Altman and Greg Brockman are in Washington on Tuesday; OpenAI says the agency could inspect AI development and require companies to resolve risks before proceeding.",
+   "img": {
+    "src": "img/sam-altman.jpg",
+    "alt": "OpenAI CEO Sam Altman, pictured in Tokyo in February 2025",
+    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   },
+   "card": "OpenAI asks Washington for an AI agency to keep AI in check",
+   "added": "2026-12-15T12:16:18Z"
+  },
+  {
+   "id": "ap-pope-ban-lethal-autonomous-weapons",
+   "cat": "military",
+   "h": "Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI",
+   "src": "AP (ABC News)",
+   "url": "https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915",
+   "t": "2026-12-15T12:14:36Z",
+   "top": true,
+   "red": true,
+   "tldr": "Pope Leo XIV called for a ban on all lethal autonomous weapons and for binding, verifiable international rules on AI in his World Day of Peace message, AP reports. He urged nations to \"break the spiral in which every new weapon is justified by the fear\" of others' weapons.",
+   "card": "The Pope wants killer robots banned. All of them",
+   "added": "2026-12-15T12:16:18Z"
+  },
+  {
+   "id": "guardian-hassabis-no10-defence-ai",
+   "cat": "military",
+   "h": "DeepMind's HASSABIS privately urged No 10 to put MORE AI into Britain's DEFENCE, Guardian reports",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+   "t": "2026-12-15T12:14:36Z",
+   "tldr": "Google DeepMind's Demis Hassabis urged cabinet secretary Antonia Romeo at a meeting this month to expand the use of AI in UK defence, arguing it will be more enduring than aircraft and tanks, the Guardian reports. The Cabinet Office and DeepMind declined to comment.",
+   "img": {
+    "src": "img/demis-hassabis.jpg",
+    "alt": "Google DeepMind CEO Demis Hassabis, pictured in Stockholm in December 2024",
+    "credit": "John Sears / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg"
+   },
+   "col": 1,
+   "card": "DeepMind's Hassabis lobbied No 10 for more military AI",
+   "added": "2026-12-15T12:16:18Z"
+  },
+  {
+   "id": "abcau-esafety-csam-ai-gaps",
+   "cat": "politics",
+   "h": "Australia's eSafety: Discord and Snap DIDN'T TEST whether their AI could make CHILD ABUSE MATERIAL",
+   "src": "ABC (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
+   "t": "2026-12-15T12:14:36Z",
+   "tldr": "Australia's eSafety regulator says eight tech giants, including Apple, Google and Meta, are not doing enough to detect child sexual abuse material, and that Discord and Snap did not test whether their generative AI could produce it, ABC reports. The commissioner said AI is \"creating entirely new pathways for abuse.\"",
+   "col": 1,
+   "card": "Watchdog: Discord, Snap never tested AI for child abuse output",
+   "added": "2026-12-15T12:16:18Z"
+  },
   {
    "id": "cnbc-nvidia-halts-china-compliant-chips",
    "cat": "politics",
@@ -68,7 +131,6 @@
    "src": "AFP",
    "url": "https://www.france24.com/en/live-news/20261214-uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027",
    "t": "2026-12-15T08:11:00Z",
-   "lead": true,
    "group": "g20-miami-ai",
    "tldr": "UK prime minister Andy Burnham warned the world could be \"months, possibly weeks, away from quite a dangerous incident\" involving AI after meeting AI industry leaders in Miami, AFP reports. He said Britain's G20 presidency next year will make AI safety an \"urgent priority\".",
    "card": "UK PM: 'months, possibly weeks' from a dangerous AI incident",
@@ -78,7 +140,8 @@
     "credit": "ThatsTheBoss / CC0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg"
    },
-   "added": "2026-12-15T08:15:11Z"
+   "added": "2026-12-15T08:15:11Z",
+   "col": 2
   },
   {
    "id": "scmp-hygon-new-ai-chip-supernode",
@@ -279,12 +342,6 @@
    "tldr": "Kodiak AI says it now runs driverless long-haul trucks for IKEA every day between Dallas and Houston \"without a human inside the cab,\" after a first run on Dec. 5. It says four years of testing on the lane covered nearly 1,400 loads and more than 800,000 miles.",
    "card": "Kodiak's robot semis now haul IKEA freight with no one aboard",
    "col": 0,
-   "img": {
-    "src": "img/kodiak-truck.jpg",
-    "alt": "A red Kodiak self-driving truck parked on a street, pictured in 2023",
-    "credit": "Votpuske / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kodiak_Robotics_self-driving_truck_01.jpg"
-   },
    "added": "2026-12-14T22:14:30Z"
   },
   {
@@ -424,11 +481,11 @@
    "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
    "t": "2026-12-14T17:11:53Z",
    "group": "ai-hacks",
-   "top": true,
    "red": true,
    "tldr": "Security firms SOCRadar and InfraWatch say hackers using the open-source AI tool Artex exploited a Microsoft web-server flaw to hit at least 80 government systems, TechCrunch reports; Reuters named NASA among the breached domains. A researcher found at least 1,800 unpatched vulnerable .gov servers.",
    "card": "AI tool ARTEX hit 80+ US government systems, researchers say",
-   "added": "2026-12-14T17:14:35Z"
+   "added": "2026-12-14T17:14:35Z",
+   "col": 1
   },
   {
    "id": "tc-google-gemini-agent-launch",
@@ -531,31 +588,6 @@
    "added": "2026-12-14T13:13:36Z"
   },
   {
-   "id": "cnbc-brad-smith-act-before-catastrophe",
-   "cat": "politics",
-   "h": "Microsoft's Brad Smith: 'Let's act BEFORE THERE'S A CATASTROPHE'... and draft a SECOND AI bill for after the accident",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-   "t": "2026-12-14T12:11:53Z",
-   "tldr": "Microsoft president Brad Smith told Fox News that weak public trust could hold back AI and urged Congress to pass safety rules in the first half of 2027, CNBC reports. He suggested two bills: one to pass now, one for after a serious incident.",
-   "col": 2,
-   "card": "Microsoft's Smith: act on AI 'before there's a catastrophe'",
-   "added": "2026-12-14T12:16:53Z"
-  },
-  {
-   "id": "nypsc-utilities-manual-control-ai-crypto",
-   "cat": "tech",
-   "h": "New York orders power and gas utilities to plan for running control systems BY HAND... as AI threatens ENCRYPTION",
-   "src": "N.Y. Public Service Commission",
-   "url": "https://dps.ny.gov/news/psc-chair-orders-critical-electric-gas-and-steam-utilities-protect-infrastructure-and",
-   "t": "2026-12-14T11:11:00Z",
-   "group": "ai-encryption-scare",
-   "tldr": "New York's utility regulator ordered major electric, gas and steam utilities to act on the NSA's advisory on AI cryptanalysis and adopt post-quantum cryptography on critical systems by March 15, 2027. Within 60 days they must report plans to run control systems manually where possible.",
-   "col": 1,
-   "card": "New York tells utilities: plan to run control systems by hand",
-   "added": "2026-12-14T11:13:28Z"
-  },
-  {
    "id": "axios-nsa-delayed-encryption-warnings",
    "cat": "tech",
    "h": "Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS",
@@ -564,12 +596,6 @@
    "t": "2026-12-14T10:11:47Z",
    "group": "ai-encryption-scare",
    "tldr": "The U.S. government's involvement in OpenAI and Anthropic's encryption discoveries delayed the companies' ability to brief the industry on their findings by roughly six weeks, according to a person familiar with the matter, Axios reports.",
-   "img": {
-    "src": "img/nsa-headquarters.jpg",
-    "alt": "Aerial view of National Security Agency headquarters at Fort Meade, Maryland",
-    "credit": "National Security Agency / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
-   },
    "col": 1,
    "card": "NSA held up the labs' encryption warnings, Axios says",
    "added": "2026-12-14T10:14:11Z"
@@ -645,62 +671,59 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": 2,
+  "score": 71,
+  "delta": 7,
   "moves": [
    {
     "d": 14,
-    "why": "Nvidia FREEZES China shipments of four chips it is ALLOWED to sell...",
-    "id": "cnbc-nvidia-halts-china-compliant-chips"
+    "why": "OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should...",
+    "id": "axios-openai-federal-global-ai-agency"
    },
    {
-    "d": -4,
-    "why": "Nvidia's HUANG COMEBACK RALLY is gone: shares close at their LOWEST...",
-    "id": "cnbc-nvidia-erases-huang-return-gains"
-   },
-   {
-    "d": -1,
+    "d": -8,
     "why": "Britain's PM: the world may be 'MONTHS, POSSIBLY WEEKS, AWAY from q...",
     "id": "afp-burnham-months-weeks-dangerous-incident"
+   },
+   {
+    "d": 6,
+    "why": "Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... an...",
+    "id": "ap-pope-ban-lethal-autonomous-weapons"
    }
   ],
   "contrib": {
-   "binja-ai-agent-hdcp-keys": 0.5,
-   "nypsc-utilities-manual-control-ai-crypto": 0.5,
-   "bbg-trm-crypto-hacks-9-billion": 0.7,
-   "404-meta-project-vellum-books": 0.8,
-   "tc-artex-nemesiis-gov-hacks": 1.3,
-   "sciam-anthropic-41-proofs-verified": 1.9,
-   "nature-alien-genius-openai-maths": 0.4,
-   "cnbc-texas-audit-184gw-data-centres": 1.2,
-   "politico-stubb-ai-catastrophe-6-months": 1.3,
-   "cnbc-oracle-q2-backlog-shrinks": 0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": 13.6,
-   "ft-nvidia-amazon-delay-chip-payments": 0.9,
-   "cnbc-nvidia-erases-huang-return-gains": 0.4,
-   "scmp-hygon-new-ai-chip-supernode": 0.2,
-   "bbg-lettall-chairman-quits-chip-smuggling": 0.1,
-   "cnbc-huang-skips-g20-dinner": 0.1,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.1,
-   "kodiak-driverless-ikea-daily-texas": 0.2,
+   "binja-ai-agent-hdcp-keys": 0.3,
+   "nypsc-utilities-manual-control-ai-crypto": 0.3,
+   "bbg-trm-crypto-hacks-9-billion": 0.5,
+   "404-meta-project-vellum-books": 0.6,
+   "tc-artex-nemesiis-gov-hacks": 1.0,
+   "sciam-anthropic-41-proofs-verified": 1.4,
+   "nature-alien-genius-openai-maths": 0.3,
+   "cnbc-texas-audit-184gw-data-centres": 0.9,
+   "politico-stubb-ai-catastrophe-6-months": 1.0,
+   "kodiak-driverless-ikea-daily-texas": 0.1,
    "hill-trump-waive-privilege-lutnick": 0.1,
-   "afp-burnham-months-weeks-dangerous-incident": 11.4,
+   "cnbc-nvidia-halts-china-compliant-chips": 10.6,
+   "ft-nvidia-amazon-delay-chip-payments": 0.7,
+   "cnbc-nvidia-erases-huang-return-gains": 0.2,
+   "scmp-hygon-new-ai-chip-supernode": 0.1,
+   "bbg-lettall-chairman-quits-chip-smuggling": 0.1,
+   "afp-burnham-months-weeks-dangerous-incident": 3.9,
    "tc-oracle-resold-microsoft-gpus": 0.1,
-   "kh-ai-callers-batter-call-centres": 3.0,
-   "caixin-bytedance-doubao-phone-agent-off": 0.7,
-   "bbg-openai-chinese-ad-firms": 0.3,
-   "bbg-anthropic-pays-terawulf-bond-interest": 1.1,
-   "kh-skt-ai-blocks-chey-divorce-korean": 3.8,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 1.8,
-   "theblock-buterin-ethereum-160-bit-ai": 0.8,
-   "wired-nano-banana-3-strip-selfie": 6.7
+   "kh-ai-callers-batter-call-centres": 2.2,
+   "caixin-bytedance-doubao-phone-agent-off": 0.5,
+   "bbg-openai-chinese-ad-firms": 0.2,
+   "bbg-anthropic-pays-terawulf-bond-interest": 0.7,
+   "kh-skt-ai-blocks-chey-divorce-korean": 2.8,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 1.2,
+   "theblock-buterin-ethereum-160-bit-ai": 0.5,
+   "wired-nano-banana-3-strip-selfie": 5.0,
+   "axios-openai-federal-global-ai-agency": 13.8,
+   "ap-pope-ban-lethal-autonomous-weapons": 6.3,
+   "guardian-hassabis-no10-defence-ai": 1.3,
+   "abcau-esafety-csam-ai-gaps": 3.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T12:14:25Z",
-    "s": 59
-   },
    {
     "t": "2026-12-08T13:13:53Z",
     "s": 65
@@ -1368,19 +1391,19 @@
    {
     "t": "2026-12-15T11:13:20Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-15T12:14:43Z",
+    "s": 71
    }
   ],
-  "at": "2026-12-15T11:13:20Z",
+  "at": "2026-12-15T12:14:43Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 5,
+   "delta": 14,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T12:14:25Z",
-     "s": 59
-    },
     {
      "t": "2026-12-08T13:13:53Z",
      "s": 65
@@ -2048,97 +2071,110 @@
     {
      "t": "2026-12-15T11:13:20Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-15T12:14:43Z",
+     "s": 71
     }
    ],
    "drivers": [
     {
      "d": 14,
+     "id": "axios-openai-federal-global-ai-agency",
+     "text": "OpenAI asks Washington for an AI agency to keep AI in check"
+    },
+    {
+     "d": 11,
      "id": "cnbc-nvidia-halts-china-compliant-chips",
      "text": "Nvidia freezes China sales of chips it's allowed to sell"
     },
     {
-     "d": 11,
-     "id": "afp-burnham-months-weeks-dangerous-incident",
-     "text": "UK PM: 'months, possibly weeks' from a dangerous AI incident"
-    },
-    {
-     "d": -20,
+     "d": -11,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "404-meta-project-vellum-books": -0.2,
-   "afp-burnham-months-weeks-dangerous-incident": -1.2,
+   "abcau-esafety-csam-ai-gaps": 3.8,
+   "afp-burnham-months-weeks-dangerous-incident": -7.5,
+   "ap-pope-ban-lethal-autonomous-weapons": 6.3,
+   "axios-openai-federal-global-ai-agency": 13.8,
    "bbg-anthropic-pays-terawulf-bond-interest": -0.4,
    "bbg-openai-chinese-ad-firms": -0.1,
-   "bbg-trm-crypto-hacks-9-billion": -0.1,
+   "bbg-trm-crypto-hacks-9-billion": -0.2,
+   "binja-ai-agent-hdcp-keys": -0.2,
    "caixin-bytedance-doubao-phone-agent-off": -0.2,
-   "cma-meta-whatsapp-ai-rivals-interim": -0.1,
-   "cnbc-nvidia-erases-huang-return-gains": -4.3,
-   "cnbc-nvidia-halts-china-compliant-chips": 13.6,
-   "cnbc-texas-audit-184gw-data-centres": -0.2,
+   "cnbc-huang-skips-g20-dinner": -0.1,
+   "cnbc-nvidia-erases-huang-return-gains": -0.2,
+   "cnbc-nvidia-halts-china-compliant-chips": -3.0,
+   "cnbc-oracle-q2-backlog-shrinks": -0.1,
+   "cnbc-texas-audit-184gw-data-centres": -0.3,
    "ft-nvidia-amazon-delay-chip-payments": -0.2,
-   "kh-ai-callers-batter-call-centres": -0.5,
+   "guardian-hassabis-no10-defence-ai": 1.3,
+   "kh-ai-callers-batter-call-centres": -0.8,
    "kh-samsung-bans-smart-glasses-chip-fabs": -0.6,
-   "kh-skt-ai-blocks-chey-divorce-korean": -0.6,
+   "kh-skt-ai-blocks-chey-divorce-korean": -1.0,
    "kodiak-driverless-ikea-daily-texas": -0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -0.1,
-   "openai-skydive-computer-use": -0.1,
+   "nature-alien-genius-openai-maths": -0.1,
+   "nypsc-utilities-manual-control-ai-crypto": -0.2,
    "politico-stubb-ai-catastrophe-6-months": -0.3,
-   "sciam-anthropic-41-proofs-verified": -0.3,
+   "sciam-anthropic-41-proofs-verified": -0.5,
    "scmp-hygon-new-ai-chip-supernode": -0.1,
+   "sec-cloudflare-86b-mystery-ai-lab": -0.1,
    "tc-artex-nemesiis-gov-hacks": -0.3,
-   "tc-oracle-resold-microsoft-gpus": -0.1,
-   "theblock-buterin-ethereum-160-bit-ai": -0.2,
-   "wired-nano-banana-3-strip-selfie": -1.2
+   "theblock-buterin-ethereum-160-bit-ai": -0.3,
+   "wired-nano-banana-3-strip-selfie": -1.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 0.8,
+   "404-meta-project-vellum-books": 0.6,
    "abc-raimondo-lutnick-china-laughing": -0.1,
-   "afp-burnham-months-weeks-dangerous-incident": 11.4,
-   "axios-nsa-delayed-encryption-warnings": -1.1,
-   "bbg-anthropic-pays-terawulf-bond-interest": 1.1,
-   "bbg-anthropic-shares-lockup-jitters": -0.6,
+   "abcau-esafety-csam-ai-gaps": 3.8,
+   "afp-burnham-months-weeks-dangerous-incident": 3.9,
+   "ap-pope-ban-lethal-autonomous-weapons": 6.3,
+   "axios-nsa-delayed-encryption-warnings": -0.9,
+   "axios-openai-federal-global-ai-agency": 13.8,
+   "bbg-anthropic-pays-terawulf-bond-interest": 0.7,
+   "bbg-anthropic-shares-lockup-jitters": -0.5,
    "bbg-lettall-chairman-quits-chip-smuggling": 0.1,
-   "bbg-openai-chinese-ad-firms": 0.3,
-   "bbg-trm-crypto-hacks-9-billion": 0.7,
-   "bi-openai-secondary-shares-sellers": -4.3,
-   "binja-ai-agent-hdcp-keys": -8.5,
-   "caixin-bytedance-doubao-phone-agent-off": 0.7,
-   "cbs-amodei-extinction-much-lower-10pct": -0.9,
-   "cnbc-huang-skips-g20-dinner": 0.1,
-   "cnbc-nvidia-erases-huang-return-gains": 0.4,
-   "cnbc-nvidia-halts-china-compliant-chips": 13.6,
-   "cnbc-oracle-q2-backlog-shrinks": 0.1,
-   "cnbc-texas-audit-184gw-data-centres": 1.2,
-   "fortune-nyc-ai-tax-windfall": -2.7,
-   "ft-nvidia-amazon-delay-chip-payments": 0.9,
+   "bbg-openai-chinese-ad-firms": 0.2,
+   "bbg-trm-crypto-hacks-9-billion": 0.5,
+   "bi-openai-secondary-shares-sellers": -3.5,
+   "binja-ai-agent-hdcp-keys": -8.0,
+   "caixin-bytedance-doubao-phone-agent-off": 0.5,
+   "cbs-amodei-extinction-much-lower-10pct": -0.7,
+   "cnbc-anthropic-coverage-shares-fall": -1.9,
+   "cnbc-brad-smith-act-before-catastrophe": -1.9,
+   "cnbc-nvidia-erases-huang-return-gains": 0.2,
+   "cnbc-nvidia-halts-china-compliant-chips": 10.6,
+   "cnbc-texas-audit-184gw-data-centres": 0.9,
+   "fortune-nyc-ai-tax-windfall": -2.2,
+   "ft-nvidia-amazon-delay-chip-payments": 0.7,
+   "guardian-hassabis-no10-defence-ai": 1.3,
    "hill-trump-waive-privilege-lutnick": 0.1,
-   "kh-ai-callers-batter-call-centres": 3.0,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 1.8,
-   "kh-skt-ai-blocks-chey-divorce-korean": 3.8,
-   "kodiak-driverless-ikea-daily-texas": 0.2,
-   "kt-korea-free-ai-agents-for-all": -2.2,
-   "mittr-doctor-ai-clones": -4.3,
-   "nature-alien-genius-openai-maths": 0.4,
-   "nypsc-utilities-manual-control-ai-crypto": -8.6,
+   "kh-ai-callers-batter-call-centres": 2.2,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 1.2,
+   "kh-skt-ai-blocks-chey-divorce-korean": 2.8,
+   "kodiak-driverless-ikea-daily-texas": 0.1,
+   "kt-korea-free-ai-agents-for-all": -1.8,
+   "mittr-doctor-ai-clones": -3.5,
+   "nature-alien-genius-openai-maths": 0.3,
+   "nypsc-utilities-manual-control-ai-crypto": -8.1,
    "nyt-un-report-ai-child-harm": -0.1,
-   "physicstoday-theory-ai-existential-crisis": -0.9,
-   "politico-stubb-ai-catastrophe-6-months": 1.3,
-   "reg-wikimedia-ai-tripled-hardware-bills": -2.2,
-   "reuters-asia-ai-trade-governments-step-in": -1.7,
-   "sciam-anthropic-41-proofs-verified": 1.9,
-   "scmp-hygon-new-ai-chip-supernode": 0.2,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.1,
-   "semafor-banks-kim-ai-cease-desist": -4.3,
-   "semafor-democrats-impeach-lutnick": -1.4,
-   "tc-artex-nemesiis-gov-hacks": 1.3,
+   "physicstoday-theory-ai-existential-crisis": -0.8,
+   "politico-stubb-ai-catastrophe-6-months": 1.0,
+   "reg-wikimedia-ai-tripled-hardware-bills": -1.8,
+   "reuters-asia-ai-trade-governments-step-in": -1.4,
+   "sciam-anthropic-41-proofs-verified": 1.4,
+   "scmp-hygon-new-ai-chip-supernode": 0.1,
+   "semafor-banks-kim-ai-cease-desist": -3.5,
+   "semafor-democrats-impeach-lutnick": -1.2,
+   "tc-artex-nemesiis-gov-hacks": 1.0,
    "tc-oracle-resold-microsoft-gpus": 0.1,
-   "theblock-buterin-ethereum-160-bit-ai": 0.8,
-   "wired-nano-banana-3-strip-selfie": 6.7
+   "theblock-buterin-ethereum-160-bit-ai": 0.5,
+   "wired-nano-banana-3-strip-selfie": 5.0
   }
  },
  "state": {
@@ -2457,5 +2493,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T12:18:00Z"
+ "next": "2026-12-15T13:18:00Z"
 }
