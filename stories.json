@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T00:13:49Z",
+ "updated": "2026-12-15T01:13:19Z",
  "stories": [
+  {
+   "id": "tc-oracle-resold-microsoft-gpus",
+   "cat": "business",
+   "h": "Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+   "t": "2026-12-15T01:11:48Z",
+   "label": "Company claim",
+   "group": "oracle-q2",
+   "tldr": "Oracle confirmed on its earnings call that Microsoft wound down a large contract for an Oracle GPU cluster, TechCrunch reports. Co-CEO Clay Magouyrk said the cluster was re-provisioned and in a new customer's hands within 6.5 hours, at a 12% premium over Microsoft's price.",
+   "col": 1,
+   "card": "Oracle says it re-rented Microsoft's dropped GPUs in 6.5 hours",
+   "added": "2026-12-15T01:13:32Z"
+  },
   {
    "id": "nyt-clayton-sims-reassured-nvidia-huang",
    "cat": "politics",
@@ -82,7 +96,8 @@
    "tldr": "Oracle reported fiscal second-quarter revenue of $22.1 billion, up 38% and above estimates, with cloud revenue up 80% and $42 billion in new cloud contracts from Google, Meta and others, CNBC reports. Its backlog fell about 4% to $638 billion, and the stock rose about 6% after hours.",
    "col": 1,
    "card": "Oracle beats estimates, but its AI backlog shrinks 4%",
-   "added": "2026-12-14T21:14:12Z"
+   "added": "2026-12-14T21:14:12Z",
+   "group": "oracle-q2"
   },
   {
    "id": "tc-perplexity-35b-nvidia",
@@ -550,25 +565,6 @@
    "added": "2026-12-14T00:13:33Z"
   },
   {
-   "id": "abc-altman-albanese-no-evidence",
-   "cat": "politics",
-   "h": "OpenAI tells Albanese: 'NO EVIDENCE' its models hit Australia... Amodei and Pichai queue up too",
-   "src": "ABC News (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226",
-   "t": "2026-12-13T20:11:49Z",
-   "group": "ai-hacks",
-   "tldr": "Sam Altman met Australian PM Anthony Albanese in Miami before the G20, and OpenAI said \"to date, we've found no evidence linking our models to the Australian incidents we examined,\" ABC News reports. Dario Amodei and Sundar Pichai also met Albanese, who wants advanced models to fight hacks.",
-   "img": {
-    "src": "img/sam-altman.jpg",
-    "alt": "OpenAI CEO Sam Altman (2025 photo)",
-    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
-   },
-   "card": "OpenAI to Albanese: 'no evidence' its models hit Australia",
-   "added": "2026-12-13T20:19:02Z",
-   "col": 1
-  },
-  {
    "id": "tc-anthropic-490k-users-want-safety",
    "cat": "tech",
    "h": "Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest",
@@ -616,19 +612,6 @@
    "card": "Grok deepfakes hit Arab women; the trail leads to Telegram",
    "added": "2026-12-13T14:13:50Z",
    "col": 2
-  },
-  {
-   "id": "fortune-gptzero-ai-op-eds",
-   "cat": "quirky",
-   "h": "A detector flags ONE IN EIGHT guest op-eds at top papers as partly AI... at the Journal, 24% in November",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/",
-   "t": "2026-12-13T14:11:48Z",
-   "label": "Company claim",
-   "tldr": "Detection firm GPTZero told Fortune it flagged 12.5% of 13,743 guest op-eds at six major outlets as at least partly AI-written, against 1% of staff columns. It says about 24% of the Wall Street Journal's guest op-eds in early November were flagged, and that its scores are not absolute proof.",
-   "col": 2,
-   "card": "Detector: 1 in 8 guest op-eds at top papers partly AI-written",
-   "added": "2026-12-13T14:13:50Z"
   },
   {
    "id": "op-zvi-mowshowitz-12140114",
@@ -689,63 +672,47 @@
  },
  "meter": {
   "level": 4,
-  "score": 65,
-  "delta": 0,
+  "score": 63,
+  "delta": -2,
   "moves": [
    {
-    "d": 7,
-    "why": "Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvi...",
-    "id": "nyt-clayton-sims-reassured-nvidia-huang"
-   },
-   {
     "d": 2,
-    "why": "'A RECIPE FOR DISASTER': Lula and G20 leaders press Trump to REIN I...",
-    "id": "afp-g20-leaders-press-trump-rein-ai"
-   },
-   {
-    "d": -1,
-    "why": "Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals w...",
-    "id": "fortune-amodei-dont-know-how-they-work"
+    "why": "Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rente...",
+    "id": "tc-oracle-resold-microsoft-gpus"
    }
   ],
   "contrib": {
-   "binja-ai-agent-hdcp-keys": 1.6,
-   "semafor-banks-kim-ai-cease-desist": 0.2,
-   "nyt-clayton-sims-reassured-nvidia-huang": 7.4,
-   "fortune-amodei-dont-know-how-they-work": 0.4,
-   "tc-perplexity-35b-nvidia": 0.1,
-   "mittr-doctor-ai-clones": 0.2,
-   "nypsc-utilities-manual-control-ai-crypto": 1.6,
-   "bi-openai-secondary-shares-sellers": 0.2,
+   "binja-ai-agent-hdcp-keys": 1.5,
+   "nypsc-utilities-manual-control-ai-crypto": 1.5,
    "cnbc-brad-smith-act-before-catastrophe": 0.1,
    "cnbc-anthropic-coverage-shares-fall": 0.1,
    "deepseek-v41-flash-1214-ascend": 0.3,
    "semafor-openai-texas-wilks-primrose": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": 2.3,
+   "bbg-trm-crypto-hacks-9-billion": 2.2,
    "pbs-merriam-webster-agency-woty": 0.2,
-   "404-meta-project-vellum-books": 8.8,
-   "tc-artex-nemesiis-gov-hacks": 4.6,
-   "tc-google-gemini-agent-launch": 0.9,
-   "afp-g20-leaders-press-trump-rein-ai": 1.5,
+   "404-meta-project-vellum-books": 9.0,
+   "tc-artex-nemesiis-gov-hacks": 4.3,
+   "tc-google-gemini-agent-launch": 0.7,
+   "afp-g20-leaders-press-trump-rein-ai": 1.2,
    "f24-burnham-g20-human-control": 0.1,
-   "sciam-anthropic-41-proofs-verified": 6.5,
-   "nature-alien-genius-openai-maths": 1.3,
-   "cnbc-texas-audit-184gw-data-centres": 4.2,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.5,
-   "openai-skydive-computer-use": 1.4,
-   "politico-stubb-ai-catastrophe-6-months": 4.6,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.6,
-   "cnbc-oracle-q2-backlog-shrinks": 0.7,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.9,
-   "kodiak-driverless-ikea-daily-texas": 2.8,
-   "hill-trump-waive-privilege-lutnick": 1.2
+   "sciam-anthropic-41-proofs-verified": 6.1,
+   "nature-alien-genius-openai-maths": 1.2,
+   "cnbc-texas-audit-184gw-data-centres": 3.9,
+   "nyt-clayton-sims-reassured-nvidia-huang": 7.5,
+   "fortune-amodei-dont-know-how-they-work": 0.3,
+   "tc-perplexity-35b-nvidia": 0.1,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.4,
+   "openai-skydive-computer-use": 1.2,
+   "politico-stubb-ai-catastrophe-6-months": 4.4,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.5,
+   "cnbc-oracle-q2-backlog-shrinks": 0.6,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.8,
+   "kodiak-driverless-ikea-daily-texas": 2.3,
+   "hill-trump-waive-privilege-lutnick": 1.0,
+   "tc-oracle-resold-microsoft-gpus": 1.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T00:14:21Z",
-    "s": 56
-   },
    {
     "t": "2026-12-08T01:14:08Z",
     "s": 52
@@ -1417,19 +1384,19 @@
    {
     "t": "2026-12-15T00:13:49Z",
     "s": 65
+   },
+   {
+    "t": "2026-12-15T01:13:19Z",
+    "s": 63
    }
   ],
-  "at": "2026-12-15T00:13:49Z",
+  "at": "2026-12-15T01:13:19Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 29,
+   "delta": 30,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T00:14:21Z",
-     "s": 56
-    },
     {
      "t": "2026-12-08T01:14:08Z",
      "s": 52
@@ -2101,6 +2068,10 @@
     {
      "t": "2026-12-15T00:13:49Z",
      "s": 65
+    },
+    {
+     "t": "2026-12-15T01:13:19Z",
+     "s": 63
     }
    ],
    "drivers": [
@@ -2110,7 +2081,7 @@
      "text": "Meta's plan: buy millions of books, cut the spines, feed the AI"
     },
     {
-     "d": 7,
+     "d": 8,
      "id": "nyt-clayton-sims-reassured-nvidia-huang",
      "text": "Times: Trump aides talked to Nvidia's board lawyer about Huang"
     },
@@ -2121,77 +2092,74 @@
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -0.5,
+   "404-meta-project-vellum-books": 0.2,
    "9to5mac-apple-watch-recap-rewind-delay": -0.1,
-   "afp-g20-leaders-press-trump-rein-ai": 1.5,
-   "axios-nsa-delayed-encryption-warnings": -0.1,
-   "bbg-trm-crypto-hacks-9-billion": -0.3,
-   "binja-ai-agent-hdcp-keys": -0.2,
+   "afp-g20-leaders-press-trump-rein-ai": -0.3,
+   "bbg-trm-crypto-hacks-9-billion": -0.1,
+   "bi-openai-secondary-shares-sellers": -0.2,
+   "binja-ai-agent-hdcp-keys": -0.1,
    "cma-meta-whatsapp-ai-rivals-interim": -0.1,
-   "cnbc-oracle-q2-backlog-shrinks": -0.2,
-   "cnbc-texas-audit-184gw-data-centres": -0.5,
-   "deepseek-v41-flash-1214-ascend": -0.1,
-   "f24-burnham-g20-human-control": -0.3,
-   "fortune-amodei-dont-know-how-they-work": -1.4,
-   "hill-trump-waive-privilege-lutnick": -0.3,
-   "kodiak-driverless-ikea-daily-texas": -0.7,
-   "nature-alien-genius-openai-maths": -0.2,
-   "nypsc-utilities-manual-control-ai-crypto": -0.3,
-   "nyt-clayton-sims-reassured-nvidia-huang": 7.4,
-   "openai-skydive-computer-use": -0.4,
-   "politico-stubb-ai-catastrophe-6-months": -0.6,
-   "sciam-anthropic-41-proofs-verified": -0.8,
-   "sec-cloudflare-86b-mystery-ai-lab": -0.3,
-   "tc-artex-nemesiis-gov-hacks": -0.6,
+   "cnbc-oracle-q2-backlog-shrinks": -0.1,
+   "cnbc-texas-audit-184gw-data-centres": -0.3,
+   "fortune-amodei-dont-know-how-they-work": -0.1,
+   "hill-trump-waive-privilege-lutnick": -0.2,
+   "kodiak-driverless-ikea-daily-texas": -0.5,
+   "mittr-doctor-ai-clones": -0.2,
+   "nature-alien-genius-openai-maths": -0.1,
+   "nypsc-utilities-manual-control-ai-crypto": -0.1,
+   "nyt-clayton-sims-reassured-nvidia-huang": 0.1,
+   "openai-skydive-computer-use": -0.2,
+   "politico-stubb-ai-catastrophe-6-months": -0.2,
+   "sciam-anthropic-41-proofs-verified": -0.4,
+   "sec-cloudflare-86b-mystery-ai-lab": -0.1,
+   "semafor-banks-kim-ai-cease-desist": -0.2,
+   "tc-artex-nemesiis-gov-hacks": -0.3,
    "tc-google-gemini-agent-launch": -0.2,
-   "tc-perplexity-35b-nvidia": -0.1
+   "tc-oracle-resold-microsoft-gpus": 1.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 8.8,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.5,
-   "abc-altman-albanese-no-evidence": -1.0,
-   "abc-raimondo-lutnick-china-laughing": -2.0,
-   "afp-g20-leaders-press-trump-rein-ai": 1.5,
-   "aljazeera-grok-deepfakes-arab-women": -0.7,
-   "bbg-trm-crypto-hacks-9-billion": 2.3,
-   "bi-openai-secondary-shares-sellers": 0.2,
-   "binja-ai-agent-hdcp-keys": 1.6,
-   "cbs-himes-subpoena-rubio-huang-memo": -0.6,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.6,
+   "404-meta-project-vellum-books": 9.0,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.4,
+   "abc-altman-albanese-no-evidence": -0.8,
+   "abc-raimondo-lutnick-china-laughing": -1.6,
+   "afp-g20-leaders-press-trump-rein-ai": 1.2,
+   "aljazeera-grok-deepfakes-arab-women": -0.6,
+   "bbg-trm-crypto-hacks-9-billion": 2.2,
+   "binja-ai-agent-hdcp-keys": 1.5,
+   "cbs-himes-subpoena-rubio-huang-memo": -0.5,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.5,
    "cnbc-anthropic-coverage-shares-fall": 0.1,
    "cnbc-brad-smith-act-before-catastrophe": 0.1,
-   "cnbc-oracle-q2-backlog-shrinks": 0.7,
-   "cnbc-texas-audit-184gw-data-centres": 4.2,
+   "cnbc-oracle-q2-backlog-shrinks": 0.6,
+   "cnbc-texas-audit-184gw-data-centres": 3.9,
    "deepseek-v41-flash-1214-ascend": 0.3,
    "f24-burnham-g20-human-control": 0.1,
-   "fortune-amodei-dont-know-how-they-work": 0.4,
+   "fortune-amodei-dont-know-how-they-work": 0.3,
    "fortune-gptzero-ai-op-eds": -0.2,
-   "fortune-kalibrate-ai-gas-prices-suit": -3.0,
-   "hill-trump-waive-privilege-lutnick": 1.2,
-   "kodiak-driverless-ikea-daily-texas": 2.8,
+   "fortune-kalibrate-ai-gas-prices-suit": -2.4,
+   "hill-trump-waive-privilege-lutnick": 1.0,
+   "kodiak-driverless-ikea-daily-texas": 2.3,
    "mit-lean-check-openai-riemann": -0.2,
-   "mittr-doctor-ai-clones": 0.2,
-   "nature-alien-genius-openai-maths": 1.3,
+   "nature-alien-genius-openai-maths": 1.2,
    "nbc-kennedy-rubio-bessent-nvidia": -0.1,
-   "nypsc-utilities-manual-control-ai-crypto": 1.6,
-   "nyt-clayton-sims-reassured-nvidia-huang": 7.4,
-   "nyt-un-report-ai-child-harm": -2.5,
-   "openai-abc-conjecture-preprint": -0.1,
+   "nypsc-utilities-manual-control-ai-crypto": 1.5,
+   "nyt-clayton-sims-reassured-nvidia-huang": 7.5,
+   "nyt-un-report-ai-child-harm": -2.1,
    "openai-erh-schanuel-batch": -0.1,
-   "openai-skydive-computer-use": 1.4,
+   "openai-skydive-computer-use": 1.2,
    "pbs-merriam-webster-agency-woty": 0.2,
-   "physicstoday-theory-ai-existential-crisis": -4.5,
-   "politico-stubb-ai-catastrophe-6-months": 4.6,
-   "sciam-anthropic-41-proofs-verified": 6.5,
-   "sciam-math-war-openai-anthropic": -0.9,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.9,
-   "semafor-banks-kim-ai-cease-desist": 0.2,
+   "physicstoday-theory-ai-existential-crisis": -4.1,
+   "politico-stubb-ai-catastrophe-6-months": 4.4,
+   "sciam-anthropic-41-proofs-verified": 6.1,
+   "sciam-math-war-openai-anthropic": -0.8,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.8,
    "semafor-openai-texas-wilks-primrose": 0.1,
-   "tc-anthropic-490k-users-want-safety": -1.0,
-   "tc-artex-nemesiis-gov-hacks": 4.6,
-   "tc-google-gemini-agent-launch": 0.9,
+   "tc-anthropic-490k-users-want-safety": -0.8,
+   "tc-artex-nemesiis-gov-hacks": 4.3,
+   "tc-google-gemini-agent-launch": 0.7,
+   "tc-oracle-resold-microsoft-gpus": 1.6,
    "tc-perplexity-35b-nvidia": 0.1,
    "tracebit-agents-play-nethack": -0.5
   }
@@ -2512,5 +2480,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T01:18:00Z"
+ "next": "2026-12-15T02:18:00Z"
 }
