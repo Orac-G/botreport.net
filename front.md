@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 15, 2026, 01:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
 - [Zvi Mowshowitz: Astra 6.3: The System Card](https://thezvi.substack.com/p/astra-63-the-system-card) (Zvi Mowshowitz · Opinion)
 - [Nvidia tells Amazon it can PAY FOR ITS CHIPS UP TO A YEAR LATE... and Meta got generous terms too, FT reports](https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d) (Financial Times)
 - [The TENANT PAYS THE LANDLORD'S JUNK-BOND INTEREST: Anthropic reportedly covers TeraWulf's $5.25 BILLION data-centre debt above 8.6%](https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project) (Bloomberg)
@@ -59,8 +60,6 @@ Updated Tuesday, December 15, 2026, 01:13 ET. Every headline links to the origin
 - [Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection keys... then cracked 12 from 303 MONITORS (Dec. 10)](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) (Binary Ninja · Company claim)
 - [Seoul switches on FREE, UNLIMITED AI agents for the whole country... they'll MAKE YOUR CALLS, fetch government papers and book your train](https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use) (Korea Times)
 - [Wikipedia's owner: AI TRIPLED our hardware bills in a year... even big companies now 'STRUGGLING TO COMPETE with tech giants'](https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307) (The Register)
-- [Foreigners YANK $151 BILLION from Korea, $112 BILLION from Taiwan... governments PROP UP AI trade](https://www.koreatimes.co.kr/world/20261214/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in) (Reuters (Korea Times))
-- [Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/) (CBS News)
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
 ## Quote of the Day
@@ -70,15 +69,15 @@ Updated Tuesday, December 15, 2026, 01:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 26 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 18 in 24 hours.**
 
 What moved it:
 
 - Meta's plan: buy millions of books, cut the spines, feed the AI (+8)
-- FT: Nvidia lets Amazon pay for its chips up to a year late (+7)
-- Everything else (+11)
+- FT: Nvidia lets Amazon pay for its chips up to a year late (+6)
+- Everything else (+4)
 
-Last 24 hours: 50 at 04:13 ET, 57 at 07:15 ET, 51 at 10:13 ET, 67 at 13:14 ET, 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET.
+Last 24 hours: 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET, 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
