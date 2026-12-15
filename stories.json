@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-15T04:13:29Z",
+ "updated": "2026-12-15T05:13:44Z",
  "stories": [
+  {
+   "id": "ft-nvidia-amazon-delay-chip-payments",
+   "cat": "business",
+   "h": "Nvidia tells Amazon it can PAY FOR ITS CHIPS UP TO A YEAR LATE... and Meta got generous terms too, FT reports",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
+   "t": "2026-12-15T05:11:00Z",
+   "tldr": "Nvidia has told Amazon it can delay chip payments for up to a year, the Financial Times reports. Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy.",
+   "col": 2,
+   "card": "FT: Nvidia lets Amazon pay for its chips up to a year late",
+   "added": "2026-12-15T05:13:58Z"
+  },
+  {
+   "id": "bbg-anthropic-pays-terawulf-bond-interest",
+   "cat": "business",
+   "h": "The TENANT PAYS THE LANDLORD'S JUNK-BOND INTEREST: Anthropic reportedly covers TeraWulf's $5.25 BILLION data-centre debt above 8.6%",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+   "t": "2026-12-15T05:11:00Z",
+   "tldr": "Anthropic has agreed to pay interest above an 8.6% cap on TeraWulf's $5.25 billion junk-bond sale for a Kentucky data centre it will lease for 20 years, Bloomberg reports, citing people familiar. The bond is expected to yield about 11%.",
+   "col": 2,
+   "card": "Anthropic reportedly pays its landlord's junk-bond interest",
+   "added": "2026-12-15T05:13:58Z"
+  },
+  {
+   "id": "kh-skt-ai-blocks-chey-divorce-korean",
+   "cat": "quirky",
+   "h": "Korea's state-backed AI won't discuss the SK CHAIRMAN'S DIVORCE in Korean... ask in English and it spells out the $706 MILLION settlement",
+   "src": "Korea Herald",
+   "url": "https://www.koreaherald.com/article/10970042",
+   "t": "2026-12-15T05:11:00Z",
+   "group": "korea-state-ai-agents",
+   "tldr": "SK Telecom's government-backed AI service A.ll refused a Korean query about SK Group Chairman Chey Tae-won's divorce but answered in English, citing the 944 billion won settlement, the Korea Herald reports. SK Telecom denies targeting anyone; the science ministry says it will examine the case.",
+   "col": 1,
+   "card": "State AI dodges a chairman's divorce in Korean, not English",
+   "added": "2026-12-15T05:13:58Z"
+  },
   {
    "id": "bbg-openai-chinese-ad-firms",
    "cat": "business",
@@ -530,7 +567,8 @@
    "tldr": "South Korea's science ministry unveiled free, unlimited AI agent services from SK Telecom, KT and Kakao, rolling out nationwide on Tuesday by phone, text, KakaoTalk and TV. With user approval they can make calls, obtain public documents and book KTX tickets; public testing runs to Dec. 30.",
    "col": 1,
    "card": "Seoul gives everyone a free AI agent that makes your calls",
-   "added": "2026-12-14T07:13:27Z"
+   "added": "2026-12-14T07:13:27Z",
+   "group": "korea-state-ai-agents"
   },
   {
    "id": "reg-wikimedia-ai-tripled-hardware-bills",
@@ -570,19 +608,6 @@
    "group": "anthropic-stock"
   },
   {
-   "id": "abc-raimondo-lutnick-china-laughing",
-   "cat": "politics",
-   "h": "'China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHISTICATED AI chip' go to China... Lutnick fires back: best chips to China are 'ILLEGAL'",
-   "src": "ABC News",
-   "url": "https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963",
-   "t": "2026-12-13T23:11:51Z",
-   "group": "huang-hearing",
-   "tldr": "Former Commerce Secretary Gina Raimondo told ABC's This Week that Howard Lutnick let China gain ground in AI by rolling back her export controls: \"China's laughing at us.\" Lutnick, due before the Senate Banking Committee on Thursday, replied that selling America's best chips to China is now illegal.",
-   "card": "Raimondo on Lutnick's chip record: 'China's laughing at us'",
-   "added": "2026-12-13T23:13:51Z",
-   "col": 0
-  },
-  {
    "id": "cbs-amodei-extinction-much-lower-10pct",
    "cat": "tech",
    "h": "Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'",
@@ -600,18 +625,6 @@
    "card": "Amodei: doom odds 'much lower' than 10%... 'need a speed limit'",
    "added": "2026-12-14T03:13:57Z",
    "col": 0
-  },
-  {
-   "id": "nyt-un-report-ai-child-harm",
-   "cat": "politics",
-   "h": "The U.N. maps how AI could HARM CHILDREN... a new report meant to guide SAFETY RULES, the Times reports",
-   "src": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
-   "t": "2026-12-14T00:11:52Z",
-   "tldr": "The New York Times reports that a new United Nations report outlines artificial intelligence's potential to harm children. The report is intended to guide the development of AI safety regulations for children.",
-   "col": 2,
-   "card": "A U.N. report maps how AI could harm children",
-   "added": "2026-12-14T00:13:33Z"
   },
   {
    "id": "aljazeera-grok-deepfakes-arab-women",
@@ -684,59 +697,56 @@
  },
  "meter": {
   "level": 4,
-  "score": 60,
-  "delta": -3,
+  "score": 66,
+  "delta": 6,
   "moves": [
    {
-    "d": 2,
-    "why": "OpenAI turns to CHINESE AD FIRMS to lift revenue before its IPO, Bl...",
-    "id": "bbg-openai-chinese-ad-firms"
+    "d": 7,
+    "why": "Nvidia tells Amazon it can PAY FOR ITS CHIPS UP TO A YEAR LATE... a...",
+    "id": "ft-nvidia-amazon-delay-chip-payments"
    },
    {
-    "d": -1,
-    "why": "ByteDance SWITCHES OFF the AI agent on its Doubao phones... the fea...",
-    "id": "caixin-bytedance-doubao-phone-agent-off"
+    "d": 7,
+    "why": "Korea's state-backed AI won't discuss the SK CHAIRMAN'S DIVORCE in...",
+    "id": "kh-skt-ai-blocks-chey-divorce-korean"
    },
    {
-    "d": -1,
-    "why": "Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Cong...",
-    "id": "cnbc-huang-skips-g20-dinner"
+    "d": 4,
+    "why": "The TENANT PAYS THE LANDLORD'S JUNK-BOND INTEREST: Anthropic report...",
+    "id": "bbg-anthropic-pays-terawulf-bond-interest"
    }
   ],
   "contrib": {
-   "binja-ai-agent-hdcp-keys": 1.1,
-   "nypsc-utilities-manual-control-ai-crypto": 1.2,
-   "bbg-trm-crypto-hacks-9-billion": 1.6,
+   "binja-ai-agent-hdcp-keys": 0.9,
+   "nypsc-utilities-manual-control-ai-crypto": 0.9,
+   "bbg-trm-crypto-hacks-9-billion": 1.3,
    "pbs-merriam-webster-agency-woty": 0.1,
-   "404-meta-project-vellum-books": 8.7,
-   "tc-artex-nemesiis-gov-hacks": 3.2,
-   "tc-google-gemini-agent-launch": 0.4,
-   "afp-g20-leaders-press-trump-rein-ai": 0.7,
-   "sciam-anthropic-41-proofs-verified": 4.6,
-   "nature-alien-genius-openai-maths": 0.9,
-   "cnbc-texas-audit-184gw-data-centres": 2.9,
-   "cnbc-huang-skips-g20-dinner": 3.9,
-   "nyt-clayton-sims-reassured-nvidia-huang": 0.2,
-   "fortune-amodei-dont-know-how-they-work": 0.1,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.2,
-   "openai-skydive-computer-use": 0.6,
-   "politico-stubb-ai-catastrophe-6-months": 3.3,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.3,
-   "cnbc-oracle-q2-backlog-shrinks": 0.3,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.4,
-   "kodiak-driverless-ikea-daily-texas": 1.2,
-   "hill-trump-waive-privilege-lutnick": 0.5,
-   "tc-oracle-resold-microsoft-gpus": 0.8,
-   "kh-ai-callers-batter-call-centres": 7.4,
-   "caixin-bytedance-doubao-phone-agent-off": 3.9,
-   "bbg-openai-chinese-ad-firms": 1.6
+   "404-meta-project-vellum-books": 7.5,
+   "tc-artex-nemesiis-gov-hacks": 2.6,
+   "tc-google-gemini-agent-launch": 0.3,
+   "afp-g20-leaders-press-trump-rein-ai": 0.5,
+   "sciam-anthropic-41-proofs-verified": 3.6,
+   "nature-alien-genius-openai-maths": 0.7,
+   "cnbc-texas-audit-184gw-data-centres": 2.3,
+   "ft-nvidia-amazon-delay-chip-payments": 7.3,
+   "cnbc-huang-skips-g20-dinner": 0.7,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.1,
+   "openai-skydive-computer-use": 0.4,
+   "politico-stubb-ai-catastrophe-6-months": 2.6,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.2,
+   "cnbc-oracle-q2-backlog-shrinks": 0.2,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.3,
+   "kodiak-driverless-ikea-daily-texas": 0.9,
+   "hill-trump-waive-privilege-lutnick": 0.4,
+   "tc-oracle-resold-microsoft-gpus": 0.6,
+   "kh-ai-callers-batter-call-centres": 5.8,
+   "caixin-bytedance-doubao-phone-agent-off": 2.7,
+   "bbg-openai-chinese-ad-firms": 1.2,
+   "bbg-anthropic-pays-terawulf-bond-interest": 4.3,
+   "kh-skt-ai-blocks-chey-divorce-korean": 7.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T05:12:52Z",
-    "s": 53
-   },
    {
     "t": "2026-12-08T06:14:07Z",
     "s": 55
@@ -1404,19 +1414,19 @@
    {
     "t": "2026-12-15T04:13:25Z",
     "s": 60
+   },
+   {
+    "t": "2026-12-15T05:13:44Z",
+    "s": 66
    }
   ],
-  "at": "2026-12-15T04:13:25Z",
+  "at": "2026-12-15T05:13:44Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 27,
+   "delta": 35,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T05:12:52Z",
-     "s": 53
-    },
     {
      "t": "2026-12-08T06:14:07Z",
      "s": 55
@@ -2084,90 +2094,99 @@
     {
      "t": "2026-12-15T04:13:25Z",
      "s": 60
+    },
+    {
+     "t": "2026-12-15T05:13:44Z",
+     "s": 66
     }
    ],
    "drivers": [
     {
-     "d": 9,
+     "d": 8,
      "id": "404-meta-project-vellum-books",
      "text": "Meta's plan: buy millions of books, cut the spines, feed the AI"
     },
     {
      "d": 7,
-     "id": "kh-ai-callers-batter-call-centres",
-     "text": "Korea's call-centre staff battered by relentless AI callers"
+     "id": "ft-nvidia-amazon-delay-chip-payments",
+     "text": "FT: Nvidia lets Amazon pay for its chips up to a year late"
     },
     {
-     "d": 11,
+     "d": 20,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": 0.2,
-   "afp-g20-leaders-press-trump-rein-ai": -0.1,
-   "bbg-openai-chinese-ad-firms": 1.6,
-   "bbg-trm-crypto-hacks-9-billion": -0.1,
-   "binja-ai-agent-hdcp-keys": -0.1,
-   "caixin-bytedance-doubao-phone-agent-off": -0.8,
-   "cnbc-huang-skips-g20-dinner": -0.8,
+   "404-meta-project-vellum-books": -1.2,
+   "9to5mac-apple-watch-recap-rewind-delay": -0.1,
+   "afp-g20-leaders-press-trump-rein-ai": -0.2,
+   "bbg-anthropic-pays-terawulf-bond-interest": 4.3,
+   "bbg-openai-chinese-ad-firms": -0.4,
+   "bbg-trm-crypto-hacks-9-billion": -0.3,
+   "binja-ai-agent-hdcp-keys": -0.2,
+   "caixin-bytedance-doubao-phone-agent-off": -1.2,
+   "cma-meta-whatsapp-ai-rivals-interim": -0.1,
+   "cnbc-huang-skips-g20-dinner": -3.2,
    "cnbc-oracle-q2-backlog-shrinks": -0.1,
-   "cnbc-texas-audit-184gw-data-centres": -0.2,
-   "deepseek-v41-flash-1214-ascend": -0.2,
+   "cnbc-texas-audit-184gw-data-centres": -0.6,
+   "fortune-amodei-dont-know-how-they-work": -0.1,
+   "ft-nvidia-amazon-delay-chip-payments": 7.3,
    "hill-trump-waive-privilege-lutnick": -0.1,
-   "kh-ai-callers-batter-call-centres": -0.4,
+   "kh-ai-callers-batter-call-centres": -1.6,
+   "kh-skt-ai-blocks-chey-divorce-korean": 7.3,
    "kodiak-driverless-ikea-daily-texas": -0.3,
-   "nature-alien-genius-openai-maths": -0.1,
-   "openai-skydive-computer-use": -0.1,
-   "politico-stubb-ai-catastrophe-6-months": -0.2,
-   "sciam-anthropic-41-proofs-verified": -0.3,
+   "nature-alien-genius-openai-maths": -0.2,
+   "nypsc-utilities-manual-control-ai-crypto": -0.3,
+   "nyt-clayton-sims-reassured-nvidia-huang": -0.2,
+   "openai-skydive-computer-use": -0.2,
+   "politico-stubb-ai-catastrophe-6-months": -0.7,
+   "sciam-anthropic-41-proofs-verified": -1.0,
    "sec-cloudflare-86b-mystery-ai-lab": -0.1,
-   "semafor-openai-texas-wilks-primrose": -0.1,
-   "tc-artex-nemesiis-gov-hacks": -0.2,
+   "tc-artex-nemesiis-gov-hacks": -0.6,
    "tc-google-gemini-agent-launch": -0.1,
    "tc-oracle-resold-microsoft-gpus": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 8.7,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.2,
-   "abc-altman-albanese-no-evidence": -0.4,
-   "abc-raimondo-lutnick-china-laughing": -0.8,
-   "afp-g20-leaders-press-trump-rein-ai": 0.7,
-   "aljazeera-grok-deepfakes-arab-women": -0.3,
-   "bbg-openai-chinese-ad-firms": 1.6,
-   "bbg-trm-crypto-hacks-9-billion": 1.6,
-   "binja-ai-agent-hdcp-keys": 1.1,
-   "caixin-bytedance-doubao-phone-agent-off": 3.9,
-   "cbs-amodei-extinction-much-lower-10pct": -6.2,
-   "cbs-himes-subpoena-rubio-huang-memo": -0.3,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.3,
-   "cnbc-huang-skips-g20-dinner": 3.9,
-   "cnbc-oracle-q2-backlog-shrinks": 0.3,
-   "cnbc-texas-audit-184gw-data-centres": 2.9,
-   "fortune-amodei-dont-know-how-they-work": 0.1,
-   "fortune-gptzero-ai-op-eds": -0.1,
-   "fortune-kalibrate-ai-gas-prices-suit": -1.2,
-   "hill-trump-waive-privilege-lutnick": 0.5,
-   "kh-ai-callers-batter-call-centres": 7.4,
-   "kodiak-driverless-ikea-daily-texas": 1.2,
+   "404-meta-project-vellum-books": 7.5,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.1,
+   "abc-altman-albanese-no-evidence": -0.3,
+   "abc-raimondo-lutnick-china-laughing": -0.7,
+   "afp-g20-leaders-press-trump-rein-ai": 0.5,
+   "bbg-anthropic-pays-terawulf-bond-interest": 4.3,
+   "bbg-openai-chinese-ad-firms": 1.2,
+   "bbg-trm-crypto-hacks-9-billion": 1.3,
+   "binja-ai-agent-hdcp-keys": 0.9,
+   "caixin-bytedance-doubao-phone-agent-off": 2.7,
+   "cbs-amodei-extinction-much-lower-10pct": -5.0,
+   "cbs-himes-subpoena-rubio-huang-memo": -0.2,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.2,
+   "cnbc-huang-skips-g20-dinner": 0.7,
+   "cnbc-oracle-q2-backlog-shrinks": 0.2,
+   "cnbc-texas-audit-184gw-data-centres": 2.3,
+   "fortune-kalibrate-ai-gas-prices-suit": -1.0,
+   "ft-nvidia-amazon-delay-chip-payments": 7.3,
+   "hill-trump-waive-privilege-lutnick": 0.4,
+   "kh-ai-callers-batter-call-centres": 5.8,
+   "kh-skt-ai-blocks-chey-divorce-korean": 7.3,
+   "kodiak-driverless-ikea-daily-texas": 0.9,
    "mit-lean-check-openai-riemann": -0.1,
-   "nature-alien-genius-openai-maths": 0.9,
-   "nypsc-utilities-manual-control-ai-crypto": 1.2,
-   "nyt-clayton-sims-reassured-nvidia-huang": 0.2,
-   "nyt-un-report-ai-child-harm": -1.0,
-   "openai-skydive-computer-use": 0.6,
+   "nature-alien-genius-openai-maths": 0.7,
+   "nypsc-utilities-manual-control-ai-crypto": 0.9,
+   "nyt-un-report-ai-child-harm": -0.8,
+   "openai-skydive-computer-use": 0.4,
    "pbs-merriam-webster-agency-woty": 0.1,
-   "physicstoday-theory-ai-existential-crisis": -2.9,
-   "politico-stubb-ai-catastrophe-6-months": 3.3,
-   "sciam-anthropic-41-proofs-verified": 4.6,
-   "sciam-math-war-openai-anthropic": -0.6,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.4,
-   "tc-anthropic-490k-users-want-safety": -0.4,
-   "tc-artex-nemesiis-gov-hacks": 3.2,
-   "tc-google-gemini-agent-launch": 0.4,
-   "tc-oracle-resold-microsoft-gpus": 0.8
+   "physicstoday-theory-ai-existential-crisis": -2.6,
+   "politico-stubb-ai-catastrophe-6-months": 2.6,
+   "sciam-anthropic-41-proofs-verified": 3.6,
+   "sciam-math-war-openai-anthropic": -0.5,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.3,
+   "tc-anthropic-490k-users-want-safety": -0.3,
+   "tc-artex-nemesiis-gov-hacks": 2.6,
+   "tc-google-gemini-agent-launch": 0.3,
+   "tc-oracle-resold-microsoft-gpus": 0.6
   }
  },
  "state": {
@@ -2337,7 +2356,7 @@
    ]
   },
   "deals": {
-   "asOf": "Dec 14",
+   "asOf": "Dec 15",
    "total": "$1.35 trillion",
    "count": 28,
    "since": "Jan 6",
@@ -2395,7 +2414,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Dec 14",
+   "asOf": "Dec 15",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -2486,5 +2505,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T05:18:00Z"
+ "next": "2026-12-15T06:18:00Z"
 }
