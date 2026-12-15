@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-15T02:13:24Z",
+ "updated": "2026-12-15T03:14:48Z",
  "stories": [
+  {
+   "id": "cnbc-huang-skips-g20-dinner",
+   "cat": "politics",
+   "h": "Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Congress circles his China chips",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/video/2026/12/14/nvidias-jensen-huang-was-invited-to-g20-dinner-but-is-unable-to-attend-sources.html",
+   "t": "2026-12-15T03:11:38Z",
+   "group": "huang-hearing",
+   "tldr": "Nvidia CEO Jensen Huang was invited to a G20 dinner with President Trump but is unable to attend, CNBC reports, citing sources. The South China Morning Post says he is staying in California as the chipmaker faces intensifying congressional scrutiny over China exports.",
+   "img": {
+    "src": "img/jensen-huang.jpg",
+    "alt": "Nvidia CEO Jensen Huang, pictured at Stanford in April 2026",
+    "credit": "Anders Eidesvik / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "col": 0,
+   "card": "Invited to Trump's G20 dinner, Nvidia's Huang stays home",
+   "added": "2026-12-15T03:14:53Z"
+  },
+  {
+   "id": "kh-ai-callers-batter-call-centres",
+   "cat": "quirky",
+   "h": "'It feels like being BATTERED': Korea's call-centre workers now face AI CALLERS that never stop asking... 88.8% have had one",
+   "src": "Korea Herald",
+   "url": "https://www.koreaherald.com/article/10969870",
+   "t": "2026-12-15T03:11:38Z",
+   "tldr": "In a union survey of 439 counselors at Korea's National Health Insurance Service call centre, 88.8% had received calls from AI agents, most one to three a day, the Korea Herald reports. The government plans interim guidelines by the end of December, starting with the public sector.",
+   "col": 2,
+   "card": "Korea's call-centre staff battered by relentless AI callers",
+   "added": "2026-12-15T03:14:53Z"
+  },
+  {
+   "id": "caixin-bytedance-doubao-phone-agent-off",
+   "cat": "tech",
+   "h": "ByteDance SWITCHES OFF the AI agent on its Doubao phones... the feature they were SOLD ON",
+   "src": "Caixin",
+   "url": "https://www.caixinglobal.com/2026-12-14/bytedance-to-shut-down-doubao-phones-ai-agent-services-102515345.html",
+   "t": "2026-12-15T03:11:38Z",
+   "tldr": "ByteDance is ending the system-level AI agent services on its Doubao smartphones, built with ZTE, removing a central feature the devices were marketed on, Caixin reports. The team cited 'adjustments to functionality'; Caixin links the move to pushback from major Chinese apps.",
+   "col": 2,
+   "card": "ByteDance switches off the AI agent its phones were sold on",
+   "added": "2026-12-15T03:14:53Z"
+  },
   {
    "id": "tc-oracle-resold-microsoft-gpus",
    "cat": "business",
@@ -523,12 +566,6 @@
    "t": "2026-12-13T23:11:51Z",
    "group": "huang-hearing",
    "tldr": "Former Commerce Secretary Gina Raimondo told ABC's This Week that Howard Lutnick let China gain ground in AI by rolling back her export controls: \"China's laughing at us.\" Lutnick, due before the Senate Banking Committee on Thursday, replied that selling America's best chips to China is now illegal.",
-   "img": {
-    "src": "img/howard-lutnick.jpg",
-    "alt": "Commerce Secretary Howard Lutnick in his official portrait",
-    "credit": "Daniel Torok / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
-   },
    "card": "Raimondo on Lutnick's chip record: 'China's laughing at us'",
    "added": "2026-12-13T23:13:51Z",
    "col": 0
@@ -565,43 +602,6 @@
    "added": "2026-12-14T00:13:33Z"
   },
   {
-   "id": "tc-anthropic-490k-users-want-safety",
-   "cat": "tech",
-   "h": "Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "t": "2026-12-13T20:11:49Z",
-   "label": "Company claim",
-   "tldr": "Anthropic interviewed 490,074 Claude and Claude Code users in 180 countries, and developing AI more safely was the most common request (32%), ahead of better access (27%), TechCrunch reports. Media, design and arts workers were net negative about AI; Anthropic says its self-selected sample does not represent the public.",
-   "col": 1,
-   "card": "490,074 Claude users' No. 1 wish: safer AI",
-   "added": "2026-12-13T20:19:02Z"
-  },
-  {
-   "id": "fortune-kalibrate-ai-gas-prices-suit",
-   "cat": "business",
-   "h": "Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gallon... Kalibrate: 'a fundamental MISUNDERSTANDING' (filed Nov. 25)",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/",
-   "t": "2026-12-13T20:11:49Z",
-   "tldr": "A proposed class action filed Nov. 25 claims six gas chains, including Wawa and Speedway, used Kalibrate's AI pricing software to keep prices high, by up to 19 cents a gallon in some markets, Fortune reports. Kalibrate's CEO calls the claims \"a fundamental misunderstanding\"; nothing is proven.",
-   "col": 2,
-   "card": "Suit: six gas chains let one AI rig the pump",
-   "added": "2026-12-13T20:19:02Z"
-  },
-  {
-   "id": "physicstoday-theory-ai-existential-crisis",
-   "cat": "tech",
-   "h": "Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)",
-   "src": "Physics Today",
-   "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
-   "t": "2026-12-13T15:13:47Z",
-   "tldr": "Frontier AI models solved 49 of 50 expert-level problems set by 31 theorists in the TheoPhysEval benchmark, Physics Today reports; the best scored 98% with online access. KU Leuven's Thomas Van Riet says he doesn't know anyone who hasn't been in some form of existential crisis.",
-   "col": 2,
-   "card": "AI cracks 49 of 50 expert physics problems: 'existential crisis'",
-   "added": "2026-12-13T15:14:13Z"
-  },
-  {
    "id": "aljazeera-grok-deepfakes-arab-women",
    "cat": "quirky",
    "h": "'They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM",
@@ -622,7 +622,7 @@
    "t": "2026-12-14T05:15:23Z",
    "label": "Opinion",
    "opinion": true,
-   "col": 0,
+   "col": 1,
    "tldr": "Willison argues that OpenAI's GPT-6.3 Astra is strong at video creation and 3D modeling, after testing it on 2D animation, a redesign of his Battle Drones game and a Blender video. He says it shows a dry sense of humor and a noticeable preferred aesthetic in game projects.",
    "added": "2026-12-14T06:13:26Z"
   },
@@ -672,49 +672,56 @@
  },
  "meter": {
   "level": 4,
-  "score": 60,
-  "delta": -3,
-  "moves": [],
+  "score": 63,
+  "delta": 3,
+  "moves": [
+   {
+    "d": 8,
+    "why": "'It feels like being BATTERED': Korea's call-centre workers now fac...",
+    "id": "kh-ai-callers-batter-call-centres"
+   },
+   {
+    "d": -8,
+    "why": "Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvi...",
+    "id": "nyt-clayton-sims-reassured-nvidia-huang"
+   },
+   {
+    "d": 5,
+    "why": "ByteDance SWITCHES OFF the AI agent on its Doubao phones... the fea...",
+    "id": "caixin-bytedance-doubao-phone-agent-off"
+   }
+  ],
   "contrib": {
-   "binja-ai-agent-hdcp-keys": 1.4,
-   "nypsc-utilities-manual-control-ai-crypto": 1.5,
-   "cnbc-brad-smith-act-before-catastrophe": 0.1,
-   "cnbc-anthropic-coverage-shares-fall": 0.1,
+   "binja-ai-agent-hdcp-keys": 1.2,
+   "nypsc-utilities-manual-control-ai-crypto": 1.2,
    "deepseek-v41-flash-1214-ascend": 0.2,
    "semafor-openai-texas-wilks-primrose": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": 2.1,
+   "bbg-trm-crypto-hacks-9-billion": 1.7,
    "pbs-merriam-webster-agency-woty": 0.1,
-   "404-meta-project-vellum-books": 9.2,
-   "tc-artex-nemesiis-gov-hacks": 4.1,
-   "tc-google-gemini-agent-launch": 0.6,
-   "afp-g20-leaders-press-trump-rein-ai": 1.0,
-   "f24-burnham-g20-human-control": 0.1,
-   "sciam-anthropic-41-proofs-verified": 5.8,
-   "nature-alien-genius-openai-maths": 1.1,
-   "cnbc-texas-audit-184gw-data-centres": 3.7,
-   "nyt-clayton-sims-reassured-nvidia-huang": 7.7,
-   "fortune-amodei-dont-know-how-they-work": 0.2,
-   "tc-perplexity-35b-nvidia": 0.1,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.3,
-   "openai-skydive-computer-use": 1.0,
-   "politico-stubb-ai-catastrophe-6-months": 4.1,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.4,
-   "cnbc-oracle-q2-backlog-shrinks": 0.5,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.7,
-   "kodiak-driverless-ikea-daily-texas": 2.0,
-   "hill-trump-waive-privilege-lutnick": 0.8,
-   "tc-oracle-resold-microsoft-gpus": 1.3
+   "404-meta-project-vellum-books": 8.5,
+   "tc-artex-nemesiis-gov-hacks": 3.4,
+   "tc-google-gemini-agent-launch": 0.5,
+   "afp-g20-leaders-press-trump-rein-ai": 0.8,
+   "sciam-anthropic-41-proofs-verified": 4.9,
+   "nature-alien-genius-openai-maths": 1.0,
+   "cnbc-texas-audit-184gw-data-centres": 3.1,
+   "cnbc-huang-skips-g20-dinner": 4.7,
+   "nyt-clayton-sims-reassured-nvidia-huang": 0.2,
+   "fortune-amodei-dont-know-how-they-work": 0.1,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.2,
+   "openai-skydive-computer-use": 0.7,
+   "politico-stubb-ai-catastrophe-6-months": 3.5,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.3,
+   "cnbc-oracle-q2-backlog-shrinks": 0.4,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.5,
+   "kodiak-driverless-ikea-daily-texas": 1.5,
+   "hill-trump-waive-privilege-lutnick": 0.6,
+   "tc-oracle-resold-microsoft-gpus": 1.0,
+   "kh-ai-callers-batter-call-centres": 7.8,
+   "caixin-bytedance-doubao-phone-agent-off": 4.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T02:14:25Z",
-    "s": 56
-   },
-   {
-    "t": "2026-12-08T03:13:16Z",
-    "s": 54
-   },
    {
     "t": "2026-12-08T04:12:54Z",
     "s": 57
@@ -1382,23 +1389,19 @@
    {
     "t": "2026-12-15T02:13:24Z",
     "s": 60
+   },
+   {
+    "t": "2026-12-15T03:14:42Z",
+    "s": 63
    }
   ],
-  "at": "2026-12-15T02:13:24Z",
+  "at": "2026-12-15T03:14:42Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 29,
+   "delta": 28,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T02:14:25Z",
-     "s": 56
-    },
-    {
-     "t": "2026-12-08T03:13:16Z",
-     "s": 54
-    },
     {
      "t": "2026-12-08T04:12:54Z",
      "s": 57
@@ -2066,18 +2069,22 @@
     {
      "t": "2026-12-15T02:13:24Z",
      "s": 60
+    },
+    {
+     "t": "2026-12-15T03:14:42Z",
+     "s": 63
     }
    ],
    "drivers": [
     {
-     "d": 9,
+     "d": 8,
      "id": "404-meta-project-vellum-books",
      "text": "Meta's plan: buy millions of books, cut the spines, feed the AI"
     },
     {
      "d": 8,
-     "id": "nyt-clayton-sims-reassured-nvidia-huang",
-     "text": "Times: Trump aides talked to Nvidia's board lawyer about Huang"
+     "id": "kh-ai-callers-batter-call-centres",
+     "text": "Korea's call-centre staff battered by relentless AI callers"
     },
     {
      "d": 12,
@@ -2086,73 +2093,77 @@
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": 0.2,
+   "404-meta-project-vellum-books": -0.7,
    "9to5mac-apple-watch-recap-rewind-delay": -0.1,
    "afp-g20-leaders-press-trump-rein-ai": -0.2,
-   "bbg-trm-crypto-hacks-9-billion": -0.1,
-   "binja-ai-agent-hdcp-keys": -0.1,
+   "bbg-trm-crypto-hacks-9-billion": -0.4,
+   "binja-ai-agent-hdcp-keys": -0.2,
+   "caixin-bytedance-doubao-phone-agent-off": 4.7,
    "cma-meta-whatsapp-ai-rivals-interim": -0.1,
+   "cnbc-anthropic-coverage-shares-fall": -0.1,
+   "cnbc-brad-smith-act-before-catastrophe": -0.1,
+   "cnbc-huang-skips-g20-dinner": 4.7,
    "cnbc-oracle-q2-backlog-shrinks": -0.1,
-   "cnbc-texas-audit-184gw-data-centres": -0.2,
-   "deepseek-v41-flash-1214-ascend": -0.1,
+   "cnbc-texas-audit-184gw-data-centres": -0.6,
+   "f24-burnham-g20-human-control": -0.1,
    "fortune-amodei-dont-know-how-they-work": -0.1,
    "hill-trump-waive-privilege-lutnick": -0.2,
-   "kodiak-driverless-ikea-daily-texas": -0.3,
+   "kh-ai-callers-batter-call-centres": 7.8,
+   "kodiak-driverless-ikea-daily-texas": -0.5,
    "nature-alien-genius-openai-maths": -0.1,
-   "nyt-clayton-sims-reassured-nvidia-huang": 0.2,
-   "openai-skydive-computer-use": -0.2,
-   "pbs-merriam-webster-agency-woty": -0.1,
-   "politico-stubb-ai-catastrophe-6-months": -0.3,
-   "sciam-anthropic-41-proofs-verified": -0.3,
-   "sec-cloudflare-86b-mystery-ai-lab": -0.1,
-   "tc-artex-nemesiis-gov-hacks": -0.2,
+   "nypsc-utilities-manual-control-ai-crypto": -0.3,
+   "nyt-clayton-sims-reassured-nvidia-huang": -7.5,
+   "openai-skydive-computer-use": -0.3,
+   "politico-stubb-ai-catastrophe-6-months": -0.6,
+   "sciam-anthropic-41-proofs-verified": -0.9,
+   "sec-cloudflare-86b-mystery-ai-lab": -0.2,
+   "tc-artex-nemesiis-gov-hacks": -0.7,
    "tc-google-gemini-agent-launch": -0.1,
-   "tc-oracle-resold-microsoft-gpus": -0.3
+   "tc-oracle-resold-microsoft-gpus": -0.3,
+   "tc-perplexity-35b-nvidia": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 9.2,
-   "9to5mac-apple-watch-recap-rewind-delay": 0.3,
-   "abc-altman-albanese-no-evidence": -0.7,
-   "abc-raimondo-lutnick-china-laughing": -1.3,
-   "afp-g20-leaders-press-trump-rein-ai": 1.0,
-   "aljazeera-grok-deepfakes-arab-women": -0.5,
-   "bbg-trm-crypto-hacks-9-billion": 2.1,
-   "binja-ai-agent-hdcp-keys": 1.4,
-   "cbs-himes-subpoena-rubio-huang-memo": -0.4,
-   "cma-meta-whatsapp-ai-rivals-interim": 0.4,
-   "cnbc-anthropic-coverage-shares-fall": 0.1,
-   "cnbc-brad-smith-act-before-catastrophe": 0.1,
-   "cnbc-oracle-q2-backlog-shrinks": 0.5,
-   "cnbc-texas-audit-184gw-data-centres": 3.7,
+   "404-meta-project-vellum-books": 8.5,
+   "9to5mac-apple-watch-recap-rewind-delay": 0.2,
+   "abc-altman-albanese-no-evidence": -0.5,
+   "abc-raimondo-lutnick-china-laughing": -1.0,
+   "afp-g20-leaders-press-trump-rein-ai": 0.8,
+   "aljazeera-grok-deepfakes-arab-women": -0.4,
+   "bbg-trm-crypto-hacks-9-billion": 1.7,
+   "binja-ai-agent-hdcp-keys": 1.2,
+   "caixin-bytedance-doubao-phone-agent-off": 4.7,
+   "cbs-amodei-extinction-much-lower-10pct": -7.5,
+   "cbs-himes-subpoena-rubio-huang-memo": -0.3,
+   "cma-meta-whatsapp-ai-rivals-interim": 0.3,
+   "cnbc-huang-skips-g20-dinner": 4.7,
+   "cnbc-oracle-q2-backlog-shrinks": 0.4,
+   "cnbc-texas-audit-184gw-data-centres": 3.1,
    "deepseek-v41-flash-1214-ascend": 0.2,
-   "f24-burnham-g20-human-control": 0.1,
-   "fortune-amodei-dont-know-how-they-work": 0.2,
-   "fortune-gptzero-ai-op-eds": -0.2,
-   "fortune-kalibrate-ai-gas-prices-suit": -2.0,
-   "hill-trump-waive-privilege-lutnick": 0.8,
-   "kodiak-driverless-ikea-daily-texas": 2.0,
-   "mit-lean-check-openai-riemann": -0.2,
-   "nature-alien-genius-openai-maths": 1.1,
-   "nbc-kennedy-rubio-bessent-nvidia": -0.1,
-   "nypsc-utilities-manual-control-ai-crypto": 1.5,
-   "nyt-clayton-sims-reassured-nvidia-huang": 7.7,
-   "nyt-un-report-ai-child-harm": -1.7,
-   "openai-erh-schanuel-batch": -0.1,
-   "openai-skydive-computer-use": 1.0,
+   "fortune-amodei-dont-know-how-they-work": 0.1,
+   "fortune-gptzero-ai-op-eds": -0.1,
+   "fortune-kalibrate-ai-gas-prices-suit": -1.5,
+   "hill-trump-waive-privilege-lutnick": 0.6,
+   "kh-ai-callers-batter-call-centres": 7.8,
+   "kodiak-driverless-ikea-daily-texas": 1.5,
+   "mit-lean-check-openai-riemann": -0.1,
+   "nature-alien-genius-openai-maths": 1.0,
+   "nypsc-utilities-manual-control-ai-crypto": 1.2,
+   "nyt-clayton-sims-reassured-nvidia-huang": 0.2,
+   "nyt-un-report-ai-child-harm": -1.3,
+   "openai-skydive-computer-use": 0.7,
    "pbs-merriam-webster-agency-woty": 0.1,
-   "physicstoday-theory-ai-existential-crisis": -3.7,
-   "politico-stubb-ai-catastrophe-6-months": 4.1,
-   "sciam-anthropic-41-proofs-verified": 5.8,
-   "sciam-math-war-openai-anthropic": -0.7,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.7,
+   "physicstoday-theory-ai-existential-crisis": -3.2,
+   "politico-stubb-ai-catastrophe-6-months": 3.5,
+   "sciam-anthropic-41-proofs-verified": 4.9,
+   "sciam-math-war-openai-anthropic": -0.6,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.5,
    "semafor-openai-texas-wilks-primrose": 0.1,
-   "tc-anthropic-490k-users-want-safety": -0.7,
-   "tc-artex-nemesiis-gov-hacks": 4.1,
-   "tc-google-gemini-agent-launch": 0.6,
-   "tc-oracle-resold-microsoft-gpus": 1.3,
-   "tc-perplexity-35b-nvidia": 0.1
+   "tc-anthropic-490k-users-want-safety": -0.5,
+   "tc-artex-nemesiis-gov-hacks": 3.4,
+   "tc-google-gemini-agent-launch": 0.5,
+   "tc-oracle-resold-microsoft-gpus": 1.0
   }
  },
  "state": {
@@ -2471,5 +2482,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T03:18:00Z"
+ "next": "2026-12-15T04:18:00Z"
 }

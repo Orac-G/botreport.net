@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Monday, December 14, 2026, 21:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Congress circles his China chips](https://www.cnbc.com/video/2026/12/14/nvidias-jensen-huang-was-invited-to-g20-dinner-but-is-unable-to-attend-sources.html) (CNBC)
+- ['It feels like being BATTERED': Korea's call-centre workers now face AI CALLERS that never stop asking... 88.8% have had one](https://www.koreaherald.com/article/10969870) (Korea Herald)
+- [ByteDance SWITCHES OFF the AI agent on its Doubao phones... the feature they were SOLD ON](https://www.caixinglobal.com/2026-12-14/bytedance-to-shut-down-doubao-phones-ai-agent-services-102515345.html) (Caixin)
 - [Dean Ball: Is Insurance the Answer?](https://www.hyperdimensional.co/p/is-insurance-the-answer) (Hyperdimensional · Opinion)
 - [Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch · Company claim)
 - [Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvidia's board lawyer as the White House REASSURED it about HUANG](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (New York Times)
@@ -57,9 +60,6 @@ Updated Monday, December 14, 2026, 21:13 ET. Every headline links to the origina
 - [Amodei: odds AI wipes us out 'MUCH LOWER' than his alignment chief's 10%... 'we need a SPEED LIMIT'](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/) (CBS News)
 - [The U.N. maps how AI could HARM CHILDREN... a new report meant to guide SAFETY RULES, the Times reports](https://www.nytimes.com/2026/12/13/technology/un-ai-children.html) (New York Times)
 - ['China's LAUGHING AT US': Raimondo says Lutnick let 'the MOST SOPHISTICATED AI chip' go to China... Lutnick fires back: best chips to China are 'ILLEGAL'](https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963) (ABC News)
-- [Anthropic interviews 490,074 Claude users: their No. 1 request is SAFER AI... and the ARTISTS are the gloomiest](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) (TechCrunch · Company claim)
-- [Suit: six gas chains let one AI RIG THE PUMP, up to 19 CENTS a gallon... Kalibrate: 'a fundamental MISUNDERSTANDING' (filed Nov. 25)](https://fortune.com/2026/12/13/kalibrate-ai-gas-price-fixing-lawsuit-wawa-speedway/) (Fortune)
-- [Physicist: 'I don't know a single person' not in EXISTENTIAL CRISIS... AI cracked 49 OF 50 theory problems (Dec. 10)](https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them) (Physics Today)
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
 ## Quote of the Day
@@ -69,15 +69,15 @@ Updated Monday, December 14, 2026, 21:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 29 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 28 in 24 hours.**
 
 What moved it:
 
-- Meta's plan: buy millions of books, cut the spines, feed the AI (+9)
-- Times: Trump aides talked to Nvidia's board lawyer about Huang (+8)
+- Meta's plan: buy millions of books, cut the spines, feed the AI (+8)
+- Korea's call-centre staff battered by relentless AI callers (+8)
 - Everything else (+12)
 
-Last 24 hours: 31 at 21:13 ET, 31 at 00:14 ET, 54 at 03:13 ET, 59 at 06:13 ET, 54 at 09:13 ET, 66 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 60 at 21:13 ET.
+Last 24 hours: 37 at 01:13 ET, 50 at 04:13 ET, 57 at 07:15 ET, 51 at 10:13 ET, 67 at 13:14 ET, 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
