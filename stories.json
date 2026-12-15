@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T15:13:57Z",
+ "updated": "2026-12-15T16:13:58Z",
  "stories": [
+  {
+   "id": "openai-no-full-rsi-research-intelligence",
+   "cat": "tech",
+   "label": "Company claim",
+   "h": "OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER build superintelligence' than lose control",
+   "src": "OpenAI",
+   "url": "https://openai.com/index/preserving-human-understanding/",
+   "t": "2026-12-15T16:11:45Z",
+   "group": "openai-control-dec15",
+   "tldr": "OpenAI says it is \"not pursuing full recursive self-improvement\" and is renaming its RSI team Research Intelligence, in a Dec. 14 post by alignment head Kai Chen. It says it would \"rather never build superintelligence\" than build it in a way that surrenders humanity's control, and will accept slower progress.",
+   "card": "OpenAI swears off AI that improves itself without humans",
+   "col": 0,
+   "added": "2026-12-15T16:14:06Z"
+  },
   {
    "id": "bbg-g20-super-intelligence-footnote",
    "cat": "politics",
@@ -100,7 +114,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
    },
    "card": "OpenAI asks Washington for an AI agency to keep AI in check",
-   "added": "2026-12-15T12:16:18Z"
+   "added": "2026-12-15T12:16:18Z",
+   "group": "openai-control-dec15"
   },
   {
    "id": "ap-pope-ban-lethal-autonomous-weapons",
@@ -598,18 +613,6 @@
    "added": "2026-12-14T17:14:35Z"
   },
   {
-   "id": "404-meta-project-vellum-books",
-   "cat": "tech",
-   "h": "Meta planned to SCAN AND DESTROY MILLIONS of books for AI... 'Buying a book, CUTTING OFF THE SPINE, scanning pages: FINE,' unsealed slides say",
-   "src": "404 Media",
-   "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
-   "t": "2026-12-14T16:11:42Z",
-   "tldr": "Unsealed court documents show Meta planned \"Project Vellum\" to buy, scan and destroy millions of books for AI training after dropping pirated datasets, 404 Media reports. Internal slides say Meta has \"a lot less data than all of our competitors.\"",
-   "card": "Meta's plan: buy millions of books, cut the spines, feed the AI",
-   "added": "2026-12-14T16:13:30Z",
-   "col": 0
-  },
-  {
    "id": "op-helen-toner-12141824",
    "cat": "tech",
    "h": "Helen Toner: Minimum Viable Superintelligence",
@@ -668,23 +671,23 @@
  },
  "meter": {
   "level": 4,
-  "score": 71,
-  "delta": -1,
+  "score": 68,
+  "delta": -3,
   "moves": [
    {
-    "d": 1,
-    "why": "Bloomberg: G20 calls AI 'SUPER INTELLIGENCE'... 'OUT OF RESPECT FOR...",
-    "id": "bbg-g20-super-intelligence-footnote"
+    "d": 7,
+    "why": "OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER bu...",
+    "id": "openai-no-full-rsi-research-intelligence"
    },
    {
-    "d": 1,
-    "why": "Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a sou...",
-    "id": "wrap-nyt-google-ai-licensing"
+    "d": -5,
+    "why": "Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... an...",
+    "id": "ap-pope-ban-lethal-autonomous-weapons"
    },
    {
-    "d": -1,
-    "why": "Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... a...",
-    "id": "anthropic-43000-agents-26pct-rd"
+    "d": -4,
+    "why": "OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should...",
+    "id": "axios-openai-federal-global-ai-agency"
    }
   ],
   "contrib": {
@@ -692,44 +695,37 @@
    "bbg-trm-crypto-hacks-9-billion": 0.3,
    "404-meta-project-vellum-books": 0.4,
    "tc-artex-nemesiis-gov-hacks": 0.7,
-   "sciam-openai-catalan-constant-irrational": 7.6,
+   "sciam-openai-catalan-constant-irrational": 7.7,
    "sciam-anthropic-41-proofs-verified": 0.2,
    "nature-alien-genius-openai-maths": 0.1,
    "cnbc-texas-audit-184gw-data-centres": 0.6,
    "politico-stubb-ai-catastrophe-6-months": 0.7,
-   "cnbc-nvidia-halts-china-compliant-chips": 3.8,
+   "cnbc-nvidia-halts-china-compliant-chips": 3.9,
    "ft-nvidia-amazon-delay-chip-payments": 0.5,
    "cnbc-nvidia-erases-huang-return-gains": 0.1,
    "scmp-hygon-new-ai-chip-supernode": 0.1,
    "kh-ai-callers-batter-call-centres": 1.5,
    "caixin-bytedance-doubao-phone-agent-off": 0.2,
    "bbg-openai-chinese-ad-firms": 0.1,
-   "bbg-anthropic-pays-terawulf-bond-interest": 0.4,
+   "bbg-anthropic-pays-terawulf-bond-interest": 0.3,
    "kh-skt-ai-blocks-chey-divorce-korean": 1.9,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 0.6,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.5,
    "afp-burnham-months-weeks-dangerous-incident": 2.7,
    "theblock-buterin-ethereum-160-bit-ai": 0.2,
    "wired-nano-banana-3-strip-selfie": 3.4,
-   "axios-openai-federal-global-ai-agency": 11.7,
-   "ap-pope-ban-lethal-autonomous-weapons": 5.5,
+   "axios-openai-federal-global-ai-agency": 7.2,
+   "ap-pope-ban-lethal-autonomous-weapons": 0.6,
    "guardian-hassabis-no10-defence-ai": 0.6,
-   "abcau-esafety-csam-ai-gaps": 1.8,
-   "anthropic-43000-agents-26pct-rd": 8.7,
-   "bbc-tesla-self-driving-eu-approval": 2.9,
-   "bbg-halter-ai-cows-53b": 1.0,
-   "bbg-g20-super-intelligence-footnote": 1.2,
-   "wrap-nyt-google-ai-licensing": 1.2
+   "abcau-esafety-csam-ai-gaps": 1.7,
+   "anthropic-43000-agents-26pct-rd": 8.8,
+   "bbc-tesla-self-driving-eu-approval": 2.6,
+   "bbg-halter-ai-cows-53b": 0.9,
+   "bbg-g20-super-intelligence-footnote": 1.1,
+   "wrap-nyt-google-ai-licensing": 1.1,
+   "openai-no-full-rsi-research-intelligence": 6.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T15:14:29Z",
-    "s": 64
-   },
-   {
-    "t": "2026-12-08T16:12:55Z",
-    "s": 62
-   },
    {
     "t": "2026-12-08T17:14:00Z",
     "s": 65
@@ -1397,23 +1393,19 @@
    {
     "t": "2026-12-15T15:13:57Z",
     "s": 71
+   },
+   {
+    "t": "2026-12-15T16:13:58Z",
+    "s": 68
    }
   ],
-  "at": "2026-12-15T15:13:57Z",
+  "at": "2026-12-15T16:13:58Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 20,
+   "delta": 11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T15:14:29Z",
-     "s": 64
-    },
-    {
-     "t": "2026-12-08T16:12:55Z",
-     "s": 62
-    },
     {
      "t": "2026-12-08T17:14:00Z",
      "s": 65
@@ -2081,103 +2073,97 @@
     {
      "t": "2026-12-15T15:13:57Z",
      "s": 71
+    },
+    {
+     "t": "2026-12-15T16:13:58Z",
+     "s": 68
     }
    ],
    "drivers": [
-    {
-     "d": 12,
-     "id": "axios-openai-federal-global-ai-agency",
-     "text": "OpenAI asks Washington for an AI agency to keep AI in check"
-    },
     {
      "d": 9,
      "id": "anthropic-43000-agents-26pct-rd",
      "text": "Anthropic: 43,000 agents at work, 5,300 humans"
     },
     {
-     "d": -1,
+     "d": 8,
+     "id": "sciam-openai-catalan-constant-irrational",
+     "text": "AI claims a famous constant is irrational; proof 'unreadable'"
+    },
+    {
+     "d": -6,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -0.1,
-   "abcau-esafety-csam-ai-gaps": -0.4,
-   "afp-burnham-months-weeks-dangerous-incident": -0.2,
-   "anthropic-43000-agents-26pct-rd": -0.6,
-   "ap-pope-ban-lethal-autonomous-weapons": 0.1,
-   "axios-openai-federal-global-ai-agency": 0.2,
-   "bbc-tesla-self-driving-eu-approval": -0.6,
-   "bbg-g20-super-intelligence-footnote": 1.2,
-   "bbg-halter-ai-cows-53b": -0.2,
-   "bbg-trm-crypto-hacks-9-billion": -0.1,
-   "caixin-bytedance-doubao-phone-agent-off": -0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": -0.3,
-   "cnbc-texas-audit-184gw-data-centres": -0.1,
-   "guardian-hassabis-no10-defence-ai": -0.1,
-   "kh-ai-callers-batter-call-centres": -0.1,
+   "abcau-esafety-csam-ai-gaps": -0.1,
+   "anthropic-43000-agents-26pct-rd": 0.1,
+   "ap-pope-ban-lethal-autonomous-weapons": -4.9,
+   "axios-openai-federal-global-ai-agency": -4.5,
+   "bbc-tesla-self-driving-eu-approval": -0.3,
+   "bbg-anthropic-pays-terawulf-bond-interest": -0.1,
+   "bbg-g20-super-intelligence-footnote": -0.1,
+   "bbg-halter-ai-cows-53b": -0.1,
+   "cnbc-nvidia-halts-china-compliant-chips": 0.1,
    "kh-samsung-bans-smart-glasses-chip-fabs": -0.1,
-   "kh-skt-ai-blocks-chey-divorce-korean": -0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -0.1,
-   "sciam-anthropic-41-proofs-verified": -0.1,
-   "sciam-openai-catalan-constant-irrational": -0.5,
-   "tc-oracle-resold-microsoft-gpus": -0.1,
-   "theblock-buterin-ethereum-160-bit-ai": -0.1,
-   "wired-nano-banana-3-strip-selfie": -0.3,
-   "wrap-nyt-google-ai-licensing": 1.2
+   "openai-no-full-rsi-research-intelligence": 6.9,
+   "sciam-openai-catalan-constant-irrational": 0.1,
+   "wrap-nyt-google-ai-licensing": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 0.4,
-   "abcau-esafety-csam-ai-gaps": 1.8,
+   "404-meta-project-vellum-books": -9.0,
+   "abcau-esafety-csam-ai-gaps": 1.7,
    "afp-burnham-months-weeks-dangerous-incident": 2.7,
-   "anthropic-43000-agents-26pct-rd": 8.7,
-   "ap-pope-ban-lethal-autonomous-weapons": 5.5,
-   "axios-nsa-delayed-encryption-warnings": -0.5,
-   "axios-openai-federal-global-ai-agency": 11.7,
-   "bbc-tesla-self-driving-eu-approval": 2.9,
-   "bbg-anthropic-pays-terawulf-bond-interest": 0.4,
+   "anthropic-43000-agents-26pct-rd": 8.8,
+   "ap-pope-ban-lethal-autonomous-weapons": 0.6,
+   "axios-nsa-delayed-encryption-warnings": -0.4,
+   "axios-openai-federal-global-ai-agency": 7.2,
+   "bbc-tesla-self-driving-eu-approval": 2.6,
+   "bbg-anthropic-pays-terawulf-bond-interest": 0.3,
    "bbg-anthropic-shares-lockup-jitters": -0.2,
-   "bbg-g20-super-intelligence-footnote": 1.2,
-   "bbg-halter-ai-cows-53b": 1.0,
+   "bbg-g20-super-intelligence-footnote": 1.1,
+   "bbg-halter-ai-cows-53b": 0.9,
    "bbg-openai-chinese-ad-firms": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": -8.3,
-   "bi-openai-secondary-shares-sellers": -1.8,
-   "binja-ai-agent-hdcp-keys": -6.0,
+   "bbg-trm-crypto-hacks-9-billion": -7.2,
+   "bi-openai-secondary-shares-sellers": -1.4,
+   "binja-ai-agent-hdcp-keys": -5.2,
    "caixin-bytedance-doubao-phone-agent-off": 0.2,
-   "cbs-amodei-extinction-much-lower-10pct": -0.4,
-   "cnbc-anthropic-coverage-shares-fall": -1.0,
-   "cnbc-brad-smith-act-before-catastrophe": -1.0,
+   "cbs-amodei-extinction-much-lower-10pct": -0.3,
+   "cnbc-anthropic-coverage-shares-fall": -0.7,
+   "cnbc-brad-smith-act-before-catastrophe": -0.7,
    "cnbc-nvidia-erases-huang-return-gains": 0.1,
-   "cnbc-nvidia-halts-china-compliant-chips": 3.8,
+   "cnbc-nvidia-halts-china-compliant-chips": 3.9,
    "cnbc-texas-audit-184gw-data-centres": 0.6,
-   "deepseek-v41-flash-1214-ascend": -3.6,
-   "fortune-nyc-ai-tax-windfall": -1.1,
+   "deepseek-v41-flash-1214-ascend": -2.8,
+   "fortune-nyc-ai-tax-windfall": -0.9,
    "ft-nvidia-amazon-delay-chip-payments": 0.5,
    "guardian-hassabis-no10-defence-ai": 0.6,
    "kh-ai-callers-batter-call-centres": 1.5,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 0.6,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.5,
    "kh-skt-ai-blocks-chey-divorce-korean": 1.9,
-   "kt-korea-free-ai-agents-for-all": -0.9,
-   "mittr-doctor-ai-clones": -1.8,
+   "kt-korea-free-ai-agents-for-all": -0.7,
+   "mittr-doctor-ai-clones": -1.4,
    "nature-alien-genius-openai-maths": 0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -5.9,
-   "pbs-merriam-webster-agency-woty": -1.9,
-   "physicstoday-theory-ai-existential-crisis": -0.6,
+   "nypsc-utilities-manual-control-ai-crypto": -5.1,
+   "openai-no-full-rsi-research-intelligence": 6.9,
+   "pbs-merriam-webster-agency-woty": -1.5,
+   "physicstoday-theory-ai-existential-crisis": -0.5,
    "politico-stubb-ai-catastrophe-6-months": 0.7,
-   "reg-wikimedia-ai-tripled-hardware-bills": -0.9,
-   "reuters-asia-ai-trade-governments-step-in": -0.7,
+   "reg-wikimedia-ai-tripled-hardware-bills": -0.7,
+   "reuters-asia-ai-trade-governments-step-in": -0.6,
    "sciam-anthropic-41-proofs-verified": 0.2,
-   "sciam-openai-catalan-constant-irrational": 7.6,
+   "sciam-openai-catalan-constant-irrational": 7.7,
    "scmp-hygon-new-ai-chip-supernode": 0.1,
-   "semafor-banks-kim-ai-cease-desist": -1.8,
-   "semafor-democrats-impeach-lutnick": -0.6,
-   "semafor-openai-texas-wilks-primrose": -1.2,
+   "semafor-banks-kim-ai-cease-desist": -1.4,
+   "semafor-democrats-impeach-lutnick": -0.5,
+   "semafor-openai-texas-wilks-primrose": -0.9,
    "tc-artex-nemesiis-gov-hacks": 0.7,
    "theblock-buterin-ethereum-160-bit-ai": 0.2,
    "wired-nano-banana-3-strip-selfie": 3.4,
-   "wrap-nyt-google-ai-licensing": 1.2
+   "wrap-nyt-google-ai-licensing": 1.1
   }
  },
  "state": {
@@ -2496,5 +2482,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T16:18:00Z"
+ "next": "2026-12-15T17:18:00Z"
 }
