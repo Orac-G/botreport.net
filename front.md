@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 03:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 15, 2026, 03:15 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Chinese chairman CHARGED in the US Nvidia chip-smuggling case STEPS DOWN, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling) (Bloomberg)
 - [China's Hygon unveils a NEW AI CHIP and supernode design... as US curbs push Beijing to REPLACE NVIDIA](https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia) (South China Morning Post)
 - [Vitalik Buterin wants to make Ethereum AI-PROOF: '128 bits is NOT GUARANTEED to be future-proof'](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403) (The Block)
 - [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
@@ -59,7 +60,6 @@ Updated Tuesday, December 15, 2026, 03:15 ET. Every headline links to the origin
 - [Doctors get $500 AN HOUR to build AI CLONES for drug firms... a demo quoted things NO DOCTOR SAID](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (MIT Technology Review)
 - [Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS](https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic) (Axios)
 - [Sellers outnumber buyers 30 TO 1 for OpenAI's private shares since Anthropic went public, data shared with BI shows](https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12) (Business Insider)
-- [Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection keys... then cracked 12 from 303 MONITORS (Dec. 10)](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) (Binary Ninja · Company claim)
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
 ## Quote of the Day
@@ -69,15 +69,15 @@ Updated Tuesday, December 15, 2026, 03:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 10 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), up 11 in 24 hours.**
 
 What moved it:
 
 - UK PM: 'months, possibly weeks' from a dangerous AI incident (+14)
 - FT: Nvidia lets Amazon pay for its chips up to a year late (+5)
-- Older stories cooling off (-9)
+- Older stories cooling off (-8)
 
-Last 24 hours: 59 at 06:13 ET, 54 at 09:13 ET, 66 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET.
+Last 24 hours: 50 at 04:13 ET, 57 at 07:15 ET, 51 at 10:13 ET, 67 at 13:14 ET, 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

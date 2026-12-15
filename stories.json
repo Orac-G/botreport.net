@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T08:15:00Z",
+ "updated": "2026-12-15T09:13:40Z",
  "stories": [
+  {
+   "id": "bbg-lettall-chairman-quits-chip-smuggling",
+   "cat": "politics",
+   "h": "Chinese chairman CHARGED in the US Nvidia chip-smuggling case STEPS DOWN, Bloomberg reports",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
+   "t": "2026-12-15T09:11:00Z",
+   "group": "huang-hearing",
+   "tldr": "A Chinese executive accused by the US of smuggling Nvidia chips into China has stepped down as chairman of Jiangsu Lettall Electronic, Bloomberg reports.",
+   "col": 0,
+   "added": "2026-12-15T09:13:55Z"
+  },
   {
    "id": "afp-burnham-months-weeks-dangerous-incident",
    "cat": "politics",
@@ -584,23 +596,6 @@
    "added": "2026-12-14T10:14:11Z"
   },
   {
-   "id": "binja-ai-agent-hdcp-keys",
-   "cat": "tech",
-   "h": "Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection keys... then cracked 12 from 303 MONITORS (Dec. 10)",
-   "src": "Binary Ninja",
-   "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-   "t": "2026-12-14T08:11:51Z",
-   "label": "Company claim",
-   "tldr": "A Vector 35 researcher says his AI agent accidentally found an HDCP 2.x receiver key in public monitor firmware, then scanned 814 firmware images from 303 models and recovered 12 keys. He says the agent also built a working HDCP receiver on an FPGA; the keys were withheld.",
-   "col": 1,
-   "card": "Researcher: my AI agent cracked 12 HDMI keys from 303 monitors",
-   "added": "2026-12-14T08:13:38Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50869724",
-    "comments": 221
-   }
-  },
-  {
    "id": "aljazeera-grok-deepfakes-arab-women",
    "cat": "quirky",
    "h": "'They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM",
@@ -671,62 +666,43 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": 2,
-  "moves": [
-   {
-    "d": 14,
-    "why": "Britain's PM: the world may be 'MONTHS, POSSIBLY WEEKS, AWAY from q...",
-    "id": "afp-burnham-months-weeks-dangerous-incident"
-   },
-   {
-    "d": -7,
-    "why": "Meta planned to SCAN AND DESTROY MILLIONS of books for AI... 'Buyin...",
-    "id": "404-meta-project-vellum-books"
-   },
-   {
-    "d": 2,
-    "why": "Vitalik Buterin wants to make Ethereum AI-PROOF: '128 bits is NOT G...",
-    "id": "theblock-buterin-ethereum-160-bit-ai"
-   }
-  ],
+  "score": 61,
+  "delta": -3,
+  "moves": [],
   "contrib": {
-   "binja-ai-agent-hdcp-keys": 0.7,
-   "nypsc-utilities-manual-control-ai-crypto": 0.7,
-   "bbg-trm-crypto-hacks-9-billion": 1.0,
-   "404-meta-project-vellum-books": 1.2,
-   "tc-artex-nemesiis-gov-hacks": 1.9,
-   "sciam-anthropic-41-proofs-verified": 2.7,
+   "binja-ai-agent-hdcp-keys": 0.6,
+   "nypsc-utilities-manual-control-ai-crypto": 0.6,
+   "bbg-trm-crypto-hacks-9-billion": 0.9,
+   "404-meta-project-vellum-books": 1.1,
+   "tc-artex-nemesiis-gov-hacks": 1.8,
+   "sciam-anthropic-41-proofs-verified": 2.5,
    "nature-alien-genius-openai-maths": 0.5,
-   "cnbc-texas-audit-184gw-data-centres": 1.7,
-   "ft-nvidia-amazon-delay-chip-payments": 5.4,
-   "scmp-hygon-new-ai-chip-supernode": 1.1,
+   "cnbc-texas-audit-184gw-data-centres": 1.6,
+   "ft-nvidia-amazon-delay-chip-payments": 5.1,
+   "scmp-hygon-new-ai-chip-supernode": 1.0,
+   "bbg-lettall-chairman-quits-chip-smuggling": 0.2,
    "cnbc-huang-skips-g20-dinner": 0.1,
    "9to5mac-apple-watch-recap-rewind-delay": 0.1,
    "openai-skydive-computer-use": 0.2,
-   "politico-stubb-ai-catastrophe-6-months": 1.9,
+   "politico-stubb-ai-catastrophe-6-months": 1.8,
    "cma-meta-whatsapp-ai-rivals-interim": 0.1,
    "cnbc-oracle-q2-backlog-shrinks": 0.1,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.2,
-   "kodiak-driverless-ikea-daily-texas": 0.5,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.1,
+   "kodiak-driverless-ikea-daily-texas": 0.4,
    "hill-trump-waive-privilege-lutnick": 0.2,
    "afp-burnham-months-weeks-dangerous-incident": 13.8,
    "afp-g20-leaders-press-trump-rein-ai": 0.1,
    "tc-oracle-resold-microsoft-gpus": 0.3,
-   "kh-ai-callers-batter-call-centres": 4.3,
-   "caixin-bytedance-doubao-phone-agent-off": 1.4,
-   "bbg-openai-chinese-ad-firms": 0.6,
-   "bbg-anthropic-pays-terawulf-bond-interest": 2.3,
-   "kh-skt-ai-blocks-chey-divorce-korean": 5.4,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 3.6,
-   "theblock-buterin-ethereum-160-bit-ai": 1.5
+   "kh-ai-callers-batter-call-centres": 4.1,
+   "caixin-bytedance-doubao-phone-agent-off": 1.2,
+   "bbg-openai-chinese-ad-firms": 0.5,
+   "bbg-anthropic-pays-terawulf-bond-interest": 1.9,
+   "kh-skt-ai-blocks-chey-divorce-korean": 5.1,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 3.1,
+   "theblock-buterin-ethereum-160-bit-ai": 1.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T09:12:39Z",
-    "s": 61
-   },
    {
     "t": "2026-12-08T10:13:03Z",
     "s": 57
@@ -1394,19 +1370,19 @@
    {
     "t": "2026-12-15T08:15:00Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-15T09:13:40Z",
+    "s": 61
    }
   ],
-  "at": "2026-12-15T08:15:00Z",
+  "at": "2026-12-15T09:13:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 10,
+   "delta": 11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T09:12:39Z",
-     "s": 61
-    },
     {
      "t": "2026-12-08T10:13:03Z",
      "s": 57
@@ -2074,6 +2050,10 @@
     {
      "t": "2026-12-15T08:15:00Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-15T09:13:40Z",
+     "s": 61
     }
    ],
    "drivers": [
@@ -2088,84 +2068,78 @@
      "text": "FT: Nvidia lets Amazon pay for its chips up to a year late"
     },
     {
-     "d": -9,
+     "d": -8,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -6.6,
-   "afp-burnham-months-weeks-dangerous-incident": 13.8,
-   "afp-g20-leaders-press-trump-rein-ai": -0.2,
-   "bbg-anthropic-pays-terawulf-bond-interest": -0.7,
-   "bbg-openai-chinese-ad-firms": -0.2,
+   "404-meta-project-vellum-books": -0.1,
+   "bbg-anthropic-pays-terawulf-bond-interest": -0.4,
+   "bbg-lettall-chairman-quits-chip-smuggling": 0.2,
+   "bbg-openai-chinese-ad-firms": -0.1,
    "bbg-trm-crypto-hacks-9-billion": -0.1,
    "binja-ai-agent-hdcp-keys": -0.1,
-   "caixin-bytedance-doubao-phone-agent-off": -0.5,
-   "cnbc-huang-skips-g20-dinner": -0.4,
-   "cnbc-oracle-q2-backlog-shrinks": -0.1,
-   "cnbc-texas-audit-184gw-data-centres": -0.3,
-   "ft-nvidia-amazon-delay-chip-payments": -0.9,
-   "kh-ai-callers-batter-call-centres": -0.7,
-   "kh-samsung-bans-smart-glasses-chip-fabs": -1.1,
-   "kh-skt-ai-blocks-chey-divorce-korean": -0.9,
+   "caixin-bytedance-doubao-phone-agent-off": -0.2,
+   "cnbc-texas-audit-184gw-data-centres": -0.1,
+   "ft-nvidia-amazon-delay-chip-payments": -0.3,
+   "kh-ai-callers-batter-call-centres": -0.2,
+   "kh-samsung-bans-smart-glasses-chip-fabs": -0.5,
+   "kh-skt-ai-blocks-chey-divorce-korean": -0.3,
    "kodiak-driverless-ikea-daily-texas": -0.1,
-   "nature-alien-genius-openai-maths": -0.1,
    "nypsc-utilities-manual-control-ai-crypto": -0.1,
-   "openai-skydive-computer-use": -0.1,
-   "politico-stubb-ai-catastrophe-6-months": -0.3,
-   "sciam-anthropic-41-proofs-verified": -0.4,
-   "scmp-hygon-new-ai-chip-supernode": 1.1,
-   "tc-artex-nemesiis-gov-hacks": -0.3,
-   "tc-google-gemini-agent-launch": -0.2,
-   "tc-oracle-resold-microsoft-gpus": -0.1,
-   "theblock-buterin-ethereum-160-bit-ai": 1.5
+   "politico-stubb-ai-catastrophe-6-months": -0.1,
+   "sciam-anthropic-41-proofs-verified": -0.2,
+   "scmp-hygon-new-ai-chip-supernode": -0.1,
+   "sec-cloudflare-86b-mystery-ai-lab": -0.1,
+   "tc-artex-nemesiis-gov-hacks": -0.1,
+   "theblock-buterin-ethereum-160-bit-ai": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 1.2,
+   "404-meta-project-vellum-books": 1.1,
    "9to5mac-apple-watch-recap-rewind-delay": 0.1,
    "abc-altman-albanese-no-evidence": -0.1,
    "abc-raimondo-lutnick-china-laughing": -0.2,
    "afp-burnham-months-weeks-dangerous-incident": 13.8,
    "afp-g20-leaders-press-trump-rein-ai": 0.1,
-   "bbg-anthropic-pays-terawulf-bond-interest": 2.3,
-   "bbg-anthropic-shares-lockup-jitters": -1.2,
-   "bbg-openai-chinese-ad-firms": 0.6,
-   "bbg-trm-crypto-hacks-9-billion": 1.0,
-   "binja-ai-agent-hdcp-keys": -13.2,
-   "caixin-bytedance-doubao-phone-agent-off": 1.4,
-   "cbs-amodei-extinction-much-lower-10pct": -1.9,
-   "cbs-himes-subpoena-rubio-huang-memo": -0.1,
+   "bbg-anthropic-pays-terawulf-bond-interest": 1.9,
+   "bbg-anthropic-shares-lockup-jitters": -1.1,
+   "bbg-lettall-chairman-quits-chip-smuggling": 0.2,
+   "bbg-openai-chinese-ad-firms": 0.5,
+   "bbg-trm-crypto-hacks-9-billion": 0.9,
+   "binja-ai-agent-hdcp-keys": -12.6,
+   "caixin-bytedance-doubao-phone-agent-off": 1.2,
+   "cbs-amodei-extinction-much-lower-10pct": -1.6,
    "cma-meta-whatsapp-ai-rivals-interim": 0.1,
    "cnbc-huang-skips-g20-dinner": 0.1,
    "cnbc-oracle-q2-backlog-shrinks": 0.1,
-   "cnbc-texas-audit-184gw-data-centres": 1.7,
-   "fortune-kalibrate-ai-gas-prices-suit": -0.4,
-   "fortune-nyc-ai-tax-windfall": -5.9,
-   "ft-nvidia-amazon-delay-chip-payments": 5.4,
+   "cnbc-texas-audit-184gw-data-centres": 1.6,
+   "fortune-kalibrate-ai-gas-prices-suit": -0.3,
+   "fortune-nyc-ai-tax-windfall": -5.0,
+   "ft-nvidia-amazon-delay-chip-payments": 5.1,
    "hill-trump-waive-privilege-lutnick": 0.2,
-   "kh-ai-callers-batter-call-centres": 4.3,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 3.6,
-   "kh-skt-ai-blocks-chey-divorce-korean": 5.4,
-   "kodiak-driverless-ikea-daily-texas": 0.5,
-   "kt-korea-free-ai-agents-for-all": -4.7,
+   "kh-ai-callers-batter-call-centres": 4.1,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 3.1,
+   "kh-skt-ai-blocks-chey-divorce-korean": 5.1,
+   "kodiak-driverless-ikea-daily-texas": 0.4,
+   "kt-korea-free-ai-agents-for-all": -4.0,
    "nature-alien-genius-openai-maths": 0.5,
-   "nypsc-utilities-manual-control-ai-crypto": 0.7,
+   "nypsc-utilities-manual-control-ai-crypto": 0.6,
    "nyt-un-report-ai-child-harm": -0.3,
    "openai-skydive-computer-use": 0.2,
-   "physicstoday-theory-ai-existential-crisis": -1.4,
-   "politico-stubb-ai-catastrophe-6-months": 1.9,
-   "reg-wikimedia-ai-tripled-hardware-bills": -4.7,
-   "reuters-asia-ai-trade-governments-step-in": -3.7,
-   "sciam-anthropic-41-proofs-verified": 2.7,
-   "scmp-hygon-new-ai-chip-supernode": 1.1,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.2,
+   "physicstoday-theory-ai-existential-crisis": -1.3,
+   "politico-stubb-ai-catastrophe-6-months": 1.8,
+   "reg-wikimedia-ai-tripled-hardware-bills": -4.0,
+   "reuters-asia-ai-trade-governments-step-in": -3.2,
+   "sciam-anthropic-41-proofs-verified": 2.5,
+   "scmp-hygon-new-ai-chip-supernode": 1.0,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.1,
    "tc-anthropic-490k-users-want-safety": -0.1,
-   "tc-artex-nemesiis-gov-hacks": 1.9,
+   "tc-artex-nemesiis-gov-hacks": 1.8,
    "tc-oracle-resold-microsoft-gpus": 0.3,
-   "theblock-buterin-ethereum-160-bit-ai": 1.5
+   "theblock-buterin-ethereum-160-bit-ai": 1.3
   }
  },
  "state": {
@@ -2316,21 +2290,21 @@
    ]
   },
   "crypto": {
-   "asOf": "00:43 ET",
+   "asOf": "04:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44401.0,
-     "chg": -6.15
+     "price": 44632.0,
+     "chg": -4.88
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1373.46,
-     "chg": -6.78
+     "price": 1371.88,
+     "chg": -6.53
     }
    ]
   },
@@ -2438,7 +2412,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "02:14 ET",
+   "asOf": "04:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2454,8 +2428,8 @@
      "key": "pm:ai-bubble-burst-by",
      "q": "AI bubble burst by...?",
      "lead": "Jun 30, 2027",
-     "p": 90,
-     "chg": 12,
+     "p": 89,
+     "chg": 8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/ai-bubble-burst-by",
      "v24": 80431
@@ -2465,7 +2439,7 @@
      "q": "Best AI at the end of 2026? (Arena AI)",
      "lead": "Gemini",
      "p": 88,
-     "chg": 1,
+     "chg": 0,
      "src": "Kalshi",
      "url": "https://kalshi.com/markets/kxllm1",
      "v24": 48925
@@ -2474,8 +2448,8 @@
      "key": "pm:largest-company-end-of-december-2026",
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
-     "p": 98,
-     "chg": -1,
+     "p": 99,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 47531
@@ -2484,5 +2458,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T09:18:00Z"
+ "next": "2026-12-15T10:18:00Z"
 }
