@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 15, 2026, 16:13 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Trump REJECTS AI RULES 'to protect BRILLIANT GENIUSES'... as Britain offers a VOLUNTARY pact](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (The Guardian)
 - [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 - [Tesla's SELF-DRIVING system wins approval for the WHOLE EU... as campaigners raise SAFETY CONCERNS](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo) (BBC)
-- [Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI](https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915) (AP (ABC News))
 - [Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) (CNBC (Reuters))
 
 ## All stories (newest first)
 
+- [Florida SUBPOENAS META over its new AI agent... after reports of PRIVACY VIOLATIONS](https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/) (The Hill)
 - [Nvidia SWEETENS THE TERMS for US buyers... a $15.7 BILLION Oracle deal among them, sources tell Semafor](https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow) (Semafor)
 - [Pentagon orders reusable 'BOMBER' DRONES built to strike TARGET AFTER TARGET... four winners named](https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/) (DefenseScoop)
 - [Democrats from BOTH WINGS push a TAX ON AI DATA CENTRES' power use... as they take over Congress, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats) (Bloomberg)
@@ -37,6 +38,7 @@ Updated Tuesday, December 15, 2026, 16:13 ET. Every headline links to the origin
 - [AI for COWS is now a $5.3 BILLION business: Halter raises $255 million, with Thiel's VC fund in the round](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows) (Bloomberg)
 - [Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... and Claude LED 26% of its AI R&D](https://www.anthropic.com/institute/scaling-agents) (Anthropic · Company claim)
 - [OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT'](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies) (Axios)
+- [Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI](https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915) (AP (ABC News))
 - [DeepMind's HASSABIS privately urged No 10 to put MORE AI into Britain's DEFENCE, Guardian reports](https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence) (The Guardian)
 - [Australia's eSafety: Discord and Snap DIDN'T TEST whether their AI could make CHILD ABUSE MATERIAL](https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282) (ABC (Australia))
 - [Nvidia's HUANG COMEBACK RALLY is gone: shares close at their LOWEST since May 2025](https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html) (CNBC)
@@ -58,7 +60,6 @@ Updated Tuesday, December 15, 2026, 16:13 ET. Every headline links to the origin
 - [Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch · Company claim)
 - [Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvidia's board lawyer as the White House REASSURED it about HUANG](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (New York Times)
 - ['A RECIPE FOR DISASTER': Lula and G20 leaders press Trump to REIN IN AI at his own resort](https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html) (AFP)
-- [Oracle beats and shares RISE after hours... but its AI BACKLOG SHRINKS 4%, to $638 BILLION](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (CNBC)
 - ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
 
 ## Quote of the Day
@@ -68,15 +69,15 @@ Updated Tuesday, December 15, 2026, 16:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
 - OpenAI's AI claims it has proved Beal's conjecture (+10)
-- OpenAI: GPT-6 Cyber cracked NGINX flaw in every trial (+7)
-- Older stories cooling off (-14)
+- Trump rejects AI rules 'to protect brilliant geniuses' (+6)
+- Older stories cooling off (-12)
 
-Last 24 hours: 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET.
+Last 24 hours: 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
