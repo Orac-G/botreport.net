@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,11 @@ Updated Tuesday, December 15, 2026, 13:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Hegseth unveils the Pentagon's 'ELITE 8' drone lines, from robot boats to undersea drones... and $4.9 BILLION for COUNTER-DRONE systems](https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/) (Breaking Defense)
+- [EU wants to BAN AI FROM FIRING WORKERS: 'Decisions about people's jobs must remain in HUMAN HANDS'](https://www.france24.com/en/live-news/20261215-companies-must-not-be-allowed-to-use-ai-to-fire-workers-eu-says) (AFP)
+- [OpenAI says GPT-6 Cyber hijacked a now-patched NGINX flaw 'IN EVERY TRIAL'... where a conventional exploit KEPT FAILING](https://openai.com/index/dynamic-weird-machine-programming) (OpenAI · Company claim)
+- [Anthropic's Jack Clark to 'regulatory capture' critics: tech's LIBERTARIAN STREAK is 'DANGEROUS TO THE SOCIAL CONTRACT'](https://fortune.com/2026/12/15/anthropic-cofounder-jack-clark-responds-critics-regulatory-capture-dangerous-social-contract/) (Fortune)
+- [Nathan Lambert: Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) (Interconnects · Opinion)
 - [Trump's cyber chief pick helped the Pentagon BLACKLIST ANTHROPIC... then reported owning its STOCK, CNBC finds](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) (CNBC)
 - [Google says Gemini 4 built enzymes that fix CO2 FASTER THAN NATURE'S... in early lab tests](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) (Google · Company claim)
 - [Radiology giant RadNet tells the SEC of a rise in 'AI-DRIVEN' hacking... THREE BREACHES since October, patient data likely EXPOSED](https://therecord.media/radnet-radiology-company-reports-cyberattacks) (The Record)
@@ -50,34 +55,25 @@ Updated Tuesday, December 15, 2026, 13:14 ET. Every headline links to the origin
 - [Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch · Company claim)
 - [Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvidia's board lawyer as the White House REASSURED it about HUANG](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (New York Times)
 - ['A RECIPE FOR DISASTER': Lula and G20 leaders press Trump to REIN IN AI at his own resort](https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html) (AFP)
-- [Trump says he's OPEN to waiving executive privilege so Lutnick can testify on CHIP EXPORTS TO CHINA](https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/) (The Hill)
-- [Cloudflare's $8.6 BILLION mystery client: an unnamed 'leading U.S.-based AI company' rents its CPUs for SEVEN YEARS](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm) (Cloudflare (SEC filing))
 - [Oracle beats and shares RISE after hours... but its AI BACKLOG SHRINKS 4%, to $638 BILLION](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) (CNBC)
-- [Perplexity says it's now worth $35 BILLION with Nvidia in the round... and 74% of its tokens go to AGENT TASKS](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/) (TechCrunch · Company claim)
 - ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
-- [Finland's president predicts an 'AI CATASTROPHE' within SIX MONTHS... labs must stop frontier models going 'RAMPANT', he tells leaders in Miami](https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/) (Politico Europe)
-- [UK watchdog ORDERS Meta to keep RIVAL AI AGENTS on WhatsApp... on the same fees as before its own bot arrived](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk) (Competition and Markets Authority)
-- [Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's record... most have NO CUSTOMERS](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) (CNBC)
-- [Amodei on 60 Minutes: 'WE DON'T KNOW HOW THEY WORK'... and rivals who just 'fix the bug'? Asked about Huang and Zuckerberg: 'PEOPLE LIKE THAT'](https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/) (Fortune)
-- [Helen Toner: Minimum Viable Superintelligence](https://helentoner.substack.com/p/minimum-viable-superintelligence) (Rising Tide · Opinion)
-- [AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) (TechCrunch)
 
 ## Quote of the Day
 
-> “We spent 100 years getting to 91 gigawatts. We're not going to triple that in five years or six years.”
-> — Joshua Rhodes, University of Texas at Austin research scientist, on a state audit of planned Texas data centres ([source](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html))
+> “I think the technology industry has a libertarian streak, which is dangerous to the social contract.”
+> — Jack Clark, Anthropic cofounder, answering critics who accuse the company of regulatory capture at a London media roundtable ([source](https://fortune.com/2026/12/15/anthropic-cofounder-jack-clark-responds-critics-regulatory-capture-dangerous-social-contract/))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
-- OpenAI's AI claims it has proved Beal's conjecture (+16)
-- Anthropic: Claude ran a Russian army recruiting front's office (+10)
-- Older stories cooling off (-20)
+- OpenAI's AI claims it has proved Beal's conjecture (+14)
+- Anthropic: Claude ran a Russian army recruiting front's office (+9)
+- Older stories cooling off (-19)
 
-Last 24 hours: 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET.
+Last 24 hours: 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
