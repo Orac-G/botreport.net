@@ -2,33 +2,35 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 03:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Meta planned to SCAN AND DESTROY MILLIONS of books for AI... 'Buying a book, CUTTING OFF THE SPINE, scanning pages: FINE,' unsealed slides say: 'Project Vellum': after dropping PIRATED books, Meta weighed buying BOOK CHAINS and private libraries and hiring an 'ARMY OF CONTRACTORS'... 'we have a lot less data than ALL OF OUR COMPETITORS'](https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/) (404 Media)
+- [Britain's PM: the world may be 'MONTHS, POSSIBLY WEEKS, AWAY from quite a DANGEROUS INCIDENT' with AI: Burnham's warning came the morning after he met 'LEADING PLAYERS FROM THE AI INDUSTRY' in Miami... and he says Britain will make AI safety an 'URGENT PRIORITY' when it takes over the G20](https://www.france24.com/en/live-news/20261214-uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027) (AFP)
 
 ## Top stories
 
-- ['A RECIPE FOR DISASTER': Lula and G20 leaders press Trump to REIN IN AI at his own resort](https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html) (AFP)
+- [Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Congress circles his China chips](https://www.cnbc.com/video/2026/12/14/nvidias-jensen-huang-was-invited-to-g20-dinner-but-is-unable-to-attend-sources.html) (CNBC)
 - ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
 - [Texas audit: data centres plan for 184 GIGAWATTS, DOUBLE the grid's record... most have NO CUSTOMERS](https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html) (CNBC)
 - [AI tool ARTEX broke into 80+ US GOVERNMENT SYSTEMS via a new Microsoft flaw, researchers say...](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/) (TechCrunch)
 
 ## All stories (newest first)
 
+- [China's Hygon unveils a NEW AI CHIP and supernode design... as US curbs push Beijing to REPLACE NVIDIA](https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia) (South China Morning Post)
+- [Vitalik Buterin wants to make Ethereum AI-PROOF: '128 bits is NOT GUARANTEED to be future-proof'](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403) (The Block)
 - [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
 - [Zvi Mowshowitz: Astra 6.3: The System Card](https://thezvi.substack.com/p/astra-63-the-system-card) (Zvi Mowshowitz · Opinion)
 - [Nvidia tells Amazon it can PAY FOR ITS CHIPS UP TO A YEAR LATE... and Meta got generous terms too, FT reports](https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d) (Financial Times)
 - [The TENANT PAYS THE LANDLORD'S JUNK-BOND INTEREST: Anthropic reportedly covers TeraWulf's $5.25 BILLION data-centre debt above 8.6%](https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project) (Bloomberg)
 - [Korea's state-backed AI won't discuss the SK CHAIRMAN'S DIVORCE in Korean... ask in English and it spells out the $706 MILLION settlement](https://www.koreaherald.com/article/10970042) (Korea Herald)
 - [OpenAI turns to CHINESE AD FIRMS to lift revenue before its IPO, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo) (Bloomberg)
-- [Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Congress circles his China chips](https://www.cnbc.com/video/2026/12/14/nvidias-jensen-huang-was-invited-to-g20-dinner-but-is-unable-to-attend-sources.html) (CNBC)
 - ['It feels like being BATTERED': Korea's call-centre workers now face AI CALLERS that never stop asking... 88.8% have had one](https://www.koreaherald.com/article/10969870) (Korea Herald)
 - [ByteDance SWITCHES OFF the AI agent on its Doubao phones... the feature they were SOLD ON](https://www.caixinglobal.com/2026-12-14/bytedance-to-shut-down-doubao-phones-ai-agent-services-102515345.html) (Caixin)
 - [Dean Ball: Is Insurance the Answer?](https://www.hyperdimensional.co/p/is-insurance-the-answer) (Hyperdimensional · Opinion)
 - [Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch · Company claim)
 - [Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvidia's board lawyer as the White House REASSURED it about HUANG](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (New York Times)
+- ['A RECIPE FOR DISASTER': Lula and G20 leaders press Trump to REIN IN AI at his own resort](https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html) (AFP)
 - [Trump says he's OPEN to waiving executive privilege so Lutnick can testify on CHIP EXPORTS TO CHINA](https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/) (The Hill)
 - [Cloudflare's $8.6 BILLION mystery client: an unnamed 'leading U.S.-based AI company' rents its CPUs for SEVEN YEARS](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm) (Cloudflare (SEC filing))
 - [NOBODY IN THE CAB: Kodiak's robot semis now haul IKEA freight Dallas to Houston EVERY DAY](https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea) (Kodiak AI · Company claim)
@@ -43,6 +45,7 @@ Updated Tuesday, December 15, 2026, 02:14 ET. Every headline links to the origin
 - ['ALIEN GENIUS': OpenAI's unchecked maths claims STUN researchers, Nature reports](https://www.nature.com/articles/d41586-026-04079-8) (Nature)
 - [Google's new Gemini Agent will PHONE BUSINESSES and BOOK APPOINTMENTS for you... and keeps working while your phone is LOCKED](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/) (TechCrunch)
 - [Burnham at the G20: AI must 'ALWAYS STAY UNDER HUMAN CONTROL'... Britain wants a GLOBAL AI DEAL by next year's summit in Manchester](https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely) (France 24)
+- [Meta planned to SCAN AND DESTROY MILLIONS of books for AI... 'Buying a book, CUTTING OFF THE SPINE, scanning pages: FINE,' unsealed slides say](https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/) (404 Media)
 - [Merriam-Webster's word of the year is 'AGENCY'... in a year when AI DOOM had some people STOCKPILING FOOD](https://www.pbs.org/newshour/nation/in-an-era-of-ascending-ai-agency-is-merriam-websters-word-of-the-year) (PBS NewsHour)
 - [Nathan Lambert: Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek) (Interconnects · Opinion)
 - [Record year for crypto thieves: nearly $9 BILLION stolen as AI speeds up the attacks, TRM says](https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says) (Bloomberg)
@@ -56,10 +59,7 @@ Updated Tuesday, December 15, 2026, 02:14 ET. Every headline links to the origin
 - [Doctors get $500 AN HOUR to build AI CLONES for drug firms... a demo quoted things NO DOCTOR SAID](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (MIT Technology Review)
 - [Axios: the NSA's involvement held up OpenAI and Anthropic's ENCRYPTION WARNINGS to industry by up to SEVEN WEEKS](https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic) (Axios)
 - [Sellers outnumber buyers 30 TO 1 for OpenAI's private shares since Anthropic went public, data shared with BI shows](https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12) (Business Insider)
-- [New York's $7.5 BILLION windfall rides on the AI boom... Anthropic's IPO alone paid the city $60 MILLION in ONE DAY](https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/) (Fortune)
 - [Researcher: my AI agent 'ACCIDENTALLY' found HDMI copy-protection keys... then cracked 12 from 303 MONITORS (Dec. 10)](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) (Binary Ninja · Company claim)
-- [Seoul switches on FREE, UNLIMITED AI agents for the whole country... they'll MAKE YOUR CALLS, fetch government papers and book your train](https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use) (Korea Times)
-- [Wikipedia's owner: AI TRIPLED our hardware bills in a year... even big companies now 'STRUGGLING TO COMPETE with tech giants'](https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307) (The Register)
 - ['They took CONTROL OF MY BODY': Grok deepfakes target Arab women... the trail leads to TELEGRAM](https://aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women) (Al Jazeera)
 
 ## Quote of the Day
@@ -69,15 +69,15 @@ Updated Tuesday, December 15, 2026, 02:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 18 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 10 in 24 hours.**
 
 What moved it:
 
-- Meta's plan: buy millions of books, cut the spines, feed the AI (+8)
-- FT: Nvidia lets Amazon pay for its chips up to a year late (+6)
-- Everything else (+4)
+- UK PM: 'months, possibly weeks' from a dangerous AI incident (+14)
+- FT: Nvidia lets Amazon pay for its chips up to a year late (+5)
+- Older stories cooling off (-9)
 
-Last 24 hours: 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET, 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET.
+Last 24 hours: 59 at 06:13 ET, 54 at 09:13 ET, 66 at 12:14 ET, 70 at 15:13 ET, 65 at 18:13 ET, 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
