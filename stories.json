@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T03:14:48Z",
+ "updated": "2026-12-15T04:13:29Z",
  "stories": [
+  {
+   "id": "bbg-openai-chinese-ad-firms",
+   "cat": "business",
+   "h": "OpenAI turns to CHINESE AD FIRMS to lift revenue before its IPO, Bloomberg reports",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+   "t": "2026-12-15T04:11:46Z",
+   "tldr": "OpenAI has begun tapping Chinese advertising firms in an effort to boost revenue, Bloomberg reports. It comes ahead of OpenAI's closely watched stock market debut next year.",
+   "col": 2,
+   "card": "Bloomberg: OpenAI taps Chinese ad firms before its IPO",
+   "added": "2026-12-15T04:13:34Z"
+  },
   {
    "id": "cnbc-huang-skips-g20-dinner",
    "cat": "politics",
@@ -672,60 +684,55 @@
  },
  "meter": {
   "level": 4,
-  "score": 63,
-  "delta": 3,
+  "score": 60,
+  "delta": -3,
   "moves": [
    {
-    "d": 8,
-    "why": "'It feels like being BATTERED': Korea's call-centre workers now fac...",
-    "id": "kh-ai-callers-batter-call-centres"
+    "d": 2,
+    "why": "OpenAI turns to CHINESE AD FIRMS to lift revenue before its IPO, Bl...",
+    "id": "bbg-openai-chinese-ad-firms"
    },
    {
-    "d": -8,
-    "why": "Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvi...",
-    "id": "nyt-clayton-sims-reassured-nvidia-huang"
-   },
-   {
-    "d": 5,
+    "d": -1,
     "why": "ByteDance SWITCHES OFF the AI agent on its Doubao phones... the fea...",
     "id": "caixin-bytedance-doubao-phone-agent-off"
+   },
+   {
+    "d": -1,
+    "why": "Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Cong...",
+    "id": "cnbc-huang-skips-g20-dinner"
    }
   ],
   "contrib": {
-   "binja-ai-agent-hdcp-keys": 1.2,
+   "binja-ai-agent-hdcp-keys": 1.1,
    "nypsc-utilities-manual-control-ai-crypto": 1.2,
-   "deepseek-v41-flash-1214-ascend": 0.2,
-   "semafor-openai-texas-wilks-primrose": 0.1,
-   "bbg-trm-crypto-hacks-9-billion": 1.7,
+   "bbg-trm-crypto-hacks-9-billion": 1.6,
    "pbs-merriam-webster-agency-woty": 0.1,
-   "404-meta-project-vellum-books": 8.5,
-   "tc-artex-nemesiis-gov-hacks": 3.4,
-   "tc-google-gemini-agent-launch": 0.5,
-   "afp-g20-leaders-press-trump-rein-ai": 0.8,
-   "sciam-anthropic-41-proofs-verified": 4.9,
-   "nature-alien-genius-openai-maths": 1.0,
-   "cnbc-texas-audit-184gw-data-centres": 3.1,
-   "cnbc-huang-skips-g20-dinner": 4.7,
+   "404-meta-project-vellum-books": 8.7,
+   "tc-artex-nemesiis-gov-hacks": 3.2,
+   "tc-google-gemini-agent-launch": 0.4,
+   "afp-g20-leaders-press-trump-rein-ai": 0.7,
+   "sciam-anthropic-41-proofs-verified": 4.6,
+   "nature-alien-genius-openai-maths": 0.9,
+   "cnbc-texas-audit-184gw-data-centres": 2.9,
+   "cnbc-huang-skips-g20-dinner": 3.9,
    "nyt-clayton-sims-reassured-nvidia-huang": 0.2,
    "fortune-amodei-dont-know-how-they-work": 0.1,
    "9to5mac-apple-watch-recap-rewind-delay": 0.2,
-   "openai-skydive-computer-use": 0.7,
-   "politico-stubb-ai-catastrophe-6-months": 3.5,
+   "openai-skydive-computer-use": 0.6,
+   "politico-stubb-ai-catastrophe-6-months": 3.3,
    "cma-meta-whatsapp-ai-rivals-interim": 0.3,
-   "cnbc-oracle-q2-backlog-shrinks": 0.4,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.5,
-   "kodiak-driverless-ikea-daily-texas": 1.5,
-   "hill-trump-waive-privilege-lutnick": 0.6,
-   "tc-oracle-resold-microsoft-gpus": 1.0,
-   "kh-ai-callers-batter-call-centres": 7.8,
-   "caixin-bytedance-doubao-phone-agent-off": 4.7
+   "cnbc-oracle-q2-backlog-shrinks": 0.3,
+   "sec-cloudflare-86b-mystery-ai-lab": 0.4,
+   "kodiak-driverless-ikea-daily-texas": 1.2,
+   "hill-trump-waive-privilege-lutnick": 0.5,
+   "tc-oracle-resold-microsoft-gpus": 0.8,
+   "kh-ai-callers-batter-call-centres": 7.4,
+   "caixin-bytedance-doubao-phone-agent-off": 3.9,
+   "bbg-openai-chinese-ad-firms": 1.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-08T04:12:54Z",
-    "s": 57
-   },
    {
     "t": "2026-12-08T05:12:52Z",
     "s": 53
@@ -1393,19 +1400,19 @@
    {
     "t": "2026-12-15T03:14:42Z",
     "s": 63
+   },
+   {
+    "t": "2026-12-15T04:13:25Z",
+    "s": 60
    }
   ],
-  "at": "2026-12-15T03:14:42Z",
+  "at": "2026-12-15T04:13:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 28,
+   "delta": 27,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-08T04:12:54Z",
-     "s": 57
-    },
     {
      "t": "2026-12-08T05:12:52Z",
      "s": 53
@@ -2073,97 +2080,94 @@
     {
      "t": "2026-12-15T03:14:42Z",
      "s": 63
+    },
+    {
+     "t": "2026-12-15T04:13:25Z",
+     "s": 60
     }
    ],
    "drivers": [
     {
-     "d": 8,
+     "d": 9,
      "id": "404-meta-project-vellum-books",
      "text": "Meta's plan: buy millions of books, cut the spines, feed the AI"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "kh-ai-callers-batter-call-centres",
      "text": "Korea's call-centre staff battered by relentless AI callers"
     },
     {
-     "d": 12,
+     "d": 11,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "404-meta-project-vellum-books": -0.7,
-   "9to5mac-apple-watch-recap-rewind-delay": -0.1,
-   "afp-g20-leaders-press-trump-rein-ai": -0.2,
-   "bbg-trm-crypto-hacks-9-billion": -0.4,
-   "binja-ai-agent-hdcp-keys": -0.2,
-   "caixin-bytedance-doubao-phone-agent-off": 4.7,
-   "cma-meta-whatsapp-ai-rivals-interim": -0.1,
-   "cnbc-anthropic-coverage-shares-fall": -0.1,
-   "cnbc-brad-smith-act-before-catastrophe": -0.1,
-   "cnbc-huang-skips-g20-dinner": 4.7,
+   "404-meta-project-vellum-books": 0.2,
+   "afp-g20-leaders-press-trump-rein-ai": -0.1,
+   "bbg-openai-chinese-ad-firms": 1.6,
+   "bbg-trm-crypto-hacks-9-billion": -0.1,
+   "binja-ai-agent-hdcp-keys": -0.1,
+   "caixin-bytedance-doubao-phone-agent-off": -0.8,
+   "cnbc-huang-skips-g20-dinner": -0.8,
    "cnbc-oracle-q2-backlog-shrinks": -0.1,
-   "cnbc-texas-audit-184gw-data-centres": -0.6,
-   "f24-burnham-g20-human-control": -0.1,
-   "fortune-amodei-dont-know-how-they-work": -0.1,
-   "hill-trump-waive-privilege-lutnick": -0.2,
-   "kh-ai-callers-batter-call-centres": 7.8,
-   "kodiak-driverless-ikea-daily-texas": -0.5,
+   "cnbc-texas-audit-184gw-data-centres": -0.2,
+   "deepseek-v41-flash-1214-ascend": -0.2,
+   "hill-trump-waive-privilege-lutnick": -0.1,
+   "kh-ai-callers-batter-call-centres": -0.4,
+   "kodiak-driverless-ikea-daily-texas": -0.3,
    "nature-alien-genius-openai-maths": -0.1,
-   "nypsc-utilities-manual-control-ai-crypto": -0.3,
-   "nyt-clayton-sims-reassured-nvidia-huang": -7.5,
-   "openai-skydive-computer-use": -0.3,
-   "politico-stubb-ai-catastrophe-6-months": -0.6,
-   "sciam-anthropic-41-proofs-verified": -0.9,
-   "sec-cloudflare-86b-mystery-ai-lab": -0.2,
-   "tc-artex-nemesiis-gov-hacks": -0.7,
+   "openai-skydive-computer-use": -0.1,
+   "politico-stubb-ai-catastrophe-6-months": -0.2,
+   "sciam-anthropic-41-proofs-verified": -0.3,
+   "sec-cloudflare-86b-mystery-ai-lab": -0.1,
+   "semafor-openai-texas-wilks-primrose": -0.1,
+   "tc-artex-nemesiis-gov-hacks": -0.2,
    "tc-google-gemini-agent-launch": -0.1,
-   "tc-oracle-resold-microsoft-gpus": -0.3,
-   "tc-perplexity-35b-nvidia": -0.1
+   "tc-oracle-resold-microsoft-gpus": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": 8.5,
+   "404-meta-project-vellum-books": 8.7,
    "9to5mac-apple-watch-recap-rewind-delay": 0.2,
-   "abc-altman-albanese-no-evidence": -0.5,
-   "abc-raimondo-lutnick-china-laughing": -1.0,
-   "afp-g20-leaders-press-trump-rein-ai": 0.8,
-   "aljazeera-grok-deepfakes-arab-women": -0.4,
-   "bbg-trm-crypto-hacks-9-billion": 1.7,
-   "binja-ai-agent-hdcp-keys": 1.2,
-   "caixin-bytedance-doubao-phone-agent-off": 4.7,
-   "cbs-amodei-extinction-much-lower-10pct": -7.5,
+   "abc-altman-albanese-no-evidence": -0.4,
+   "abc-raimondo-lutnick-china-laughing": -0.8,
+   "afp-g20-leaders-press-trump-rein-ai": 0.7,
+   "aljazeera-grok-deepfakes-arab-women": -0.3,
+   "bbg-openai-chinese-ad-firms": 1.6,
+   "bbg-trm-crypto-hacks-9-billion": 1.6,
+   "binja-ai-agent-hdcp-keys": 1.1,
+   "caixin-bytedance-doubao-phone-agent-off": 3.9,
+   "cbs-amodei-extinction-much-lower-10pct": -6.2,
    "cbs-himes-subpoena-rubio-huang-memo": -0.3,
    "cma-meta-whatsapp-ai-rivals-interim": 0.3,
-   "cnbc-huang-skips-g20-dinner": 4.7,
-   "cnbc-oracle-q2-backlog-shrinks": 0.4,
-   "cnbc-texas-audit-184gw-data-centres": 3.1,
-   "deepseek-v41-flash-1214-ascend": 0.2,
+   "cnbc-huang-skips-g20-dinner": 3.9,
+   "cnbc-oracle-q2-backlog-shrinks": 0.3,
+   "cnbc-texas-audit-184gw-data-centres": 2.9,
    "fortune-amodei-dont-know-how-they-work": 0.1,
    "fortune-gptzero-ai-op-eds": -0.1,
-   "fortune-kalibrate-ai-gas-prices-suit": -1.5,
-   "hill-trump-waive-privilege-lutnick": 0.6,
-   "kh-ai-callers-batter-call-centres": 7.8,
-   "kodiak-driverless-ikea-daily-texas": 1.5,
+   "fortune-kalibrate-ai-gas-prices-suit": -1.2,
+   "hill-trump-waive-privilege-lutnick": 0.5,
+   "kh-ai-callers-batter-call-centres": 7.4,
+   "kodiak-driverless-ikea-daily-texas": 1.2,
    "mit-lean-check-openai-riemann": -0.1,
-   "nature-alien-genius-openai-maths": 1.0,
+   "nature-alien-genius-openai-maths": 0.9,
    "nypsc-utilities-manual-control-ai-crypto": 1.2,
    "nyt-clayton-sims-reassured-nvidia-huang": 0.2,
-   "nyt-un-report-ai-child-harm": -1.3,
-   "openai-skydive-computer-use": 0.7,
+   "nyt-un-report-ai-child-harm": -1.0,
+   "openai-skydive-computer-use": 0.6,
    "pbs-merriam-webster-agency-woty": 0.1,
-   "physicstoday-theory-ai-existential-crisis": -3.2,
-   "politico-stubb-ai-catastrophe-6-months": 3.5,
-   "sciam-anthropic-41-proofs-verified": 4.9,
+   "physicstoday-theory-ai-existential-crisis": -2.9,
+   "politico-stubb-ai-catastrophe-6-months": 3.3,
+   "sciam-anthropic-41-proofs-verified": 4.6,
    "sciam-math-war-openai-anthropic": -0.6,
-   "sec-cloudflare-86b-mystery-ai-lab": 0.5,
-   "semafor-openai-texas-wilks-primrose": 0.1,
-   "tc-anthropic-490k-users-want-safety": -0.5,
-   "tc-artex-nemesiis-gov-hacks": 3.4,
-   "tc-google-gemini-agent-launch": 0.5,
-   "tc-oracle-resold-microsoft-gpus": 1.0
+   "sec-cloudflare-86b-mystery-ai-lab": 0.4,
+   "tc-anthropic-490k-users-want-safety": -0.4,
+   "tc-artex-nemesiis-gov-hacks": 3.2,
+   "tc-google-gemini-agent-launch": 0.4,
+   "tc-oracle-resold-microsoft-gpus": 0.8
   }
  },
  "state": {
@@ -2436,7 +2440,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:13 ET",
+   "asOf": "23:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2462,8 +2466,8 @@
      "key": "ks:KXLLM1-26DEC31",
      "q": "Best AI at the end of 2026? (Arena AI)",
      "lead": "Gemini",
-     "p": 87,
-     "chg": 0,
+     "p": 88,
+     "chg": 1,
      "src": "Kalshi",
      "url": "https://kalshi.com/markets/kxllm1",
      "v24": 48925
@@ -2482,5 +2486,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-15T04:18:00Z"
+ "next": "2026-12-15T05:18:00Z"
 }

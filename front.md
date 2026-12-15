@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 14, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 14, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 14, 2026, 22:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [OpenAI turns to CHINESE AD FIRMS to lift revenue before its IPO, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo) (Bloomberg)
 - [Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Congress circles his China chips](https://www.cnbc.com/video/2026/12/14/nvidias-jensen-huang-was-invited-to-g20-dinner-but-is-unable-to-attend-sources.html) (CNBC)
 - ['It feels like being BATTERED': Korea's call-centre workers now face AI CALLERS that never stop asking... 88.8% have had one](https://www.koreaherald.com/article/10969870) (Korea Herald)
 - [ByteDance SWITCHES OFF the AI agent on its Doubao phones... the feature they were SOLD ON](https://www.caixinglobal.com/2026-12-14/bytedance-to-shut-down-doubao-phones-ai-agent-services-102515345.html) (Caixin)
@@ -69,15 +70,15 @@ Updated Monday, December 14, 2026, 22:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), up 28 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), up 27 in 24 hours.**
 
 What moved it:
 
-- Meta's plan: buy millions of books, cut the spines, feed the AI (+8)
-- Korea's call-centre staff battered by relentless AI callers (+8)
-- Everything else (+12)
+- Meta's plan: buy millions of books, cut the spines, feed the AI (+9)
+- Korea's call-centre staff battered by relentless AI callers (+7)
+- Everything else (+11)
 
-Last 24 hours: 37 at 01:13 ET, 50 at 04:13 ET, 57 at 07:15 ET, 51 at 10:13 ET, 67 at 13:14 ET, 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET.
+Last 24 hours: 44 at 02:13 ET, 60 at 05:13 ET, 57 at 08:13 ET, 57 at 11:13 ET, 71 at 14:15 ET, 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
