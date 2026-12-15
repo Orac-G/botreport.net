@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 18:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 15, 2026, 17:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Now ALLSTATE: the insurance giant was hit by suspected 'AI-DRIVEN' cyberattacks last month, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month) (Bloomberg)
+- [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
+- [SpaceX to wall in its AI power plant, TALLER THAN THE GREAT WALL OF CHINA... to muffle the NOISE neighbours are suing over, mayor said Dec. 1](https://fortune.com/2026/12/15/spacex-plans-to-build-wall-taller-than-great-wall-of-china-around-power-plant-mississippi-dull-data-center-noise/) (Fortune)
 - [Florida SUBPOENAS META over its new AI agent... after reports of PRIVACY VIOLATIONS](https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/) (The Hill)
 - [Nvidia SWEETENS THE TERMS for US buyers... a $15.7 BILLION Oracle deal among them, sources tell Semafor](https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow) (Semafor)
 - [Pentagon orders reusable 'BOMBER' DRONES built to strike TARGET AFTER TARGET... four winners named](https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/) (DefenseScoop)
@@ -59,8 +62,6 @@ Updated Tuesday, December 15, 2026, 17:13 ET. Every headline links to the origin
 - [Dean Ball: Is Insurance the Answer?](https://www.hyperdimensional.co/p/is-insurance-the-answer) (Hyperdimensional · Opinion)
 - [Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch · Company claim)
 - [Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvidia's board lawyer as the White House REASSURED it about HUANG](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (New York Times)
-- ['A RECIPE FOR DISASTER': Lula and G20 leaders press Trump to REIN IN AI at his own resort](https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html) (AFP)
-- ['I have now VERIFIED ALL 41': MIT mathematician checks Anthropic's Claude-made proofs in Lean](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/) (Scientific American)
 
 ## Quote of the Day
 
@@ -69,15 +70,15 @@ Updated Tuesday, December 15, 2026, 17:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
-- OpenAI's AI claims it has proved Beal's conjecture (+10)
-- Trump rejects AI rules 'to protect brilliant geniuses' (+6)
-- Older stories cooling off (-12)
+- OpenAI's AI claims it has proved Beal's conjecture (+9)
+- Allstate hit by suspected AI-driven hacks, Bloomberg says (+6)
+- Older stories cooling off (-7)
 
-Last 24 hours: 67 at 17:13 ET, 63 at 20:13 ET, 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET.
+Last 24 hours: 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
