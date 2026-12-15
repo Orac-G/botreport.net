@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 15, 2026, 15:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Nvidia SWEETENS THE TERMS for US buyers... a $15.7 BILLION Oracle deal among them, sources tell Semafor](https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow) (Semafor)
 - [Pentagon orders reusable 'BOMBER' DRONES built to strike TARGET AFTER TARGET... four winners named](https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/) (DefenseScoop)
 - [Democrats from BOTH WINGS push a TAX ON AI DATA CENTRES' power use... as they take over Congress, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats) (Bloomberg)
 - [Hegseth unveils the Pentagon's 'ELITE 8' drone lines, from robot boats to undersea drones... and $4.9 BILLION for COUNTER-DRONE systems](https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/) (Breaking Defense)
@@ -67,15 +68,15 @@ Updated Tuesday, December 15, 2026, 15:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- OpenAI's AI claims it has proved Beal's conjecture (+14)
-- Anthropic: Claude ran a Russian army recruiting front's office (+8)
-- Older stories cooling off (-17)
+- OpenAI's AI claims it has proved Beal's conjecture (+10)
+- OpenAI: GPT-6 Cyber cracked NGINX flaw in every trial (+7)
+- Older stories cooling off (-14)
 
-Last 24 hours: 65 at 18:13 ET, 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET, 75 at 15:13 ET.
+Last 24 hours: 68 at 16:13 ET, 65 at 19:13 ET, 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
