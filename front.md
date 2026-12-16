@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 15, 2026, 20:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Trump says he TALKED HUANG'S SCANDAL OVER WITH XI... and warns mistreating him could send him to CHINA](https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html) (CNBC)
+- [NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill](https://www.koreaherald.com/article/10971066) (Korea Herald)
+- [Jordan Schneider: China’s New Age Conspiracy Theories and AI](https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories) (ChinaTalk · Opinion)
 - [Australian police: AI has pushed hacking to UNPRECEDENTED levels... as breaches knock out a POLICE PORTAL and Legal Aid](https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080) (ABC (Australia))
 - [TSMC picks the site for a $22.6 BILLION chip plant in TEXAS, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas) (Bloomberg)
 - [OpenAI PRIVATELY URGED CONGRESS to scrutinise US data sales to CHINESE AI firms, calling them a SECURITY THREAT, Business Insider reports](https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12) (Business Insider)
@@ -57,10 +60,7 @@ Updated Tuesday, December 15, 2026, 20:14 ET. Every headline links to the origin
 - [Vitalik Buterin wants to make Ethereum AI-PROOF: '128 bits is NOT GUARANTEED to be future-proof'](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403) (The Block)
 - [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
 - [Zvi Mowshowitz: Astra 6.3: The System Card](https://thezvi.substack.com/p/astra-63-the-system-card) (Zvi Mowshowitz · Opinion)
-- [Nvidia tells Amazon it can PAY FOR ITS CHIPS UP TO A YEAR LATE... and Meta got generous terms too, FT reports](https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d) (Financial Times)
-- [The TENANT PAYS THE LANDLORD'S JUNK-BOND INTEREST: Anthropic reportedly covers TeraWulf's $5.25 BILLION data-centre debt above 8.6%](https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project) (Bloomberg)
 - [Korea's state-backed AI won't discuss the SK CHAIRMAN'S DIVORCE in Korean... ask in English and it spells out the $706 MILLION settlement](https://www.koreaherald.com/article/10970042) (Korea Herald)
-- [Dean Ball: Is Insurance the Answer?](https://www.hyperdimensional.co/p/is-insurance-the-answer) (Hyperdimensional · Opinion)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Tuesday, December 15, 2026, 20:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 8 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 10 in 24 hours.**
 
 What moved it:
 
-- Huang admitted more affairs with foreign women, NYT says (+9)
 - OpenAI's AI claims it has proved Beal's conjecture (+8)
-- Older stories cooling off (-9)
+- Huang admitted more affairs with foreign women, NYT says (+8)
+- Older stories cooling off (-6)
 
-Last 24 hours: 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET.
+Last 24 hours: 66 at 00:13 ET, 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET, 70 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
