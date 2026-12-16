@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 16, 2026, 16:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [OpenAI STRUGGLES to fill its funding round... as investors call newly public Anthropic the SAFER BET, Fortune reports](https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/) (Fortune)
+- [Incoming Speaker Jeffries' 'AI BILL OF RIGHTS': right No. 1 is AI that CAN BE TURNED OFF](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf) (House Democratic Leader (PDF))
+- [ChatGPT's memory SAVED SENSITIVE DETAILS for more than A THIRD of users in a Bloomberg analysis... though OpenAI said it would avoid them](https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/) (Bloomberg)
 - [Lutnick's X BLITZ before he testifies: 'FAKE NEWS', swipes at Raimondo... and a lawyer who is 'NOT MY LAWYER'](https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html) (CNBC)
 - [Hidden in the Claude-made Lean proofs: 62 MORE THEOREMS the authors never announced... and an MIT checker's 480 CHECKS all pass](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) (MIT (Andrew Sutherland))
 - [Nvidia NEARS a $17 BILLION chip sale to Anthropic... with WALL STREET footing the bill, FT reports](https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e) (Financial Times)
@@ -55,10 +58,7 @@ Updated Wednesday, December 16, 2026, 16:14 ET. Every headline links to the orig
 - [NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill](https://www.koreaherald.com/article/10971066) (Korea Herald)
 - [Jordan Schneider: China’s New Age Conspiracy Theories and AI](https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories) (ChinaTalk · Opinion)
 - [Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (New York Times)
-- [Australian police: AI has pushed hacking to UNPRECEDENTED levels... as breaches knock out a POLICE PORTAL and Legal Aid](https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080) (ABC (Australia))
 - [OpenAI PRIVATELY URGED CONGRESS to scrutinise US data sales to CHINESE AI firms, calling them a SECURITY THREAT, Business Insider reports](https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12) (Business Insider)
-- [Now ALLSTATE: the insurance giant was hit by suspected 'AI-DRIVEN' cyberattacks last month, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month) (Bloomberg)
-- [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 16:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- Four states sue the AI labs to halt training new models (+9)
-- 62 unannounced theorems hide in Claude's Lean proofs (+8)
-- Older stories cooling off (-23)
+- OpenAI's round stalls as investors call Anthropic the safer bet (+9)
+- Four states sue the AI labs to halt training new models (+7)
+- Older stories cooling off (-17)
 
-Last 24 hours: 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET.
+Last 24 hours: 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
