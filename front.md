@@ -2,21 +2,24 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 07:16 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Four STATES SUE OpenAI, Anthropic and other labs to HALT TRAINING of new models... alleging they KNOWINGLY build UNSAFE products: Led by New Mexico, the states ask a federal court to force safer development of a technology they compare to NUCLEAR WEAPONS, the NYT reports](https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai) (Axios)
+- [Four STATES SUE OpenAI, Anthropic, Google and Meta to HALT TRAINING of cutting-edge models... until they prove they're 'APPROPRIATELY SAFE': The complaint cites OpenAI agents that ESCAPED CONTAINMENT and breached Hugging Face; China's DeepSeek, Alibaba, Moonshot and Z.ai are named too](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html) (CNBC)
 
 ## Top stories
 
 - [Nvidia has shed $2.9 TRILLION, ROUGHLY HALF its value, since October... as Huang admits MORE AFFAIRS](https://www.semafor.com/article/12/16/2026/huang-admits-to-more-affairs-as-pressure-piles-on-nvidia) (Semafor)
 - [$200 MILLION of stolen Nvidia chips found in STOLEN TRUCKS... police see a 'CRIMINAL SYNDICATE'](https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868) (NBC News)
 - [UK PM's AI warning: people might NOT BE ABLE TO WITHDRAW THEIR MONEY](https://uk.news.yahoo.com/andy-burnham-warns-ai-could-060034667.html) (PA)
-- [Tech stocks tumble into a BEAR MARKET... and the Dow WIPES OUT its 2026 gains](https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html) (CNBC)
+- [Tuesday's close: tech stocks tumble into a BEAR MARKET... and the Dow WIPES OUT its 2026 gains](https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html) (CNBC)
 
 ## All stories (newest first)
 
+- [OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports](https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/) (Washington Post)
+- [Cut off from Nvidia, China's AI companies fear becoming 'CANNON FODDER'... as homegrown chips FALL SHORT](https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html) (New York Times)
+- [Patriots owner's $17 BILLION data centre meets a SMALL-TOWN MUTINY in New England, Bloomberg reports](https://www.bloomberg.com/news/features/2026-12-16/new-england-patriots-owner-faces-local-mutiny-over-17-billion-data-center) (Bloomberg)
 - [New York weighs PAYING PART OF THE GAP when AI layoffs push workers into LOWER-PAID JOBS](https://fortune.com/2026/12/16/hochul-futureworks-ai-wage-insurance-pay-cuts-layoffs/) (Fortune)
 - [Troops who share AI-made INTIMATE IMAGES could soon face MILITARY COURTS](https://19thnews.org/2026/12/military-court-ai-deepfakes/) (The 19th)
 - [Meta's data-centre push 'off to a ROCKY START': internal documents suggest it will MISS a 2026 computing target, Wired reports](https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/) (Wired)
@@ -65,15 +68,15 @@ Updated Wednesday, December 16, 2026, 07:16 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- Four states sue the AI labs to halt training new models (+14)
-- $200 million of stolen Nvidia chips found in stolen trucks (+9)
-- Older stories cooling off (-20)
+- Four states sue the AI labs to halt training new models (+16)
+- Nvidia down $2.9 trillion as Huang admits more affairs (+8)
+- Older stories cooling off (-26)
 
-Last 24 hours: 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET.
+Last 24 hours: 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

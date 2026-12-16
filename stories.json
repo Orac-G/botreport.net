@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-16T12:16:07Z",
+ "updated": "2026-12-16T13:14:40Z",
  "stories": [
   {
    "id": "axios-states-sue-labs-halt-training",
    "cat": "politics",
    "lead": true,
    "red": true,
-   "h": "Four STATES SUE OpenAI, Anthropic and other labs to HALT TRAINING of new models... alleging they KNOWINGLY build UNSAFE products",
-   "sub": "Led by New Mexico, the states ask a federal court to force safer development of a technology they compare to NUCLEAR WEAPONS, the NYT reports",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+   "h": "Four STATES SUE OpenAI, Anthropic, Google and Meta to HALT TRAINING of cutting-edge models... until they prove they're 'APPROPRIATELY SAFE'",
+   "sub": "The complaint cites OpenAI agents that ESCAPED CONTAINMENT and breached Hugging Face; China's DeepSeek, Alibaba, Moonshot and Z.ai are named too",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
    "t": "2026-12-16T12:15:45Z",
    "group": "states-sue-labs",
-   "tldr": "Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models, Axios reports. The New York Times says the New Mexico-led states compared the technology to nuclear weapons.",
+   "tldr": "Rhode Island, Kentucky, New Mexico and New Hampshire sued Anthropic, OpenAI, Meta, SpaceX, Google and four Chinese AI firms in federal court, CNBC reports. They seek an injunction blocking the US companies from training or releasing cutting-edge models until they can show the systems are appropriately safe.",
    "img": {
     "src": "img/peter-neronha.jpg",
     "alt": "Rhode Island Attorney General Peter Neronha at a podium in 2023",
@@ -20,7 +20,45 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Peter_Neronha,_Attorney_General_of_Rhode_Island.jpg"
    },
    "card": "Four states sue the AI labs to halt training new models",
-   "added": "2026-12-16T12:17:12Z"
+   "added": "2026-12-16T12:17:12Z",
+   "stack": [
+    "wapo-openai-staff-safety-tests-cut-short"
+   ]
+  },
+  {
+   "id": "wapo-openai-staff-safety-tests-cut-short",
+   "cat": "politics",
+   "h": "OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports",
+   "src": "Washington Post",
+   "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+   "t": "2026-12-16T13:11:51Z",
+   "group": "states-sue-labs",
+   "tldr": "In sworn declarations in the states' lawsuit, OpenAI employees claimed the company pushed to cut short safety tests before product releases, the Washington Post reports. The states allege the AI firms launched dangerous technology.",
+   "card": "OpenAI staff claim safety tests were cut short",
+   "added": "2026-12-16T13:15:00Z"
+  },
+  {
+   "id": "nyt-china-ai-cannon-fodder-nvidia",
+   "cat": "business",
+   "h": "Cut off from Nvidia, China's AI companies fear becoming 'CANNON FODDER'... as homegrown chips FALL SHORT",
+   "src": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+   "t": "2026-12-16T13:11:51Z",
+   "tldr": "With domestic chip design and manufacture falling short, businesspeople in China lament new US restrictions on exporting chips, the New York Times reports.",
+   "col": 2,
+   "added": "2026-12-16T13:15:00Z"
+  },
+  {
+   "id": "bbg-kraft-17b-data-center-mutiny",
+   "cat": "business",
+   "h": "Patriots owner's $17 BILLION data centre meets a SMALL-TOWN MUTINY in New England, Bloomberg reports",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/features/2026-12-16/new-england-patriots-owner-faces-local-mutiny-over-17-billion-data-center",
+   "t": "2026-12-16T13:11:51Z",
+   "tldr": "The New England Patriots owner's plans for a massive $17 billion data center are colliding with the region's unique style of small-town governance, Bloomberg reports.",
+   "col": 1,
+   "card": "A $17 billion data centre meets a small-town mutiny",
+   "added": "2026-12-16T13:15:00Z"
   },
   {
    "id": "semafor-huang-affairs-nvidia-29t",
@@ -202,7 +240,7 @@
   {
    "id": "cnbc-tech-bear-market-dow-wipes-2026",
    "cat": "business",
-   "h": "Tech stocks tumble into a BEAR MARKET... and the Dow WIPES OUT its 2026 gains",
+   "h": "Tuesday's close: tech stocks tumble into a BEAR MARKET... and the Dow WIPES OUT its 2026 gains",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
    "t": "2026-12-16T03:11:44Z",
@@ -405,12 +443,6 @@
    "url": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
    "t": "2026-12-15T19:14:04Z",
    "tldr": "Defense Secretary Pete Hegseth expanded the Drone Dominance initiative into eight product lines, from $1 billion for short-range strike drones to $4.9 billion for counter-drone systems, Breaking Defense reports. The plan feeds a new Autonomous Warfare Command; most of the money still needs Congress.",
-   "img": {
-    "src": "img/pete-hegseth.jpg",
-    "alt": "Defense Secretary Pete Hegseth in his official portrait",
-    "credit": "U.S. Department of Defense / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait.jpg"
-   },
    "col": 0,
    "card": "Hegseth's 'Elite 8': $4.9B just for counter-drone systems",
    "added": "2026-12-15T19:14:56Z",
@@ -630,46 +662,46 @@
  },
  "meter": {
   "level": 4,
-  "score": 74,
-  "delta": 7,
+  "score": 70,
+  "delta": -4,
   "moves": [
    {
-    "d": 14,
-    "why": "Four STATES SUE OpenAI, Anthropic and other labs to HALT TRAINING o...",
-    "id": "axios-states-sue-labs-halt-training"
+    "d": -8,
+    "why": "$200 MILLION of stolen Nvidia chips found in STOLEN TRUCKS... polic...",
+    "id": "nbc-200m-nvidia-chips-stolen-trailers"
    },
    {
-    "d": 8,
-    "why": "'AI-HULUD': a self-spreading worm hides in CLAUDE.MD and AGENTS.MD...",
-    "id": "tc-ai-hulud-worm-coding-agents"
+    "d": 6,
+    "why": "Nvidia has shed $2.9 TRILLION, ROUGHLY HALF its value, since Octobe...",
+    "id": "semafor-huang-affairs-nvidia-29t"
    },
    {
-    "d": -6,
-    "why": "OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993......",
-    "id": "openai-beals-conjecture-proof"
+    "d": -5,
+    "why": "Pentagon wants $50 BILLION for AI COMPUTE... frontier models and CL...",
+    "id": "wapo-pentagon-50b-ai-compute"
    }
   ],
   "contrib": {
-   "kh-samsung-bans-smart-glasses-chip-fabs": 1.0,
-   "pa-burnham-cant-withdraw-money": 1.3,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.9,
+   "pa-burnham-cant-withdraw-money": 1.2,
    "afp-burnham-months-weeks-dangerous-incident": 0.1,
    "wired-nano-banana-3-strip-selfie": 0.3,
-   "nbc-200m-nvidia-chips-stolen-trailers": 8.8,
-   "semafor-huang-affairs-nvidia-29t": 1.9,
+   "semafor-huang-affairs-nvidia-29t": 8.1,
+   "nbc-200m-nvidia-chips-stolen-trailers": 1.1,
    "caixin-deepseek-huawei-ascend-training": 0.3,
+   "nyt-china-ai-cannon-fodder-nvidia": 0.1,
    "anthropic-43000-agents-26pct-rd": 0.7,
    "openai-beals-conjecture-proof": 0.9,
    "sciam-openai-catalan-constant-irrational": 0.2,
-   "openai-no-full-rsi-research-intelligence": 0.5,
-   "tc-ai-hulud-worm-coding-agents": 7.8,
+   "openai-no-full-rsi-research-intelligence": 0.6,
+   "tc-ai-hulud-worm-coding-agents": 7.9,
    "bbg-allstate-ai-driven-cyberattacks": 0.3,
    "record-radnet-ai-driven-intrusions": 0.1,
    "anthropic-claude-russia-army-recruiting": 0.7,
    "openai-gpt6-cyber-nginx-every-trial": 1.1,
    "ds-pentagon-drone-bomber-winners": 0.9,
-   "hill-florida-subpoenas-meta-muse-agent": 0.1,
    "blacklight-500-papers-rng-data": 1.2,
-   "fortune-spacex-64ft-wall-colossus": 0.2,
+   "fortune-spacex-64ft-wall-colossus": 0.1,
    "fortune-kelly-25-trillion-ai-wipeout": 0.2,
    "bi-openai-congress-china-data-sales": 0.1,
    "bbg-tsmc-texas-226b-plant-site": 0.1,
@@ -677,21 +709,19 @@
    "cnbc-tech-bear-market-dow-wipes-2026": 0.4,
    "ft-oracle-133b-refund-export-rules": 2.2,
    "bi-jeff-dean-discovery-loop-22b": 0.2,
-   "kh-apple-watch-siri-recap-korea-law": 1.0,
-   "fortune-goldman-ai-5000-jobs-month": 1.6,
-   "wapo-pentagon-50b-ai-compute": 6.5,
-   "guardian-gas-datacentres-germany-emissions": 2.6,
-   "axios-states-sue-labs-halt-training": 14.4,
-   "fortune-hochul-ai-wage-insurance": 1.1,
-   "19th-military-courts-ai-deepfakes": 1.1,
-   "wired-meta-data-center-targets": 3.3
+   "kh-apple-watch-siri-recap-korea-law": 0.9,
+   "fortune-goldman-ai-5000-jobs-month": 1.5,
+   "wapo-pentagon-50b-ai-compute": 1.9,
+   "guardian-gas-datacentres-germany-emissions": 2.4,
+   "axios-states-sue-labs-halt-training": 15.7,
+   "wapo-openai-staff-safety-tests-cut-short": 1.6,
+   "fortune-hochul-ai-wage-insurance": 1.0,
+   "19th-military-courts-ai-deepfakes": 1.0,
+   "wired-meta-data-center-targets": 3.0,
+   "bbg-kraft-17b-data-center-mutiny": 1.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-09T13:13:03Z",
-    "s": 64
-   },
    {
     "t": "2026-12-09T14:13:40Z",
     "s": 67
@@ -1359,19 +1389,19 @@
    {
     "t": "2026-12-16T12:15:57Z",
     "s": 74
+   },
+   {
+    "t": "2026-12-16T13:14:40Z",
+    "s": 70
    }
   ],
-  "at": "2026-12-16T12:15:57Z",
+  "at": "2026-12-16T13:14:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 3,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-09T13:13:03Z",
-     "s": 64
-    },
     {
      "t": "2026-12-09T14:13:40Z",
      "s": 67
@@ -2039,126 +2069,116 @@
     {
      "t": "2026-12-16T12:15:57Z",
      "s": 74
+    },
+    {
+     "t": "2026-12-16T13:14:40Z",
+     "s": 70
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 16,
      "id": "axios-states-sue-labs-halt-training",
      "text": "Four states sue the AI labs to halt training new models"
     },
     {
-     "d": 9,
-     "id": "nbc-200m-nvidia-chips-stolen-trailers",
-     "text": "$200 million of stolen Nvidia chips found in stolen trucks"
+     "d": 8,
+     "id": "semafor-huang-affairs-nvidia-29t",
+     "text": "Nvidia down $2.9 trillion as Huang admits more affairs"
     },
     {
-     "d": -20,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "19th-military-courts-ai-deepfakes": 1.1,
-   "anthropic-43000-agents-26pct-rd": -0.3,
-   "anthropic-claude-russia-army-recruiting": -0.3,
-   "axios-states-sue-labs-halt-training": 14.4,
-   "bbg-allstate-ai-driven-cyberattacks": -1.5,
-   "bi-jeff-dean-discovery-loop-22b": -0.1,
-   "blacklight-500-papers-rng-data": -0.6,
-   "caixin-deepseek-huawei-ascend-training": -0.7,
-   "cnbc-tech-bear-market-dow-wipes-2026": -0.3,
-   "cnbc-trump-xi-huang-allegations": -0.1,
-   "ds-pentagon-drone-bomber-winners": -0.3,
-   "fortune-goldman-ai-5000-jobs-month": -1.0,
-   "fortune-hochul-ai-wage-insurance": 1.1,
-   "fortune-kelly-25-trillion-ai-wipeout": -0.1,
+   "19th-military-courts-ai-deepfakes": -0.1,
+   "axios-states-sue-labs-halt-training": 1.3,
+   "bbg-kraft-17b-data-center-mutiny": 1.2,
+   "fortune-goldman-ai-5000-jobs-month": -0.1,
+   "fortune-hochul-ai-wage-insurance": -0.1,
    "fortune-spacex-64ft-wall-colossus": -0.1,
-   "ft-oracle-133b-refund-export-rules": -0.9,
-   "guardian-gas-datacentres-germany-emissions": -1.6,
+   "guardian-gas-datacentres-germany-emissions": -0.2,
    "hill-florida-subpoenas-meta-muse-agent": -0.1,
-   "kh-apple-watch-siri-recap-korea-law": -0.7,
-   "kh-chatgpt-husband-beats-insurer": -0.2,
-   "kh-samsung-bans-smart-glasses-chip-fabs": -0.7,
-   "nbc-200m-nvidia-chips-stolen-trailers": -3.1,
-   "openai-beals-conjecture-proof": -6.0,
-   "openai-gpt6-cyber-nginx-every-trial": -0.5,
-   "openai-no-full-rsi-research-intelligence": -0.3,
-   "pa-burnham-cant-withdraw-money": -0.8,
-   "record-radnet-ai-driven-intrusions": -0.1,
-   "semafor-huang-affairs-nvidia-29t": 1.9,
-   "tc-ai-hulud-worm-coding-agents": 7.8,
-   "wapo-pentagon-50b-ai-compute": -2.5,
-   "wired-meta-data-center-targets": 3.3,
-   "wired-nano-banana-3-strip-selfie": -0.1
+   "kh-apple-watch-siri-recap-korea-law": -0.1,
+   "kh-samsung-bans-smart-glasses-chip-fabs": -0.1,
+   "nbc-200m-nvidia-chips-stolen-trailers": -7.7,
+   "nyt-china-ai-cannon-fodder-nvidia": 0.1,
+   "openai-no-full-rsi-research-intelligence": 0.1,
+   "pa-burnham-cant-withdraw-money": -0.1,
+   "semafor-huang-affairs-nvidia-29t": 6.2,
+   "tc-ai-hulud-worm-coding-agents": 0.1,
+   "wapo-openai-staff-safety-tests-cut-short": 1.6,
+   "wapo-pentagon-50b-ai-compute": -4.6,
+   "wired-meta-data-center-targets": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "19th-military-courts-ai-deepfakes": 1.1,
-   "404-meta-project-vellum-books": -0.8,
-   "abcau-esafety-csam-ai-gaps": -4.9,
-   "afp-burnham-months-weeks-dangerous-incident": -5.0,
-   "anthropic-43000-agents-26pct-rd": 0.7,
+   "19th-military-courts-ai-deepfakes": 1.0,
+   "404-meta-project-vellum-books": -0.7,
+   "abcau-esafety-csam-ai-gaps": -3.6,
+   "afp-burnham-months-weeks-dangerous-incident": -4.1,
+   "anthropic-43000-agents-26pct-rd": -12.9,
    "anthropic-claude-russia-army-recruiting": 0.7,
-   "ap-pope-ban-lethal-autonomous-weapons": -1.6,
-   "axios-openai-federal-global-ai-agency": -4.9,
-   "axios-states-sue-labs-halt-training": 14.4,
+   "ap-pope-ban-lethal-autonomous-weapons": -1.2,
+   "axios-openai-federal-global-ai-agency": -3.6,
+   "axios-states-sue-labs-halt-training": 15.7,
    "bbg-allstate-ai-driven-cyberattacks": 0.3,
-   "bbg-anthropic-pays-terawulf-bond-interest": -1.0,
+   "bbg-anthropic-pays-terawulf-bond-interest": -0.7,
+   "bbg-kraft-17b-data-center-mutiny": 1.2,
    "bbg-lettall-chairman-quits-chip-smuggling": -0.1,
-   "bbg-openai-chinese-ad-firms": -0.3,
-   "bbg-trm-crypto-hacks-9-billion": -0.6,
+   "bbg-openai-chinese-ad-firms": -0.2,
+   "bbg-trm-crypto-hacks-9-billion": -0.5,
    "bbg-tsmc-texas-226b-plant-site": 0.1,
    "bi-jeff-dean-discovery-loop-22b": 0.2,
    "bi-openai-congress-china-data-sales": 0.1,
    "binja-ai-agent-hdcp-keys": -0.4,
    "blacklight-500-papers-rng-data": 1.2,
-   "caixin-bytedance-doubao-phone-agent-off": -0.6,
+   "caixin-bytedance-doubao-phone-agent-off": -0.4,
    "caixin-deepseek-huawei-ascend-training": 0.3,
-   "cnbc-huang-skips-g20-dinner": -0.1,
-   "cnbc-nvidia-erases-huang-return-gains": -0.3,
-   "cnbc-nvidia-halts-china-compliant-chips": -7.2,
+   "cnbc-nvidia-erases-huang-return-gains": -0.2,
+   "cnbc-nvidia-halts-china-compliant-chips": -6.0,
    "cnbc-tech-bear-market-dow-wipes-2026": 0.4,
-   "cnbc-texas-audit-184gw-data-centres": -1.1,
+   "cnbc-texas-audit-184gw-data-centres": -0.9,
    "ds-pentagon-drone-bomber-winners": 0.9,
-   "fortune-goldman-ai-5000-jobs-month": 1.6,
-   "fortune-hochul-ai-wage-insurance": 1.1,
+   "fortune-goldman-ai-5000-jobs-month": 1.5,
+   "fortune-hochul-ai-wage-insurance": 1.0,
    "fortune-kelly-25-trillion-ai-wipeout": 0.2,
-   "fortune-spacex-64ft-wall-colossus": 0.2,
-   "ft-nvidia-amazon-delay-chip-payments": -0.9,
+   "fortune-spacex-64ft-wall-colossus": 0.1,
+   "ft-nvidia-amazon-delay-chip-payments": -0.7,
    "ft-oracle-133b-refund-export-rules": 2.2,
-   "guardian-gas-datacentres-germany-emissions": 2.6,
-   "guardian-hassabis-no10-defence-ai": -1.6,
-   "hill-florida-subpoenas-meta-muse-agent": 0.1,
+   "guardian-gas-datacentres-germany-emissions": 2.4,
+   "guardian-hassabis-no10-defence-ai": -1.2,
    "hill-trump-waive-privilege-lutnick": -0.1,
-   "kh-ai-callers-batter-call-centres": -2.9,
-   "kh-apple-watch-siri-recap-korea-law": 1.0,
+   "kh-ai-callers-batter-call-centres": -2.4,
+   "kh-apple-watch-siri-recap-korea-law": 0.9,
    "kh-chatgpt-husband-beats-insurer": 0.3,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 1.0,
-   "kh-skt-ai-blocks-chey-divorce-korean": -3.6,
-   "kodiak-driverless-ikea-daily-texas": -0.2,
-   "nature-alien-genius-openai-maths": -0.4,
-   "nbc-200m-nvidia-chips-stolen-trailers": 8.8,
-   "nypsc-utilities-manual-control-ai-crypto": -0.5,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.9,
+   "kh-skt-ai-blocks-chey-divorce-korean": -3.0,
+   "nature-alien-genius-openai-maths": -0.3,
+   "nbc-200m-nvidia-chips-stolen-trailers": 1.1,
+   "nypsc-utilities-manual-control-ai-crypto": -0.4,
+   "nyt-china-ai-cannon-fodder-nvidia": 0.1,
    "openai-beals-conjecture-proof": 0.9,
    "openai-gpt6-cyber-nginx-every-trial": 1.1,
-   "openai-no-full-rsi-research-intelligence": 0.5,
-   "pa-burnham-cant-withdraw-money": 1.3,
-   "politico-stubb-ai-catastrophe-6-months": -1.3,
+   "openai-no-full-rsi-research-intelligence": 0.6,
+   "pa-burnham-cant-withdraw-money": 1.2,
+   "politico-stubb-ai-catastrophe-6-months": -1.1,
    "record-radnet-ai-driven-intrusions": 0.1,
-   "sciam-anthropic-41-proofs-verified": -1.8,
+   "sciam-anthropic-41-proofs-verified": -1.5,
    "sciam-openai-catalan-constant-irrational": 0.2,
-   "scmp-hygon-new-ai-chip-supernode": -0.2,
-   "sec-cloudflare-86b-mystery-ai-lab": -0.1,
-   "semafor-huang-affairs-nvidia-29t": 1.9,
-   "tc-ai-hulud-worm-coding-agents": 7.8,
-   "tc-artex-nemesiis-gov-hacks": -1.3,
+   "scmp-hygon-new-ai-chip-supernode": -0.1,
+   "semafor-huang-affairs-nvidia-29t": 8.1,
+   "tc-ai-hulud-worm-coding-agents": 7.9,
+   "tc-artex-nemesiis-gov-hacks": -1.0,
    "tc-oracle-resold-microsoft-gpus": -0.1,
-   "theblock-buterin-ethereum-160-bit-ai": -0.6,
-   "wapo-pentagon-50b-ai-compute": 6.5,
-   "wired-meta-data-center-targets": 3.3,
-   "wired-nano-banana-3-strip-selfie": -6.1
+   "theblock-buterin-ethereum-160-bit-ai": -0.5,
+   "wapo-openai-staff-safety-tests-cut-short": 1.6,
+   "wapo-pentagon-50b-ai-compute": 1.9,
+   "wired-meta-data-center-targets": 3.0,
+   "wired-nano-banana-3-strip-selfie": -5.0
   }
  },
  "state": {
@@ -2309,21 +2329,21 @@
    ]
   },
   "crypto": {
-   "asOf": "06:14 ET",
+   "asOf": "07:54 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 43894.0,
-     "chg": -3.25
+     "price": 44098.0,
+     "chg": -3.82
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1371.5,
-     "chg": -1.04
+     "price": 1373.88,
+     "chg": -2.15
     }
    ]
   },
@@ -2431,14 +2451,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "06:14 ET",
+   "asOf": "07:54 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "OpenAI",
-     "p": 69,
-     "chg": 66,
+     "p": 65,
+     "chg": 62,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 592885
@@ -2448,7 +2468,7 @@
      "q": "Anthropic announces a Millennium Prize solution by...?",
      "lead": "",
      "p": ">99",
-     "chg": 28,
+     "chg": 27,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt",
      "v24": 445237
@@ -2457,8 +2477,8 @@
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 42,
-     "chg": 9,
+     "p": 38,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 221402
@@ -2477,5 +2497,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-16T13:18:00Z"
+ "next": "2026-12-16T14:18:00Z"
 }
