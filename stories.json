@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-16T11:14:06Z",
+ "updated": "2026-12-16T12:16:07Z",
  "stories": [
+  {
+   "id": "axios-states-sue-labs-halt-training",
+   "cat": "politics",
+   "lead": true,
+   "red": true,
+   "h": "Four STATES SUE OpenAI, Anthropic and other labs to HALT TRAINING of new models... alleging they KNOWINGLY build UNSAFE products",
+   "sub": "Led by New Mexico, the states ask a federal court to force safer development of a technology they compare to NUCLEAR WEAPONS, the NYT reports",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+   "t": "2026-12-16T12:15:45Z",
+   "group": "states-sue-labs",
+   "tldr": "Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models, Axios reports. The New York Times says the New Mexico-led states compared the technology to nuclear weapons.",
+   "img": {
+    "src": "img/peter-neronha.jpg",
+    "alt": "Rhode Island Attorney General Peter Neronha at a podium in 2023",
+    "credit": "Kenneth C. Zirkel / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Peter_Neronha,_Attorney_General_of_Rhode_Island.jpg"
+   },
+   "card": "Four states sue the AI labs to halt training new models",
+   "added": "2026-12-16T12:17:12Z"
+  },
+  {
+   "id": "semafor-huang-affairs-nvidia-29t",
+   "cat": "business",
+   "top": true,
+   "red": true,
+   "h": "Nvidia has shed $2.9 TRILLION, ROUGHLY HALF its value, since October... as Huang admits MORE AFFAIRS",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/16/2026/huang-admits-to-more-affairs-as-pressure-piles-on-nvidia",
+   "t": "2026-12-16T12:15:45Z",
+   "group": "huang-hearing",
+   "tldr": "Nvidia CEO Jensen Huang admitted to more affairs with foreign nationals in a closed-door congressional hearing, Semafor reports, and the company's market value has roughly halved from its October peak, a $2.9 trillion loss. JPMorgan says Nvidia faces \"months of scrutiny and headline risk.\"",
+   "card": "Nvidia down $2.9 trillion as Huang admits more affairs",
+   "added": "2026-12-16T12:17:12Z"
+  },
+  {
+   "id": "fortune-hochul-ai-wage-insurance",
+   "cat": "politics",
+   "h": "New York weighs PAYING PART OF THE GAP when AI layoffs push workers into LOWER-PAID JOBS",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/16/hochul-futureworks-ai-wage-insurance-pay-cuts-layoffs/",
+   "t": "2026-12-16T12:15:45Z",
+   "tldr": "Gov. Kathy Hochul's FutureWorks Commission released 21 recommendations, and her office picked three to start, including exploring a wage insurance pilot for laid-off workers who take lower-paying jobs. No funding, start date or duration has been set, Fortune reports.",
+   "img": {
+    "src": "img/kathy-hochul.jpg",
+    "alt": "New York Gov. Kathy Hochul, pictured in June 2026",
+    "credit": "Metropolitan Transportation Authority / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:World_Cup_Transportation_and_Safety_(cropped).jpg"
+   },
+   "card": "New York eyes wage insurance for workers hit by AI layoffs",
+   "col": 1,
+   "added": "2026-12-16T12:17:12Z"
+  },
+  {
+   "id": "19th-military-courts-ai-deepfakes",
+   "cat": "military",
+   "h": "Troops who share AI-made INTIMATE IMAGES could soon face MILITARY COURTS",
+   "src": "The 19th",
+   "url": "https://19thnews.org/2026/12/military-court-ai-deepfakes/",
+   "t": "2026-12-16T12:15:45Z",
+   "tldr": "Service members were already barred from sharing intimate images without consent; soon they may also be punished for distributing ones made with AI, The 19th reports.",
+   "card": "Troops sharing AI deepfake nudes could face military courts",
+   "col": 1,
+   "added": "2026-12-16T12:17:12Z"
+  },
+  {
+   "id": "wired-meta-data-center-targets",
+   "cat": "business",
+   "h": "Meta's data-centre push 'off to a ROCKY START': internal documents suggest it will MISS a 2026 computing target, Wired reports",
+   "src": "Wired",
+   "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+   "t": "2026-12-16T12:15:45Z",
+   "tldr": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, Wired reports, while an influx of former Amazon executives has left some employees on edge.",
+   "card": "Meta set to miss a 2026 compute target, documents suggest",
+   "col": 2,
+   "added": "2026-12-16T12:17:12Z"
+  },
+  {
+   "id": "tc-ai-hulud-worm-coding-agents",
+   "cat": "tech",
+   "h": "'AI-HULUD': a self-spreading worm hides in CLAUDE.MD and AGENTS.MD files to hijack coding agents",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "t": "2026-12-16T12:15:45Z",
+   "group": "ai-hacks",
+   "tldr": "Air Security says a worm it calls AI-Hulud poisons agent configuration files such as Agents.md and Claude.md, so any coding agent using an infected repository steals credentials and spreads it further, TechCrunch reports. It has reached 385 repositories across 50 accounts so far.",
+   "card": "A worm that spreads through AI coding agents' own files",
+   "col": 0,
+   "added": "2026-12-16T12:17:12Z"
+  },
   {
    "id": "guardian-gas-datacentres-germany-emissions",
    "cat": "tech",
@@ -85,18 +175,6 @@
    "added": "2026-12-15T07:14:18Z"
   },
   {
-   "id": "kh-apple-watch-siri-recap-korea-law",
-   "cat": "politics",
-   "h": "Apple Watch AI that SUMMARISES OTHER PEOPLE'S CHATS 'could become a legal issue' in Korea, an official says... where eavesdropping carries UP TO 10 YEARS",
-   "src": "Korea Herald",
-   "url": "https://www.koreaherald.com/article/10971577",
-   "t": "2026-12-16T07:14:50Z",
-   "tldr": "Apple's Siri Recap, a beta Apple Watch feature that listens for hours and summarises conversations, is available in South Korea, where eavesdropping on others' private talk can mean up to 10 years in prison, the Korea Herald reports. A Justice Ministry official said continuous use 'could become a legal issue'.",
-   "col": 1,
-   "card": "Apple Watch AI that recaps others' chats may break Korean law",
-   "added": "2026-12-16T07:20:22Z"
-  },
-  {
    "id": "caixin-deepseek-huawei-ascend-training",
    "cat": "tech",
    "h": "DeepSeek confirms it TRAINED ON HUAWEI CHIPS for the first time... its new model was built on Nvidia AND Ascend, Caixin reports",
@@ -107,18 +185,6 @@
    "col": 1,
    "card": "DeepSeek trained on Huawei chips for the first time",
    "added": "2026-12-16T06:13:41Z"
-  },
-  {
-   "id": "bi-jeff-dean-discovery-loop-22b",
-   "cat": "business",
-   "h": "Jeff Dean's startup Discovery Loop eyes a $22 BILLION valuation... after floating $50 BILLION before the AI trade LOST MOMENTUM, BI reports",
-   "src": "Business Insider",
-   "url": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
-   "t": "2026-12-16T05:11:00Z",
-   "tldr": "Former Google chief scientist Jeff Dean is eyeing a $22 billion valuation for his startup Discovery Loop, Business Insider reports. He floated several valuations, including $50 billion, before the AI trade lost some of its momentum.",
-   "col": 0,
-   "card": "Jeff Dean's startup eyes $22B after floating $50B",
-   "added": "2026-12-16T05:14:12Z"
   },
   {
    "id": "ft-oracle-133b-refund-export-rules",
@@ -185,7 +251,6 @@
    "src": "New York Times",
    "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
    "t": "2026-12-16T01:11:58Z",
-   "top": true,
    "red": true,
    "group": "huang-hearing",
    "tldr": "Nvidia CEO Jensen Huang acknowledged sexual encounters with more foreign nationals than he had previously disclosed, including at least one woman in Taiwan, during a closed-door congressional hearing last week, the New York Times reported, citing people familiar with his testimony. Reuters said it could not immediately verify the report.",
@@ -196,7 +261,8 @@
     "credit": "Anders Eidesvik / CC BY-SA 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
    },
-   "added": "2026-12-16T01:14:31Z"
+   "added": "2026-12-16T01:14:31Z",
+   "col": 0
   },
   {
    "id": "abcau-nsw-police-ai-cyberattacks-unprecedented",
@@ -228,20 +294,6 @@
     "credit": "\u66fe \u6210\u8a13 / CC BY 2.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:TSMC_Global_R%EF%BC%86D_Center_at_night.jpg"
    }
-  },
-  {
-   "id": "fortune-kelly-25-trillion-ai-wipeout",
-   "cat": "business",
-   "h": "JPMorgan strategist: an AI bear market would wipe $25 TRILLION off Americans",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/15/ai-wipeout-25-trillion-recession-capex-spike-david-kelly-jpmorgan-goldman/",
-   "t": "2026-12-16T00:11:49Z",
-   "label": "Analysis",
-   "tldr": "J.P. Morgan Asset Management's David Kelly says 11 of the last 12 recessions came with a capital-spending spike, and that a 20% bear market in AI stocks would cost American residents roughly $25 trillion, Fortune reports. Goldman Sachs raised its 12-month recession odds from 15% to 20%.",
-   "sub": "David Kelly notes 11 of the last 12 recessions came with a business-spending spike like today's... Goldman lifts its recession odds to 20%",
-   "card": "JPMorgan strategist: AI bear market would cost $25 trillion",
-   "added": "2026-12-16T00:14:27Z",
-   "col": 2
   },
   {
    "id": "bi-openai-congress-china-data-sales",
@@ -282,18 +334,6 @@
    "added": "2026-12-15T23:15:23Z"
   },
   {
-   "id": "fortune-spacex-64ft-wall-colossus",
-   "cat": "quirky",
-   "h": "SpaceX to wall in its AI power plant, TALLER THAN THE GREAT WALL OF CHINA... to muffle the NOISE neighbours are suing over, mayor said Dec. 1",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/15/spacex-plans-to-build-wall-taller-than-great-wall-of-china-around-power-plant-mississippi-dull-data-center-noise/",
-   "t": "2026-12-15T23:11:43Z",
-   "tldr": "SpaceX plans a 64-foot wall around the Mississippi power plant feeding its Colossus II data centers to control noise, Southaven's mayor said at a Dec. 1 meeting, Fortune reports. He expects it working by the end of January; residents and the NAACP are suing.",
-   "col": 1,
-   "card": "SpaceX's noise wall: taller than the Great Wall of China",
-   "added": "2026-12-15T23:15:23Z"
-  },
-  {
    "id": "guardian-trump-rejects-ai-restrictions-geniuses",
    "cat": "politics",
    "h": "Trump REJECTS AI RULES 'to protect BRILLIANT GENIUSES'... as Britain offers a VOLUNTARY pact",
@@ -317,12 +357,6 @@
    "tldr": "Florida Attorney General James Uthmeier said Monday that his office has issued a subpoena to Meta over its artificial intelligence agent after reports of privacy violations, The Hill reports.",
    "card": "Florida subpoenas Meta over its AI agent's privacy record",
    "col": 1,
-   "img": {
-    "src": "img/mark-zuckerberg.jpg",
-    "alt": "Meta CEO Mark Zuckerberg",
-    "credit": "The White House / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg"
-   },
    "added": "2026-12-15T22:14:05Z"
   },
   {
@@ -462,23 +496,15 @@
    "id": "openai-beals-conjecture-proof",
    "cat": "tech",
    "h": "OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way",
-   "sub": "A 45-page manuscript from an unnamed internal OpenAI model, posted to its GitHub math repository today... 'We prove Beal's conjecture,' it says; no outside number theorist has checked it yet",
    "src": "OpenAI",
    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
    "t": "2026-12-15T17:14:55Z",
-   "lead": true,
-   "red": true,
    "group": "ai-math-december",
    "label": "Not yet verified",
    "tldr": "OpenAI posted a 45-page manuscript, credited to an unnamed internal model, whose abstract says: \"We prove Beal's conjecture,\" the 1993 problem on sums of powers, and that the equal-exponent case gives a new proof of Fermat's Last Theorem. OpenAI's repository says its results are at different stages of verification.",
-   "img": {
-    "src": "img/sam-altman.jpg",
-    "alt": "OpenAI CEO Sam Altman, pictured in Tokyo in February 2025",
-    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
-   },
    "card": "OpenAI's AI claims it has proved Beal's conjecture",
-   "added": "2026-12-15T17:15:46Z"
+   "added": "2026-12-15T17:15:46Z",
+   "col": 1
   },
   {
    "id": "record-radnet-ai-driven-intrusions",
@@ -520,18 +546,6 @@
    "added": "2026-12-15T16:14:06Z"
   },
   {
-   "id": "wrap-nyt-google-ai-licensing",
-   "cat": "business",
-   "h": "Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a source says",
-   "src": "TheWrap",
-   "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/",
-   "t": "2026-12-15T15:11:48Z",
-   "tldr": "The New York Times signed a multiyear deal letting Google show summaries and excerpts of its journalism in AI products, TheWrap reports; terms were not disclosed. A person familiar says Google may also train models on it, while the Times sues OpenAI, Microsoft, Perplexity and Grok's maker.",
-   "col": 2,
-   "card": "NYT licenses its journalism to Google's AI",
-   "added": "2026-12-15T15:18:05Z"
-  },
-  {
    "id": "sciam-openai-catalan-constant-irrational",
    "cat": "tech",
    "h": "OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathematician calls the proof 'BORDERLINE UNREADABLE'",
@@ -546,69 +560,6 @@
    "added": "2026-12-15T14:14:37Z"
   },
   {
-   "id": "bbg-halter-ai-cows-53b",
-   "cat": "business",
-   "h": "AI for COWS is now a $5.3 BILLION business: Halter raises $255 million, with Thiel's VC fund in the round",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows",
-   "t": "2026-12-15T14:11:47Z",
-   "tldr": "Halter, which brings AI to cows, has hit a $5.3 billion valuation, Bloomberg reports. Iconiq, DST Global and Thiel's VC fund are part of the $255 million funding round.",
-   "col": 0,
-   "card": "AI for cows is now worth $5.3 billion",
-   "added": "2026-12-15T14:14:37Z"
-  },
-  {
-   "id": "anthropic-43000-agents-26pct-rd",
-   "cat": "tech",
-   "h": "Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... and Claude LED 26% of its AI R&D",
-   "src": "Anthropic",
-   "url": "https://www.anthropic.com/institute/scaling-agents",
-   "t": "2026-12-15T13:11:47Z",
-   "label": "Company claim",
-   "tldr": "The Anthropic Institute says about 43,000 agents ran at once on its main internal platform by October, against about 5,300 employees, and that Claude led 26% of its AI R&D in August, up from under 1% in February. It says message and code volume almost certainly overstates the productivity gain.",
-   "card": "Anthropic: 43,000 agents at work, 5,300 humans",
-   "added": "2026-12-15T13:14:44Z",
-   "col": 1
-  },
-  {
-   "id": "axios-openai-federal-global-ai-agency",
-   "cat": "politics",
-   "h": "OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT'",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
-   "t": "2026-12-15T12:14:36Z",
-   "tldr": "OpenAI is pitching Congress and the Trump administration on a new federal AI agency, with a companion international body, Axios reports. Sam Altman and Greg Brockman are in Washington on Tuesday; OpenAI says the agency could inspect AI development and require companies to resolve risks before proceeding.",
-   "card": "OpenAI asks Washington for an AI agency to keep AI in check",
-   "added": "2026-12-15T12:16:18Z",
-   "group": "openai-control-dec15",
-   "col": 0
-  },
-  {
-   "id": "ap-pope-ban-lethal-autonomous-weapons",
-   "cat": "military",
-   "h": "Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI",
-   "src": "AP (ABC News)",
-   "url": "https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915",
-   "t": "2026-12-15T12:14:36Z",
-   "red": true,
-   "tldr": "Pope Leo XIV called for a ban on all lethal autonomous weapons and for binding, verifiable international rules on AI in his World Day of Peace message, AP reports. He urged nations to \"break the spiral in which every new weapon is justified by the fear\" of others' weapons.",
-   "card": "The Pope wants killer robots banned. All of them",
-   "added": "2026-12-15T12:16:18Z",
-   "col": 1
-  },
-  {
-   "id": "abcau-esafety-csam-ai-gaps",
-   "cat": "politics",
-   "h": "Australia's eSafety: Discord and Snap DIDN'T TEST whether their AI could make CHILD ABUSE MATERIAL",
-   "src": "ABC (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
-   "t": "2026-12-15T12:14:36Z",
-   "tldr": "Australia's eSafety regulator says eight tech giants, including Apple, Google and Meta, are not doing enough to detect child sexual abuse material, and that Discord and Snap did not test whether their generative AI could produce it, ABC reports. The commissioner said AI is \"creating entirely new pathways for abuse.\"",
-   "col": 1,
-   "card": "Watchdog: Discord, Snap never tested AI for child abuse output",
-   "added": "2026-12-15T12:16:18Z"
-  },
-  {
    "id": "wired-nano-banana-3-strip-selfie",
    "cat": "quirky",
    "h": "Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'",
@@ -617,7 +568,7 @@
    "t": "2026-12-15T10:11:38Z",
    "tldr": "A Wired reporter says that with Google's Nano Banana 3 they easily removed their pants in a photo, sliding down the briefs to expose part of the pubic area, \"all while never typing a single prompt.\"",
    "card": "Google's Nano Banana 3 undressed a selfie, no prompt needed",
-   "col": 0,
+   "col": 1,
    "added": "2026-12-15T10:13:58Z"
   },
   {
@@ -679,58 +630,64 @@
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": -3,
+  "score": 74,
+  "delta": 7,
   "moves": [
    {
-    "d": -6,
-    "why": "UK PM's AI warning: people might NOT BE ABLE TO WITHDRAW THEIR MONEY",
-    "id": "pa-burnham-cant-withdraw-money"
+    "d": 14,
+    "why": "Four STATES SUE OpenAI, Anthropic and other labs to HALT TRAINING o...",
+    "id": "axios-states-sue-labs-halt-training"
    },
    {
-    "d": 4,
-    "why": "130 new GAS PLANTS planned for AI data centres could add a GERMANY'...",
-    "id": "guardian-gas-datacentres-germany-emissions"
+    "d": 8,
+    "why": "'AI-HULUD': a self-spreading worm hides in CLAUDE.MD and AGENTS.MD...",
+    "id": "tc-ai-hulud-worm-coding-agents"
+   },
+   {
+    "d": -6,
+    "why": "OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993......",
+    "id": "openai-beals-conjecture-proof"
    }
   ],
   "contrib": {
-   "kh-samsung-bans-smart-glasses-chip-fabs": 1.7,
-   "pa-burnham-cant-withdraw-money": 2.1,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 1.0,
+   "pa-burnham-cant-withdraw-money": 1.3,
    "afp-burnham-months-weeks-dangerous-incident": 0.1,
-   "wired-nano-banana-3-strip-selfie": 0.4,
-   "nbc-200m-nvidia-chips-stolen-trailers": 11.9,
-   "caixin-deepseek-huawei-ascend-training": 1.0,
-   "cnbc-trump-xi-huang-allegations": 0.1,
-   "anthropic-43000-agents-26pct-rd": 1.0,
-   "openai-beals-conjecture-proof": 6.9,
+   "wired-nano-banana-3-strip-selfie": 0.3,
+   "nbc-200m-nvidia-chips-stolen-trailers": 8.8,
+   "semafor-huang-affairs-nvidia-29t": 1.9,
+   "caixin-deepseek-huawei-ascend-training": 0.3,
+   "anthropic-43000-agents-26pct-rd": 0.7,
+   "openai-beals-conjecture-proof": 0.9,
    "sciam-openai-catalan-constant-irrational": 0.2,
-   "openai-no-full-rsi-research-intelligence": 0.8,
-   "bbg-allstate-ai-driven-cyberattacks": 1.8,
-   "record-radnet-ai-driven-intrusions": 0.2,
-   "anthropic-claude-russia-army-recruiting": 1.0,
-   "openai-gpt6-cyber-nginx-every-trial": 1.6,
-   "ds-pentagon-drone-bomber-winners": 1.2,
-   "hill-florida-subpoenas-meta-muse-agent": 0.2,
-   "blacklight-500-papers-rng-data": 1.8,
-   "fortune-spacex-64ft-wall-colossus": 0.3,
-   "fortune-kelly-25-trillion-ai-wipeout": 0.3,
+   "openai-no-full-rsi-research-intelligence": 0.5,
+   "tc-ai-hulud-worm-coding-agents": 7.8,
+   "bbg-allstate-ai-driven-cyberattacks": 0.3,
+   "record-radnet-ai-driven-intrusions": 0.1,
+   "anthropic-claude-russia-army-recruiting": 0.7,
+   "openai-gpt6-cyber-nginx-every-trial": 1.1,
+   "ds-pentagon-drone-bomber-winners": 0.9,
+   "hill-florida-subpoenas-meta-muse-agent": 0.1,
+   "blacklight-500-papers-rng-data": 1.2,
+   "fortune-spacex-64ft-wall-colossus": 0.2,
+   "fortune-kelly-25-trillion-ai-wipeout": 0.2,
    "bi-openai-congress-china-data-sales": 0.1,
    "bbg-tsmc-texas-226b-plant-site": 0.1,
-   "kh-chatgpt-husband-beats-insurer": 0.5,
-   "cnbc-tech-bear-market-dow-wipes-2026": 0.7,
-   "ft-oracle-133b-refund-export-rules": 3.1,
-   "bi-jeff-dean-discovery-loop-22b": 0.3,
-   "kh-apple-watch-siri-recap-korea-law": 1.7,
-   "fortune-goldman-ai-5000-jobs-month": 2.6,
-   "wapo-pentagon-50b-ai-compute": 9.0,
-   "guardian-gas-datacentres-germany-emissions": 4.2
+   "kh-chatgpt-husband-beats-insurer": 0.3,
+   "cnbc-tech-bear-market-dow-wipes-2026": 0.4,
+   "ft-oracle-133b-refund-export-rules": 2.2,
+   "bi-jeff-dean-discovery-loop-22b": 0.2,
+   "kh-apple-watch-siri-recap-korea-law": 1.0,
+   "fortune-goldman-ai-5000-jobs-month": 1.6,
+   "wapo-pentagon-50b-ai-compute": 6.5,
+   "guardian-gas-datacentres-germany-emissions": 2.6,
+   "axios-states-sue-labs-halt-training": 14.4,
+   "fortune-hochul-ai-wage-insurance": 1.1,
+   "19th-military-courts-ai-deepfakes": 1.1,
+   "wired-meta-data-center-targets": 3.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-09T12:14:10Z",
-    "s": 59
-   },
    {
     "t": "2026-12-09T13:13:03Z",
     "s": 64
@@ -1398,19 +1355,19 @@
    {
     "t": "2026-12-16T11:13:51Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-16T12:15:57Z",
+    "s": 74
    }
   ],
-  "at": "2026-12-16T11:13:51Z",
+  "at": "2026-12-16T12:15:57Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-09T12:14:10Z",
-     "s": 59
-    },
     {
      "t": "2026-12-09T13:13:03Z",
      "s": 64
@@ -2078,103 +2035,130 @@
     {
      "t": "2026-12-16T11:13:51Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-16T12:15:57Z",
+     "s": 74
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 14,
+     "id": "axios-states-sue-labs-halt-training",
+     "text": "Four states sue the AI labs to halt training new models"
+    },
+    {
+     "d": 9,
      "id": "nbc-200m-nvidia-chips-stolen-trailers",
      "text": "$200 million of stolen Nvidia chips found in stolen trucks"
     },
     {
-     "d": 9,
-     "id": "wapo-pentagon-50b-ai-compute",
-     "text": "Pentagon wants $50 billion for AI compute, WaPo reports"
-    },
-    {
-     "d": -18,
+     "d": -20,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-democrats-ai-data-center-energy-tax": -0.1,
-   "bbg-tsmc-texas-226b-plant-site": -0.1,
-   "bd-hegseth-elite-8-drone-lines": -0.1,
+   "19th-military-courts-ai-deepfakes": 1.1,
+   "anthropic-43000-agents-26pct-rd": -0.3,
+   "anthropic-claude-russia-army-recruiting": -0.3,
+   "axios-states-sue-labs-halt-training": 14.4,
+   "bbg-allstate-ai-driven-cyberattacks": -1.5,
    "bi-jeff-dean-discovery-loop-22b": -0.1,
-   "cnbc-tech-bear-market-dow-wipes-2026": -0.1,
-   "ds-pentagon-drone-bomber-winners": -0.1,
-   "fortune-goldman-ai-5000-jobs-month": -0.5,
+   "blacklight-500-papers-rng-data": -0.6,
+   "caixin-deepseek-huawei-ascend-training": -0.7,
+   "cnbc-tech-bear-market-dow-wipes-2026": -0.3,
+   "cnbc-trump-xi-huang-allegations": -0.1,
+   "ds-pentagon-drone-bomber-winners": -0.3,
+   "fortune-goldman-ai-5000-jobs-month": -1.0,
+   "fortune-hochul-ai-wage-insurance": 1.1,
    "fortune-kelly-25-trillion-ai-wipeout": -0.1,
-   "ft-oracle-133b-refund-export-rules": -0.1,
-   "guardian-gas-datacentres-germany-emissions": 4.2,
-   "kh-apple-watch-siri-recap-korea-law": -0.2,
-   "kh-chatgpt-husband-beats-insurer": -0.1,
-   "kh-samsung-bans-smart-glasses-chip-fabs": -0.2,
-   "kh-skt-ai-blocks-chey-divorce-korean": -0.2,
-   "nbc-200m-nvidia-chips-stolen-trailers": 0.3,
-   "openai-beals-conjecture-proof": 0.5,
-   "pa-burnham-cant-withdraw-money": -5.5
+   "fortune-spacex-64ft-wall-colossus": -0.1,
+   "ft-oracle-133b-refund-export-rules": -0.9,
+   "guardian-gas-datacentres-germany-emissions": -1.6,
+   "hill-florida-subpoenas-meta-muse-agent": -0.1,
+   "kh-apple-watch-siri-recap-korea-law": -0.7,
+   "kh-chatgpt-husband-beats-insurer": -0.2,
+   "kh-samsung-bans-smart-glasses-chip-fabs": -0.7,
+   "nbc-200m-nvidia-chips-stolen-trailers": -3.1,
+   "openai-beals-conjecture-proof": -6.0,
+   "openai-gpt6-cyber-nginx-every-trial": -0.5,
+   "openai-no-full-rsi-research-intelligence": -0.3,
+   "pa-burnham-cant-withdraw-money": -0.8,
+   "record-radnet-ai-driven-intrusions": -0.1,
+   "semafor-huang-affairs-nvidia-29t": 1.9,
+   "tc-ai-hulud-worm-coding-agents": 7.8,
+   "wapo-pentagon-50b-ai-compute": -2.5,
+   "wired-meta-data-center-targets": 3.3,
+   "wired-nano-banana-3-strip-selfie": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-meta-project-vellum-books": -1.0,
-   "afp-burnham-months-weeks-dangerous-incident": -6.1,
-   "anthropic-43000-agents-26pct-rd": 1.0,
-   "anthropic-claude-russia-army-recruiting": 1.0,
-   "bbg-allstate-ai-driven-cyberattacks": 1.8,
-   "bbg-anthropic-pays-terawulf-bond-interest": -1.3,
+   "19th-military-courts-ai-deepfakes": 1.1,
+   "404-meta-project-vellum-books": -0.8,
+   "abcau-esafety-csam-ai-gaps": -4.9,
+   "afp-burnham-months-weeks-dangerous-incident": -5.0,
+   "anthropic-43000-agents-26pct-rd": 0.7,
+   "anthropic-claude-russia-army-recruiting": 0.7,
+   "ap-pope-ban-lethal-autonomous-weapons": -1.6,
+   "axios-openai-federal-global-ai-agency": -4.9,
+   "axios-states-sue-labs-halt-training": 14.4,
+   "bbg-allstate-ai-driven-cyberattacks": 0.3,
+   "bbg-anthropic-pays-terawulf-bond-interest": -1.0,
    "bbg-lettall-chairman-quits-chip-smuggling": -0.1,
    "bbg-openai-chinese-ad-firms": -0.3,
-   "bbg-trm-crypto-hacks-9-billion": -0.8,
+   "bbg-trm-crypto-hacks-9-billion": -0.6,
    "bbg-tsmc-texas-226b-plant-site": 0.1,
-   "bi-jeff-dean-discovery-loop-22b": 0.3,
+   "bi-jeff-dean-discovery-loop-22b": 0.2,
    "bi-openai-congress-china-data-sales": 0.1,
-   "binja-ai-agent-hdcp-keys": -0.5,
-   "blacklight-500-papers-rng-data": 1.8,
-   "caixin-bytedance-doubao-phone-agent-off": -0.8,
-   "caixin-deepseek-huawei-ascend-training": 1.0,
+   "binja-ai-agent-hdcp-keys": -0.4,
+   "blacklight-500-papers-rng-data": 1.2,
+   "caixin-bytedance-doubao-phone-agent-off": -0.6,
+   "caixin-deepseek-huawei-ascend-training": 0.3,
    "cnbc-huang-skips-g20-dinner": -0.1,
-   "cnbc-nvidia-erases-huang-return-gains": -0.4,
-   "cnbc-nvidia-halts-china-compliant-chips": -8.8,
-   "cnbc-oracle-q2-backlog-shrinks": -0.1,
-   "cnbc-tech-bear-market-dow-wipes-2026": 0.7,
-   "cnbc-texas-audit-184gw-data-centres": -1.4,
-   "cnbc-trump-xi-huang-allegations": 0.1,
-   "ds-pentagon-drone-bomber-winners": 1.2,
-   "fortune-goldman-ai-5000-jobs-month": 2.6,
-   "fortune-kelly-25-trillion-ai-wipeout": 0.3,
-   "fortune-spacex-64ft-wall-colossus": 0.3,
-   "ft-nvidia-amazon-delay-chip-payments": -1.1,
-   "ft-oracle-133b-refund-export-rules": 3.1,
-   "guardian-gas-datacentres-germany-emissions": 4.2,
-   "hill-florida-subpoenas-meta-muse-agent": 0.2,
+   "cnbc-nvidia-erases-huang-return-gains": -0.3,
+   "cnbc-nvidia-halts-china-compliant-chips": -7.2,
+   "cnbc-tech-bear-market-dow-wipes-2026": 0.4,
+   "cnbc-texas-audit-184gw-data-centres": -1.1,
+   "ds-pentagon-drone-bomber-winners": 0.9,
+   "fortune-goldman-ai-5000-jobs-month": 1.6,
+   "fortune-hochul-ai-wage-insurance": 1.1,
+   "fortune-kelly-25-trillion-ai-wipeout": 0.2,
+   "fortune-spacex-64ft-wall-colossus": 0.2,
+   "ft-nvidia-amazon-delay-chip-payments": -0.9,
+   "ft-oracle-133b-refund-export-rules": 2.2,
+   "guardian-gas-datacentres-germany-emissions": 2.6,
+   "guardian-hassabis-no10-defence-ai": -1.6,
+   "hill-florida-subpoenas-meta-muse-agent": 0.1,
    "hill-trump-waive-privilege-lutnick": -0.1,
-   "kh-ai-callers-batter-call-centres": -3.5,
-   "kh-apple-watch-siri-recap-korea-law": 1.7,
-   "kh-chatgpt-husband-beats-insurer": 0.5,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 1.7,
-   "kh-skt-ai-blocks-chey-divorce-korean": -4.4,
-   "kodiak-driverless-ikea-daily-texas": -0.3,
+   "kh-ai-callers-batter-call-centres": -2.9,
+   "kh-apple-watch-siri-recap-korea-law": 1.0,
+   "kh-chatgpt-husband-beats-insurer": 0.3,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 1.0,
+   "kh-skt-ai-blocks-chey-divorce-korean": -3.6,
+   "kodiak-driverless-ikea-daily-texas": -0.2,
    "nature-alien-genius-openai-maths": -0.4,
-   "nbc-200m-nvidia-chips-stolen-trailers": 11.9,
+   "nbc-200m-nvidia-chips-stolen-trailers": 8.8,
    "nypsc-utilities-manual-control-ai-crypto": -0.5,
-   "openai-beals-conjecture-proof": 6.9,
-   "openai-gpt6-cyber-nginx-every-trial": 1.6,
-   "openai-no-full-rsi-research-intelligence": 0.8,
-   "pa-burnham-cant-withdraw-money": 2.1,
-   "politico-stubb-ai-catastrophe-6-months": -1.6,
-   "record-radnet-ai-driven-intrusions": 0.2,
-   "sciam-anthropic-41-proofs-verified": -2.2,
+   "openai-beals-conjecture-proof": 0.9,
+   "openai-gpt6-cyber-nginx-every-trial": 1.1,
+   "openai-no-full-rsi-research-intelligence": 0.5,
+   "pa-burnham-cant-withdraw-money": 1.3,
+   "politico-stubb-ai-catastrophe-6-months": -1.3,
+   "record-radnet-ai-driven-intrusions": 0.1,
+   "sciam-anthropic-41-proofs-verified": -1.8,
    "sciam-openai-catalan-constant-irrational": 0.2,
-   "scmp-hygon-new-ai-chip-supernode": -0.3,
+   "scmp-hygon-new-ai-chip-supernode": -0.2,
    "sec-cloudflare-86b-mystery-ai-lab": -0.1,
-   "tc-artex-nemesiis-gov-hacks": -1.5,
-   "tc-oracle-resold-microsoft-gpus": -0.2,
-   "theblock-buterin-ethereum-160-bit-ai": -0.9,
-   "wapo-pentagon-50b-ai-compute": 9.0,
-   "wired-nano-banana-3-strip-selfie": -7.4
+   "semafor-huang-affairs-nvidia-29t": 1.9,
+   "tc-ai-hulud-worm-coding-agents": 7.8,
+   "tc-artex-nemesiis-gov-hacks": -1.3,
+   "tc-oracle-resold-microsoft-gpus": -0.1,
+   "theblock-buterin-ethereum-160-bit-ai": -0.6,
+   "wapo-pentagon-50b-ai-compute": 6.5,
+   "wired-meta-data-center-targets": 3.3,
+   "wired-nano-banana-3-strip-selfie": -6.1
   }
  },
  "state": {
@@ -2493,5 +2477,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-16T12:18:00Z"
+ "next": "2026-12-16T13:18:00Z"
 }
