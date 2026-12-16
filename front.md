@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 10:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 16, 2026, 09:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds](https://metr.org/blog/2026-12-15-monitorability/) (METR · Preprint)
+- [Anthropic: the most AI-EXPOSED industries are pulling 6 POINTS A YEAR ahead on productivity... with NO VISIBLE HIT to jobs yet](https://anthropic.com/research/economic-index-december-2026-report) (Anthropic · Company claim)
+- [Zvi Mowshowitz: Dario Amodei Downplays Misalignment and Existential AI Risks](https://thezvi.substack.com/p/dario-amodei-downplays-misalignment) (Zvi Mowshowitz · Opinion)
 - [FBI warns of an AI attack tool's SPREE... and incident responders are TURNING AWAY NEW CLIENTS, Krebs reports](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) (KrebsOnSecurity)
 - [OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports](https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/) (Washington Post)
 - [Cut off from Nvidia, China's AI companies fear becoming 'CANNON FODDER'... as homegrown chips FALL SHORT](https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html) (New York Times)
@@ -56,11 +59,8 @@ Updated Wednesday, December 16, 2026, 09:14 ET. Every headline links to the orig
 - [Trump's cyber chief pick helped the Pentagon BLACKLIST ANTHROPIC... then reported owning its STOCK, CNBC finds](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) (CNBC)
 - [Google says Gemini 4 built enzymes that fix CO2 FASTER THAN NATURE'S... in early lab tests](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) (Google · Company claim)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
-- [Radiology giant RadNet tells the SEC of a rise in 'AI-DRIVEN' hacking... THREE BREACHES since October, patient data likely EXPOSED](https://therecord.media/radnet-radiology-company-reports-cyberattacks) (The Record)
 - [Trump says he and Xi will discuss AI 'GUARDRAILS'... as G20 leaders WARN of the risks](https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks) (Bloomberg)
 - [OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER build superintelligence' than lose control](https://openai.com/index/preserving-human-understanding/) (OpenAI · Company claim)
-- [Scott Aaronson: Statement from Cryptographers](https://scottaaronson.blog/?p=10494) (Shtetl-Optimized · Opinion)
-- [OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathematician calls the proof 'BORDERLINE UNREADABLE'](https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) (Scientific American · Not yet verified)
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
 ## Quote of the Day
@@ -70,15 +70,15 @@ Updated Wednesday, December 16, 2026, 09:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- Four states sue the AI labs to halt training new models (+15)
-- An AI-written paper dents Bitcoin's maths, in theory only (+8)
-- Older stories cooling off (-24)
+- Four states sue the AI labs to halt training new models (+13)
+- AI agents learn to hide side jobs; the watchdogs keep up (+8)
+- Older stories cooling off (-19)
 
-Last 24 hours: 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET.
+Last 24 hours: 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

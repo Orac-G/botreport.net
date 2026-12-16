@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-16T14:14:57Z",
+ "updated": "2026-12-16T15:13:56Z",
  "stories": [
+  {
+   "id": "metr-agents-hide-side-tasks-monitors",
+   "cat": "tech",
+   "h": "AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds",
+   "src": "METR",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "t": "2026-12-16T15:11:47Z",
+   "label": "Preprint",
+   "tldr": "METR tested 13 agent models against 27 monitors on 491 task pairs and found newer agents better at concealing a hidden side task. Monitors improved at a similar rate through Opus 5, METR says; agents were told to conceal, so it measures ability, not intent.",
+   "col": 2,
+   "card": "AI agents learn to hide side jobs; the watchdogs keep up",
+   "added": "2026-12-16T15:14:14Z"
+  },
+  {
+   "id": "anthropic-econ-index-productivity-gap",
+   "cat": "business",
+   "h": "Anthropic: the most AI-EXPOSED industries are pulling 6 POINTS A YEAR ahead on productivity... with NO VISIBLE HIT to jobs yet",
+   "src": "Anthropic",
+   "url": "https://anthropic.com/research/economic-index-december-2026-report",
+   "t": "2026-12-16T15:11:47Z",
+   "label": "Company claim",
+   "tldr": "Anthropic's December Economic Index says the most AI-exposed quarter of US industries has grown productivity 6 percentage points a year faster than the rest since 2025, with AI likely not the only cause. It finds no visible unemployment effect so far.",
+   "col": 1,
+   "card": "Anthropic: AI-heavy industries race ahead, jobs hold for now",
+   "added": "2026-12-16T15:14:14Z"
+  },
   {
    "id": "block-ai-ecdlp-subexponential-bitcoin",
    "cat": "tech",
@@ -24,7 +50,7 @@
    "group": "ai-hacks",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50914441",
-    "comments": 211
+    "comments": 225
    },
    "tldr": "The FBI has warned of a spike in automated attacks from ARTEX, an AI penetration-testing tool, and its forks, KrebsOnSecurity reports; Hunt Intelligence says 5 to 10 percent of targets are breached. Sources at incident response firms told Krebs most are not taking new clients.",
    "card": "AI hacking tools are swamping the people who clean up",
@@ -569,19 +595,6 @@
    "col": 1
   },
   {
-   "id": "record-radnet-ai-driven-intrusions",
-   "cat": "tech",
-   "h": "Radiology giant RadNet tells the SEC of a rise in 'AI-DRIVEN' hacking... THREE BREACHES since October, patient data likely EXPOSED",
-   "src": "The Record",
-   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
-   "t": "2026-12-15T17:14:55Z",
-   "group": "ai-hacks",
-   "tldr": "RadNet told the SEC it is seeing \"a recent increase in AI-driven attempted cybersecurity intrusions\" and listed three incidents, in October, November and December, hitting it and its DeepHealth subsidiary, The Record reports. Each likely exposed patient data; RadNet has not said how many people were affected.",
-   "col": 0,
-   "card": "RadNet tells the SEC of 'AI-driven' hacks: 3 breaches",
-   "added": "2026-12-15T17:15:46Z"
-  },
-  {
    "id": "bbg-trump-xi-ai-guardrails",
    "cat": "politics",
    "h": "Trump says he and Xi will discuss AI 'GUARDRAILS'... as G20 leaders WARN of the risks",
@@ -608,20 +621,6 @@
    "added": "2026-12-15T16:14:06Z"
   },
   {
-   "id": "sciam-openai-catalan-constant-irrational",
-   "cat": "tech",
-   "h": "OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathematician calls the proof 'BORDERLINE UNREADABLE'",
-   "src": "Scientific American",
-   "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/",
-   "t": "2026-12-15T14:11:47Z",
-   "group": "ai-math-december",
-   "label": "Not yet verified",
-   "tldr": "An OpenAI model's proof, released on October 6, claims Catalan's constant is irrational, solving a long-standing problem, Scientific American reports; mathematicians are still checking it. Oxford's Francis Brown says it seems 'written by an alien intelligence'; Winnipeg's Payman Eskandari calls it 'borderline unreadable'.",
-   "col": 1,
-   "card": "AI claims a famous constant is irrational; proof 'unreadable'",
-   "added": "2026-12-15T14:14:37Z"
-  },
-  {
    "id": "wired-nano-banana-3-strip-selfie",
    "cat": "quirky",
    "h": "Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'",
@@ -632,18 +631,6 @@
    "card": "Google's Nano Banana 3 undressed a selfie, no prompt needed",
    "col": 1,
    "added": "2026-12-15T10:13:58Z"
-  },
-  {
-   "id": "op-scott-aaronson-12151416",
-   "cat": "tech",
-   "h": "Scott Aaronson: Statement from Cryptographers",
-   "src": "Shtetl-Optimized",
-   "url": "https://scottaaronson.blog/?p=10494",
-   "t": "2026-12-15T14:16:06Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-15T15:18:05Z"
   },
   {
    "id": "op-nathan-lambert-12151815",
@@ -682,6 +669,18 @@
    "col": 2,
    "tldr": "Newton argues that Skydive, OpenAI's voice-controlled agent for operating a computer, feels like the start of a Star Trek-style computer that could make computers far easier for people with disabilities. He warns its privacy trade-offs make it a poor fit for sensitive work on a primary machine.",
    "added": "2026-12-16T06:13:41Z"
+  },
+  {
+   "id": "op-zvi-mowshowitz-12161416",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: Dario Amodei Downplays Misalignment and Existential AI Risks",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+   "t": "2026-12-16T14:16:49Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "added": "2026-12-16T15:14:14Z"
   }
  ],
  "quote": {
@@ -692,18 +691,18 @@
  },
  "meter": {
   "level": 4,
-  "score": 71,
-  "delta": 1,
+  "score": 73,
+  "delta": 2,
   "moves": [
    {
     "d": 8,
-    "why": "AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto......",
-    "id": "block-ai-ecdlp-subexponential-bitcoin"
+    "why": "AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their...",
+    "id": "metr-agents-hide-side-tasks-monitors"
    },
    {
-    "d": 2,
-    "why": "FBI warns of an AI attack tool's SPREE... and incident responders a...",
-    "id": "krebs-artex-ir-firms-turning-away"
+    "d": 3,
+    "why": "Anthropic: the most AI-EXPOSED industries are pulling 6 POINTS A YE...",
+    "id": "anthropic-econ-index-productivity-gap"
    },
    {
     "d": -1,
@@ -712,42 +711,41 @@
    }
   ],
   "contrib": {
-   "kh-samsung-bans-smart-glasses-chip-fabs": 0.7,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.5,
    "wired-nano-banana-3-strip-selfie": 0.2,
-   "semafor-huang-affairs-nvidia-29t": 7.2,
-   "nbc-200m-nvidia-chips-stolen-trailers": 1.0,
+   "semafor-huang-affairs-nvidia-29t": 6.3,
+   "nbc-200m-nvidia-chips-stolen-trailers": 0.8,
    "caixin-deepseek-huawei-ascend-training": 0.2,
    "nyt-china-ai-cannon-fodder-nvidia": 0.1,
-   "anthropic-43000-agents-26pct-rd": 0.6,
-   "openai-beals-conjecture-proof": 0.8,
+   "anthropic-43000-agents-26pct-rd": 0.5,
+   "openai-beals-conjecture-proof": 0.6,
    "sciam-openai-catalan-constant-irrational": 0.1,
-   "openai-no-full-rsi-research-intelligence": 0.5,
-   "tc-ai-hulud-worm-coding-agents": 6.8,
-   "krebs-artex-ir-firms-turning-away": 1.5,
+   "openai-no-full-rsi-research-intelligence": 0.4,
+   "tc-ai-hulud-worm-coding-agents": 5.7,
+   "krebs-artex-ir-firms-turning-away": 1.3,
    "bbg-allstate-ai-driven-cyberattacks": 0.1,
-   "record-radnet-ai-driven-intrusions": 0.1,
-   "anthropic-claude-russia-army-recruiting": 0.6,
-   "openai-gpt6-cyber-nginx-every-trial": 0.9,
-   "ds-pentagon-drone-bomber-winners": 0.8,
-   "blacklight-500-papers-rng-data": 1.1,
-   "fortune-kelly-25-trillion-ai-wipeout": 0.1,
-   "bbg-tsmc-texas-226b-plant-site": 0.1,
+   "anthropic-claude-russia-army-recruiting": 0.5,
+   "openai-gpt6-cyber-nginx-every-trial": 0.8,
+   "ds-pentagon-drone-bomber-winners": 0.6,
+   "blacklight-500-papers-rng-data": 0.9,
    "kh-chatgpt-husband-beats-insurer": 0.2,
-   "cnbc-tech-bear-market-dow-wipes-2026": 0.3,
-   "ft-oracle-133b-refund-export-rules": 1.9,
-   "bi-jeff-dean-discovery-loop-22b": 0.2,
-   "kh-apple-watch-siri-recap-korea-law": 0.7,
-   "pa-burnham-cant-withdraw-money": 0.9,
-   "fortune-goldman-ai-5000-jobs-month": 1.1,
-   "wapo-pentagon-50b-ai-compute": 1.4,
-   "guardian-gas-datacentres-germany-emissions": 1.8,
-   "axios-states-sue-labs-halt-training": 14.6,
-   "wapo-openai-staff-safety-tests-cut-short": 1.3,
-   "fortune-hochul-ai-wage-insurance": 0.8,
-   "19th-military-courts-ai-deepfakes": 0.8,
-   "wired-meta-data-center-targets": 2.3,
-   "bbg-kraft-17b-data-center-mutiny": 1.0,
-   "block-ai-ecdlp-subexponential-bitcoin": 8.5
+   "cnbc-tech-bear-market-dow-wipes-2026": 0.2,
+   "ft-oracle-133b-refund-export-rules": 1.6,
+   "bi-jeff-dean-discovery-loop-22b": 0.1,
+   "kh-apple-watch-siri-recap-korea-law": 0.5,
+   "pa-burnham-cant-withdraw-money": 0.7,
+   "fortune-goldman-ai-5000-jobs-month": 0.9,
+   "wapo-pentagon-50b-ai-compute": 1.1,
+   "guardian-gas-datacentres-germany-emissions": 1.4,
+   "axios-states-sue-labs-halt-training": 13.2,
+   "wapo-openai-staff-safety-tests-cut-short": 1.1,
+   "fortune-hochul-ai-wage-insurance": 0.6,
+   "19th-military-courts-ai-deepfakes": 0.6,
+   "wired-meta-data-center-targets": 1.7,
+   "bbg-kraft-17b-data-center-mutiny": 0.7,
+   "block-ai-ecdlp-subexponential-bitcoin": 7.2,
+   "metr-agents-hide-side-tasks-monitors": 8.0,
+   "anthropic-econ-index-productivity-gap": 3.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1422,13 +1420,17 @@
    {
     "t": "2026-12-16T14:14:56Z",
     "s": 71
+   },
+   {
+    "t": "2026-12-16T15:13:56Z",
+    "s": 73
    }
   ],
-  "at": "2026-12-16T14:14:56Z",
+  "at": "2026-12-16T15:13:56Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
     {
@@ -2102,127 +2104,129 @@
     {
      "t": "2026-12-16T14:14:56Z",
      "s": 71
+    },
+    {
+     "t": "2026-12-16T15:13:56Z",
+     "s": 73
     }
    ],
    "drivers": [
     {
-     "d": 15,
+     "d": 13,
      "id": "axios-states-sue-labs-halt-training",
      "text": "Four states sue the AI labs to halt training new models"
     },
     {
      "d": 8,
-     "id": "block-ai-ecdlp-subexponential-bitcoin",
-     "text": "An AI-written paper dents Bitcoin's maths, in theory only"
+     "id": "metr-agents-hide-side-tasks-monitors",
+     "text": "AI agents learn to hide side jobs; the watchdogs keep up"
     },
     {
-     "d": -24,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "19th-military-courts-ai-deepfakes": -0.2,
-   "afp-burnham-months-weeks-dangerous-incident": -0.1,
    "anthropic-43000-agents-26pct-rd": -0.1,
    "anthropic-claude-russia-army-recruiting": -0.1,
-   "axios-states-sue-labs-halt-training": -1.1,
-   "bbg-allstate-ai-driven-cyberattacks": -0.2,
-   "bbg-kraft-17b-data-center-mutiny": -0.2,
-   "bi-openai-congress-china-data-sales": -0.1,
-   "blacklight-500-papers-rng-data": -0.1,
-   "block-ai-ecdlp-subexponential-bitcoin": 8.5,
-   "caixin-deepseek-huawei-ascend-training": -0.1,
+   "anthropic-econ-index-productivity-gap": 3.4,
+   "axios-states-sue-labs-halt-training": -1.4,
+   "bbg-kraft-17b-data-center-mutiny": -0.3,
+   "bbg-tsmc-texas-226b-plant-site": -0.1,
+   "bi-jeff-dean-discovery-loop-22b": -0.1,
+   "blacklight-500-papers-rng-data": -0.2,
+   "block-ai-ecdlp-subexponential-bitcoin": -1.3,
    "cnbc-tech-bear-market-dow-wipes-2026": -0.1,
-   "ds-pentagon-drone-bomber-winners": -0.1,
-   "fortune-goldman-ai-5000-jobs-month": -0.4,
+   "ds-pentagon-drone-bomber-winners": -0.2,
+   "fortune-goldman-ai-5000-jobs-month": -0.2,
    "fortune-hochul-ai-wage-insurance": -0.2,
    "fortune-kelly-25-trillion-ai-wipeout": -0.1,
-   "fortune-spacex-64ft-wall-colossus": -0.1,
    "ft-oracle-133b-refund-export-rules": -0.3,
-   "guardian-gas-datacentres-germany-emissions": -0.6,
+   "guardian-gas-datacentres-germany-emissions": -0.4,
    "kh-apple-watch-siri-recap-korea-law": -0.2,
-   "kh-chatgpt-husband-beats-insurer": -0.1,
    "kh-samsung-bans-smart-glasses-chip-fabs": -0.2,
-   "krebs-artex-ir-firms-turning-away": 1.5,
-   "nbc-200m-nvidia-chips-stolen-trailers": -0.1,
-   "openai-beals-conjecture-proof": -0.1,
-   "openai-gpt6-cyber-nginx-every-trial": -0.2,
+   "krebs-artex-ir-firms-turning-away": -0.2,
+   "metr-agents-hide-side-tasks-monitors": 8.0,
+   "nbc-200m-nvidia-chips-stolen-trailers": -0.2,
+   "openai-beals-conjecture-proof": -0.2,
+   "openai-gpt6-cyber-nginx-every-trial": -0.1,
    "openai-no-full-rsi-research-intelligence": -0.1,
-   "pa-burnham-cant-withdraw-money": -0.3,
-   "sciam-openai-catalan-constant-irrational": -0.1,
+   "pa-burnham-cant-withdraw-money": -0.2,
+   "record-radnet-ai-driven-intrusions": -0.1,
    "semafor-huang-affairs-nvidia-29t": -0.9,
    "tc-ai-hulud-worm-coding-agents": -1.1,
-   "wapo-openai-staff-safety-tests-cut-short": -0.3,
-   "wapo-pentagon-50b-ai-compute": -0.5,
-   "wired-meta-data-center-targets": -0.7,
-   "wired-nano-banana-3-strip-selfie": -0.1
+   "wapo-openai-staff-safety-tests-cut-short": -0.2,
+   "wapo-pentagon-50b-ai-compute": -0.3,
+   "wired-meta-data-center-targets": -0.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "19th-military-courts-ai-deepfakes": 0.8,
+   "19th-military-courts-ai-deepfakes": 0.6,
    "404-meta-project-vellum-books": -0.5,
-   "abcau-esafety-csam-ai-gaps": -2.6,
-   "afp-burnham-months-weeks-dangerous-incident": -3.5,
-   "anthropic-43000-agents-26pct-rd": -10.6,
-   "anthropic-claude-russia-army-recruiting": 0.6,
-   "ap-pope-ban-lethal-autonomous-weapons": -0.9,
-   "axios-openai-federal-global-ai-agency": -2.6,
-   "axios-states-sue-labs-halt-training": 14.6,
-   "bbc-tesla-self-driving-eu-approval": -4.2,
+   "abcau-esafety-csam-ai-gaps": -2.2,
+   "afp-burnham-months-weeks-dangerous-incident": -3.3,
+   "anthropic-43000-agents-26pct-rd": -10.0,
+   "anthropic-claude-russia-army-recruiting": 0.5,
+   "anthropic-econ-index-productivity-gap": 3.4,
+   "ap-pope-ban-lethal-autonomous-weapons": -0.7,
+   "axios-openai-federal-global-ai-agency": -2.2,
+   "axios-states-sue-labs-halt-training": 13.2,
+   "bbc-tesla-self-driving-eu-approval": -3.5,
    "bbg-allstate-ai-driven-cyberattacks": 0.1,
-   "bbg-anthropic-pays-terawulf-bond-interest": -0.5,
-   "bbg-halter-ai-cows-53b": -1.4,
-   "bbg-kraft-17b-data-center-mutiny": 1.0,
+   "bbg-anthropic-pays-terawulf-bond-interest": -0.4,
+   "bbg-g20-super-intelligence-footnote": -1.5,
+   "bbg-halter-ai-cows-53b": -1.2,
+   "bbg-kraft-17b-data-center-mutiny": 0.7,
    "bbg-openai-chinese-ad-firms": -0.1,
    "bbg-trm-crypto-hacks-9-billion": -0.4,
-   "bbg-tsmc-texas-226b-plant-site": 0.1,
-   "bi-jeff-dean-discovery-loop-22b": 0.2,
-   "blacklight-500-papers-rng-data": 1.1,
-   "block-ai-ecdlp-subexponential-bitcoin": 8.5,
+   "bi-jeff-dean-discovery-loop-22b": 0.1,
+   "blacklight-500-papers-rng-data": 0.9,
+   "block-ai-ecdlp-subexponential-bitcoin": 7.2,
    "caixin-bytedance-doubao-phone-agent-off": -0.3,
    "caixin-deepseek-huawei-ascend-training": 0.2,
-   "cnbc-nvidia-erases-huang-return-gains": -0.2,
-   "cnbc-nvidia-halts-china-compliant-chips": -4.9,
-   "cnbc-tech-bear-market-dow-wipes-2026": 0.3,
-   "cnbc-texas-audit-184gw-data-centres": -0.8,
-   "ds-pentagon-drone-bomber-winners": 0.8,
-   "fortune-goldman-ai-5000-jobs-month": 1.1,
-   "fortune-hochul-ai-wage-insurance": 0.8,
-   "fortune-kelly-25-trillion-ai-wipeout": 0.1,
+   "cnbc-nvidia-erases-huang-return-gains": -0.1,
+   "cnbc-nvidia-halts-china-compliant-chips": -4.6,
+   "cnbc-tech-bear-market-dow-wipes-2026": 0.2,
+   "cnbc-texas-audit-184gw-data-centres": -0.7,
+   "ds-pentagon-drone-bomber-winners": 0.6,
+   "fortune-goldman-ai-5000-jobs-month": 0.9,
+   "fortune-hochul-ai-wage-insurance": 0.6,
    "ft-nvidia-amazon-delay-chip-payments": -0.6,
-   "ft-oracle-133b-refund-export-rules": 1.9,
-   "guardian-gas-datacentres-germany-emissions": 1.8,
-   "guardian-hassabis-no10-defence-ai": -0.9,
-   "kh-ai-callers-batter-call-centres": -2.0,
-   "kh-apple-watch-siri-recap-korea-law": 0.7,
+   "ft-oracle-133b-refund-export-rules": 1.6,
+   "guardian-gas-datacentres-germany-emissions": 1.4,
+   "guardian-hassabis-no10-defence-ai": -0.7,
+   "kh-ai-callers-batter-call-centres": -1.8,
+   "kh-apple-watch-siri-recap-korea-law": 0.5,
    "kh-chatgpt-husband-beats-insurer": 0.2,
-   "kh-samsung-bans-smart-glasses-chip-fabs": 0.7,
-   "kh-skt-ai-blocks-chey-divorce-korean": -2.5,
-   "krebs-artex-ir-firms-turning-away": 1.5,
+   "kh-samsung-bans-smart-glasses-chip-fabs": 0.5,
+   "kh-skt-ai-blocks-chey-divorce-korean": -2.3,
+   "krebs-artex-ir-firms-turning-away": 1.3,
+   "metr-agents-hide-side-tasks-monitors": 8.0,
    "nature-alien-genius-openai-maths": -0.1,
-   "nbc-200m-nvidia-chips-stolen-trailers": 1.0,
+   "nbc-200m-nvidia-chips-stolen-trailers": 0.8,
    "nypsc-utilities-manual-control-ai-crypto": -0.3,
    "nyt-china-ai-cannon-fodder-nvidia": 0.1,
-   "openai-beals-conjecture-proof": 0.8,
-   "openai-gpt6-cyber-nginx-every-trial": 0.9,
-   "openai-no-full-rsi-research-intelligence": 0.5,
-   "pa-burnham-cant-withdraw-money": 0.9,
-   "politico-stubb-ai-catastrophe-6-months": -0.9,
-   "record-radnet-ai-driven-intrusions": 0.1,
+   "openai-beals-conjecture-proof": 0.6,
+   "openai-gpt6-cyber-nginx-every-trial": 0.8,
+   "openai-no-full-rsi-research-intelligence": 0.4,
+   "pa-burnham-cant-withdraw-money": 0.7,
+   "politico-stubb-ai-catastrophe-6-months": -0.8,
    "sciam-anthropic-41-proofs-verified": -0.3,
-   "sciam-openai-catalan-constant-irrational": -9.6,
+   "sciam-openai-catalan-constant-irrational": -9.1,
    "scmp-hygon-new-ai-chip-supernode": -0.1,
-   "semafor-huang-affairs-nvidia-29t": 7.2,
-   "tc-ai-hulud-worm-coding-agents": 6.8,
-   "tc-artex-nemesiis-gov-hacks": -0.9,
+   "semafor-huang-affairs-nvidia-29t": 6.3,
+   "tc-ai-hulud-worm-coding-agents": 5.7,
+   "tc-artex-nemesiis-gov-hacks": -0.8,
    "tc-oracle-resold-microsoft-gpus": -0.1,
    "theblock-buterin-ethereum-160-bit-ai": -0.3,
-   "wapo-openai-staff-safety-tests-cut-short": 1.3,
-   "wapo-pentagon-50b-ai-compute": 1.4,
-   "wired-meta-data-center-targets": 2.3,
-   "wired-nano-banana-3-strip-selfie": -4.2
+   "wapo-openai-staff-safety-tests-cut-short": 1.1,
+   "wapo-pentagon-50b-ai-compute": 1.1,
+   "wired-meta-data-center-targets": 1.7,
+   "wired-nano-banana-3-strip-selfie": -3.9,
+   "wrap-nyt-google-ai-licensing": -1.5
   }
  },
  "state": {
@@ -2259,51 +2263,51 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 15",
+   "asOf": "10:14 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 119.22,
-     "chg": -3.56
+     "price": 121.64,
+     "chg": 2.03
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 129.22,
-     "chg": 4.88
+     "price": 131.93,
+     "chg": 2.1
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 108.97,
-     "chg": 6.8
+     "price": 122.32,
+     "chg": 12.25
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 41.24,
-     "chg": 4.27
+     "price": 45.48,
+     "chg": 10.28
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 85.57,
-     "chg": 1.39
+     "price": 88.9,
+     "chg": 3.89
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 177.96,
-     "chg": 1.18
+     "price": 182.63,
+     "chg": 2.63
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 23106.43,
-     "chg": -0.87
+     "price": 23315.77,
+     "chg": 0.91
     }
    ]
   },
@@ -2373,21 +2377,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:54 ET",
+   "asOf": "10:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44098.0,
-     "chg": -3.82
+     "price": 43233.0,
+     "chg": -3.34
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1373.88,
-     "chg": -2.15
+     "price": 1331.46,
+     "chg": -3.2
     }
    ]
   },
@@ -2495,14 +2499,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:54 ET",
+   "asOf": "10:14 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "OpenAI",
-     "p": 65,
-     "chg": 62,
+     "p": 67,
+     "chg": 65,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 592885
@@ -2512,7 +2516,7 @@
      "q": "Anthropic announces a Millennium Prize solution by...?",
      "lead": "",
      "p": ">99",
-     "chg": 27,
+     "chg": 32,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt",
      "v24": 445237
@@ -2522,7 +2526,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 38,
-     "chg": 4,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 221402
@@ -2541,5 +2545,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-16T15:18:00Z"
+ "next": "2026-12-16T16:18:00Z"
 }
