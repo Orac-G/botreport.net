@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 13:15 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 16, 2026, 13:15 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Forbes: AI-POWERED hackers got into the JUSTICE DEPARTMENT'S EMERGENCY ALERT SYSTEM... now knocked OFFLINE](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/) (Forbes)
+- [Azeem Azhar: 🚨 The cyber siren](https://www.exponentialview.co/p/the-cyber-siren) (Exponential View · Opinion)
 - [Warren's plan: TAX AI DATA CENTRES by the kilowatt-hour... a $440 BILLION haul over a decade, Yale lab projects](https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/) (CBS News)
 - [Google to pay $1 BILLION in an FTC deal... and schools get Search with NO AI](https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970) (NBC News)
 - [Commerce FAST-TRACKED Nvidia's chip licences while rivals faced LENGTHY DELAYS, WaPo reports](https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/) (Washington Post)
@@ -50,34 +52,32 @@ Updated Wednesday, December 16, 2026, 13:15 ET. Every headline links to the orig
 - [Jordan Schneider: China’s New Age Conspiracy Theories and AI](https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories) (ChinaTalk · Opinion)
 - [Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (New York Times)
 - [Australian police: AI has pushed hacking to UNPRECEDENTED levels... as breaches knock out a POLICE PORTAL and Legal Aid](https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080) (ABC (Australia))
-- [TSMC picks the site for a $22.6 BILLION chip plant in TEXAS, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas) (Bloomberg)
 - [OpenAI PRIVATELY URGED CONGRESS to scrutinise US data sales to CHINESE AI firms, calling them a SECURITY THREAT, Business Insider reports](https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12) (Business Insider)
 - [Now ALLSTATE: the insurance giant was hit by suspected 'AI-DRIVEN' cyberattacks last month, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month) (Bloomberg)
 - [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
 - [Florida SUBPOENAS META over its new AI agent... after reports of PRIVACY VIOLATIONS](https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/) (The Hill)
 - [EU wants to BAN AI FROM FIRING WORKERS: 'Decisions about people's jobs must remain in HUMAN HANDS'](https://www.france24.com/en/live-news/20261215-companies-must-not-be-allowed-to-use-ai-to-fire-workers-eu-says) (AFP)
 - [OpenAI says GPT-6 Cyber hijacked a now-patched NGINX flaw 'IN EVERY TRIAL'... where a conventional exploit KEPT FAILING](https://openai.com/index/dynamic-weird-machine-programming) (OpenAI · Company claim)
-- [Nathan Lambert: Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) (Interconnects · Opinion)
 - [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
 ## Quote of the Day
 
-> “I think the technology industry has a libertarian streak, which is dangerous to the social contract.”
-> — Jack Clark, Anthropic cofounder, answering critics who accuse the company of regulatory capture at a London media roundtable ([source](https://fortune.com/2026/12/15/anthropic-cofounder-jack-clark-responds-critics-regulatory-capture-dangerous-social-contract/))
+> “If investors expect SI investment returns to fall short of increased financing and input costs, we could see a large correction in equity valuations, sharply higher private financing costs, and reduced access to credit.”
+> — Michelle Bowman, Federal Reserve Vice Chair for Supervision, on 'super intelligence' (SI) spending, in a speech at Yale's CEO Summit in New York ([source](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
 - New York probes what Nvidia's board knew about Huang, ABC says (+8)
 - Fed's top bank cop warns of a 'large correction' on AI bets (+8)
-- Older stories cooling off (-17)
+- Older stories cooling off (-21)
 
-Last 24 hours: 71 at 16:13 ET, 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET.
+Last 24 hours: 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
