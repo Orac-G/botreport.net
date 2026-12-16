@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Wednesday, December 16, 2026, 04:13 ET. Every headline links to the orig
 
 ## Top stories
 
+- [$200 MILLION of stolen Nvidia chips found in STOLEN TRUCKS... police see a 'CRIMINAL SYNDICATE'](https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868) (NBC News)
 - [UK PM's AI warning: people might NOT BE ABLE TO WITHDRAW THEIR MONEY](https://uk.news.yahoo.com/andy-burnham-warns-ai-could-060034667.html) (PA)
 - [Tech stocks tumble into a BEAR MARKET... and the Dow WIPES OUT its 2026 gains](https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html) (CNBC)
 - [Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (New York Times)
-- [Trump REJECTS AI RULES 'to protect BRILLIANT GENIUSES'... as Britain offers a VOLUNTARY pact](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (The Guardian)
 
 ## All stories (newest first)
 
+- [Pentagon wants $50 BILLION for AI COMPUTE... frontier models and CLASSIFIED DATA CENTRES, officials tell the Washington Post](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/) (Washington Post)
 - [Goldman: AI already shaves 5,000 US JOBS A MONTH... and the most exposed workers have BARELY STARTED using it](https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/) (Fortune)
 - [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
 - [Apple Watch AI that SUMMARISES OTHER PEOPLE'S CHATS 'could become a legal issue' in Korea, an official says... where eavesdropping carries UP TO 10 YEARS](https://www.koreaherald.com/article/10971577) (Korea Herald)
@@ -34,6 +35,7 @@ Updated Wednesday, December 16, 2026, 04:13 ET. Every headline links to the orig
 - [Now ALLSTATE: the insurance giant was hit by suspected 'AI-DRIVEN' cyberattacks last month, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month) (Bloomberg)
 - [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
 - [SpaceX to wall in its AI power plant, TALLER THAN THE GREAT WALL OF CHINA... to muffle the NOISE neighbours are suing over, mayor said Dec. 1](https://fortune.com/2026/12/15/spacex-plans-to-build-wall-taller-than-great-wall-of-china-around-power-plant-mississippi-dull-data-center-noise/) (Fortune)
+- [Trump REJECTS AI RULES 'to protect BRILLIANT GENIUSES'... as Britain offers a VOLUNTARY pact](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (The Guardian)
 - [Florida SUBPOENAS META over its new AI agent... after reports of PRIVACY VIOLATIONS](https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/) (The Hill)
 - [Nvidia SWEETENS THE TERMS for US buyers... a $15.7 BILLION Oracle deal among them, sources tell Semafor](https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow) (Semafor)
 - [Pentagon orders reusable 'BOMBER' DRONES built to strike TARGET AFTER TARGET... four winners named](https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/) (DefenseScoop)
@@ -51,17 +53,14 @@ Updated Wednesday, December 16, 2026, 04:13 ET. Every headline links to the orig
 - [OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER build superintelligence' than lose control](https://openai.com/index/preserving-human-understanding/) (OpenAI · Company claim)
 - [Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a source says](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/) (TheWrap)
 - [Scott Aaronson: Statement from Cryptographers](https://scottaaronson.blog/?p=10494) (Shtetl-Optimized · Opinion)
-- [Tesla's SELF-DRIVING system wins approval for the WHOLE EU... as campaigners raise SAFETY CONCERNS](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo) (BBC)
 - [OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathematician calls the proof 'BORDERLINE UNREADABLE'](https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) (Scientific American · Not yet verified)
 - [AI for COWS is now a $5.3 BILLION business: Halter raises $255 million, with Thiel's VC fund in the round](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows) (Bloomberg)
 - [Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... and Claude LED 26% of its AI R&D](https://www.anthropic.com/institute/scaling-agents) (Anthropic · Company claim)
 - [OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT'](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies) (Axios)
 - [Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI](https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915) (AP (ABC News))
-- [DeepMind's HASSABIS privately urged No 10 to put MORE AI into Britain's DEFENCE, Guardian reports](https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence) (The Guardian)
 - [Australia's eSafety: Discord and Snap DIDN'T TEST whether their AI could make CHILD ABUSE MATERIAL](https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282) (ABC (Australia))
 - [Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) (CNBC (Reuters))
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
-- [Britain's PM: the world may be 'MONTHS, POSSIBLY WEEKS, AWAY from quite a DANGEROUS INCIDENT' with AI](https://www.france24.com/en/live-news/20261214-uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027) (AFP)
 
 ## Quote of the Day
 
@@ -70,15 +69,15 @@ Updated Wednesday, December 16, 2026, 04:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
-- UK PM: an AI incident could stop people withdrawing cash (+9)
-- OpenAI's AI claims it has proved Beal's conjecture (+8)
+- $200 million of stolen Nvidia chips found in stolen trucks (+12)
+- Pentagon wants $50 billion for AI compute, WaPo reports (+9)
 - Older stories cooling off (-13)
 
-Last 24 hours: 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET.
+Last 24 hours: 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
