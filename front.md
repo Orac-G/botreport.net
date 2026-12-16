@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Wednesday, December 16, 2026, 08:14 ET. Every headline links to the orig
 
 ## Top stories
 
+- [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
 - [Nvidia has shed $2.9 TRILLION, ROUGHLY HALF its value, since October... as Huang admits MORE AFFAIRS](https://www.semafor.com/article/12/16/2026/huang-admits-to-more-affairs-as-pressure-piles-on-nvidia) (Semafor)
 - [$200 MILLION of stolen Nvidia chips found in STOLEN TRUCKS... police see a 'CRIMINAL SYNDICATE'](https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868) (NBC News)
 - [UK PM's AI warning: people might NOT BE ABLE TO WITHDRAW THEIR MONEY](https://uk.news.yahoo.com/andy-burnham-warns-ai-could-060034667.html) (PA)
-- [Tuesday's close: tech stocks tumble into a BEAR MARKET... and the Dow WIPES OUT its 2026 gains](https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html) (CNBC)
 
 ## All stories (newest first)
 
+- [FBI warns of an AI attack tool's SPREE... and incident responders are TURNING AWAY NEW CLIENTS, Krebs reports](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) (KrebsOnSecurity)
 - [OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports](https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/) (Washington Post)
 - [Cut off from Nvidia, China's AI companies fear becoming 'CANNON FODDER'... as homegrown chips FALL SHORT](https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html) (New York Times)
 - [Patriots owner's $17 BILLION data centre meets a SMALL-TOWN MUTINY in New England, Bloomberg reports](https://www.bloomberg.com/news/features/2026-12-16/new-england-patriots-owner-faces-local-mutiny-over-17-billion-data-center) (Bloomberg)
@@ -31,6 +32,7 @@ Updated Wednesday, December 16, 2026, 08:14 ET. Every headline links to the orig
 - [DeepSeek confirms it TRAINED ON HUAWEI CHIPS for the first time... its new model was built on Nvidia AND Ascend, Caixin reports](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html) (Caixin Global)
 - [Casey Newton: OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/) (Platformer · Opinion)
 - [Oracle to REFUND $13.3 BILLION to customers after the US TIGHTENS AI chip export rules, FT reports](https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01) (Financial Times)
+- [Tuesday's close: tech stocks tumble into a BEAR MARKET... and the Dow WIPES OUT its 2026 gains](https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html) (CNBC)
 - [Trump says he TALKED HUANG'S SCANDAL OVER WITH XI... and warns mistreating him could send him to CHINA](https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html) (CNBC)
 - [NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill](https://www.koreaherald.com/article/10971066) (Korea Herald)
 - [Jordan Schneider: China’s New Age Conspiracy Theories and AI](https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories) (ChinaTalk · Opinion)
@@ -68,15 +70,15 @@ Updated Wednesday, December 16, 2026, 08:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- Four states sue the AI labs to halt training new models (+16)
-- Nvidia down $2.9 trillion as Huang admits more affairs (+8)
-- Older stories cooling off (-26)
+- Four states sue the AI labs to halt training new models (+15)
+- An AI-written paper dents Bitcoin's maths, in theory only (+8)
+- Older stories cooling off (-24)
 
-Last 24 hours: 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET.
+Last 24 hours: 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
