@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 16, 2026, 15:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Lutnick's X BLITZ before he testifies: 'FAKE NEWS', swipes at Raimondo... and a lawyer who is 'NOT MY LAWYER'](https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html) (CNBC)
+- [Hidden in the Claude-made Lean proofs: 62 MORE THEOREMS the authors never announced... and an MIT checker's 480 CHECKS all pass](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) (MIT (Andrew Sutherland))
 - [Nvidia NEARS a $17 BILLION chip sale to Anthropic... with WALL STREET footing the bill, FT reports](https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e) (Financial Times)
 - [Nvidia chip SMUGGLING may have been a BROADER PROBLEM, says the Senate intelligence committee's top Democrat](https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says) (Bloomberg)
 - [Forbes: AI-POWERED hackers got into the JUSTICE DEPARTMENT'S EMERGENCY ALERT SYSTEM... now knocked OFFLINE](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/) (Forbes)
@@ -57,8 +59,6 @@ Updated Wednesday, December 16, 2026, 15:14 ET. Every headline links to the orig
 - [OpenAI PRIVATELY URGED CONGRESS to scrutinise US data sales to CHINESE AI firms, calling them a SECURITY THREAT, Business Insider reports](https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12) (Business Insider)
 - [Now ALLSTATE: the insurance giant was hit by suspected 'AI-DRIVEN' cyberattacks last month, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month) (Bloomberg)
 - [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
-- [Florida SUBPOENAS META over its new AI agent... after reports of PRIVACY VIOLATIONS](https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/) (The Hill)
-- [EU wants to BAN AI FROM FIRING WORKERS: 'Decisions about people's jobs must remain in HUMAN HANDS'](https://www.france24.com/en/live-news/20261215-companies-must-not-be-allowed-to-use-ai-to-fire-workers-eu-says) (AFP)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 15:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- Four states sue the AI labs to halt training new models (+8)
-- New York probes what Nvidia's board knew about Huang, ABC says (+8)
+- Four states sue the AI labs to halt training new models (+9)
+- 62 unannounced theorems hide in Claude's Lean proofs (+8)
 - Older stories cooling off (-23)
 
-Last 24 hours: 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET.
+Last 24 hours: 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
