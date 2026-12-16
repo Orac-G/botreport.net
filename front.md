@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 18:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 15, 2026, 18:15 ET. Every headline links to the origin
 
 ## Top stories
 
+- [JPMorgan strategist: an AI bear market would wipe $25 TRILLION off Americans](https://fortune.com/2026/12/15/ai-wipeout-25-trillion-recession-capex-spike-david-kelly-jpmorgan-goldman/) (Fortune · Analysis)
 - [Trump REJECTS AI RULES 'to protect BRILLIANT GENIUSES'... as Britain offers a VOLUNTARY pact](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (The Guardian)
 - [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 - [Tesla's SELF-DRIVING system wins approval for the WHOLE EU... as campaigners raise SAFETY CONCERNS](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo) (BBC)
-- [Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) (CNBC (Reuters))
 
 ## All stories (newest first)
 
+- [OpenAI PRIVATELY URGED CONGRESS to scrutinise US data sales to CHINESE AI firms, calling them a SECURITY THREAT, Business Insider reports](https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12) (Business Insider)
 - [Now ALLSTATE: the insurance giant was hit by suspected 'AI-DRIVEN' cyberattacks last month, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month) (Bloomberg)
 - [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
 - [SpaceX to wall in its AI power plant, TALLER THAN THE GREAT WALL OF CHINA... to muffle the NOISE neighbours are suing over, mayor said Dec. 1](https://fortune.com/2026/12/15/spacex-plans-to-build-wall-taller-than-great-wall-of-china-around-power-plant-mississippi-dull-data-center-noise/) (Fortune)
@@ -44,6 +45,7 @@ Updated Tuesday, December 15, 2026, 18:15 ET. Every headline links to the origin
 - [Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI](https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915) (AP (ABC News))
 - [DeepMind's HASSABIS privately urged No 10 to put MORE AI into Britain's DEFENCE, Guardian reports](https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence) (The Guardian)
 - [Australia's eSafety: Discord and Snap DIDN'T TEST whether their AI could make CHILD ABUSE MATERIAL](https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282) (ABC (Australia))
+- [Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) (CNBC (Reuters))
 - [Nvidia's HUANG COMEBACK RALLY is gone: shares close at their LOWEST since May 2025](https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html) (CNBC)
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 - [Chinese chairman CHARGED in the US Nvidia chip-smuggling case STEPS DOWN, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling) (Bloomberg)
@@ -61,7 +63,6 @@ Updated Tuesday, December 15, 2026, 18:15 ET. Every headline links to the origin
 - [ByteDance SWITCHES OFF the AI agent on its Doubao phones... the feature they were SOLD ON](https://www.caixinglobal.com/2026-12-14/bytedance-to-shut-down-doubao-phones-ai-agent-services-102515345.html) (Caixin)
 - [Dean Ball: Is Insurance the Answer?](https://www.hyperdimensional.co/p/is-insurance-the-answer) (Hyperdimensional · Opinion)
 - [Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch · Company claim)
-- [Times: Trump's SPY CHIEF and Vance's security adviser talked to Nvidia's board lawyer as the White House REASSURED it about HUANG](https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html) (New York Times)
 
 ## Quote of the Day
 
@@ -70,15 +71,15 @@ Updated Tuesday, December 15, 2026, 18:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 8 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- OpenAI's AI claims it has proved Beal's conjecture (+9)
-- Allstate hit by suspected AI-driven hacks, Bloomberg says (+6)
+- OpenAI's AI claims it has proved Beal's conjecture (+8)
+- Trump rejects AI rules 'to protect brilliant geniuses' (+6)
 - Older stories cooling off (-7)
 
-Last 24 hours: 60 at 21:13 ET, 66 at 00:13 ET, 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET.
+Last 24 hours: 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
