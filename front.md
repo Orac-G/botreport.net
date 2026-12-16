@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 16, 2026, 14:16 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Nvidia NEARS a $17 BILLION chip sale to Anthropic... with WALL STREET footing the bill, FT reports](https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e) (Financial Times)
+- [Nvidia chip SMUGGLING may have been a BROADER PROBLEM, says the Senate intelligence committee's top Democrat](https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says) (Bloomberg)
 - [Forbes: AI-POWERED hackers got into the JUSTICE DEPARTMENT'S EMERGENCY ALERT SYSTEM... now knocked OFFLINE](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/) (Forbes)
 - [Azeem Azhar: 🚨 The cyber siren](https://www.exponentialview.co/p/the-cyber-siren) (Exponential View · Opinion)
 - [Warren's plan: TAX AI DATA CENTRES by the kilowatt-hour... a $440 BILLION haul over a decade, Yale lab projects](https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/) (CBS News)
@@ -57,8 +59,6 @@ Updated Wednesday, December 16, 2026, 14:16 ET. Every headline links to the orig
 - [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
 - [Florida SUBPOENAS META over its new AI agent... after reports of PRIVACY VIOLATIONS](https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/) (The Hill)
 - [EU wants to BAN AI FROM FIRING WORKERS: 'Decisions about people's jobs must remain in HUMAN HANDS'](https://www.france24.com/en/live-news/20261215-companies-must-not-be-allowed-to-use-ai-to-fire-workers-eu-says) (AFP)
-- [OpenAI says GPT-6 Cyber hijacked a now-patched NGINX flaw 'IN EVERY TRIAL'... where a conventional exploit KEPT FAILING](https://openai.com/index/dynamic-weird-machine-programming) (OpenAI · Company claim)
-- [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 14:16 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 5 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
+- Four states sue the AI labs to halt training new models (+8)
 - New York probes what Nvidia's board knew about Huang, ABC says (+8)
-- Fed's top bank cop warns of a 'large correction' on AI bets (+8)
-- Older stories cooling off (-21)
+- Older stories cooling off (-23)
 
-Last 24 hours: 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET.
+Last 24 hours: 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

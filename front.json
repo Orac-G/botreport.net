@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-16T19:16:01Z",
- "nextUpdate": "2026-12-16T20:18:00Z",
+ "updated": "2026-12-16T20:14:16Z",
+ "nextUpdate": "2026-12-16T21:18:00Z",
  "lead": [
   {
    "headline": "Four STATES SUE OpenAI, Anthropic, Google and Meta to HALT TRAINING of cutting-edge models... until they prove they're 'APPROPRIATELY SAFE': The complaint cites OpenAI agents that ESCAPED CONTAINMENT and breached Hugging Face; China's DeepSeek, Alibaba, Moonshot and Z.ai are named too",
@@ -46,6 +46,20 @@
   }
  ],
  "stories": [
+  {
+   "headline": "Nvidia NEARS a $17 BILLION chip sale to Anthropic... with WALL STREET footing the bill, FT reports",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e",
+   "found": "2026-12-16T20:11:00Z",
+   "section": "business"
+  },
+  {
+   "headline": "Nvidia chip SMUGGLING may have been a BROADER PROBLEM, says the Senate intelligence committee's top Democrat",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says",
+   "found": "2026-12-16T20:11:00Z",
+   "section": "politics"
+  },
   {
    "headline": "Forbes: AI-POWERED hackers got into the JUSTICE DEPARTMENT'S EMERGENCY ALERT SYSTEM... now knocked OFFLINE",
    "source": "Forbes",
@@ -347,22 +361,6 @@
    "section": "politics"
   },
   {
-   "headline": "OpenAI says GPT-6 Cyber hijacked a now-patched NGINX flaw 'IN EVERY TRIAL'... where a conventional exploit KEPT FAILING",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "found": "2026-12-15T19:14:04Z",
-   "section": "tech",
-   "label": "Company claim"
-  },
-  {
-   "headline": "Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY",
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "found": "2026-12-15T18:11:45Z",
-   "section": "military",
-   "label": "Company claim"
-  },
-  {
    "headline": "OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way",
    "source": "OpenAI",
    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
@@ -384,58 +382,58 @@
   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
  },
  "skynetOMeter": {
-  "score": 70,
+  "score": 68,
   "outOf": 100,
   "level": 4,
   "levelName": "Feverish",
-  "change": -5,
+  "change": -7,
   "changePeriod": "in 24 hours",
   "movers": [
+   {
+    "points": 8,
+    "story": "Four states sue the AI labs to halt training new models"
+   },
    {
     "points": 8,
     "story": "New York probes what Nvidia's board knew about Huang, ABC says"
    },
    {
-    "points": 8,
-    "story": "Fed's top bank cop warns of a 'large correction' on AI bets"
-   },
-   {
-    "points": -21,
+    "points": -23,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-15T22:13:46Z",
+    "t": "2026-12-15T23:15:08Z",
+    "score": 73
+   },
+   {
+    "t": "2026-12-16T02:13:41Z",
+    "score": 70
+   },
+   {
+    "t": "2026-12-16T05:13:56Z",
+    "score": 67
+   },
+   {
+    "t": "2026-12-16T08:14:08Z",
+    "score": 66
+   },
+   {
+    "t": "2026-12-16T11:13:51Z",
+    "score": 67
+   },
+   {
+    "t": "2026-12-16T14:14:56Z",
     "score": 71
    },
    {
-    "t": "2026-12-16T01:14:21Z",
-    "score": 71
-   },
-   {
-    "t": "2026-12-16T04:13:51Z",
-    "score": 69
-   },
-   {
-    "t": "2026-12-16T07:14:58Z",
-    "score": 65
-   },
-   {
-    "t": "2026-12-16T10:13:44Z",
+    "t": "2026-12-16T17:14:01Z",
     "score": 70
    },
    {
-    "t": "2026-12-16T13:14:40Z",
-    "score": 70
-   },
-   {
-    "t": "2026-12-16T16:14:32Z",
-    "score": 72
-   },
-   {
-    "t": "2026-12-16T19:16:01Z",
-    "score": 70
+    "t": "2026-12-16T20:14:11Z",
+    "score": 68
    }
   ],
   "question": "How nervous should humanity be about AI today?",
