@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 15, 2026, 22:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Oracle to REFUND $13.3 BILLION to customers after the US TIGHTENS AI chip export rules, FT reports](https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01) (Financial Times)
 - [Trump says he TALKED HUANG'S SCANDAL OVER WITH XI... and warns mistreating him could send him to CHINA](https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html) (CNBC)
 - [NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill](https://www.koreaherald.com/article/10971066) (Korea Herald)
 - [Jordan Schneider: China’s New Age Conspiracy Theories and AI](https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories) (ChinaTalk · Opinion)
@@ -58,7 +59,6 @@ Updated Tuesday, December 15, 2026, 22:14 ET. Every headline links to the origin
 - [Britain's PM: the world may be 'MONTHS, POSSIBLY WEEKS, AWAY from quite a DANGEROUS INCIDENT' with AI](https://www.france24.com/en/live-news/20261214-uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027) (AFP)
 - [China's Hygon unveils a NEW AI CHIP and supernode design... as US curbs push Beijing to REPLACE NVIDIA](https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia) (South China Morning Post)
 - [Vitalik Buterin wants to make Ethereum AI-PROOF: '128 bits is NOT GUARANTEED to be future-proof'](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403) (The Block)
-- [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
 - [Zvi Mowshowitz: Astra 6.3: The System Card](https://thezvi.substack.com/p/astra-63-the-system-card) (Zvi Mowshowitz · Opinion)
 - [Korea's state-backed AI won't discuss the SK CHAIRMAN'S DIVORCE in Korean... ask in English and it spells out the $706 MILLION settlement](https://www.koreaherald.com/article/10970042) (Korea Herald)
 
@@ -69,15 +69,15 @@ Updated Tuesday, December 15, 2026, 22:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 8 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- Tech stocks hit a bear market; the Dow's 2026 gains are gone (+9)
+- Tech stocks hit a bear market; the Dow's 2026 gains are gone (+8)
 - OpenAI's AI claims it has proved Beal's conjecture (+8)
-- Older stories cooling off (-9)
+- Older stories cooling off (-7)
 
-Last 24 hours: 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET, 71 at 22:14 ET.
+Last 24 hours: 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
