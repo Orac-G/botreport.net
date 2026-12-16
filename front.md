@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 10:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Wednesday, December 16, 2026, 10:13 ET. Every headline links to the orig
 
 ## Top stories
 
+- [Beijing says Trump told Xi the US is 'WILLING TO EXPORT MORE CHIPS' to China](https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china) (PBS NewsHour)
 - [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
 - [Nvidia has shed $2.9 TRILLION, ROUGHLY HALF its value, since October... as Huang admits MORE AFFAIRS](https://www.semafor.com/article/12/16/2026/huang-admits-to-more-affairs-as-pressure-piles-on-nvidia) (Semafor)
 - [$200 MILLION of stolen Nvidia chips found in STOLEN TRUCKS... police see a 'CRIMINAL SYNDICATE'](https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868) (NBC News)
-- [UK PM's AI warning: people might NOT BE ABLE TO WITHDRAW THEIR MONEY](https://uk.news.yahoo.com/andy-burnham-warns-ai-could-060034667.html) (PA)
 
 ## All stories (newest first)
 
+- [Google's GEMINI TITANIUM helped find 100+ ZERO-DAYS in 48 HOURS, it says... and only VETTED DEFENDERS get access](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) (Google · Company claim)
 - [AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds](https://metr.org/blog/2026-12-15-monitorability/) (METR · Preprint)
 - [Anthropic: the most AI-EXPOSED industries are pulling 6 POINTS A YEAR ahead on productivity... with NO VISIBLE HIT to jobs yet](https://anthropic.com/research/economic-index-december-2026-report) (Anthropic · Company claim)
 - [Zvi Mowshowitz: Dario Amodei Downplays Misalignment and Existential AI Risks](https://thezvi.substack.com/p/dario-amodei-downplays-misalignment) (Zvi Mowshowitz · Opinion)
@@ -31,6 +32,7 @@ Updated Wednesday, December 16, 2026, 10:13 ET. Every headline links to the orig
 - [130 new GAS PLANTS planned for AI data centres could add a GERMANY'S WORTH of emissions every year, study finds](https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany) (The Guardian)
 - [Pentagon wants $50 BILLION for AI COMPUTE... frontier models and CLASSIFIED DATA CENTRES, officials tell the Washington Post](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/) (Washington Post)
 - [Goldman: AI already shaves 5,000 US JOBS A MONTH... and the most exposed workers have BARELY STARTED using it](https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/) (Fortune)
+- [UK PM's AI warning: people might NOT BE ABLE TO WITHDRAW THEIR MONEY](https://uk.news.yahoo.com/andy-burnham-warns-ai-could-060034667.html) (PA)
 - [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
 - [DeepSeek confirms it TRAINED ON HUAWEI CHIPS for the first time... its new model was built on Nvidia AND Ascend, Caixin reports](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html) (Caixin Global)
 - [Casey Newton: OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/) (Platformer · Opinion)
@@ -57,10 +59,7 @@ Updated Wednesday, December 16, 2026, 10:13 ET. Every headline links to the orig
 - [Nathan Lambert: Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) (Interconnects · Opinion)
 - [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 - [Trump's cyber chief pick helped the Pentagon BLACKLIST ANTHROPIC... then reported owning its STOCK, CNBC finds](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) (CNBC)
-- [Google says Gemini 4 built enzymes that fix CO2 FASTER THAN NATURE'S... in early lab tests](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) (Google · Company claim)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
-- [Trump says he and Xi will discuss AI 'GUARDRAILS'... as G20 leaders WARN of the risks](https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks) (Bloomberg)
-- [OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER build superintelligence' than lose control](https://openai.com/index/preserving-human-understanding/) (OpenAI · Company claim)
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
 ## Quote of the Day
@@ -70,15 +69,15 @@ Updated Wednesday, December 16, 2026, 10:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
-- Four states sue the AI labs to halt training new models (+13)
-- AI agents learn to hide side jobs; the watchdogs keep up (+8)
-- Older stories cooling off (-19)
+- Four states sue the AI labs to halt training new models (+9)
+- Google's cyber AI found 100+ zero-days; only vetted users get it (+8)
+- Older stories cooling off (-13)
 
-Last 24 hours: 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET.
+Last 24 hours: 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
