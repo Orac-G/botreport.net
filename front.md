@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 15, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 15, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Tuesday, December 15, 2026, 19:14 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (New York Times)
 - [JPMorgan strategist: an AI bear market would wipe $25 TRILLION off Americans](https://fortune.com/2026/12/15/ai-wipeout-25-trillion-recession-capex-spike-david-kelly-jpmorgan-goldman/) (Fortune · Analysis)
 - [Trump REJECTS AI RULES 'to protect BRILLIANT GENIUSES'... as Britain offers a VOLUNTARY pact](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (The Guardian)
 - [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
-- [Tesla's SELF-DRIVING system wins approval for the WHOLE EU... as campaigners raise SAFETY CONCERNS](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo) (BBC)
 
 ## All stories (newest first)
 
+- [Australian police: AI has pushed hacking to UNPRECEDENTED levels... as breaches knock out a POLICE PORTAL and Legal Aid](https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080) (ABC (Australia))
+- [TSMC picks the site for a $22.6 BILLION chip plant in TEXAS, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas) (Bloomberg)
 - [OpenAI PRIVATELY URGED CONGRESS to scrutinise US data sales to CHINESE AI firms, calling them a SECURITY THREAT, Business Insider reports](https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12) (Business Insider)
 - [Now ALLSTATE: the insurance giant was hit by suspected 'AI-DRIVEN' cyberattacks last month, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month) (Bloomberg)
 - [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
@@ -38,6 +40,7 @@ Updated Tuesday, December 15, 2026, 19:14 ET. Every headline links to the origin
 - [Bloomberg: G20 calls AI 'SUPER INTELLIGENCE'... 'OUT OF RESPECT FOR THE US PRESIDENCY'](https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us) (Bloomberg)
 - [Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a source says](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/) (TheWrap)
 - [Scott Aaronson: Statement from Cryptographers](https://scottaaronson.blog/?p=10494) (Shtetl-Optimized · Opinion)
+- [Tesla's SELF-DRIVING system wins approval for the WHOLE EU... as campaigners raise SAFETY CONCERNS](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo) (BBC)
 - [OpenAI's AI claims CATALAN'S CONSTANT is irrational... one mathematician calls the proof 'BORDERLINE UNREADABLE'](https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/) (Scientific American · Not yet verified)
 - [AI for COWS is now a $5.3 BILLION business: Halter raises $255 million, with Thiel's VC fund in the round](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows) (Bloomberg)
 - [Anthropic: 43,000 AGENTS at work at once, next to 5,300 humans... and Claude LED 26% of its AI R&D](https://www.anthropic.com/institute/scaling-agents) (Anthropic · Company claim)
@@ -57,12 +60,7 @@ Updated Tuesday, December 15, 2026, 19:14 ET. Every headline links to the origin
 - [Nvidia tells Amazon it can PAY FOR ITS CHIPS UP TO A YEAR LATE... and Meta got generous terms too, FT reports](https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d) (Financial Times)
 - [The TENANT PAYS THE LANDLORD'S JUNK-BOND INTEREST: Anthropic reportedly covers TeraWulf's $5.25 BILLION data-centre debt above 8.6%](https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project) (Bloomberg)
 - [Korea's state-backed AI won't discuss the SK CHAIRMAN'S DIVORCE in Korean... ask in English and it spells out the $706 MILLION settlement](https://www.koreaherald.com/article/10970042) (Korea Herald)
-- [OpenAI turns to CHINESE AD FIRMS to lift revenue before its IPO, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo) (Bloomberg)
-- [Invited to Trump's G20 dinner, Nvidia's HUANG STAYS HOME... as Congress circles his China chips](https://www.cnbc.com/video/2026/12/14/nvidias-jensen-huang-was-invited-to-g20-dinner-but-is-unable-to-attend-sources.html) (CNBC)
-- ['It feels like being BATTERED': Korea's call-centre workers now face AI CALLERS that never stop asking... 88.8% have had one](https://www.koreaherald.com/article/10969870) (Korea Herald)
-- [ByteDance SWITCHES OFF the AI agent on its Doubao phones... the feature they were SOLD ON](https://www.caixinglobal.com/2026-12-14/bytedance-to-shut-down-doubao-phones-ai-agent-services-102515345.html) (Caixin)
 - [Dean Ball: Is Insurance the Answer?](https://www.hyperdimensional.co/p/is-insurance-the-answer) (Hyperdimensional · Opinion)
-- [Microsoft WALKED AWAY from Oracle's GPUs... Oracle says it re-rented them at a 12% PREMIUM within 6.5 HOURS](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch · Company claim)
 
 ## Quote of the Day
 
@@ -71,15 +69,15 @@ Updated Tuesday, December 15, 2026, 19:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 7 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
+- Huang admitted more affairs with foreign women, NYT says (+9)
 - OpenAI's AI claims it has proved Beal's conjecture (+8)
-- Trump rejects AI rules 'to protect brilliant geniuses' (+6)
-- Older stories cooling off (-7)
+- Older stories cooling off (-9)
 
-Last 24 hours: 63 at 22:14 ET, 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET.
+Last 24 hours: 60 at 23:13 ET, 62 at 02:14 ET, 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
