@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,10 @@ Updated Wednesday, December 16, 2026, 11:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Google to pay $1 BILLION in an FTC deal, Reuters reports... and schools get Search with NO AI](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) (Reuters)
+- [Commerce FAST-TRACKED Nvidia's chip licences while rivals faced LENGTHY DELAYS, WaPo reports](https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/) (Washington Post)
+- [White House's new AI jobs tracker says AI is CHANGING JOBS more than ELIMINATING them](https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458) (ABC News (AP))
+- [Extortion crew tied to THE COM shows signs of using the ARTEX AI attack tool, Unit 42 says](https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/) (CyberScoop)
 - [Google's GEMINI TITANIUM helped find 100+ ZERO-DAYS in 48 HOURS, it says... and only VETTED DEFENDERS get access](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) (Google · Company claim)
 - [AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds](https://metr.org/blog/2026-12-15-monitorability/) (METR · Preprint)
 - [Anthropic: the most AI-EXPOSED industries are pulling 6 POINTS A YEAR ahead on productivity... with NO VISIBLE HIT to jobs yet](https://anthropic.com/research/economic-index-december-2026-report) (Anthropic · Company claim)
@@ -49,13 +53,9 @@ Updated Wednesday, December 16, 2026, 11:14 ET. Every headline links to the orig
 - [500 published papers show 'measured' data that matches RANDOM NUMBER GENERATORS, an AI-powered sleuthing startup claims... one in NATURE](https://blacklight.science/posts/papers-report-rng-data/) (Blacklight Science · Company claim)
 - [Trump REJECTS AI RULES 'to protect BRILLIANT GENIUSES'... as Britain offers a VOLUNTARY pact](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (The Guardian)
 - [Florida SUBPOENAS META over its new AI agent... after reports of PRIVACY VIOLATIONS](https://thehill.com/policy/technology/6283041-florida-subpoenas-meta-ai-agent/) (The Hill)
-- [Nvidia SWEETENS THE TERMS for US buyers... a $15.7 BILLION Oracle deal among them, sources tell Semafor](https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow) (Semafor)
 - [Pentagon orders reusable 'BOMBER' DRONES built to strike TARGET AFTER TARGET... four winners named](https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/) (DefenseScoop)
-- [Democrats from BOTH WINGS push a TAX ON AI DATA CENTRES' power use... as they take over Congress, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-15/ai-data-center-tax-pushed-by-progressive-moderate-democrats) (Bloomberg)
-- [Hegseth unveils the Pentagon's 'ELITE 8' drone lines, from robot boats to undersea drones... and $4.9 BILLION for COUNTER-DRONE systems](https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/) (Breaking Defense)
 - [EU wants to BAN AI FROM FIRING WORKERS: 'Decisions about people's jobs must remain in HUMAN HANDS'](https://www.france24.com/en/live-news/20261215-companies-must-not-be-allowed-to-use-ai-to-fire-workers-eu-says) (AFP)
 - [OpenAI says GPT-6 Cyber hijacked a now-patched NGINX flaw 'IN EVERY TRIAL'... where a conventional exploit KEPT FAILING](https://openai.com/index/dynamic-weird-machine-programming) (OpenAI · Company claim)
-- [Anthropic's Jack Clark to 'regulatory capture' critics: tech's LIBERTARIAN STREAK is 'DANGEROUS TO THE SOCIAL CONTRACT'](https://fortune.com/2026/12/15/anthropic-cofounder-jack-clark-responds-critics-regulatory-capture-dangerous-social-contract/) (Fortune)
 - [Nathan Lambert: Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) (Interconnects · Opinion)
 - [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 - [Trump's cyber chief pick helped the Pentagon BLACKLIST ANTHROPIC... then reported owning its STOCK, CNBC finds](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) (CNBC)
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 11:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
 - Four states sue the AI labs to halt training new models (+9)
 - Google's cyber AI found 100+ zero-days; only vetted users get it (+8)
-- Older stories cooling off (-13)
+- Older stories cooling off (-18)
 
-Last 24 hours: 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET.
+Last 24 hours: 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET, 70 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
