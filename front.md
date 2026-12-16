@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 03:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 16, 2026, 03:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Goldman: AI already shaves 5,000 US JOBS A MONTH... and the most exposed workers have BARELY STARTED using it](https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/) (Fortune)
 - [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
 - [Apple Watch AI that SUMMARISES OTHER PEOPLE'S CHATS 'could become a legal issue' in Korea, an official says... where eavesdropping carries UP TO 10 YEARS](https://www.koreaherald.com/article/10971577) (Korea Herald)
 - [DeepSeek confirms it TRAINED ON HUAWEI CHIPS for the first time... its new model was built on Nvidia AND Ascend, Caixin reports](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html) (Caixin Global)
@@ -69,15 +70,15 @@ Updated Wednesday, December 16, 2026, 03:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
-- UK PM: an AI incident could stop people withdrawing cash (+10)
+- UK PM: an AI incident could stop people withdrawing cash (+9)
 - OpenAI's AI claims it has proved Beal's conjecture (+8)
-- Older stories cooling off (-16)
+- Older stories cooling off (-13)
 
-Last 24 hours: 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET.
+Last 24 hours: 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
