@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 03:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Wednesday, December 16, 2026, 02:14 ET. Every headline links to the orig
 
 ## Top stories
 
+- [UK PM's AI warning: people might NOT BE ABLE TO WITHDRAW THEIR MONEY](https://uk.news.yahoo.com/andy-burnham-warns-ai-could-060034667.html) (PA)
 - [Tech stocks tumble into a BEAR MARKET... and the Dow WIPES OUT its 2026 gains](https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html) (CNBC)
 - [Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (New York Times)
 - [Trump REJECTS AI RULES 'to protect BRILLIANT GENIUSES'... as Britain offers a VOLUNTARY pact](https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement) (The Guardian)
-- [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 
 ## All stories (newest first)
 
@@ -42,12 +42,12 @@ Updated Wednesday, December 16, 2026, 02:14 ET. Every headline links to the orig
 - [OpenAI says GPT-6 Cyber hijacked a now-patched NGINX flaw 'IN EVERY TRIAL'... where a conventional exploit KEPT FAILING](https://openai.com/index/dynamic-weird-machine-programming) (OpenAI · Company claim)
 - [Anthropic's Jack Clark to 'regulatory capture' critics: tech's LIBERTARIAN STREAK is 'DANGEROUS TO THE SOCIAL CONTRACT'](https://fortune.com/2026/12/15/anthropic-cofounder-jack-clark-responds-critics-regulatory-capture-dangerous-social-contract/) (Fortune)
 - [Nathan Lambert: Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) (Interconnects · Opinion)
+- [Anthropic: CLAUDE ran the back office of a Moscow front RECRUITING FOREIGNERS FOR RUSSIA'S ARMY](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia) (Anthropic · Company claim)
 - [Trump's cyber chief pick helped the Pentagon BLACKLIST ANTHROPIC... then reported owning its STOCK, CNBC finds](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) (CNBC)
 - [Google says Gemini 4 built enzymes that fix CO2 FASTER THAN NATURE'S... in early lab tests](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) (Google · Company claim)
 - [Radiology giant RadNet tells the SEC of a rise in 'AI-DRIVEN' hacking... THREE BREACHES since October, patient data likely EXPOSED](https://therecord.media/radnet-radiology-company-reports-cyberattacks) (The Record)
 - [Trump says he and Xi will discuss AI 'GUARDRAILS'... as G20 leaders WARN of the risks](https://www.bloomberg.com/news/articles/2026-12-15/trump-xi-to-discuss-ai-guardrails-as-g20-leaders-warn-of-risks) (Bloomberg)
 - [OpenAI swears off FULL SELF-IMPROVING AI: it would 'rather NEVER build superintelligence' than lose control](https://openai.com/index/preserving-human-understanding/) (OpenAI · Company claim)
-- [Bloomberg: G20 calls AI 'SUPER INTELLIGENCE'... 'OUT OF RESPECT FOR THE US PRESIDENCY'](https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us) (Bloomberg)
 - [Suing OpenAI, the NYT SIGNS WITH GOOGLE... training included, a source says](https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/) (TheWrap)
 - [Scott Aaronson: Statement from Cryptographers](https://scottaaronson.blog/?p=10494) (Shtetl-Optimized · Opinion)
 - [Tesla's SELF-DRIVING system wins approval for the WHOLE EU... as campaigners raise SAFETY CONCERNS](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo) (BBC)
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 02:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
+- UK PM: an AI incident could stop people withdrawing cash (+10)
 - OpenAI's AI claims it has proved Beal's conjecture (+8)
-- DeepSeek trained on Huawei chips for the first time (+7)
-- Older stories cooling off (-12)
+- Older stories cooling off (-16)
 
-Last 24 hours: 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET.
+Last 24 hours: 64 at 03:15 ET, 64 at 06:13 ET, 72 at 09:14 ET, 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
