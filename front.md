@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 16, 2026, 01:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
+- [Apple Watch AI that SUMMARISES OTHER PEOPLE'S CHATS 'could become a legal issue' in Korea, an official says... where eavesdropping carries UP TO 10 YEARS](https://www.koreaherald.com/article/10971577) (Korea Herald)
 - [DeepSeek confirms it TRAINED ON HUAWEI CHIPS for the first time... its new model was built on Nvidia AND Ascend, Caixin reports](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html) (Caixin Global)
 - [Casey Newton: OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/) (Platformer · Opinion)
 - [Jeff Dean's startup Discovery Loop eyes a $22 BILLION valuation... after floating $50 BILLION before the AI trade LOST MOMENTUM, BI reports](https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12) (Business Insider)
@@ -59,8 +61,6 @@ Updated Wednesday, December 16, 2026, 01:13 ET. Every headline links to the orig
 - [Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) (CNBC (Reuters))
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 - [Britain's PM: the world may be 'MONTHS, POSSIBLY WEEKS, AWAY from quite a DANGEROUS INCIDENT' with AI](https://www.france24.com/en/live-news/20261214-uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027) (AFP)
-- [China's Hygon unveils a NEW AI CHIP and supernode design... as US curbs push Beijing to REPLACE NVIDIA](https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia) (South China Morning Post)
-- [Vitalik Buterin wants to make Ethereum AI-PROOF: '128 bits is NOT GUARANTEED to be future-proof'](https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403) (The Block)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 01:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 3 in 24 hours.**
 
 What moved it:
 
 - OpenAI's AI claims it has proved Beal's conjecture (+8)
-- DeepSeek trained on Huawei chips for the first time (+8)
-- Older stories cooling off (-15)
+- DeepSeek trained on Huawei chips for the first time (+7)
+- Older stories cooling off (-12)
 
-Last 24 hours: 63 at 01:13 ET, 61 at 04:13 ET, 71 at 07:14 ET, 71 at 10:13 ET, 73 at 13:14 ET, 71 at 16:13 ET, 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET.
+Last 24 hours: 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
