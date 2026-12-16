@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 16, 2026, 05:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [130 new GAS PLANTS planned for AI data centres could add a GERMANY'S WORTH of emissions every year, study finds](https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany) (The Guardian)
 - [Pentagon wants $50 BILLION for AI COMPUTE... frontier models and CLASSIFIED DATA CENTRES, officials tell the Washington Post](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/) (Washington Post)
 - [Goldman: AI already shaves 5,000 US JOBS A MONTH... and the most exposed workers have BARELY STARTED using it](https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/) (Fortune)
 - [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
@@ -59,7 +60,6 @@ Updated Wednesday, December 16, 2026, 05:13 ET. Every headline links to the orig
 - [OpenAI pitches a NEW FEDERAL AI AGENCY, and a global one: AI should advance 'ONLY AS FAST AS PEOPLE CAN CONTROL IT'](https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies) (Axios)
 - [Pope Leo XIV calls for a BAN ON ALL LETHAL AUTONOMOUS WEAPONS... and BINDING global rules for AI](https://abcnews.com/Technology/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934915) (AP (ABC News))
 - [Australia's eSafety: Discord and Snap DIDN'T TEST whether their AI could make CHILD ABUSE MATERIAL](https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282) (ABC (Australia))
-- [Nvidia FREEZES China shipments of four chips it is ALLOWED to sell there, Reuters sources say](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html) (CNBC (Reuters))
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
 ## Quote of the Day
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 05:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 8 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 3 in 24 hours.**
 
 What moved it:
 
 - $200 million of stolen Nvidia chips found in stolen trucks (+12)
 - Pentagon wants $50 billion for AI compute, WaPo reports (+9)
-- Older stories cooling off (-13)
+- Older stories cooling off (-18)
 
-Last 24 hours: 62 at 05:13 ET, 72 at 08:14 ET, 68 at 11:13 ET, 75 at 14:14 ET, 71 at 17:13 ET, 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET.
+Last 24 hours: 72 at 09:14 ET, 71 at 12:15 ET, 75 at 15:13 ET, 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
