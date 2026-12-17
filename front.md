@@ -6,7 +6,7 @@ Updated Thursday, December 17, 2026, 12:14 ET. Every headline links to the origi
 
 ## Lead
 
-- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': Senators call his blacklist claim 'SIMPLY DISHONEST'... Sen. Andy Kim says he 'should RESIGN OR BE FIRED'... and Nvidia shares were up NEARLY 9% as he testified](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
+- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': Senators call his blacklist claim 'SIMPLY DISHONEST'... Sen. Andy Kim says he 'should RESIGN OR BE FIRED'... and Nvidia shares SOARED as he testified](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
 
 ## Top stories
 
