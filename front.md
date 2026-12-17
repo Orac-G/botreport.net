@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 16:15 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Thursday, December 17, 2026, 16:15 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [48 attorneys general cut a deal on the sale of 21 MILLION Americans' Character.AI chats... KIDS' LOGS and 'THERAPIST' bot talks stay out](https://www.attorneygeneral.gov/taking-action/ag-sunday-secures-major-privacy-and-ai-chatbot-protections-in-pending-character-ai-sale/) (Pennsylvania Attorney General)
+- [No more SIDE DOOR: hiring a startup's team and licensing its tech can now need MERGER REVIEW, DOJ and FTC say](https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability) (U.S. Justice Department)
+- [Anthropic's Daniela Amodei, 39, is now America's RICHEST SELF-MADE WOMAN... worth about $32 BILLION, CNBC says](https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html) (CNBC)
 - [Russia-backed team used CHATBOTS POSING AS HUMANS to lure recruits... 70,000 'leads' netted about 70, OpenAI and Anthropic say](https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/) (Defense One)
 - [Trump now PLAYS DOWN the chance of joint US-China AI guardrails, Bloomberg says... after saying Xi was 'INCLINED TO DO SOMETHING'](https://www.bloomberg.com/news/articles/2026-12-17/trump-downplays-chance-of-us-china-adopting-joint-ai-guardrails) (Bloomberg)
 - [Micron's sales forecast FAILS TO IMPRESS investors... after its stock TRIPLED this year on the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally) (Bloomberg)
@@ -41,15 +44,12 @@ Updated Thursday, December 17, 2026, 16:15 ET. Every headline links to the origi
 - [Anthropic's in-house math genius is 'REALLY ANNOYING' other mathematicians, BI says... his AI-made results draw SCRUTINY](https://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12) (Business Insider)
 - [NYT: Nvidia's SECRETIVE, HIGH-PRESSURE influence campaign RESHAPED Trump's AI chip rules](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) (New York Times)
 - [Raskin opens a PROBE OF THE FBI AND DOJ over the Huang affair... accusing them of a 'BLIND EYE' to the security risks](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat) (Bloomberg)
-- [Wall Street gets CHOOSY about AI debt... while Nvidia gives Amazon 364 DAYS TO PAY for its chips, FT says](https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html) (CNBC · Analysis)
 - [Anthropic co-founder Jack Clark: 2027 will 'FEEL LIKE 10 TIMES THIS YEAR'... so 'GET SOME SLEEP OVER CHRISTMAS'](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/) (Fortune)
-- [Taiwan RAISES RATES for the first time since 2024... despite a RECORD STOCK SELLOFF over the AI trade, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/taiwan-delivers-first-rate-hike-since-2024-despite-stock-selloff) (Bloomberg)
 - [FIRED OpenAI researcher calls for a DECADES-LONG PAUSE on training superintelligence... says labs AREN'T ON TRACK to align it](https://www.businessinsider.com/fired-openai-researcher-decades-long-pause-ai-superintelligence-training-2026-12) (Business Insider)
 - [Nvidia tells Chinese customers it will HALT supplies of its export-compliant AI chips, Caixin reports](https://www.caixinglobal.com/2026-12-16/nvidia-suspends-supplies-of-several-ai-chips-to-china-102516235.html) (Caixin)
 - [Samsung TRIPLES its Texas bet to $133 BILLION... three more 2-nanometer fabs in its race with TSMC](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) (CNBC)
 - [Woori Bank's CEO ADMITS hackers used AI to GET PAST its two-factor authentication... 'weighs very heavily on me'](https://www.koreaherald.com/article/10973264) (Korea Herald)
 - [Jordan Schneider: WarTalk with Colin Kahl on AI](https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai) (ChinaTalk · Opinion)
-- [Trump says Xi is 'INCLINED TO DO SOMETHING' on AI guardrails... 'IF HE DOES THEM, I WANT TO DO THEM'](https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html) (CNBC)
 - [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
 - [Trump lets MICROSOFT AND AMAZON into his superintelligence pact... and Microsoft wants power to DELAY DANGEROUS MODELS](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html) (CNBC)
 - [HEIST: $200 MILLION of Nvidia AI chips found in two STOLEN TRACTOR-TRAILERS in California](https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html) (CNBC)
@@ -57,7 +57,6 @@ Updated Thursday, December 17, 2026, 16:15 ET. Every headline links to the origi
 - [Documents: Google went 'HARDCORE' pushing Gemini to KIDS... over UNEASY STAFF, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show) (Bloomberg)
 - [Scott Aaronson: Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log](https://scottaaronson.blog/?p=10496) (Shtetl-Optimized · Opinion)
 - [Under oath, an ex-Anthropic researcher says Amodei described its security as 'BOBBY PINS AND DUCT TAPE'... ex-OpenAI staff say launch teams APPROVED THEIR OWN SAFETY CASES](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (TechCrunch)
-- [WAR GAME: a rogue AI cuts off UK BANK ACCOUNTS AND BLOOD TESTS... a former minister says it shows 'how COMPLETELY STUFFED we are'](https://www.cityam.com/its-going-to-be-upon-us-crisis-simulation-reveals-britain-very-vulnerable-to-ai-attack/) (City AM)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 - [America's BIGGEST GRID may PULL THE PLUG on data centres next summer... to keep D.C.'s lights on](https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966) (AP via ABC News)
 - [Hegseth wants $53.6 BILLION for 'tens of thousands of drones and AUTONOMOUS SYSTEMS'... 'Now comes THE STORM'](https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/) (Defense News)
@@ -69,15 +68,15 @@ Updated Thursday, December 17, 2026, 16:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), unchanged in 24 hours.**
 
 What moved it:
 
-- Ex-OpenAI researcher swears test pause failed before HF hack (+14)
-- Student says Astra rebuilt 182 shredded Epstein files (+5)
-- Older stories cooling off (-13)
+- Ex-OpenAI researcher swears test pause failed before HF hack (+13)
+- Lutnick: Alice Huang indictment coming 'very, very soon' (+5)
+- Older stories cooling off (-18)
 
-Last 24 hours: 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET, 65 at 13:14 ET, 71 at 16:14 ET.
+Last 24 hours: 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
