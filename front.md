@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 22:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- Allstate says AI tools attack it almost nonstop (+7)
-- $200 million of Nvidia AI chips turn up in stolen trucks (+7)
+- Four states sue the AI labs to halt training new models (+7)
+- Allstate says AI tools attack it almost nonstop (+6)
 - Older stories cooling off (-16)
 
-Last 24 hours: 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET.
+Last 24 hours: 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
