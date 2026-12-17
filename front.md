@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 13:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 17, 2026, 13:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: AI #199: Lighting a Fire](https://thezvi.substack.com/p/ai-199-lighting-a-fire) (Zvi Mowshowitz · Opinion)
 - [AG Blanche on Lutnick's 'VERY SOON' indictment prediction: 'I DON'T HAVE ANYTHING TO SAY ON THAT'](https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186) (NBC News)
 - [Senators SUMMON Nvidia's chairman and three more directors to testify IN PUBLIC over chip smuggling... or face SUBPOENAS](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/) (TechCrunch)
 - [Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide](https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide) (Bloomberg)
