@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 16, 2026, 21:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Trump lets MICROSOFT AND AMAZON into his superintelligence pact... and Microsoft wants power to DELAY DANGEROUS MODELS](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html) (CNBC)
+- [HEIST: $200 MILLION of Nvidia AI chips found in two STOLEN TRACTOR-TRAILERS in California](https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html) (CNBC)
+- [Allstate says it is under attack 'ALMOST CONTINUOUSLY' by AI tools... and pulled systems offline in ROLLING OUTAGES to fight back](https://www.allstate.com/serviceupdate) (Allstate · Company claim)
 - [Documents: Google went 'HARDCORE' pushing Gemini to KIDS... over UNEASY STAFF, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show) (Bloomberg)
 - [Scott Aaronson: Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log](https://scottaaronson.blog/?p=10496) (Shtetl-Optimized · Opinion)
 - [Under oath, an ex-Anthropic researcher says Amodei described its security as 'BOBBY PINS AND DUCT TAPE'... ex-OpenAI staff say launch teams APPROVED THEIR OWN SAFETY CASES](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (TechCrunch)
@@ -55,11 +58,8 @@ Updated Wednesday, December 16, 2026, 21:13 ET. Every headline links to the orig
 - [130 new GAS PLANTS planned for AI data centres could add a GERMANY'S WORTH of emissions every year, study finds](https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany) (The Guardian)
 - [Pentagon wants $50 BILLION for AI COMPUTE... frontier models and CLASSIFIED DATA CENTRES, officials tell the Washington Post](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/) (Washington Post)
 - [Goldman: AI already shaves 5,000 US JOBS A MONTH... and the most exposed workers have BARELY STARTED using it](https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/) (Fortune)
-- [DeepSeek confirms it TRAINED ON HUAWEI CHIPS for the first time... its new model was built on Nvidia AND Ascend, Caixin reports](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html) (Caixin Global)
 - [Casey Newton: OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/) (Platformer · Opinion)
-- [Oracle to REFUND $13.3 BILLION to customers after the US TIGHTENS AI chip export rules, FT reports](https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01) (Financial Times)
 - [NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill](https://www.koreaherald.com/article/10971066) (Korea Herald)
-- [Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (New York Times)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 
 ## Quote of the Day
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 21:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- Biggest US grid may cut data centres to keep D.C. lit (+8)
-- Four states sue the AI labs to halt training new models (+7)
-- Older stories cooling off (-17)
+- Allstate says AI tools attack it almost nonstop (+7)
+- $200 million of Nvidia AI chips turn up in stolen trucks (+7)
+- Older stories cooling off (-16)
 
-Last 24 hours: 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET.
+Last 24 hours: 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

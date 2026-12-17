@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-17T02:13:54Z",
+ "updated": "2026-12-17T03:14:23Z",
  "stories": [
+  {
+   "id": "cnbc-microsoft-amazon-join-accord",
+   "cat": "politics",
+   "h": "Trump lets MICROSOFT AND AMAZON into his superintelligence pact... and Microsoft wants power to DELAY DANGEROUS MODELS",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "t": "2026-12-17T03:11:36Z",
+   "red": true,
+   "tldr": "Trump said he let Amazon and Microsoft sign the voluntary White House Accord on Super Intelligence, CNBC reports. Microsoft's Brad Smith urged Congress to pass AI safety legislation in the first half of 2027, including federal authority to delay releases of advanced models deemed too dangerous.",
+   "col": 1,
+   "card": "Microsoft and Amazon sign on to Trump's superintelligence pact",
+   "added": "2026-12-17T03:14:43Z"
+  },
+  {
+   "id": "cnbc-200m-nvidia-chips-stolen-trailers",
+   "cat": "quirky",
+   "h": "HEIST: $200 MILLION of Nvidia AI chips found in two STOLEN TRACTOR-TRAILERS in California",
+   "src": "CNBC",
+   "url": "https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "t": "2026-12-17T03:11:36Z",
+   "tldr": "Police in Southern California recovered more than $200 million worth of Nvidia AI chips from two stolen tractor-trailers, one stopped in Ontario and one found in Palmdale, CNBC reports. Two men were arrested; a police sergeant called the operation a 'sophisticated criminal syndicate.'",
+   "col": 1,
+   "card": "$200 million of Nvidia AI chips turn up in stolen trucks",
+   "added": "2026-12-17T03:14:43Z"
+  },
+  {
+   "id": "allstate-attacked-continuously-ai-tools",
+   "cat": "tech",
+   "group": "ai-hacks",
+   "h": "Allstate says it is under attack 'ALMOST CONTINUOUSLY' by AI tools... and pulled systems offline in ROLLING OUTAGES to fight back",
+   "src": "Allstate",
+   "url": "https://www.allstate.com/serviceupdate",
+   "t": "2026-12-17T03:11:36Z",
+   "label": "Company claim",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50921788",
+    "comments": 335
+   },
+   "tldr": "Allstate says it has been 'attacked almost continuously by artificial intelligence tools designed to break into or disable technology systems,' which required rolling outages of systems, some supporting customer service. It says it reversed late fees, reinstated expired policies and will contact customers whose sensitive information was accessed.",
+   "col": 0,
+   "card": "Allstate says AI tools attack it almost nonstop",
+   "added": "2026-12-17T03:14:43Z"
+  },
   {
    "id": "bbg-google-hardcore-gemini-kids",
    "cat": "tech",
@@ -98,7 +141,11 @@
    "tldr": "Google released Gemini Live Duplex 1, its first full-duplex model, which it says can see, listen and talk at once, offering cues like 'mm-hmm' and interjecting when there is an opening. Google says it debuted at No. 1 on the Artificial Analysis speech-to-speech index.",
    "col": 2,
    "card": "Google's voice AI now says 'mm-hmm' while you talk",
-   "added": "2026-12-17T00:14:30Z"
+   "added": "2026-12-17T00:14:30Z",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50925298",
+    "comments": 99
+   }
   },
   {
    "id": "decrypt-astra-passcodes-lipreading",
@@ -187,7 +234,11 @@
    "tldr": "MIT mathematician Andrew Sutherland's verification pages list 62 results that the Alp\u00f6ge-Anonymous-Claude Lean code proves beyond its 41 published statements, from abc consequences to Fermat-type bounds. He says 60 of them passed all 480 of his checks, which were run with Claude Code.",
    "col": 1,
    "card": "62 unannounced theorems hide in Claude's Lean proofs",
-   "added": "2026-12-16T21:14:51Z"
+   "added": "2026-12-16T21:14:51Z",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50924467",
+    "comments": 93
+   }
   },
   {
    "id": "ft-nvidia-17b-anthropic-chip-sale",
@@ -280,7 +331,7 @@
    "t": "2026-12-16T17:11:48Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50921426",
-    "comments": 130
+    "comments": 226
    },
    "tldr": "Google will pay $1 billion in a settlement with the FTC resolving children's privacy claims, NBC News reports, and will let K-12 schools switch to a version of Search without AI Overviews, AI Mode or Lens. Parents can do the same for children's accounts through Family Link.",
    "col": 2,
@@ -342,7 +393,7 @@
    "added": "2026-12-16T16:14:40Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50921547",
-    "comments": 211
+    "comments": 306
    }
   },
   {
@@ -567,31 +618,6 @@
    "added": "2026-12-16T09:13:20Z"
   },
   {
-   "id": "caixin-deepseek-huawei-ascend-training",
-   "cat": "tech",
-   "h": "DeepSeek confirms it TRAINED ON HUAWEI CHIPS for the first time... its new model was built on Nvidia AND Ascend, Caixin reports",
-   "src": "Caixin Global",
-   "url": "https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html",
-   "t": "2026-12-16T06:11:45Z",
-   "tldr": "DeepSeek says its updated V4.1-Flash model, released Dec. 14, was jointly trained on Nvidia GPUs and Huawei's Ascend 950DT chips, Caixin reports. It is the first time DeepSeek has publicly confirmed using domestic chips for training.",
-   "col": 1,
-   "card": "DeepSeek trained on Huawei chips for the first time",
-   "added": "2026-12-16T06:13:41Z"
-  },
-  {
-   "id": "ft-oracle-133b-refund-export-rules",
-   "cat": "business",
-   "h": "Oracle to REFUND $13.3 BILLION to customers after the US TIGHTENS AI chip export rules, FT reports",
-   "sub": "'Certain pre-payments' will be returned after the deals were abandoned, the company says",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
-   "t": "2026-12-16T04:11:41Z",
-   "tldr": "Oracle will refund $13.3 billion to customers after the US tightened AI chip export rules, the Financial Times reports. The company says 'certain pre-payments' will be returned following the abandonment of deals.",
-   "col": 1,
-   "card": "Oracle hands back $13.3B as US chip rules kill deals, FT says",
-   "added": "2026-12-16T04:14:02Z"
-  },
-  {
    "id": "kh-chatgpt-husband-beats-insurer",
    "cat": "quirky",
    "h": "NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill",
@@ -602,20 +628,6 @@
    "card": "No lawyer, just ChatGPT: couple beats insurer in court",
    "col": 2,
    "added": "2026-12-16T02:13:48Z"
-  },
-  {
-   "id": "nyt-huang-more-foreign-women-testimony",
-   "cat": "politics",
-   "h": "Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN",
-   "src": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-   "t": "2026-12-16T01:11:58Z",
-   "red": true,
-   "group": "huang-hearing",
-   "tldr": "Nvidia CEO Jensen Huang acknowledged sexual encounters with more foreign nationals than he had previously disclosed, including at least one woman in Taiwan, during a closed-door congressional hearing last week, the New York Times reported, citing people familiar with his testimony. Reuters said it could not immediately verify the report.",
-   "card": "Huang admitted more affairs with foreign women, NYT says",
-   "added": "2026-12-16T01:14:31Z",
-   "col": 0
   },
   {
    "id": "openai-beals-conjecture-proof",
@@ -690,71 +702,66 @@
  },
  "meter": {
   "level": 4,
-  "score": 68,
-  "delta": -1,
+  "score": 69,
+  "delta": 1,
   "moves": [
    {
-    "d": 4,
-    "why": "Documents: Google went 'HARDCORE' pushing Gemini to KIDS... over UN...",
-    "id": "bbg-google-hardcore-gemini-kids"
+    "d": 7,
+    "why": "Allstate says it is under attack 'ALMOST CONTINUOUSLY' by AI tools....",
+    "id": "allstate-attacked-continuously-ai-tools"
    },
    {
-    "d": -1,
-    "why": "Nvidia chip SMUGGLING may have been a BROADER PROBLEM, says the Sen...",
-    "id": "bbg-warner-nvidia-smuggling-broader"
+    "d": 7,
+    "why": "HEIST: $200 MILLION of Nvidia AI chips found in two STOLEN TRACTOR-...",
+    "id": "cnbc-200m-nvidia-chips-stolen-trailers"
    },
    {
-    "d": 1,
-    "why": "$200 MILLION of stolen Nvidia chips found in STOLEN TRUCKS... polic...",
-    "id": "nbc-200m-nvidia-chips-stolen-trailers"
+    "d": -6,
+    "why": "America's BIGGEST GRID may PULL THE PLUG on data centres next summe...",
+    "id": "ap-pjm-cut-data-centers-dc-outages"
    }
   ],
   "contrib": {
-   "tc-ai-hulud-worm-coding-agents": 1.9,
-   "krebs-artex-ir-firms-turning-away": 0.4,
+   "allstate-attacked-continuously-ai-tools": 6.6,
+   "tc-ai-hulud-worm-coding-agents": 0.4,
+   "krebs-artex-ir-firms-turning-away": 0.1,
    "forbes-doj-alert-system-ai-hack": 0.1,
-   "cyberscoop-com-extortion-artex": 0.1,
    "blacklight-500-papers-rng-data": 0.3,
    "ft-oracle-133b-refund-export-rules": 0.5,
-   "nbc-200m-nvidia-chips-stolen-trailers": 1.1,
-   "bbg-warner-nvidia-smuggling-broader": 0.3,
+   "cnbc-200m-nvidia-chips-stolen-trailers": 6.6,
+   "nbc-200m-nvidia-chips-stolen-trailers": 0.2,
+   "bbg-warner-nvidia-smuggling-broader": 0.1,
    "caixin-deepseek-huawei-ascend-training": 0.1,
-   "abc-ny-ag-nvidia-board-huang": 0.1,
-   "axios-states-sue-labs-halt-training": 6.9,
-   "tc-ex-researchers-anthropic-duct-tape": 1.5,
-   "wapo-openai-staff-safety-tests-cut-short": 0.2,
-   "fortune-hochul-ai-wage-insurance": 0.1,
-   "19th-military-courts-ai-deepfakes": 0.1,
-   "wired-meta-data-center-targets": 0.2,
+   "axios-states-sue-labs-halt-training": 6.5,
+   "tc-ex-researchers-anthropic-duct-tape": 1.3,
+   "wapo-openai-staff-safety-tests-cut-short": 0.1,
+   "wired-meta-data-center-targets": 0.1,
    "bbg-kraft-17b-data-center-mutiny": 0.1,
-   "block-ai-ecdlp-subexponential-bitcoin": 2.4,
-   "metr-agents-hide-side-tasks-monitors": 2.7,
-   "anthropic-econ-index-productivity-gap": 0.3,
-   "google-gemini-titanium-cyber-vetted": 3.0,
-   "pbs-xi-trump-export-more-chips": 0.4,
-   "reuters-google-1b-ftc-schools-ai-opt-out": -0.6,
-   "ap-si-workforce-hub-ai-jobs": 0.2,
-   "fed-bowman-si-large-correction": 0.6,
+   "block-ai-ecdlp-subexponential-bitcoin": 2.1,
+   "metr-agents-hide-side-tasks-monitors": 2.3,
+   "anthropic-econ-index-productivity-gap": 0.2,
+   "google-gemini-titanium-cyber-vetted": 2.6,
+   "pbs-xi-trump-export-more-chips": 0.3,
+   "reuters-google-1b-ftc-schools-ai-opt-out": -0.5,
+   "ap-si-workforce-hub-ai-jobs": 0.1,
+   "fed-bowman-si-large-correction": 0.5,
    "cbs-warren-tax-ai-data-centers": 0.2,
-   "cnbc-lutnick-x-blitz-before-hearing": 0.4,
-   "mit-claude-lean-62-further-theorems": 3.9,
-   "fortune-openai-round-unfilled-anthropic": 1.6,
-   "jeffries-ai-bill-of-rights-turn-off": 0.5,
-   "bbg-chatgpt-memory-sensitive-third": 1.6,
-   "decrypt-astra-passcodes-lipreading": 4.9,
-   "ap-pjm-cut-data-centers-dc-outages": 8.1,
-   "dn-hegseth-elite-8-drone-storm": 2.6,
-   "google-gemini-live-duplex-mm-hmm": 2.6,
-   "cityam-aigi-rogue-ai-war-game": 3.3,
-   "variety-clark-gable-ai-microdrama": 1.1,
-   "bbg-google-hardcore-gemini-kids": 4.1
+   "cnbc-lutnick-x-blitz-before-hearing": 0.3,
+   "mit-claude-lean-62-further-theorems": 3.3,
+   "fortune-openai-round-unfilled-anthropic": 1.2,
+   "jeffries-ai-bill-of-rights-turn-off": 0.4,
+   "bbg-chatgpt-memory-sensitive-third": 1.2,
+   "decrypt-astra-passcodes-lipreading": 4.2,
+   "ap-pjm-cut-data-centers-dc-outages": 2.0,
+   "dn-hegseth-elite-8-drone-storm": 2.0,
+   "google-gemini-live-duplex-mm-hmm": 2.0,
+   "cityam-aigi-rogue-ai-war-game": 2.5,
+   "variety-clark-gable-ai-microdrama": 0.8,
+   "bbg-google-hardcore-gemini-kids": 3.1,
+   "cnbc-microsoft-amazon-join-accord": 4.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-10T03:13:59Z",
-    "s": 69
-   },
    {
     "t": "2026-12-10T04:12:48Z",
     "s": 66
@@ -1422,19 +1429,19 @@
    {
     "t": "2026-12-17T02:13:49Z",
     "s": 68
+   },
+   {
+    "t": "2026-12-17T03:14:23Z",
+    "s": 69
    }
   ],
-  "at": "2026-12-17T02:13:49Z",
+  "at": "2026-12-17T03:14:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-10T03:13:59Z",
-     "s": 69
-    },
     {
      "t": "2026-12-10T04:12:48Z",
      "s": 66
@@ -2102,135 +2109,144 @@
     {
      "t": "2026-12-17T02:13:49Z",
      "s": 68
+    },
+    {
+     "t": "2026-12-17T03:14:23Z",
+     "s": 69
     }
    ],
    "drivers": [
     {
-     "d": 8,
-     "id": "ap-pjm-cut-data-centers-dc-outages",
-     "text": "Biggest US grid may cut data centres to keep D.C. lit"
+     "d": 7,
+     "id": "allstate-attacked-continuously-ai-tools",
+     "text": "Allstate says AI tools attack it almost nonstop"
     },
     {
      "d": 7,
-     "id": "axios-states-sue-labs-halt-training",
-     "text": "Four states sue the AI labs to halt training new models"
+     "id": "cnbc-200m-nvidia-chips-stolen-trailers",
+     "text": "$200 million of Nvidia AI chips turn up in stolen trucks"
     },
     {
-     "d": -17,
+     "d": -16,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
+   "19th-military-courts-ai-deepfakes": -0.1,
+   "abc-ny-ag-nvidia-board-huang": -0.1,
+   "allstate-attacked-continuously-ai-tools": 6.6,
    "anthropic-econ-index-productivity-gap": -0.1,
-   "ap-pjm-cut-data-centers-dc-outages": -0.3,
-   "axios-states-sue-labs-halt-training": 0.2,
+   "ap-pjm-cut-data-centers-dc-outages": -6.1,
+   "ap-si-workforce-hub-ai-jobs": -0.1,
+   "axios-states-sue-labs-halt-training": -0.4,
    "bbg-chatgpt-memory-sensitive-third": -0.4,
-   "bbg-google-hardcore-gemini-kids": 4.1,
-   "bbg-warner-nvidia-smuggling-broader": -0.9,
-   "block-ai-ecdlp-subexponential-bitcoin": -0.2,
-   "cbs-warren-tax-ai-data-centers": -0.1,
-   "cityam-aigi-rogue-ai-war-game": -0.6,
+   "bbg-google-hardcore-gemini-kids": -1.0,
+   "bbg-warner-nvidia-smuggling-broader": -0.2,
+   "block-ai-ecdlp-subexponential-bitcoin": -0.3,
+   "cityam-aigi-rogue-ai-war-game": -0.8,
+   "cnbc-200m-nvidia-chips-stolen-trailers": 6.6,
    "cnbc-lutnick-x-blitz-before-hearing": -0.1,
-   "decrypt-astra-passcodes-lipreading": -0.3,
-   "dn-hegseth-elite-8-drone-storm": -0.5,
-   "ds-pentagon-drone-bomber-winners": -0.2,
-   "fed-bowman-si-large-correction": -0.2,
+   "cnbc-microsoft-amazon-join-accord": 4.7,
+   "cyberscoop-com-extortion-artex": -0.1,
+   "decrypt-astra-passcodes-lipreading": -0.7,
+   "dn-hegseth-elite-8-drone-storm": -0.6,
+   "fed-bowman-si-large-correction": -0.1,
+   "fortune-hochul-ai-wage-insurance": -0.1,
    "fortune-openai-round-unfilled-anthropic": -0.4,
-   "ft-oracle-133b-refund-export-rules": -0.1,
-   "google-gemini-live-duplex-mm-hmm": -0.5,
-   "google-gemini-titanium-cyber-vetted": -0.2,
-   "guardian-gas-datacentres-germany-emissions": -0.2,
-   "jeffries-ai-bill-of-rights-turn-off": -0.2,
-   "krebs-artex-ir-firms-turning-away": -0.1,
-   "metr-agents-hide-side-tasks-monitors": -0.2,
-   "mit-claude-lean-62-further-theorems": -0.2,
-   "nbc-200m-nvidia-chips-stolen-trailers": 0.8,
+   "google-gemini-live-duplex-mm-hmm": -0.6,
+   "google-gemini-titanium-cyber-vetted": -0.4,
+   "jeffries-ai-bill-of-rights-turn-off": -0.1,
+   "krebs-artex-ir-firms-turning-away": -0.3,
+   "metr-agents-hide-side-tasks-monitors": -0.4,
+   "mit-claude-lean-62-further-theorems": -0.6,
+   "nbc-200m-nvidia-chips-stolen-trailers": -0.9,
    "pbs-xi-trump-export-more-chips": -0.1,
-   "tc-ai-hulud-worm-coding-agents": -0.2,
-   "tc-ex-researchers-anthropic-duct-tape": -0.1,
-   "variety-clark-gable-ai-microdrama": -0.2
+   "reuters-google-1b-ftc-schools-ai-opt-out": 0.1,
+   "tc-ai-hulud-worm-coding-agents": -1.5,
+   "tc-ex-researchers-anthropic-duct-tape": -0.2,
+   "variety-clark-gable-ai-microdrama": -0.3,
+   "wapo-openai-staff-safety-tests-cut-short": -0.1,
+   "wired-meta-data-center-targets": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "19th-military-courts-ai-deepfakes": 0.1,
-   "abc-ny-ag-nvidia-board-huang": 0.1,
-   "abcau-esafety-csam-ai-gaps": -0.2,
-   "abcau-nsw-police-ai-cyberattacks-unprecedented": -0.8,
-   "afp-burnham-months-weeks-dangerous-incident": -0.9,
-   "afp-eu-ban-ai-firing-workers": -0.3,
-   "anthropic-43000-agents-26pct-rd": -2.9,
-   "anthropic-claude-russia-army-recruiting": -2.8,
-   "anthropic-econ-index-productivity-gap": 0.3,
-   "ap-pjm-cut-data-centers-dc-outages": 8.1,
-   "ap-pope-ban-lethal-autonomous-weapons": -0.1,
-   "ap-si-workforce-hub-ai-jobs": 0.2,
-   "axios-openai-federal-global-ai-agency": -0.2,
-   "axios-states-sue-labs-halt-training": 6.9,
-   "bbc-tesla-self-driving-eu-approval": -0.3,
-   "bbg-allstate-ai-driven-cyberattacks": -5.0,
-   "bbg-chatgpt-memory-sensitive-third": 1.6,
-   "bbg-democrats-ai-data-center-energy-tax": -0.4,
+   "abcau-esafety-csam-ai-gaps": -0.1,
+   "abcau-nsw-police-ai-cyberattacks-unprecedented": -0.7,
+   "afp-burnham-months-weeks-dangerous-incident": -0.8,
+   "afp-eu-ban-ai-firing-workers": -0.2,
+   "allstate-attacked-continuously-ai-tools": 6.6,
+   "anthropic-43000-agents-26pct-rd": -2.7,
+   "anthropic-claude-russia-army-recruiting": -2.6,
+   "anthropic-econ-index-productivity-gap": 0.2,
+   "ap-pjm-cut-data-centers-dc-outages": 2.0,
+   "ap-si-workforce-hub-ai-jobs": 0.1,
+   "axios-openai-federal-global-ai-agency": -0.1,
+   "axios-states-sue-labs-halt-training": 6.5,
+   "bbc-tesla-self-driving-eu-approval": -0.2,
+   "bbg-allstate-ai-driven-cyberattacks": -4.7,
+   "bbg-chatgpt-memory-sensitive-third": 1.2,
+   "bbg-democrats-ai-data-center-energy-tax": -0.3,
    "bbg-g20-super-intelligence-footnote": -0.1,
-   "bbg-google-hardcore-gemini-kids": 4.1,
+   "bbg-google-hardcore-gemini-kids": 3.1,
    "bbg-halter-ai-cows-53b": -0.1,
    "bbg-kraft-17b-data-center-mutiny": 0.1,
-   "bbg-tsmc-texas-226b-plant-site": -1.1,
-   "bbg-warner-nvidia-smuggling-broader": 0.3,
-   "bd-hegseth-elite-8-drone-lines": -0.9,
-   "bi-openai-congress-china-data-sales": -0.9,
-   "blacklight-500-papers-rng-data": -4.7,
-   "block-ai-ecdlp-subexponential-bitcoin": 2.4,
+   "bbg-tsmc-texas-226b-plant-site": -0.9,
+   "bbg-warner-nvidia-smuggling-broader": 0.1,
+   "bd-hegseth-elite-8-drone-lines": -0.7,
+   "bi-openai-congress-china-data-sales": -0.7,
+   "blacklight-500-papers-rng-data": -4.4,
+   "block-ai-ecdlp-subexponential-bitcoin": 2.1,
    "caixin-deepseek-huawei-ascend-training": 0.1,
    "cbs-warren-tax-ai-data-centers": 0.2,
-   "cityam-aigi-rogue-ai-war-game": 3.3,
+   "cityam-aigi-rogue-ai-war-game": 2.5,
+   "cnbc-200m-nvidia-chips-stolen-trailers": 6.6,
    "cnbc-davies-anthropic-stock-blacklist": -0.2,
-   "cnbc-lutnick-x-blitz-before-hearing": 0.4,
+   "cnbc-lutnick-x-blitz-before-hearing": 0.3,
+   "cnbc-microsoft-amazon-join-accord": 4.7,
    "cnbc-nvidia-halts-china-compliant-chips": -0.1,
-   "cnbc-trump-xi-huang-allegations": -4.3,
-   "cyberscoop-com-extortion-artex": 0.1,
-   "decrypt-astra-passcodes-lipreading": 4.9,
-   "dn-hegseth-elite-8-drone-storm": 2.6,
-   "ds-pentagon-drone-bomber-winners": -3.6,
-   "fed-bowman-si-large-correction": 0.6,
+   "cnbc-tech-bear-market-dow-wipes-2026": -4.4,
+   "cnbc-trump-xi-huang-allegations": -3.5,
+   "decrypt-astra-passcodes-lipreading": 4.2,
+   "dn-hegseth-elite-8-drone-storm": 2.0,
+   "ds-pentagon-drone-bomber-winners": -3.3,
+   "fed-bowman-si-large-correction": 0.5,
    "forbes-doj-alert-system-ai-hack": 0.1,
-   "fortune-hochul-ai-wage-insurance": 0.1,
-   "fortune-jack-clark-libertarian-streak": -0.3,
-   "fortune-kelly-25-trillion-ai-wipeout": -2.7,
-   "fortune-openai-round-unfilled-anthropic": 1.6,
-   "fortune-spacex-64ft-wall-colossus": -2.1,
+   "fortune-jack-clark-libertarian-streak": -0.2,
+   "fortune-kelly-25-trillion-ai-wipeout": -2.2,
+   "fortune-openai-round-unfilled-anthropic": 1.2,
+   "fortune-spacex-64ft-wall-colossus": -1.8,
    "ft-nvidia-amazon-delay-chip-payments": -0.1,
    "ft-oracle-133b-refund-export-rules": 0.5,
-   "google-gemini-4-science-enzymes": -0.7,
-   "google-gemini-live-duplex-mm-hmm": 2.6,
-   "google-gemini-titanium-cyber-vetted": 3.0,
-   "guardian-hassabis-no10-defence-ai": -0.1,
+   "google-gemini-4-science-enzymes": -0.6,
+   "google-gemini-live-duplex-mm-hmm": 2.0,
+   "google-gemini-titanium-cyber-vetted": 2.6,
    "guardian-trump-rejects-ai-restrictions-geniuses": -0.1,
-   "hill-florida-subpoenas-meta-muse-agent": -1.7,
-   "jeffries-ai-bill-of-rights-turn-off": 0.5,
+   "hill-florida-subpoenas-meta-muse-agent": -1.4,
+   "jeffries-ai-bill-of-rights-turn-off": 0.4,
    "kh-ai-callers-batter-call-centres": -0.5,
-   "kh-chatgpt-husband-beats-insurer": -4.3,
+   "kh-chatgpt-husband-beats-insurer": -3.5,
    "kh-skt-ai-blocks-chey-divorce-korean": -0.6,
-   "krebs-artex-ir-firms-turning-away": 0.4,
-   "metr-agents-hide-side-tasks-monitors": 2.7,
-   "mit-claude-lean-62-further-theorems": 3.9,
-   "nbc-200m-nvidia-chips-stolen-trailers": 1.1,
-   "nyt-huang-more-foreign-women-testimony": -0.8,
-   "openai-beals-conjecture-proof": -3.5,
-   "openai-gpt6-cyber-nginx-every-trial": -4.5,
-   "openai-no-full-rsi-research-intelligence": -2.2,
-   "pbs-xi-trump-export-more-chips": 0.4,
-   "record-radnet-ai-driven-intrusions": -0.3,
-   "reuters-google-1b-ftc-schools-ai-opt-out": -0.6,
+   "krebs-artex-ir-firms-turning-away": 0.1,
+   "metr-agents-hide-side-tasks-monitors": 2.3,
+   "mit-claude-lean-62-further-theorems": 3.3,
+   "nbc-200m-nvidia-chips-stolen-trailers": 0.2,
+   "nyt-huang-more-foreign-women-testimony": -0.7,
+   "openai-beals-conjecture-proof": -3.3,
+   "openai-gpt6-cyber-nginx-every-trial": -4.2,
+   "openai-no-full-rsi-research-intelligence": -2.1,
+   "pbs-xi-trump-export-more-chips": 0.3,
+   "record-radnet-ai-driven-intrusions": -0.2,
+   "reuters-google-1b-ftc-schools-ai-opt-out": -0.5,
    "sciam-openai-catalan-constant-irrational": -0.6,
    "semafor-nvidia-oracle-157b-financing": -0.1,
-   "tc-ai-hulud-worm-coding-agents": 1.9,
-   "tc-ex-researchers-anthropic-duct-tape": 1.5,
-   "variety-clark-gable-ai-microdrama": 1.1,
-   "wapo-openai-staff-safety-tests-cut-short": 0.2,
-   "wired-meta-data-center-targets": 0.2,
-   "wired-nano-banana-3-strip-selfie": -1.1,
+   "tc-ai-hulud-worm-coding-agents": 0.4,
+   "tc-ex-researchers-anthropic-duct-tape": 1.3,
+   "variety-clark-gable-ai-microdrama": 0.8,
+   "wapo-openai-staff-safety-tests-cut-short": 0.1,
+   "wired-meta-data-center-targets": 0.1,
+   "wired-nano-banana-3-strip-selfie": -1.0,
    "wrap-nyt-google-ai-licensing": -0.1
   }
  },
@@ -2382,21 +2398,21 @@
    ]
   },
   "crypto": {
-   "asOf": "21:14 ET",
+   "asOf": "21:52 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44904.0,
-     "chg": 0.83
+     "price": 44765.0,
+     "chg": -0.14
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1390.5,
-     "chg": 0.46
+     "price": 1389.37,
+     "chg": -0.54
     }
    ]
   },
@@ -2504,14 +2520,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:14 ET",
+   "asOf": "21:52 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "OpenAI",
-     "p": 63,
-     "chg": 2,
+     "p": 62,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 592885
@@ -2550,5 +2566,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-17T03:18:00Z"
+ "next": "2026-12-17T04:18:00Z"
 }
