@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 16, 2026, 20:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Documents: Google went 'HARDCORE' pushing Gemini to KIDS... over UNEASY STAFF, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show) (Bloomberg)
+- [Scott Aaronson: Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log](https://scottaaronson.blog/?p=10496) (Shtetl-Optimized · Opinion)
 - [Under oath, an ex-Anthropic researcher says Amodei described its security as 'BOBBY PINS AND DUCT TAPE'... ex-OpenAI staff say launch teams APPROVED THEIR OWN SAFETY CASES](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (TechCrunch)
 - [WAR GAME: a rogue AI cuts off UK BANK ACCOUNTS AND BLOOD TESTS... a former minister says it shows 'how COMPLETELY STUFFED we are'](https://www.cityam.com/its-going-to-be-upon-us-crisis-simulation-reveals-britain-very-vulnerable-to-ai-attack/) (City AM)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
@@ -57,10 +59,8 @@ Updated Wednesday, December 16, 2026, 20:14 ET. Every headline links to the orig
 - [Casey Newton: OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/) (Platformer · Opinion)
 - [Oracle to REFUND $13.3 BILLION to customers after the US TIGHTENS AI chip export rules, FT reports](https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01) (Financial Times)
 - [NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill](https://www.koreaherald.com/article/10971066) (Korea Herald)
-- [Jordan Schneider: China’s New Age Conspiracy Theories and AI](https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories) (ChinaTalk · Opinion)
 - [Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (New York Times)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
-- [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
 ## Quote of the Day
 
@@ -69,7 +69,7 @@ Updated Wednesday, December 16, 2026, 20:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
@@ -77,7 +77,7 @@ What moved it:
 - Four states sue the AI labs to halt training new models (+7)
 - Older stories cooling off (-17)
 
-Last 24 hours: 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET.
+Last 24 hours: 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
