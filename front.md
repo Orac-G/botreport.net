@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Lutnick's Senate GRILLING BEGINS: was Commerce TOO SLOW to stop Nvidia chips reaching CHINA?: 'Those particular chips should NEVER have made their way to China,' says GOP Sen. Mike Rounds... chair Tim Scott: 'This is your opportunity to tell us YOUR SIDE OF THE STORY'](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
+- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': 'I reject the concept entirely that there was some time difference,' he says of the Megaspeed delay... chair Tim Scott says Nvidia's BOARD will be asked to appear, and COMPELLED if it won't](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,7 @@ Updated Thursday, December 17, 2026, 09:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
 - [White House to Lutnick before he testifies: 'FOCUS ON THE GOOD SH*T'... as one insider predicts a 'CRASH-AND-BURN', Semafor says](https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos) (Semafor)
 - [Foxconn FIRES all staff at a unit linked to STOLEN NVIDIA CHIPS allegedly sold to CHINA, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china) (Bloomberg)
 - [Anthropic's in-house math genius is 'REALLY ANNOYING' other mathematicians, BI says... his AI-made results draw SCRUTINY](https://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12) (Business Insider)
@@ -54,9 +55,7 @@ Updated Thursday, December 17, 2026, 09:14 ET. Every headline links to the origi
 - [Google to pay $1 BILLION in an FTC deal... and schools get Search with NO AI](https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970) (NBC News)
 - [Commerce FAST-TRACKED Nvidia's chip licences while rivals faced LENGTHY DELAYS, WaPo reports](https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/) (Washington Post)
 - [Google's GEMINI TITANIUM helped find 100+ ZERO-DAYS in 48 HOURS, it says... and only VETTED DEFENDERS get access](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) (Google · Company claim)
-- [Beijing says Trump told Xi the US is 'WILLING TO EXPORT MORE CHIPS' to China](https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china) (PBS NewsHour)
 - [AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds](https://metr.org/blog/2026-12-15-monitorability/) (METR · Preprint)
-- [Zvi Mowshowitz: Dario Amodei Downplays Misalignment and Existential AI Risks](https://thezvi.substack.com/p/dario-amodei-downplays-misalignment) (Zvi Mowshowitz · Opinion)
 - [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
 - [OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports](https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/) (Washington Post)
 - [Four STATES SUE OpenAI, Anthropic, Google and Meta to HALT TRAINING of cutting-edge models... until they prove they're 'APPROPRIATELY SAFE'](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html) (CNBC)
@@ -69,15 +68,15 @@ Updated Thursday, December 17, 2026, 09:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), down 17 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 16 in 24 hours.**
 
 What moved it:
 
-- Citizen Lab: spyware firm used AI to build a WeChat exploit (+10)
-- Lutnick's Senate grilling over Nvidia chips begins (+10)
+- OpenAI's Astra cracks six unsolved Erdős problems, Epoch says (+12)
+- Lutnick: Alice Huang indictment coming 'very, very soon' (+9)
 - Older stories cooling off (-37)
 
-Last 24 hours: 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET, 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET.
+Last 24 hours: 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
