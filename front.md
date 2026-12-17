@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Wednesday, December 16, 2026, 18:13 ET. Every headline links to the orig
 
 ## Top stories
 
+- [America's BIGGEST GRID may PULL THE PLUG on data centres next summer... to keep D.C.'s lights on](https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966) (AP via ABC News)
 - [NEW YORK probes what Nvidia's BOARD KNEW about Huang and a SUSPECTED CHINESE ASSET, ABC says](https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119) (ABC News)
 - [Fed's top bank cop warns of a 'LARGE CORRECTION' if 'SUPER INTELLIGENCE' bets fall short](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm) (Federal Reserve)
 - [Beijing says Trump told Xi the US is 'WILLING TO EXPORT MORE CHIPS' to China](https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china) (PBS NewsHour)
-- [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
 
 ## All stories (newest first)
 
+- [Hegseth wants $53.6 BILLION for 'tens of thousands of drones and AUTONOMOUS SYSTEMS'... 'Now comes THE STORM'](https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/) (Defense News)
+- [Google's new voice AI SEES, LISTENS AND TALKS at the same time... and says 'MM-HMM' while you speak](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) (Google · Company claim)
 - [OpenAI's Astra GUESSED HIDDEN PASSCODES from webcam video, testers claim... but FLUNKED a blind lip-reading test](https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy) (Decrypt · Not yet verified)
 - [OpenAI STRUGGLES to fill its funding round... as investors call newly public Anthropic the SAFER BET, Fortune reports](https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/) (Fortune)
 - [Incoming Speaker Jeffries' 'AI BILL OF RIGHTS': right No. 1 is AI that CAN BE TURNED OFF](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf) (House Democratic Leader (PDF))
@@ -36,6 +38,7 @@ Updated Wednesday, December 16, 2026, 18:13 ET. Every headline links to the orig
 - [AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds](https://metr.org/blog/2026-12-15-monitorability/) (METR · Preprint)
 - [Anthropic: the most AI-EXPOSED industries are pulling 6 POINTS A YEAR ahead on productivity... with NO VISIBLE HIT to jobs yet](https://anthropic.com/research/economic-index-december-2026-report) (Anthropic · Company claim)
 - [Zvi Mowshowitz: Dario Amodei Downplays Misalignment and Existential AI Risks](https://thezvi.substack.com/p/dario-amodei-downplays-misalignment) (Zvi Mowshowitz · Opinion)
+- [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
 - [FBI warns of an AI attack tool's SPREE... and incident responders are TURNING AWAY NEW CLIENTS, Krebs reports](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) (KrebsOnSecurity)
 - [OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports](https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/) (Washington Post)
 - [Cut off from Nvidia, China's AI companies fear becoming 'CANNON FODDER'... as homegrown chips FALL SHORT](https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html) (New York Times)
@@ -56,7 +59,6 @@ Updated Wednesday, December 16, 2026, 18:13 ET. Every headline links to the orig
 - [NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill](https://www.koreaherald.com/article/10971066) (Korea Herald)
 - [Jordan Schneider: China’s New Age Conspiracy Theories and AI](https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories) (ChinaTalk · Opinion)
 - [Huang told Congress of SEX WITH MORE FOREIGN WOMEN than he'd admitted, NYT reports... one in TAIWAN](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) (New York Times)
-- [OpenAI PRIVATELY URGED CONGRESS to scrutinise US data sales to CHINESE AI firms, calling them a SECURITY THREAT, Business Insider reports](https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12) (Business Insider)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 - [Wired: Google's NANO BANANA 3 let a reporter PULL THE BRIEFS DOWN in a selfie... 'never typing a single prompt'](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) (Wired)
 
@@ -67,15 +69,15 @@ Updated Wednesday, December 16, 2026, 18:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- OpenAI's round stalls as investors call Anthropic the safer bet (+8)
-- Four states sue the AI labs to halt training new models (+7)
-- Older stories cooling off (-18)
+- Biggest US grid may cut data centres to keep D.C. lit (+8)
+- OpenAI's round stalls as investors call Anthropic the safer bet (+7)
+- Older stories cooling off (-14)
 
-Last 24 hours: 73 at 18:15 ET, 70 at 21:13 ET, 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET, 70 at 18:13 ET.
+Last 24 hours: 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
