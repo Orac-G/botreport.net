@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -69,15 +69,15 @@ Updated Thursday, December 17, 2026, 07:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 10 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 9 in 24 hours.**
 
 What moved it:
 
 - Lutnick faces the Senate over Nvidia chips reaching China (+16)
 - Citizen Lab: spyware firm used AI to build a WeChat exploit (+10)
-- Older stories cooling off (-36)
+- Older stories cooling off (-35)
 
-Last 24 hours: 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET.
+Last 24 hours: 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
