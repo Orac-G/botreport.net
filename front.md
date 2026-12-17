@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Thursday, December 17, 2026, 06:14 ET. Every headline links to the origi
 
 ## Top stories
 
+- [VIBE-CODED SPYWARE: Citizen Lab says Candiru used AI to help build a ZERO-CLICK WeChat exploit](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/) (CyberScoop)
 - [Samsung TRIPLES its Texas bet to $133 BILLION... three more 2-nanometer fabs in its race with TSMC](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) (CNBC)
 - [Trump says Xi is 'INCLINED TO DO SOMETHING' on AI guardrails... 'IF HE DOES THEM, I WANT TO DO THEM'](https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html) (CNBC)
 - [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
-- [America's BIGGEST GRID may PULL THE PLUG on data centres next summer... to keep D.C.'s lights on](https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966) (AP via ABC News)
 
 ## All stories (newest first)
 
+- [White House to Lutnick before he testifies: 'FOCUS ON THE GOOD SH*T'... as one insider predicts a 'CRASH-AND-BURN', Semafor says](https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos) (Semafor)
+- [Foxconn FIRES all staff at a unit linked to STOLEN NVIDIA CHIPS allegedly sold to CHINA, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china) (Bloomberg)
 - [Anthropic's in-house math genius is 'REALLY ANNOYING' other mathematicians, BI says... his AI-made results draw SCRUTINY](https://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12) (Business Insider)
 - [NYT: Nvidia's SECRETIVE, HIGH-PRESSURE influence campaign RESHAPED Trump's AI chip rules](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) (New York Times)
 - [Raskin opens a PROBE OF THE FBI AND DOJ over the Huang affair... accusing them of a 'BLIND EYE' to the security risks](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat) (Bloomberg)
@@ -35,6 +37,7 @@ Updated Thursday, December 17, 2026, 06:14 ET. Every headline links to the origi
 - [Under oath, an ex-Anthropic researcher says Amodei described its security as 'BOBBY PINS AND DUCT TAPE'... ex-OpenAI staff say launch teams APPROVED THEIR OWN SAFETY CASES](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (TechCrunch)
 - [WAR GAME: a rogue AI cuts off UK BANK ACCOUNTS AND BLOOD TESTS... a former minister says it shows 'how COMPLETELY STUFFED we are'](https://www.cityam.com/its-going-to-be-upon-us-crisis-simulation-reveals-britain-very-vulnerable-to-ai-attack/) (City AM)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
+- [America's BIGGEST GRID may PULL THE PLUG on data centres next summer... to keep D.C.'s lights on](https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966) (AP via ABC News)
 - [Hegseth wants $53.6 BILLION for 'tens of thousands of drones and AUTONOMOUS SYSTEMS'... 'Now comes THE STORM'](https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/) (Defense News)
 - [Google's new voice AI SEES, LISTENS AND TALKS at the same time... and says 'MM-HMM' while you speak](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) (Google · Company claim)
 - [OpenAI's Astra GUESSED HIDDEN PASSCODES from webcam video, testers claim... but FLUNKED a blind lip-reading test](https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy) (Decrypt · Not yet verified)
@@ -50,14 +53,11 @@ Updated Thursday, December 17, 2026, 06:14 ET. Every headline links to the origi
 - [Warren's plan: TAX AI DATA CENTRES by the kilowatt-hour... a $440 BILLION haul over a decade, Yale lab projects](https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/) (CBS News)
 - [Google to pay $1 BILLION in an FTC deal... and schools get Search with NO AI](https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970) (NBC News)
 - [Commerce FAST-TRACKED Nvidia's chip licences while rivals faced LENGTHY DELAYS, WaPo reports](https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/) (Washington Post)
-- [White House's new AI jobs tracker says AI is CHANGING JOBS more than ELIMINATING them](https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458) (ABC News (AP))
 - [Google's GEMINI TITANIUM helped find 100+ ZERO-DAYS in 48 HOURS, it says... and only VETTED DEFENDERS get access](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) (Google · Company claim)
 - [Beijing says Trump told Xi the US is 'WILLING TO EXPORT MORE CHIPS' to China](https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china) (PBS NewsHour)
 - [AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds](https://metr.org/blog/2026-12-15-monitorability/) (METR · Preprint)
-- [Anthropic: the most AI-EXPOSED industries are pulling 6 POINTS A YEAR ahead on productivity... with NO VISIBLE HIT to jobs yet](https://anthropic.com/research/economic-index-december-2026-report) (Anthropic · Company claim)
 - [Zvi Mowshowitz: Dario Amodei Downplays Misalignment and Existential AI Risks](https://thezvi.substack.com/p/dario-amodei-downplays-misalignment) (Zvi Mowshowitz · Opinion)
 - [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
-- [FBI warns of an AI attack tool's SPREE... and incident responders are TURNING AWAY NEW CLIENTS, Krebs reports](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) (KrebsOnSecurity)
 - [OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports](https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/) (Washington Post)
 - [Four STATES SUE OpenAI, Anthropic, Google and Meta to HALT TRAINING of cutting-edge models... until they prove they're 'APPROPRIATELY SAFE'](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html) (CNBC)
 - [Troops who share AI-made INTIMATE IMAGES could soon face MILITARY COURTS](https://19thnews.org/2026/12/military-court-ai-deepfakes/) (The 19th)
@@ -69,15 +69,15 @@ Updated Thursday, December 17, 2026, 06:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), down 10 in 24 hours.**
 
 What moved it:
 
-- Lutnick faces the Senate over Nvidia chips reaching China (+18)
-- Anthropic's math genius is annoying other mathematicians (+5)
-- Older stories cooling off (-29)
+- Lutnick faces the Senate over Nvidia chips reaching China (+16)
+- Citizen Lab: spyware firm used AI to build a WeChat exploit (+10)
+- Older stories cooling off (-36)
 
-Last 24 hours: 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET, 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET.
+Last 24 hours: 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
