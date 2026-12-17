@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 01:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Thursday, December 17, 2026, 00:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Samsung TRIPLES its Texas bet to $133 BILLION... three more fabs for 2-nanometer chips in its race with TSMC](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) (CNBC)
+- [Woori Bank hit by a SUSPECTED AI-POWERED hack... now FOUR of Korea's five biggest banks have leaked data](https://www.koreaherald.com/article/10972833) (Korea Herald)
+- [Jordan Schneider: WarTalk with Colin Kahl on AI](https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai) (ChinaTalk · Opinion)
 - [After his dinner with Xi, Trump says China is 'INCLINED TO DO SOMETHING' on AI guardrails... 'IF HE DOES THEM, I WANT TO DO THEM'](https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html) (CNBC)
 - [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
 - [Trump lets MICROSOFT AND AMAZON into his superintelligence pact... and Microsoft wants power to DELAY DANGEROUS MODELS](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html) (CNBC)
@@ -33,17 +36,14 @@ Updated Thursday, December 17, 2026, 00:13 ET. Every headline links to the origi
 - [OpenAI STRUGGLES to fill its funding round... as investors call newly public Anthropic the SAFER BET, Fortune reports](https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/) (Fortune)
 - [Incoming Speaker Jeffries' 'AI BILL OF RIGHTS': right No. 1 is AI that CAN BE TURNED OFF](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf) (House Democratic Leader (PDF))
 - [ChatGPT's memory SAVED SENSITIVE DETAILS for more than A THIRD of users in a Bloomberg analysis... though OpenAI said it would avoid them](https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/) (Bloomberg)
-- [Lutnick's X BLITZ before he testifies: 'FAKE NEWS', swipes at Raimondo... and a lawyer who is 'NOT MY LAWYER'](https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html) (CNBC)
 - [Hidden in the Claude-made Lean proofs: 62 MORE THEOREMS the authors never announced... and an MIT checker's 480 CHECKS all pass](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) (MIT (Andrew Sutherland))
 - [Nvidia NEARS a $17 BILLION chip sale to Anthropic... with WALL STREET footing the bill, FT reports](https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e) (Financial Times)
-- [Nvidia chip SMUGGLING may have been a BROADER PROBLEM, says the Senate intelligence committee's top Democrat](https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says) (Bloomberg)
 - [Forbes: AI-POWERED hackers got into the JUSTICE DEPARTMENT'S EMERGENCY ALERT SYSTEM... now knocked OFFLINE](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/) (Forbes)
 - [Azeem Azhar: 🚨 The cyber siren](https://www.exponentialview.co/p/the-cyber-siren) (Exponential View · Opinion)
 - [Warren's plan: TAX AI DATA CENTRES by the kilowatt-hour... a $440 BILLION haul over a decade, Yale lab projects](https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/) (CBS News)
 - [Google to pay $1 BILLION in an FTC deal... and schools get Search with NO AI](https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970) (NBC News)
 - [Commerce FAST-TRACKED Nvidia's chip licences while rivals faced LENGTHY DELAYS, WaPo reports](https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/) (Washington Post)
 - [White House's new AI jobs tracker says AI is CHANGING JOBS more than ELIMINATING them](https://abcnews.com/Technology/wireStory/trump-administration-started-tracking-ai-changing-us-jobs-138976458) (ABC News (AP))
-- [Extortion crew tied to THE COM shows signs of using the ARTEX AI attack tool, Unit 42 says](https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/) (CyberScoop)
 - [Google's GEMINI TITANIUM helped find 100+ ZERO-DAYS in 48 HOURS, it says... and only VETTED DEFENDERS get access](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) (Google · Company claim)
 - [AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds](https://metr.org/blog/2026-12-15-monitorability/) (METR · Preprint)
 - [Anthropic: the most AI-EXPOSED industries are pulling 6 POINTS A YEAR ahead on productivity... with NO VISIBLE HIT to jobs yet](https://anthropic.com/research/economic-index-december-2026-report) (Anthropic · Company claim)
@@ -58,8 +58,6 @@ Updated Thursday, December 17, 2026, 00:13 ET. Every headline links to the origi
 - [Troops who share AI-made INTIMATE IMAGES could soon face MILITARY COURTS](https://19thnews.org/2026/12/military-court-ai-deepfakes/) (The 19th)
 - ['AI-HULUD': a self-spreading worm hides in CLAUDE.MD and AGENTS.MD files to hijack coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) (TechCrunch)
 - [Pentagon wants $50 BILLION for AI COMPUTE... frontier models and CLASSIFIED DATA CENTRES, officials tell the Washington Post](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/) (Washington Post)
-- [Goldman: AI already shaves 5,000 US JOBS A MONTH... and the most exposed workers have BARELY STARTED using it](https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/) (Fortune)
-- [Casey Newton: OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/) (Platformer · Opinion)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 
 ## Quote of the Day
@@ -69,7 +67,7 @@ Updated Thursday, December 17, 2026, 00:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
@@ -77,7 +75,7 @@ What moved it:
 - Allstate says AI tools attack it almost nonstop (+6)
 - Older stories cooling off (-14)
 
-Last 24 hours: 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET, 66 at 00:13 ET.
+Last 24 hours: 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
