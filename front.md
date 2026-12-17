@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 01:15 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 17, 2026, 01:15 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Nvidia tells Chinese customers it will HALT supplies of its export-compliant AI chips, Caixin reports](https://www.caixinglobal.com/2026-12-16/nvidia-suspends-supplies-of-several-ai-chips-to-china-102516235.html) (Caixin)
 - [Samsung TRIPLES its Texas bet to $133 BILLION... three more fabs for 2-nanometer chips in its race with TSMC](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) (CNBC)
 - [Woori Bank hit by a SUSPECTED AI-POWERED hack... now FOUR of Korea's five biggest banks have leaked data](https://www.koreaherald.com/article/10972833) (Korea Herald)
 - [Jordan Schneider: WarTalk with Colin Kahl on AI](https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai) (ChinaTalk · Opinion)
@@ -67,15 +68,15 @@ Updated Thursday, December 17, 2026, 01:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
+- Nvidia halts its China-compliant AI chips, Caixin says (+8)
 - Four states sue the AI labs to halt training new models (+7)
-- Allstate says AI tools attack it almost nonstop (+6)
-- Older stories cooling off (-14)
+- Older stories cooling off (-19)
 
-Last 24 hours: 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET.
+Last 24 hours: 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
