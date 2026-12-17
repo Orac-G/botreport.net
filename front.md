@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': 'I reject the concept entirely that there was some time difference,' he says of the Megaspeed delay... chair Tim Scott says Nvidia's BOARD will be asked to appear, and COMPELLED if it won't](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
+- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': Senators call his blacklist claim 'SIMPLY DISHONEST'... Sen. Andy Kim says he 'should RESIGN OR BE FIRED'... and Nvidia shares JUMPED 8% at the open](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,8 @@ Updated Thursday, December 17, 2026, 10:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Family suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
+- ['SIMPLY DISHONEST': senators of BOTH PARTIES tear into Lutnick's claim that Nvidia's private no-sell list equals a BLACKLIST](https://www.semafor.com/article/12/17/2026/lutnick-misleads-on-megaspeed-blacklist-former-officials-say) (Semafor)
 - [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
 - [White House to Lutnick before he testifies: 'FOCUS ON THE GOOD SH*T'... as one insider predicts a 'CRASH-AND-BURN', Semafor says](https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos) (Semafor)
 - [Foxconn FIRES all staff at a unit linked to STOLEN NVIDIA CHIPS allegedly sold to CHINA, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china) (Bloomberg)
@@ -59,7 +61,6 @@ Updated Thursday, December 17, 2026, 10:14 ET. Every headline links to the origi
 - [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
 - [OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports](https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/) (Washington Post)
 - [Four STATES SUE OpenAI, Anthropic, Google and Meta to HALT TRAINING of cutting-edge models... until they prove they're 'APPROPRIATELY SAFE'](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html) (CNBC)
-- [Troops who share AI-made INTIMATE IMAGES could soon face MILITARY COURTS](https://19thnews.org/2026/12/military-court-ai-deepfakes/) (The 19th)
 
 ## Quote of the Day
 
@@ -68,15 +69,15 @@ Updated Thursday, December 17, 2026, 10:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 16 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 17 in 24 hours.**
 
 What moved it:
 
-- OpenAI's Astra cracks six unsolved Erdős problems, Epoch says (+12)
+- OpenAI's Astra cracks six unsolved Erdős problems, Epoch says (+11)
 - Lutnick: Alice Huang indictment coming 'very, very soon' (+9)
 - Older stories cooling off (-37)
 
-Last 24 hours: 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET.
+Last 24 hours: 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
