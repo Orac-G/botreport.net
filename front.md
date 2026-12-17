@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 16, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 16, 2026, 19:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Under oath, an ex-Anthropic researcher says Amodei described its security as 'BOBBY PINS AND DUCT TAPE'... ex-OpenAI staff say launch teams APPROVED THEIR OWN SAFETY CASES](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (TechCrunch)
+- [WAR GAME: a rogue AI cuts off UK BANK ACCOUNTS AND BLOOD TESTS... a former minister says it shows 'how COMPLETELY STUFFED we are'](https://www.cityam.com/its-going-to-be-upon-us-crisis-simulation-reveals-britain-very-vulnerable-to-ai-attack/) (City AM)
+- [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 - [Hegseth wants $53.6 BILLION for 'tens of thousands of drones and AUTONOMOUS SYSTEMS'... 'Now comes THE STORM'](https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/) (Defense News)
 - [Google's new voice AI SEES, LISTENS AND TALKS at the same time... and says 'MM-HMM' while you speak](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) (Google · Company claim)
 - [OpenAI's Astra GUESSED HIDDEN PASSCODES from webcam video, testers claim... but FLUNKED a blind lip-reading test](https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy) (Decrypt · Not yet verified)
@@ -46,13 +49,10 @@ Updated Wednesday, December 16, 2026, 19:14 ET. Every headline links to the orig
 - [Nvidia has shed $2.9 TRILLION, ROUGHLY HALF its value, since October... as Huang admits MORE AFFAIRS](https://www.semafor.com/article/12/16/2026/huang-admits-to-more-affairs-as-pressure-piles-on-nvidia) (Semafor)
 - [New York weighs PAYING PART OF THE GAP when AI layoffs push workers into LOWER-PAID JOBS](https://fortune.com/2026/12/16/hochul-futureworks-ai-wage-insurance-pay-cuts-layoffs/) (Fortune)
 - [Troops who share AI-made INTIMATE IMAGES could soon face MILITARY COURTS](https://19thnews.org/2026/12/military-court-ai-deepfakes/) (The 19th)
-- [Meta's data-centre push 'off to a ROCKY START': internal documents suggest it will MISS a 2026 computing target, Wired reports](https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/) (Wired)
 - ['AI-HULUD': a self-spreading worm hides in CLAUDE.MD and AGENTS.MD files to hijack coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) (TechCrunch)
 - [130 new GAS PLANTS planned for AI data centres could add a GERMANY'S WORTH of emissions every year, study finds](https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany) (The Guardian)
-- [$200 MILLION of stolen Nvidia chips found in STOLEN TRUCKS... police see a 'CRIMINAL SYNDICATE'](https://www.nbcnews.com/news/us-news/200-million-nvidia-chips-recovered-stolen-trailers-california-rcna614868) (NBC News)
 - [Pentagon wants $50 BILLION for AI COMPUTE... frontier models and CLASSIFIED DATA CENTRES, officials tell the Washington Post](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/) (Washington Post)
 - [Goldman: AI already shaves 5,000 US JOBS A MONTH... and the most exposed workers have BARELY STARTED using it](https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/) (Fortune)
-- [Four days after launching its own AI GLASSES, Samsung BANS SMART GLASSES from its chip plants](https://www.koreaherald.com/article/10970207) (Korea Herald)
 - [DeepSeek confirms it TRAINED ON HUAWEI CHIPS for the first time... its new model was built on Nvidia AND Ascend, Caixin reports](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html) (Caixin Global)
 - [Casey Newton: OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/) (Platformer · Opinion)
 - [Oracle to REFUND $13.3 BILLION to customers after the US TIGHTENS AI chip export rules, FT reports](https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01) (Financial Times)
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 19:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
 - Biggest US grid may cut data centres to keep D.C. lit (+8)
-- OpenAI's round stalls as investors call Anthropic the safer bet (+7)
-- Older stories cooling off (-14)
+- Four states sue the AI labs to halt training new models (+7)
+- Older stories cooling off (-17)
 
-Last 24 hours: 72 at 19:14 ET, 71 at 22:14 ET, 64 at 01:13 ET, 65 at 04:13 ET, 74 at 07:15 ET, 73 at 10:13 ET, 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET.
+Last 24 hours: 71 at 20:14 ET, 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
