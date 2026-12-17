@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,14 +10,15 @@ Updated Thursday, December 17, 2026, 17:14 ET. Every headline links to the origi
 
 ## Top stories
 
+- [48 attorneys general keep KIDS' CHATS out of the sale of 21 MILLION Character.AI accounts](https://www.attorneygeneral.gov/taking-action/ag-sunday-secures-major-privacy-and-ai-chatbot-protections-in-pending-character-ai-sale/) (Pennsylvania Attorney General)
 - [Fired OpenAI researcher swears a 'RISKY' test pause was NEVER ENFORCED... then the HUGGING FACE HACK](https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/) (Fortune)
 - [Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION, BI reports](https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12) (Business Insider)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
-- [VIBE-CODED SPYWARE: Citizen Lab says Candiru used AI to help build a ZERO-CLICK WeChat exploit](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/) (CyberScoop)
 
 ## All stories (newest first)
 
-- [48 attorneys general cut a deal on the sale of 21 MILLION Americans' Character.AI chats... KIDS' LOGS and 'THERAPIST' bot talks stay out](https://www.attorneygeneral.gov/taking-action/ag-sunday-secures-major-privacy-and-ai-chatbot-protections-in-pending-character-ai-sale/) (Pennsylvania Attorney General)
+- [Driverless Tesla CYBERCAB swerves into a barrier in Texas... police want the VIDEO, NHTSA wants answers](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/) (TechCrunch)
+- [OpenAI wants the Canadian MASS-SHOOTING lawsuits moved OUT OF CALIFORNIA... families say the U.S. is where they get DISCOVERY](https://www.courthousenews.com/openai-says-lawsuits-over-canadian-mass-shooting-should-be-moved-out-of-california/) (Courthouse News)
 - [No more SIDE DOOR: hiring a startup's team and licensing its tech can now need MERGER REVIEW, DOJ and FTC say](https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability) (U.S. Justice Department)
 - [Anthropic's Daniela Amodei, 39, is now America's RICHEST SELF-MADE WOMAN... worth about $32 BILLION, CNBC says](https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html) (CNBC)
 - [Russia-backed team used CHATBOTS POSING AS HUMANS to lure recruits... 70,000 'leads' netted about 70, OpenAI and Anthropic say](https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/) (Defense One)
@@ -41,6 +42,7 @@ Updated Thursday, December 17, 2026, 17:14 ET. Every headline links to the origi
 - [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
 - [White House to Lutnick before he testifies: 'FOCUS ON THE GOOD SH*T'... as one insider predicts a 'CRASH-AND-BURN', Semafor says](https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos) (Semafor)
 - [Foxconn FIRES all staff at a unit linked to STOLEN NVIDIA CHIPS allegedly sold to CHINA, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china) (Bloomberg)
+- [VIBE-CODED SPYWARE: Citizen Lab says Candiru used AI to help build a ZERO-CLICK WeChat exploit](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/) (CyberScoop)
 - [Anthropic's in-house math genius is 'REALLY ANNOYING' other mathematicians, BI says... his AI-made results draw SCRUTINY](https://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12) (Business Insider)
 - [NYT: Nvidia's SECRETIVE, HIGH-PRESSURE influence campaign RESHAPED Trump's AI chip rules](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) (New York Times)
 - [Raskin opens a PROBE OF THE FBI AND DOJ over the Huang affair... accusing them of a 'BLIND EYE' to the security risks](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat) (Bloomberg)
@@ -53,13 +55,11 @@ Updated Thursday, December 17, 2026, 17:14 ET. Every headline links to the origi
 - [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
 - [Trump lets MICROSOFT AND AMAZON into his superintelligence pact... and Microsoft wants power to DELAY DANGEROUS MODELS](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html) (CNBC)
 - [HEIST: $200 MILLION of Nvidia AI chips found in two STOLEN TRACTOR-TRAILERS in California](https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html) (CNBC)
-- [Allstate says it is under attack 'ALMOST CONTINUOUSLY' by AI tools... and pulled systems offline in ROLLING OUTAGES to fight back](https://www.allstate.com/serviceupdate) (Allstate · Company claim)
 - [Documents: Google went 'HARDCORE' pushing Gemini to KIDS... over UNEASY STAFF, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show) (Bloomberg)
 - [Scott Aaronson: Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log](https://scottaaronson.blog/?p=10496) (Shtetl-Optimized · Opinion)
 - [Under oath, an ex-Anthropic researcher says Amodei described its security as 'BOBBY PINS AND DUCT TAPE'... ex-OpenAI staff say launch teams APPROVED THEIR OWN SAFETY CASES](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (TechCrunch)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 - [America's BIGGEST GRID may PULL THE PLUG on data centres next summer... to keep D.C.'s lights on](https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966) (AP via ABC News)
-- [Hegseth wants $53.6 BILLION for 'tens of thousands of drones and AUTONOMOUS SYSTEMS'... 'Now comes THE STORM'](https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/) (Defense News)
 
 ## Quote of the Day
 
@@ -72,11 +72,11 @@ How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5)
 
 What moved it:
 
-- Ex-OpenAI researcher swears test pause failed before HF hack (+13)
+- Ex-OpenAI researcher swears test pause failed before HF hack (+12)
 - Lutnick: Alice Huang indictment coming 'very, very soon' (+5)
-- Older stories cooling off (-18)
+- Older stories cooling off (-17)
 
-Last 24 hours: 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET.
+Last 24 hours: 68 at 21:13 ET, 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
