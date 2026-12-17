@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Lutnick in the HOT SEAT at 9 am: senators want to know if Commerce was TOO SLOW to stop Nvidia chips reaching CHINA: He BACKED OUT of a Dec. 10 hearing, which chair Tim Scott called 'TROUBLING AND POTENTIALLY TELLING'; four senators want every Nvidia China licence suspended](https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html) (CNBC)
+- [Lutnick's Senate GRILLING BEGINS: was Commerce TOO SLOW to stop Nvidia chips reaching CHINA?: 'Those particular chips should NEVER have made their way to China,' says GOP Sen. Mike Rounds... chair Tim Scott: 'This is your opportunity to tell us YOUR SIDE OF THE STORY'](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
 
 ## Top stories
 
@@ -69,15 +69,15 @@ Updated Thursday, December 17, 2026, 08:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), down 17 in 24 hours.**
 
 What moved it:
 
-- Lutnick faces the Senate over Nvidia chips reaching China (+16)
 - Citizen Lab: spyware firm used AI to build a WeChat exploit (+10)
-- Older stories cooling off (-35)
+- Lutnick's Senate grilling over Nvidia chips begins (+10)
+- Older stories cooling off (-37)
 
-Last 24 hours: 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET.
+Last 24 hours: 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET, 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

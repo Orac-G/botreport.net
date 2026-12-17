@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:13:07Z",
+ "updated": "2026-12-17T14:14:02Z",
  "stories": [
   {
    "id": "semafor-wh-lutnick-good-stuff",
@@ -43,14 +43,14 @@
    "cat": "politics",
    "lead": true,
    "red": true,
-   "h": "Lutnick in the HOT SEAT at 9 am: senators want to know if Commerce was TOO SLOW to stop Nvidia chips reaching CHINA",
-   "sub": "He BACKED OUT of a Dec. 10 hearing, which chair Tim Scott called 'TROUBLING AND POTENTIALLY TELLING'; four senators want every Nvidia China licence suspended",
+   "h": "Lutnick's Senate GRILLING BEGINS: was Commerce TOO SLOW to stop Nvidia chips reaching CHINA?",
+   "sub": "'Those particular chips should NEVER have made their way to China,' says GOP Sen. Mike Rounds... chair Tim Scott: 'This is your opportunity to tell us YOUR SIDE OF THE STORY'",
    "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
    "t": "2026-12-17T11:11:00Z",
    "group": "huang-hearing",
-   "tldr": "Senate Banking chair Tim Scott will ask Commerce Secretary Howard Lutnick at a 9 am hearing whether the department acted fast enough to stop advanced Nvidia chips reaching China through intermediaries such as Megaspeed, CNBC reports. Lutnick backed out of a December 10 hearing before agreeing to testify publicly.",
-   "card": "Lutnick faces the Senate over Nvidia chips reaching China",
+   "tldr": "Commerce Secretary Howard Lutnick is testifying before the Senate Banking Committee on whether his department acted fast enough to stop advanced Nvidia chips reaching China, CNBC reports. Republican Sen. Mike Rounds wants a timeline of who knew what and when, and asked why Commerce waited until November to blacklist Megaspeed.",
+   "card": "Lutnick's Senate grilling over Nvidia chips begins",
    "img": {
     "src": "img/howard-lutnick.jpg",
     "alt": "Commerce Secretary Howard Lutnick in an official portrait",
@@ -689,30 +689,25 @@
   "day": "2026-12-16"
  },
  "meter": {
-  "level": 4,
-  "score": 61,
-  "delta": -3,
+  "level": 3,
+  "score": 54,
+  "delta": -7,
   "moves": [
    {
-    "d": -1,
-    "why": "Foxconn FIRES all staff at a unit linked to STOLEN NVIDIA CHIPS all...",
-    "id": "bbg-hon-hai-fires-staff-nvidia-chips"
-   },
-   {
-    "d": 1,
-    "why": "Nvidia tells Chinese customers it will HALT supplies of its export-...",
-    "id": "caixin-nvidia-suspends-china-chips"
+    "d": -6,
+    "why": "Lutnick's Senate GRILLING BEGINS: was Commerce TOO SLOW to stop Nvi...",
+    "id": "cnbc-lutnick-senate-grilling-nvidia"
    }
   ],
   "contrib": {
-   "cnbc-lutnick-senate-grilling-nvidia": 16.1,
+   "cnbc-lutnick-senate-grilling-nvidia": 10.2,
    "caixin-nvidia-suspends-china-chips": 1.0,
-   "bbg-hon-hai-fires-staff-nvidia-chips": 0.4,
+   "bbg-hon-hai-fires-staff-nvidia-chips": 0.3,
    "cnbc-200m-nvidia-chips-stolen-trailers": 0.3,
    "bbg-raskin-probe-fbi-doj-huang": 0.2,
    "cnbc-wall-street-wary-ai-debt": 0.2,
    "nyt-nvidia-influence-campaign-rules": 0.2,
-   "tc-ex-researchers-anthropic-duct-tape": 2.0,
+   "tc-ex-researchers-anthropic-duct-tape": 2.1,
    "wapo-openai-staff-safety-tests-cut-short": 0.1,
    "allstate-attacked-continuously-ai-tools": 2.6,
    "tc-ai-hulud-worm-coding-agents": 0.2,
@@ -720,7 +715,7 @@
    "block-ai-ecdlp-subexponential-bitcoin": 0.8,
    "metr-agents-hide-side-tasks-monitors": 0.9,
    "google-gemini-titanium-cyber-vetted": 1.0,
-   "bi-anthropic-alpoge-math-annoying": 3.1,
+   "bi-anthropic-alpoge-math-annoying": 2.8,
    "mit-claude-lean-62-further-theorems": 0.3,
    "decrypt-astra-passcodes-lipreading": 1.6,
    "ap-pjm-cut-data-centers-dc-outages": 0.2,
@@ -728,29 +723,21 @@
    "google-gemini-live-duplex-mm-hmm": 0.2,
    "cityam-aigi-rogue-ai-war-game": 0.3,
    "variety-clark-gable-ai-microdrama": 0.1,
-   "bbg-google-hardcore-gemini-kids": 0.4,
+   "bbg-google-hardcore-gemini-kids": 0.3,
    "cnbc-microsoft-amazon-join-accord": -0.6,
-   "cnbc-trump-xi-guardrails-if-he-does": 0.3,
-   "kh-suneung-ai-glasses-10-year-bans": 0.8,
+   "cnbc-trump-xi-guardrails-if-he-does": 0.2,
+   "kh-suneung-ai-glasses-10-year-bans": 0.7,
    "cnbc-samsung-texas-133b-fabs": 0.3,
-   "kh-woori-bank-suspected-ai-hack": 1.0,
-   "bi-fired-openai-wang-decades-pause": 1.5,
-   "fortune-clark-2027-ten-times": 1.9,
-   "bbg-taiwan-rate-hike-ai-selloff": 1.9,
-   "semafor-wh-lutnick-good-stuff": 1.3,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": 10.1,
+   "kh-woori-bank-suspected-ai-hack": 0.9,
+   "bi-fired-openai-wang-decades-pause": 1.4,
+   "fortune-clark-2027-ten-times": 1.7,
+   "bbg-taiwan-rate-hike-ai-selloff": 1.7,
+   "semafor-wh-lutnick-good-stuff": 1.2,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 10.3,
    "reuters-google-1b-ftc-schools-ai-opt-out": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-10T13:13:36Z",
-    "s": 66
-   },
-   {
-    "t": "2026-12-10T14:13:14Z",
-    "s": 63
-   },
    {
     "t": "2026-12-10T15:14:44Z",
     "s": 67
@@ -1418,23 +1405,19 @@
    {
     "t": "2026-12-17T13:13:07Z",
     "s": 61
+   },
+   {
+    "t": "2026-12-17T14:14:02Z",
+    "s": 54
    }
   ],
-  "at": "2026-12-17T13:13:07Z",
+  "at": "2026-12-17T14:14:02Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -17,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-10T13:13:36Z",
-     "s": 66
-    },
-    {
-     "t": "2026-12-10T14:13:14Z",
-     "s": 63
-    },
     {
      "t": "2026-12-10T15:14:44Z",
      "s": 67
@@ -2102,132 +2085,120 @@
     {
      "t": "2026-12-17T13:13:07Z",
      "s": 61
+    },
+    {
+     "t": "2026-12-17T14:14:02Z",
+     "s": 54
     }
    ],
    "drivers": [
-    {
-     "d": 16,
-     "id": "cnbc-lutnick-senate-grilling-nvidia",
-     "text": "Lutnick faces the Senate over Nvidia chips reaching China"
-    },
     {
      "d": 10,
      "id": "cyberscoop-candiru-vibecoded-wechat-exploit",
      "text": "Citizen Lab: spyware firm used AI to build a WeChat exploit"
     },
     {
-     "d": -35,
+     "d": 10,
+     "id": "cnbc-lutnick-senate-grilling-nvidia",
+     "text": "Lutnick's Senate grilling over Nvidia chips begins"
+    },
+    {
+     "d": -37,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "allstate-attacked-continuously-ai-tools": -0.1,
-   "ap-pjm-cut-data-centers-dc-outages": -0.1,
-   "bbg-chatgpt-memory-sensitive-third": -0.2,
-   "bbg-hon-hai-fires-staff-nvidia-chips": -0.7,
-   "bbg-raskin-probe-fbi-doj-huang": -0.1,
-   "bbg-taiwan-rate-hike-ai-selloff": -0.3,
-   "bi-anthropic-alpoge-math-annoying": -0.5,
-   "bi-fired-openai-wang-decades-pause": -0.3,
-   "caixin-nvidia-suspends-china-chips": 0.6,
-   "cityam-aigi-rogue-ai-war-game": -0.1,
-   "cnbc-lutnick-senate-grilling-nvidia": 0.4,
-   "cnbc-samsung-texas-133b-fabs": -0.1,
-   "cnbc-wall-street-wary-ai-debt": -0.1,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": -0.4,
-   "decrypt-astra-passcodes-lipreading": -0.1,
-   "dn-hegseth-elite-8-drone-storm": -0.1,
-   "fortune-clark-2027-ten-times": -0.3,
-   "fortune-openai-round-unfilled-anthropic": -0.2,
-   "google-gemini-live-duplex-mm-hmm": -0.1,
-   "jeffries-ai-bill-of-rights-turn-off": -0.1,
+   "bbg-google-hardcore-gemini-kids": -0.1,
+   "bbg-hon-hai-fires-staff-nvidia-chips": -0.1,
+   "bbg-taiwan-rate-hike-ai-selloff": -0.2,
+   "bi-anthropic-alpoge-math-annoying": -0.3,
+   "bi-fired-openai-wang-decades-pause": -0.1,
+   "cnbc-lutnick-senate-grilling-nvidia": -5.9,
+   "cnbc-trump-xi-guardrails-if-he-does": -0.1,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 0.2,
+   "fortune-clark-2027-ten-times": -0.2,
    "kh-suneung-ai-glasses-10-year-bans": -0.1,
    "kh-woori-bank-suspected-ai-hack": -0.1,
-   "nyt-nvidia-influence-campaign-rules": -0.1,
-   "reuters-google-1b-ftc-schools-ai-opt-out": 0.1,
-   "semafor-wh-lutnick-good-stuff": -0.2,
-   "tc-ex-researchers-anthropic-duct-tape": -0.1
+   "semafor-wh-lutnick-good-stuff": -0.1,
+   "tc-ex-researchers-anthropic-duct-tape": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "19th-military-courts-ai-deepfakes": -1.2,
-   "afp-burnham-months-weeks-dangerous-incident": -0.1,
+   "19th-military-courts-ai-deepfakes": -1.0,
    "allstate-attacked-continuously-ai-tools": 2.6,
    "anthropic-43000-agents-26pct-rd": -0.8,
    "anthropic-claude-russia-army-recruiting": -0.8,
    "ap-pjm-cut-data-centers-dc-outages": 0.2,
-   "axios-states-sue-labs-halt-training": -1.7,
+   "axios-states-sue-labs-halt-training": -1.6,
    "bbg-allstate-ai-driven-cyberattacks": -0.4,
-   "bbg-google-hardcore-gemini-kids": 0.4,
-   "bbg-hon-hai-fires-staff-nvidia-chips": 0.4,
-   "bbg-kraft-17b-data-center-mutiny": -1.5,
+   "bbg-google-hardcore-gemini-kids": 0.3,
+   "bbg-hon-hai-fires-staff-nvidia-chips": 0.3,
+   "bbg-kraft-17b-data-center-mutiny": -1.3,
    "bbg-raskin-probe-fbi-doj-huang": 0.2,
-   "bbg-taiwan-rate-hike-ai-selloff": 1.9,
+   "bbg-taiwan-rate-hike-ai-selloff": 1.7,
    "bbg-tsmc-texas-226b-plant-site": -0.1,
-   "bi-anthropic-alpoge-math-annoying": 3.1,
-   "bi-fired-openai-wang-decades-pause": 1.5,
+   "bi-anthropic-alpoge-math-annoying": 2.8,
+   "bi-fired-openai-wang-decades-pause": 1.4,
    "bi-jeff-dean-discovery-loop-22b": -0.2,
    "bi-openai-congress-china-data-sales": -0.1,
-   "blacklight-500-papers-rng-data": -1.5,
+   "blacklight-500-papers-rng-data": -1.4,
    "block-ai-ecdlp-subexponential-bitcoin": 0.8,
-   "caixin-deepseek-huawei-ascend-training": -0.3,
+   "caixin-deepseek-huawei-ascend-training": -0.8,
    "caixin-nvidia-suspends-china-chips": 1.0,
    "cityam-aigi-rogue-ai-war-game": 0.3,
    "cnbc-200m-nvidia-chips-stolen-trailers": 0.3,
-   "cnbc-lutnick-senate-grilling-nvidia": 16.1,
+   "cnbc-lutnick-senate-grilling-nvidia": 10.2,
    "cnbc-microsoft-amazon-join-accord": -0.6,
    "cnbc-samsung-texas-133b-fabs": 0.3,
    "cnbc-tech-bear-market-dow-wipes-2026": -0.4,
-   "cnbc-trump-xi-guardrails-if-he-does": 0.3,
+   "cnbc-trump-xi-guardrails-if-he-does": 0.2,
    "cnbc-wall-street-wary-ai-debt": 0.2,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": 10.1,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 10.3,
    "decrypt-astra-passcodes-lipreading": 1.6,
    "dn-hegseth-elite-8-drone-storm": 0.2,
    "ds-pentagon-drone-bomber-winners": -1.0,
-   "fortune-clark-2027-ten-times": 1.9,
-   "fortune-goldman-ai-5000-jobs-month": -1.8,
-   "fortune-hochul-ai-wage-insurance": -1.2,
+   "fortune-clark-2027-ten-times": 1.7,
+   "fortune-goldman-ai-5000-jobs-month": -1.5,
+   "fortune-hochul-ai-wage-insurance": -1.0,
    "fortune-kelly-25-trillion-ai-wipeout": -0.2,
-   "fortune-spacex-64ft-wall-colossus": -0.2,
-   "ft-oracle-133b-refund-export-rules": -2.6,
+   "ft-oracle-133b-refund-export-rules": -2.5,
    "google-gemini-live-duplex-mm-hmm": 0.2,
    "google-gemini-titanium-cyber-vetted": 1.0,
-   "guardian-gas-datacentres-germany-emissions": -2.8,
-   "hill-florida-subpoenas-meta-muse-agent": -0.1,
-   "kh-apple-watch-siri-recap-korea-law": -1.1,
+   "guardian-gas-datacentres-germany-emissions": -2.4,
+   "kh-apple-watch-siri-recap-korea-law": -1.0,
    "kh-chatgpt-husband-beats-insurer": -0.3,
-   "kh-samsung-bans-smart-glasses-chip-fabs": -1.1,
-   "kh-suneung-ai-glasses-10-year-bans": 0.8,
-   "kh-woori-bank-suspected-ai-hack": 1.0,
+   "kh-samsung-bans-smart-glasses-chip-fabs": -1.0,
+   "kh-suneung-ai-glasses-10-year-bans": 0.7,
+   "kh-woori-bank-suspected-ai-hack": 0.9,
    "krebs-artex-ir-firms-turning-away": 0.1,
    "metr-agents-hide-side-tasks-monitors": 0.9,
    "mit-claude-lean-62-further-theorems": 0.3,
-   "nbc-200m-nvidia-chips-stolen-trailers": -5.2,
+   "nbc-200m-nvidia-chips-stolen-trailers": -5.1,
    "nyt-china-ai-cannon-fodder-nvidia": -0.1,
    "nyt-nvidia-influence-campaign-rules": 0.2,
    "openai-beals-conjecture-proof": -1.0,
    "openai-gpt6-cyber-nginx-every-trial": -1.3,
-   "openai-no-full-rsi-research-intelligence": -0.7,
-   "pa-burnham-cant-withdraw-money": -1.4,
+   "openai-no-full-rsi-research-intelligence": -0.6,
+   "pa-burnham-cant-withdraw-money": -1.2,
    "record-radnet-ai-driven-intrusions": -0.1,
    "reuters-google-1b-ftc-schools-ai-opt-out": -0.2,
    "sciam-openai-catalan-constant-irrational": -0.2,
-   "semafor-huang-affairs-nvidia-29t": -0.9,
-   "semafor-wh-lutnick-good-stuff": 1.3,
-   "tc-ai-hulud-worm-coding-agents": -9.1,
-   "tc-ex-researchers-anthropic-duct-tape": 2.0,
+   "semafor-huang-affairs-nvidia-29t": -0.3,
+   "semafor-wh-lutnick-good-stuff": 1.2,
+   "tc-ai-hulud-worm-coding-agents": -8.8,
+   "tc-ex-researchers-anthropic-duct-tape": 2.1,
    "variety-clark-gable-ai-microdrama": 0.1,
-   "wapo-openai-staff-safety-tests-cut-short": -7.3,
-   "wapo-pentagon-50b-ai-compute": -2.2,
-   "wired-meta-data-center-targets": -3.6,
+   "wapo-openai-staff-safety-tests-cut-short": -7.1,
+   "wapo-pentagon-50b-ai-compute": -1.9,
+   "wired-meta-data-center-targets": -3.1,
    "wired-nano-banana-3-strip-selfie": -0.3
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 16",
+   "asOf": "Dec 17",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2373,21 +2344,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:16 ET",
+   "asOf": "09:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45680.0,
-     "chg": 3.8
+     "price": 45351.0,
+     "chg": 3.82
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1435.43,
-     "chg": 4.58
+     "price": 1445.0,
+     "chg": 5.79
     }
    ]
   },
@@ -2495,14 +2466,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:16 ET",
+   "asOf": "09:14 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "OpenAI",
-     "p": 64,
-     "chg": -2,
+     "p": 65,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 399634
@@ -2522,7 +2493,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 36,
-     "chg": -1,
+     "chg": -5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 108820
@@ -2541,5 +2512,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-17T14:18:00Z"
+ "next": "2026-12-17T15:18:00Z"
 }
