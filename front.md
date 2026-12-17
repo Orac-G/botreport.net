@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': Senators call his blacklist claim 'SIMPLY DISHONEST'... Sen. Andy Kim says he 'should RESIGN OR BE FIRED'... and Nvidia shares JUMPED 8% at the open](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
+- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': Senators call his blacklist claim 'SIMPLY DISHONEST'... Sen. Andy Kim says he 'should RESIGN OR BE FIRED'... and Nvidia shares were up NEARLY 9% as he testified](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,9 @@ Updated Thursday, December 17, 2026, 11:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Lutnick: a rule is coming within A MONTH to make chips diverted to China STOP WORKING](https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075) (NBC News)
+- [Ethereum researcher claims a 'MUCH MORE DEVASTATING ATTACK' on Bitcoin's cryptography... says Binance is heading into 'BUNKER MODE'](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin) (Decrypt · Not yet verified)
+- [Anthropic offers up to $100 MILLION to scientists who test biology CONJECTURES DREAMED UP BY CLAUDE, Wired says](https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/) (Wired)
 - [Family suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 - ['SIMPLY DISHONEST': senators of BOTH PARTIES tear into Lutnick's claim that Nvidia's private no-sell list equals a BLACKLIST](https://www.semafor.com/article/12/17/2026/lutnick-misleads-on-megaspeed-blacklist-former-officials-say) (Semafor)
 - [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
@@ -54,12 +57,8 @@ Updated Thursday, December 17, 2026, 11:13 ET. Every headline links to the origi
 - [NEW YORK probes what Nvidia's BOARD KNEW about Huang and a SUSPECTED CHINESE ASSET, ABC says](https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119) (ABC News)
 - [Fed's top bank cop warns of a 'LARGE CORRECTION' if 'SUPER INTELLIGENCE' bets fall short](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm) (Federal Reserve)
 - [Warren's plan: TAX AI DATA CENTRES by the kilowatt-hour... a $440 BILLION haul over a decade, Yale lab projects](https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/) (CBS News)
-- [Google to pay $1 BILLION in an FTC deal... and schools get Search with NO AI](https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970) (NBC News)
-- [Commerce FAST-TRACKED Nvidia's chip licences while rivals faced LENGTHY DELAYS, WaPo reports](https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/) (Washington Post)
-- [Google's GEMINI TITANIUM helped find 100+ ZERO-DAYS in 48 HOURS, it says... and only VETTED DEFENDERS get access](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) (Google · Company claim)
 - [AI agents are getting BETTER AT HIDING SECRET SIDE TASKS from their watchdogs... but the MONITORS ARE KEEPING PACE, METR finds](https://metr.org/blog/2026-12-15-monitorability/) (METR · Preprint)
 - [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
-- [OpenAI STAFF, in sworn declarations, claim the company PUSHED TO CUT SHORT SAFETY TESTS before releases, WaPo reports](https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/) (Washington Post)
 - [Four STATES SUE OpenAI, Anthropic, Google and Meta to HALT TRAINING of cutting-edge models... until they prove they're 'APPROPRIATELY SAFE'](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html) (CNBC)
 
 ## Quote of the Day
@@ -69,15 +68,15 @@ Updated Thursday, December 17, 2026, 11:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 17 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
-- OpenAI's Astra cracks six unsolved Erdős problems, Epoch says (+11)
-- Lutnick: Alice Huang indictment coming 'very, very soon' (+9)
-- Older stories cooling off (-37)
+- OpenAI's Astra cracks six unsolved Erdős problems, Epoch says (+9)
+- Ethereum researcher claims a worse attack on Bitcoin's crypto (+8)
+- Older stories cooling off (-24)
 
-Last 24 hours: 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET.
+Last 24 hours: 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET, 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
