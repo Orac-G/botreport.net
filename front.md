@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': AG Blanche: 'I DON'T HAVE ANYTHING TO SAY ON THAT'... senators call his blacklist claim 'SIMPLY DISHONEST'... and Nvidia shares SOARED as he testified](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
+- [Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': Sen. Kennedy: 'ANYBODY WITH A BRAIN ABOVE A SINGLE-CELL ORGANISM knows that's not true'... AG Blanche: 'I DON'T HAVE ANYTHING TO SAY ON THAT'... and Nvidia shares SOARED as he testified](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,9 @@ Updated Thursday, December 17, 2026, 14:15 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Disney wins a judge's OK to license the tech behind a chatbot SAID TO HARM KIDS... and to SHIELD ITS PROGRAMMERS from lawsuits](https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids) (Bloomberg)
+- [Defense tech firm Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION in its next round, BI reports](https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12) (Business Insider)
+- [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
 - [Tech stocks ADD $1.5 TRILLION in hours after Lutnick calls a direct Nvidia-to-China route 'UNLIKELY'... Nvidia UP 11%](https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198) (NBC News)
 - [A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps](https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796) (Gizmodo · Not yet verified)
 - [Nvidia pitches cloud providers a new model: it KEEPS OWNING the servers abroad and TAKES A SHARE of the revenue, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers) (Bloomberg)
@@ -58,8 +61,6 @@ Updated Thursday, December 17, 2026, 14:15 ET. Every headline links to the origi
 - [OpenAI's Astra GUESSED HIDDEN PASSCODES from webcam video, testers claim... but FLUNKED a blind lip-reading test](https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy) (Decrypt · Not yet verified)
 - [OpenAI STRUGGLES to fill its funding round... as investors call newly public Anthropic the SAFER BET, Fortune reports](https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/) (Fortune)
 - [Incoming Speaker Jeffries' 'AI BILL OF RIGHTS': right No. 1 is AI that CAN BE TURNED OFF](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf) (House Democratic Leader (PDF))
-- [ChatGPT's memory SAVED SENSITIVE DETAILS for more than A THIRD of users in a Bloomberg analysis... though OpenAI said it would avoid them](https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/) (Bloomberg)
-- [Hidden in the Claude-made Lean proofs: 62 MORE THEOREMS the authors never announced... and an MIT checker's 480 CHECKS all pass](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) (MIT (Andrew Sutherland))
 
 ## Quote of the Day
 
@@ -68,15 +69,15 @@ Updated Thursday, December 17, 2026, 14:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- Student says Astra rebuilt 182 shredded Epstein files (+7)
+- Student says Astra rebuilt 182 shredded Epstein files (+6)
 - OpenAI's Astra cracks six unsolved Erdős problems, Epoch says (+6)
-- Older stories cooling off (-16)
+- Older stories cooling off (-14)
 
-Last 24 hours: 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET.
+Last 24 hours: 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET, 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
