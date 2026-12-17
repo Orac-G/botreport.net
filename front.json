@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-17T18:16:12Z",
- "nextUpdate": "2026-12-17T19:18:00Z",
+ "updated": "2026-12-17T19:15:17Z",
+ "nextUpdate": "2026-12-17T20:18:00Z",
  "lead": [
   {
    "headline": "Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG': AG Blanche: 'I DON'T HAVE ANYTHING TO SAY ON THAT'... senators call his blacklist claim 'SIMPLY DISHONEST'... and Nvidia shares SOARED as he testified",
@@ -45,6 +45,35 @@
   }
  ],
  "stories": [
+  {
+   "headline": "Tech stocks ADD $1.5 TRILLION in hours after Lutnick calls a direct Nvidia-to-China route 'UNLIKELY'... Nvidia UP 11%",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+   "found": "2026-12-17T19:11:00Z",
+   "section": "business"
+  },
+  {
+   "headline": "A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796",
+   "found": "2026-12-17T19:11:00Z",
+   "section": "quirky",
+   "label": "Not yet verified"
+  },
+  {
+   "headline": "Nvidia pitches cloud providers a new model: it KEEPS OWNING the servers abroad and TAKES A SHARE of the revenue, Bloomberg says",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+   "found": "2026-12-17T19:11:00Z",
+   "section": "business"
+  },
+  {
+   "headline": "Mistral takes on China's open models: a 422-BILLION-parameter Flash 5... and a Nano that runs on ONE GPU",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "found": "2026-12-17T19:11:00Z",
+   "section": "tech"
+  },
   {
    "headline": "Zvi Mowshowitz: AI #199: Lighting a Fire",
    "source": "Zvi Mowshowitz",
@@ -338,107 +367,70 @@
     "url": "https://news.ycombinator.com/item?id=50924467",
     "comments": 121
    }
-  },
-  {
-   "headline": "Nvidia NEARS a $17 BILLION chip sale to Anthropic... with WALL STREET footing the bill, FT reports",
-   "source": "Financial Times",
-   "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e",
-   "found": "2026-12-16T20:11:00Z",
-   "section": "business"
-  },
-  {
-   "headline": "Forbes: AI-POWERED hackers got into the JUSTICE DEPARTMENT'S EMERGENCY ALERT SYSTEM... now knocked OFFLINE",
-   "source": "Forbes",
-   "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
-   "found": "2026-12-16T19:11:51Z",
-   "section": "tech"
-  },
-  {
-   "headline": "Azeem Azhar: 🚨 The cyber siren",
-   "source": "Exponential View",
-   "url": "https://www.exponentialview.co/p/the-cyber-siren",
-   "found": "2026-12-16T18:16:46Z",
-   "section": "tech",
-   "label": "Opinion"
-  },
-  {
-   "headline": "Fed's top bank cop warns of a 'LARGE CORRECTION' if 'SUPER INTELLIGENCE' bets fall short",
-   "source": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
-   "found": "2026-12-16T18:11:48Z",
-   "section": "business"
-  },
-  {
-   "headline": "AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'",
-   "source": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-   "found": "2026-12-16T14:14:37Z",
-   "section": "tech",
-   "label": "Preprint"
   }
  ],
  "quoteOfTheDay": {
-  "text": "If investors expect SI investment returns to fall short of increased financing and input costs, we could see a large correction in equity valuations, sharply higher private financing costs, and reduced access to credit.",
-  "who": "Michelle Bowman, Federal Reserve Vice Chair for Supervision, on 'super intelligence' (SI) spending, in a speech at Yale's CEO Summit in New York",
-  "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  "text": "Next year it is going to feel like 10 times this year. So get some sleep over Christmas. I'm going to do the same.",
+  "who": "Jack Clark, Anthropic co-founder, on what 2027 holds for AI, in a Sky News interview reported by Fortune",
+  "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/"
  },
  "skynetOMeter": {
-  "score": 65,
+  "score": 67,
   "outOf": 100,
   "level": 4,
   "levelName": "Feverish",
-  "change": -7,
+  "change": -3,
   "changePeriod": "in 24 hours",
   "movers": [
    {
     "points": 7,
+    "story": "Student says Astra rebuilt 182 shredded Epstein files"
+   },
+   {
+    "points": 6,
     "story": "OpenAI's Astra cracks six unsolved Erdős problems, Epoch says"
    },
    {
-    "points": 7,
-    "story": "Lutnick: Alice Huang indictment coming 'very, very soon'"
-   },
-   {
-    "points": -21,
+    "points": -16,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-16T18:15:14Z",
-    "score": 72
+    "t": "2026-12-16T19:16:01Z",
+    "score": 70
    },
    {
-    "t": "2026-12-16T21:14:37Z",
-    "score": 65
+    "t": "2026-12-16T22:13:58Z",
+    "score": 70
    },
    {
-    "t": "2026-12-17T00:14:17Z",
-    "score": 73
-   },
-   {
-    "t": "2026-12-17T03:14:23Z",
+    "t": "2026-12-17T01:14:11Z",
     "score": 69
    },
    {
-    "t": "2026-12-17T06:14:08Z",
-    "score": 63
+    "t": "2026-12-17T04:13:40Z",
+    "score": 66
    },
    {
-    "t": "2026-12-17T09:13:35Z",
-    "score": 62
+    "t": "2026-12-17T07:13:39Z",
+    "score": 61
    },
    {
-    "t": "2026-12-17T12:14:31Z",
-    "score": 64
+    "t": "2026-12-17T10:14:05Z",
+    "score": 58
    },
    {
-    "t": "2026-12-17T15:14:00Z",
-    "score": 57
+    "t": "2026-12-17T13:13:07Z",
+    "score": 61
    },
    {
-    "t": "2026-12-17T18:14:40Z",
-    "score": 65
+    "t": "2026-12-17T16:13:30Z",
+    "score": 55
+   },
+   {
+    "t": "2026-12-17T19:15:17Z",
+    "score": 67
    }
   ],
   "question": "How nervous should humanity be about AI today?",

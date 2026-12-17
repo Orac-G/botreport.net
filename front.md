@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 13:16 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,10 @@ Updated Thursday, December 17, 2026, 13:16 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Tech stocks ADD $1.5 TRILLION in hours after Lutnick calls a direct Nvidia-to-China route 'UNLIKELY'... Nvidia UP 11%](https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198) (NBC News)
+- [A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps](https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796) (Gizmodo · Not yet verified)
+- [Nvidia pitches cloud providers a new model: it KEEPS OWNING the servers abroad and TAKES A SHARE of the revenue, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers) (Bloomberg)
+- [Mistral takes on China's open models: a 422-BILLION-parameter Flash 5... and a Nano that runs on ONE GPU](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/) (TechCrunch)
 - [Zvi Mowshowitz: AI #199: Lighting a Fire](https://thezvi.substack.com/p/ai-199-lighting-a-fire) (Zvi Mowshowitz · Opinion)
 - [AG Blanche on Lutnick's 'VERY SOON' indictment prediction: 'I DON'T HAVE ANYTHING TO SAY ON THAT'](https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186) (NBC News)
 - [Senators SUMMON Nvidia's chairman and three more directors to testify IN PUBLIC over chip smuggling... or face SUBPOENAS](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/) (TechCrunch)
@@ -56,28 +60,23 @@ Updated Thursday, December 17, 2026, 13:16 ET. Every headline links to the origi
 - [Incoming Speaker Jeffries' 'AI BILL OF RIGHTS': right No. 1 is AI that CAN BE TURNED OFF](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf) (House Democratic Leader (PDF))
 - [ChatGPT's memory SAVED SENSITIVE DETAILS for more than A THIRD of users in a Bloomberg analysis... though OpenAI said it would avoid them](https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/) (Bloomberg)
 - [Hidden in the Claude-made Lean proofs: 62 MORE THEOREMS the authors never announced... and an MIT checker's 480 CHECKS all pass](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) (MIT (Andrew Sutherland))
-- [Nvidia NEARS a $17 BILLION chip sale to Anthropic... with WALL STREET footing the bill, FT reports](https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e) (Financial Times)
-- [Forbes: AI-POWERED hackers got into the JUSTICE DEPARTMENT'S EMERGENCY ALERT SYSTEM... now knocked OFFLINE](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/) (Forbes)
-- [Azeem Azhar: 🚨 The cyber siren](https://www.exponentialview.co/p/the-cyber-siren) (Exponential View · Opinion)
-- [Fed's top bank cop warns of a 'LARGE CORRECTION' if 'SUPER INTELLIGENCE' bets fall short](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm) (Federal Reserve)
-- [AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'](https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792) (The Block · Preprint)
 
 ## Quote of the Day
 
-> “If investors expect SI investment returns to fall short of increased financing and input costs, we could see a large correction in equity valuations, sharply higher private financing costs, and reduced access to credit.”
-> — Michelle Bowman, Federal Reserve Vice Chair for Supervision, on 'super intelligence' (SI) spending, in a speech at Yale's CEO Summit in New York ([source](https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm))
+> “Next year it is going to feel like 10 times this year. So get some sleep over Christmas. I'm going to do the same.”
+> — Jack Clark, Anthropic co-founder, on what 2027 holds for AI, in a Sky News interview reported by Fortune ([source](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- OpenAI's Astra cracks six unsolved Erdős problems, Epoch says (+7)
-- Lutnick: Alice Huang indictment coming 'very, very soon' (+7)
-- Older stories cooling off (-21)
+- Student says Astra rebuilt 182 shredded Epstein files (+7)
+- OpenAI's Astra cracks six unsolved Erdős problems, Epoch says (+6)
+- Older stories cooling off (-16)
 
-Last 24 hours: 72 at 13:15 ET, 65 at 16:14 ET, 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET, 65 at 13:14 ET.
+Last 24 hours: 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

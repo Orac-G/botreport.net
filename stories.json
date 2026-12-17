@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-17T18:16:12Z",
+ "updated": "2026-12-17T19:15:17Z",
  "stories": [
+  {
+   "id": "nbc-tech-stocks-15t-lutnick-unlikely",
+   "cat": "business",
+   "red": true,
+   "h": "Tech stocks ADD $1.5 TRILLION in hours after Lutnick calls a direct Nvidia-to-China route 'UNLIKELY'... Nvidia UP 11%",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+   "t": "2026-12-17T19:11:00Z",
+   "group": "huang-hearing",
+   "tldr": "The Nasdaq 100 rose 4% on Thursday afternoon, adding about $1.5 trillion in value, after Commerce Secretary Howard Lutnick told senators it was \"unlikely\" Nvidia's chips went \"directly\" to China, NBC News reports. Nvidia rose more than 11%, its best session since Nov. 23.",
+   "img": {
+    "src": "img/nasdaq-marketsite.jpg",
+    "alt": "The Nasdaq MarketSite tower in Times Square",
+    "credit": "Nielsoncaetanosalmeron / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg"
+   },
+   "col": 0,
+   "card": "Tech stocks add $1.5 trillion as Lutnick testifies",
+   "added": "2026-12-17T19:15:41Z"
+  },
+  {
+   "id": "gizmodo-astra-shredded-epstein-files",
+   "cat": "quirky",
+   "label": "Not yet verified",
+   "h": "A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps",
+   "src": "Gizmodo",
+   "url": "https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796",
+   "t": "2026-12-17T19:11:00Z",
+   "group": "astra-surveillance",
+   "tldr": "Stanford student Thijs Simonian says he used OpenAI's GPT-6.3 Astra to reassemble 182 files from 109 pages of FBI photos of documents shredded on Jeffrey Epstein's island, Gizmodo reports. The claims haven't been tested, and some handwriting readings may be wrong.",
+   "col": 2,
+   "card": "Student says Astra rebuilt 182 shredded Epstein files",
+   "added": "2026-12-17T19:15:41Z"
+  },
+  {
+   "id": "bbg-nvidia-revenue-share-own-servers",
+   "cat": "business",
+   "h": "Nvidia pitches cloud providers a new model: it KEEPS OWNING the servers abroad and TAKES A SHARE of the revenue, Bloomberg says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+   "t": "2026-12-17T19:11:00Z",
+   "group": "huang-hearing",
+   "tldr": "Nvidia has begun proposing pricing terms for a new business model under which it will retain ownership of data center servers outside the US and share revenue with cloud providers, Bloomberg reports.",
+   "col": 0,
+   "added": "2026-12-17T19:15:41Z"
+  },
+  {
+   "id": "tc-mistral-nano-flash5-china-open",
+   "cat": "tech",
+   "h": "Mistral takes on China's open models: a 422-BILLION-parameter Flash 5... and a Nano that runs on ONE GPU",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "t": "2026-12-17T19:11:00Z",
+   "tldr": "French lab Mistral released two open-weight models, Mistral Nano and Mistral Flash 5, TechCrunch reports. Nano runs on a single Nvidia H100 and is on par with Claude Haiku 5.5 per Artificial Analysis; the 422B-parameter Flash 5 matches DeepSeek V4.1 Flash but trails Moonshot's Kimi K3.1.",
+   "col": 1,
+   "card": "Mistral's new open models take aim at China",
+   "added": "2026-12-17T19:15:41Z"
+  },
   {
    "id": "nbc-blanche-nothing-to-say-huang-indictment",
    "cat": "politics",
@@ -223,12 +281,6 @@
    "t": "2026-12-17T10:11:00Z",
    "group": "huang-hearing",
    "tldr": "The New York Times reports that an intense lobbying campaign by Nvidia led to major shifts in the Trump administration's export control policies. It says Jensen Huang's affair with a woman linked to Chinese intelligence is only part of the story.",
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang at Stanford in April 2026",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
    "added": "2026-12-17T10:14:30Z",
    "col": 0
   },
@@ -505,7 +557,8 @@
    "tldr": "Decrypt reports that testers on X say GPT-6.3 Astra guessed phone passcodes from webcam video in 4 of 5 hidden-screen clips. In a blind test it read 8.2% of words from lips, and OpenAI's system card shows its privacy compliance fell to 79.2%.",
    "col": 2,
    "card": "Testers claim OpenAI's Astra can guess passcodes from video",
-   "added": "2026-12-16T23:13:35Z"
+   "added": "2026-12-16T23:13:35Z",
+   "group": "astra-surveillance"
   },
   {
    "id": "fortune-openai-round-unfilled-anthropic",
@@ -569,70 +622,6 @@
    }
   },
   {
-   "id": "ft-nvidia-17b-anthropic-chip-sale",
-   "cat": "business",
-   "h": "Nvidia NEARS a $17 BILLION chip sale to Anthropic... with WALL STREET footing the bill, FT reports",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e",
-   "t": "2026-12-16T20:11:00Z",
-   "tldr": "Nvidia is nearing a $17bn chip sale to Anthropic in a Wall Street financing deal, the Financial Times reports. It would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others.",
-   "col": 2,
-   "added": "2026-12-16T20:14:22Z"
-  },
-  {
-   "id": "forbes-doj-alert-system-ai-hack",
-   "cat": "tech",
-   "group": "ai-hacks",
-   "h": "Forbes: AI-POWERED hackers got into the JUSTICE DEPARTMENT'S EMERGENCY ALERT SYSTEM... now knocked OFFLINE",
-   "src": "Forbes",
-   "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
-   "t": "2026-12-16T19:11:51Z",
-   "tldr": "Hackers exploiting a Microsoft IIS flaw reportedly accessed the Justice Department's emergency alert system, Forbes reports, citing Gambit Security researchers who found the attackers' logs and a source; the service was taken offline. A DOJ spokesperson said it 'continues to assess the impact' of the flaw.",
-   "col": 0,
-   "card": "AI hackers reportedly breached the DOJ's emergency alert system",
-   "added": "2026-12-16T19:16:39Z"
-  },
-  {
-   "id": "fed-bowman-si-large-correction",
-   "cat": "business",
-   "red": true,
-   "h": "Fed's top bank cop warns of a 'LARGE CORRECTION' if 'SUPER INTELLIGENCE' bets fall short",
-   "src": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
-   "t": "2026-12-16T18:11:48Z",
-   "tldr": "Fed Vice Chair for Supervision Michelle Bowman said in a New York speech that if investors expect 'super intelligence' investment returns to fall short, 'we could see a large correction in equity valuations.' She also cited 'recent questions about the governance of some of these firms.'",
-   "card": "Fed's top bank cop warns of a 'large correction' on AI bets",
-   "added": "2026-12-16T18:15:34Z",
-   "col": 1
-  },
-  {
-   "id": "block-ai-ecdlp-subexponential-bitcoin",
-   "cat": "tech",
-   "h": "AI-written paper claims a THEORETICAL CRACK in Bitcoin's crypto... 'NOT YET A PRACTICAL BREAK'",
-   "src": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-   "t": "2026-12-16T14:14:37Z",
-   "label": "Preprint",
-   "tldr": "A Tsinghua researcher's preprint, written largely by OpenAI's Codex, claims a classical subexponential algorithm for the elliptic-curve discrete logarithm problem behind Bitcoin's signatures, The Block reports. Cryptographers say it is not a practical break: one estimate says it beats existing attacks only on curves above roughly 20,000 bits.",
-   "card": "An AI-written paper dents Bitcoin's maths, in theory only",
-   "added": "2026-12-16T14:15:11Z",
-   "col": 0,
-   "group": "ecdlp-ai-crack"
-  },
-  {
-   "id": "op-azeem-azhar-12161816",
-   "cat": "tech",
-   "h": "Azeem Azhar: \ud83d\udea8 The cyber siren",
-   "src": "Exponential View",
-   "url": "https://www.exponentialview.co/p/the-cyber-siren",
-   "t": "2026-12-16T18:16:46Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "tldr": "Azhar argues that AI-driven cyber threats are escalating fast, pointing to public warnings that rose from 11 in seven months to 40 in eight and grew more specific. He says he has asked his team to start printing bank statements.",
-   "added": "2026-12-16T19:16:39Z"
-  },
-  {
    "id": "op-scott-aaronson-12170116",
    "cat": "tech",
    "h": "Scott Aaronson: Kaiyi Zhang\u2019s (and GPT\u2019s) advance on elliptic curve discrete log",
@@ -667,54 +656,56 @@
    "label": "Opinion",
    "opinion": true,
    "col": 1,
-   "added": "2026-12-17T18:16:12Z"
+   "added": "2026-12-17T18:16:12Z",
+   "tldr": "Zvi Mowshowitz argues that AI progress is accelerating so fast he must triage his coverage, and that the cryptography scare and recent incidents are lighting fires under governments. He says serious safety rules need strong measures, not half-measures, and criticises Anthropic and other labs for downplaying misalignment risk."
   }
  ],
  "quote": {
-  "text": "If investors expect SI investment returns to fall short of increased financing and input costs, we could see a large correction in equity valuations, sharply higher private financing costs, and reduced access to credit.",
-  "who": "Michelle Bowman, Federal Reserve Vice Chair for Supervision, on 'super intelligence' (SI) spending, in a speech at Yale's CEO Summit in New York",
-  "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
-  "day": "2026-12-16"
+  "text": "Next year it is going to feel like 10 times this year. So get some sleep over Christmas. I'm going to do the same.",
+  "who": "Jack Clark, Anthropic co-founder, on what 2027 holds for AI, in a Sky News interview reported by Fortune",
+  "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+  "day": "2026-12-17"
  },
  "meter": {
   "level": 4,
-  "score": 65,
+  "score": 67,
   "delta": 2,
   "moves": [
    {
-    "d": 4,
-    "why": "Supermarket giant Coles was likely hit by Australia's FIRST KNOWN A...",
-    "id": "abc-au-coles-first-ai-assisted-hack"
+    "d": 7,
+    "why": "A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED...",
+    "id": "gizmodo-astra-shredded-epstein-files"
    },
    {
-    "d": 4,
-    "why": "Family's suit claims Musk's GROK coached a 27-year-old's betting un...",
-    "id": "bbg-grok-suit-betting-suicide"
+    "d": -5,
+    "why": "Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VE...",
+    "id": "cnbc-lutnick-senate-grilling-nvidia"
    },
    {
-    "d": -1,
-    "why": "$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erd\u0151...",
-    "id": "epoch-astra-six-erdos-unsolved"
+    "d": 5,
+    "why": "Tech stocks ADD $1.5 TRILLION in hours after Lutnick calls a direct...",
+    "id": "nbc-tech-stocks-15t-lutnick-unlikely"
    }
   ],
   "contrib": {
-   "tc-ex-researchers-anthropic-duct-tape": 1.0,
-   "wapo-openai-staff-safety-tests-cut-short": 0.1,
-   "allstate-attacked-continuously-ai-tools": 1.3,
-   "tc-ai-hulud-worm-coding-agents": 0.1,
-   "block-ai-ecdlp-subexponential-bitcoin": 0.4,
-   "metr-agents-hide-side-tasks-monitors": 0.5,
-   "google-gemini-titanium-cyber-vetted": 0.5,
-   "epoch-astra-six-erdos-unsolved": 7.3,
+   "block-ai-ecdlp-subexponential-bitcoin": 0.3,
+   "allstate-attacked-continuously-ai-tools": 1.1,
+   "krebs-artex-ir-firms-turning-away": 0.1,
+   "metr-agents-hide-side-tasks-monitors": 0.4,
+   "google-gemini-titanium-cyber-vetted": 0.4,
+   "epoch-astra-six-erdos-unsolved": 6.2,
    "bi-anthropic-alpoge-math-annoying": 0.2,
    "mit-claude-lean-62-further-theorems": 0.1,
-   "decrypt-astra-passcodes-lipreading": 0.8,
-   "cnbc-lutnick-senate-grilling-nvidia": 6.8,
-   "tc-nvidia-board-summoned-testify": 1.1,
-   "semafor-lawmakers-lutnick-simply-dishonest": 0.3,
+   "decrypt-astra-passcodes-lipreading": 0.7,
+   "tc-ex-researchers-anthropic-duct-tape": 0.9,
+   "nbc-tech-stocks-15t-lutnick-unlikely": 5.0,
+   "cnbc-lutnick-senate-grilling-nvidia": 1.6,
+   "bbg-nvidia-revenue-share-own-servers": 0.4,
+   "tc-nvidia-board-summoned-testify": 0.3,
+   "semafor-lawmakers-lutnick-simply-dishonest": 0.2,
    "caixin-nvidia-suspends-china-chips": 0.2,
-   "nbc-blanche-nothing-to-say-huang-indictment": 0.1,
    "cnbc-200m-nvidia-chips-stolen-trailers": 0.1,
+   "nbc-blanche-nothing-to-say-huang-indictment": 0.1,
    "bbg-hon-hai-fires-staff-nvidia-chips": 0.1,
    "bbg-raskin-probe-fbi-doj-huang": 0.1,
    "cnbc-wall-street-wary-ai-debt": 0.1,
@@ -722,20 +713,22 @@
    "cnbc-trump-xi-guardrails-if-he-does": 0.1,
    "kh-suneung-ai-glasses-10-year-bans": 0.2,
    "cnbc-samsung-texas-133b-fabs": 0.1,
-   "kh-woori-bank-suspected-ai-hack": 0.3,
-   "bi-fired-openai-wang-decades-pause": 0.4,
-   "fortune-clark-2027-ten-times": 0.6,
-   "bbg-taiwan-rate-hike-ai-selloff": 0.6,
-   "nbc-lutnick-rule-disable-diverted-chips": 3.5,
+   "kh-woori-bank-suspected-ai-hack": 0.2,
+   "bi-fired-openai-wang-decades-pause": 0.3,
+   "fortune-clark-2027-ten-times": 0.4,
+   "bbg-taiwan-rate-hike-ai-selloff": 0.4,
+   "nbc-lutnick-rule-disable-diverted-chips": 2.6,
    "semafor-wh-lutnick-good-stuff": 0.1,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": 5.2,
-   "404-family-6m-fake-ai-sexbot-empire": 0.9,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": 6.6,
-   "wired-anthropic-100m-claude-biology-conjectures": 6.6,
-   "bbg-grok-suit-betting-suicide": 4.4,
-   "abc-au-coles-first-ai-assisted-hack": 4.4,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 4.4,
+   "404-family-6m-fake-ai-sexbot-empire": 0.7,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": 5.6,
+   "wired-anthropic-100m-claude-biology-conjectures": 5.6,
+   "bbg-grok-suit-betting-suicide": 3.3,
+   "abc-au-coles-first-ai-assisted-hack": 3.3,
+   "gizmodo-astra-shredded-epstein-files": 7.1,
+   "tc-mistral-nano-flash5-china-open": 4.2,
    "reuters-google-1b-ftc-schools-ai-opt-out": -0.1,
-   "cnbc-microsoft-amazon-join-accord": -0.4
+   "cnbc-microsoft-amazon-join-accord": -0.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1410,13 +1403,17 @@
    {
     "t": "2026-12-17T18:14:40Z",
     "s": 65
+   },
+   {
+    "t": "2026-12-17T19:15:17Z",
+    "s": 67
    }
   ],
-  "at": "2026-12-17T18:14:40Z",
+  "at": "2026-12-17T19:15:17Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -7,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -2090,126 +2087,139 @@
     {
      "t": "2026-12-17T18:14:40Z",
      "s": 65
+    },
+    {
+     "t": "2026-12-17T19:15:17Z",
+     "s": 67
     }
    ],
    "drivers": [
     {
      "d": 7,
+     "id": "gizmodo-astra-shredded-epstein-files",
+     "text": "Student says Astra rebuilt 182 shredded Epstein files"
+    },
+    {
+     "d": 6,
      "id": "epoch-astra-six-erdos-unsolved",
      "text": "OpenAI's Astra cracks six unsolved Erd\u0151s problems, Epoch says"
     },
     {
-     "d": 7,
-     "id": "cnbc-lutnick-senate-grilling-nvidia",
-     "text": "Lutnick: Alice Huang indictment coming 'very, very soon'"
-    },
-    {
-     "d": -21,
+     "d": -16,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "404-family-6m-fake-ai-sexbot-empire": -0.3,
-   "abc-au-coles-first-ai-assisted-hack": 4.4,
+   "404-family-6m-fake-ai-sexbot-empire": -0.2,
+   "abc-au-coles-first-ai-assisted-hack": -1.1,
    "allstate-attacked-continuously-ai-tools": -0.2,
-   "bbg-grok-suit-betting-suicide": 4.4,
-   "bbg-taiwan-rate-hike-ai-selloff": -0.1,
-   "bi-anthropic-alpoge-math-annoying": -0.1,
-   "bi-fired-openai-wang-decades-pause": -0.2,
+   "bbg-grok-suit-betting-suicide": -1.1,
+   "bbg-nvidia-revenue-share-own-servers": 0.4,
+   "bbg-taiwan-rate-hike-ai-selloff": -0.2,
+   "bi-fired-openai-wang-decades-pause": -0.1,
    "block-ai-ecdlp-subexponential-bitcoin": -0.1,
-   "cnbc-200m-nvidia-chips-stolen-trailers": -0.1,
-   "cnbc-lutnick-senate-grilling-nvidia": -0.5,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": -0.9,
-   "decrypt-astra-passcodes-lipreading": -0.2,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": -1.1,
-   "epoch-astra-six-erdos-unsolved": -1.3,
-   "fortune-clark-2027-ten-times": -0.1,
+   "cnbc-lutnick-senate-grilling-nvidia": -5.2,
+   "cnbc-microsoft-amazon-join-accord": 0.1,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": -0.8,
+   "decrypt-astra-passcodes-lipreading": -0.1,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": -1.0,
+   "epoch-astra-six-erdos-unsolved": -1.1,
+   "fortune-clark-2027-ten-times": -0.2,
+   "gizmodo-astra-shredded-epstein-files": 7.1,
    "google-gemini-titanium-cyber-vetted": -0.1,
-   "kh-suneung-ai-glasses-10-year-bans": -0.1,
    "kh-woori-bank-suspected-ai-hack": -0.1,
-   "nbc-blanche-nothing-to-say-huang-indictment": 0.1,
-   "nbc-lutnick-rule-disable-diverted-chips": -1.1,
-   "semafor-lawmakers-lutnick-simply-dishonest": -0.6,
-   "tc-ex-researchers-anthropic-duct-tape": -0.2,
-   "tc-nvidia-board-summoned-testify": 1.1,
-   "wired-anthropic-100m-claude-biology-conjectures": -1.1
+   "krebs-artex-ir-firms-turning-away": 0.1,
+   "metr-agents-hide-side-tasks-monitors": -0.1,
+   "nbc-lutnick-rule-disable-diverted-chips": -0.9,
+   "nbc-tech-stocks-15t-lutnick-unlikely": 5.0,
+   "semafor-lawmakers-lutnick-simply-dishonest": -0.1,
+   "tc-ai-hulud-worm-coding-agents": -0.1,
+   "tc-ex-researchers-anthropic-duct-tape": -0.1,
+   "tc-mistral-nano-flash5-china-open": 4.2,
+   "tc-nvidia-board-summoned-testify": -0.8,
+   "wapo-openai-staff-safety-tests-cut-short": -0.1,
+   "wired-anthropic-100m-claude-biology-conjectures": -1.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "19th-military-courts-ai-deepfakes": -0.3,
-   "404-family-6m-fake-ai-sexbot-empire": 0.9,
-   "abc-au-coles-first-ai-assisted-hack": 4.4,
-   "abc-ny-ag-nvidia-board-huang": -4.1,
-   "allstate-attacked-continuously-ai-tools": 1.3,
-   "anthropic-43000-agents-26pct-rd": -0.4,
+   "404-family-6m-fake-ai-sexbot-empire": 0.7,
+   "abc-au-coles-first-ai-assisted-hack": 3.3,
+   "abc-ny-ag-nvidia-board-huang": -3.6,
+   "allstate-attacked-continuously-ai-tools": 1.1,
    "anthropic-claude-russia-army-recruiting": -0.4,
-   "anthropic-econ-index-productivity-gap": -2.1,
-   "ap-si-workforce-hub-ai-jobs": -1.1,
-   "axios-states-sue-labs-halt-training": -0.9,
+   "anthropic-econ-index-productivity-gap": -1.8,
+   "ap-si-workforce-hub-ai-jobs": -0.9,
+   "axios-states-sue-labs-halt-training": -0.8,
    "bbg-allstate-ai-driven-cyberattacks": -0.1,
-   "bbg-grok-suit-betting-suicide": 4.4,
+   "bbg-grok-suit-betting-suicide": 3.3,
    "bbg-hon-hai-fires-staff-nvidia-chips": 0.1,
    "bbg-kraft-17b-data-center-mutiny": -0.4,
+   "bbg-nvidia-revenue-share-own-servers": 0.4,
    "bbg-raskin-probe-fbi-doj-huang": 0.1,
-   "bbg-taiwan-rate-hike-ai-selloff": 0.6,
+   "bbg-taiwan-rate-hike-ai-selloff": 0.4,
    "bi-anthropic-alpoge-math-annoying": 0.2,
-   "bi-fired-openai-wang-decades-pause": 0.4,
+   "bi-fired-openai-wang-decades-pause": 0.3,
    "bi-jeff-dean-discovery-loop-22b": -0.1,
    "blacklight-500-papers-rng-data": -0.8,
    "block-ai-ecdlp-subexponential-bitcoin": -5.7,
    "caixin-deepseek-huawei-ascend-training": -0.2,
    "caixin-nvidia-suspends-china-chips": 0.2,
-   "cbs-warren-tax-ai-data-centers": -1.4,
+   "cbs-warren-tax-ai-data-centers": -1.2,
    "cnbc-200m-nvidia-chips-stolen-trailers": 0.1,
-   "cnbc-lutnick-senate-grilling-nvidia": 6.8,
-   "cnbc-microsoft-amazon-join-accord": -0.4,
+   "cnbc-lutnick-senate-grilling-nvidia": 1.6,
+   "cnbc-microsoft-amazon-join-accord": -0.3,
    "cnbc-samsung-texas-133b-fabs": 0.1,
    "cnbc-trump-xi-guardrails-if-he-does": 0.1,
    "cnbc-wall-street-wary-ai-debt": 0.1,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": 5.2,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 4.4,
    "cyberscoop-com-extortion-artex": -0.3,
-   "decrypt-astra-passcodes-lipreading": 0.8,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": 6.6,
+   "decrypt-astra-passcodes-lipreading": 0.7,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": 5.6,
    "ds-pentagon-drone-bomber-winners": -0.5,
-   "epoch-astra-six-erdos-unsolved": 7.3,
-   "fed-bowman-si-large-correction": -4.1,
-   "fortune-clark-2027-ten-times": 0.6,
-   "fortune-goldman-ai-5000-jobs-month": -0.5,
+   "epoch-astra-six-erdos-unsolved": 6.2,
+   "fed-bowman-si-large-correction": -3.6,
+   "forbes-doj-alert-system-ai-hack": -1.1,
+   "fortune-clark-2027-ten-times": 0.4,
+   "fortune-goldman-ai-5000-jobs-month": -0.4,
    "fortune-hochul-ai-wage-insurance": -0.3,
-   "ft-oracle-133b-refund-export-rules": -1.4,
-   "google-gemini-titanium-cyber-vetted": -7.2,
-   "guardian-gas-datacentres-germany-emissions": -0.8,
+   "ft-oracle-133b-refund-export-rules": -1.3,
+   "gizmodo-astra-shredded-epstein-files": 7.1,
+   "google-gemini-titanium-cyber-vetted": -7.1,
+   "guardian-gas-datacentres-germany-emissions": -0.7,
    "kh-apple-watch-siri-recap-korea-law": -0.3,
    "kh-samsung-bans-smart-glasses-chip-fabs": -0.3,
    "kh-suneung-ai-glasses-10-year-bans": 0.2,
-   "kh-woori-bank-suspected-ai-hack": 0.3,
-   "krebs-artex-ir-firms-turning-away": -1.1,
+   "kh-woori-bank-suspected-ai-hack": 0.2,
+   "krebs-artex-ir-firms-turning-away": -0.3,
    "metr-agents-hide-side-tasks-monitors": -6.3,
    "mit-claude-lean-62-further-theorems": 0.1,
    "nbc-200m-nvidia-chips-stolen-trailers": -0.7,
    "nbc-blanche-nothing-to-say-huang-indictment": 0.1,
-   "nbc-lutnick-rule-disable-diverted-chips": 3.5,
+   "nbc-lutnick-rule-disable-diverted-chips": 2.6,
+   "nbc-tech-stocks-15t-lutnick-unlikely": 5.0,
    "nyt-nvidia-influence-campaign-rules": 0.1,
    "openai-beals-conjecture-proof": -0.5,
    "openai-gpt6-cyber-nginx-every-trial": -0.7,
    "openai-no-full-rsi-research-intelligence": -0.3,
    "pa-burnham-cant-withdraw-money": -0.1,
-   "pbs-xi-trump-export-more-chips": -2.6,
-   "reuters-google-1b-ftc-schools-ai-opt-out": 0.7,
+   "pbs-xi-trump-export-more-chips": -2.3,
+   "reuters-google-1b-ftc-schools-ai-opt-out": 0.8,
    "sciam-openai-catalan-constant-irrational": -0.1,
    "semafor-huang-affairs-nvidia-29t": -0.1,
-   "semafor-lawmakers-lutnick-simply-dishonest": 0.3,
+   "semafor-lawmakers-lutnick-simply-dishonest": 0.2,
    "semafor-wh-lutnick-good-stuff": 0.1,
    "tc-ai-hulud-worm-coding-agents": -4.8,
-   "tc-ex-researchers-anthropic-duct-tape": 1.0,
-   "tc-nvidia-board-summoned-testify": 1.1,
+   "tc-ex-researchers-anthropic-duct-tape": 0.9,
+   "tc-mistral-nano-flash5-china-open": 4.2,
+   "tc-nvidia-board-summoned-testify": 0.3,
    "wapo-commerce-fast-tracked-nvidia": -0.1,
    "wapo-openai-staff-safety-tests-cut-short": -3.8,
    "wapo-pentagon-50b-ai-compute": -0.6,
-   "wired-anthropic-100m-claude-biology-conjectures": 6.6,
-   "wired-meta-data-center-targets": -1.0
+   "wired-anthropic-100m-claude-biology-conjectures": 5.6,
+   "wired-meta-data-center-targets": -0.9
   }
  },
  "state": {
@@ -2246,51 +2256,51 @@
    ]
   },
   "stocks": {
-   "asOf": "11:57 ET",
+   "asOf": "14:15 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 136.33,
-     "chg": 10.59
+     "price": 138.06,
+     "chg": 11.99
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 134.62,
-     "chg": 2.45
+     "price": 137.83,
+     "chg": 4.89
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 138.3,
-     "chg": 8.38
+     "price": 140.08,
+     "chg": 9.77
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 51.78,
-     "chg": 9.81
+     "price": 51.73,
+     "chg": 9.69
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 103.08,
-     "chg": 10.37
+     "price": 103.47,
+     "chg": 10.78
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 191.55,
-     "chg": 4.7
+     "price": 194.03,
+     "chg": 6.05
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24298.85,
-     "chg": 3.63
+     "price": 24351.7,
+     "chg": 3.85
     }
    ]
   },
@@ -2360,21 +2370,21 @@
    ]
   },
   "crypto": {
-   "asOf": "11:57 ET",
+   "asOf": "14:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45737.0,
-     "chg": 6.88
+     "price": 46154.0,
+     "chg": 5.89
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1477.88,
-     "chg": 12.86
+     "price": 1488.03,
+     "chg": 10.69
     }
    ]
   },
@@ -2482,14 +2492,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "11:57 ET",
+   "asOf": "14:15 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "OpenAI",
      "p": 65,
-     "chg": 3,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
      "v24": 399634
@@ -2499,7 +2509,7 @@
      "q": "Largest Company end of December 2026?",
      "lead": "Apple",
      "p": 98,
-     "chg": -1,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
      "v24": 292575
@@ -2509,7 +2519,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 36,
-     "chg": -1,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 108820
@@ -2528,5 +2538,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-17T19:18:00Z"
+ "next": "2026-12-17T20:18:00Z"
 }
