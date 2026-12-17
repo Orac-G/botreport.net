@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 16, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 16, 2026, 23:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [After his dinner with Xi, Trump says China is 'INCLINED TO DO SOMETHING' on AI guardrails... 'IF HE DOES THEM, I WANT TO DO THEM'](https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html) (CNBC)
+- [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
 - [Trump lets MICROSOFT AND AMAZON into his superintelligence pact... and Microsoft wants power to DELAY DANGEROUS MODELS](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html) (CNBC)
 - [HEIST: $200 MILLION of Nvidia AI chips found in two STOLEN TRACTOR-TRAILERS in California](https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html) (CNBC)
 - [Allstate says it is under attack 'ALMOST CONTINUOUSLY' by AI tools... and pulled systems offline in ROLLING OUTAGES to fight back](https://www.allstate.com/serviceupdate) (Allstate · Company claim)
@@ -55,11 +57,9 @@ Updated Wednesday, December 16, 2026, 23:13 ET. Every headline links to the orig
 - [New York weighs PAYING PART OF THE GAP when AI layoffs push workers into LOWER-PAID JOBS](https://fortune.com/2026/12/16/hochul-futureworks-ai-wage-insurance-pay-cuts-layoffs/) (Fortune)
 - [Troops who share AI-made INTIMATE IMAGES could soon face MILITARY COURTS](https://19thnews.org/2026/12/military-court-ai-deepfakes/) (The 19th)
 - ['AI-HULUD': a self-spreading worm hides in CLAUDE.MD and AGENTS.MD files to hijack coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) (TechCrunch)
-- [130 new GAS PLANTS planned for AI data centres could add a GERMANY'S WORTH of emissions every year, study finds](https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany) (The Guardian)
 - [Pentagon wants $50 BILLION for AI COMPUTE... frontier models and CLASSIFIED DATA CENTRES, officials tell the Washington Post](https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/) (Washington Post)
 - [Goldman: AI already shaves 5,000 US JOBS A MONTH... and the most exposed workers have BARELY STARTED using it](https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/) (Fortune)
 - [Casey Newton: OpenAI's Skydive feels like the future](https://www.platformer.news/openais-skydive-feels-like-the-future/) (Platformer · Opinion)
-- [NO LAWYER, JUST CHATGPT: Korean couple BEATS AN INSURANCE GIANT in court over a breast-reduction bill](https://www.koreaherald.com/article/10971066) (Korea Herald)
 - [OpenAI's AI claims a proof of BEAL'S CONJECTURE, open since 1993... and a NEW PROOF of Fermat's Last Theorem along the way](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (OpenAI · Not yet verified)
 
 ## Quote of the Day
@@ -69,15 +69,15 @@ Updated Wednesday, December 16, 2026, 23:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
 - Four states sue the AI labs to halt training new models (+7)
 - Allstate says AI tools attack it almost nonstop (+6)
-- Older stories cooling off (-16)
+- Older stories cooling off (-14)
 
-Last 24 hours: 69 at 23:13 ET, 65 at 02:14 ET, 70 at 05:13 ET, 70 at 08:14 ET, 72 at 11:14 ET, 70 at 14:16 ET, 70 at 17:13 ET, 69 at 20:14 ET, 66 at 23:13 ET.
+Last 24 hours: 67 at 00:13 ET, 66 at 03:14 ET, 67 at 06:13 ET, 71 at 09:14 ET, 70 at 12:14 ET, 68 at 15:14 ET, 70 at 18:13 ET, 68 at 21:13 ET, 66 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
