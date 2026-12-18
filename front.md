@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 05:15 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 18, 2026, 05:15 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS](https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12) (Business Insider)
+- [Anthropic's British staff averaged £1.2 MILLION in pay in 2025, Bloomberg says... MORE THAN DOUBLE the year before](https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay) (Bloomberg)
 - [Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without consent, Guardian says... rights groups say it calls HUNDREDS of minors adults](https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification) (The Guardian)
 - [Britain hit by 100+ cyber-attacks A WEEK on people's data, watchdog says... AI-fuelled wave 'almost certainly' makes 2026 the WORST YEAR ON RECORD, Guardian says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week) (The Guardian)
 - [China's market regulator gives robots an ID NUMBER: a 20-CHARACTER CODE for every machine, from February](https://www.ecns.cn/cns-wire/2026-12-17/detail-ihfnzsym3214387.shtml) (China News Service)
@@ -67,15 +69,15 @@ Updated Friday, December 18, 2026, 05:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **53/100, Uneasy (level 3 of 5), down 8 in 24 hours.**
 
 What moved it:
 
 - Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+13)
 - WSJ: AI-supercharged hacks hit US banks; China suspected (+6)
-- Older stories cooling off (-22)
+- Older stories cooling off (-27)
 
-Last 24 hours: 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET.
+Last 24 hours: 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET, 53 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
