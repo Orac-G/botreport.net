@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Thursday, December 17, 2026, 18:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- ['THAT'S NOT NICE,' Lutnick tells a senator who raised his SONS' FIRM... 'I divested, and I'm SERVING AMERICA'](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html) (CNBC)
+- [Chips lead a ROARING rebound: Nasdaq UP 4.14%, the S&P's SECOND-BIGGEST GAIN of the year... Nvidia and AMD up MORE THAN 11%](https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html) (CNBC)
+- ['This thing is NOT GOING TO MARS': 12 ex-workers describe CHAOS at Eric Trump-advised robot startup Foundation](https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12) (Business Insider)
 - [Driverless Tesla CYBERCAB swerves into a barrier in Texas... police want the VIDEO, NHTSA wants answers](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/) (TechCrunch)
 - [OpenAI wants the Canadian MASS-SHOOTING lawsuits moved OUT OF CALIFORNIA... families say the U.S. is where they get DISCOVERY](https://www.courthousenews.com/openai-says-lawsuits-over-canadian-mass-shooting-should-be-moved-out-of-california/) (Courthouse News)
 - [No more SIDE DOOR: hiring a startup's team and licensing its tech can now need MERGER REVIEW, DOJ and FTC say](https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability) (U.S. Justice Department)
@@ -26,7 +29,6 @@ Updated Thursday, December 17, 2026, 18:13 ET. Every headline links to the origi
 - [Micron's sales forecast FAILS TO IMPRESS investors... after its stock TRIPLED this year on the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally) (Bloomberg)
 - [Disney wins a judge's OK to license the tech behind a chatbot SAID TO HARM KIDS... and to SHIELD ITS PROGRAMMERS from lawsuits](https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids) (Bloomberg)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
-- [Tech stocks ADD $1.5 TRILLION in hours after Lutnick calls a direct Nvidia-to-China route 'UNLIKELY'... Nvidia UP 11%](https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198) (NBC News)
 - [A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps](https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796) (Gizmodo · Not yet verified)
 - [Nvidia pitches cloud providers a new model: it KEEPS OWNING the servers abroad and TAKES A SHARE of the revenue, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers) (Bloomberg)
 - [Mistral takes on China's open models: a 422-BILLION-parameter Flash 5... and a Nano that runs on ONE GPU](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/) (TechCrunch)
@@ -40,7 +42,6 @@ Updated Thursday, December 17, 2026, 18:13 ET. Every headline links to the origi
 - [Anthropic offers up to $100 MILLION to scientists who test biology CONJECTURES DREAMED UP BY CLAUDE, Wired says](https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/) (Wired)
 - ['SIMPLY DISHONEST': senators of BOTH PARTIES tear into Lutnick's claim that Nvidia's private no-sell list equals a BLACKLIST](https://www.semafor.com/article/12/17/2026/lutnick-misleads-on-megaspeed-blacklist-former-officials-say) (Semafor)
 - [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
-- [White House to Lutnick before he testifies: 'FOCUS ON THE GOOD SH*T'... as one insider predicts a 'CRASH-AND-BURN', Semafor says](https://www.semafor.com/article/12/17/2026/white-house-tells-lutnick-to-control-chaos) (Semafor)
 - [Foxconn FIRES all staff at a unit linked to STOLEN NVIDIA CHIPS allegedly sold to CHINA, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china) (Bloomberg)
 - [VIBE-CODED SPYWARE: Citizen Lab says Candiru used AI to help build a ZERO-CLICK WeChat exploit](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/) (CyberScoop)
 - [Anthropic's in-house math genius is 'REALLY ANNOYING' other mathematicians, BI says... his AI-made results draw SCRUTINY](https://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12) (Business Insider)
@@ -59,7 +60,6 @@ Updated Thursday, December 17, 2026, 18:13 ET. Every headline links to the origi
 - [Scott Aaronson: Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log](https://scottaaronson.blog/?p=10496) (Shtetl-Optimized · Opinion)
 - [Under oath, an ex-Anthropic researcher says Amodei described its security as 'BOBBY PINS AND DUCT TAPE'... ex-OpenAI staff say launch teams APPROVED THEIR OWN SAFETY CASES](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (TechCrunch)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
-- [America's BIGGEST GRID may PULL THE PLUG on data centres next summer... to keep D.C.'s lights on](https://abcnews.com/Technology/wireStory/cutting-power-data-centers-prevent-rolling-outages-summer-138988966) (AP via ABC News)
 
 ## Quote of the Day
 
@@ -68,15 +68,15 @@ Updated Thursday, December 17, 2026, 18:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 8 in 24 hours.**
 
 What moved it:
 
-- Ex-OpenAI researcher swears test pause failed before HF hack (+12)
-- Lutnick: Alice Huang indictment coming 'very, very soon' (+5)
-- Older stories cooling off (-17)
+- Ex-OpenAI researcher swears test pause failed before HF hack (+7)
+- Lutnick: Alice Huang indictment coming 'very, very soon' (+6)
+- Older stories cooling off (-21)
 
-Last 24 hours: 68 at 21:13 ET, 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET.
+Last 24 hours: 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET, 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
