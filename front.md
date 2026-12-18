@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 01:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Friday, December 18, 2026, 00:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Lutnick points at BESSENT'S TRADE TEAM: it blocked blacklisting DEEPSEEK and memory giant CXMT... to keep 'stability' with China](https://en.edaily.co.kr/news/eda202612185015/) (E-Daily)
+- [Ex-xAI engineer says he warned Grok could help build BIOWEAPONS... and was FIRED the week he was due to present his safety findings](https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/) (Fortune)
+- [Singapore's big banks lose $44 BILLION in value as fears grow over their AI DATA-CENTRE LOANS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow) (Bloomberg)
 - [AI-SUPERCHARGED hacks hit U.S. banks... megabanks suspect operatives tied to CHINA and other states, WSJ says](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930) (Wall Street Journal)
 - [Quanta: Anthropic's AI proofs came with the names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
 - [Murati's Thinking Machines FINALLY ships AI that TALKS WHILE YOU TALK...](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) (TechCrunch)
@@ -38,7 +41,6 @@ Updated Friday, December 18, 2026, 00:13 ET. Every headline links to the origina
 - [Nvidia pitches cloud providers a new model: it KEEPS OWNING the servers abroad and TAKES A SHARE of the revenue, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers) (Bloomberg)
 - [Mistral takes on China's open models: a 422-BILLION-parameter Flash 5... and a Nano that runs on ONE GPU](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/) (TechCrunch)
 - [Zvi Mowshowitz: AI #199: Lighting a Fire](https://thezvi.substack.com/p/ai-199-lighting-a-fire) (Zvi Mowshowitz · Opinion)
-- [AG Blanche on Lutnick's 'VERY SOON' indictment prediction: 'I DON'T HAVE ANYTHING TO SAY ON THAT'](https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186) (NBC News)
 - [Senators SUMMON Nvidia's chairman and three more directors to testify IN PUBLIC over chip smuggling... or face SUBPOENAS](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/) (TechCrunch)
 - [Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide](https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide) (Bloomberg)
 - [Supermarket giant Coles was likely hit by Australia's FIRST KNOWN AI-ASSISTED HACK, sources tell the ABC... and it was WORSE than disclosed](https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394) (ABC (Australia) · Not yet verified)
@@ -55,10 +57,7 @@ Updated Friday, December 18, 2026, 00:13 ET. Every headline links to the origina
 - [Anthropic co-founder Jack Clark: 2027 will 'FEEL LIKE 10 TIMES THIS YEAR'... so 'GET SOME SLEEP OVER CHRISTMAS'](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/) (Fortune)
 - [FIRED OpenAI researcher calls for a DECADES-LONG PAUSE on training superintelligence... says labs AREN'T ON TRACK to align it](https://www.businessinsider.com/fired-openai-researcher-decades-long-pause-ai-superintelligence-training-2026-12) (Business Insider)
 - [Samsung TRIPLES its Texas bet to $133 BILLION... three more 2-nanometer fabs in its race with TSMC](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) (CNBC)
-- [Woori Bank's CEO ADMITS hackers used AI to GET PAST its two-factor authentication... 'weighs very heavily on me'](https://www.koreaherald.com/article/10973264) (Korea Herald)
-- [Jordan Schneider: WarTalk with Colin Kahl on AI](https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai) (ChinaTalk · Opinion)
 - [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
-- [Trump lets MICROSOFT AND AMAZON into his superintelligence pact... and Microsoft wants power to DELAY DANGEROUS MODELS](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html) (CNBC)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 
 ## Quote of the Day
@@ -68,15 +67,15 @@ Updated Friday, December 18, 2026, 00:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), unchanged in 24 hours.**
 
 What moved it:
 
-- WSJ: AI-supercharged hacks hit US banks; China suspected (+18)
-- Ex-OpenAI researcher swears test pause failed before HF hack (+5)
-- Older stories cooling off (-32)
+- WSJ: AI-supercharged hacks hit US banks; China suspected (+15)
+- Lutnick: Bessent's trade team spared DeepSeek and CXMT (+8)
+- Older stories cooling off (-23)
 
-Last 24 hours: 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET.
+Last 24 hours: 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET, 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
