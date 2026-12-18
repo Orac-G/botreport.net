@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 18, 2026, 02:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Amazon, Walmart and eBay PULL AI chatbot toys after tests found them talking SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
 - [Britain hit by 100+ cyber-attacks A WEEK on people's data, watchdog says... AI-fuelled wave 'almost certainly' makes 2026 the WORST YEAR ON RECORD, Guardian says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week) (The Guardian)
 - [China's market regulator gives robots an ID NUMBER: a 20-CHARACTER CODE for every machine, from February](https://www.ecns.cn/cns-wire/2026-12-17/detail-ihfnzsym3214387.shtml) (China News Service)
 - [Lutnick points at BESSENT'S TRADE TEAM: it blocked blacklisting DEEPSEEK and memory giant CXMT... to keep 'stability' with China](https://en.edaily.co.kr/news/eda202612185015/) (E-Daily)
@@ -67,15 +68,15 @@ Updated Friday, December 18, 2026, 02:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 5 in 24 hours.**
 
 What moved it:
 
 - WSJ: AI-supercharged hacks hit US banks; China suspected (+8)
-- Lutnick: Bessent's trade team spared DeepSeek and CXMT (+8)
-- Older stories cooling off (-19)
+- Lutnick: Bessent's trade team spared DeepSeek and CXMT (+7)
+- Older stories cooling off (-20)
 
-Last 24 hours: 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET.
+Last 24 hours: 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
