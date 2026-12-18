@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 17, 2026, 22:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [AI-SUPERCHARGED hacks hit U.S. banks... megabanks suspect operatives tied to CHINA and other states, WSJ says](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930) (Wall Street Journal)
 - [Quanta: Anthropic's AI proofs came with the names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
 - [Murati's Thinking Machines FINALLY ships AI that TALKS WHILE YOU TALK...](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) (TechCrunch)
 - ['CHAOS PHASE of cyber security is here': the BBC says ONE AI TOOL is supercharging an EXPLOSION IN HACKING](https://www.bbc.co.uk/news/articles/cm879zv1v791o) (BBC)
@@ -68,15 +69,15 @@ Updated Thursday, December 17, 2026, 22:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 14 in 24 hours.**
+How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- Ex-OpenAI researcher swears test pause failed before HF hack (+6)
-- Anthropic's AI proofs shipped scrambled: 'anti-scientific' (+5)
-- Older stories cooling off (-25)
+- WSJ: AI-supercharged hacks hit US banks; China suspected (+18)
+- Ex-OpenAI researcher swears test pause failed before HF hack (+5)
+- Older stories cooling off (-28)
 
-Last 24 hours: 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET, 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET.
+Last 24 hours: 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
