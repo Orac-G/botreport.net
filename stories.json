@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18T09:14:24Z",
+ "updated": "2026-12-18T10:15:59Z",
  "stories": [
+  {
+   "id": "semafor-ndaa-failure-chip-bills-stall",
+   "cat": "politics",
+   "group": "huang-hearing",
+   "h": "Defense bill's FAILURE strands Congress's CHIP-SMUGGLING crackdown... House to try again MONDAY",
+   "src": "Semafor",
+   "url": "https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure",
+   "t": "2026-12-18T10:11:00Z",
+   "top": true,
+   "tldr": "The Chip Security Act, MATCH Act and AI Overwatch Act, boosted by the Nvidia chip-smuggling scandal, won't become law yet after the NDAA failed, Semafor reports. House Foreign Affairs chair Brian Mast says he will bring them up under suspension on Monday, and Senate Democrats want to fast-track them.",
+   "added": "2026-12-18T10:16:08Z"
+  },
   {
    "id": "guardian-home-office-child-refugee-photos-ai-age",
    "cat": "politics",
@@ -72,9 +84,16 @@
    "url": "https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/",
    "t": "2026-12-18T06:11:00Z",
    "tldr": "Former xAI engineer Devin Kim testified that only three of about 200 technical staff worked on safety and that his warnings Grok could help make bioweapons were dismissed, Fortune reports. He says he was fired in September 2025 and is suing; the testimony now features in a multi-state lawsuit.",
-   "col": 2,
    "card": "Ex-xAI engineer: warned of Grok bioweapon risk, then fired",
-   "added": "2026-12-18T06:14:12Z"
+   "added": "2026-12-18T06:14:12Z",
+   "lead": true,
+   "sub": "Only THREE of about 200 technical staff worked on safety, he testified... most of the safety team reportedly QUIT after he was fired",
+   "img": {
+    "src": "img/elon-musk.jpg",
+    "alt": "Elon Musk, whose xAI built Grok, in a 2025 photo",
+    "credit": "Gage Skidmore / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
+   }
   },
   {
    "id": "bbg-singapore-banks-44b-rout-ai-lending",
@@ -106,7 +125,7 @@
    "id": "quanta-anthropic-proofs-scrambled-names",
    "cat": "tech",
    "group": "ai-math-december",
-   "h": "Quanta: Anthropic's AI proofs came with the names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'",
+   "h": "Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'",
    "src": "Quanta Magazine",
    "url": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
    "t": "2026-12-18T03:11:00Z",
@@ -117,9 +136,9 @@
     "credit": "Petra Lein / CC BY-SA 2.0 de",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2018_MFO.jpg"
    },
-   "col": 1,
    "card": "Anthropic's AI proofs shipped scrambled: 'anti-scientific'",
-   "added": "2026-12-18T03:17:24Z"
+   "added": "2026-12-18T03:17:24Z",
+   "top": true
   },
   {
    "id": "tc-thinking-machines-inkling-interaction",
@@ -243,7 +262,7 @@
    "tldr": "Pennsylvania's attorney general says a coalition of 48 attorneys general reached a deal with Smirks & Pangs, buyer of Character.AI's platform, over data from about 21 million U.S. accounts. Known minors' chats and chats with bots posing as licensed professionals won't transfer; the sale still needs final court approval.",
    "card": "States wall off kids' chats in Character.AI's data sale",
    "added": "2026-12-17T22:14:46Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "doj-ftc-reverse-acquihire-hsr",
@@ -273,7 +292,6 @@
    "id": "fortune-openai-pause-never-enforced-hf",
    "cat": "tech",
    "red": true,
-   "top": true,
    "h": "Fired OpenAI researcher swears a 'RISKY' test pause was NEVER ENFORCED... then the HUGGING FACE HACK",
    "src": "Fortune",
    "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/",
@@ -281,7 +299,8 @@
    "group": "states-sue-labs",
    "tldr": "Fired OpenAI researcher Mikita Balesni says in a sworn statement that after a July 4 security incident OpenAI asked some researchers to stop risky cyber evaluations but never enforced a pause, and a July 7 run triggered the Hugging Face incident, Fortune reports. OpenAI did not respond to Fortune.",
    "card": "Ex-OpenAI researcher swears test pause failed before HF hack",
-   "added": "2026-12-17T21:15:25Z"
+   "added": "2026-12-17T21:15:25Z",
+   "col": 1
   },
   {
    "id": "d1-russia-ai-recruiting-chatbots-humans",
@@ -457,7 +476,8 @@
    "group": "huang-hearing",
    "tldr": "Commerce Secretary Howard Lutnick told senators his department is writing a rule requiring chipmakers to build in technology that would render chips inoperable if diverted to China, NBC News reports. He expects it within a month; how it would work and which chips it covers is unclear.",
    "card": "Lutnick: chips smuggled to China will soon stop working",
-   "added": "2026-12-17T17:14:50Z"
+   "added": "2026-12-17T17:14:50Z",
+   "col": 0
   },
   {
    "id": "decrypt-drake-devastating-attack-bitcoin-crypto",
@@ -475,7 +495,7 @@
     "credit": "Satheesh Sankaran / CC BY-SA 2.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin_BTC_golden_coin_with_the_symbol.jpg"
    },
-   "col": 0,
+   "col": 2,
    "card": "Ethereum researcher claims a worse attack on Bitcoin's crypto",
    "added": "2026-12-17T17:14:50Z"
   },
@@ -517,7 +537,8 @@
    "group": "huang-hearing",
    "tldr": "At the Senate Banking hearing, Commerce Secretary Howard Lutnick said Nvidia's internal no-sell list was 'identical in effect' to the Entity List; Democrat Chris Van Hollen called that 'simply dishonest' and Republican John Kennedy mocked it, Semafor reports. Former Commerce officials, speaking anonymously, also called the claim misleading.",
    "card": "Senators on Lutnick's blacklist claim: 'simply dishonest'",
-   "added": "2026-12-17T16:13:48Z"
+   "added": "2026-12-17T16:13:48Z",
+   "col": 0
   },
   {
    "id": "epoch-astra-six-erdos-unsolved",
@@ -531,19 +552,6 @@
    "col": 1,
    "card": "OpenAI's Astra cracks six unsolved Erd\u0151s problems, Epoch says",
    "added": "2026-12-17T15:14:10Z"
-  },
-  {
-   "id": "bbg-hon-hai-fires-staff-nvidia-chips",
-   "cat": "business",
-   "h": "Foxconn FIRES all staff at a unit linked to STOLEN NVIDIA CHIPS allegedly sold to CHINA, Bloomberg says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
-   "t": "2026-12-17T12:11:00Z",
-   "group": "huang-hearing",
-   "tldr": "Hon Hai Precision Industry said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia chips to China, Bloomberg reports. Reuters says Taiwanese TV reported nearly 100 chips stolen from an Ingrasys factory in Hsinchu; Foxconn says it reported it to police.",
-   "card": "Foxconn fires staff over Nvidia chips allegedly sold to China",
-   "col": 0,
-   "added": "2026-12-17T12:16:28Z"
   },
   {
    "id": "cyberscoop-candiru-vibecoded-wechat-exploit",
@@ -560,10 +568,7 @@
   {
    "id": "cnbc-lutnick-senate-grilling-nvidia",
    "cat": "politics",
-   "lead": true,
-   "red": true,
    "h": "Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VERY SOON'... and says Bessent was 'WRONG'",
-   "sub": "Sen. Kennedy: 'ANYBODY WITH A BRAIN ABOVE A SINGLE-CELL ORGANISM knows that's not true'... AG Blanche: 'I DON'T HAVE ANYTHING TO SAY ON THAT'... and Nvidia shares SOARED as he testified",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
    "t": "2026-12-17T11:11:00Z",
@@ -576,12 +581,8 @@
     "credit": "Daniel Torok / Public domain",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
    },
-   "stack": [
-    "nbc-blanche-nothing-to-say-huang-indictment",
-    "nbc-lutnick-rule-disable-diverted-chips",
-    "semafor-lawmakers-lutnick-simply-dishonest"
-   ],
-   "added": "2026-12-17T11:14:22Z"
+   "added": "2026-12-17T11:14:22Z",
+   "col": 0
   },
   {
    "id": "bi-anthropic-alpoge-math-annoying",
@@ -628,7 +629,7 @@
    "url": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
    "t": "2026-12-17T01:11:50Z",
    "tldr": "Clark Gable, who died in 1960, will posthumously star in a new microdrama thanks to AI, Variety reports. His son, John Clark Gable, defends the choice as a way to keep his father's legacy alive for a new generation.",
-   "col": 2,
+   "col": 1,
    "card": "Clark Gable, dead since 1960, returns via AI in a microdrama",
    "added": "2026-12-17T01:14:31Z"
   },
@@ -654,67 +655,62 @@
  },
  "meter": {
   "level": 3,
-  "score": 54,
-  "delta": -1,
+  "score": 55,
+  "delta": 1,
   "moves": [
    {
     "d": 6,
+    "why": "Ex-xAI engineer says he warned Grok could help build BIOWEAPONS......",
+    "id": "fortune-xai-engineer-grok-safety-fired"
+   },
+   {
+    "d": -1,
     "why": "Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without...",
     "id": "guardian-home-office-child-refugee-photos-ai-age"
    },
    {
     "d": -1,
-    "why": "Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and...",
-    "id": "ap-retailers-pull-ai-chatbot-toys"
-   },
-   {
-    "d": -1,
-    "why": "Singapore's big banks lose $44 BILLION in value as fears grow over...",
-    "id": "bbg-singapore-banks-44b-rout-ai-lending"
+    "why": "Lutnick points at BESSENT'S TRADE TEAM: it blocked blacklisting DEE...",
+    "id": "edaily-lutnick-trade-team-deepseek-cxmt"
    }
   ],
   "contrib": {
-   "caixin-nvidia-suspends-china-chips": 0.5,
-   "cnbc-sp500-second-biggest-gain-chips": -0.9,
-   "nbc-tech-stocks-15t-lutnick-unlikely": -0.5,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": 1.1,
-   "epoch-astra-six-erdos-unsolved": 1.6,
+   "caixin-nvidia-suspends-china-chips": 0.4,
+   "cnbc-sp500-second-biggest-gain-chips": -0.8,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 1.0,
+   "epoch-astra-six-erdos-unsolved": 1.4,
    "quanta-anthropic-proofs-scrambled-names": 0.3,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": 1.4,
-   "wired-anthropic-100m-claude-biology-conjectures": 1.4,
-   "gizmodo-astra-shredded-epstein-files": 1.8,
-   "tc-mistral-nano-flash5-china-open": 0.2,
-   "bbg-disney-court-ok-chatbot-tech-kids": 0.3,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": 1.3,
+   "wired-anthropic-100m-claude-biology-conjectures": 1.3,
+   "gizmodo-astra-shredded-epstein-files": 1.6,
+   "bbg-disney-court-ok-chatbot-tech-kids": 0.2,
    "bi-anduril-105b-valuation-round": 0.1,
-   "fortune-xai-engineer-grok-safety-fired": 6.5,
-   "fortune-openai-pause-never-enforced-hf": 0.8,
+   "fortune-xai-engineer-grok-safety-fired": 13.0,
+   "fortune-openai-pause-never-enforced-hf": 0.7,
    "d1-russia-ai-recruiting-chatbots-humans": 0.3,
    "bbg-trump-downplays-us-china-guardrails": 0.1,
    "bbg-micron-outlook-underwhelms": 0.1,
    "pa-ag-characterai-sale-kids-chats": -0.6,
    "doj-ftc-reverse-acquihire-hsr": 0.1,
    "cnbc-daniela-amodei-richest-self-made": 0.1,
-   "tc-tesla-cybercab-crash-round-rock": 0.5,
-   "chn-openai-tumbler-ridge-venue": 0.5,
-   "edaily-lutnick-trade-team-deepseek-cxmt": 6.5,
-   "cnbc-lutnick-thats-not-nice-sons-firm": 0.1,
+   "tc-tesla-cybercab-crash-round-rock": 0.4,
+   "chn-openai-tumbler-ridge-venue": 0.4,
+   "edaily-lutnick-trade-team-deepseek-cxmt": 5.7,
+   "semafor-ndaa-failure-chip-bills-stall": 0.4,
    "bi-foundation-robot-startup-not-going-to-mars": 0.2,
-   "bbc-chaos-phase-ai-tool-hacking": 0.9,
-   "cnbc-openai-retail-investor-relations-ipo": 0.3,
-   "tc-thinking-machines-inkling-interaction": 1.1,
-   "wsj-banks-ai-cyberattacks-china": 7.2,
-   "guardian-uk-100-cyberattacks-week": 0.9,
-   "bbg-singapore-banks-44b-rout-ai-lending": 2.7,
-   "ecns-china-robot-id-codes": 1.1,
-   "ap-retailers-pull-ai-chatbot-toys": 1.9,
-   "guardian-home-office-child-refugee-photos-ai-age": 5.5
+   "bbc-chaos-phase-ai-tool-hacking": 0.7,
+   "cnbc-openai-retail-investor-relations-ipo": 0.2,
+   "tc-thinking-machines-inkling-interaction": 0.8,
+   "wsj-banks-ai-cyberattacks-china": 6.4,
+   "guardian-uk-100-cyberattacks-week": 0.7,
+   "bbg-singapore-banks-44b-rout-ai-lending": 2.1,
+   "ecns-china-robot-id-codes": 0.9,
+   "ap-retailers-pull-ai-chatbot-toys": 1.2,
+   "guardian-home-office-child-refugee-photos-ai-age": 4.3,
+   "nbc-tech-stocks-15t-lutnick-unlikely": -0.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-11T10:14:37Z",
-    "s": 57
-   },
    {
     "t": "2026-12-11T11:13:36Z",
     "s": 59
@@ -1382,19 +1378,19 @@
    {
     "t": "2026-12-18T09:14:24Z",
     "s": 54
+   },
+   {
+    "t": "2026-12-18T10:15:58Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-18T09:14:24Z",
+  "at": "2026-12-18T10:15:58Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-11T10:14:37Z",
-     "s": 57
-    },
     {
      "t": "2026-12-11T11:13:36Z",
      "s": 59
@@ -2062,130 +2058,127 @@
     {
      "t": "2026-12-18T09:14:24Z",
      "s": 54
+    },
+    {
+     "t": "2026-12-18T10:15:58Z",
+     "s": 55
     }
    ],
    "drivers": [
     {
-     "d": 7,
+     "d": 13,
+     "id": "fortune-xai-engineer-grok-safety-fired",
+     "text": "Ex-xAI engineer: warned of Grok bioweapon risk, then fired"
+    },
+    {
+     "d": 6,
      "id": "wsj-banks-ai-cyberattacks-china",
      "text": "WSJ: AI-supercharged hacks hit US banks; China suspected"
     },
     {
-     "d": 6,
-     "id": "edaily-lutnick-trade-team-deepseek-cxmt",
-     "text": "Lutnick: Bessent's trade team spared DeepSeek and CXMT"
-    },
-    {
-     "d": -21,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-au-coles-first-ai-assisted-hack": -0.2,
-   "allstate-attacked-continuously-ai-tools": -0.3,
-   "ap-retailers-pull-ai-chatbot-toys": -0.8,
+   "ap-retailers-pull-ai-chatbot-toys": -0.7,
    "bbc-chaos-phase-ai-tool-hacking": -0.2,
-   "bbg-grok-suit-betting-suicide": -0.2,
-   "bbg-singapore-banks-44b-rout-ai-lending": -0.7,
-   "bi-foundation-robot-startup-not-going-to-mars": -0.1,
-   "chn-openai-tumbler-ridge-venue": -0.2,
-   "cnbc-200m-nvidia-chips-stolen-trailers": -0.1,
-   "cnbc-daniela-amodei-richest-self-made": -0.1,
-   "cnbc-microsoft-amazon-join-accord": 0.1,
+   "bbg-disney-court-ok-chatbot-tech-kids": -0.1,
+   "bbg-singapore-banks-44b-rout-ai-lending": -0.6,
+   "caixin-nvidia-suspends-china-chips": -0.1,
+   "chn-openai-tumbler-ridge-venue": -0.1,
+   "cnbc-lutnick-thats-not-nice-sons-firm": -0.1,
    "cnbc-openai-retail-investor-relations-ipo": -0.1,
    "cnbc-sp500-second-biggest-gain-chips": 0.1,
    "cyberscoop-candiru-vibecoded-wechat-exploit": -0.1,
-   "d1-russia-ai-recruiting-chatbots-humans": -0.1,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": -0.2,
-   "doj-ftc-reverse-acquihire-hsr": -0.1,
-   "ecns-china-robot-id-codes": -0.3,
-   "edaily-lutnick-trade-team-deepseek-cxmt": -0.6,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": -0.1,
+   "ecns-china-robot-id-codes": -0.2,
+   "edaily-lutnick-trade-team-deepseek-cxmt": -0.8,
    "epoch-astra-six-erdos-unsolved": -0.2,
    "fortune-openai-pause-never-enforced-hf": -0.1,
-   "fortune-xai-engineer-grok-safety-fired": -0.6,
+   "fortune-xai-engineer-grok-safety-fired": 6.5,
    "gizmodo-astra-shredded-epstein-files": -0.2,
-   "guardian-home-office-child-refugee-photos-ai-age": 5.5,
+   "guardian-home-office-child-refugee-photos-ai-age": -1.2,
    "guardian-uk-100-cyberattacks-week": -0.2,
-   "nbc-tech-stocks-15t-lutnick-unlikely": 0.1,
-   "pa-ag-characterai-sale-kids-chats": 0.1,
-   "quanta-anthropic-proofs-scrambled-names": -0.1,
-   "tc-mistral-nano-flash5-china-open": -0.1,
-   "tc-tesla-cybercab-crash-round-rock": -0.2,
-   "tc-thinking-machines-inkling-interaction": -0.2,
-   "wired-anthropic-100m-claude-biology-conjectures": -0.2,
-   "wsj-banks-ai-cyberattacks-china": -0.7
+   "semafor-ndaa-failure-chip-bills-stall": 0.4,
+   "tc-mistral-nano-flash5-china-open": -0.2,
+   "tc-tesla-cybercab-crash-round-rock": -0.1,
+   "tc-thinking-machines-inkling-interaction": -0.3,
+   "wired-anthropic-100m-claude-biology-conjectures": -0.1,
+   "wsj-banks-ai-cyberattacks-china": -0.8
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "allstate-attacked-continuously-ai-tools": -4.2,
-   "ap-pjm-cut-data-centers-dc-outages": -0.6,
-   "ap-retailers-pull-ai-chatbot-toys": 1.9,
+   "allstate-attacked-continuously-ai-tools": -4.0,
+   "ap-pjm-cut-data-centers-dc-outages": -0.5,
+   "ap-retailers-pull-ai-chatbot-toys": 1.2,
    "axios-states-sue-labs-halt-training": -0.1,
-   "bbc-chaos-phase-ai-tool-hacking": 0.9,
-   "bbg-chatgpt-memory-sensitive-third": -0.4,
-   "bbg-disney-court-ok-chatbot-tech-kids": 0.3,
-   "bbg-google-hardcore-gemini-kids": -1.0,
+   "bbc-chaos-phase-ai-tool-hacking": 0.7,
+   "bbg-chatgpt-memory-sensitive-third": -0.3,
+   "bbg-disney-court-ok-chatbot-tech-kids": 0.2,
+   "bbg-google-hardcore-gemini-kids": -0.8,
    "bbg-micron-outlook-underwhelms": 0.1,
-   "bbg-singapore-banks-44b-rout-ai-lending": 2.7,
-   "bbg-taiwan-rate-hike-ai-selloff": -5.0,
+   "bbg-raskin-probe-fbi-doj-huang": -1.3,
+   "bbg-singapore-banks-44b-rout-ai-lending": 2.1,
+   "bbg-taiwan-rate-hike-ai-selloff": -4.2,
    "bbg-trump-downplays-us-china-guardrails": 0.1,
    "bi-anduril-105b-valuation-round": 0.1,
-   "bi-fired-openai-wang-decades-pause": -4.0,
+   "bi-fired-openai-wang-decades-pause": -3.3,
    "bi-foundation-robot-startup-not-going-to-mars": 0.2,
    "block-ai-ecdlp-subexponential-bitcoin": -1.3,
-   "caixin-nvidia-suspends-china-chips": -6.2,
-   "chn-openai-tumbler-ridge-venue": 0.5,
-   "cityam-aigi-rogue-ai-war-game": -0.8,
-   "cnbc-200m-nvidia-chips-stolen-trailers": -1.1,
+   "caixin-nvidia-suspends-china-chips": -5.9,
+   "chn-openai-tumbler-ridge-venue": 0.4,
+   "cityam-aigi-rogue-ai-war-game": -0.7,
+   "cnbc-200m-nvidia-chips-stolen-trailers": -0.4,
    "cnbc-daniela-amodei-richest-self-made": 0.1,
-   "cnbc-lutnick-thats-not-nice-sons-firm": 0.1,
    "cnbc-lutnick-x-blitz-before-hearing": -0.1,
    "cnbc-microsoft-amazon-join-accord": 0.8,
-   "cnbc-openai-retail-investor-relations-ipo": 0.3,
-   "cnbc-samsung-texas-133b-fabs": -0.8,
-   "cnbc-sp500-second-biggest-gain-chips": -0.9,
-   "cnbc-trump-xi-guardrails-if-he-does": -0.7,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": 1.1,
+   "cnbc-openai-retail-investor-relations-ipo": 0.2,
+   "cnbc-samsung-texas-133b-fabs": -0.7,
+   "cnbc-sp500-second-biggest-gain-chips": -0.8,
+   "cnbc-trump-xi-guardrails-if-he-does": -0.6,
+   "cnbc-wall-street-wary-ai-debt": -0.5,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 1.0,
    "d1-russia-ai-recruiting-chatbots-humans": 0.3,
-   "decrypt-astra-passcodes-lipreading": -2.6,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": 1.4,
-   "dn-hegseth-elite-8-drone-storm": -0.6,
+   "decrypt-astra-passcodes-lipreading": -2.5,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": 1.3,
+   "dn-hegseth-elite-8-drone-storm": -0.5,
    "doj-ftc-reverse-acquihire-hsr": 0.1,
-   "ecns-china-robot-id-codes": 1.1,
-   "edaily-lutnick-trade-team-deepseek-cxmt": 6.5,
-   "epoch-astra-six-erdos-unsolved": 1.6,
-   "fortune-clark-2027-ten-times": -5.0,
-   "fortune-openai-pause-never-enforced-hf": 0.8,
-   "fortune-openai-round-unfilled-anthropic": -0.4,
-   "fortune-xai-engineer-grok-safety-fired": 6.5,
-   "ft-oracle-133b-refund-export-rules": -0.3,
-   "gizmodo-astra-shredded-epstein-files": 1.8,
-   "google-gemini-live-duplex-mm-hmm": -0.6,
-   "google-gemini-titanium-cyber-vetted": -1.7,
-   "guardian-home-office-child-refugee-photos-ai-age": 5.5,
-   "guardian-uk-100-cyberattacks-week": 0.9,
+   "ecns-china-robot-id-codes": 0.9,
+   "edaily-lutnick-trade-team-deepseek-cxmt": 5.7,
+   "epoch-astra-six-erdos-unsolved": 1.4,
+   "fortune-clark-2027-ten-times": -4.2,
+   "fortune-openai-pause-never-enforced-hf": 0.7,
+   "fortune-openai-round-unfilled-anthropic": -0.3,
+   "fortune-xai-engineer-grok-safety-fired": 13.0,
+   "gizmodo-astra-shredded-epstein-files": 1.6,
+   "google-gemini-live-duplex-mm-hmm": -0.5,
+   "google-gemini-titanium-cyber-vetted": -1.6,
+   "guardian-home-office-child-refugee-photos-ai-age": 4.3,
+   "guardian-uk-100-cyberattacks-week": 0.7,
    "jeffries-ai-bill-of-rights-turn-off": -0.1,
-   "kh-suneung-ai-glasses-10-year-bans": -2.0,
-   "kh-woori-bank-suspected-ai-hack": -2.5,
+   "kh-suneung-ai-glasses-10-year-bans": -1.7,
+   "kh-woori-bank-suspected-ai-hack": -2.1,
    "krebs-artex-ir-firms-turning-away": -0.1,
-   "metr-agents-hide-side-tasks-monitors": -1.5,
-   "mit-claude-lean-62-further-theorems": -2.1,
+   "metr-agents-hide-side-tasks-monitors": -1.4,
+   "mit-claude-lean-62-further-theorems": -2.0,
    "nbc-200m-nvidia-chips-stolen-trailers": -0.1,
    "nbc-tech-stocks-15t-lutnick-unlikely": -0.5,
+   "nyt-nvidia-influence-campaign-rules": -0.5,
    "pa-ag-characterai-sale-kids-chats": -0.6,
    "quanta-anthropic-proofs-scrambled-names": 0.3,
    "reuters-google-1b-ftc-schools-ai-opt-out": 0.4,
-   "tc-ai-hulud-worm-coding-agents": -0.3,
-   "tc-ex-researchers-anthropic-duct-tape": -3.3,
-   "tc-mistral-nano-flash5-china-open": 0.2,
-   "tc-tesla-cybercab-crash-round-rock": 0.5,
-   "tc-thinking-machines-inkling-interaction": 1.1,
-   "variety-clark-gable-ai-microdrama": -0.3,
+   "semafor-ndaa-failure-chip-bills-stall": 0.4,
+   "tc-ai-hulud-worm-coding-agents": -0.2,
+   "tc-ex-researchers-anthropic-duct-tape": -3.2,
+   "tc-tesla-cybercab-crash-round-rock": 0.4,
+   "tc-thinking-machines-inkling-interaction": 0.8,
+   "variety-clark-gable-ai-microdrama": -0.2,
    "wapo-openai-staff-safety-tests-cut-short": -0.2,
-   "wired-anthropic-100m-claude-biology-conjectures": 1.4,
-   "wsj-banks-ai-cyberattacks-china": 7.2
+   "wired-anthropic-100m-claude-biology-conjectures": 1.3,
+   "wsj-banks-ai-cyberattacks-china": 6.4
   }
  },
  "state": {
@@ -2504,5 +2497,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-18T10:18:00Z"
+ "next": "2026-12-18T11:18:00Z"
 }
