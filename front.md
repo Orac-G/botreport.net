@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 18, 2026, 07:15 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors](https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/) (Fortune · Analysis)
 - [Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS](https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12) (Business Insider)
 - [Anthropic's British staff averaged £1.2 MILLION in pay in 2025, Bloomberg says... MORE THAN DOUBLE the year before](https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay) (Bloomberg)
 - [Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without consent, Guardian says... rights groups say it calls HUNDREDS of minors adults](https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification) (The Guardian)
@@ -65,15 +66,15 @@ Updated Friday, December 18, 2026, 07:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), down 14 in 24 hours.**
+How nervous should humanity be about AI today? **48/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
 
 What moved it:
 
 - Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+13)
 - WSJ: AI-supercharged hacks hit US banks; China suspected (+5)
-- Older stories cooling off (-32)
+- Older stories cooling off (-31)
 
-Last 24 hours: 57 at 10:14 ET, 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET, 54 at 04:14 ET, 50 at 07:15 ET.
+Last 24 hours: 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
