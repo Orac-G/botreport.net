@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Friday, December 18, 2026, 11:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Nvidia's board tells Congress it HAD TO bring Huang back... and details TRUMP TEAM talks, NYT says](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) (New York Times)
 - [Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html) (CNBC)
-- [Defense bill's FAILURE strands Congress's CHIP-SMUGGLING crackdown... House to try again MONDAY](https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure) (Semafor)
 - [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
 - [Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
 
 ## All stories (newest first)
 
+- [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
+- [Google says budget model Gemini HELIUM matches month-old Hydrogen... on 40% FEWER tokens](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) (Google · Company claim)
 - [ChatGPT can now SEE while it talks: OpenAI's GPT-Live-1.2 takes LIVE VIDEO through your phone camera](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) (TechCrunch)
 - [Brian Merchant: The year of the great AI backlash](https://www.bloodinthemachine.com/p/the-year-of-the-great-tech-backlash) (Blood in the Machine · Opinion)
 - [Speaker Johnson on Huang's ADDITIONAL AFFAIRS with foreign nationals: 'ALARMING'... 'of GREAT CONCERN'](https://thehill.com/homenews/house/6290067-mike-johnson-nvidia-jensen-huang-extramarital-affairs-criticism/) (The Hill)
@@ -24,6 +26,7 @@ Updated Friday, December 18, 2026, 11:13 ET. Every headline links to the origina
 - [OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors](https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/) (Fortune · Analysis)
 - [Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS](https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12) (Business Insider)
 - [Anthropic's British staff averaged £1.2 MILLION in pay in 2025, Bloomberg says... MORE THAN DOUBLE the year before](https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay) (Bloomberg)
+- [Defense bill's FAILURE strands Congress's CHIP-SMUGGLING crackdown... House to try again MONDAY](https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure) (Semafor)
 - [Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without consent, Guardian says... rights groups say it calls HUNDREDS of minors adults](https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification) (The Guardian)
 - [Britain hit by 100+ cyber-attacks A WEEK on people's data, watchdog says... AI-fuelled wave 'almost certainly' makes 2026 the WORST YEAR ON RECORD, Guardian says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week) (The Guardian)
 - [China's market regulator gives robots an ID NUMBER: a 20-CHARACTER CODE for every machine, from February](https://www.ecns.cn/cns-wire/2026-12-17/detail-ihfnzsym3214387.shtml) (China News Service)
@@ -48,8 +51,6 @@ Updated Friday, December 18, 2026, 11:13 ET. Every headline links to the origina
 - [Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION, BI reports](https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12) (Business Insider)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
 - [A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps](https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796) (Gizmodo · Not yet verified)
-- [Nvidia pitches cloud providers a new model: it KEEPS OWNING the servers abroad and TAKES A SHARE of the revenue, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers) (Bloomberg)
-- [Mistral takes on China's open models: a 422-BILLION-parameter Flash 5... and a Nano that runs on ONE GPU](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/) (TechCrunch)
 - [Zvi Mowshowitz: AI #199: Lighting a Fire](https://thezvi.substack.com/p/ai-199-lighting-a-fire) (Zvi Mowshowitz · Opinion)
 - [Senators SUMMON Nvidia's chairman and three more directors to testify IN PUBLIC over chip smuggling... or face SUBPOENAS](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/) (TechCrunch)
 - [Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide](https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide) (Bloomberg)
@@ -58,7 +59,6 @@ Updated Friday, December 18, 2026, 11:13 ET. Every headline links to the origina
 - [Anthropic offers up to $100 MILLION to scientists who test biology CONJECTURES DREAMED UP BY CLAUDE, Wired says](https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/) (Wired)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 - [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
-- [VIBE-CODED SPYWARE: Citizen Lab says Candiru used AI to help build a ZERO-CLICK WeChat exploit](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/) (CyberScoop)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 
 ## Quote of the Day
@@ -68,15 +68,15 @@ Updated Friday, December 18, 2026, 11:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **49/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+11)
-- ChatGPT can now see through your camera while it talks (+6)
-- Older stories cooling off (-23)
+- Nvidia's board tells Congress why it had to bring Huang back (+12)
+- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+9)
+- Older stories cooling off (-26)
 
-Last 24 hours: 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET.
+Last 24 hours: 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET, 53 at 06:13 ET, 50 at 09:14 ET, 58 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
