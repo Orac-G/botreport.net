@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-18T21:14:05Z",
- "nextUpdate": "2026-12-18T22:18:00Z",
+ "updated": "2026-12-18T22:14:07Z",
+ "nextUpdate": "2026-12-18T23:18:00Z",
  "lead": [
   {
    "headline": "Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development – now': Neel Nanda says reading AIs' 'minds' won't be ready in time to notice before they 'GO ROGUE'... he's leaving to focus on 'BUYING THE WORLD TIME'",
@@ -45,6 +45,32 @@
   }
  ],
  "stories": [
+  {
+   "headline": "OpenAI's own system card: new ChatGPT voice SLIPPED on gore... the bad answers included SCREAMS and CRIES OF PAIN",
+   "source": "OpenAI",
+   "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+   "found": "2026-12-18T22:11:00Z",
+   "section": "tech"
+  },
+  {
+   "headline": "Anthropic releases RATTLE, a language meant to PROVE code correct down to the machine's BYTES... for when 'LLMs write most code'",
+   "source": "Anthropic (GitHub)",
+   "url": "https://github.com/anthropics/rattle",
+   "found": "2026-12-18T22:11:00Z",
+   "section": "tech",
+   "label": "Company claim",
+   "hackerNews": {
+    "url": "https://news.ycombinator.com/item?id=50953345",
+    "comments": 326
+   }
+  },
+  {
+   "headline": "Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "found": "2026-12-18T22:11:00Z",
+   "section": "quirky"
+  },
   {
    "headline": "Anthropic set THOUSANDS of Claude agents loose on public DNA data... now it's offering up to $100 MILLION to test what they found",
    "source": "Anthropic",
@@ -123,7 +149,7 @@
    "label": "Company claim",
    "hackerNews": {
     "url": "https://news.ycombinator.com/item?id=50953587",
-    "comments": 399
+    "comments": 430
    }
   },
   {
@@ -134,7 +160,7 @@
    "section": "tech",
    "hackerNews": {
     "url": "https://news.ycombinator.com/item?id=50953208",
-    "comments": 148
+    "comments": 161
    }
   },
   {
@@ -301,13 +327,6 @@
    "section": "tech"
   },
   {
-   "headline": "OpenAI wants the Canadian MASS-SHOOTING lawsuits moved OUT OF CALIFORNIA... families say the U.S. is where they get DISCOVERY",
-   "source": "Courthouse News",
-   "url": "https://www.courthousenews.com/openai-says-lawsuits-over-canadian-mass-shooting-should-be-moved-out-of-california/",
-   "found": "2026-12-17T23:11:00Z",
-   "section": "politics"
-  },
-  {
    "headline": "48 attorneys general keep KIDS' CHATS out of the sale of 21 MILLION Character.AI accounts",
    "source": "Pennsylvania Attorney General",
    "url": "https://www.attorneygeneral.gov/taking-action/ag-sunday-secures-major-privacy-and-ai-chatbot-protections-in-pending-character-ai-sale/",
@@ -336,26 +355,12 @@
    "section": "tech"
   },
   {
-   "headline": "Russia-backed team used CHATBOTS POSING AS HUMANS to lure recruits... 70,000 'leads' netted about 70, OpenAI and Anthropic say",
-   "source": "Defense One",
-   "url": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
-   "found": "2026-12-17T21:11:00Z",
-   "section": "military"
-  },
-  {
    "headline": "Anthropic Stock Jumps After Claude-Generated Book Report Receives B-",
    "source": "The Onion",
    "url": "https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/",
    "found": "2026-12-17T20:11:00Z",
    "section": "quirky",
    "label": "Humor"
-  },
-  {
-   "headline": "Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
-   "found": "2026-12-17T18:11:00Z",
-   "section": "tech"
   },
   {
    "headline": "Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED",
@@ -371,62 +376,62 @@
   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
  },
  "skynetOMeter": {
-  "score": 67,
+  "score": 71,
   "outOf": 100,
   "level": 4,
   "levelName": "Feverish",
-  "change": -4,
+  "change": 1,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 18,
+    "points": 15,
     "story": "DeepMind's interpretability chief quits: 'We must slow AI'"
    },
    {
-    "points": 7,
-    "story": "Claude agents mined DNA data; Anthropic offers $100M to test it"
+    "points": 11,
+    "story": "OpenAI: new ChatGPT voice slipped on gore, screams included"
    },
    {
-    "points": -29,
+    "points": -25,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-17T21:14:50Z",
+    "t": "2026-12-17T22:14:38Z",
+    "score": 70
+   },
+   {
+    "t": "2026-12-18T01:13:51Z",
+    "score": 62
+   },
+   {
+    "t": "2026-12-18T04:13:40Z",
+    "score": 61
+   },
+   {
+    "t": "2026-12-18T07:13:51Z",
+    "score": 58
+   },
+   {
+    "t": "2026-12-18T10:15:58Z",
+    "score": 55
+   },
+   {
+    "t": "2026-12-18T13:13:46Z",
+    "score": 48
+   },
+   {
+    "t": "2026-12-18T16:13:37Z",
+    "score": 49
+   },
+   {
+    "t": "2026-12-18T19:15:10Z",
+    "score": 58
+   },
+   {
+    "t": "2026-12-18T22:14:07Z",
     "score": 71
-   },
-   {
-    "t": "2026-12-18T00:14:11Z",
-    "score": 65
-   },
-   {
-    "t": "2026-12-18T03:14:30Z",
-    "score": 55
-   },
-   {
-    "t": "2026-12-18T06:14:01Z",
-    "score": 63
-   },
-   {
-    "t": "2026-12-18T09:14:24Z",
-    "score": 54
-   },
-   {
-    "t": "2026-12-18T12:15:00Z",
-    "score": 50
-   },
-   {
-    "t": "2026-12-18T15:14:50Z",
-    "score": 46
-   },
-   {
-    "t": "2026-12-18T18:14:02Z",
-    "score": 55
-   },
-   {
-    "t": "2026-12-18T21:13:55Z",
-    "score": 67
    }
   ],
   "question": "How nervous should humanity be about AI today?",

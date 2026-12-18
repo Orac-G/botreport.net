@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Friday, December 18, 2026, 16:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [OpenAI's own system card: new ChatGPT voice SLIPPED on gore... the bad answers included SCREAMS and CRIES OF PAIN](https://deploymentsafety.openai.com/gpt-live-1-2) (OpenAI)
+- [Anthropic releases RATTLE, a language meant to PROVE code correct down to the machine's BYTES... for when 'LLMs write most code'](https://github.com/anthropics/rattle) (Anthropic (GitHub) · Company claim)
+- [Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (Ars Technica)
 - [Anthropic set THOUSANDS of Claude agents loose on public DNA data... now it's offering up to $100 MILLION to test what they found](https://www.anthropic.com/conjectures) (Anthropic · Company claim)
 - [University of Toronto tells staff to be ready to WORK OFFLINE for two months... and PRINT OUT critical documents as AI-hacking fears grow, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks) (Bloomberg)
 - [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
@@ -51,14 +54,11 @@ Updated Friday, December 18, 2026, 16:14 ET. Every headline links to the origina
 - [Thursday's chip-led ROARING rebound: Nasdaq UP 4.14%, the S&P's SECOND-BIGGEST GAIN of the year... Nvidia and AMD up MORE THAN 11%](https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html) (CNBC)
 - ['This thing is NOT GOING TO MARS': 12 ex-workers describe CHAOS at Eric Trump-advised robot startup Foundation](https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12) (Business Insider)
 - [Driverless Tesla CYBERCAB swerves into a barrier in Texas... police want the VIDEO, NHTSA wants answers](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/) (TechCrunch)
-- [OpenAI wants the Canadian MASS-SHOOTING lawsuits moved OUT OF CALIFORNIA... families say the U.S. is where they get DISCOVERY](https://www.courthousenews.com/openai-says-lawsuits-over-canadian-mass-shooting-should-be-moved-out-of-california/) (Courthouse News)
 - [48 attorneys general keep KIDS' CHATS out of the sale of 21 MILLION Character.AI accounts](https://www.attorneygeneral.gov/taking-action/ag-sunday-secures-major-privacy-and-ai-chatbot-protections-in-pending-character-ai-sale/) (Pennsylvania Attorney General)
 - [No more SIDE DOOR: hiring a startup's team and licensing its tech can now need MERGER REVIEW, DOJ and FTC say](https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability) (U.S. Justice Department)
 - [Anthropic's Daniela Amodei, 39, is now America's RICHEST SELF-MADE WOMAN... worth about $32 BILLION, CNBC says](https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html) (CNBC)
 - [Fired OpenAI researcher swears a 'RISKY' test pause was NEVER ENFORCED... then the HUGGING FACE HACK](https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/) (Fortune)
-- [Russia-backed team used CHATBOTS POSING AS HUMANS to lure recruits... 70,000 'leads' netted about 70, OpenAI and Anthropic say](https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/) (Defense One)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
-- [Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide](https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide) (Bloomberg)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 
 ## Quote of the Day
@@ -68,15 +68,15 @@ Updated Friday, December 18, 2026, 16:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 1 in 24 hours.**
 
 What moved it:
 
-- DeepMind's interpretability chief quits: 'We must slow AI' (+18)
-- Claude agents mined DNA data; Anthropic offers $100M to test it (+7)
-- Older stories cooling off (-29)
+- DeepMind's interpretability chief quits: 'We must slow AI' (+15)
+- OpenAI: new ChatGPT voice slipped on gore, screams included (+11)
+- Older stories cooling off (-25)
 
-Last 24 hours: 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET, 54 at 04:14 ET, 50 at 07:15 ET, 46 at 10:14 ET, 55 at 13:14 ET, 67 at 16:13 ET.
+Last 24 hours: 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET, 71 at 17:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

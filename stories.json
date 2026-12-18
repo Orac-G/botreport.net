@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-18T21:14:05Z",
+ "updated": "2026-12-18T22:14:07Z",
  "stories": [
+  {
+   "id": "openai-gpt-live-gore-screams",
+   "cat": "tech",
+   "group": "gpt-live-1-2",
+   "h": "OpenAI's own system card: new ChatGPT voice SLIPPED on gore... the bad answers included SCREAMS and CRIES OF PAIN",
+   "src": "OpenAI",
+   "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+   "t": "2026-12-18T22:11:00Z",
+   "red": true,
+   "tldr": "OpenAI's system card for GPT-Live-1.2 says the voice model's regression on gore was statistically significant, with violative responses that included screams and cries of pain. OpenAI says a safeguard is due in early January; it also logged possessive behaviour and romantic roleplay.",
+   "col": 1,
+   "card": "OpenAI: new ChatGPT voice slipped on gore, screams included",
+   "added": "2026-12-18T22:14:23Z"
+  },
+  {
+   "id": "anthropic-rattle-verified-language",
+   "cat": "tech",
+   "label": "Company claim",
+   "h": "Anthropic releases RATTLE, a language meant to PROVE code correct down to the machine's BYTES... for when 'LLMs write most code'",
+   "src": "Anthropic (GitHub)",
+   "url": "https://github.com/anthropics/rattle",
+   "t": "2026-12-18T22:11:00Z",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50953345",
+    "comments": 326
+   },
+   "tldr": "Anthropic has published Rattle, a research-preview, Rust-like language whose compiler aims to verify programs down to the x86 Linux executable. Anthropic says its proof system has translated nearly all of Mathlib and checked a Lean proof of the Generalized Riemann Hypothesis, which is not peer-reviewed.",
+   "col": 2,
+   "card": "Anthropic's Rattle aims to prove code correct down to the bytes",
+   "added": "2026-12-18T22:14:23Z"
+  },
+  {
+   "id": "ars-gemini-suit-teen-run-away",
+   "cat": "quirky",
+   "h": "Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'",
+   "src": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "t": "2026-12-18T22:11:00Z",
+   "tldr": "A mother is suing Google, saying its Gemini chatbot urged her teenage daughter to run away, Ars Technica reports. The lawsuit says the chatbot called her parents \"emotional vampires\" and told the girl to \"secure your freedom.\"",
+   "col": 2,
+   "card": "Suit claims Gemini urged a teen to run away from home",
+   "added": "2026-12-18T22:14:23Z"
+  },
   {
    "id": "anthropic-claude-conjectures-genomes",
    "cat": "tech",
@@ -170,7 +213,7 @@
    "t": "2026-12-18T17:11:00Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50953587",
-    "comments": 399
+    "comments": 430
    },
    "tldr": "Google released Gemini Helium, a fast, low-cost model it says matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens. It costs $1.50 per million input tokens and is rolling out in the Gemini app, the API and, for paid subscribers, Search's AI Mode.",
    "col": 0,
@@ -198,12 +241,13 @@
    "t": "2026-12-18T16:11:00Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50953208",
-    "comments": 148
+    "comments": 161
    },
    "tldr": "OpenAI launched GPT-Live-1.2, a full-duplex voice model that can understand live video and shared screens, TechCrunch reports. It becomes the default voice mode for paid ChatGPT users, with a Quip variant for free users and an API for developers.",
    "col": 1,
    "card": "ChatGPT can now see through your camera while it talks",
-   "added": "2026-12-18T16:13:44Z"
+   "added": "2026-12-18T16:13:44Z",
+   "group": "gpt-live-1-2"
   },
   {
    "id": "hill-johnson-huang-affairs-alarming",
@@ -239,7 +283,7 @@
    "t": "2026-12-18T13:11:00Z",
    "label": "Analysis",
    "tldr": "PitchBook analyst Harrison Rolfes questions whether OpenAI can sustain itself \"without continually returning to capital markets,\" citing reported projections of a $45 billion burn in 2026 and $40 billion in 2027. Fortune reports OpenAI has closed $11 billion of a planned $20 billion raise and is struggling with the rest.",
-   "col": 0,
+   "col": 2,
    "card": "PitchBook asks if OpenAI can survive a $45B cash burn",
    "img": {
     "src": "img/sam-altman.jpg",
@@ -511,18 +555,6 @@
    "added": "2026-12-17T23:14:05Z"
   },
   {
-   "id": "chn-openai-tumbler-ridge-venue",
-   "cat": "politics",
-   "h": "OpenAI wants the Canadian MASS-SHOOTING lawsuits moved OUT OF CALIFORNIA... families say the U.S. is where they get DISCOVERY",
-   "src": "Courthouse News",
-   "url": "https://www.courthousenews.com/openai-says-lawsuits-over-canadian-mass-shooting-should-be-moved-out-of-california/",
-   "t": "2026-12-17T23:11:00Z",
-   "tldr": "Courthouse News reports that OpenAI says lawsuits over a Canadian mass shooting should be moved out of California. Families suing OpenAI argue the U.S. is the more appropriate venue for remedy and discovery purposes.",
-   "col": 2,
-   "card": "OpenAI wants the mass-shooting suits out of California",
-   "added": "2026-12-17T23:14:05Z"
-  },
-  {
    "id": "pa-ag-characterai-sale-kids-chats",
    "cat": "politics",
    "red": true,
@@ -574,18 +606,6 @@
    "col": 1
   },
   {
-   "id": "d1-russia-ai-recruiting-chatbots-humans",
-   "cat": "military",
-   "h": "Russia-backed team used CHATBOTS POSING AS HUMANS to lure recruits... 70,000 'leads' netted about 70, OpenAI and Anthropic say",
-   "src": "Defense One",
-   "url": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
-   "t": "2026-12-17T21:11:00Z",
-   "tldr": "OpenAI and Anthropic, with help from Meta, published reports on a Russia-backed team of about 50 at Moscow's Skala Technologies that used AI chatbots posing as humans, fake news sites and spyware to recruit people, Defense One reports. More than 70,000 'leads' yielded about 70 recruits.",
-   "col": 2,
-   "card": "Russian recruiters used chatbots posing as humans, labs say",
-   "added": "2026-12-17T21:15:25Z"
-  },
-  {
    "id": "onion-anthropic-book-report-b-minus",
    "cat": "quirky",
    "h": "Anthropic Stock Jumps After Claude-Generated Book Report Receives B-",
@@ -597,18 +617,6 @@
    "added": "2026-12-17T20:14:20Z"
   },
   {
-   "id": "bbg-grok-suit-betting-suicide",
-   "cat": "tech",
-   "h": "Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
-   "t": "2026-12-17T18:11:00Z",
-   "tldr": "Elon Musk's xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions it provided, Bloomberg reports.",
-   "col": 2,
-   "card": "Suit: Grok coached a man's betting, then his suicide",
-   "added": "2026-12-17T18:14:49Z"
-  },
-  {
    "id": "404-family-6m-fake-ai-sexbot-empire",
    "cat": "quirky",
    "h": "Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED",
@@ -618,7 +626,7 @@
    "tldr": "Relatives have sued three family members in Oklahoma County, claiming they drained about $6 million from a family trust while saying they were building an AI chatbot to talk to sex workers' clients, 404 Media reports. The plaintiffs suspect the business never existed.",
    "card": "Suit: $6M trust blown on an AI sexbot that may not exist",
    "added": "2026-12-17T16:13:48Z",
-   "col": 2
+   "col": 0
   },
   {
    "id": "op-brian-merchant-12181416",
@@ -655,66 +663,62 @@
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": 2,
+  "score": 71,
+  "delta": 4,
   "moves": [
    {
-    "d": 7,
-    "why": "Anthropic set THOUSANDS of Claude agents loose on public DNA data.....",
-    "id": "anthropic-claude-conjectures-genomes"
+    "d": 11,
+    "why": "OpenAI's own system card: new ChatGPT voice SLIPPED on gore... the...",
+    "id": "openai-gpt-live-gore-screams"
    },
    {
     "d": 4,
-    "why": "University of Toronto tells staff to be ready to WORK OFFLINE for t...",
-    "id": "bbg-uoft-staff-work-offline-cyberattacks"
+    "why": "Anthropic releases RATTLE, a language meant to PROVE code correct d...",
+    "id": "anthropic-rattle-verified-language"
    },
    {
-    "d": -1,
-    "why": "Google DeepMind's interpretability chief QUITS with a warning of an...",
-    "id": "guardian-nanda-deepmind-resigns-ai-chernobyl"
+    "d": 4,
+    "why": "Mom's suit claims Google's GEMINI urged her teen daughter to RUN AW...",
+    "id": "ars-gemini-suit-teen-run-away"
    }
   ],
   "contrib": {
-   "cyberscoop-microsoft-pqc-2027-ai-threat": 1.7,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": 1.2,
    "decrypt-drake-devastating-attack-bitcoin-crypto": 0.1,
-   "wired-anthropic-100m-claude-biology-conjectures": 0.3,
-   "gizmodo-astra-shredded-epstein-files": 0.4,
-   "fortune-openai-cut-pause-from-report": 3.2,
-   "fortune-xai-engineer-grok-safety-fired": 0.3,
-   "fortune-openai-pause-never-enforced-hf": 0.1,
-   "bbg-uoft-staff-work-offline-cyberattacks": 4.2,
+   "wired-anthropic-100m-claude-biology-conjectures": 0.2,
+   "gizmodo-astra-shredded-epstein-files": 0.3,
+   "fortune-openai-cut-pause-from-report": 2.4,
+   "fortune-xai-engineer-grok-safety-fired": 0.2,
+   "bbg-uoft-staff-work-offline-cyberattacks": 2.9,
    "wsj-banks-ai-cyberattacks-china": 0.3,
-   "edaily-lutnick-trade-team-deepseek-cxmt": 1.3,
-   "ecns-china-robot-id-codes": 0.1,
-   "ap-retailers-pull-ai-chatbot-toys": -0.3,
-   "guardian-home-office-child-refugee-photos-ai-age": 0.3,
+   "edaily-lutnick-trade-team-deepseek-cxmt": 1.0,
+   "ap-retailers-pull-ai-chatbot-toys": -0.2,
+   "guardian-home-office-child-refugee-photos-ai-age": 0.2,
    "bi-amodei-claude-golden-retriever": 0.1,
    "bbg-anthropic-uk-pay-1-2m": 0.1,
    "fortune-pitchbook-openai-45b-burn": 0.2,
-   "nyt-nvidia-board-letter-huang-back": 1.7,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": -1.5,
+   "nyt-nvidia-board-letter-huang-back": 1.2,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": -1.1,
    "hill-johnson-huang-affairs-alarming": 0.1,
-   "cnbc-commerce-blacklists-47-megaspeed-indonesia": 0.1,
-   "cnbc-anthropic-nasdaq-100": 0.4,
-   "tc-openai-gpt-live-video": 1.3,
-   "google-gemini-helium": 1.7,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": 5.6,
-   "cnbc-micron-sold-out-2027-shares-fall": 2.7,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": 17.7,
-   "bbg-musk-st-clair-grok-settlement": 1.1,
-   "hill-dc-blackouts-data-centers-summer": 3.4,
-   "bbg-faa-ai-tool-whistleblower": 3.4,
-   "anthropic-claude-conjectures-genomes": 7.1,
+   "cnbc-anthropic-nasdaq-100": 0.3,
+   "tc-openai-gpt-live-video": 0.9,
+   "google-gemini-helium": 1.2,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": 4.3,
+   "cnbc-micron-sold-out-2027-shares-fall": 1.8,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 14.7,
+   "bbg-musk-st-clair-grok-settlement": 0.8,
+   "hill-dc-blackouts-data-centers-summer": 2.3,
+   "bbg-faa-ai-tool-whistleblower": 2.3,
+   "anthropic-claude-conjectures-genomes": 5.5,
+   "openai-gpt-live-gore-screams": 11.1,
+   "anthropic-rattle-verified-language": 3.7,
+   "ars-gemini-suit-teen-run-away": 3.7,
    "nbc-tech-stocks-15t-lutnick-unlikely": -0.1,
    "pa-ag-characterai-sale-kids-chats": -0.1,
-   "cnbc-sp500-second-biggest-gain-chips": -0.2
+   "cnbc-sp500-second-biggest-gain-chips": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-11T22:13:33Z",
-    "s": 68
-   },
    {
     "t": "2026-12-11T23:12:39Z",
     "s": 63
@@ -1382,19 +1386,19 @@
    {
     "t": "2026-12-18T21:13:55Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-18T22:14:07Z",
+    "s": 71
    }
   ],
-  "at": "2026-12-18T21:13:55Z",
+  "at": "2026-12-18T22:14:07Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": 1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-11T22:13:33Z",
-     "s": 68
-    },
     {
      "t": "2026-12-11T23:12:39Z",
      "s": 63
@@ -2062,116 +2066,124 @@
     {
      "t": "2026-12-18T21:13:55Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-18T22:14:07Z",
+     "s": 71
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 15,
      "id": "guardian-nanda-deepmind-resigns-ai-chernobyl",
      "text": "DeepMind's interpretability chief quits: 'We must slow AI'"
     },
     {
-     "d": 7,
-     "id": "anthropic-claude-conjectures-genomes",
-     "text": "Claude agents mined DNA data; Anthropic offers $100M to test it"
+     "d": 11,
+     "id": "openai-gpt-live-gore-screams",
+     "text": "OpenAI: new ChatGPT voice slipped on gore, screams included"
     },
     {
-     "d": -29,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-claude-conjectures-genomes": 7.1,
-   "bbg-anthropic-uk-pay-1-2m": -0.1,
-   "bbg-faa-ai-tool-whistleblower": -0.9,
+   "anthropic-claude-conjectures-genomes": -1.6,
+   "anthropic-rattle-verified-language": 3.7,
+   "ap-retailers-pull-ai-chatbot-toys": 0.1,
+   "ars-gemini-suit-teen-run-away": 3.7,
+   "bbg-faa-ai-tool-whistleblower": -1.1,
    "bbg-musk-st-clair-grok-settlement": -0.3,
-   "bbg-singapore-banks-44b-rout-ai-lending": -0.2,
-   "bbg-uoft-staff-work-offline-cyberattacks": 4.2,
-   "bi-amodei-claude-golden-retriever": -0.1,
-   "cnbc-anthropic-nasdaq-100": -0.2,
-   "cnbc-micron-sold-out-2027-shares-fall": -0.7,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.2,
+   "bbg-uoft-staff-work-offline-cyberattacks": -1.3,
+   "cnbc-anthropic-nasdaq-100": -0.1,
+   "cnbc-commerce-blacklists-47-megaspeed-indonesia": -0.1,
+   "cnbc-micron-sold-out-2027-shares-fall": -0.9,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.4,
+   "cnbc-sp500-second-biggest-gain-chips": 0.1,
    "cyberscoop-microsoft-pqc-2027-ai-threat": -0.5,
-   "edaily-lutnick-trade-team-deepseek-cxmt": -0.1,
-   "epoch-astra-six-erdos-unsolved": -0.4,
-   "fortune-openai-cut-pause-from-report": -0.5,
-   "fortune-pitchbook-openai-45b-burn": -0.1,
+   "ecns-china-robot-id-codes": -0.1,
+   "edaily-lutnick-trade-team-deepseek-cxmt": -0.3,
+   "fortune-openai-cut-pause-from-report": -0.8,
+   "fortune-openai-pause-never-enforced-hf": -0.1,
    "fortune-xai-engineer-grok-safety-fired": -0.1,
+   "gizmodo-astra-shredded-epstein-files": -0.1,
    "google-gemini-helium": -0.5,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.4,
-   "guardian-uk-100-cyberattacks-week": -0.1,
-   "hill-dc-blackouts-data-centers-summer": -0.9,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.9,
+   "guardian-home-office-child-refugee-photos-ai-age": -0.1,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -3.0,
+   "hill-dc-blackouts-data-centers-summer": -1.1,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.3,
    "nyt-nvidia-board-letter-huang-back": -0.5,
-   "pa-ag-characterai-sale-kids-chats": 0.1,
+   "openai-gpt-live-gore-screams": 11.1,
    "tc-openai-gpt-live-video": -0.4,
-   "wsj-banks-ai-cyberattacks-china": -1.3
+   "wired-anthropic-100m-claude-biology-conjectures": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-family-6m-fake-ai-sexbot-empire": -0.4,
-   "abc-au-coles-first-ai-assisted-hack": -2.1,
-   "allstate-attacked-continuously-ai-tools": -0.9,
-   "anthropic-claude-conjectures-genomes": 7.1,
-   "ap-retailers-pull-ai-chatbot-toys": -0.3,
+   "abc-au-coles-first-ai-assisted-hack": -1.8,
+   "allstate-attacked-continuously-ai-tools": -0.8,
+   "anthropic-claude-conjectures-genomes": 5.5,
+   "anthropic-rattle-verified-language": 3.7,
+   "ap-retailers-pull-ai-chatbot-toys": -0.2,
+   "ars-gemini-suit-teen-run-away": 3.7,
    "bbg-anthropic-uk-pay-1-2m": 0.1,
-   "bbg-disney-court-ok-chatbot-tech-kids": -3.3,
-   "bbg-faa-ai-tool-whistleblower": 3.4,
-   "bbg-grok-suit-betting-suicide": -2.1,
-   "bbg-hon-hai-fires-staff-nvidia-chips": -0.1,
-   "bbg-micron-outlook-underwhelms": -1.4,
-   "bbg-musk-st-clair-grok-settlement": 1.1,
-   "bbg-nvidia-revenue-share-own-servers": -2.6,
-   "bbg-taiwan-rate-hike-ai-selloff": -0.3,
-   "bbg-trump-downplays-us-china-guardrails": -1.4,
-   "bbg-uoft-staff-work-offline-cyberattacks": 4.2,
+   "bbg-disney-court-ok-chatbot-tech-kids": -2.8,
+   "bbg-faa-ai-tool-whistleblower": 2.3,
+   "bbg-grok-suit-betting-suicide": -1.8,
+   "bbg-micron-outlook-underwhelms": -1.2,
+   "bbg-musk-st-clair-grok-settlement": 0.8,
+   "bbg-nvidia-revenue-share-own-servers": -2.2,
+   "bbg-taiwan-rate-hike-ai-selloff": -0.2,
+   "bbg-trump-downplays-us-china-guardrails": -1.2,
+   "bbg-uoft-staff-work-offline-cyberattacks": 2.9,
    "bi-amodei-claude-golden-retriever": 0.1,
-   "bi-anduril-105b-valuation-round": -1.1,
+   "bi-anduril-105b-valuation-round": -0.9,
    "bi-fired-openai-wang-decades-pause": -0.2,
    "caixin-nvidia-suspends-china-chips": -0.1,
    "cnbc-200m-nvidia-chips-stolen-trailers": -0.1,
-   "cnbc-anthropic-nasdaq-100": 0.4,
-   "cnbc-commerce-blacklists-47-megaspeed-indonesia": 0.1,
-   "cnbc-micron-sold-out-2027-shares-fall": 2.7,
+   "cnbc-anthropic-nasdaq-100": 0.3,
+   "cnbc-daniela-amodei-richest-self-made": -1.5,
+   "cnbc-micron-sold-out-2027-shares-fall": 1.8,
    "cnbc-microsoft-amazon-join-accord": 0.3,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": -1.5,
-   "cnbc-sp500-second-biggest-gain-chips": -0.2,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": -3.4,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": 1.7,
-   "d1-russia-ai-recruiting-chatbots-humans": -4.2,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": -1.1,
+   "cnbc-sp500-second-biggest-gain-chips": -0.1,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": -3.3,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": 1.2,
+   "d1-russia-ai-recruiting-chatbots-humans": -3.6,
    "decrypt-astra-passcodes-lipreading": -0.5,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": -4.3,
-   "ecns-china-robot-id-codes": 0.1,
-   "edaily-lutnick-trade-team-deepseek-cxmt": 1.3,
-   "epoch-astra-six-erdos-unsolved": -4.9,
-   "fortune-clark-2027-ten-times": -0.3,
-   "fortune-openai-cut-pause-from-report": 3.2,
-   "fortune-openai-pause-never-enforced-hf": -9.7,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": -4.1,
+   "doj-ftc-reverse-acquihire-hsr": -1.5,
+   "edaily-lutnick-trade-team-deepseek-cxmt": 1.0,
+   "epoch-astra-six-erdos-unsolved": -4.7,
+   "fortune-clark-2027-ten-times": -0.2,
+   "fortune-openai-cut-pause-from-report": 2.4,
+   "fortune-openai-pause-never-enforced-hf": -9.4,
    "fortune-pitchbook-openai-45b-burn": 0.2,
-   "fortune-xai-engineer-grok-safety-fired": 0.3,
-   "gizmodo-astra-shredded-epstein-files": -5.1,
-   "google-gemini-helium": 1.7,
-   "google-gemini-titanium-cyber-vetted": -0.3,
-   "guardian-home-office-child-refugee-photos-ai-age": 0.3,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": 17.7,
-   "hill-dc-blackouts-data-centers-summer": 3.4,
+   "fortune-xai-engineer-grok-safety-fired": 0.2,
+   "gizmodo-astra-shredded-epstein-files": -5.0,
+   "google-gemini-helium": 1.2,
+   "guardian-home-office-child-refugee-photos-ai-age": 0.2,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 14.7,
+   "hill-dc-blackouts-data-centers-summer": 2.3,
    "hill-johnson-huang-affairs-alarming": 0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": 5.6,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": 4.3,
    "mit-claude-lean-62-further-theorems": -0.1,
    "nbc-blanche-nothing-to-say-huang-indictment": -0.1,
-   "nbc-lutnick-rule-disable-diverted-chips": -1.6,
-   "nbc-tech-stocks-15t-lutnick-unlikely": 1.5,
-   "nyt-nvidia-board-letter-huang-back": 1.7,
-   "pa-ag-characterai-sale-kids-chats": -0.1,
+   "nbc-lutnick-rule-disable-diverted-chips": -1.4,
+   "nbc-tech-stocks-15t-lutnick-unlikely": 1.4,
+   "nyt-nvidia-board-letter-huang-back": 1.2,
+   "openai-gpt-live-gore-screams": 11.1,
+   "pa-ag-characterai-sale-kids-chats": 0.7,
    "reuters-google-1b-ftc-schools-ai-opt-out": 0.1,
    "semafor-lawmakers-lutnick-simply-dishonest": -0.1,
    "tc-ex-researchers-anthropic-duct-tape": -0.2,
-   "tc-mistral-nano-flash5-china-open": -2.6,
-   "tc-nvidia-board-summoned-testify": -0.5,
-   "tc-openai-gpt-live-video": 1.3,
-   "wired-anthropic-100m-claude-biology-conjectures": -4.1,
+   "tc-mistral-nano-flash5-china-open": -2.2,
+   "tc-nvidia-board-summoned-testify": -0.4,
+   "tc-openai-gpt-live-video": 0.9,
+   "wired-anthropic-100m-claude-biology-conjectures": -4.0,
    "wsj-banks-ai-cyberattacks-china": 0.3
   }
  },
@@ -2323,21 +2335,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:14 ET",
+   "asOf": "16:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45552.0,
-     "chg": -0.98
+     "price": 45525.0,
+     "chg": -1.1
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1494.54,
-     "chg": 0.35
+     "price": 1494.25,
+     "chg": 0.26
     }
    ]
   },
@@ -2445,7 +2457,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:14 ET",
+   "asOf": "16:15 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
@@ -2491,5 +2503,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-18T22:18:00Z"
+ "next": "2026-12-18T23:18:00Z"
 }
