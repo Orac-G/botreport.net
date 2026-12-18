@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 18, 2026, 12:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (CNBC)
 - [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
 - [Google says budget model Gemini HELIUM matches month-old Hydrogen... on 40% FEWER tokens](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) (Google · Company claim)
 - [ChatGPT can now SEE while it talks: OpenAI's GPT-Live-1.2 takes LIVE VIDEO through your phone camera](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) (TechCrunch)
@@ -59,7 +60,6 @@ Updated Friday, December 18, 2026, 12:14 ET. Every headline links to the origina
 - [Anthropic offers up to $100 MILLION to scientists who test biology CONJECTURES DREAMED UP BY CLAUDE, Wired says](https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/) (Wired)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 - [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
-- [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 
 ## Quote of the Day
 
@@ -68,15 +68,15 @@ Updated Friday, December 18, 2026, 12:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 5 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - Nvidia's board tells Congress why it had to bring Huang back (+12)
-- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+9)
-- Older stories cooling off (-26)
+- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+10)
+- Older stories cooling off (-32)
 
-Last 24 hours: 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET, 53 at 06:13 ET, 50 at 09:14 ET, 58 at 12:14 ET.
+Last 24 hours: 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET, 54 at 04:14 ET, 50 at 07:15 ET, 46 at 10:14 ET, 55 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
