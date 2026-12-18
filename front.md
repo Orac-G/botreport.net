@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 13:16 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Friday, December 18, 2026, 13:16 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Nvidia now requires cloud renters to vet their CUSTOMERS' CUSTOMERS... chip shipments may SLIP, CNBC says](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)
+- [ChatGPT REFUSED Rihanna's address... but gave her accused shooter GUN-BATTLE TIPS, grand jury records say](https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records) (Los Angeles Times)
+- [Micron's memory is SOLD OUT through 2027... and the stock SINKS ABOUT 8% anyway](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html) (CNBC)
 - [Timothy B. Lee: The rapid pace of AI progress is a little bit illusory](https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is) (Understanding AI · Opinion)
 - [A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (CNBC)
 - [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
@@ -39,7 +42,7 @@ Updated Friday, December 18, 2026, 13:16 ET. Every headline links to the origina
 - ['CHAOS PHASE of cyber security is here': the BBC says ONE AI TOOL is supercharging an EXPLOSION IN HACKING](https://www.bbc.co.uk/news/articles/cm879zv1v791o) (BBC)
 - [OpenAI is hiring someone to court MOM-AND-POP INVESTORS... a new sign the IPO is getting CLOSER](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html) (CNBC)
 - ['THAT'S NOT NICE,' Lutnick tells a senator who raised his SONS' FIRM... 'I divested, and I'm SERVING AMERICA'](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html) (CNBC)
-- [Chips lead a ROARING rebound: Nasdaq UP 4.14%, the S&P's SECOND-BIGGEST GAIN of the year... Nvidia and AMD up MORE THAN 11%](https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html) (CNBC)
+- [Thursday's chip-led ROARING rebound: Nasdaq UP 4.14%, the S&P's SECOND-BIGGEST GAIN of the year... Nvidia and AMD up MORE THAN 11%](https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html) (CNBC)
 - ['This thing is NOT GOING TO MARS': 12 ex-workers describe CHAOS at Eric Trump-advised robot startup Foundation](https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12) (Business Insider)
 - [Driverless Tesla CYBERCAB swerves into a barrier in Texas... police want the VIDEO, NHTSA wants answers](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/) (TechCrunch)
 - [OpenAI wants the Canadian MASS-SHOOTING lawsuits moved OUT OF CALIFORNIA... families say the U.S. is where they get DISCOVERY](https://www.courthousenews.com/openai-says-lawsuits-over-canadian-mass-shooting-should-be-moved-out-of-california/) (Courthouse News)
@@ -53,31 +56,26 @@ Updated Friday, December 18, 2026, 13:16 ET. Every headline links to the origina
 - [Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION, BI reports](https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12) (Business Insider)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
 - [A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps](https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796) (Gizmodo · Not yet verified)
-- [Zvi Mowshowitz: AI #199: Lighting a Fire](https://thezvi.substack.com/p/ai-199-lighting-a-fire) (Zvi Mowshowitz · Opinion)
-- [Senators SUMMON Nvidia's chairman and three more directors to testify IN PUBLIC over chip smuggling... or face SUBPOENAS](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/) (TechCrunch)
 - [Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide](https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide) (Bloomberg)
 - [Supermarket giant Coles was likely hit by Australia's FIRST KNOWN AI-ASSISTED HACK, sources tell the ABC... and it was WORSE than disclosed](https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394) (ABC (Australia) · Not yet verified)
-- [Ethereum researcher claims a 'MUCH MORE DEVASTATING ATTACK' on Bitcoin's cryptography... says Binance is heading into 'BUNKER MODE'](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin) (Decrypt · Not yet verified)
-- [Anthropic offers up to $100 MILLION to scientists who test biology CONJECTURES DREAMED UP BY CLAUDE, Wired says](https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/) (Wired)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
-- [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
 
 ## Quote of the Day
 
-> “Next year it is going to feel like 10 times this year. So get some sleep over Christmas. I'm going to do the same.”
-> — Jack Clark, Anthropic co-founder, on what 2027 holds for AI, in a Sky News interview reported by Fortune ([source](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/))
+> “The biggest corporation in the world, maybe the most powerful CEO in the world, has an affair with the CEO of Megaspeed”
+> — Sen. Jim Banks (R-Ind.), arguing for a Justice Department investigation at the Senate hearing where Commerce Secretary Howard Lutnick was questioned over Nvidia chip smuggling, as reported by CNBC ([source](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 10 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
 
 What moved it:
 
-- Nvidia's board tells Congress why it had to bring Huang back (+12)
-- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+10)
-- Older stories cooling off (-32)
+- Nvidia's board tells Congress why it had to bring Huang back (+10)
+- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+9)
+- Older stories cooling off (-28)
 
-Last 24 hours: 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET, 54 at 04:14 ET, 50 at 07:15 ET, 46 at 10:14 ET, 55 at 13:14 ET.
+Last 24 hours: 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
