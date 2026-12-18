@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 18, 2026, 09:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Brian Merchant: The year of the great AI backlash](https://www.bloodinthemachine.com/p/the-year-of-the-great-tech-backlash) (Blood in the Machine · Opinion)
 - [Speaker Johnson on Huang's ADDITIONAL AFFAIRS with foreign nationals: 'ALARMING'... 'of GREAT CONCERN'](https://thehill.com/homenews/house/6290067-mike-johnson-nvidia-jensen-huang-extramarital-affairs-criticism/) (The Hill)
 - [Sworn statements claim OpenAI CUT its failed test pause from its PUBLIC Hugging Face hack report... and a research lead called some safety protocols 'THEATER'](https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements) (Fortune)
 - [OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors](https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/) (Fortune · Analysis)
@@ -66,15 +67,15 @@ Updated Friday, December 18, 2026, 09:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), down 11 in 24 hours.**
 
 What moved it:
 
 - Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+12)
-- Speaker Johnson: Huang's new affair reports are 'alarming' (+6)
-- Older stories cooling off (-22)
+- Speaker Johnson: Huang's new affair reports are 'alarming' (+5)
+- Older stories cooling off (-28)
 
-Last 24 hours: 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET, 53 at 06:13 ET, 50 at 09:14 ET.
+Last 24 hours: 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET, 54 at 04:14 ET, 50 at 07:15 ET, 46 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
