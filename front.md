@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 18, 2026, 08:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Speaker Johnson on Huang's ADDITIONAL AFFAIRS with foreign nationals: 'ALARMING'... 'of GREAT CONCERN'](https://thehill.com/homenews/house/6290067-mike-johnson-nvidia-jensen-huang-extramarital-affairs-criticism/) (The Hill)
+- [Sworn statements claim OpenAI CUT its failed test pause from its PUBLIC Hugging Face hack report... and a research lead called some safety protocols 'THEATER'](https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements) (Fortune)
 - [OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors](https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/) (Fortune · Analysis)
 - [Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS](https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12) (Business Insider)
 - [Anthropic's British staff averaged £1.2 MILLION in pay in 2025, Bloomberg says... MORE THAN DOUBLE the year before](https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay) (Bloomberg)
@@ -50,11 +52,9 @@ Updated Friday, December 18, 2026, 08:13 ET. Every headline links to the origina
 - [Senators SUMMON Nvidia's chairman and three more directors to testify IN PUBLIC over chip smuggling... or face SUBPOENAS](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/) (TechCrunch)
 - [Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide](https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide) (Bloomberg)
 - [Supermarket giant Coles was likely hit by Australia's FIRST KNOWN AI-ASSISTED HACK, sources tell the ABC... and it was WORSE than disclosed](https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394) (ABC (Australia) · Not yet verified)
-- [Lutnick: a rule is coming within A MONTH to make chips diverted to China STOP WORKING](https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075) (NBC News)
 - [Ethereum researcher claims a 'MUCH MORE DEVASTATING ATTACK' on Bitcoin's cryptography... says Binance is heading into 'BUNKER MODE'](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin) (Decrypt · Not yet verified)
 - [Anthropic offers up to $100 MILLION to scientists who test biology CONJECTURES DREAMED UP BY CLAUDE, Wired says](https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/) (Wired)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
-- ['SIMPLY DISHONEST': senators of BOTH PARTIES tear into Lutnick's claim that Nvidia's private no-sell list equals a BLACKLIST](https://www.semafor.com/article/12/17/2026/lutnick-misleads-on-megaspeed-blacklist-former-officials-say) (Semafor)
 - [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
 - [VIBE-CODED SPYWARE: Citizen Lab says Candiru used AI to help build a ZERO-CLICK WeChat exploit](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/) (CyberScoop)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
@@ -66,15 +66,15 @@ Updated Friday, December 18, 2026, 08:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **48/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
+How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+13)
-- WSJ: AI-supercharged hacks hit US banks; China suspected (+5)
-- Older stories cooling off (-31)
+- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+12)
+- Speaker Johnson: Huang's new affair reports are 'alarming' (+6)
+- Older stories cooling off (-22)
 
-Last 24 hours: 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET.
+Last 24 hours: 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET, 53 at 06:13 ET, 50 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
