@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -54,7 +54,6 @@ Updated Thursday, December 17, 2026, 23:13 ET. Every headline links to the origi
 - [Raskin opens a PROBE OF THE FBI AND DOJ over the Huang affair... accusing them of a 'BLIND EYE' to the security risks](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat) (Bloomberg)
 - [Anthropic co-founder Jack Clark: 2027 will 'FEEL LIKE 10 TIMES THIS YEAR'... so 'GET SOME SLEEP OVER CHRISTMAS'](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/) (Fortune)
 - [FIRED OpenAI researcher calls for a DECADES-LONG PAUSE on training superintelligence... says labs AREN'T ON TRACK to align it](https://www.businessinsider.com/fired-openai-researcher-decades-long-pause-ai-superintelligence-training-2026-12) (Business Insider)
-- [Nvidia tells Chinese customers it will HALT supplies of its export-compliant AI chips, Caixin reports](https://www.caixinglobal.com/2026-12-16/nvidia-suspends-supplies-of-several-ai-chips-to-china-102516235.html) (Caixin)
 - [Samsung TRIPLES its Texas bet to $133 BILLION... three more 2-nanometer fabs in its race with TSMC](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) (CNBC)
 - [Woori Bank's CEO ADMITS hackers used AI to GET PAST its two-factor authentication... 'weighs very heavily on me'](https://www.koreaherald.com/article/10973264) (Korea Herald)
 - [Jordan Schneider: WarTalk with Colin Kahl on AI](https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai) (ChinaTalk · Opinion)
@@ -69,15 +68,15 @@ Updated Thursday, December 17, 2026, 23:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 5 in 24 hours.**
+How nervous should humanity be about AI today? **57/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
 
 What moved it:
 
 - WSJ: AI-supercharged hacks hit US banks; China suspected (+18)
 - Ex-OpenAI researcher swears test pause failed before HF hack (+5)
-- Older stories cooling off (-28)
+- Older stories cooling off (-32)
 
-Last 24 hours: 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET.
+Last 24 hours: 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
