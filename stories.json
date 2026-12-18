@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-18T02:13:29Z",
+ "updated": "2026-12-18T03:14:30Z",
  "stories": [
+  {
+   "id": "quanta-anthropic-proofs-scrambled-names",
+   "cat": "tech",
+   "group": "ai-math-december",
+   "h": "Quanta: Anthropic's AI proofs came with the names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'",
+   "src": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
+   "t": "2026-12-18T03:11:00Z",
+   "tldr": "Quanta reports that the Lean proofs behind Levent Alp\u00f6ge's 41 Claude-assisted results had their names renamed, which MIT's Andrew Sutherland understood was to stop leaks about Anthropic's internal model. Daniel Litt called it \"anti-scientific behavior\"; Sutherland has since released readable versions and found 60 more theorems inside.",
+   "img": {
+    "src": "img/levent-alpoge.jpg",
+    "alt": "Mathematician Levent Alp\u00f6ge in 2018",
+    "credit": "Petra Lein / CC BY-SA 2.0 de",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2018_MFO.jpg"
+   },
+   "col": 1,
+   "card": "Anthropic's AI proofs shipped scrambled: 'anti-scientific'",
+   "added": "2026-12-18T03:17:24Z"
+  },
   {
    "id": "tc-thinking-machines-inkling-interaction",
    "cat": "tech",
@@ -185,12 +204,6 @@
    "tldr": "President Donald Trump played down the prospect of cooperation between the US and China on artificial intelligence guardrails following his recent meeting with Chinese leader Xi Jinping in Florida, Bloomberg reports.",
    "col": 1,
    "card": "Trump plays down joint US-China AI guardrails, Bloomberg says",
-   "img": {
-    "src": "img/donald-trump.jpg",
-    "alt": "Official presidential portrait of Donald Trump",
-    "credit": "Daniel Torok / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
-   },
    "added": "2026-12-17T21:15:25Z"
   },
   {
@@ -603,18 +616,6 @@
    "added": "2026-12-17T03:14:43Z"
   },
   {
-   "id": "cnbc-200m-nvidia-chips-stolen-trailers",
-   "cat": "quirky",
-   "h": "HEIST: $200 MILLION of Nvidia AI chips found in two STOLEN TRACTOR-TRAILERS in California",
-   "src": "CNBC",
-   "url": "https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "t": "2026-12-17T03:11:36Z",
-   "tldr": "Police in Southern California recovered more than $200 million worth of Nvidia AI chips from two stolen tractor-trailers, one stopped in Ontario and one found in Palmdale, CNBC reports. Two men were arrested; a police sergeant called the operation a 'sophisticated criminal syndicate.'",
-   "col": 1,
-   "card": "$200 million of Nvidia AI chips turn up in stolen trucks",
-   "added": "2026-12-17T03:14:43Z"
-  },
-  {
    "id": "variety-clark-gable-ai-microdrama",
    "cat": "quirky",
    "h": "Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'",
@@ -661,71 +662,66 @@
  },
  "meter": {
   "level": 3,
-  "score": 58,
-  "delta": -4,
+  "score": 55,
+  "delta": -3,
   "moves": [
    {
-    "d": -6,
-    "why": "Lutnick tells senators Alice Huang's INDICTMENT is coming 'VERY, VE...",
-    "id": "cnbc-lutnick-senate-grilling-nvidia"
+    "d": 5,
+    "why": "Quanta: Anthropic's AI proofs came with the names SCRAMBLED... a ma...",
+    "id": "quanta-anthropic-proofs-scrambled-names"
    },
    {
-    "d": 5,
+    "d": -3,
+    "why": "$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erd\u0151...",
+    "id": "epoch-astra-six-erdos-unsolved"
+   },
+   {
+    "d": -1,
     "why": "Murati's Thinking Machines FINALLY ships AI that TALKS WHILE YOU TA...",
     "id": "tc-thinking-machines-inkling-interaction"
-   },
-   {
-    "d": 1,
-    "why": "Chips lead a ROARING rebound: Nasdaq UP 4.14%, the S&P's SECOND-BIG...",
-    "id": "cnbc-sp500-second-biggest-gain-chips"
    }
   ],
   "contrib": {
-   "epoch-astra-six-erdos-unsolved": 3.4,
-   "mit-claude-lean-62-further-theorems": 0.1,
    "decrypt-astra-passcodes-lipreading": 0.4,
-   "fortune-openai-pause-never-enforced-hf": 6.8,
+   "fortune-openai-pause-never-enforced-hf": 6.4,
    "tc-ex-researchers-anthropic-duct-tape": 0.1,
    "cnbc-sp500-second-biggest-gain-chips": -1.0,
-   "bbg-nvidia-revenue-share-own-servers": 0.3,
-   "caixin-nvidia-suspends-china-chips": 0.1,
+   "caixin-nvidia-suspends-china-chips": 0.2,
+   "bbg-nvidia-revenue-share-own-servers": 0.1,
    "tc-nvidia-board-summoned-testify": 0.1,
    "cnbc-200m-nvidia-chips-stolen-trailers": 0.1,
-   "semafor-lawmakers-lutnick-simply-dishonest": 0.1,
    "nbc-tech-stocks-15t-lutnick-unlikely": -1.1,
    "allstate-attacked-continuously-ai-tools": 0.6,
-   "cnbc-lutnick-thats-not-nice-sons-firm": 1.1,
-   "nbc-lutnick-rule-disable-diverted-chips": 0.2,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": 2.4,
-   "404-family-6m-fake-ai-sexbot-empire": 0.2,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": 3.1,
-   "wired-anthropic-100m-claude-biology-conjectures": 3.1,
-   "bbg-grok-suit-betting-suicide": 0.8,
-   "abc-au-coles-first-ai-assisted-hack": 0.8,
-   "gizmodo-astra-shredded-epstein-files": 3.8,
-   "tc-mistral-nano-flash5-china-open": 1.0,
-   "bbg-disney-court-ok-chatbot-tech-kids": 1.3,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 2.2,
+   "quanta-anthropic-proofs-scrambled-names": 5.4,
+   "epoch-astra-six-erdos-unsolved": 0.8,
+   "404-family-6m-fake-ai-sexbot-empire": 0.1,
+   "cnbc-lutnick-thats-not-nice-sons-firm": 0.9,
+   "nbc-lutnick-rule-disable-diverted-chips": 0.1,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": 2.9,
+   "wired-anthropic-100m-claude-biology-conjectures": 2.9,
+   "bbg-grok-suit-betting-suicide": 0.7,
+   "abc-au-coles-first-ai-assisted-hack": 0.7,
+   "gizmodo-astra-shredded-epstein-files": 3.6,
+   "tc-mistral-nano-flash5-china-open": 0.9,
+   "bbg-disney-court-ok-chatbot-tech-kids": 1.1,
    "bi-anduril-105b-valuation-round": 0.4,
-   "d1-russia-ai-recruiting-chatbots-humans": 1.6,
+   "d1-russia-ai-recruiting-chatbots-humans": 1.4,
    "bbg-trump-downplays-us-china-guardrails": 0.5,
    "bbg-micron-outlook-underwhelms": 0.5,
-   "pa-ag-characterai-sale-kids-chats": -0.9,
-   "doj-ftc-reverse-acquihire-hsr": 0.7,
-   "cnbc-daniela-amodei-richest-self-made": 0.7,
-   "tc-tesla-cybercab-crash-round-rock": 2.6,
-   "chn-openai-tumbler-ridge-venue": 2.6,
-   "bi-foundation-robot-startup-not-going-to-mars": 1.1,
-   "bbc-chaos-phase-ai-tool-hacking": 4.1,
-   "cnbc-openai-retail-investor-relations-ipo": 1.4,
-   "tc-thinking-machines-inkling-interaction": 5.2,
+   "pa-ag-characterai-sale-kids-chats": -1.0,
+   "doj-ftc-reverse-acquihire-hsr": 0.6,
+   "cnbc-daniela-amodei-richest-self-made": 0.6,
+   "tc-tesla-cybercab-crash-round-rock": 2.1,
+   "chn-openai-tumbler-ridge-venue": 2.1,
+   "bi-foundation-robot-startup-not-going-to-mars": 0.9,
+   "bbc-chaos-phase-ai-tool-hacking": 3.4,
+   "cnbc-openai-retail-investor-relations-ipo": 1.1,
+   "tc-thinking-machines-inkling-interaction": 4.3,
    "cnbc-microsoft-amazon-join-accord": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-11T03:13:52Z",
-    "s": 71
-   },
    {
     "t": "2026-12-11T04:13:11Z",
     "s": 69
@@ -1393,19 +1389,19 @@
    {
     "t": "2026-12-18T02:13:29Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-18T03:14:30Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-18T02:13:29Z",
+  "at": "2026-12-18T03:14:30Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -10,
+   "delta": -14,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-11T03:13:52Z",
-     "s": 71
-    },
     {
      "t": "2026-12-11T04:13:11Z",
      "s": 69
@@ -2073,128 +2069,132 @@
     {
      "t": "2026-12-18T02:13:29Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-18T03:14:30Z",
+     "s": 55
     }
    ],
    "drivers": [
     {
-     "d": 7,
+     "d": 6,
      "id": "fortune-openai-pause-never-enforced-hf",
      "text": "Ex-OpenAI researcher swears test pause failed before HF hack"
     },
     {
      "d": 5,
-     "id": "tc-thinking-machines-inkling-interaction",
-     "text": "Thinking Machines finally ships AI that talks while you talk"
+     "id": "quanta-anthropic-proofs-scrambled-names",
+     "text": "Anthropic's AI proofs shipped scrambled: 'anti-scientific'"
     },
     {
-     "d": -22,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
+   "404-family-6m-fake-ai-sexbot-empire": -0.1,
    "abc-au-coles-first-ai-assisted-hack": -0.1,
-   "bbc-chaos-phase-ai-tool-hacking": -0.6,
+   "bbc-chaos-phase-ai-tool-hacking": -0.7,
    "bbg-disney-court-ok-chatbot-tech-kids": -0.2,
    "bbg-grok-suit-betting-suicide": -0.1,
-   "bbg-micron-outlook-underwhelms": -0.1,
-   "bbg-nvidia-revenue-share-own-servers": 0.2,
-   "bbg-trump-downplays-us-china-guardrails": -0.1,
-   "bi-anduril-105b-valuation-round": -0.1,
-   "bi-foundation-robot-startup-not-going-to-mars": -0.1,
-   "chn-openai-tumbler-ridge-venue": -0.4,
+   "bbg-nvidia-revenue-share-own-servers": -0.2,
+   "bi-foundation-robot-startup-not-going-to-mars": -0.2,
+   "caixin-nvidia-suspends-china-chips": 0.1,
+   "chn-openai-tumbler-ridge-venue": -0.5,
    "cnbc-daniela-amodei-richest-self-made": -0.1,
-   "cnbc-lutnick-senate-grilling-nvidia": -6.5,
-   "cnbc-lutnick-thats-not-nice-sons-firm": -0.1,
-   "cnbc-openai-retail-investor-relations-ipo": -0.2,
-   "cnbc-sp500-second-biggest-gain-chips": 0.8,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": -0.1,
-   "d1-russia-ai-recruiting-chatbots-humans": -0.3,
+   "cnbc-lutnick-thats-not-nice-sons-firm": -0.2,
+   "cnbc-openai-retail-investor-relations-ipo": -0.3,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": -0.2,
+   "d1-russia-ai-recruiting-chatbots-humans": -0.2,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": -0.2,
    "doj-ftc-reverse-acquihire-hsr": -0.1,
-   "epoch-astra-six-erdos-unsolved": -0.1,
-   "fortune-openai-pause-never-enforced-hf": -0.2,
-   "gizmodo-astra-shredded-epstein-files": -0.1,
-   "tc-mistral-nano-flash5-china-open": -0.2,
-   "tc-tesla-cybercab-crash-round-rock": -0.4,
-   "tc-thinking-machines-inkling-interaction": 5.2
+   "epoch-astra-six-erdos-unsolved": -2.6,
+   "fortune-openai-pause-never-enforced-hf": -0.4,
+   "gizmodo-astra-shredded-epstein-files": -0.2,
+   "mit-claude-lean-62-further-theorems": -0.1,
+   "nbc-lutnick-rule-disable-diverted-chips": -0.1,
+   "pa-ag-characterai-sale-kids-chats": -0.1,
+   "quanta-anthropic-proofs-scrambled-names": 5.4,
+   "semafor-lawmakers-lutnick-simply-dishonest": -0.1,
+   "tc-mistral-nano-flash5-china-open": -0.1,
+   "tc-tesla-cybercab-crash-round-rock": -0.5,
+   "tc-thinking-machines-inkling-interaction": -0.9,
+   "wired-anthropic-100m-claude-biology-conjectures": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "19th-military-courts-ai-deepfakes": -0.1,
-   "404-family-6m-fake-ai-sexbot-empire": 0.2,
-   "abc-au-coles-first-ai-assisted-hack": 0.8,
+   "404-family-6m-fake-ai-sexbot-empire": 0.1,
+   "abc-au-coles-first-ai-assisted-hack": 0.7,
    "abc-ny-ag-nvidia-board-huang": -0.1,
-   "allstate-attacked-continuously-ai-tools": 0.6,
-   "anthropic-econ-index-productivity-gap": -0.4,
-   "ap-pjm-cut-data-centers-dc-outages": -2.8,
-   "ap-si-workforce-hub-ai-jobs": -0.2,
+   "allstate-attacked-continuously-ai-tools": -6.6,
+   "anthropic-econ-index-productivity-gap": -0.3,
+   "ap-pjm-cut-data-centers-dc-outages": -2.2,
+   "ap-si-workforce-hub-ai-jobs": -0.1,
    "axios-states-sue-labs-halt-training": -0.1,
-   "bbc-chaos-phase-ai-tool-hacking": 4.1,
-   "bbg-chatgpt-memory-sensitive-third": -1.8,
-   "bbg-disney-court-ok-chatbot-tech-kids": 1.3,
-   "bbg-google-hardcore-gemini-kids": -4.4,
-   "bbg-grok-suit-betting-suicide": 0.8,
+   "bbc-chaos-phase-ai-tool-hacking": 3.4,
+   "bbg-chatgpt-memory-sensitive-third": -1.4,
+   "bbg-disney-court-ok-chatbot-tech-kids": 1.1,
+   "bbg-google-hardcore-gemini-kids": -3.4,
+   "bbg-grok-suit-betting-suicide": 0.7,
    "bbg-kraft-17b-data-center-mutiny": -0.1,
    "bbg-micron-outlook-underwhelms": 0.5,
-   "bbg-nvidia-revenue-share-own-servers": 0.3,
+   "bbg-nvidia-revenue-share-own-servers": 0.1,
    "bbg-trump-downplays-us-china-guardrails": 0.5,
-   "bbg-warner-nvidia-smuggling-broader": -0.3,
+   "bbg-warner-nvidia-smuggling-broader": -0.1,
    "bi-anduril-105b-valuation-round": 0.4,
-   "bi-foundation-robot-startup-not-going-to-mars": 1.1,
+   "bi-foundation-robot-startup-not-going-to-mars": 0.9,
    "blacklight-500-papers-rng-data": -0.3,
-   "block-ai-ecdlp-subexponential-bitcoin": -2.6,
+   "block-ai-ecdlp-subexponential-bitcoin": -2.3,
    "caixin-deepseek-huawei-ascend-training": -0.1,
-   "caixin-nvidia-suspends-china-chips": 0.1,
+   "caixin-nvidia-suspends-china-chips": 0.2,
    "cbs-warren-tax-ai-data-centers": -0.2,
-   "chn-openai-tumbler-ridge-venue": 2.6,
-   "cityam-aigi-rogue-ai-war-game": -3.5,
-   "cnbc-200m-nvidia-chips-stolen-trailers": 0.1,
-   "cnbc-daniela-amodei-richest-self-made": 0.7,
-   "cnbc-lutnick-thats-not-nice-sons-firm": 1.1,
-   "cnbc-lutnick-x-blitz-before-hearing": -0.5,
-   "cnbc-microsoft-amazon-join-accord": -0.2,
-   "cnbc-openai-retail-investor-relations-ipo": 1.4,
+   "chn-openai-tumbler-ridge-venue": 2.1,
+   "cityam-aigi-rogue-ai-war-game": -2.7,
+   "cnbc-200m-nvidia-chips-stolen-trailers": -7.1,
+   "cnbc-daniela-amodei-richest-self-made": 0.6,
+   "cnbc-lutnick-thats-not-nice-sons-firm": 0.9,
+   "cnbc-lutnick-x-blitz-before-hearing": -0.4,
+   "cnbc-microsoft-amazon-join-accord": 0.5,
+   "cnbc-openai-retail-investor-relations-ipo": 1.1,
    "cnbc-sp500-second-biggest-gain-chips": -1.0,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": 2.4,
-   "cyberscoop-com-extortion-artex": -0.1,
-   "d1-russia-ai-recruiting-chatbots-humans": 1.6,
-   "decrypt-astra-passcodes-lipreading": -4.9,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": 3.1,
-   "dn-hegseth-elite-8-drone-storm": -2.8,
-   "doj-ftc-reverse-acquihire-hsr": 0.7,
-   "ds-pentagon-drone-bomber-winners": -0.2,
-   "epoch-astra-six-erdos-unsolved": 3.4,
-   "fed-bowman-si-large-correction": -0.7,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": 2.2,
+   "d1-russia-ai-recruiting-chatbots-humans": 1.4,
+   "decrypt-astra-passcodes-lipreading": -4.1,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": 2.9,
+   "dn-hegseth-elite-8-drone-storm": -2.2,
+   "doj-ftc-reverse-acquihire-hsr": 0.6,
+   "epoch-astra-six-erdos-unsolved": 0.8,
+   "fed-bowman-si-large-correction": -0.5,
    "forbes-doj-alert-system-ai-hack": -0.1,
-   "fortune-hochul-ai-wage-insurance": -0.1,
-   "fortune-openai-pause-never-enforced-hf": 6.8,
-   "fortune-openai-round-unfilled-anthropic": -1.8,
-   "ft-oracle-133b-refund-export-rules": -0.6,
-   "gizmodo-astra-shredded-epstein-files": 3.8,
-   "google-gemini-live-duplex-mm-hmm": -2.8,
-   "google-gemini-titanium-cyber-vetted": -3.3,
-   "jeffries-ai-bill-of-rights-turn-off": -0.6,
-   "krebs-artex-ir-firms-turning-away": -0.5,
-   "metr-agents-hide-side-tasks-monitors": -2.9,
-   "mit-claude-lean-62-further-theorems": -4.1,
-   "nbc-200m-nvidia-chips-stolen-trailers": -1.2,
-   "nbc-lutnick-rule-disable-diverted-chips": 0.2,
+   "fortune-openai-pause-never-enforced-hf": 6.4,
+   "fortune-openai-round-unfilled-anthropic": -1.4,
+   "ft-oracle-133b-refund-export-rules": -0.5,
+   "gizmodo-astra-shredded-epstein-files": 3.6,
+   "google-gemini-live-duplex-mm-hmm": -2.2,
+   "google-gemini-titanium-cyber-vetted": -2.8,
+   "jeffries-ai-bill-of-rights-turn-off": -0.5,
+   "krebs-artex-ir-firms-turning-away": -0.2,
+   "metr-agents-hide-side-tasks-monitors": -2.5,
+   "mit-claude-lean-62-further-theorems": -3.6,
+   "nbc-200m-nvidia-chips-stolen-trailers": -0.3,
+   "nbc-lutnick-rule-disable-diverted-chips": 0.1,
    "nbc-tech-stocks-15t-lutnick-unlikely": -1.1,
-   "pa-ag-characterai-sale-kids-chats": -0.9,
-   "pbs-xi-trump-export-more-chips": -0.4,
-   "reuters-google-1b-ftc-schools-ai-opt-out": 0.6,
-   "semafor-lawmakers-lutnick-simply-dishonest": 0.1,
-   "tc-ai-hulud-worm-coding-agents": -2.1,
-   "tc-ex-researchers-anthropic-duct-tape": -6.5,
-   "tc-mistral-nano-flash5-china-open": 1.0,
+   "pa-ag-characterai-sale-kids-chats": -1.0,
+   "pbs-xi-trump-export-more-chips": -0.3,
+   "quanta-anthropic-proofs-scrambled-names": 5.4,
+   "reuters-google-1b-ftc-schools-ai-opt-out": 0.5,
+   "tc-ai-hulud-worm-coding-agents": -0.4,
+   "tc-ex-researchers-anthropic-duct-tape": -5.6,
+   "tc-mistral-nano-flash5-china-open": 0.9,
    "tc-nvidia-board-summoned-testify": 0.1,
-   "tc-tesla-cybercab-crash-round-rock": 2.6,
-   "tc-thinking-machines-inkling-interaction": 5.2,
-   "variety-clark-gable-ai-microdrama": -1.2,
+   "tc-tesla-cybercab-crash-round-rock": 2.1,
+   "tc-thinking-machines-inkling-interaction": 4.3,
+   "variety-clark-gable-ai-microdrama": -0.9,
    "wapo-openai-staff-safety-tests-cut-short": -0.4,
-   "wired-anthropic-100m-claude-biology-conjectures": 3.1,
-   "wired-meta-data-center-targets": -0.2
+   "wired-anthropic-100m-claude-biology-conjectures": 2.9,
+   "wired-meta-data-center-targets": -0.1
   }
  },
  "state": {
@@ -2345,21 +2345,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:01 ET",
+   "asOf": "22:18 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45163.0,
-     "chg": 1.85
+     "price": 44436.0,
+     "chg": -0.91
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1449.2,
-     "chg": 5.9
+     "price": 1418.45,
+     "chg": 1.85
     }
    ]
   },
@@ -2467,37 +2467,17 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:01 ET",
+   "asOf": "22:18 ET",
    "items": [
     {
      "key": "pm:which-company-has-best-ai-model-end-of-2026",
      "q": "Which company has best AI model end of 2026?",
      "lead": "OpenAI",
      "p": 68,
-     "chg": 4,
+     "chg": 5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
-     "v24": 399634
-    },
-    {
-     "key": "pm:largest-company-end-of-december-2026",
-     "q": "Largest Company end of December 2026?",
-     "lead": "Apple",
-     "p": 98,
-     "chg": 0,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-     "v24": 292575
-    },
-    {
-     "key": "pm:which-ai-companies-default-before-2028",
-     "q": "Which AI companies default before 2028?",
-     "lead": "Nscale",
-     "p": 36,
-     "chg": -1,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 108820
+     "v24": 451023
     },
     {
      "key": "pm:anthropic-announces-a-millennium-prize-solution-byptptpt",
@@ -2507,11 +2487,31 @@
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt",
-     "v24": 107680
+     "v24": 104364
+    },
+    {
+     "key": "pm:which-ai-companies-default-before-2028",
+     "q": "Which AI companies default before 2028?",
+     "lead": "Nscale",
+     "p": 36,
+     "chg": -1,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+     "v24": 98094
+    },
+    {
+     "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
+     "q": "Next Claude Opus (5.6+) released by...?",
+     "lead": "Jan 31",
+     "p": 90,
+     "chg": -6,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+     "v24": 47355
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-18T03:18:00Z"
+ "next": "2026-12-18T04:18:00Z"
 }
