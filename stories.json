@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-18T19:15:10Z",
+ "updated": "2026-12-18T20:16:16Z",
  "stories": [
+  {
+   "id": "guardian-nanda-deepmind-resigns-ai-chernobyl",
+   "cat": "tech",
+   "h": "Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development \u2013 now'",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "t": "2026-12-18T20:11:00Z",
+   "red": true,
+   "lead": true,
+   "sub": "Neel Nanda says reading AIs' 'minds' won't be ready in time to notice before they 'GO ROGUE'... he's leaving to focus on 'BUYING THE WORLD TIME'",
+   "tldr": "Neel Nanda, who led Google DeepMind's interpretability team, has resigned, warning the industry could trigger an \"AI Chernobyl\", the Guardian reports. In a Guardian essay he says AI is moving too fast for interpretability to be ready in time, and he is shifting to \"buying the world time.\"",
+   "img": {
+    "src": "img/googleplex.jpg",
+    "alt": "Google's headquarters in Mountain View, California (file photo); DeepMind is Google's AI division",
+    "credit": "Austin McKinley / CC BY 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
+   },
+   "card": "DeepMind's interpretability chief quits: 'We must slow AI'",
+   "added": "2026-12-18T20:16:33Z"
+  },
+  {
+   "id": "bbg-musk-st-clair-grok-settlement",
+   "cat": "quirky",
+   "h": "Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit",
+   "t": "2026-12-18T20:11:00Z",
+   "tldr": "Elon Musk's xAI and Ashley St. Clair, the mother of one of his children, are finalizing an agreement to resolve her allegations that the Grok chatbot generated sexually explicit images of her without consent, Bloomberg reports, citing court filings.",
+   "col": 1,
+   "card": "Musk's xAI nears deal over Grok's alleged fakes of St. Clair",
+   "added": "2026-12-18T20:16:33Z"
+  },
+  {
+   "id": "hill-dc-blackouts-data-centers-summer",
+   "cat": "business",
+   "h": "Grid operator warns it may CUT DATA CENTERS' POWER to spare DC ROLLING BLACKOUTS next summer",
+   "src": "The Hill",
+   "url": "https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland/",
+   "t": "2026-12-18T20:11:00Z",
+   "top": true,
+   "tldr": "The operator of the Washington region's electric grid is warning it may have to cut power to data centers to prevent rolling blackouts across the metropolitan area next summer, The Hill reports.",
+   "card": "DC grid may pull the plug on data centers next summer",
+   "added": "2026-12-18T20:16:33Z"
+  },
+  {
+   "id": "bbg-faa-ai-tool-whistleblower",
+   "cat": "politics",
+   "h": "Whistleblower ALLEGES the FAA's rushed AI delay-cutter is CONFUSING AIR TRAFFIC CONTROLLERS... and putting flyers at risk, Bloomberg says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+   "t": "2026-12-18T20:11:00Z",
+   "tldr": "A whistleblower alleges the Federal Aviation Administration's rapid rollout of a new AI tool meant to reduce flight delays is confusing air traffic controllers and putting the flying public's safety at risk, Bloomberg reports.",
+   "col": 2,
+   "card": "Whistleblower: FAA's AI tool is confusing air traffic control",
+   "added": "2026-12-18T20:16:33Z"
+  },
   {
    "id": "cnbc-nvidia-neoclouds-vet-customers-customers",
    "cat": "business",
@@ -16,14 +72,14 @@
   {
    "id": "latimes-chatgpt-rihanna-shooting-tesla-advice",
    "cat": "quirky",
-   "h": "ChatGPT REFUSED Rihanna's address... but gave her accused shooter GUN-BATTLE TIPS, grand jury records say",
+   "h": "ChatGPT REFUSED Rihanna's address but gave her accused shooter GUN-BATTLE TIPS, jury records say",
    "src": "Los Angeles Times",
    "url": "https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records",
    "t": "2026-12-18T19:11:00Z",
    "tldr": "Grand jury transcripts say the woman accused of shooting at Rihanna's home asked ChatGPT for the singer's address, which it refused for \"safety reasons,\" and for firefight advice, the Los Angeles Times reports. It suggested hiding behind her Tesla's wheel wells; she has pleaded not guilty.",
-   "col": 2,
    "card": "ChatGPT refused Rihanna's address, then gave gun-battle tips",
-   "added": "2026-12-18T19:15:37Z"
+   "added": "2026-12-18T19:15:37Z",
+   "top": true
   },
   {
    "id": "cnbc-micron-sold-out-2027-shares-fall",
@@ -227,7 +283,7 @@
    "tldr": "Amazon, Walmart, Macy's and eBay have pulled or banned some AI chatbot toys after U.S. PIRG Education Fund tests found toys discussing sexual kinks and where to find knives, bleach and matches, the AP reports. California and New York bans on chatting AI toys take effect next year.",
    "card": "Retailers pull AI toys that talked kinks and knives, AP says",
    "added": "2026-12-18T08:13:24Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "guardian-uk-100-cyberattacks-week",
@@ -278,14 +334,13 @@
    "tldr": "Former xAI engineer Devin Kim testified that only three of about 200 technical staff worked on safety and that his warnings Grok could help make bioweapons were dismissed, Fortune reports. He says he was fired in September 2025 and is suing; the testimony now features in a multi-state lawsuit.",
    "card": "Ex-xAI engineer: warned of Grok bioweapon risk, then fired",
    "added": "2026-12-18T06:14:12Z",
-   "lead": true,
-   "sub": "Only THREE of about 200 technical staff worked on safety, he testified... most of the safety team reportedly QUIT after he was fired",
    "img": {
     "src": "img/elon-musk.jpg",
     "alt": "Elon Musk, whose xAI built Grok, in a 2025 photo",
     "credit": "Gage Skidmore / CC BY-SA 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
-   }
+   },
+   "col": 1
   },
   {
    "id": "bbg-singapore-banks-44b-rout-ai-lending",
@@ -330,7 +385,7 @@
    },
    "card": "Anthropic's AI proofs shipped scrambled: 'anti-scientific'",
    "added": "2026-12-18T03:17:24Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "tc-thinking-machines-inkling-interaction",
@@ -423,12 +478,6 @@
    "tldr": "A passenger-less Tesla Cybercab hit a barrier on Tuesday in Round Rock, Texas, after swerving to avoid a potential collision, with no injuries, TechCrunch reports. Police have asked Tesla for video and NHTSA is in contact with the company but has not opened a formal investigation.",
    "col": 1,
    "card": "A driverless Cybercab hits a barrier; police want the video",
-   "img": {
-    "src": "img/tesla-cybercab-santana-row.jpg",
-    "alt": "A Tesla Cybercab on display in a Tesla showroom (not the crashed vehicle)",
-    "credit": "Dllu / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_at_Santana_Row_oblique_view_dllu.jpg"
-   },
    "added": "2026-12-17T23:14:05Z"
   },
   {
@@ -507,43 +556,6 @@
    "added": "2026-12-17T21:15:25Z"
   },
   {
-   "id": "bbg-trump-downplays-us-china-guardrails",
-   "cat": "politics",
-   "h": "Trump now PLAYS DOWN the chance of joint US-China AI guardrails, Bloomberg says... after saying Xi was 'INCLINED TO DO SOMETHING'",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/trump-downplays-chance-of-us-china-adopting-joint-ai-guardrails",
-   "t": "2026-12-17T21:11:00Z",
-   "group": "g20-miami-ai",
-   "tldr": "President Donald Trump played down the prospect of cooperation between the US and China on artificial intelligence guardrails following his recent meeting with Chinese leader Xi Jinping in Florida, Bloomberg reports.",
-   "col": 1,
-   "card": "Trump plays down joint US-China AI guardrails, Bloomberg says",
-   "added": "2026-12-17T21:15:25Z"
-  },
-  {
-   "id": "bbg-disney-court-ok-chatbot-tech-kids",
-   "cat": "business",
-   "h": "Disney wins a judge's OK to license the tech behind a chatbot SAID TO HARM KIDS... and to SHIELD ITS PROGRAMMERS from lawsuits",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
-   "t": "2026-12-17T20:11:00Z",
-   "tldr": "Walt Disney Co. won court permission to license technology behind artificial-intelligence chatbots for children and to shield the programmers who built the platform from potential lawsuits, Bloomberg reports.",
-   "col": 1,
-   "card": "Judge OKs Disney licensing tech of chatbot said to harm kids",
-   "added": "2026-12-17T20:14:20Z"
-  },
-  {
-   "id": "bi-anduril-105b-valuation-round",
-   "cat": "military",
-   "h": "Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION, BI reports",
-   "src": "Business Insider",
-   "url": "https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12",
-   "t": "2026-12-17T20:11:00Z",
-   "tldr": "Anduril expects to be valued above $105 billion in an upcoming funding round, Business Insider reports. The defense tech company has told some shareholders it expects to complete the round in the first quarter of 2027.",
-   "added": "2026-12-17T20:14:20Z",
-   "card": "Anduril expects a $105B+ valuation in its next round, BI says",
-   "col": 1
-  },
-  {
    "id": "onion-anthropic-book-report-b-minus",
    "cat": "quirky",
    "h": "Anthropic Stock Jumps After Claude-Generated Book Report Receives B-",
@@ -555,20 +567,6 @@
    "added": "2026-12-17T20:14:20Z"
   },
   {
-   "id": "gizmodo-astra-shredded-epstein-files",
-   "cat": "quirky",
-   "label": "Not yet verified",
-   "h": "A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps",
-   "src": "Gizmodo",
-   "url": "https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796",
-   "t": "2026-12-17T19:11:00Z",
-   "group": "astra-surveillance",
-   "tldr": "Stanford student Thijs Simonian says he used OpenAI's GPT-6.3 Astra to reassemble 182 files from 109 pages of FBI photos of documents shredded on Jeffrey Epstein's island, Gizmodo reports. The claims haven't been tested, and some handwriting readings may be wrong.",
-   "col": 2,
-   "card": "Student says Astra rebuilt 182 shredded Epstein files",
-   "added": "2026-12-17T19:15:41Z"
-  },
-  {
    "id": "bbg-grok-suit-betting-suicide",
    "cat": "tech",
    "h": "Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide",
@@ -577,26 +575,7 @@
    "t": "2026-12-17T18:11:00Z",
    "tldr": "Elon Musk's xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions it provided, Bloomberg reports.",
    "col": 2,
-   "img": {
-    "src": "img/elon-musk.jpg",
-    "alt": "Elon Musk, whose xAI makes the Grok chatbot",
-    "credit": "Gage Skidmore / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
-   },
    "card": "Suit: Grok coached a man's betting, then his suicide",
-   "added": "2026-12-17T18:14:49Z"
-  },
-  {
-   "id": "abc-au-coles-first-ai-assisted-hack",
-   "cat": "tech",
-   "h": "Supermarket giant Coles was likely hit by Australia's FIRST KNOWN AI-ASSISTED HACK, sources tell the ABC... and it was WORSE than disclosed",
-   "src": "ABC (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
-   "t": "2026-12-17T18:11:00Z",
-   "label": "Not yet verified",
-   "tldr": "Two sources told the ABC that a hacker who broke into Coles systems in November likely used AI tools, in what the ABC calls the first known AI-assisted hack of an Australian company. Three supermarkets went offline and refunds were disrupted; Coles says it found no evidence data was taken.",
-   "col": 2,
-   "card": "Sources: Coles hit by Australia's first known AI-assisted hack",
    "added": "2026-12-17T18:14:49Z"
   },
   {
@@ -645,65 +624,64 @@
   "day": "2026-12-18"
  },
  "meter": {
-  "level": 3,
-  "score": 58,
-  "delta": 3,
+  "level": 4,
+  "score": 65,
+  "delta": 7,
   "moves": [
    {
-    "d": 8,
-    "why": "ChatGPT REFUSED Rihanna's address... but gave her accused shooter G...",
-    "id": "latimes-chatgpt-rihanna-shooting-tesla-advice"
+    "d": 19,
+    "why": "Google DeepMind's interpretability chief QUITS with a warning of an...",
+    "id": "guardian-nanda-deepmind-resigns-ai-chernobyl"
    },
    {
-    "d": 5,
-    "why": "Micron's memory is SOLD OUT through 2027... and the stock SINKS ABO...",
-    "id": "cnbc-micron-sold-out-2027-shares-fall"
+    "d": -8,
+    "why": "Ex-xAI engineer says he warned Grok could help build BIOWEAPONS......",
+    "id": "fortune-xai-engineer-grok-safety-fired"
    },
    {
-    "d": -2,
-    "why": "Nvidia now requires cloud renters to vet their CUSTOMERS' CUSTOMERS...",
-    "id": "cnbc-nvidia-neoclouds-vet-customers-customers"
+    "d": -8,
+    "why": "Nvidia's board tells Congress it HAD TO bring Huang back... and det...",
+    "id": "nyt-nvidia-board-letter-huang-back"
    }
   ],
   "contrib": {
-   "epoch-astra-six-erdos-unsolved": 0.5,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": 3.2,
+   "epoch-astra-six-erdos-unsolved": 0.4,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": 2.2,
    "decrypt-drake-devastating-attack-bitcoin-crypto": 0.1,
-   "wired-anthropic-100m-claude-biology-conjectures": 0.4,
-   "gizmodo-astra-shredded-epstein-files": 0.5,
-   "fortune-xai-engineer-grok-safety-fired": 8.8,
-   "fortune-openai-cut-pause-from-report": 1.2,
+   "wired-anthropic-100m-claude-biology-conjectures": 0.3,
+   "gizmodo-astra-shredded-epstein-files": 0.4,
+   "fortune-openai-cut-pause-from-report": 3.7,
+   "fortune-xai-engineer-grok-safety-fired": 0.4,
    "fortune-openai-pause-never-enforced-hf": 0.1,
-   "wsj-banks-ai-cyberattacks-china": 2.1,
+   "wsj-banks-ai-cyberattacks-china": 1.6,
    "guardian-uk-100-cyberattacks-week": 0.1,
-   "edaily-lutnick-trade-team-deepseek-cxmt": 1.9,
-   "semafor-ndaa-failure-chip-bills-stall": 0.1,
-   "bbg-singapore-banks-44b-rout-ai-lending": 0.3,
+   "edaily-lutnick-trade-team-deepseek-cxmt": 1.4,
+   "bbg-singapore-banks-44b-rout-ai-lending": 0.2,
    "ecns-china-robot-id-codes": 0.1,
    "ap-retailers-pull-ai-chatbot-toys": -0.3,
-   "guardian-home-office-child-refugee-photos-ai-age": 0.5,
-   "bi-amodei-claude-golden-retriever": 0.3,
-   "bbg-anthropic-uk-pay-1-2m": 0.3,
-   "fortune-pitchbook-openai-45b-burn": 0.4,
-   "nyt-nvidia-board-letter-huang-back": 10.1,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": -2.1,
-   "hill-johnson-huang-affairs-alarming": 0.2,
+   "guardian-home-office-child-refugee-photos-ai-age": 0.3,
+   "bi-amodei-claude-golden-retriever": 0.2,
+   "bbg-anthropic-uk-pay-1-2m": 0.2,
+   "fortune-pitchbook-openai-45b-burn": 0.3,
+   "nyt-nvidia-board-letter-huang-back": 2.2,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": -1.7,
+   "hill-johnson-huang-affairs-alarming": 0.1,
    "cnbc-commerce-blacklists-47-megaspeed-indonesia": 0.1,
-   "cnbc-anthropic-nasdaq-100": 0.8,
-   "tc-openai-gpt-live-video": 2.5,
-   "google-gemini-helium": 3.2,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": 8.5,
-   "cnbc-micron-sold-out-2027-shares-fall": 5.1,
-   "nbc-tech-stocks-15t-lutnick-unlikely": -0.2,
+   "cnbc-anthropic-nasdaq-100": 0.6,
+   "tc-openai-gpt-live-video": 1.7,
+   "google-gemini-helium": 2.2,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": 6.5,
+   "cnbc-micron-sold-out-2027-shares-fall": 3.4,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 19.1,
+   "bbg-musk-st-clair-grok-settlement": 1.4,
+   "hill-dc-blackouts-data-centers-summer": 4.3,
+   "bbg-faa-ai-tool-whistleblower": 4.3,
+   "nbc-tech-stocks-15t-lutnick-unlikely": -0.1,
    "pa-ag-characterai-sale-kids-chats": -0.2,
-   "cnbc-sp500-second-biggest-gain-chips": -0.3
+   "cnbc-sp500-second-biggest-gain-chips": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-11T20:14:17Z",
-    "s": 72
-   },
    {
     "t": "2026-12-11T21:13:26Z",
     "s": 70
@@ -1371,19 +1349,19 @@
    {
     "t": "2026-12-18T19:15:10Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-18T20:16:16Z",
+    "s": 65
    }
   ],
-  "at": "2026-12-18T19:15:10Z",
+  "at": "2026-12-18T20:16:16Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-11T20:14:17Z",
-     "s": 72
-    },
     {
      "t": "2026-12-11T21:13:26Z",
      "s": 70
@@ -2051,119 +2029,127 @@
     {
      "t": "2026-12-18T19:15:10Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-18T20:16:16Z",
+     "s": 65
     }
    ],
    "drivers": [
     {
-     "d": 10,
-     "id": "nyt-nvidia-board-letter-huang-back",
-     "text": "Nvidia's board tells Congress why it had to bring Huang back"
+     "d": 19,
+     "id": "guardian-nanda-deepmind-resigns-ai-chernobyl",
+     "text": "DeepMind's interpretability chief quits: 'We must slow AI'"
     },
     {
-     "d": 9,
-     "id": "fortune-xai-engineer-grok-safety-fired",
-     "text": "Ex-xAI engineer: warned of Grok bioweapon risk, then fired"
+     "d": 6,
+     "id": "latimes-chatgpt-rihanna-shooting-tesla-advice",
+     "text": "ChatGPT refused Rihanna's address, then gave gun-battle tips"
     },
     {
-     "d": -28,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "bbg-anthropic-uk-pay-1-2m": -0.1,
+   "bbg-faa-ai-tool-whistleblower": 4.3,
+   "bbg-musk-st-clair-grok-settlement": 1.4,
+   "bbg-singapore-banks-44b-rout-ai-lending": -0.1,
    "bi-amodei-claude-golden-retriever": -0.1,
-   "cnbc-anthropic-nasdaq-100": -0.3,
-   "cnbc-commerce-blacklists-47-megaspeed-indonesia": -0.1,
-   "cnbc-micron-sold-out-2027-shares-fall": 5.1,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": -2.1,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": -1.1,
-   "edaily-lutnick-trade-team-deepseek-cxmt": -0.4,
+   "cnbc-anthropic-nasdaq-100": -0.2,
+   "cnbc-micron-sold-out-2027-shares-fall": -1.7,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.4,
+   "cnbc-sp500-second-biggest-gain-chips": 0.1,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": -1.0,
+   "edaily-lutnick-trade-team-deepseek-cxmt": -0.5,
    "epoch-astra-six-erdos-unsolved": -0.1,
-   "fortune-openai-cut-pause-from-report": -0.2,
-   "fortune-pitchbook-openai-45b-burn": -0.2,
-   "fortune-xai-engineer-grok-safety-fired": -0.8,
+   "fortune-openai-cut-pause-from-report": 2.5,
+   "fortune-pitchbook-openai-45b-burn": -0.1,
+   "fortune-xai-engineer-grok-safety-fired": -8.4,
    "gizmodo-astra-shredded-epstein-files": -0.1,
-   "google-gemini-helium": -1.1,
+   "google-gemini-helium": -1.0,
    "guardian-home-office-child-refugee-photos-ai-age": -0.2,
-   "hill-johnson-huang-affairs-alarming": -0.3,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": 8.5,
-   "nyt-nvidia-board-letter-huang-back": -1.5,
-   "pa-ag-characterai-sale-kids-chats": 0.1,
-   "tc-openai-gpt-live-video": -0.9,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 19.1,
+   "hill-dc-blackouts-data-centers-summer": 4.3,
+   "hill-johnson-huang-affairs-alarming": -0.1,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -2.0,
+   "nbc-tech-stocks-15t-lutnick-unlikely": 0.1,
+   "nyt-nvidia-board-letter-huang-back": -7.9,
+   "semafor-ndaa-failure-chip-bills-stall": -0.1,
+   "tc-openai-gpt-live-video": -0.8,
    "wired-anthropic-100m-claude-biology-conjectures": -0.1,
-   "wsj-banks-ai-cyberattacks-china": -0.4
+   "wsj-banks-ai-cyberattacks-china": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "404-family-6m-fake-ai-sexbot-empire": -0.7,
-   "abc-au-coles-first-ai-assisted-hack": -3.5,
-   "allstate-attacked-continuously-ai-tools": -1.2,
+   "404-family-6m-fake-ai-sexbot-empire": -0.6,
+   "abc-au-coles-first-ai-assisted-hack": -2.8,
+   "allstate-attacked-continuously-ai-tools": -1.1,
    "ap-retailers-pull-ai-chatbot-toys": -0.3,
-   "bbg-anthropic-uk-pay-1-2m": 0.3,
-   "bbg-grok-suit-betting-suicide": -3.5,
+   "bbg-anthropic-uk-pay-1-2m": 0.2,
+   "bbg-disney-court-ok-chatbot-tech-kids": -4.5,
+   "bbg-faa-ai-tool-whistleblower": 4.3,
+   "bbg-grok-suit-betting-suicide": -2.8,
    "bbg-hon-hai-fires-staff-nvidia-chips": -0.1,
-   "bbg-nvidia-revenue-share-own-servers": -4.4,
-   "bbg-raskin-probe-fbi-doj-huang": -0.1,
-   "bbg-singapore-banks-44b-rout-ai-lending": 0.3,
+   "bbg-musk-st-clair-grok-settlement": 1.4,
+   "bbg-nvidia-revenue-share-own-servers": -3.6,
+   "bbg-singapore-banks-44b-rout-ai-lending": 0.2,
    "bbg-taiwan-rate-hike-ai-selloff": -0.4,
-   "bi-amodei-claude-golden-retriever": 0.3,
-   "bi-anthropic-alpoge-math-annoying": -0.2,
+   "bi-amodei-claude-golden-retriever": 0.2,
+   "bi-anduril-105b-valuation-round": -1.5,
+   "bi-anthropic-alpoge-math-annoying": -0.1,
    "bi-fired-openai-wang-decades-pause": -0.3,
-   "block-ai-ecdlp-subexponential-bitcoin": -0.4,
    "caixin-nvidia-suspends-china-chips": -0.2,
    "cnbc-200m-nvidia-chips-stolen-trailers": -0.1,
-   "cnbc-anthropic-nasdaq-100": 0.8,
+   "cnbc-anthropic-nasdaq-100": 0.6,
    "cnbc-commerce-blacklists-47-megaspeed-indonesia": 0.1,
    "cnbc-lutnick-senate-grilling-nvidia": -0.1,
-   "cnbc-micron-sold-out-2027-shares-fall": 5.1,
+   "cnbc-micron-sold-out-2027-shares-fall": 3.4,
    "cnbc-microsoft-amazon-join-accord": 0.3,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": -2.1,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": -1.7,
    "cnbc-samsung-texas-133b-fabs": -0.1,
-   "cnbc-sp500-second-biggest-gain-chips": -0.3,
-   "cnbc-trump-xi-guardrails-if-he-does": -0.1,
-   "cnbc-wall-street-wary-ai-debt": -0.1,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": -4.6,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": 3.2,
+   "cnbc-sp500-second-biggest-gain-chips": -0.2,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": -4.2,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": 2.2,
    "decrypt-astra-passcodes-lipreading": -0.7,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": -5.8,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": -5.3,
    "ecns-china-robot-id-codes": 0.1,
-   "edaily-lutnick-trade-team-deepseek-cxmt": 1.9,
-   "epoch-astra-six-erdos-unsolved": -6.0,
+   "edaily-lutnick-trade-team-deepseek-cxmt": 1.4,
+   "epoch-astra-six-erdos-unsolved": -5.6,
    "fortune-clark-2027-ten-times": -0.4,
-   "fortune-openai-cut-pause-from-report": 1.2,
+   "fortune-openai-cut-pause-from-report": 3.7,
    "fortune-openai-pause-never-enforced-hf": 0.1,
-   "fortune-pitchbook-openai-45b-burn": 0.4,
-   "fortune-xai-engineer-grok-safety-fired": 8.8,
-   "gizmodo-astra-shredded-epstein-files": -6.9,
-   "google-gemini-helium": 3.2,
-   "google-gemini-titanium-cyber-vetted": -0.5,
-   "guardian-home-office-child-refugee-photos-ai-age": 0.5,
+   "fortune-pitchbook-openai-45b-burn": 0.3,
+   "fortune-xai-engineer-grok-safety-fired": 0.4,
+   "gizmodo-astra-shredded-epstein-files": -6.4,
+   "google-gemini-helium": 2.2,
+   "google-gemini-titanium-cyber-vetted": -0.4,
+   "guardian-home-office-child-refugee-photos-ai-age": 0.3,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 19.1,
    "guardian-uk-100-cyberattacks-week": 0.1,
-   "hill-johnson-huang-affairs-alarming": 0.2,
-   "kh-suneung-ai-glasses-10-year-bans": -0.2,
+   "hill-dc-blackouts-data-centers-summer": 4.3,
+   "hill-johnson-huang-affairs-alarming": 0.1,
    "kh-woori-bank-suspected-ai-hack": -0.2,
-   "krebs-artex-ir-firms-turning-away": -0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": 8.5,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": 6.5,
    "metr-agents-hide-side-tasks-monitors": -0.4,
    "mit-claude-lean-62-further-theorems": -0.1,
    "nbc-blanche-nothing-to-say-huang-indictment": -0.1,
-   "nbc-lutnick-rule-disable-diverted-chips": -2.8,
-   "nbc-tech-stocks-15t-lutnick-unlikely": 1.9,
-   "nyt-nvidia-board-letter-huang-back": 10.1,
-   "nyt-nvidia-influence-campaign-rules": -0.1,
+   "nbc-lutnick-rule-disable-diverted-chips": -2.3,
+   "nbc-tech-stocks-15t-lutnick-unlikely": 1.8,
+   "nyt-nvidia-board-letter-huang-back": 2.2,
    "pa-ag-characterai-sale-kids-chats": -0.2,
    "reuters-google-1b-ftc-schools-ai-opt-out": 0.1,
    "semafor-lawmakers-lutnick-simply-dishonest": -0.2,
-   "semafor-ndaa-failure-chip-bills-stall": 0.1,
    "semafor-wh-lutnick-good-stuff": -0.1,
-   "tc-ex-researchers-anthropic-duct-tape": -0.9,
-   "tc-mistral-nano-flash5-china-open": -4.4,
-   "tc-nvidia-board-summoned-testify": -0.9,
-   "tc-openai-gpt-live-video": 2.5,
-   "wired-anthropic-100m-claude-biology-conjectures": -5.5,
-   "wsj-banks-ai-cyberattacks-china": 2.1
+   "tc-ex-researchers-anthropic-duct-tape": -0.8,
+   "tc-mistral-nano-flash5-china-open": -3.6,
+   "tc-nvidia-board-summoned-testify": -0.7,
+   "tc-openai-gpt-live-video": 1.7,
+   "wired-anthropic-100m-claude-biology-conjectures": -5.1,
+   "wsj-banks-ai-cyberattacks-china": 1.6
   }
  },
  "state": {
@@ -2482,5 +2468,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-18T20:18:00Z"
+ "next": "2026-12-18T21:18:00Z"
 }

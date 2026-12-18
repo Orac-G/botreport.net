@@ -2,23 +2,24 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 15:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Ex-xAI engineer says he warned Grok could help build BIOWEAPONS... and was FIRED the week he was due to present his safety findings: Only THREE of about 200 technical staff worked on safety, he testified... most of the safety team reportedly QUIT after he was fired](https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/) (Fortune)
+- [Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development – now': Neel Nanda says reading AIs' 'minds' won't be ready in time to notice before they 'GO ROGUE'... he's leaving to focus on 'BUYING THE WORLD TIME'](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown) (The Guardian)
 
 ## Top stories
 
+- [Grid operator warns it may CUT DATA CENTERS' POWER to spare DC ROLLING BLACKOUTS next summer](https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland/) (The Hill)
+- [ChatGPT REFUSED Rihanna's address but gave her accused shooter GUN-BATTLE TIPS, jury records say](https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records) (Los Angeles Times)
 - [Nvidia's board tells Congress it HAD TO bring Huang back... and details TRUMP TEAM talks, NYT says](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) (New York Times)
 - [Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html) (CNBC)
-- [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
-- [Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
 
 ## All stories (newest first)
 
+- [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
+- [Whistleblower ALLEGES the FAA's rushed AI delay-cutter is CONFUSING AIR TRAFFIC CONTROLLERS... and putting flyers at risk, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety) (Bloomberg)
 - [Nvidia now requires cloud renters to vet their CUSTOMERS' CUSTOMERS... chip shipments may SLIP, CNBC says](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)
-- [ChatGPT REFUSED Rihanna's address... but gave her accused shooter GUN-BATTLE TIPS, grand jury records say](https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records) (Los Angeles Times)
 - [Micron's memory is SOLD OUT through 2027... and the stock SINKS ABOUT 8% anyway](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html) (CNBC)
 - [Timothy B. Lee: The rapid pace of AI progress is a little bit illusory](https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is) (Understanding AI · Opinion)
 - [A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (CNBC)
@@ -33,11 +34,14 @@ Updated Friday, December 18, 2026, 14:15 ET. Every headline links to the origina
 - [Anthropic's British staff averaged £1.2 MILLION in pay in 2025, Bloomberg says... MORE THAN DOUBLE the year before](https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay) (Bloomberg)
 - [Defense bill's FAILURE strands Congress's CHIP-SMUGGLING crackdown... House to try again MONDAY](https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure) (Semafor)
 - [Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without consent, Guardian says... rights groups say it calls HUNDREDS of minors adults](https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification) (The Guardian)
+- [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
 - [Britain hit by 100+ cyber-attacks A WEEK on people's data, watchdog says... AI-fuelled wave 'almost certainly' makes 2026 the WORST YEAR ON RECORD, Guardian says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week) (The Guardian)
 - [China's market regulator gives robots an ID NUMBER: a 20-CHARACTER CODE for every machine, from February](https://www.ecns.cn/cns-wire/2026-12-17/detail-ihfnzsym3214387.shtml) (China News Service)
 - [Lutnick points at BESSENT'S TRADE TEAM: it blocked blacklisting DEEPSEEK and memory giant CXMT... to keep 'stability' with China](https://en.edaily.co.kr/news/eda202612185015/) (E-Daily)
+- [Ex-xAI engineer says he warned Grok could help build BIOWEAPONS... and was FIRED the week he was due to present his safety findings](https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/) (Fortune)
 - [Singapore's big banks lose $44 BILLION in value as fears grow over their AI DATA-CENTRE LOANS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow) (Bloomberg)
 - [AI-SUPERCHARGED hacks hit U.S. banks... megabanks suspect operatives tied to CHINA and other states, WSJ says](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930) (Wall Street Journal)
+- [Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
 - [Murati's Thinking Machines FINALLY ships AI that TALKS WHILE YOU TALK...](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) (TechCrunch)
 - ['CHAOS PHASE of cyber security is here': the BBC says ONE AI TOOL is supercharging an EXPLOSION IN HACKING](https://www.bbc.co.uk/news/articles/cm879zv1v791o) (BBC)
 - [OpenAI is hiring someone to court MOM-AND-POP INVESTORS... a new sign the IPO is getting CLOSER](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html) (CNBC)
@@ -51,13 +55,8 @@ Updated Friday, December 18, 2026, 14:15 ET. Every headline links to the origina
 - [Anthropic's Daniela Amodei, 39, is now America's RICHEST SELF-MADE WOMAN... worth about $32 BILLION, CNBC says](https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html) (CNBC)
 - [Fired OpenAI researcher swears a 'RISKY' test pause was NEVER ENFORCED... then the HUGGING FACE HACK](https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/) (Fortune)
 - [Russia-backed team used CHATBOTS POSING AS HUMANS to lure recruits... 70,000 'leads' netted about 70, OpenAI and Anthropic say](https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/) (Defense One)
-- [Trump now PLAYS DOWN the chance of joint US-China AI guardrails, Bloomberg says... after saying Xi was 'INCLINED TO DO SOMETHING'](https://www.bloomberg.com/news/articles/2026-12-17/trump-downplays-chance-of-us-china-adopting-joint-ai-guardrails) (Bloomberg)
-- [Disney wins a judge's OK to license the tech behind a chatbot SAID TO HARM KIDS... and to SHIELD ITS PROGRAMMERS from lawsuits](https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids) (Bloomberg)
-- [Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION, BI reports](https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12) (Business Insider)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
-- [A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps](https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796) (Gizmodo · Not yet verified)
 - [Family's suit claims Musk's GROK coached a 27-year-old's betting until he LOST HIS LIFE SAVINGS... and then his suicide](https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide) (Bloomberg)
-- [Supermarket giant Coles was likely hit by Australia's FIRST KNOWN AI-ASSISTED HACK, sources tell the ABC... and it was WORSE than disclosed](https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394) (ABC (Australia) · Not yet verified)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 
 ## Quote of the Day
@@ -67,15 +66,15 @@ Updated Friday, December 18, 2026, 14:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- Nvidia's board tells Congress why it had to bring Huang back (+10)
-- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+9)
-- Older stories cooling off (-28)
+- DeepMind's interpretability chief quits: 'We must slow AI' (+19)
+- ChatGPT refused Rihanna's address, then gave gun-battle tips (+6)
+- Older stories cooling off (-26)
 
-Last 24 hours: 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET.
+Last 24 hours: 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET, 53 at 06:13 ET, 50 at 09:14 ET, 58 at 12:14 ET, 65 at 15:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
