@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 01:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 18, 2026, 01:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Britain hit by 100+ cyber-attacks A WEEK on people's data, watchdog says... AI-fuelled wave 'almost certainly' makes 2026 the WORST YEAR ON RECORD, Guardian says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week) (The Guardian)
+- [China's market regulator gives robots an ID NUMBER: a 20-CHARACTER CODE for every machine, from February](https://www.ecns.cn/cns-wire/2026-12-17/detail-ihfnzsym3214387.shtml) (China News Service)
 - [Lutnick points at BESSENT'S TRADE TEAM: it blocked blacklisting DEEPSEEK and memory giant CXMT... to keep 'stability' with China](https://en.edaily.co.kr/news/eda202612185015/) (E-Daily)
 - [Ex-xAI engineer says he warned Grok could help build BIOWEAPONS... and was FIRED the week he was due to present his safety findings](https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/) (Fortune)
 - [Singapore's big banks lose $44 BILLION in value as fears grow over their AI DATA-CENTRE LOANS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow) (Bloomberg)
@@ -53,10 +55,8 @@ Updated Friday, December 18, 2026, 01:14 ET. Every headline links to the origina
 - [VIBE-CODED SPYWARE: Citizen Lab says Candiru used AI to help build a ZERO-CLICK WeChat exploit](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/) (CyberScoop)
 - [Anthropic's in-house math genius is 'REALLY ANNOYING' other mathematicians, BI says... his AI-made results draw SCRUTINY](https://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12) (Business Insider)
 - [NYT: Nvidia's SECRETIVE, HIGH-PRESSURE influence campaign RESHAPED Trump's AI chip rules](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) (New York Times)
-- [Raskin opens a PROBE OF THE FBI AND DOJ over the Huang affair... accusing them of a 'BLIND EYE' to the security risks](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat) (Bloomberg)
 - [Anthropic co-founder Jack Clark: 2027 will 'FEEL LIKE 10 TIMES THIS YEAR'... so 'GET SOME SLEEP OVER CHRISTMAS'](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/) (Fortune)
 - [FIRED OpenAI researcher calls for a DECADES-LONG PAUSE on training superintelligence... says labs AREN'T ON TRACK to align it](https://www.businessinsider.com/fired-openai-researcher-decades-long-pause-ai-superintelligence-training-2026-12) (Business Insider)
-- [Samsung TRIPLES its Texas bet to $133 BILLION... three more 2-nanometer fabs in its race with TSMC](https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html) (CNBC)
 - [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 
@@ -67,15 +67,15 @@ Updated Friday, December 18, 2026, 01:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **63/100, Feverish (level 4 of 5), unchanged in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- WSJ: AI-supercharged hacks hit US banks; China suspected (+15)
+- WSJ: AI-supercharged hacks hit US banks; China suspected (+8)
 - Lutnick: Bessent's trade team spared DeepSeek and CXMT (+8)
-- Older stories cooling off (-23)
+- Older stories cooling off (-19)
 
-Last 24 hours: 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET, 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET.
+Last 24 hours: 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
