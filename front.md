@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Friday, December 18, 2026, 10:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html) (CNBC)
 - [Defense bill's FAILURE strands Congress's CHIP-SMUGGLING crackdown... House to try again MONDAY](https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure) (Semafor)
 - [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
 - [Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
-- [Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION, BI reports](https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12) (Business Insider)
 
 ## All stories (newest first)
 
+- [ChatGPT can now SEE while it talks: OpenAI's GPT-Live-1.2 takes LIVE VIDEO through your phone camera](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) (TechCrunch)
 - [Brian Merchant: The year of the great AI backlash](https://www.bloodinthemachine.com/p/the-year-of-the-great-tech-backlash) (Blood in the Machine · Opinion)
 - [Speaker Johnson on Huang's ADDITIONAL AFFAIRS with foreign nationals: 'ALARMING'... 'of GREAT CONCERN'](https://thehill.com/homenews/house/6290067-mike-johnson-nvidia-jensen-huang-extramarital-affairs-criticism/) (The Hill)
 - [Sworn statements claim OpenAI CUT its failed test pause from its PUBLIC Hugging Face hack report... and a research lead called some safety protocols 'THEATER'](https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements) (Fortune)
@@ -43,8 +44,8 @@ Updated Friday, December 18, 2026, 10:14 ET. Every headline links to the origina
 - [Fired OpenAI researcher swears a 'RISKY' test pause was NEVER ENFORCED... then the HUGGING FACE HACK](https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/) (Fortune)
 - [Russia-backed team used CHATBOTS POSING AS HUMANS to lure recruits... 70,000 'leads' netted about 70, OpenAI and Anthropic say](https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/) (Defense One)
 - [Trump now PLAYS DOWN the chance of joint US-China AI guardrails, Bloomberg says... after saying Xi was 'INCLINED TO DO SOMETHING'](https://www.bloomberg.com/news/articles/2026-12-17/trump-downplays-chance-of-us-china-adopting-joint-ai-guardrails) (Bloomberg)
-- [Micron's sales forecast FAILS TO IMPRESS investors... after its stock TRIPLED this year on the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally) (Bloomberg)
 - [Disney wins a judge's OK to license the tech behind a chatbot SAID TO HARM KIDS... and to SHIELD ITS PROGRAMMERS from lawsuits](https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids) (Bloomberg)
+- [Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION, BI reports](https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12) (Business Insider)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
 - [A Stanford student says OpenAI's Astra PIECED TOGETHER 182 SHREDDED EPSTEIN FILES from FBI photos of the scraps](https://gizmodo.com/online-sleuth-starts-reconstructing-shredded-epstein-files-with-chatgpt-6-3-astra-2000853796) (Gizmodo · Not yet verified)
 - [Nvidia pitches cloud providers a new model: it KEEPS OWNING the servers abroad and TAKES A SHARE of the revenue, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers) (Bloomberg)
@@ -67,15 +68,15 @@ Updated Friday, December 18, 2026, 10:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), down 11 in 24 hours.**
+How nervous should humanity be about AI today? **49/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+12)
-- Speaker Johnson: Huang's new affair reports are 'alarming' (+5)
-- Older stories cooling off (-28)
+- Ex-xAI engineer: warned of Grok bioweapon risk, then fired (+11)
+- ChatGPT can now see through your camera while it talks (+6)
+- Older stories cooling off (-23)
 
-Last 24 hours: 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET, 54 at 04:14 ET, 50 at 07:15 ET, 46 at 10:14 ET.
+Last 24 hours: 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
