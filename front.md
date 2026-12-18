@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 13:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 18, 2026, 13:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Timothy B. Lee: The rapid pace of AI progress is a little bit illusory](https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is) (Understanding AI · Opinion)
 - [A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (CNBC)
 - [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
 - [Google says budget model Gemini HELIUM matches month-old Hydrogen... on 40% FEWER tokens](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) (Google · Company claim)
