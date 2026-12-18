@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 17, 2026, 20:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Murati's Thinking Machines FINALLY ships AI that TALKS WHILE YOU TALK...](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) (TechCrunch)
 - ['CHAOS PHASE of cyber security is here': the BBC says ONE AI TOOL is supercharging an EXPLOSION IN HACKING](https://www.bbc.co.uk/news/articles/cm879zv1v791o) (BBC)
 - [OpenAI is hiring someone to court MOM-AND-POP INVESTORS... a new sign the IPO is getting CLOSER](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html) (CNBC)
 - ['THAT'S NOT NICE,' Lutnick tells a senator who raised his SONS' FIRM... 'I divested, and I'm SERVING AMERICA'](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html) (CNBC)
@@ -58,9 +59,6 @@ Updated Thursday, December 17, 2026, 20:13 ET. Every headline links to the origi
 - [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
 - [Trump lets MICROSOFT AND AMAZON into his superintelligence pact... and Microsoft wants power to DELAY DANGEROUS MODELS](https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html) (CNBC)
 - [HEIST: $200 MILLION of Nvidia AI chips found in two STOLEN TRACTOR-TRAILERS in California](https://cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html) (CNBC)
-- [Documents: Google went 'HARDCORE' pushing Gemini to KIDS... over UNEASY STAFF, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show) (Bloomberg)
-- [Scott Aaronson: Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log](https://scottaaronson.blog/?p=10496) (Shtetl-Optimized · Opinion)
-- [Under oath, an ex-Anthropic researcher says Amodei described its security as 'BOBBY PINS AND DUCT TAPE'... ex-OpenAI staff say launch teams APPROVED THEIR OWN SAFETY CASES](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) (TechCrunch)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 
 ## Quote of the Day
@@ -70,15 +68,15 @@ Updated Thursday, December 17, 2026, 20:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - Ex-OpenAI researcher swears test pause failed before HF hack (+7)
-- Lutnick: Alice Huang indictment coming 'very, very soon' (+6)
-- Older stories cooling off (-20)
+- Thinking Machines finally ships AI that talks while you talk (+5)
+- Older stories cooling off (-22)
 
-Last 24 hours: 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET.
+Last 24 hours: 68 at 21:13 ET, 66 at 00:13 ET, 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
