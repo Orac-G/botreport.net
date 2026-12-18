@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,14 +10,14 @@ Updated Friday, December 18, 2026, 03:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
 - [48 attorneys general keep KIDS' CHATS out of the sale of 21 MILLION Character.AI accounts](https://www.attorneygeneral.gov/taking-action/ag-sunday-secures-major-privacy-and-ai-chatbot-protections-in-pending-character-ai-sale/) (Pennsylvania Attorney General)
 - [Fired OpenAI researcher swears a 'RISKY' test pause was NEVER ENFORCED... then the HUGGING FACE HACK](https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/) (Fortune)
 - [Anduril tells some shareholders it expects a valuation ABOVE $105 BILLION, BI reports](https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12) (Business Insider)
-- [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 
 ## All stories (newest first)
 
-- [Amazon, Walmart and eBay PULL AI chatbot toys after tests found them talking SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
+- [Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without consent, Guardian says... rights groups say it calls HUNDREDS of minors adults](https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification) (The Guardian)
 - [Britain hit by 100+ cyber-attacks A WEEK on people's data, watchdog says... AI-fuelled wave 'almost certainly' makes 2026 the WORST YEAR ON RECORD, Guardian says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week) (The Guardian)
 - [China's market regulator gives robots an ID NUMBER: a 20-CHARACTER CODE for every machine, from February](https://www.ecns.cn/cns-wire/2026-12-17/detail-ihfnzsym3214387.shtml) (China News Service)
 - [Lutnick points at BESSENT'S TRADE TEAM: it blocked blacklisting DEEPSEEK and memory giant CXMT... to keep 'stability' with China](https://en.edaily.co.kr/news/eda202612185015/) (E-Daily)
@@ -50,14 +50,13 @@ Updated Friday, December 18, 2026, 03:13 ET. Every headline links to the origina
 - [Lutnick: a rule is coming within A MONTH to make chips diverted to China STOP WORKING](https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075) (NBC News)
 - [Ethereum researcher claims a 'MUCH MORE DEVASTATING ATTACK' on Bitcoin's cryptography... says Binance is heading into 'BUNKER MODE'](https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin) (Decrypt · Not yet verified)
 - [Anthropic offers up to $100 MILLION to scientists who test biology CONJECTURES DREAMED UP BY CLAUDE, Wired says](https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/) (Wired)
+- [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 - ['SIMPLY DISHONEST': senators of BOTH PARTIES tear into Lutnick's claim that Nvidia's private no-sell list equals a BLACKLIST](https://www.semafor.com/article/12/17/2026/lutnick-misleads-on-megaspeed-blacklist-former-officials-say) (Semafor)
 - [$4.5 MILLION of compute later, OpenAI's Astra models crack SIX Erdős problems no one had solved, Epoch says](https://epoch.ai/publications/inference-scaling-research-mathematics) (Epoch AI)
 - [Foxconn FIRES all staff at a unit linked to STOLEN NVIDIA CHIPS allegedly sold to CHINA, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china) (Bloomberg)
 - [VIBE-CODED SPYWARE: Citizen Lab says Candiru used AI to help build a ZERO-CLICK WeChat exploit](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/) (CyberScoop)
 - [Anthropic's in-house math genius is 'REALLY ANNOYING' other mathematicians, BI says... his AI-made results draw SCRUTINY](https://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12) (Business Insider)
 - [NYT: Nvidia's SECRETIVE, HIGH-PRESSURE influence campaign RESHAPED Trump's AI chip rules](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html) (New York Times)
-- [Anthropic co-founder Jack Clark: 2027 will 'FEEL LIKE 10 TIMES THIS YEAR'... so 'GET SOME SLEEP OVER CHRISTMAS'](https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/) (Fortune)
-- [FIRED OpenAI researcher calls for a DECADES-LONG PAUSE on training superintelligence... says labs AREN'T ON TRACK to align it](https://www.businessinsider.com/fired-openai-researcher-decades-long-pause-ai-superintelligence-training-2026-12) (Business Insider)
 - [Caught with AI SMART GLASSES: six Korean students BANNED from the national exam for 10 YEARS](https://www.koreaherald.com/article/10972726) (Korea Herald)
 - [Clark Gable, dead since 1960, RESURRECTED BY AI to star in a microdrama... his son calls it 'A GREAT WAY TO KEEP MY FATHER'S LEGACY ALIVE'](https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/) (Variety)
 
@@ -68,15 +67,15 @@ Updated Friday, December 18, 2026, 03:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 5 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), down 8 in 24 hours.**
 
 What moved it:
 
-- WSJ: AI-supercharged hacks hit US banks; China suspected (+8)
-- Lutnick: Bessent's trade team spared DeepSeek and CXMT (+7)
-- Older stories cooling off (-20)
+- WSJ: AI-supercharged hacks hit US banks; China suspected (+7)
+- Lutnick: Bessent's trade team spared DeepSeek and CXMT (+6)
+- Older stories cooling off (-21)
 
-Last 24 hours: 60 at 03:13 ET, 61 at 06:14 ET, 54 at 09:14 ET, 63 at 12:14 ET, 66 at 15:14 ET, 70 at 18:13 ET, 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET.
+Last 24 hours: 64 at 07:14 ET, 57 at 10:14 ET, 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET, 55 at 22:14 ET, 63 at 01:14 ET, 54 at 04:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
