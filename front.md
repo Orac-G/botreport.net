@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 17, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 17, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Thursday, December 17, 2026, 19:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- ['CHAOS PHASE of cyber security is here': the BBC says ONE AI TOOL is supercharging an EXPLOSION IN HACKING](https://www.bbc.co.uk/news/articles/cm879zv1v791o) (BBC)
+- [OpenAI is hiring someone to court MOM-AND-POP INVESTORS... a new sign the IPO is getting CLOSER](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html) (CNBC)
 - ['THAT'S NOT NICE,' Lutnick tells a senator who raised his SONS' FIRM... 'I divested, and I'm SERVING AMERICA'](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html) (CNBC)
 - [Chips lead a ROARING rebound: Nasdaq UP 4.14%, the S&P's SECOND-BIGGEST GAIN of the year... Nvidia and AMD up MORE THAN 11%](https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html) (CNBC)
 - ['This thing is NOT GOING TO MARS': 12 ex-workers describe CHAOS at Eric Trump-advised robot startup Foundation](https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12) (Business Insider)
@@ -68,15 +70,15 @@ Updated Thursday, December 17, 2026, 19:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), down 8 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
 - Ex-OpenAI researcher swears test pause failed before HF hack (+7)
 - Lutnick: Alice Huang indictment coming 'very, very soon' (+6)
-- Older stories cooling off (-21)
+- Older stories cooling off (-20)
 
-Last 24 hours: 73 at 19:14 ET, 69 at 22:14 ET, 63 at 01:14 ET, 62 at 04:13 ET, 64 at 07:14 ET, 57 at 10:14 ET, 65 at 13:14 ET, 71 at 16:14 ET, 65 at 19:14 ET.
+Last 24 hours: 69 at 20:14 ET, 66 at 23:13 ET, 61 at 02:13 ET, 58 at 05:14 ET, 61 at 08:13 ET, 55 at 11:13 ET, 67 at 14:15 ET, 70 at 17:14 ET, 62 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
