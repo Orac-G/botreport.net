@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 18:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,10 @@ Updated Friday, December 18, 2026, 17:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Trump calls Bessent and Lutnick in for a 'UNITY' MEETING to smooth over their NVIDIA CHIP FEUD, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/trump-brings-bessent-lutnick-in-for-unity-meeting-amid-feud) (Bloomberg)
+- [Epoch: China's Kimi K3 and GLM-5.3 write MOST LIKE CLAUDE... a hint of DISTILLATION, though similarity 'is not proof'](https://epoch.ai/publications/evidence-of-distillation) (Epoch AI · Analysis)
+- [Kanye asked a 10-FOOT ROBOT of his wife to name his next album... it told him: 'Go make something WORTH THE SILENCE'](https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/) (Hollywood Reporter)
+- [Senator eyes a PROBE of Interior chief Burgum over reported plans for DATA CENTERS ON PUBLIC LANDS](https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/) (The Hill)
 - [OpenAI's own system card: new ChatGPT voice SLIPPED on gore... the bad answers included SCREAMS and CRIES OF PAIN](https://deploymentsafety.openai.com/gpt-live-1-2) (OpenAI)
 - [Anthropic releases RATTLE, a language meant to PROVE code correct down to the machine's BYTES... for when 'LLMs write most code'](https://github.com/anthropics/rattle) (Anthropic (GitHub) · Company claim)
 - [Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (Ars Technica)
@@ -52,11 +56,7 @@ Updated Friday, December 18, 2026, 17:14 ET. Every headline links to the origina
 - [OpenAI is hiring someone to court MOM-AND-POP INVESTORS... a new sign the IPO is getting CLOSER](https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html) (CNBC)
 - ['THAT'S NOT NICE,' Lutnick tells a senator who raised his SONS' FIRM... 'I divested, and I'm SERVING AMERICA'](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html) (CNBC)
 - [Thursday's chip-led ROARING rebound: Nasdaq UP 4.14%, the S&P's SECOND-BIGGEST GAIN of the year... Nvidia and AMD up MORE THAN 11%](https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html) (CNBC)
-- ['This thing is NOT GOING TO MARS': 12 ex-workers describe CHAOS at Eric Trump-advised robot startup Foundation](https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12) (Business Insider)
-- [Driverless Tesla CYBERCAB swerves into a barrier in Texas... police want the VIDEO, NHTSA wants answers](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/) (TechCrunch)
 - [48 attorneys general keep KIDS' CHATS out of the sale of 21 MILLION Character.AI accounts](https://www.attorneygeneral.gov/taking-action/ag-sunday-secures-major-privacy-and-ai-chatbot-protections-in-pending-character-ai-sale/) (Pennsylvania Attorney General)
-- [No more SIDE DOOR: hiring a startup's team and licensing its tech can now need MERGER REVIEW, DOJ and FTC say](https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability) (U.S. Justice Department)
-- [Anthropic's Daniela Amodei, 39, is now America's RICHEST SELF-MADE WOMAN... worth about $32 BILLION, CNBC says](https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html) (CNBC)
 - [Fired OpenAI researcher swears a 'RISKY' test pause was NEVER ENFORCED... then the HUGGING FACE HACK](https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/) (Fortune)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
@@ -68,15 +68,15 @@ Updated Friday, December 18, 2026, 17:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- DeepMind's interpretability chief quits: 'We must slow AI' (+15)
 - OpenAI: new ChatGPT voice slipped on gore, screams included (+11)
-- Older stories cooling off (-25)
+- DeepMind's interpretability chief quits: 'We must slow AI' (+10)
+- Older stories cooling off (-22)
 
-Last 24 hours: 70 at 17:14 ET, 62 at 20:13 ET, 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET, 71 at 17:14 ET.
+Last 24 hours: 58 at 21:13 ET, 57 at 00:13 ET, 55 at 03:13 ET, 53 at 06:13 ET, 50 at 09:14 ET, 58 at 12:14 ET, 65 at 15:16 ET, 69 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
