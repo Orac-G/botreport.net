@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:14:29Z",
+ "updated": "2026-12-19T23:13:35Z",
  "stories": [
   {
    "id": "bi-anthropic-claude-safeguards-backlash",
@@ -26,6 +26,18 @@
    "added": "2026-12-19T19:16:18Z"
   },
   {
+   "id": "fortune-central-banks-cash-ai-cyberattacks",
+   "cat": "business",
+   "h": "Central bankers now tell people to KEEP CASH HANDY... as AI-fueled hacks hit banks: 'There are going to be OUTAGES'",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
+   "t": "2026-12-19T23:11:00Z",
+   "tldr": "Fortune reports Bank of Canada Governor Tiff Macklem told people to keep banknotes on hand because AI-fueled cyberattacks mean \"there are going to be outages,\" as UK households stockpiled up to \u00a3700 million in extra cash. Bank of America says banks face roughly 10 times the vulnerabilities.",
+   "col": 0,
+   "card": "Central bankers: keep cash handy, AI hacks mean OUTAGES",
+   "added": "2026-12-19T23:13:51Z"
+  },
+  {
    "id": "openai-codex-oversight-51-percent",
    "cat": "tech",
    "h": "OpenAI's own study: its researchers got just 51% right on what CODEX DECIDED for them...",
@@ -33,9 +45,9 @@
    "url": "https://openai.com/index/human-oversight-of-ai-research/",
    "t": "2026-12-19T22:11:00Z",
    "tldr": "OpenAI says Codex made 16 times more research design decisions in November than in April, but disclosed just under half of them in its final answers. On the decisions they rated most important, its researchers identified what the agent had done 51% of the time, against 33% by chance.",
-   "col": 1,
    "card": "OpenAI's researchers got just 51% right on what CODEX DECIDED",
-   "added": "2026-12-19T22:14:33Z"
+   "added": "2026-12-19T22:14:33Z",
+   "top": true
   },
   {
    "id": "science-breakthrough-2026-ai-math",
@@ -123,7 +135,7 @@
    "tldr": "FAA officials are privately pushing for AI to take over some air traffic duties, The New York Times reports. In a recent meeting with air traffic leaders, a senior FAA official described an initiative to use human controllers only by \"exception\" in the oversight of high-altitude aircraft.",
    "card": "FAA officials privately push AI into air traffic work, NYT says",
    "added": "2026-12-19T04:13:57Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "ap-second-google-engineer-klingner-quits",
@@ -642,49 +654,45 @@
  },
  "meter": {
   "level": 3,
-  "score": 41,
-  "delta": 0,
+  "score": 46,
+  "delta": 5,
   "moves": [
    {
-    "d": 11,
+    "d": 10,
+    "why": "Central bankers now tell people to KEEP CASH HANDY... as AI-fueled...",
+    "id": "fortune-central-banks-cash-ai-cyberattacks"
+   },
+   {
+    "d": -2,
     "why": "OpenAI's own study: its researchers got just 51% right on what CODE...",
     "id": "openai-codex-oversight-51-percent"
    },
    {
-    "d": -9,
-    "why": "TECH BACKLASH over Anthropic's Claude research block... Epic's Swee...",
-    "id": "bi-anthropic-claude-safeguards-backlash"
-   },
-   {
     "d": -1,
-    "why": "Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakt...",
-    "id": "science-breakthrough-2026-ai-math"
+    "why": "Axios counts about TWO DOZEN senior safety and ethics leaders who'v...",
+    "id": "axios-ai-safety-brain-drain-two-dozen"
    }
   ],
   "contrib": {
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": 0.5,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": 0.4,
    "guardian-nanda-deepmind-resigns-ai-chernobyl": 0.5,
-   "anthropic-claude-conjectures-genomes": 0.6,
-   "openai-gpt-live-gore-screams": 0.7,
-   "anthropic-blocks-claude-pretraining-research": 1.1,
-   "axios-ai-safety-brain-drain-two-dozen": 1.3,
-   "ap-second-google-engineer-klingner-quits": 0.3,
-   "nyt-faa-ai-take-over-air-traffic": 1.4,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.3,
-   "hill-senate-last-ditch-chip-export-bills": 0.1,
-   "cnbc-grok-betting-suicide-suit": 0.5,
+   "anthropic-claude-conjectures-genomes": 0.5,
+   "openai-gpt-live-gore-screams": 0.6,
+   "anthropic-blocks-claude-pretraining-research": 0.9,
+   "ap-second-google-engineer-klingner-quits": 1.0,
+   "axios-ai-safety-brain-drain-two-dozen": 0.2,
+   "nyt-faa-ai-take-over-air-traffic": 1.1,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.2,
+   "cnbc-grok-betting-suicide-suit": 0.4,
    "bbg-wang-yi-unchecked-ai-safeguards": 0.2,
-   "science-breakthrough-2026-ai-math": 2.6,
-   "bi-anthropic-claude-safeguards-backlash": 9.9,
-   "openai-codex-oversight-51-percent": 11.0,
+   "science-breakthrough-2026-ai-math": 1.9,
+   "bi-anthropic-claude-safeguards-backlash": 9.1,
+   "openai-codex-oversight-51-percent": 9.2,
+   "fortune-central-banks-cash-ai-cyberattacks": 10.3,
    "cnbc-nvidia-neoclouds-vet-customers-customers": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-12T23:12:54Z",
-    "s": 55
-   },
    {
     "t": "2026-12-13T00:14:32Z",
     "s": 49
@@ -1352,19 +1360,19 @@
    {
     "t": "2026-12-19T22:14:09Z",
     "s": 41
+   },
+   {
+    "t": "2026-12-19T23:13:35Z",
+    "s": 46
    }
   ],
-  "at": "2026-12-19T22:14:09Z",
+  "at": "2026-12-19T23:13:35Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -30,
+   "delta": -23,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-12T23:12:54Z",
-     "s": 55
-    },
     {
      "t": "2026-12-13T00:14:32Z",
      "s": 49
@@ -2032,88 +2040,94 @@
     {
      "t": "2026-12-19T22:14:09Z",
      "s": 41
+    },
+    {
+     "t": "2026-12-19T23:13:35Z",
+     "s": 46
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 10,
+     "id": "fortune-central-banks-cash-ai-cyberattacks",
+     "text": "Central bankers: keep cash handy, AI hacks mean OUTAGES"
+    },
+    {
+     "d": 9,
      "id": "openai-codex-oversight-51-percent",
      "text": "OpenAI's researchers got just 51% right on what CODEX DECIDED"
     },
     {
-     "d": 10,
-     "id": "bi-anthropic-claude-safeguards-backlash",
-     "text": "Epic's Sweeney: Anthropic's limits 'not a safety feature'"
-    },
-    {
-     "d": -51,
+     "d": -42,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-blocks-claude-pretraining-research": -0.1,
+   "anthropic-blocks-claude-pretraining-research": -0.2,
    "anthropic-claude-conjectures-genomes": -0.1,
-   "axios-ai-safety-brain-drain-two-dozen": -0.3,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.1,
-   "bi-anthropic-claude-safeguards-backlash": -9.2,
-   "cnbc-grok-betting-suicide-suit": -0.2,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.1,
+   "ap-second-google-engineer-klingner-quits": 0.7,
+   "axios-ai-safety-brain-drain-two-dozen": -1.1,
+   "bi-anthropic-claude-safeguards-backlash": -0.8,
+   "cnbc-grok-betting-suicide-suit": -0.1,
    "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.1,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.1,
-   "nyt-faa-ai-take-over-air-traffic": -0.1,
-   "openai-codex-oversight-51-percent": 11.0,
+   "fortune-central-banks-cash-ai-cyberattacks": 10.3,
+   "hill-senate-last-ditch-chip-export-bills": -0.1,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.1,
+   "nyt-faa-ai-take-over-air-traffic": -0.3,
+   "openai-codex-oversight-51-percent": -1.8,
    "openai-gpt-live-gore-screams": -0.1,
    "science-breakthrough-2026-ai-math": -0.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": 1.1,
-   "anthropic-claude-conjectures-genomes": -5.9,
-   "anthropic-rattle-verified-language": -4.4,
-   "ap-retailers-pull-ai-chatbot-toys": 0.3,
-   "ap-second-google-engineer-klingner-quits": 0.3,
-   "ars-gemini-suit-teen-run-away": -4.4,
-   "axios-ai-safety-brain-drain-two-dozen": 1.3,
+   "anthropic-blocks-claude-pretraining-research": 0.9,
+   "anthropic-claude-conjectures-genomes": -5.4,
+   "anthropic-rattle-verified-language": -3.5,
+   "ap-retailers-pull-ai-chatbot-toys": 0.4,
+   "ap-second-google-engineer-klingner-quits": 1.0,
+   "ars-gemini-suit-teen-run-away": -3.5,
+   "axios-ai-safety-brain-drain-two-dozen": 0.2,
    "bbg-anthropic-uk-pay-1-2m": -0.1,
-   "bbg-faa-ai-tool-whistleblower": -2.8,
-   "bbg-musk-st-clair-grok-settlement": -0.9,
-   "bbg-uoft-staff-work-offline-cyberattacks": -3.5,
+   "bbg-faa-ai-tool-whistleblower": -2.2,
+   "bbg-musk-st-clair-grok-settlement": -0.7,
+   "bbg-trump-bessent-lutnick-unity-meeting": -1.5,
+   "bbg-uoft-staff-work-offline-cyberattacks": -2.8,
    "bbg-wang-yi-unchecked-ai-safeguards": 0.2,
    "bi-amodei-claude-golden-retriever": -0.1,
-   "bi-anthropic-claude-safeguards-backlash": 9.9,
-   "cnbc-anthropic-nasdaq-100": -0.4,
-   "cnbc-commerce-blacklists-47-megaspeed-indonesia": -0.1,
-   "cnbc-grok-betting-suicide-suit": 0.5,
-   "cnbc-micron-sold-out-2027-shares-fall": -2.2,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 1.3,
+   "bi-anthropic-claude-safeguards-backlash": 9.1,
+   "cnbc-anthropic-nasdaq-100": -0.3,
+   "cnbc-grok-betting-suicide-suit": 0.4,
+   "cnbc-micron-sold-out-2027-shares-fall": -1.8,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 1.2,
    "cnbc-sp500-second-biggest-gain-chips": 0.2,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": -1.4,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": -0.1,
-   "edaily-lutnick-trade-team-deepseek-cxmt": -1.2,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.3,
-   "fortune-openai-cut-pause-from-report": -2.9,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": -1.1,
+   "edaily-lutnick-trade-team-deepseek-cxmt": -1.0,
+   "epoch-distillation-kimi-glm-claude": -4.4,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.2,
+   "fortune-central-banks-cash-ai-cyberattacks": 10.3,
+   "fortune-openai-cut-pause-from-report": -2.6,
    "fortune-openai-pause-never-enforced-hf": -0.1,
-   "fortune-pitchbook-openai-45b-burn": -0.2,
+   "fortune-pitchbook-openai-45b-burn": -0.1,
    "fortune-xai-engineer-grok-safety-fired": -0.3,
    "gizmodo-astra-shredded-epstein-files": -0.3,
-   "google-gemini-helium": -1.4,
+   "google-gemini-helium": -1.1,
    "guardian-home-office-child-refugee-photos-ai-age": -0.2,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -5.3,
-   "hill-dc-blackouts-data-centers-summer": -2.8,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -4.8,
+   "hill-dc-blackouts-data-centers-summer": -2.2,
+   "hill-hassan-burgum-data-centers-public-lands": -1.5,
    "hill-johnson-huang-affairs-alarming": -0.1,
-   "hill-senate-last-ditch-chip-export-bills": 0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -4.7,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -4.3,
    "nbc-tech-stocks-15t-lutnick-unlikely": 0.1,
-   "nyt-faa-ai-take-over-air-traffic": 1.4,
-   "nyt-nvidia-board-letter-huang-back": -1.4,
-   "openai-codex-oversight-51-percent": 11.0,
-   "openai-gpt-live-gore-screams": -6.6,
+   "nyt-faa-ai-take-over-air-traffic": 1.1,
+   "nyt-nvidia-board-letter-huang-back": -0.3,
+   "openai-codex-oversight-51-percent": 9.2,
+   "openai-gpt-live-gore-screams": -6.0,
    "pa-ag-characterai-sale-kids-chats": 0.1,
-   "science-breakthrough-2026-ai-math": 2.6,
-   "tc-openai-gpt-live-video": -1.1,
-   "wired-anthropic-100m-claude-biology-conjectures": -0.3,
+   "science-breakthrough-2026-ai-math": 1.9,
+   "tc-openai-gpt-live-video": -0.9,
+   "thr-censori-robot-names-kanye-album": -1.5,
    "wsj-banks-ai-cyberattacks-china": -0.3
   }
  },
@@ -2265,21 +2279,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:14 ET",
+   "asOf": "17:35 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47197.0,
-     "chg": 3.7
+     "price": 47145.0,
+     "chg": 3.42
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1556.42,
-     "chg": 4.18
+     "price": 1561.59,
+     "chg": 3.31
     }
    ]
   },
@@ -2387,17 +2401,17 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:14 ET",
+   "asOf": "17:35 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 28,
-     "chg": null,
+     "p": 29,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 216205
+     "v24": 556737
     },
     {
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
@@ -2407,31 +2421,31 @@
      "chg": 8,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
-     "v24": 75735
+     "v24": 61253
     },
     {
-     "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
-     "q": "Cloudflare CEO's encryption warning: what was found?",
-     "lead": "Elliptic-curve weakness",
-     "p": 66,
-     "chg": 1,
+     "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
+     "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
+     "lead": "Nvidia",
+     "p": 76,
+     "chg": 6,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-     "v24": 67362
+     "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
+     "v24": 17172
     },
     {
-     "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-     "q": "Which AI labs will be acquired or acquihired before 2028?",
-     "lead": "Inception Labs",
-     "p": 72,
-     "chg": -1,
+     "key": "pm:openais-broadcom-chip-serves-a-public-model-before-2028",
+     "q": "OpenAI's Broadcom chip serves a public model before 2028?",
+     "lead": "",
+     "p": 82,
+     "chg": 4,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-     "v24": 18062
+     "url": "https://polymarket.com/event/openais-broadcom-chip-serves-a-public-model-before-2028",
+     "v24": 16610
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-19T23:18:00Z"
+ "next": "2026-12-20T00:18:00Z"
 }
