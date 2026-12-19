@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -53,7 +53,6 @@ Updated Saturday, December 19, 2026, 00:13 ET. Every headline links to the origi
 - [Defense bill's FAILURE strands Congress's CHIP-SMUGGLING crackdown... House to try again MONDAY](https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure) (Semafor)
 - [Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without consent, Guardian says... rights groups say it calls HUNDREDS of minors adults](https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification) (The Guardian)
 - [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
-- [Britain hit by 100+ cyber-attacks A WEEK on people's data, watchdog says... AI-fuelled wave 'almost certainly' makes 2026 the WORST YEAR ON RECORD, Guardian says](https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week) (The Guardian)
 - [China's market regulator gives robots an ID NUMBER: a 20-CHARACTER CODE for every machine, from February](https://www.ecns.cn/cns-wire/2026-12-17/detail-ihfnzsym3214387.shtml) (China News Service)
 - [Lutnick points at BESSENT'S TRADE TEAM: it blocked blacklisting DEEPSEEK and memory giant CXMT... to keep 'stability' with China](https://en.edaily.co.kr/news/eda202612185015/) (E-Daily)
 - [Ex-xAI engineer says he warned Grok could help build BIOWEAPONS... and was FIRED the week he was due to present his safety findings](https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/) (Fortune)
@@ -70,15 +69,15 @@ Updated Saturday, December 19, 2026, 00:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **59/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- DeepMind's interpretability chief quits: 'We must slow AI' (+9)
+- DeepMind's interpretability chief quits: 'We must slow AI' (+10)
 - FAA officials privately push AI into air traffic work, NYT says (+7)
-- Older stories cooling off (-11)
+- Older stories cooling off (-21)
 
-Last 24 hours: 55 at 03:13 ET, 53 at 06:13 ET, 50 at 09:14 ET, 58 at 12:14 ET, 65 at 15:16 ET, 69 at 18:13 ET, 67 at 21:13 ET, 62 at 00:13 ET.
+Last 24 hours: 63 at 01:14 ET, 54 at 04:14 ET, 50 at 07:15 ET, 46 at 10:14 ET, 55 at 13:14 ET, 67 at 16:13 ET, 71 at 19:13 ET, 67 at 22:14 ET, 59 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
