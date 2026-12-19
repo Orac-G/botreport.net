@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T19:16:02Z",
+ "updated": "2026-12-19T20:13:11Z",
  "stories": [
   {
    "id": "bi-anthropic-claude-safeguards-backlash",
    "cat": "tech",
-   "h": "A TECH BACKLASH erupts over Anthropic's new Claude limits: 'VERY BAD DECISION'... critics compare it to '1984'",
-   "src": "Business Insider",
-   "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+   "h": "TECH BACKLASH over Anthropic's Claude research block... Epic's Sweeney: 'ABSOLUTELY NOT a safety feature'",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
    "t": "2026-12-19T19:11:00Z",
    "lead": true,
    "red": true,
@@ -21,8 +21,8 @@
    "stack": [
     "anthropic-blocks-claude-pretraining-research"
    ],
-   "tldr": "Anthropic announced further safeguards for Claude on Friday, a move that some in the tech world compared to George Orwell's \"1984,\" Business Insider reports.",
-   "card": "Anthropic's Claude research block sparks a '1984' backlash",
+   "tldr": "Anthropic says its next Opus will block research on pretraining, and co-founder Sam McCandlish admitted an earlier safeguard weakened answers without telling users. Critics including Epic Games CEO Tim Sweeney and David Sacks called the limits anti-competitive, TechCrunch reports.",
+   "card": "Epic's Sweeney: Anthropic's limits 'not a safety feature'",
    "added": "2026-12-19T19:16:18Z"
   },
   {
@@ -680,49 +680,34 @@
  },
  "meter": {
   "level": 3,
-  "score": 45,
-  "delta": 5,
+  "score": 43,
+  "delta": -2,
   "moves": [
    {
-    "d": 19,
-    "why": "A TECH BACKLASH erupts over Anthropic's new Claude limits: 'VERY BA...",
-    "id": "bi-anthropic-claude-safeguards-backlash"
-   },
-   {
-    "d": -9,
-    "why": "Google DeepMind's interpretability chief QUITS with a warning of an...",
-    "id": "guardian-nanda-deepmind-resigns-ai-chernobyl"
-   },
-   {
-    "d": -2,
+    "d": -1,
     "why": "Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakt...",
     "id": "science-breakthrough-2026-ai-math"
    }
   ],
   "contrib": {
-   "fortune-openai-cut-pause-from-report": 0.4,
    "latimes-chatgpt-rihanna-shooting-tesla-advice": 0.6,
    "guardian-nanda-deepmind-resigns-ai-chernobyl": 0.7,
    "anthropic-claude-conjectures-genomes": 0.8,
-   "openai-gpt-live-gore-screams": 0.9,
-   "anthropic-blocks-claude-pretraining-research": 1.5,
-   "axios-ai-safety-brain-drain-two-dozen": 2.4,
+   "openai-gpt-live-gore-screams": 0.8,
+   "anthropic-blocks-claude-pretraining-research": 1.3,
+   "axios-ai-safety-brain-drain-two-dozen": 2.0,
    "ap-second-google-engineer-klingner-quits": 0.4,
-   "nyt-faa-ai-take-over-air-traffic": 1.8,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.6,
+   "nyt-faa-ai-take-over-air-traffic": 1.7,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.5,
    "hill-senate-last-ditch-chip-export-bills": 0.1,
-   "cnbc-grok-betting-suicide-suit": 1.0,
-   "bbg-wang-yi-unchecked-ai-safeguards": 0.4,
-   "science-breakthrough-2026-ai-math": 4.9,
-   "bi-anthropic-claude-safeguards-backlash": 18.8,
+   "cnbc-grok-betting-suicide-suit": 0.8,
+   "bbg-wang-yi-unchecked-ai-safeguards": 0.3,
+   "science-breakthrough-2026-ai-math": 4.0,
+   "bi-anthropic-claude-safeguards-backlash": 19.0,
    "cnbc-nvidia-neoclouds-vet-customers-customers": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-12T19:16:20Z",
-    "s": 55
-   },
    {
     "t": "2026-12-12T20:14:06Z",
     "s": 57
@@ -1394,19 +1379,19 @@
    {
     "t": "2026-12-19T19:16:02Z",
     "s": 45
+   },
+   {
+    "t": "2026-12-19T20:13:11Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-19T19:16:02Z",
+  "at": "2026-12-19T20:13:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -13,
+   "delta": -22,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-12T19:16:20Z",
-     "s": 55
-    },
     {
      "t": "2026-12-12T20:14:06Z",
      "s": 57
@@ -2078,87 +2063,90 @@
     {
      "t": "2026-12-19T19:16:02Z",
      "s": 45
+    },
+    {
+     "t": "2026-12-19T20:13:11Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
      "d": 19,
      "id": "bi-anthropic-claude-safeguards-backlash",
-     "text": "Anthropic's Claude research block sparks a '1984' backlash"
+     "text": "Epic's Sweeney: Anthropic's limits 'not a safety feature'"
     },
     {
-     "d": 5,
+     "d": 4,
      "id": "science-breakthrough-2026-ai-math",
      "text": "Science's Breakthrough of the Year: AI TAKES OVER MATH"
     },
     {
-     "d": -37,
+     "d": -45,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "anthropic-blocks-claude-pretraining-research": -0.2,
-   "anthropic-claude-conjectures-genomes": -0.2,
-   "ap-second-google-engineer-klingner-quits": -0.1,
-   "axios-ai-safety-brain-drain-two-dozen": -0.9,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.2,
-   "bi-anthropic-claude-safeguards-backlash": 18.8,
-   "cnbc-grok-betting-suicide-suit": -0.3,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.2,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -9.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.2,
-   "nyt-faa-ai-take-over-air-traffic": -0.4,
-   "openai-gpt-live-gore-screams": -0.2,
-   "science-breakthrough-2026-ai-math": -1.7
+   "axios-ai-safety-brain-drain-two-dozen": -0.4,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.1,
+   "bi-anthropic-claude-safeguards-backlash": 0.2,
+   "cnbc-grok-betting-suicide-suit": -0.2,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.1,
+   "fortune-openai-cut-pause-from-report": -0.4,
+   "nyt-faa-ai-take-over-air-traffic": -0.1,
+   "openai-gpt-live-gore-screams": -0.1,
+   "science-breakthrough-2026-ai-math": -0.9
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": 1.5,
+   "anthropic-blocks-claude-pretraining-research": 1.3,
    "anthropic-claude-conjectures-genomes": 0.8,
-   "ap-retailers-pull-ai-chatbot-toys": 0.4,
+   "ap-retailers-pull-ai-chatbot-toys": 0.3,
    "ap-second-google-engineer-klingner-quits": 0.4,
-   "axios-ai-safety-brain-drain-two-dozen": 2.4,
-   "bbg-anthropic-uk-pay-1-2m": -0.3,
-   "bbg-singapore-banks-44b-rout-ai-lending": -0.3,
-   "bbg-wang-yi-unchecked-ai-safeguards": 0.4,
-   "bi-amodei-claude-golden-retriever": -0.3,
-   "bi-anthropic-claude-safeguards-backlash": 18.8,
-   "cnbc-anthropic-nasdaq-100": -0.9,
-   "cnbc-commerce-blacklists-47-megaspeed-indonesia": -0.2,
-   "cnbc-grok-betting-suicide-suit": 1.0,
-   "cnbc-micron-sold-out-2027-shares-fall": -5.7,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 2.2,
-   "cnbc-sp500-second-biggest-gain-chips": 0.3,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": -3.6,
+   "axios-ai-safety-brain-drain-two-dozen": 2.0,
+   "bbg-anthropic-uk-pay-1-2m": -0.2,
+   "bbg-faa-ai-tool-whistleblower": -5.0,
+   "bbg-musk-st-clair-grok-settlement": -1.7,
+   "bbg-singapore-banks-44b-rout-ai-lending": -0.2,
+   "bbg-wang-yi-unchecked-ai-safeguards": 0.3,
+   "bi-amodei-claude-golden-retriever": -0.2,
+   "bi-anthropic-claude-safeguards-backlash": 19.0,
+   "cnbc-anthropic-nasdaq-100": -0.7,
+   "cnbc-commerce-blacklists-47-megaspeed-indonesia": -0.1,
+   "cnbc-grok-betting-suicide-suit": 0.8,
+   "cnbc-micron-sold-out-2027-shares-fall": -3.9,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 1.7,
+   "cnbc-sp500-second-biggest-gain-chips": 0.2,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": -2.5,
    "decrypt-drake-devastating-attack-bitcoin-crypto": -0.1,
    "ecns-china-robot-id-codes": -0.1,
-   "edaily-lutnick-trade-team-deepseek-cxmt": -2.1,
-   "epoch-astra-six-erdos-unsolved": -0.5,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.6,
-   "fortune-openai-cut-pause-from-report": -5.0,
+   "edaily-lutnick-trade-team-deepseek-cxmt": -1.7,
+   "epoch-astra-six-erdos-unsolved": -0.4,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.5,
+   "fortune-openai-cut-pause-from-report": -4.2,
    "fortune-openai-pause-never-enforced-hf": -0.1,
-   "fortune-pitchbook-openai-45b-burn": -0.5,
-   "fortune-xai-engineer-grok-safety-fired": -0.5,
-   "gizmodo-astra-shredded-epstein-files": -0.6,
-   "google-gemini-helium": -3.6,
-   "guardian-home-office-child-refugee-photos-ai-age": -0.6,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": 0.7,
+   "fortune-pitchbook-openai-45b-burn": -0.3,
+   "fortune-xai-engineer-grok-safety-fired": -0.4,
+   "gizmodo-astra-shredded-epstein-files": -0.5,
+   "google-gemini-helium": -2.5,
+   "guardian-home-office-child-refugee-photos-ai-age": -0.4,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -7.6,
    "guardian-uk-100-cyberattacks-week": -0.1,
-   "hill-johnson-huang-affairs-alarming": -0.2,
+   "hill-dc-blackouts-data-centers-summer": -5.0,
+   "hill-johnson-huang-affairs-alarming": -0.1,
    "hill-senate-last-ditch-chip-export-bills": 0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -9.0,
-   "nbc-tech-stocks-15t-lutnick-unlikely": 0.2,
-   "nyt-faa-ai-take-over-air-traffic": 1.8,
-   "nyt-nvidia-board-letter-huang-back": -3.6,
-   "openai-gpt-live-gore-screams": 0.9,
-   "pa-ag-characterai-sale-kids-chats": 0.3,
-   "science-breakthrough-2026-ai-math": 4.9,
-   "semafor-ndaa-failure-chip-bills-stall": -0.1,
-   "tc-openai-gpt-live-video": -2.8,
-   "wired-anthropic-100m-claude-biology-conjectures": -0.5,
-   "wsj-banks-ai-cyberattacks-china": -2.4
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -6.8,
+   "nbc-tech-stocks-15t-lutnick-unlikely": 0.1,
+   "nyt-faa-ai-take-over-air-traffic": 1.7,
+   "nyt-nvidia-board-letter-huang-back": -2.5,
+   "openai-gpt-live-gore-screams": 0.8,
+   "pa-ag-characterai-sale-kids-chats": 0.2,
+   "science-breakthrough-2026-ai-math": 4.0,
+   "tc-openai-gpt-live-video": -2.0,
+   "wired-anthropic-100m-claude-biology-conjectures": -0.4,
+   "wsj-banks-ai-cyberattacks-china": -1.8
   }
  },
  "state": {
@@ -2477,5 +2465,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-19T20:18:00Z"
+ "next": "2026-12-19T21:18:00Z"
 }
