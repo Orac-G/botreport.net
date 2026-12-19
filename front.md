@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 18, 2026, 20:15 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 18, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Friday, December 18, 2026, 20:15 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
+- [Zvi Mowshowitz: State Attorneys General Sue to Halt AI R&D](https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt) (Zvi Mowshowitz · Opinion)
 - [Amazon plans to back a DOZEN SMALL NUCLEAR REACTORS at Vistra's Pennsylvania plant to feed the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania) (Bloomberg)
 - [Lutnick wants a 'GPS' in AI chips that BRICKS THEM if they reach China... a rule 'over the NEXT MONTH'](https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/) (Fortune)
 - [Gas pipeline for Oracle's giant OpenAI DATA CENTER in New Mexico DELAYED ANOTHER THREE MONTHS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months) (Bloomberg)
@@ -57,7 +59,6 @@ Updated Friday, December 18, 2026, 20:15 ET. Every headline links to the origina
 - [AI-SUPERCHARGED hacks hit U.S. banks... megabanks suspect operatives tied to CHINA and other states, WSJ says](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930) (Wall Street Journal)
 - [Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
 - [Murati's Thinking Machines FINALLY ships AI that TALKS WHILE YOU TALK...](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) (TechCrunch)
-- ['CHAOS PHASE of cyber security is here': the BBC says ONE AI TOOL is supercharging an EXPLOSION IN HACKING](https://www.bbc.co.uk/news/articles/cm879zv1v791o) (BBC)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
 - [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 
@@ -68,15 +69,15 @@ Updated Friday, December 18, 2026, 20:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- DeepMind's interpretability chief quits: 'We must slow AI' (+10)
-- OpenAI: new ChatGPT voice slipped on gore, screams included (+5)
-- Older stories cooling off (-11)
+- Anthropic will stop Claude helping with pretraining research (+12)
+- DeepMind's interpretability chief quits: 'We must slow AI' (+9)
+- Older stories cooling off (-12)
 
-Last 24 hours: 61 at 23:13 ET, 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET, 71 at 17:14 ET, 66 at 20:15 ET.
+Last 24 hours: 57 at 00:13 ET, 55 at 03:13 ET, 53 at 06:13 ET, 50 at 09:14 ET, 58 at 12:14 ET, 65 at 15:16 ET, 69 at 18:13 ET, 67 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
