@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:13:40Z",
+ "updated": "2026-12-19T05:13:28Z",
  "stories": [
   {
    "id": "nyt-faa-ai-take-over-air-traffic",
@@ -42,7 +42,7 @@
    "added": "2026-12-19T02:14:03Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50960304",
-    "comments": 68
+    "comments": 163
    }
   },
   {
@@ -192,7 +192,7 @@
    "t": "2026-12-18T22:11:00Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50953345",
-    "comments": 368
+    "comments": 371
    },
    "tldr": "Anthropic has published Rattle, a research-preview, Rust-like language whose compiler aims to verify programs down to the x86 Linux executable. Anthropic says its proof system has translated nearly all of Mathlib and checked a Lean proof of the Generalized Riemann Hypothesis, which is not peer-reviewed.",
    "col": 2,
@@ -382,7 +382,7 @@
    "t": "2026-12-18T17:11:00Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50953587",
-    "comments": 524
+    "comments": 533
    },
    "tldr": "Google released Gemini Helium, a fast, low-cost model it says matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens. It costs $1.50 per million input tokens and is rolling out in the Gemini app, the API and, for paid subscribers, Search's AI Mode.",
    "col": 0,
@@ -410,7 +410,7 @@
    "t": "2026-12-18T16:11:00Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50953208",
-    "comments": 188
+    "comments": 191
    },
    "tldr": "OpenAI launched GPT-Live-1.2, a full-duplex voice model that can understand live video and shared screens, TechCrunch reports. It becomes the default voice mode for paid ChatGPT users, with a Quip variant for free users and an API for developers.",
    "col": 1,
@@ -704,59 +704,54 @@
  },
  "meter": {
   "level": 4,
-  "score": 67,
-  "delta": 0,
+  "score": 62,
+  "delta": -5,
   "moves": [
    {
-    "d": 7,
-    "why": "FAA officials PRIVATELY PUSH for AI to take over some air traffic d...",
-    "id": "nyt-faa-ai-take-over-air-traffic"
-   },
-   {
-    "d": -1,
-    "why": "A SECOND Google engineer quits in public... says Google BROKE ITS P...",
-    "id": "ap-second-google-engineer-klingner-quits"
-   },
-   {
-    "d": -1,
+    "d": -6,
     "why": "Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with...",
     "id": "anthropic-blocks-claude-pretraining-research"
+   },
+   {
+    "d": 1,
+    "why": "Google DeepMind's interpretability chief QUITS with a warning of an...",
+    "id": "guardian-nanda-deepmind-resigns-ai-chernobyl"
    }
   ],
   "contrib": {
-   "bbg-uoft-staff-work-offline-cyberattacks": 0.8,
+   "bbg-uoft-staff-work-offline-cyberattacks": 0.7,
    "wsj-banks-ai-cyberattacks-china": 0.2,
-   "fortune-lutnick-chip-gps-bricks-china": 1.6,
+   "fortune-lutnick-chip-gps-bricks-china": 1.5,
    "edaily-lutnick-trade-team-deepseek-cxmt": 0.1,
    "fortune-openai-cut-pause-from-report": 1.4,
    "fortune-xai-engineer-grok-safety-fired": 0.1,
+   "cnbc-anthropic-nasdaq-100": 0.1,
+   "tc-openai-gpt-live-video": 0.2,
    "bbg-trump-bessent-lutnick-unity-meeting": 0.4,
    "nyt-nvidia-board-letter-huang-back": 0.1,
    "cnbc-nvidia-neoclouds-vet-customers-customers": -0.7,
-   "cnbc-anthropic-nasdaq-100": 0.1,
-   "tc-openai-gpt-live-video": 0.3,
    "cyberscoop-microsoft-pqc-2027-ai-threat": 0.3,
    "google-gemini-helium": 0.3,
    "latimes-chatgpt-rihanna-shooting-tesla-advice": 2.5,
    "cnbc-micron-sold-out-2027-shares-fall": 0.5,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": 8.4,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 9.2,
    "bbg-musk-st-clair-grok-settlement": 0.2,
-   "hill-dc-blackouts-data-centers-summer": 0.7,
-   "bbg-faa-ai-tool-whistleblower": 0.7,
-   "anthropic-claude-conjectures-genomes": 3.1,
-   "openai-gpt-live-gore-screams": 3.5,
-   "anthropic-rattle-verified-language": 1.0,
-   "ars-gemini-suit-teen-run-away": 1.0,
-   "epoch-distillation-kimi-glm-claude": 1.3,
+   "hill-dc-blackouts-data-centers-summer": 0.6,
+   "bbg-faa-ai-tool-whistleblower": 0.6,
+   "anthropic-claude-conjectures-genomes": 3.2,
+   "openai-gpt-live-gore-screams": 3.6,
+   "anthropic-rattle-verified-language": 0.9,
+   "ars-gemini-suit-teen-run-away": 0.9,
+   "epoch-distillation-kimi-glm-claude": 1.2,
    "thr-censori-robot-names-kanye-album": 0.4,
    "hill-hassan-burgum-data-centers-public-lands": 0.4,
    "cnbc-anthropic-closes-above-2-trillion": 0.5,
-   "bbg-oracle-openai-pipeline-delayed": 1.6,
-   "chn-nm-ag-google-data-center-vote": 1.6,
-   "bbg-amazon-vistra-dozen-reactors-pa": 0.7,
-   "anthropic-blocks-claude-pretraining-research": 11.1,
-   "ap-second-google-engineer-klingner-quits": 6.2,
-   "nyt-faa-ai-take-over-air-traffic": 7.0,
+   "bbg-oracle-openai-pipeline-delayed": 1.5,
+   "chn-nm-ag-google-data-center-vote": 1.5,
+   "bbg-amazon-vistra-dozen-reactors-pa": 0.6,
+   "anthropic-blocks-claude-pretraining-research": 5.6,
+   "ap-second-google-engineer-klingner-quits": 6.3,
+   "nyt-faa-ai-take-over-air-traffic": 7.1,
    "cnbc-sp500-second-biggest-gain-chips": -0.1,
    "ap-retailers-pull-ai-chatbot-toys": -0.2
   },
@@ -1433,13 +1428,17 @@
    {
     "t": "2026-12-19T04:13:36Z",
     "s": 67
+   },
+   {
+    "t": "2026-12-19T05:13:28Z",
+    "s": 62
    }
   ],
-  "at": "2026-12-19T04:13:36Z",
+  "at": "2026-12-19T05:13:28Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 6,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
     {
@@ -2113,131 +2112,119 @@
     {
      "t": "2026-12-19T04:13:36Z",
      "s": 67
+    },
+    {
+     "t": "2026-12-19T05:13:28Z",
+     "s": 62
     }
    ],
    "drivers": [
     {
-     "d": 11,
-     "id": "anthropic-blocks-claude-pretraining-research",
-     "text": "Anthropic will stop Claude helping with pretraining research"
-    },
-    {
-     "d": 8,
+     "d": 9,
      "id": "guardian-nanda-deepmind-resigns-ai-chernobyl",
      "text": "DeepMind's interpretability chief quits: 'We must slow AI'"
     },
     {
-     "d": -13,
+     "d": 7,
+     "id": "nyt-faa-ai-take-over-air-traffic",
+     "text": "FAA officials privately push AI into air traffic work, NYT says"
+    },
+    {
+     "d": -11,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-blocks-claude-pretraining-research": -0.7,
-   "anthropic-claude-conjectures-genomes": -0.4,
-   "anthropic-rattle-verified-language": -0.3,
-   "ap-second-google-engineer-klingner-quits": -0.8,
-   "ars-gemini-suit-teen-run-away": -0.3,
-   "bbg-amazon-vistra-dozen-reactors-pa": -0.2,
+   "anthropic-blocks-claude-pretraining-research": -5.5,
+   "anthropic-claude-conjectures-genomes": 0.1,
+   "anthropic-rattle-verified-language": -0.1,
+   "ap-second-google-engineer-klingner-quits": 0.1,
+   "ars-gemini-suit-teen-run-away": -0.1,
+   "bbg-amazon-vistra-dozen-reactors-pa": -0.1,
    "bbg-faa-ai-tool-whistleblower": -0.1,
-   "bbg-musk-st-clair-grok-settlement": -0.1,
-   "bbg-oracle-openai-pipeline-delayed": -0.5,
-   "bbg-trump-bessent-lutnick-unity-meeting": -0.1,
-   "bbg-uoft-staff-work-offline-cyberattacks": -0.2,
-   "chn-nm-ag-google-data-center-vote": -0.5,
-   "cnbc-anthropic-closes-above-2-trillion": -0.2,
-   "cnbc-micron-sold-out-2027-shares-fall": -0.2,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.1,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": -0.1,
-   "edaily-lutnick-trade-team-deepseek-cxmt": -0.1,
-   "epoch-distillation-kimi-glm-claude": -0.3,
-   "fortune-lutnick-chip-gps-bricks-china": -0.5,
-   "fortune-openai-cut-pause-from-report": -0.2,
-   "fortune-pitchbook-openai-45b-burn": -0.1,
-   "fortune-xai-engineer-grok-safety-fired": -0.1,
-   "google-gemini-helium": -0.1,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.3,
+   "bbg-oracle-openai-pipeline-delayed": -0.1,
+   "bbg-uoft-staff-work-offline-cyberattacks": -0.1,
+   "chn-nm-ag-google-data-center-vote": -0.1,
+   "epoch-distillation-kimi-glm-claude": -0.1,
+   "fortune-lutnick-chip-gps-bricks-china": -0.1,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 0.8,
    "hill-dc-blackouts-data-centers-summer": -0.1,
-   "hill-hassan-burgum-data-centers-public-lands": -0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.3,
-   "nyt-faa-ai-take-over-air-traffic": 7.0,
-   "openai-gpt-live-gore-screams": -0.4,
-   "pa-ag-characterai-sale-kids-chats": 0.1,
-   "thr-censori-robot-names-kanye-album": -0.1
+   "nyt-faa-ai-take-over-air-traffic": 0.1,
+   "openai-gpt-live-gore-screams": 0.1,
+   "tc-openai-gpt-live-video": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "404-family-6m-fake-ai-sexbot-empire": -0.1,
-   "abc-au-coles-first-ai-assisted-hack": -0.5,
+   "abc-au-coles-first-ai-assisted-hack": -0.4,
    "allstate-attacked-continuously-ai-tools": -0.5,
-   "anthropic-blocks-claude-pretraining-research": 11.1,
-   "anthropic-claude-conjectures-genomes": 3.1,
-   "anthropic-rattle-verified-language": 1.0,
+   "anthropic-blocks-claude-pretraining-research": 5.6,
+   "anthropic-claude-conjectures-genomes": 3.2,
+   "anthropic-rattle-verified-language": 0.9,
    "ap-retailers-pull-ai-chatbot-toys": -0.2,
-   "ap-second-google-engineer-klingner-quits": 6.2,
-   "ars-gemini-suit-teen-run-away": 1.0,
-   "bbc-chaos-phase-ai-tool-hacking": -2.6,
-   "bbg-amazon-vistra-dozen-reactors-pa": 0.7,
-   "bbg-disney-court-ok-chatbot-tech-kids": -0.8,
-   "bbg-faa-ai-tool-whistleblower": 0.7,
-   "bbg-grok-suit-betting-suicide": -0.5,
+   "ap-second-google-engineer-klingner-quits": 6.3,
+   "ars-gemini-suit-teen-run-away": 0.9,
+   "bbc-chaos-phase-ai-tool-hacking": -2.2,
+   "bbg-amazon-vistra-dozen-reactors-pa": 0.6,
+   "bbg-disney-court-ok-chatbot-tech-kids": -0.7,
+   "bbg-faa-ai-tool-whistleblower": 0.6,
+   "bbg-grok-suit-betting-suicide": -0.4,
    "bbg-micron-outlook-underwhelms": -0.3,
    "bbg-musk-st-clair-grok-settlement": 0.2,
    "bbg-nvidia-revenue-share-own-servers": -0.1,
-   "bbg-oracle-openai-pipeline-delayed": 1.6,
+   "bbg-oracle-openai-pipeline-delayed": 1.5,
    "bbg-trump-bessent-lutnick-unity-meeting": 0.4,
    "bbg-trump-downplays-us-china-guardrails": -0.3,
-   "bbg-uoft-staff-work-offline-cyberattacks": 0.8,
-   "bi-anduril-105b-valuation-round": -0.3,
-   "bi-foundation-robot-startup-not-going-to-mars": -0.7,
-   "caixin-nvidia-suspends-china-chips": -0.8,
-   "chn-nm-ag-google-data-center-vote": 1.6,
-   "chn-openai-tumbler-ridge-venue": -1.6,
+   "bbg-uoft-staff-work-offline-cyberattacks": 0.7,
+   "bi-anduril-105b-valuation-round": -0.2,
+   "bi-foundation-robot-startup-not-going-to-mars": -0.6,
+   "caixin-nvidia-suspends-china-chips": -0.7,
+   "chn-nm-ag-google-data-center-vote": 1.5,
+   "chn-openai-tumbler-ridge-venue": -1.4,
    "cnbc-anthropic-closes-above-2-trillion": 0.5,
    "cnbc-anthropic-nasdaq-100": 0.1,
    "cnbc-daniela-amodei-richest-self-made": -0.4,
-   "cnbc-lutnick-thats-not-nice-sons-firm": -0.7,
+   "cnbc-lutnick-thats-not-nice-sons-firm": -0.6,
    "cnbc-micron-sold-out-2027-shares-fall": 0.5,
    "cnbc-microsoft-amazon-join-accord": 0.1,
    "cnbc-nvidia-neoclouds-vet-customers-customers": -0.7,
-   "cnbc-openai-retail-investor-relations-ipo": -0.9,
-   "cnbc-sp500-second-biggest-gain-chips": 1.4,
-   "cyberscoop-candiru-vibecoded-wechat-exploit": -1.9,
+   "cnbc-openai-retail-investor-relations-ipo": -0.7,
+   "cnbc-sp500-second-biggest-gain-chips": 1.3,
+   "cyberscoop-candiru-vibecoded-wechat-exploit": -1.8,
    "cyberscoop-microsoft-pqc-2027-ai-threat": 0.3,
-   "d1-russia-ai-recruiting-chatbots-humans": -1.0,
-   "decrypt-astra-passcodes-lipreading": -0.3,
-   "decrypt-drake-devastating-attack-bitcoin-crypto": -2.4,
+   "d1-russia-ai-recruiting-chatbots-humans": -0.9,
+   "decrypt-drake-devastating-attack-bitcoin-crypto": -2.3,
    "doj-ftc-reverse-acquihire-hsr": -0.4,
    "edaily-lutnick-trade-team-deepseek-cxmt": 0.1,
-   "epoch-astra-six-erdos-unsolved": -0.7,
-   "epoch-distillation-kimi-glm-claude": 1.3,
-   "fortune-lutnick-chip-gps-bricks-china": 1.6,
+   "epoch-astra-six-erdos-unsolved": -0.6,
+   "epoch-distillation-kimi-glm-claude": 1.2,
+   "fortune-lutnick-chip-gps-bricks-china": 1.5,
    "fortune-openai-cut-pause-from-report": 1.4,
-   "fortune-openai-pause-never-enforced-hf": -5.4,
+   "fortune-openai-pause-never-enforced-hf": -5.2,
    "fortune-xai-engineer-grok-safety-fired": 0.1,
-   "gizmodo-astra-shredded-epstein-files": -3.1,
+   "gizmodo-astra-shredded-epstein-files": -2.9,
    "google-gemini-helium": 0.3,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": 8.4,
-   "hill-dc-blackouts-data-centers-summer": 0.7,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 9.2,
+   "hill-dc-blackouts-data-centers-summer": 0.6,
    "hill-hassan-burgum-data-centers-public-lands": 0.4,
    "latimes-chatgpt-rihanna-shooting-tesla-advice": 2.5,
    "nbc-lutnick-rule-disable-diverted-chips": -0.1,
    "nbc-tech-stocks-15t-lutnick-unlikely": 0.9,
-   "nyt-faa-ai-take-over-air-traffic": 7.0,
+   "nyt-faa-ai-take-over-air-traffic": 7.1,
    "nyt-nvidia-board-letter-huang-back": 0.1,
-   "openai-gpt-live-gore-screams": 3.5,
+   "openai-gpt-live-gore-screams": 3.6,
    "pa-ag-characterai-sale-kids-chats": 0.9,
-   "quanta-anthropic-proofs-scrambled-names": -4.1,
+   "quanta-anthropic-proofs-scrambled-names": -3.5,
    "tc-ex-researchers-anthropic-duct-tape": -0.1,
    "tc-mistral-nano-flash5-china-open": -0.6,
-   "tc-nvidia-board-summoned-testify": -0.1,
-   "tc-openai-gpt-live-video": 0.3,
-   "tc-tesla-cybercab-crash-round-rock": -1.6,
-   "tc-thinking-machines-inkling-interaction": -3.3,
+   "tc-openai-gpt-live-video": 0.2,
+   "tc-tesla-cybercab-crash-round-rock": -1.4,
+   "tc-thinking-machines-inkling-interaction": -2.8,
    "thr-censori-robot-names-kanye-album": 0.4,
-   "wired-anthropic-100m-claude-biology-conjectures": -2.4,
-   "wsj-banks-ai-cyberattacks-china": -11.9
+   "wired-anthropic-100m-claude-biology-conjectures": -2.3,
+   "wsj-banks-ai-cyberattacks-china": -11.5
   }
  },
  "state": {
@@ -2388,7 +2375,7 @@
    ]
   },
   "crypto": {
-   "asOf": "23:13 ET",
+   "asOf": "23:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
@@ -2407,7 +2394,7 @@
    ]
   },
   "deals": {
-   "asOf": "Dec 18",
+   "asOf": "Dec 19",
    "total": "$1.48 trillion",
    "count": 31,
    "since": "Jan 6",
@@ -2465,7 +2452,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Dec 18",
+   "asOf": "Dec 19",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -2510,7 +2497,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "23:13 ET",
+   "asOf": "23:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2556,5 +2543,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-19T05:18:00Z"
+ "next": "2026-12-19T06:18:00Z"
 }
