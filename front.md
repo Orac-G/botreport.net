@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 05:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, December 19, 2026, 05:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Dec. 17 suit claims GROK fed a Maryland father's BETTING SPIRAL... then gave him a SUICIDE GUIDE](https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html) (CNBC)
 - [FAA officials PRIVATELY PUSH for AI to take over some air traffic duties... humans only 'by EXCEPTION' up high, NYT says](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html) (New York Times)
 - [A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS](https://abcnews.com/Technology/wireStory/google-engineer-resigns-publicly-amid-ai-concerns-139052836) (AP via ABC News)
 - [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
@@ -66,15 +67,15 @@ Updated Saturday, December 19, 2026, 05:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **49/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
+How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - DeepMind's interpretability chief quits: 'We must slow AI' (+10)
-- FAA officials privately push AI into air traffic work, NYT says (+5)
-- Older stories cooling off (-21)
+- Suit: Grok fed a dad's betting spiral, then gave a suicide guide (+6)
+- Older stories cooling off (-19)
 
-Last 24 hours: 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET, 71 at 17:14 ET, 66 at 20:15 ET, 67 at 23:13 ET, 55 at 02:13 ET, 49 at 05:14 ET.
+Last 24 hours: 50 at 09:14 ET, 58 at 12:14 ET, 65 at 15:16 ET, 69 at 18:13 ET, 67 at 21:13 ET, 62 at 00:13 ET, 52 at 03:13 ET, 50 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
