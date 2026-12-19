@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, December 19, 2026, 16:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [OpenAI's own study: its researchers got just 51% right on what CODEX DECIDED for them...](https://openai.com/index/human-oversight-of-ai-research/) (OpenAI)
 - [Nathan Lambert: Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) (Interconnects · Opinion)
 - [Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakthrough of the Year... even as many proofs sit UNVERIFIED](https://www.science.org/content/article/breakthrough-2026) (Science)
 - [Azeem Azhar: 🔮 AI in science: oracle or telescope?](https://www.exponentialview.co/p/fourth-era-science-ai) (Exponential View · Opinion)
@@ -55,10 +56,7 @@ Updated Saturday, December 19, 2026, 16:13 ET. Every headline links to the origi
 - [Sworn statements claim OpenAI CUT its failed test pause from its PUBLIC Hugging Face hack report... and a research lead called some safety protocols 'THEATER'](https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements) (Fortune)
 - [OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors](https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/) (Fortune · Analysis)
 - [Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS](https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12) (Business Insider)
-- [Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without consent, Guardian says... rights groups say it calls HUNDREDS of minors adults](https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification) (The Guardian)
 - [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
-- [Ex-xAI engineer says he warned Grok could help build BIOWEAPONS... and was FIRED the week he was due to present his safety findings](https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/) (Fortune)
-- [AI-SUPERCHARGED hacks hit U.S. banks... megabanks suspect operatives tied to CHINA and other states, WSJ says](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930) (Wall Street Journal)
 
 ## Quote of the Day
 
@@ -67,15 +65,15 @@ Updated Saturday, December 19, 2026, 16:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 26 in 24 hours.**
+How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 30 in 24 hours.**
 
 What moved it:
 
-- Epic's Sweeney: Anthropic's limits 'not a safety feature' (+19)
-- Science's Breakthrough of the Year: AI TAKES OVER MATH (+3)
-- Older stories cooling off (-48)
+- OpenAI's researchers got just 51% right on what CODEX DECIDED (+11)
+- Epic's Sweeney: Anthropic's limits 'not a safety feature' (+10)
+- Older stories cooling off (-51)
 
-Last 24 hours: 67 at 16:13 ET, 71 at 19:13 ET, 67 at 22:14 ET, 59 at 01:13 ET, 52 at 04:13 ET, 48 at 07:13 ET, 42 at 10:13 ET, 40 at 13:14 ET, 41 at 16:13 ET.
+Last 24 hours: 66 at 20:15 ET, 67 at 23:13 ET, 55 at 02:13 ET, 49 at 05:14 ET, 45 at 08:13 ET, 39 at 11:13 ET, 45 at 14:16 ET, 41 at 17:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
