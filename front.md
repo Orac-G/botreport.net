@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -69,7 +69,7 @@ Updated Saturday, December 19, 2026, 02:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **52/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
@@ -77,7 +77,7 @@ What moved it:
 - FAA officials privately push AI into air traffic work, NYT says (+6)
 - Older stories cooling off (-19)
 
-Last 24 hours: 58 at 02:13 ET, 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET, 71 at 17:14 ET, 66 at 20:15 ET, 67 at 23:13 ET, 55 at 02:13 ET.
+Last 24 hours: 53 at 06:13 ET, 50 at 09:14 ET, 58 at 12:14 ET, 65 at 15:16 ET, 69 at 18:13 ET, 67 at 21:13 ET, 62 at 00:13 ET, 52 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
