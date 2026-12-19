@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, December 19, 2026, 12:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakthrough of the Year... even as many proofs sit UNVERIFIED](https://www.science.org/content/article/breakthrough-2026) (Science)
 - [Axios counts about TWO DOZEN senior safety and ethics leaders who have LEFT top US AI labs since June... the 'AI CHERNOBYL' exodus](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain) (Axios)
 - [Azeem Azhar: 🔮 AI in science: oracle or telescope?](https://www.exponentialview.co/p/fourth-era-science-ai) (Exponential View · Opinion)
 - [China's foreign minister WARNS against an UNCHECKED AI race... wants INTERNATIONAL SAFEGUARDS](https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition) (Bloomberg)
@@ -50,7 +51,6 @@ Updated Saturday, December 19, 2026, 12:13 ET. Every headline links to the origi
 - [Google says budget model Gemini HELIUM matches month-old Hydrogen... on 40% FEWER tokens](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) (Google · Company claim)
 - [Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html) (CNBC)
 - [ChatGPT can now SEE while it talks: OpenAI's GPT-Live-1.2 takes LIVE VIDEO through your phone camera](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) (TechCrunch)
-- [Speaker Johnson on Huang's ADDITIONAL AFFAIRS with foreign nationals: 'ALARMING'... 'of GREAT CONCERN'](https://thehill.com/homenews/house/6290067-mike-johnson-nvidia-jensen-huang-extramarital-affairs-criticism/) (The Hill)
 - [Sworn statements claim OpenAI CUT its failed test pause from its PUBLIC Hugging Face hack report... and a research lead called some safety protocols 'THEATER'](https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements) (Fortune)
 - [OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors](https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/) (Fortune · Analysis)
 - [Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS](https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12) (Business Insider)
@@ -69,15 +69,15 @@ Updated Saturday, December 19, 2026, 12:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **37/100, Restless (level 2 of 5), down 21 in 24 hours.**
+How nervous should humanity be about AI today? **40/100, Uneasy (level 3 of 5), down 15 in 24 hours.**
 
 What moved it:
 
 - DeepMind's interpretability chief quits: 'We must slow AI' (+10)
-- TWO DOZEN safety leaders have left top AI labs since June (+4)
-- Older stories cooling off (-35)
+- Science's Breakthrough of the Year: AI TAKES OVER MATH (+7)
+- Older stories cooling off (-32)
 
-Last 24 hours: 58 at 12:14 ET, 65 at 15:16 ET, 69 at 18:13 ET, 67 at 21:13 ET, 62 at 00:13 ET, 52 at 03:13 ET, 50 at 06:13 ET, 42 at 09:13 ET, 37 at 12:13 ET.
+Last 24 hours: 67 at 16:13 ET, 71 at 19:13 ET, 67 at 22:14 ET, 59 at 01:13 ET, 52 at 04:13 ET, 48 at 07:13 ET, 42 at 10:13 ET, 40 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
