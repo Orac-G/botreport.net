@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 05:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,14 +10,13 @@ Updated Saturday, December 19, 2026, 04:13 ET. Every headline links to the origi
 
 ## Top stories
 
+- [US blacklists 10 TAIWAN firms accused of diverting chips to 'SUPERINTELLIGENCE' work...](https://focustaiwan.tw/business/202612190006) (Focus Taiwan)
 - [Anthropic CLOSES ABOVE $2 TRILLION for the first time... shares up 12% on a SIX-DAY RUN](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html) (CNBC)
 - [Grid operator warns it may CUT DATA CENTERS' POWER to spare DC ROLLING BLACKOUTS next summer](https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland/) (The Hill)
 - [ChatGPT REFUSED Rihanna's address but gave her accused shooter GUN-BATTLE TIPS, jury records say](https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records) (Los Angeles Times)
-- [Nvidia's board tells Congress it HAD TO bring Huang back... and details TRUMP TEAM talks, NYT says](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) (New York Times)
 
 ## All stories (newest first)
 
-- [US blacklists 10 TAIWAN firms accused of diverting chips to 'SUPERINTELLIGENCE' work... Taipei vows to comb their export records](https://focustaiwan.tw/business/202612190006) (Focus Taiwan)
 - [FAA officials PRIVATELY PUSH for AI to take over some air traffic duties... humans only 'by EXCEPTION' up high, NYT says](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html) (New York Times)
 - [A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS](https://abcnews.com/Technology/wireStory/google-engineer-resigns-publicly-amid-ai-concerns-139052836) (AP via ABC News)
 - [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
@@ -41,6 +40,7 @@ Updated Saturday, December 19, 2026, 04:13 ET. Every headline links to the origi
 - [Micron's memory is SOLD OUT through 2027... and the stock SINKS ABOUT 8% anyway](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html) (CNBC)
 - [Timothy B. Lee: The rapid pace of AI progress is a little bit illusory](https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is) (Understanding AI · Opinion)
 - [A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (CNBC)
+- [Nvidia's board tells Congress it HAD TO bring Huang back... and details TRUMP TEAM talks, NYT says](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) (New York Times)
 - [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
 - [Google says budget model Gemini HELIUM matches month-old Hydrogen... on 40% FEWER tokens](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) (Google · Company claim)
 - [Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html) (CNBC)
@@ -51,11 +51,8 @@ Updated Saturday, December 19, 2026, 04:13 ET. Every headline links to the origi
 - [OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors](https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/) (Fortune · Analysis)
 - [Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS](https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12) (Business Insider)
 - [Anthropic's British staff averaged £1.2 MILLION in pay in 2025, Bloomberg says... MORE THAN DOUBLE the year before](https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay) (Bloomberg)
-- [Defense bill's FAILURE strands Congress's CHIP-SMUGGLING crackdown... House to try again MONDAY](https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure) (Semafor)
 - [Britain tested its AI age checker on CHILD REFUGEES' PHOTOS without consent, Guardian says... rights groups say it calls HUNDREDS of minors adults](https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification) (The Guardian)
 - [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
-- [China's market regulator gives robots an ID NUMBER: a 20-CHARACTER CODE for every machine, from February](https://www.ecns.cn/cns-wire/2026-12-17/detail-ihfnzsym3214387.shtml) (China News Service)
-- [Lutnick points at BESSENT'S TRADE TEAM: it blocked blacklisting DEEPSEEK and memory giant CXMT... to keep 'stability' with China](https://en.edaily.co.kr/news/eda202612185015/) (E-Daily)
 - [Ex-xAI engineer says he warned Grok could help build BIOWEAPONS... and was FIRED the week he was due to present his safety findings](https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/) (Fortune)
 - [AI-SUPERCHARGED hacks hit U.S. banks... megabanks suspect operatives tied to CHINA and other states, WSJ says](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930) (Wall Street Journal)
 - [Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
@@ -69,15 +66,15 @@ Updated Saturday, December 19, 2026, 04:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **52/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **49/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
 
 What moved it:
 
 - DeepMind's interpretability chief quits: 'We must slow AI' (+10)
-- US blacklists 10 Taiwan firms over chips for 'superintelligence' (+6)
-- Older stories cooling off (-18)
+- FAA officials privately push AI into air traffic work, NYT says (+5)
+- Older stories cooling off (-21)
 
-Last 24 hours: 54 at 04:14 ET, 50 at 07:15 ET, 46 at 10:14 ET, 55 at 13:14 ET, 67 at 16:13 ET, 71 at 19:13 ET, 67 at 22:14 ET, 59 at 01:13 ET, 52 at 04:13 ET.
+Last 24 hours: 55 at 05:15 ET, 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET, 71 at 17:14 ET, 66 at 20:15 ET, 67 at 23:13 ET, 55 at 02:13 ET, 49 at 05:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
