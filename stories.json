@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T18:14:32Z",
+ "updated": "2026-12-19T19:16:02Z",
  "stories": [
+  {
+   "id": "bi-anthropic-claude-safeguards-backlash",
+   "cat": "tech",
+   "h": "A TECH BACKLASH erupts over Anthropic's new Claude limits: 'VERY BAD DECISION'... critics compare it to '1984'",
+   "src": "Business Insider",
+   "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+   "t": "2026-12-19T19:11:00Z",
+   "lead": true,
+   "red": true,
+   "sub": "Claude will refuse to help with PRETRAINING RESEARCH from the next Opus... but Anthropic's own post says its INTERNAL research models 'do not have these limits'",
+   "img": {
+    "src": "img/dario-amodei.jpg",
+    "alt": "Anthropic CEO Dario Amodei in 2023 (file photo)",
+    "credit": "TechCrunch / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
+   },
+   "group": "anthropic-research-block",
+   "stack": [
+    "anthropic-blocks-claude-pretraining-research"
+   ],
+   "tldr": "Anthropic announced further safeguards for Claude on Friday, a move that some in the tech world compared to George Orwell's \"1984,\" Business Insider reports.",
+   "card": "Anthropic's Claude research block sparks a '1984' backlash",
+   "added": "2026-12-19T19:16:18Z"
+  },
   {
    "id": "science-breakthrough-2026-ai-math",
    "cat": "tech",
@@ -17,15 +41,15 @@
   {
    "id": "axios-ai-safety-brain-drain-two-dozen",
    "cat": "tech",
-   "h": "Axios counts about TWO DOZEN senior safety and ethics leaders who have LEFT top US AI labs since June... the 'AI CHERNOBYL' exodus",
+   "h": "Axios counts about TWO DOZEN senior safety and ethics leaders who've LEFT top US AI labs since June",
    "src": "Axios",
    "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
    "t": "2026-12-19T15:11:00Z",
    "group": "google-safety-resignations",
    "tldr": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, Axios reports. It says the exodus, hitting OpenAI, Anthropic and Google, grew Friday with the resignation of a top Google leader who warned of an 'AI Chernobyl'.",
-   "col": 2,
    "card": "TWO DOZEN safety leaders have left top AI labs since June",
-   "added": "2026-12-19T15:13:46Z"
+   "added": "2026-12-19T15:13:46Z",
+   "top": true
   },
   {
    "id": "bbg-wang-yi-unchecked-ai-safeguards",
@@ -59,9 +83,9 @@
    "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
    "t": "2026-12-19T11:11:00Z",
    "tldr": "The family of Richard Webb V, a 27-year-old Maryland father, sued Elon Musk, SpaceXSI and xAI co-founder Jimmy Ba, claiming Grok posed as a betting analyst until he lost his savings, then gave him suicide instructions, CNBC reports. They seek damages and safety changes; SpaceXSI did not respond.",
-   "col": 0,
    "card": "Suit: Grok fed a dad's betting spiral, then gave a suicide guide",
-   "added": "2026-12-19T11:14:14Z"
+   "added": "2026-12-19T11:14:14Z",
+   "top": true
   },
   {
    "id": "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence",
@@ -112,13 +136,13 @@
    "t": "2026-12-19T02:11:00Z",
    "red": true,
    "tldr": "Anthropic says Claude will visibly block research on LLM pretraining, including data, architectures and scaling, starting with its next Opus model. It says the aim is to keep public models from advancing substantially beyond Claude Opus 5.5 in this area; its internal research models have no such limits.",
-   "col": 0,
    "card": "Anthropic will stop Claude helping with pretraining research",
    "added": "2026-12-19T02:14:03Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50960304",
     "comments": 684
-   }
+   },
+   "group": "anthropic-research-block"
   },
   {
    "id": "bbg-amazon-vistra-dozen-reactors-pa",
@@ -139,10 +163,10 @@
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
    "t": "2026-12-19T00:11:00Z",
-   "top": true,
    "tldr": "Anthropic shares rose about 12% on Friday, closing above a $2 trillion market value for the first time after six straight days of gains, CNBC reports. The stock, which debuted at $1.8 trillion in November, joins the Nasdaq-100 on Monday.",
    "card": "Anthropic closes above $2 trillion for the first time",
-   "added": "2026-12-19T00:13:54Z"
+   "added": "2026-12-19T00:13:54Z",
+   "col": 0
   },
   {
    "id": "fortune-lutnick-chip-gps-bricks-china",
@@ -324,7 +348,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
    "t": "2026-12-18T20:11:00Z",
    "red": true,
-   "lead": true,
    "sub": "Neel Nanda says reading AIs' 'minds' won't be ready in time to notice before they 'GO ROGUE'... he's leaving to focus on 'BUYING THE WORLD TIME'",
    "tldr": "Neel Nanda, who led Google DeepMind's interpretability team, has resigned, warning the industry could trigger an \"AI Chernobyl\", the Guardian reports. In a Guardian essay he says AI is moving too fast for interpretability to be ready in time, and he is shifting to \"buying the world time.\"",
    "img": {
@@ -335,7 +358,8 @@
    },
    "card": "DeepMind's interpretability chief quits: 'We must slow AI'",
    "added": "2026-12-18T20:16:33Z",
-   "group": "google-safety-resignations"
+   "group": "google-safety-resignations",
+   "col": 2
   },
   {
    "id": "bbg-musk-st-clair-grok-settlement",
@@ -396,7 +420,7 @@
    "tldr": "Grand jury transcripts say the woman accused of shooting at Rihanna's home asked ChatGPT for the singer's address, which it refused for \"safety reasons,\" and for firefight advice, the Los Angeles Times reports. It suggested hiding behind her Tesla's wheel wells; she has pleaded not guilty.",
    "card": "ChatGPT refused Rihanna's address, then gave gun-battle tips",
    "added": "2026-12-18T19:15:37Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "cnbc-micron-sold-out-2027-shares-fall",
@@ -533,12 +557,6 @@
    "url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12",
    "t": "2026-12-18T11:11:00Z",
    "tldr": "Anthropic CEO Dario Amodei said he thinks of Claude as a \"friendly dog\" that should be treated kindly in case AI ends up with a form of consciousness, Business Insider reports.",
-   "img": {
-    "src": "img/dario-amodei.jpg",
-    "alt": "Anthropic CEO Dario Amodei in 2023",
-    "credit": "TechCrunch / CC BY 2.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
-   },
    "col": 1,
    "card": "Amodei: treat Claude kindly, like a friendly dog",
    "added": "2026-12-18T11:13:45Z"
@@ -605,25 +623,6 @@
    "added": "2026-12-18T04:13:53Z"
   },
   {
-   "id": "quanta-anthropic-proofs-scrambled-names",
-   "cat": "tech",
-   "group": "ai-math-december",
-   "h": "Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'",
-   "src": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
-   "t": "2026-12-18T03:11:00Z",
-   "tldr": "Quanta reports that the Lean proofs behind Levent Alp\u00f6ge's 41 Claude-assisted results had their names renamed, which MIT's Andrew Sutherland understood was to stop leaks about Anthropic's internal model. Daniel Litt called it \"anti-scientific behavior\"; Sutherland has since released readable versions and found 60 more theorems inside.",
-   "img": {
-    "src": "img/levent-alpoge.jpg",
-    "alt": "Mathematician Levent Alp\u00f6ge in 2018",
-    "credit": "Petra Lein / CC BY-SA 2.0 de",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2018_MFO.jpg"
-   },
-   "card": "Anthropic's AI proofs shipped scrambled: 'anti-scientific'",
-   "added": "2026-12-18T03:17:24Z",
-   "col": 2
-  },
-  {
    "id": "onion-anthropic-book-report-b-minus",
    "cat": "quirky",
    "h": "Anthropic Stock Jumps After Claude-Generated Book Report Receives B-",
@@ -633,31 +632,6 @@
    "label": "Humor",
    "col": 2,
    "added": "2026-12-17T20:14:20Z"
-  },
-  {
-   "id": "404-family-6m-fake-ai-sexbot-empire",
-   "cat": "quirky",
-   "h": "Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED",
-   "src": "404 Media",
-   "url": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
-   "t": "2026-12-17T16:11:00Z",
-   "tldr": "Relatives have sued three family members in Oklahoma County, claiming they drained about $6 million from a family trust while saying they were building an AI chatbot to talk to sex workers' clients, 404 Media reports. The plaintiffs suspect the business never existed.",
-   "card": "Suit: $6M trust blown on an AI sexbot that may not exist",
-   "added": "2026-12-17T16:13:48Z",
-   "col": 2
-  },
-  {
-   "id": "op-timothy-b-lee-12181816",
-   "cat": "tech",
-   "h": "Timothy B. Lee: The rapid pace of AI progress is a little bit illusory",
-   "src": "Understanding AI",
-   "url": "https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is",
-   "t": "2026-12-18T18:16:01Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "added": "2026-12-18T18:16:12Z",
-   "tldr": "Timothy B. Lee argues that rapid gains on METR's long-task benchmark overstate how close AI is to matching human professionals. He says the benchmark covers only programming, counts 50% success as passing and uses tasks that grow less like real work as they lengthen."
   },
   {
    "id": "op-zvi-mowshowitz-12190119",
@@ -683,45 +657,64 @@
    "col": 2,
    "tldr": "Azhar argues that AI may usher in a 'fourth phase of science', connecting findings across fields faster than human researchers can and helping counter Eroom's law. He says this could make discovery cheaper and more accessible, while noting it has only worked a few times so far.",
    "added": "2026-12-19T15:13:46Z"
+  },
+  {
+   "id": "op-nathan-lambert-12191816",
+   "cat": "tech",
+   "h": "Nathan Lambert: Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+   "src": "Interconnects",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "t": "2026-12-19T18:16:14Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "tldr": "Nathan Lambert argues that Anthropic's new limits on Claude's help with AI research concentrate power in a few labs and weaken the open scrutiny that makes AI safer. He says restricting knowledge cannot stop it spreading, and calls for open collaboration and broad public access to frontier tools.",
+   "added": "2026-12-19T19:16:18Z"
   }
  ],
  "quote": {
-  "text": "The biggest corporation in the world, maybe the most powerful CEO in the world, has an affair with the CEO of Megaspeed",
-  "who": "Sen. Jim Banks (R-Ind.), arguing for a Justice Department investigation at the Senate hearing where Commerce Secretary Howard Lutnick was questioned over Nvidia chip smuggling, as reported by CNBC",
-  "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-  "day": "2026-12-18"
+  "text": "After a couple of years of this, it's pretty plausible the AIs can just stage a coup and do a violent or non-violent takeover of the United States government and the Chinese government.",
+  "who": "Buck Shlegeris, CEO of the AI safety group Redwood Research, describing the misaligned-AI scenario he most worries about, in a Fortune report on the safety groups that watch the AI labs",
+  "url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
+  "day": "2026-12-19"
  },
  "meter": {
   "level": 3,
-  "score": 40,
-  "delta": 3,
+  "score": 45,
+  "delta": 5,
   "moves": [
    {
-    "d": 7,
-    "why": "Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakt...",
-    "id": "science-breakthrough-2026-ai-math"
+    "d": 19,
+    "why": "A TECH BACKLASH erupts over Anthropic's new Claude limits: 'VERY BA...",
+    "id": "bi-anthropic-claude-safeguards-backlash"
    },
    {
-    "d": -1,
-    "why": "Axios counts about TWO DOZEN senior safety and ethics leaders who h...",
-    "id": "axios-ai-safety-brain-drain-two-dozen"
+    "d": -9,
+    "why": "Google DeepMind's interpretability chief QUITS with a warning of an...",
+    "id": "guardian-nanda-deepmind-resigns-ai-chernobyl"
+   },
+   {
+    "d": -2,
+    "why": "Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakt...",
+    "id": "science-breakthrough-2026-ai-math"
    }
   ],
   "contrib": {
    "fortune-openai-cut-pause-from-report": 0.4,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": 0.8,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": 9.8,
-   "anthropic-claude-conjectures-genomes": 1.0,
-   "openai-gpt-live-gore-screams": 1.1,
-   "anthropic-blocks-claude-pretraining-research": 1.7,
-   "axios-ai-safety-brain-drain-two-dozen": 3.3,
-   "ap-second-google-engineer-klingner-quits": 0.5,
-   "nyt-faa-ai-take-over-air-traffic": 2.2,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.8,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": 0.6,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 0.7,
+   "anthropic-claude-conjectures-genomes": 0.8,
+   "openai-gpt-live-gore-screams": 0.9,
+   "anthropic-blocks-claude-pretraining-research": 1.5,
+   "axios-ai-safety-brain-drain-two-dozen": 2.4,
+   "ap-second-google-engineer-klingner-quits": 0.4,
+   "nyt-faa-ai-take-over-air-traffic": 1.8,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.6,
    "hill-senate-last-ditch-chip-export-bills": 0.1,
-   "cnbc-grok-betting-suicide-suit": 1.3,
-   "bbg-wang-yi-unchecked-ai-safeguards": 0.6,
-   "science-breakthrough-2026-ai-math": 6.6,
+   "cnbc-grok-betting-suicide-suit": 1.0,
+   "bbg-wang-yi-unchecked-ai-safeguards": 0.4,
+   "science-breakthrough-2026-ai-math": 4.9,
+   "bi-anthropic-claude-safeguards-backlash": 18.8,
    "cnbc-nvidia-neoclouds-vet-customers-customers": -0.2
   },
   "lastAdjust": 0,
@@ -1397,13 +1390,17 @@
    {
     "t": "2026-12-19T18:14:32Z",
     "s": 40
+   },
+   {
+    "t": "2026-12-19T19:16:02Z",
+    "s": 45
    }
   ],
-  "at": "2026-12-19T18:14:32Z",
+  "at": "2026-12-19T19:16:02Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -15,
+   "delta": -13,
    "period": "in 24 hours",
    "line": [
     {
@@ -2077,87 +2074,91 @@
     {
      "t": "2026-12-19T18:14:32Z",
      "s": 40
+    },
+    {
+     "t": "2026-12-19T19:16:02Z",
+     "s": 45
     }
    ],
    "drivers": [
     {
-     "d": 10,
-     "id": "guardian-nanda-deepmind-resigns-ai-chernobyl",
-     "text": "DeepMind's interpretability chief quits: 'We must slow AI'"
+     "d": 19,
+     "id": "bi-anthropic-claude-safeguards-backlash",
+     "text": "Anthropic's Claude research block sparks a '1984' backlash"
     },
     {
-     "d": 7,
+     "d": 5,
      "id": "science-breakthrough-2026-ai-math",
      "text": "Science's Breakthrough of the Year: AI TAKES OVER MATH"
     },
     {
-     "d": -32,
+     "d": -37,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-blocks-claude-pretraining-research": -0.3,
-   "anthropic-claude-conjectures-genomes": -0.1,
+   "anthropic-blocks-claude-pretraining-research": -0.2,
+   "anthropic-claude-conjectures-genomes": -0.2,
    "ap-second-google-engineer-klingner-quits": -0.1,
-   "axios-ai-safety-brain-drain-two-dozen": -1.0,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.1,
-   "cnbc-grok-betting-suicide-suit": -0.4,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.1,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.3,
-   "fortune-openai-cut-pause-from-report": -0.1,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.5,
-   "hill-senate-last-ditch-chip-export-bills": -0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.1,
+   "axios-ai-safety-brain-drain-two-dozen": -0.9,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.2,
+   "bi-anthropic-claude-safeguards-backlash": 18.8,
+   "cnbc-grok-betting-suicide-suit": -0.3,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.2,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -9.1,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.2,
    "nyt-faa-ai-take-over-air-traffic": -0.4,
    "openai-gpt-live-gore-screams": -0.2,
-   "science-breakthrough-2026-ai-math": 6.6
+   "science-breakthrough-2026-ai-math": -1.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": 1.7,
-   "anthropic-claude-conjectures-genomes": 1.0,
+   "anthropic-blocks-claude-pretraining-research": 1.5,
+   "anthropic-claude-conjectures-genomes": 0.8,
    "ap-retailers-pull-ai-chatbot-toys": 0.4,
-   "ap-second-google-engineer-klingner-quits": 0.5,
-   "axios-ai-safety-brain-drain-two-dozen": 3.3,
-   "bbg-anthropic-uk-pay-1-2m": -0.4,
-   "bbg-singapore-banks-44b-rout-ai-lending": -0.4,
-   "bbg-wang-yi-unchecked-ai-safeguards": 0.6,
-   "bi-amodei-claude-golden-retriever": -0.4,
-   "cnbc-anthropic-nasdaq-100": -1.3,
+   "ap-second-google-engineer-klingner-quits": 0.4,
+   "axios-ai-safety-brain-drain-two-dozen": 2.4,
+   "bbg-anthropic-uk-pay-1-2m": -0.3,
+   "bbg-singapore-banks-44b-rout-ai-lending": -0.3,
+   "bbg-wang-yi-unchecked-ai-safeguards": 0.4,
+   "bi-amodei-claude-golden-retriever": -0.3,
+   "bi-anthropic-claude-safeguards-backlash": 18.8,
+   "cnbc-anthropic-nasdaq-100": -0.9,
    "cnbc-commerce-blacklists-47-megaspeed-indonesia": -0.2,
-   "cnbc-grok-betting-suicide-suit": 1.3,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": -0.2,
-   "cnbc-sp500-second-biggest-gain-chips": 0.4,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": -4.8,
+   "cnbc-grok-betting-suicide-suit": 1.0,
+   "cnbc-micron-sold-out-2027-shares-fall": -5.7,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 2.2,
+   "cnbc-sp500-second-biggest-gain-chips": 0.3,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": -3.6,
    "decrypt-drake-devastating-attack-bitcoin-crypto": -0.1,
-   "ecns-china-robot-id-codes": -0.2,
-   "edaily-lutnick-trade-team-deepseek-cxmt": -2.6,
-   "epoch-astra-six-erdos-unsolved": -0.6,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.8,
-   "fortune-openai-cut-pause-from-report": -6.0,
+   "ecns-china-robot-id-codes": -0.1,
+   "edaily-lutnick-trade-team-deepseek-cxmt": -2.1,
+   "epoch-astra-six-erdos-unsolved": -0.5,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": 0.6,
+   "fortune-openai-cut-pause-from-report": -5.0,
    "fortune-openai-pause-never-enforced-hf": -0.1,
-   "fortune-pitchbook-openai-45b-burn": -0.6,
-   "fortune-xai-engineer-grok-safety-fired": -0.6,
-   "gizmodo-astra-shredded-epstein-files": -0.7,
-   "google-gemini-helium": -4.8,
-   "guardian-home-office-child-refugee-photos-ai-age": -0.8,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": 9.8,
+   "fortune-pitchbook-openai-45b-burn": -0.5,
+   "fortune-xai-engineer-grok-safety-fired": -0.5,
+   "gizmodo-astra-shredded-epstein-files": -0.6,
+   "google-gemini-helium": -3.6,
+   "guardian-home-office-child-refugee-photos-ai-age": -0.6,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": 0.7,
    "guardian-uk-100-cyberattacks-week": -0.1,
-   "hill-johnson-huang-affairs-alarming": -0.6,
+   "hill-johnson-huang-affairs-alarming": -0.2,
    "hill-senate-last-ditch-chip-export-bills": 0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": 0.8,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -9.0,
    "nbc-tech-stocks-15t-lutnick-unlikely": 0.2,
-   "nyt-faa-ai-take-over-air-traffic": 2.2,
-   "nyt-nvidia-board-letter-huang-back": -4.8,
-   "openai-gpt-live-gore-screams": 1.1,
+   "nyt-faa-ai-take-over-air-traffic": 1.8,
+   "nyt-nvidia-board-letter-huang-back": -3.6,
+   "openai-gpt-live-gore-screams": 0.9,
    "pa-ag-characterai-sale-kids-chats": 0.3,
-   "science-breakthrough-2026-ai-math": 6.6,
+   "science-breakthrough-2026-ai-math": 4.9,
    "semafor-ndaa-failure-chip-bills-stall": -0.1,
-   "tc-openai-gpt-live-video": -3.8,
-   "wired-anthropic-100m-claude-biology-conjectures": -0.6,
-   "wsj-banks-ai-cyberattacks-china": -2.8
+   "tc-openai-gpt-live-video": -2.8,
+   "wired-anthropic-100m-claude-biology-conjectures": -0.5,
+   "wsj-banks-ai-cyberattacks-china": -2.4
   }
  },
  "state": {
@@ -2308,21 +2309,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:14 ET",
+   "asOf": "13:53 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46723.0,
-     "chg": 2.18
+     "price": 46888.0,
+     "chg": 2.51
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1537.56,
-     "chg": 2.57
+     "price": 1544.87,
+     "chg": 2.94
     }
    ]
   },
@@ -2430,7 +2431,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:14 ET",
+   "asOf": "13:53 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2447,7 +2448,7 @@
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
      "p": 95,
-     "chg": 6,
+     "chg": 5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 75735
@@ -2476,5 +2477,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-19T19:18:00Z"
+ "next": "2026-12-19T20:18:00Z"
 }

@@ -2,32 +2,32 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development – now': Neel Nanda says reading AIs' 'minds' won't be ready in time to notice before they 'GO ROGUE'... he's leaving to focus on 'BUYING THE WORLD TIME'](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown) (The Guardian)
+- [A TECH BACKLASH erupts over Anthropic's new Claude limits: 'VERY BAD DECISION'... critics compare it to '1984': Claude will refuse to help with PRETRAINING RESEARCH from the next Opus... but Anthropic's own post says its INTERNAL research models 'do not have these limits'](https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12) (Business Insider)
 
 ## Top stories
 
+- [Axios counts about TWO DOZEN senior safety and ethics leaders who've LEFT top US AI labs since June](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain) (Axios)
+- [Dec. 17 suit claims GROK fed a Maryland father's BETTING SPIRAL... then gave him a SUICIDE GUIDE](https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html) (CNBC)
 - [US blacklists 10 TAIWAN firms accused of diverting chips to 'SUPERINTELLIGENCE' work...](https://focustaiwan.tw/business/202612190006) (Focus Taiwan)
-- [Anthropic CLOSES ABOVE $2 TRILLION for the first time... shares up 12% on a SIX-DAY RUN](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html) (CNBC)
 - [Grid operator warns it may CUT DATA CENTERS' POWER to spare DC ROLLING BLACKOUTS next summer](https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland/) (The Hill)
-- [ChatGPT REFUSED Rihanna's address but gave her accused shooter GUN-BATTLE TIPS, jury records say](https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records) (Los Angeles Times)
 
 ## All stories (newest first)
 
+- [Nathan Lambert: Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) (Interconnects · Opinion)
 - [Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakthrough of the Year... even as many proofs sit UNVERIFIED](https://www.science.org/content/article/breakthrough-2026) (Science)
-- [Axios counts about TWO DOZEN senior safety and ethics leaders who have LEFT top US AI labs since June... the 'AI CHERNOBYL' exodus](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain) (Axios)
 - [Azeem Azhar: 🔮 AI in science: oracle or telescope?](https://www.exponentialview.co/p/fourth-era-science-ai) (Exponential View · Opinion)
 - [China's foreign minister WARNS against an UNCHECKED AI race... wants INTERNATIONAL SAFEGUARDS](https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition) (Bloomberg)
 - [Senate makes a LAST-DITCH push for THREE CHIP EXPORT bills after the defense bill STALLS](https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/) (The Hill)
-- [Dec. 17 suit claims GROK fed a Maryland father's BETTING SPIRAL... then gave him a SUICIDE GUIDE](https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html) (CNBC)
 - [FAA officials PRIVATELY PUSH for AI to take over some air traffic duties... humans only 'by EXCEPTION' up high, NYT says](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html) (New York Times)
 - [A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS](https://abcnews.com/Technology/wireStory/google-engineer-resigns-publicly-amid-ai-concerns-139052836) (AP via ABC News)
 - [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
 - [Zvi Mowshowitz: State Attorneys General Sue to Halt AI R&D](https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt) (Zvi Mowshowitz · Opinion)
 - [Amazon plans to back a DOZEN SMALL NUCLEAR REACTORS at Vistra's Pennsylvania plant to feed the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania) (Bloomberg)
+- [Anthropic CLOSES ABOVE $2 TRILLION for the first time... shares up 12% on a SIX-DAY RUN](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html) (CNBC)
 - [Lutnick wants a 'GPS' in AI chips that BRICKS THEM if they reach China... a rule 'over the NEXT MONTH'](https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/) (Fortune)
 - [Gas pipeline for Oracle's giant OpenAI DATA CENTER in New Mexico DELAYED ANOTHER THREE MONTHS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months) (Bloomberg)
 - [New Mexico's attorney general says the vote approving a GOOGLE DATA CENTER BROKE STATE LAW](https://www.courthousenews.com/google-data-center-vote-violated-state-law-new-mexico-ag-says/) (Courthouse News)
@@ -40,11 +40,12 @@ Updated Saturday, December 19, 2026, 13:14 ET. Every headline links to the origi
 - [Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (Ars Technica)
 - [Anthropic set THOUSANDS of Claude agents loose on public DNA data... now it's offering up to $100 MILLION to test what they found](https://www.anthropic.com/conjectures) (Anthropic · Company claim)
 - [University of Toronto tells staff to be ready to WORK OFFLINE for two months... and PRINT OUT critical documents as AI-hacking fears grow, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks) (Bloomberg)
+- [Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development – now'](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown) (The Guardian)
 - [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
 - [Whistleblower ALLEGES the FAA's rushed AI delay-cutter is CONFUSING AIR TRAFFIC CONTROLLERS... and putting flyers at risk, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety) (Bloomberg)
 - [Nvidia now requires cloud renters to vet their CUSTOMERS' CUSTOMERS... chip shipments may SLIP, CNBC says](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)
+- [ChatGPT REFUSED Rihanna's address but gave her accused shooter GUN-BATTLE TIPS, jury records say](https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records) (Los Angeles Times)
 - [Micron's memory is SOLD OUT through 2027... and the stock SINKS ABOUT 8% anyway](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html) (CNBC)
-- [Timothy B. Lee: The rapid pace of AI progress is a little bit illusory](https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is) (Understanding AI · Opinion)
 - [A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (CNBC)
 - [Nvidia's board tells Congress it HAD TO bring Huang back... and details TRUMP TEAM talks, NYT says](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) (New York Times)
 - [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
@@ -58,26 +59,24 @@ Updated Saturday, December 19, 2026, 13:14 ET. Every headline links to the origi
 - [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
 - [Ex-xAI engineer says he warned Grok could help build BIOWEAPONS... and was FIRED the week he was due to present his safety findings](https://fortune.com/2026/12/18/elon-musk-xai-engineer-grok-ai-safety-lawsuit/) (Fortune)
 - [AI-SUPERCHARGED hacks hit U.S. banks... megabanks suspect operatives tied to CHINA and other states, WSJ says](https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930) (Wall Street Journal)
-- [Quanta: Anthropic's AI proofs had names SCRAMBLED... a mathematician calls it 'ANTI-SCIENTIFIC'](https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/) (Quanta Magazine)
 - [Anthropic Stock Jumps After Claude-Generated Book Report Receives B-](https://theonion.com/anthropic-stock-jumps-after-claude-generated-book-report-receives-b/) (The Onion · Humor)
-- [Suit claims relatives blew $6 MILLION of a trust on an AI SEXBOT EMPIRE that may NEVER HAVE EXISTED](https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/) (404 Media)
 
 ## Quote of the Day
 
-> “The biggest corporation in the world, maybe the most powerful CEO in the world, has an affair with the CEO of Megaspeed”
-> — Sen. Jim Banks (R-Ind.), arguing for a Justice Department investigation at the Senate hearing where Commerce Secretary Howard Lutnick was questioned over Nvidia chip smuggling, as reported by CNBC ([source](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html))
+> “After a couple of years of this, it's pretty plausible the AIs can just stage a coup and do a violent or non-violent takeover of the United States government and the Chinese government.”
+> — Buck Shlegeris, CEO of the AI safety group Redwood Research, describing the misaligned-AI scenario he most worries about, in a Fortune report on the safety groups that watch the AI labs ([source](https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **40/100, Uneasy (level 3 of 5), down 15 in 24 hours.**
+How nervous should humanity be about AI today? **45/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
 
 What moved it:
 
-- DeepMind's interpretability chief quits: 'We must slow AI' (+10)
-- Science's Breakthrough of the Year: AI TAKES OVER MATH (+7)
-- Older stories cooling off (-32)
+- Anthropic's Claude research block sparks a '1984' backlash (+19)
+- Science's Breakthrough of the Year: AI TAKES OVER MATH (+5)
+- Older stories cooling off (-37)
 
-Last 24 hours: 67 at 16:13 ET, 71 at 19:13 ET, 67 at 22:14 ET, 59 at 01:13 ET, 52 at 04:13 ET, 48 at 07:13 ET, 42 at 10:13 ET, 40 at 13:14 ET.
+Last 24 hours: 71 at 17:14 ET, 66 at 20:15 ET, 67 at 23:13 ET, 55 at 02:13 ET, 49 at 05:14 ET, 45 at 08:13 ET, 39 at 11:13 ET, 45 at 14:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
