@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 07:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -69,15 +69,15 @@ Updated Saturday, December 19, 2026, 07:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **48/100, Uneasy (level 3 of 5), down 2 in 24 hours.**
+How nervous should humanity be about AI today? **45/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - DeepMind's interpretability chief quits: 'We must slow AI' (+10)
-- Suit: Grok fed a dad's betting spiral, then gave a suicide guide (+5)
+- Suit: Grok fed a dad's betting spiral, then gave a suicide guide (+4)
 - Older stories cooling off (-17)
 
-Last 24 hours: 50 at 07:15 ET, 46 at 10:14 ET, 55 at 13:14 ET, 67 at 16:13 ET, 71 at 19:13 ET, 67 at 22:14 ET, 59 at 01:13 ET, 52 at 04:13 ET, 48 at 07:13 ET.
+Last 24 hours: 48 at 08:13 ET, 49 at 11:13 ET, 58 at 14:15 ET, 71 at 17:14 ET, 66 at 20:15 ET, 67 at 23:13 ET, 55 at 02:13 ET, 49 at 05:14 ET, 45 at 08:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
