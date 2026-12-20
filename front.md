@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 04:12 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -69,15 +69,15 @@ Updated Sunday, December 20, 2026, 04:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **38/100, Restless (level 2 of 5), down 14 in 24 hours.**
+How nervous should humanity be about AI today? **36/100, Restless (level 2 of 5), down 13 in 24 hours.**
 
 What moved it:
 
 - OpenAI's AI claims HALF a Millennium Prize problem (+16)
-- Central bankers: keep cash handy, AI hacks mean OUTAGES (+4)
-- Older stories cooling off (-34)
+- Central bankers: keep cash handy, AI hacks mean OUTAGES (+3)
+- Older stories cooling off (-32)
 
-Last 24 hours: 52 at 04:13 ET, 48 at 07:13 ET, 42 at 10:13 ET, 40 at 13:14 ET, 41 at 16:13 ET, 44 at 19:13 ET, 55 at 22:14 ET, 46 at 01:13 ET, 38 at 04:12 ET.
+Last 24 hours: 49 at 05:14 ET, 45 at 08:13 ET, 39 at 11:13 ET, 45 at 14:16 ET, 41 at 17:14 ET, 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
