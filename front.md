@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 21:17 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [TECH BACKLASH over Anthropic's Claude research block... Epic's Sweeney: 'ABSOLUTELY NOT a safety feature': Claude will refuse to help with PRETRAINING RESEARCH from the next Opus... but Anthropic's own post says its INTERNAL research models 'do not have these limits'](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (TechCrunch)
+- [OpenAI's machine now claims HALF of a MILLENNIUM PRIZE problem... an 896-PAGE proof of the BIRCH AND SWINNERTON-DYER rank conjecture: Posted to OpenAI's GitHub math repository as its Dec. 19 batch, from an unnamed internal model: the rank of every elliptic curve over the rationals equals the order of vanishing of its L-function... the leading coefficient stays open, and no outside mathematician has checked it yet](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026) (OpenAI (preprint) · Preprint)
 
 ## Top stories
 
@@ -17,8 +17,10 @@ Updated Saturday, December 19, 2026, 20:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Scott Aaronson: Dispatches](https://scottaaronson.blog/?p=10506) (Shtetl-Optimized · Opinion)
 - [Fans got a LEAKED GTA VI build running on PC with help from CLAUDE... one ran up $2,026 IN 12 HOURS](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html) (CNBC)
 - [Central bankers now tell people to KEEP CASH HANDY... as AI-fueled hacks hit banks: 'There are going to be OUTAGES'](https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/) (Fortune)
+- [TECH BACKLASH over Anthropic's Claude research block... Epic's Sweeney: 'ABSOLUTELY NOT a safety feature'](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (TechCrunch)
 - [Nathan Lambert: Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) (Interconnects · Opinion)
 - [Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakthrough of the Year... even as many proofs sit UNVERIFIED](https://www.science.org/content/article/breakthrough-2026) (Science)
 - [Azeem Azhar: 🔮 AI in science: oracle or telescope?](https://www.exponentialview.co/p/fourth-era-science-ai) (Exponential View · Opinion)
@@ -27,7 +29,6 @@ Updated Saturday, December 19, 2026, 20:13 ET. Every headline links to the origi
 - [FAA officials PRIVATELY PUSH for AI to take over some air traffic duties, NYT says](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html) (New York Times)
 - [A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS](https://abcnews.com/Technology/wireStory/google-engineer-resigns-publicly-amid-ai-concerns-139052836) (AP via ABC News)
 - [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
-- [Zvi Mowshowitz: State Attorneys General Sue to Halt AI R&D](https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt) (Zvi Mowshowitz · Opinion)
 - [Amazon plans to back a DOZEN SMALL NUCLEAR REACTORS at Vistra's Pennsylvania plant to feed the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania) (Bloomberg)
 - [Anthropic CLOSES ABOVE $2 TRILLION for the first time... shares up 12% on a SIX-DAY RUN](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html) (CNBC)
 - [Lutnick wants a 'GPS' in AI chips that BRICKS THEM if they reach China... a rule 'over the NEXT MONTH'](https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/) (Fortune)
@@ -52,12 +53,9 @@ Updated Saturday, December 19, 2026, 20:13 ET. Every headline links to the origi
 - [A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (CNBC)
 - [Nvidia's board tells Congress it HAD TO bring Huang back... and details TRUMP TEAM talks, NYT says](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) (New York Times)
 - [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
-- [Google says budget model Gemini HELIUM matches month-old Hydrogen... on 40% FEWER tokens](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) (Google · Company claim)
 - [Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html) (CNBC)
-- [ChatGPT can now SEE while it talks: OpenAI's GPT-Live-1.2 takes LIVE VIDEO through your phone camera](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) (TechCrunch)
 - [Sworn statements claim OpenAI CUT its failed test pause from its PUBLIC Hugging Face hack report... and a research lead called some safety protocols 'THEATER'](https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements) (Fortune)
 - [OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors](https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/) (Fortune · Analysis)
-- [Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS](https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12) (Business Insider)
 - [Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says](https://abcnews.com/Technology/wireStory/major-us-retailers-pull-ai-chatbot-toys-after-139029045) (AP via ABC News)
 
 ## Quote of the Day
@@ -67,15 +65,15 @@ Updated Saturday, December 19, 2026, 20:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), down 20 in 24 hours.**
+How nervous should humanity be about AI today? **56/100, Uneasy (level 3 of 5), down 11 in 24 hours.**
 
 What moved it:
 
-- Epic's Sweeney: Anthropic's limits 'not a safety feature' (+9)
-- Central bankers: keep cash handy, AI hacks mean OUTAGES (+8)
-- Older stories cooling off (-37)
+- OpenAI's AI claims HALF a Millennium Prize problem (+27)
+- Central bankers: keep cash handy, AI hacks mean OUTAGES (+6)
+- Older stories cooling off (-44)
 
-Last 24 hours: 66 at 20:15 ET, 67 at 23:13 ET, 55 at 02:13 ET, 49 at 05:14 ET, 45 at 08:13 ET, 39 at 11:13 ET, 45 at 14:16 ET, 41 at 17:14 ET, 46 at 20:13 ET.
+Last 24 hours: 62 at 00:13 ET, 52 at 03:13 ET, 50 at 06:13 ET, 42 at 09:13 ET, 37 at 12:13 ET, 43 at 15:13 ET, 46 at 18:13 ET, 56 at 21:17 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

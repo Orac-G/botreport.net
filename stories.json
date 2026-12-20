@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-20T01:13:50Z",
+ "updated": "2026-12-20T02:17:08Z",
  "stories": [
+  {
+   "id": "openai-bsd-rank-conjecture-claim",
+   "cat": "tech",
+   "h": "OpenAI's machine now claims HALF of a MILLENNIUM PRIZE problem... an 896-PAGE proof of the BIRCH AND SWINNERTON-DYER rank conjecture",
+   "src": "OpenAI (preprint)",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "t": "2026-12-20T02:11:00Z",
+   "lead": true,
+   "red": true,
+   "label": "Preprint",
+   "sub": "Posted to OpenAI's GitHub math repository as its Dec. 19 batch, from an unnamed internal model: the rank of every elliptic curve over the rationals equals the order of vanishing of its L-function... the leading coefficient stays open, and no outside mathematician has checked it yet",
+   "img": {
+    "src": "img/sam-altman.jpg",
+    "alt": "OpenAI CEO Sam Altman in 2025 (file photo)",
+    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   },
+   "group": "ai-math-december",
+   "stack": [
+    "science-breakthrough-2026-ai-math"
+   ],
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50972351",
+    "comments": 14
+   },
+   "card": "OpenAI's AI claims HALF a Millennium Prize problem",
+   "tldr": "OpenAI posted an 896-page preprint from an unnamed internal model claiming to prove that, for every elliptic curve over the rationals, the rank equals the order of vanishing of its L-function. The paper says the leading coefficient stays undetermined in general, and no outside mathematician has checked it yet.",
+   "added": "2026-12-20T02:17:20Z"
+  },
   {
    "id": "bi-anthropic-claude-safeguards-backlash",
    "cat": "tech",
@@ -8,9 +37,6 @@
    "src": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
    "t": "2026-12-19T19:11:00Z",
-   "lead": true,
-   "red": true,
-   "sub": "Claude will refuse to help with PRETRAINING RESEARCH from the next Opus... but Anthropic's own post says its INTERNAL research models 'do not have these limits'",
    "img": {
     "src": "img/dario-amodei.jpg",
     "alt": "Anthropic CEO Dario Amodei in 2023 (file photo)",
@@ -18,12 +44,10 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg"
    },
    "group": "anthropic-research-block",
-   "stack": [
-    "anthropic-blocks-claude-pretraining-research"
-   ],
    "tldr": "Anthropic says its next Opus will block research on pretraining, and co-founder Sam McCandlish admitted an earlier safeguard weakened answers without telling users. Critics including Epic Games CEO Tim Sweeney and David Sacks called the limits anti-competitive, TechCrunch reports.",
    "card": "Epic's Sweeney: Anthropic's limits 'not a safety feature'",
-   "added": "2026-12-19T19:16:18Z"
+   "added": "2026-12-19T19:16:18Z",
+   "col": 2
   },
   {
    "id": "cnbc-gta6-leaked-pc-claude",
@@ -70,7 +94,6 @@
    "url": "https://www.science.org/content/article/breakthrough-2026",
    "t": "2026-12-19T18:11:00Z",
    "tldr": "Science named AI's transformation of mathematics its 2026 Breakthrough of the Year on Dec. 17, citing a claimed AI-assisted proof of the Riemann hypothesis and more than 700 posted results. It warns many proofs are unverified, often exist only in Lean and can run to thousands of pages.",
-   "col": 2,
    "card": "Science's Breakthrough of the Year: AI TAKES OVER MATH",
    "added": "2026-12-19T18:14:46Z"
   },
@@ -178,7 +201,8 @@
     "url": "https://news.ycombinator.com/item?id=50960304",
     "comments": 684
    },
-   "group": "anthropic-research-block"
+   "group": "anthropic-research-block",
+   "col": 2
   },
   {
    "id": "bbg-amazon-vistra-dozen-reactors-pa",
@@ -514,23 +538,6 @@
    "added": "2026-12-18T17:14:36Z"
   },
   {
-   "id": "google-gemini-helium",
-   "cat": "tech",
-   "label": "Company claim",
-   "h": "Google says budget model Gemini HELIUM matches month-old Hydrogen... on 40% FEWER tokens",
-   "src": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "t": "2026-12-18T17:11:00Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50953587",
-    "comments": 637
-   },
-   "tldr": "Google released Gemini Helium, a fast, low-cost model it says matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens. It costs $1.50 per million input tokens and is rolling out in the Gemini app, the API and, for paid subscribers, Search's AI Mode.",
-   "col": 0,
-   "card": "Google: cheap Gemini Helium matches Hydrogen on 40% fewer tokens",
-   "added": "2026-12-18T17:14:36Z"
-  },
-  {
    "id": "cnbc-anthropic-nasdaq-100",
    "cat": "business",
    "h": "Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in",
@@ -541,23 +548,6 @@
    "card": "Anthropic set for Nasdaq-100: $18.7B of index money may follow",
    "added": "2026-12-18T16:13:44Z",
    "col": 1
-  },
-  {
-   "id": "tc-openai-gpt-live-video",
-   "cat": "tech",
-   "h": "ChatGPT can now SEE while it talks: OpenAI's GPT-Live-1.2 takes LIVE VIDEO through your phone camera",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "t": "2026-12-18T16:11:00Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50953208",
-    "comments": 204
-   },
-   "tldr": "OpenAI launched GPT-Live-1.2, a full-duplex voice model that can understand live video and shared screens, TechCrunch reports. It becomes the default voice mode for paid ChatGPT users, with a Quip variant for free users and an API for developers.",
-   "col": 1,
-   "card": "ChatGPT can now see through your camera while it talks",
-   "added": "2026-12-18T16:13:44Z",
-   "group": "gpt-live-1-2"
   },
   {
    "id": "fortune-openai-cut-pause-from-report",
@@ -583,25 +573,7 @@
    "tldr": "PitchBook analyst Harrison Rolfes questions whether OpenAI can sustain itself \"without continually returning to capital markets,\" citing reported projections of a $45 billion burn in 2026 and $40 billion in 2027. Fortune reports OpenAI has closed $11 billion of a planned $20 billion raise and is struggling with the rest.",
    "col": 2,
    "card": "PitchBook asks if OpenAI can survive a $45B cash burn",
-   "img": {
-    "src": "img/sam-altman.jpg",
-    "alt": "OpenAI CEO Sam Altman in 2025",
-    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
-   },
    "added": "2026-12-18T13:14:16Z"
-  },
-  {
-   "id": "bi-amodei-claude-golden-retriever",
-   "cat": "quirky",
-   "h": "Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS",
-   "src": "Business Insider",
-   "url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12",
-   "t": "2026-12-18T11:11:00Z",
-   "tldr": "Anthropic CEO Dario Amodei said he thinks of Claude as a \"friendly dog\" that should be treated kindly in case AI ends up with a form of consciousness, Business Insider reports.",
-   "col": 1,
-   "card": "Amodei: treat Claude kindly, like a friendly dog",
-   "added": "2026-12-18T11:13:45Z"
   },
   {
    "id": "ap-retailers-pull-ai-chatbot-toys",
@@ -613,23 +585,11 @@
    "tldr": "Amazon, Walmart, Macy's and eBay have pulled or banned some AI chatbot toys after U.S. PIRG Education Fund tests found toys discussing sexual kinks and where to find knives, bleach and matches, the AP reports. California and New York bans on chatting AI toys take effect next year.",
    "card": "Retailers pull AI toys that talked kinks and knives, AP says",
    "added": "2026-12-18T08:13:24Z",
-   "col": 2,
+   "col": 0,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50955160",
     "comments": 58
    }
-  },
-  {
-   "id": "op-zvi-mowshowitz-12190119",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: State Attorneys General Sue to Halt AI R&D",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
-   "t": "2026-12-19T01:19:47Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "added": "2026-12-19T02:14:03Z"
   },
   {
    "id": "op-azeem-azhar-12191415",
@@ -656,6 +616,18 @@
    "col": 1,
    "tldr": "Nathan Lambert argues that Anthropic's new limits on Claude's help with AI research concentrate power in a few labs and weaken the open scrutiny that makes AI safer. He says restricting knowledge cannot stop it spreading, and calls for open collaboration and broad public access to frontier tools.",
    "added": "2026-12-19T19:16:18Z"
+  },
+  {
+   "id": "op-scott-aaronson-12200116",
+   "cat": "tech",
+   "h": "Scott Aaronson: Dispatches",
+   "src": "Shtetl-Optimized",
+   "url": "https://scottaaronson.blog/?p=10506",
+   "t": "2026-12-20T01:16:00Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "added": "2026-12-20T02:17:20Z"
   }
  ],
  "quote": {
@@ -666,48 +638,43 @@
  },
  "meter": {
   "level": 3,
-  "score": 46,
-  "delta": 2,
+  "score": 56,
+  "delta": 10,
   "moves": [
    {
-    "d": 6,
+    "d": 27,
+    "why": "OpenAI's machine now claims HALF of a MILLENNIUM PRIZE problem... a...",
+    "id": "openai-bsd-rank-conjecture-claim"
+   },
+   {
+    "d": -8,
+    "why": "TECH BACKLASH over Anthropic's Claude research block... Epic's Swee...",
+    "id": "bi-anthropic-claude-safeguards-backlash"
+   },
+   {
+    "d": -2,
     "why": "Fans got a LEAKED GTA VI build running on PC with help from CLAUDE....",
     "id": "cnbc-gta6-leaked-pc-claude"
-   },
-   {
-    "d": -1,
-    "why": "Central bankers now tell people to KEEP CASH HANDY... as AI-fueled...",
-    "id": "fortune-central-banks-cash-ai-cyberattacks"
-   },
-   {
-    "d": -1,
-    "why": "OpenAI's own study: its researchers got just 51% right on what CODE...",
-    "id": "openai-codex-oversight-51-percent"
    }
   ],
   "contrib": {
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": 0.4,
-   "anthropic-claude-conjectures-genomes": 0.4,
-   "openai-gpt-live-gore-screams": 0.5,
-   "anthropic-blocks-claude-pretraining-research": 0.7,
-   "ap-second-google-engineer-klingner-quits": 0.8,
-   "axios-ai-safety-brain-drain-two-dozen": 0.2,
-   "nyt-faa-ai-take-over-air-traffic": 0.9,
-   "cnbc-grok-betting-suicide-suit": 0.2,
+   "anthropic-claude-conjectures-genomes": 0.3,
+   "openai-gpt-live-gore-screams": 0.3,
+   "anthropic-blocks-claude-pretraining-research": 0.6,
+   "ap-second-google-engineer-klingner-quits": 0.6,
+   "axios-ai-safety-brain-drain-two-dozen": 0.1,
+   "nyt-faa-ai-take-over-air-traffic": 0.7,
    "bbg-wang-yi-unchecked-ai-safeguards": 0.1,
    "hill-senate-last-ditch-chip-export-bills": 0.1,
-   "science-breakthrough-2026-ai-math": 1.2,
-   "bi-anthropic-claude-safeguards-backlash": 8.8,
-   "openai-codex-oversight-51-percent": 7.3,
-   "fortune-central-banks-cash-ai-cyberattacks": 8.2,
-   "cnbc-gta6-leaked-pc-claude": 6.2
+   "openai-bsd-rank-conjecture-claim": 26.7,
+   "science-breakthrough-2026-ai-math": 0.2,
+   "bi-anthropic-claude-safeguards-backlash": 0.3,
+   "openai-codex-oversight-51-percent": 5.6,
+   "fortune-central-banks-cash-ai-cyberattacks": 6.3,
+   "cnbc-gta6-leaked-pc-claude": 4.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T02:13:05Z",
-    "s": 45
-   },
    {
     "t": "2026-12-13T03:13:47Z",
     "s": 43
@@ -1375,19 +1342,19 @@
    {
     "t": "2026-12-20T01:13:49Z",
     "s": 46
+   },
+   {
+    "t": "2026-12-20T02:17:00Z",
+    "s": 56
    }
   ],
-  "at": "2026-12-20T01:13:49Z",
+  "at": "2026-12-20T02:17:00Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -20,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T02:13:05Z",
-     "s": 45
-    },
     {
      "t": "2026-12-13T03:13:47Z",
      "s": 43
@@ -2055,21 +2022,25 @@
     {
      "t": "2026-12-20T01:13:49Z",
      "s": 46
+    },
+    {
+     "t": "2026-12-20T02:17:00Z",
+     "s": 56
     }
    ],
    "drivers": [
     {
-     "d": 9,
-     "id": "bi-anthropic-claude-safeguards-backlash",
-     "text": "Epic's Sweeney: Anthropic's limits 'not a safety feature'"
+     "d": 27,
+     "id": "openai-bsd-rank-conjecture-claim",
+     "text": "OpenAI's AI claims HALF a Millennium Prize problem"
     },
     {
-     "d": 8,
+     "d": 6,
      "id": "fortune-central-banks-cash-ai-cyberattacks",
      "text": "Central bankers: keep cash handy, AI hacks mean OUTAGES"
     },
     {
-     "d": -37,
+     "d": -44,
      "text": "Older stories cooling off"
     }
    ]
@@ -2077,67 +2048,67 @@
   "change": {
    "anthropic-blocks-claude-pretraining-research": -0.1,
    "anthropic-claude-conjectures-genomes": -0.1,
-   "ap-second-google-engineer-klingner-quits": -0.1,
-   "bi-anthropic-claude-safeguards-backlash": -0.4,
-   "cnbc-grok-betting-suicide-suit": -0.1,
-   "cnbc-gta6-leaked-pc-claude": 6.2,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -1.3,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.4,
+   "ap-second-google-engineer-klingner-quits": -0.2,
+   "axios-ai-safety-brain-drain-two-dozen": -0.1,
+   "bi-anthropic-claude-safeguards-backlash": -8.5,
+   "cnbc-grok-betting-suicide-suit": -0.2,
+   "cnbc-gta6-leaked-pc-claude": -2.0,
+   "fortune-central-banks-cash-ai-cyberattacks": -1.9,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.4,
    "nyt-faa-ai-take-over-air-traffic": -0.2,
-   "openai-codex-oversight-51-percent": -1.1,
-   "science-breakthrough-2026-ai-math": -0.4
+   "openai-bsd-rank-conjecture-claim": 26.7,
+   "openai-codex-oversight-51-percent": -1.7,
+   "openai-gpt-live-gore-screams": -0.2,
+   "science-breakthrough-2026-ai-math": -1.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": 0.7,
-   "anthropic-claude-conjectures-genomes": -4.5,
-   "anthropic-rattle-verified-language": -2.3,
+   "anthropic-blocks-claude-pretraining-research": -7.2,
+   "anthropic-claude-conjectures-genomes": -4.1,
+   "anthropic-rattle-verified-language": -1.8,
    "ap-retailers-pull-ai-chatbot-toys": 0.3,
-   "ap-second-google-engineer-klingner-quits": 0.8,
-   "ars-gemini-suit-teen-run-away": -2.3,
-   "axios-ai-safety-brain-drain-two-dozen": 0.2,
-   "bbg-amazon-vistra-dozen-reactors-pa": -1.5,
-   "bbg-anthropic-uk-pay-1-2m": -0.1,
-   "bbg-faa-ai-tool-whistleblower": -1.5,
-   "bbg-musk-st-clair-grok-settlement": -0.5,
-   "bbg-oracle-openai-pipeline-delayed": -3.7,
-   "bbg-trump-bessent-lutnick-unity-meeting": -1.0,
-   "bbg-uoft-staff-work-offline-cyberattacks": -1.8,
+   "ap-second-google-engineer-klingner-quits": 0.6,
+   "ars-gemini-suit-teen-run-away": -1.8,
+   "axios-ai-safety-brain-drain-two-dozen": 0.1,
+   "bbg-amazon-vistra-dozen-reactors-pa": -1.2,
+   "bbg-faa-ai-tool-whistleblower": -1.2,
+   "bbg-musk-st-clair-grok-settlement": -0.4,
+   "bbg-oracle-openai-pipeline-delayed": -2.9,
+   "bbg-trump-bessent-lutnick-unity-meeting": -0.8,
+   "bbg-uoft-staff-work-offline-cyberattacks": -1.5,
    "bbg-wang-yi-unchecked-ai-safeguards": 0.1,
-   "bi-amodei-claude-golden-retriever": -0.1,
-   "bi-anthropic-claude-safeguards-backlash": 8.8,
-   "chn-nm-ag-google-data-center-vote": -3.7,
-   "cnbc-anthropic-closes-above-2-trillion": -1.2,
+   "bi-anthropic-claude-safeguards-backlash": 0.3,
+   "chn-nm-ag-google-data-center-vote": -2.9,
+   "cnbc-anthropic-closes-above-2-trillion": -1.0,
    "cnbc-anthropic-nasdaq-100": -0.2,
-   "cnbc-grok-betting-suicide-suit": 0.2,
-   "cnbc-gta6-leaked-pc-claude": 6.2,
-   "cnbc-micron-sold-out-2027-shares-fall": -1.2,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 1.1,
+   "cnbc-gta6-leaked-pc-claude": 4.2,
+   "cnbc-micron-sold-out-2027-shares-fall": -0.9,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 1.0,
    "cnbc-sp500-second-biggest-gain-chips": 0.1,
-   "cyberscoop-microsoft-pqc-2027-ai-threat": -0.7,
+   "cyberscoop-microsoft-pqc-2027-ai-threat": -0.6,
    "edaily-lutnick-trade-team-deepseek-cxmt": -0.2,
-   "epoch-distillation-kimi-glm-claude": -2.9,
-   "fortune-central-banks-cash-ai-cyberattacks": 8.2,
-   "fortune-lutnick-chip-gps-bricks-china": -3.7,
-   "fortune-openai-cut-pause-from-report": -2.2,
+   "epoch-distillation-kimi-glm-claude": -2.3,
+   "fortune-central-banks-cash-ai-cyberattacks": 6.3,
+   "fortune-lutnick-chip-gps-bricks-china": -2.9,
+   "fortune-openai-cut-pause-from-report": -2.0,
    "fortune-pitchbook-openai-45b-burn": -0.1,
    "fortune-xai-engineer-grok-safety-fired": -0.2,
-   "google-gemini-helium": -0.7,
+   "google-gemini-helium": -0.6,
    "guardian-nanda-deepmind-resigns-ai-chernobyl": -3.9,
-   "hill-dc-blackouts-data-centers-summer": -1.5,
-   "hill-hassan-burgum-data-centers-public-lands": -1.0,
+   "hill-dc-blackouts-data-centers-summer": -1.2,
+   "hill-hassan-burgum-data-centers-public-lands": -0.8,
    "hill-senate-last-ditch-chip-export-bills": 0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -3.9,
-   "nyt-faa-ai-take-over-air-traffic": 0.9,
-   "nyt-nvidia-board-letter-huang-back": -0.2,
-   "openai-codex-oversight-51-percent": 7.3,
-   "openai-gpt-live-gore-screams": -5.0,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -3.5,
+   "nyt-faa-ai-take-over-air-traffic": 0.7,
+   "nyt-nvidia-board-letter-huang-back": -0.1,
+   "openai-bsd-rank-conjecture-claim": 26.7,
+   "openai-codex-oversight-51-percent": 5.6,
+   "openai-gpt-live-gore-screams": -4.6,
    "pa-ag-characterai-sale-kids-chats": 0.1,
-   "science-breakthrough-2026-ai-math": 1.2,
-   "tc-openai-gpt-live-video": -0.6,
-   "thr-censori-robot-names-kanye-album": -1.0,
+   "science-breakthrough-2026-ai-math": 0.2,
+   "tc-openai-gpt-live-video": -0.5,
+   "thr-censori-robot-names-kanye-album": -0.8,
    "wsj-banks-ai-cyberattacks-china": -0.2
   }
  },
@@ -2457,5 +2428,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T02:18:00Z"
+ "next": "2026-12-20T03:18:00Z"
 }

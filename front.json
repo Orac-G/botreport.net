@@ -3,15 +3,20 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-20T01:13:50Z",
- "nextUpdate": "2026-12-20T02:18:00Z",
+ "updated": "2026-12-20T02:17:08Z",
+ "nextUpdate": "2026-12-20T03:18:00Z",
  "lead": [
   {
-   "headline": "TECH BACKLASH over Anthropic's Claude research block... Epic's Sweeney: 'ABSOLUTELY NOT a safety feature': Claude will refuse to help with PRETRAINING RESEARCH from the next Opus... but Anthropic's own post says its INTERNAL research models 'do not have these limits'",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "found": "2026-12-19T19:11:00Z",
-   "section": "tech"
+   "headline": "OpenAI's machine now claims HALF of a MILLENNIUM PRIZE problem... an 896-PAGE proof of the BIRCH AND SWINNERTON-DYER rank conjecture: Posted to OpenAI's GitHub math repository as its Dec. 19 batch, from an unnamed internal model: the rank of every elliptic curve over the rationals equals the order of vanishing of its L-function... the leading coefficient stays open, and no outside mathematician has checked it yet",
+   "source": "OpenAI (preprint)",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "found": "2026-12-20T02:11:00Z",
+   "section": "tech",
+   "label": "Preprint",
+   "hackerNews": {
+    "url": "https://news.ycombinator.com/item?id=50972351",
+    "comments": 14
+   }
   }
  ],
  "topLinks": [
@@ -46,6 +51,14 @@
  ],
  "stories": [
   {
+   "headline": "Scott Aaronson: Dispatches",
+   "source": "Shtetl-Optimized",
+   "url": "https://scottaaronson.blog/?p=10506",
+   "found": "2026-12-20T01:16:00Z",
+   "section": "tech",
+   "label": "Opinion"
+  },
+  {
    "headline": "Fans got a LEAKED GTA VI build running on PC with help from CLAUDE... one ran up $2,026 IN 12 HOURS",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
@@ -58,6 +71,13 @@
    "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
    "found": "2026-12-19T23:11:00Z",
    "section": "business"
+  },
+  {
+   "headline": "TECH BACKLASH over Anthropic's Claude research block... Epic's Sweeney: 'ABSOLUTELY NOT a safety feature'",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "found": "2026-12-19T19:11:00Z",
+   "section": "tech"
   },
   {
    "headline": "Nathan Lambert: Anthropic’s guardrails against open science will rapidly increase AI risk",
@@ -121,14 +141,6 @@
     "url": "https://news.ycombinator.com/item?id=50960304",
     "comments": 684
    }
-  },
-  {
-   "headline": "Zvi Mowshowitz: State Attorneys General Sue to Halt AI R&D",
-   "source": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
-   "found": "2026-12-19T01:19:47Z",
-   "section": "tech",
-   "label": "Opinion"
   },
   {
    "headline": "Amazon plans to back a DOZEN SMALL NUCLEAR REACTORS at Vistra's Pennsylvania plant to feed the AI boom, Bloomberg says",
@@ -310,34 +322,11 @@
    "section": "tech"
   },
   {
-   "headline": "Google says budget model Gemini HELIUM matches month-old Hydrogen... on 40% FEWER tokens",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "found": "2026-12-18T17:11:00Z",
-   "section": "tech",
-   "label": "Company claim",
-   "hackerNews": {
-    "url": "https://news.ycombinator.com/item?id=50953587",
-    "comments": 637
-   }
-  },
-  {
    "headline": "Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
    "found": "2026-12-18T16:11:00Z",
    "section": "business"
-  },
-  {
-   "headline": "ChatGPT can now SEE while it talks: OpenAI's GPT-Live-1.2 takes LIVE VIDEO through your phone camera",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "found": "2026-12-18T16:11:00Z",
-   "section": "tech",
-   "hackerNews": {
-    "url": "https://news.ycombinator.com/item?id=50953208",
-    "comments": 204
-   }
   },
   {
    "headline": "Sworn statements claim OpenAI CUT its failed test pause from its PUBLIC Hugging Face hack report... and a research lead called some safety protocols 'THEATER'",
@@ -353,13 +342,6 @@
    "found": "2026-12-18T13:11:00Z",
    "section": "business",
    "label": "Analysis"
-  },
-  {
-   "headline": "Dario Amodei says he thinks of Claude as a GOLDEN RETRIEVER... a 'friendly dog' to be treated KINDLY in case AI turns out to be CONSCIOUS",
-   "source": "Business Insider",
-   "url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-claude-golden-retriever-comparison-horse-calypso-2026-12",
-   "found": "2026-12-18T11:11:00Z",
-   "section": "quirky"
   },
   {
    "headline": "Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says",
@@ -379,62 +361,58 @@
   "url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/"
  },
  "skynetOMeter": {
-  "score": 46,
+  "score": 56,
   "outOf": 100,
   "level": 3,
   "levelName": "Uneasy",
-  "change": -20,
+  "change": -11,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 9,
-    "story": "Epic's Sweeney: Anthropic's limits 'not a safety feature'"
+    "points": 27,
+    "story": "OpenAI's AI claims HALF a Millennium Prize problem"
    },
    {
-    "points": 8,
+    "points": 6,
     "story": "Central bankers: keep cash handy, AI hacks mean OUTAGES"
    },
    {
-    "points": -37,
+    "points": -44,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-19T01:15:04Z",
-    "score": 66
+    "t": "2026-12-19T05:13:28Z",
+    "score": 62
    },
    {
-    "t": "2026-12-19T04:13:36Z",
-    "score": 67
+    "t": "2026-12-19T08:13:24Z",
+    "score": 52
    },
    {
-    "t": "2026-12-19T07:13:21Z",
-    "score": 55
+    "t": "2026-12-19T11:13:54Z",
+    "score": 50
    },
    {
-    "t": "2026-12-19T10:14:05Z",
-    "score": 49
+    "t": "2026-12-19T14:13:55Z",
+    "score": 42
    },
    {
-    "t": "2026-12-19T13:13:20Z",
-    "score": 45
+    "t": "2026-12-19T17:13:30Z",
+    "score": 37
    },
    {
-    "t": "2026-12-19T16:13:49Z",
-    "score": 39
+    "t": "2026-12-19T20:13:11Z",
+    "score": 43
    },
    {
-    "t": "2026-12-19T19:16:02Z",
-    "score": 45
-   },
-   {
-    "t": "2026-12-19T22:14:09Z",
-    "score": 41
-   },
-   {
-    "t": "2026-12-20T01:13:49Z",
+    "t": "2026-12-19T23:13:35Z",
     "score": 46
+   },
+   {
+    "t": "2026-12-20T02:17:00Z",
+    "score": 56
    }
   ],
   "question": "How nervous should humanity be about AI today?",
