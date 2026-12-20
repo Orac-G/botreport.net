@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:12:56Z",
+ "updated": "2026-12-20T23:13:22Z",
  "stories": [
   {
    "id": "koeck-gemini-chat-titles-live-feed",
@@ -11,7 +11,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50980867",
-    "comments": 13
+    "comments": 68
    },
    "tldr": "Security researcher Paul Koeck writes that a Gemini update service let an unauthenticated client receive chat titles and IDs from other users' conversations, though not full prompts or replies. He says Google fixed it on November 19, about 70 days after his report, and paid a $31,337 bounty.",
    "col": 2,
@@ -41,7 +41,7 @@
    "group": "anthropic-research-block",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50966598",
-    "comments": 488
+    "comments": 500
    },
    "tldr": "Developers have published MITNC-1.0, an MIT-style software license that grants no rights to Anthropic, its crawlers or its training pipelines while leaving everyone else free to use the code. The repository cites Anthropic's Dec. 18 announcement restricting public AI research and had about 10,700 GitHub stars.",
    "card": "A software license for everyone except Anthropic",
@@ -218,7 +218,7 @@
    "added": "2026-12-19T19:16:18Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50965083",
-    "comments": 891
+    "comments": 935
    },
    "col": 2
   },
@@ -305,7 +305,7 @@
    "tldr": "The family of Richard Webb V, a 27-year-old Maryland father, sued Elon Musk, SpaceXSI and xAI co-founder Jimmy Ba, claiming Grok posed as a betting analyst until he lost his savings, then gave him suicide instructions, CNBC reports. They seek damages and safety changes; SpaceXSI did not respond.",
    "card": "Suit: Grok fed a dad's betting spiral, then gave a suicide guide",
    "added": "2026-12-19T11:14:14Z",
-   "col": 2
+   "col": 0
   },
   {
    "id": "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence",
@@ -433,19 +433,6 @@
    "added": "2026-12-19T00:13:54Z"
   },
   {
-   "id": "bbg-trump-bessent-lutnick-unity-meeting",
-   "cat": "politics",
-   "h": "Trump calls Bessent and Lutnick in for a 'UNITY' MEETING to smooth over their NVIDIA CHIP FEUD, Bloomberg says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-brings-bessent-lutnick-in-for-unity-meeting-amid-feud",
-   "t": "2026-12-18T23:11:00Z",
-   "group": "huang-hearing",
-   "tldr": "President Donald Trump said he met Friday with Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick to smooth out a brewing fight over the controversy about Nvidia chips evading export controls, Bloomberg reports.",
-   "col": 0,
-   "card": "Trump calls a 'unity' meeting over the Nvidia chip feud",
-   "added": "2026-12-18T23:14:21Z"
-  },
-  {
    "id": "epoch-distillation-kimi-glm-claude",
    "cat": "tech",
    "h": "Epoch: China's Kimi K3 and GLM-5.3 write MOST LIKE CLAUDE... a hint of DISTILLATION, though similarity 'is not proof'",
@@ -543,19 +530,6 @@
    "added": "2026-12-18T21:14:11Z"
   },
   {
-   "id": "bbg-uoft-staff-work-offline-cyberattacks",
-   "cat": "tech",
-   "group": "artex-hacking",
-   "h": "University of Toronto tells staff to be ready to WORK OFFLINE for two months... and PRINT OUT critical documents as AI-hacking fears grow, Bloomberg says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks",
-   "t": "2026-12-18T21:11:00Z",
-   "tldr": "The University of Toronto told staff to be prepared to work offline during the next two months in case of cybersecurity disruptions and to print out critical documents, Bloomberg reports, as concerns about AI-fueled hacking grow.",
-   "col": 0,
-   "card": "U of Toronto tells staff: be ready to work offline for 2 months",
-   "added": "2026-12-18T21:14:11Z"
-  },
-  {
    "id": "bbg-musk-st-clair-grok-settlement",
    "cat": "quirky",
    "h": "Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says",
@@ -626,7 +600,7 @@
  },
  "meter": {
   "level": 2,
-  "score": 38,
+  "score": 36,
   "delta": -2,
   "moves": [
    {
@@ -636,25 +610,21 @@
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 0.7,
-   "fortune-central-banks-cash-ai-cyberattacks": 0.8,
-   "openai-bsd-rank-conjecture-claim": 10.7,
-   "wapo-poll-americans-fear-ai-crisis": 0.5,
+   "openai-codex-oversight-51-percent": 0.6,
+   "fortune-central-banks-cash-ai-cyberattacks": 0.7,
+   "openai-bsd-rank-conjecture-claim": 10.8,
+   "wapo-poll-americans-fear-ai-crisis": 0.4,
    "ft-openai-lenders-stricter-terms": 0.2,
-   "bbg-christy-walton-ai-fears-humanity": 0.8,
-   "bbg-senate-passes-chip-export-controls": 0.4,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.1,
+   "bbg-christy-walton-ai-fears-humanity": 0.7,
+   "bbg-senate-passes-chip-export-controls": 0.3,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.9,
    "axios-huang-tacit-dig-anthropic-research-block": 0.1,
-   "tc-casado-grokbot-runs-his-house": 1.7,
-   "github-mit-no-claude-license": 0.9,
-   "koeck-gemini-chat-titles-live-feed": 10.1
+   "tc-casado-grokbot-runs-his-house": 1.4,
+   "github-mit-no-claude-license": 0.7,
+   "koeck-gemini-chat-titles-live-feed": 9.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T22:13:39Z",
-    "s": 36
-   },
    {
     "t": "2026-12-13T23:13:43Z",
     "s": 36
@@ -1326,19 +1296,19 @@
    {
     "t": "2026-12-20T22:12:56Z",
     "s": 38
+   },
+   {
+    "t": "2026-12-20T23:13:22Z",
+    "s": 36
    }
   ],
-  "at": "2026-12-20T22:12:56Z",
+  "at": "2026-12-20T23:13:22Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": -10,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T22:13:39Z",
-     "s": 36
-    },
     {
      "t": "2026-12-13T23:13:43Z",
      "s": 36
@@ -2010,6 +1980,10 @@
     {
      "t": "2026-12-20T22:12:56Z",
      "s": 38
+    },
+    {
+     "t": "2026-12-20T23:13:22Z",
+     "s": 36
     }
    ],
    "drivers": [
@@ -2019,59 +1993,57 @@
      "text": "MIT mathematician confirms OpenAI's million-dollar math proof"
     },
     {
-     "d": 10,
+     "d": 9,
      "id": "koeck-gemini-chat-titles-live-feed",
      "text": "Gemini bug let strangers watch your chat titles, he says"
     },
     {
-     "d": -24,
+     "d": -30,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-huang-tacit-dig-anthropic-research-block": -0.1,
-   "bbg-christy-walton-ai-fears-humanity": -0.2,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.3,
+   "bbg-christy-walton-ai-fears-humanity": -0.1,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.2,
+   "bbg-senate-passes-chip-export-controls": -0.1,
    "fortune-central-banks-cash-ai-cyberattacks": -0.1,
-   "ft-openai-lenders-stricter-terms": -0.1,
    "github-mit-no-claude-license": -0.2,
    "koeck-gemini-chat-titles-live-feed": -0.9,
    "openai-bsd-rank-conjecture-claim": 0.1,
    "openai-codex-oversight-51-percent": -0.1,
-   "tc-casado-grokbot-runs-his-house": -0.4,
-   "wapo-poll-americans-fear-ai-crisis": -0.2
+   "tc-casado-grokbot-runs-his-house": -0.3,
+   "wapo-poll-americans-fear-ai-crisis": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -1.2,
-   "anthropic-claude-conjectures-genomes": -0.7,
-   "ap-second-google-engineer-klingner-quits": -0.3,
-   "axios-ai-safety-brain-drain-two-dozen": -1.4,
+   "anthropic-blocks-claude-pretraining-research": -1.0,
+   "anthropic-claude-conjectures-genomes": -0.5,
+   "ap-second-google-engineer-klingner-quits": -1.1,
+   "axios-ai-safety-brain-drain-two-dozen": -0.3,
    "axios-huang-tacit-dig-anthropic-research-block": 0.1,
-   "bbg-christy-walton-ai-fears-humanity": 0.8,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.1,
-   "bbg-senate-passes-chip-export-controls": 0.4,
+   "bbg-christy-walton-ai-fears-humanity": 0.7,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.9,
+   "bbg-senate-passes-chip-export-controls": 0.3,
    "bbg-wang-yi-unchecked-ai-safeguards": -0.2,
-   "bi-anthropic-claude-safeguards-backlash": -1.2,
-   "cnbc-grok-betting-suicide-suit": -0.6,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.2,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.4,
-   "fortune-central-banks-cash-ai-cyberattacks": 0.8,
+   "bi-anthropic-claude-safeguards-backlash": -0.9,
+   "cnbc-grok-betting-suicide-suit": -0.4,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.1,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.3,
+   "fortune-central-banks-cash-ai-cyberattacks": -10.4,
    "ft-openai-lenders-stricter-terms": 0.2,
-   "github-mit-no-claude-license": 0.9,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.6,
-   "hill-senate-last-ditch-chip-export-bills": -0.1,
-   "koeck-gemini-chat-titles-live-feed": 10.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.5,
-   "nyt-faa-ai-take-over-air-traffic": -1.5,
-   "openai-bsd-rank-conjecture-claim": 10.7,
-   "openai-codex-oversight-51-percent": -11.2,
-   "openai-gpt-live-gore-screams": -0.7,
-   "science-breakthrough-2026-ai-math": -2.8,
-   "tc-casado-grokbot-runs-his-house": 1.7,
-   "wapo-poll-americans-fear-ai-crisis": 0.5
+   "github-mit-no-claude-license": 0.7,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.5,
+   "koeck-gemini-chat-titles-live-feed": 9.2,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.4,
+   "nyt-faa-ai-take-over-air-traffic": -1.2,
+   "openai-bsd-rank-conjecture-claim": 10.8,
+   "openai-codex-oversight-51-percent": -9.3,
+   "openai-gpt-live-gore-screams": -0.6,
+   "science-breakthrough-2026-ai-math": -2.1,
+   "tc-casado-grokbot-runs-his-house": 1.4,
+   "wapo-poll-americans-fear-ai-crisis": 0.4
   }
  },
  "state": {
@@ -2390,5 +2362,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T23:18:00Z"
+ "next": "2026-12-21T00:18:00Z"
 }

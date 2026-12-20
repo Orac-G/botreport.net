@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 17:12 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -46,7 +46,6 @@ Updated Sunday, December 20, 2026, 17:12 ET. Every headline links to the origina
 - [Lutnick wants a 'GPS' in AI chips that BRICKS THEM if they reach China... a rule 'over the NEXT MONTH'](https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/) (Fortune)
 - [Gas pipeline for Oracle's giant OpenAI DATA CENTER in New Mexico DELAYED ANOTHER THREE MONTHS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months) (Bloomberg)
 - [New Mexico's attorney general says the vote approving a GOOGLE DATA CENTER BROKE STATE LAW](https://www.courthousenews.com/google-data-center-vote-violated-state-law-new-mexico-ag-says/) (Courthouse News)
-- [Trump calls Bessent and Lutnick in for a 'UNITY' MEETING to smooth over their NVIDIA CHIP FEUD, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/trump-brings-bessent-lutnick-in-for-unity-meeting-amid-feud) (Bloomberg)
 - [Epoch: China's Kimi K3 and GLM-5.3 write MOST LIKE CLAUDE... a hint of DISTILLATION, though similarity 'is not proof'](https://epoch.ai/publications/evidence-of-distillation) (Epoch AI · Analysis)
 - [Kanye asked a 10-FOOT ROBOT of his wife to name his next album... it told him: 'Go make something WORTH THE SILENCE'](https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/) (Hollywood Reporter)
 - [Senator eyes a PROBE of Interior chief Burgum over reported plans for DATA CENTERS ON PUBLIC LANDS](https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/) (The Hill)
@@ -54,7 +53,6 @@ Updated Sunday, December 20, 2026, 17:12 ET. Every headline links to the origina
 - [Anthropic releases RATTLE, a language meant to PROVE code correct down to the machine's BYTES... for when 'LLMs write most code'](https://github.com/anthropics/rattle) (Anthropic (GitHub) · Company claim)
 - [Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (Ars Technica)
 - [Anthropic set THOUSANDS of Claude agents loose on public DNA data... now it's offering up to $100 MILLION to test what they found](https://www.anthropic.com/conjectures) (Anthropic · Company claim)
-- [University of Toronto tells staff to be ready to WORK OFFLINE for two months... and PRINT OUT critical documents as AI-hacking fears grow, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks) (Bloomberg)
 - [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
 
 ## Quote of the Day
@@ -64,15 +62,15 @@ Updated Sunday, December 20, 2026, 17:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **38/100, Restless (level 2 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **36/100, Restless (level 2 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - MIT mathematician confirms OpenAI's million-dollar math proof (+11)
-- Gemini bug let strangers watch your chat titles, he says (+10)
-- Older stories cooling off (-24)
+- Gemini bug let strangers watch your chat titles, he says (+9)
+- Older stories cooling off (-30)
 
-Last 24 hours: 41 at 17:14 ET, 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET.
+Last 24 hours: 46 at 18:13 ET, 56 at 21:17 ET, 48 at 00:13 ET, 41 at 03:13 ET, 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
