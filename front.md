@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Sunday, December 20, 2026, 00:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Timothée Chalamet signs off SNL with a SURPRISE RALLY AGAINST AI: 'We don't all want to f—ing die'](https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/) (Variety)
+- [Zvi Mowshowitz: Trying to Avoid RSI and Misalignment](https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment) (Zvi Mowshowitz · Opinion)
 - [Australia's hacking wave hits HOME AFFAIRS: forms and portals OFFLINE after a 'cyber incident'... Aldi and Kmart hit too](https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef) (SBS News)
 - [SK's chairman wants SEOUL TO SHARE THE RISK of a $1 TRILLION bet on 20 GIGAWATTS of AI data centers... 'We cannot expect this boom to last forever'](https://www.koreaherald.com/article/10975030) (Korea Herald)
 - [Scott Aaronson: Dispatches](https://scottaaronson.blog/?p=10506) (Shtetl-Optimized · Opinion)
@@ -67,15 +69,15 @@ Updated Sunday, December 20, 2026, 00:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **48/100, Uneasy (level 3 of 5), down 14 in 24 hours.**
+How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
 
 What moved it:
 
-- OpenAI's AI claims HALF a Millennium Prize problem (+18)
+- OpenAI's AI claims HALF a Millennium Prize problem (+17)
 - Central bankers: keep cash handy, AI hacks mean OUTAGES (+5)
-- Older stories cooling off (-37)
+- Older stories cooling off (-35)
 
-Last 24 hours: 52 at 03:13 ET, 50 at 06:13 ET, 42 at 09:13 ET, 37 at 12:13 ET, 43 at 15:13 ET, 46 at 18:13 ET, 56 at 21:17 ET, 48 at 00:13 ET.
+Last 24 hours: 52 at 04:13 ET, 48 at 07:13 ET, 42 at 10:13 ET, 40 at 13:14 ET, 41 at 16:13 ET, 44 at 19:13 ET, 55 at 22:14 ET, 46 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
