@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 13:15 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,18 +10,19 @@ Updated Sunday, December 20, 2026, 13:15 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China... the House could vote NEXT WEEK](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
 - [MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next year, poll finds...](https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/) (Washington Post)
 - [Timothée Chalamet signs off SNL with a SURPRISE RALLY AGAINST AI: 'We don't all want to f—ing die'](https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/) (Variety)
 - [Central bankers say KEEP CASH HANDY as AI-fueled hacks hit banks: 'There are going to be OUTAGES'](https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/) (Fortune)
-- [TECH BACKLASH over Anthropic's Claude research block... Sweeney: 'ABSOLUTELY NOT a safety feature'](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (TechCrunch)
 
 ## All stories (newest first)
 
+- [Sunday pile-on: REPUBLICAN senators step up their criticism of Lutnick over NVIDIA CHIPS... questioning his explanation, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips) (Bloomberg)
+- [Azeem Azhar: 🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++](https://www.exponentialview.co/p/ev-615) (Exponential View · Opinion)
 - ['MIT + NO CLAUDE': coders' new license is free for EVERYONE BUT ANTHROPIC...](https://github.com/the-shop/mitnc) (GitHub)
 - [Jensen Huang's first jab since his SEX SCANDAL: Nvidia chief TACITLY KNOCKS Anthropic's Claude research curbs, Axios says](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) (Axios)
 - [a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a credit card to run his house... then his bedroom TV TURNED ITSELF ON](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) (TechCrunch)
 - [Dylan Patel: China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market](https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias) (SemiAnalysis · Opinion)
-- [Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access... next stop, THE HOUSE](https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes) (Bloomberg)
 - [Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANITY... and says she's ALARMED by the spending](https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity) (Bloomberg)
 - [Lenders hand OpenAI STRICTER TERMS as its losses BALLOON... doubts about its future grow, FT says](https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f) (Financial Times)
 - [Zvi Mowshowitz: Trying to Avoid RSI and Misalignment](https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment) (Zvi Mowshowitz · Opinion)
@@ -30,7 +31,7 @@ Updated Sunday, December 20, 2026, 13:15 ET. Every headline links to the origina
 - [Scott Aaronson: Dispatches](https://scottaaronson.blog/?p=10506) (Shtetl-Optimized · Opinion)
 - [Fans got a LEAKED GTA VI build running on PC with help from CLAUDE... one ran up $2,026 IN 12 HOURS](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html) (CNBC)
 - [OpenAI's own study: its researchers got just 51% right on what CODEX DECIDED for them...](https://openai.com/index/human-oversight-of-ai-research/) (OpenAI)
-- [Nathan Lambert: Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) (Interconnects · Opinion)
+- [TECH BACKLASH over Anthropic's Claude research block... Sweeney: 'ABSOLUTELY NOT a safety feature'](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (TechCrunch)
 - [Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakthrough of the Year... even as many proofs sit UNVERIFIED](https://www.science.org/content/article/breakthrough-2026) (Science)
 - [Axios counts about TWO DOZEN senior safety and ethics leaders who've LEFT top US AI labs since June](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain) (Axios)
 - [China's foreign minister WARNS against an UNCHECKED AI race... wants INTERNATIONAL SAFEGUARDS](https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition) (Bloomberg)
@@ -57,25 +58,23 @@ Updated Sunday, December 20, 2026, 13:15 ET. Every headline links to the origina
 - [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
 - [Grid operator warns it may CUT DATA CENTERS' POWER to spare DC ROLLING BLACKOUTS next summer](https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland/) (The Hill)
 - [Whistleblower ALLEGES the FAA's rushed AI delay-cutter is CONFUSING AIR TRAFFIC CONTROLLERS... and putting flyers at risk, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety) (Bloomberg)
-- [Nvidia now requires cloud renters to vet their CUSTOMERS' CUSTOMERS... chip shipments may SLIP, CNBC says](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)
-- [ChatGPT REFUSED Rihanna's address but gave her accused shooter GUN-BATTLE TIPS, jury records say](https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records) (Los Angeles Times)
 
 ## Quote of the Day
 
-> “After a couple of years of this, it's pretty plausible the AIs can just stage a coup and do a violent or non-violent takeover of the United States government and the Chinese government.”
-> — Buck Shlegeris, CEO of the AI safety group Redwood Research, describing the misaligned-AI scenario he most worries about, in a Fortune report on the safety groups that watch the AI labs ([source](https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/))
+> “Can you name a new product AI has enabled that we haven't had access to before?”
+> — Martin Casado, partner at Andreessen Horowitz, questioning how much AI has really changed so far, in a TechCrunch profile of the investor ([source](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/))
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **37/100, Restless (level 2 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **36/100, Restless (level 2 of 5), down 9 in 24 hours.**
 
 What moved it:
 
 - MIT mathematician confirms OpenAI's million-dollar math proof (+12)
 - VC gives an AI $20K and his house. The TV has opinions (+4)
-- Older stories cooling off (-19)
+- Older stories cooling off (-25)
 
-Last 24 hours: 41 at 16:13 ET, 44 at 19:13 ET, 55 at 22:14 ET, 46 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 44 at 10:14 ET, 37 at 13:15 ET.
+Last 24 hours: 45 at 14:16 ET, 41 at 17:14 ET, 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

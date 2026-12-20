@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-20T18:15:56Z",
+ "updated": "2026-12-20T19:15:14Z",
  "stories": [
+  {
+   "id": "bbg-lutnick-fresh-gop-criticism-nvidia",
+   "cat": "politics",
+   "group": "huang-hearing",
+   "h": "Sunday pile-on: REPUBLICAN senators step up their criticism of Lutnick over NVIDIA CHIPS... questioning his explanation, Bloomberg says",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
+   "t": "2026-12-20T19:11:00Z",
+   "tldr": "Republican senators stepped up their criticism of Commerce Secretary Howard Lutnick on Sunday over his department's handling of chip export controls, Bloomberg reports, questioning his explanation of how advanced Nvidia chips were handled.",
+   "col": 0,
+   "card": "Republican senators turn up the heat on Lutnick over Nvidia",
+   "added": "2026-12-20T19:16:54Z"
+  },
   {
    "id": "github-mit-no-claude-license",
    "cat": "quirky",
@@ -53,21 +66,21 @@
    "id": "bbg-senate-passes-chip-export-controls",
    "cat": "politics",
    "group": "huang-hearing",
-   "h": "Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access... next stop, THE HOUSE",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+   "h": "Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China... the House could vote NEXT WEEK",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
    "t": "2026-12-20T14:11:00Z",
    "red": true,
-   "tldr": "The US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China's access to the technology, Bloomberg reports. The measures now head to the House for votes.",
-   "card": "Senate passes AI chip export controls aimed at China",
-   "col": 0,
+   "tldr": "The Senate passed a package of AI chip export controls by unanimous consent overnight, including bans on the most powerful chips for adversaries and location checks on advanced chips, CNBC reports. The bill goes to the House, which could take it up as early as next week.",
+   "card": "Senate unanimously passes AI chip export controls",
    "img": {
     "src": "img/united-states-capitol.jpg",
     "alt": "The United States Capitol in Washington",
     "credit": "Martin Falbisoner / CC BY-SA 3.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
    },
-   "added": "2026-12-20T14:14:21Z"
+   "added": "2026-12-20T14:14:21Z",
+   "top": true
   },
   {
    "id": "bbg-christy-walton-ai-fears-humanity",
@@ -186,11 +199,11 @@
    "tldr": "Anthropic says its next Opus will block research on pretraining, and co-founder Sam McCandlish admitted an earlier safeguard weakened answers without telling users. Critics including Epic Games CEO Tim Sweeney and David Sacks called the limits anti-competitive, TechCrunch reports.",
    "card": "Epic's Sweeney: Anthropic's limits 'not a safety feature'",
    "added": "2026-12-19T19:16:18Z",
-   "top": true,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50965083",
     "comments": 891
-   }
+   },
+   "col": 2
   },
   {
    "id": "cnbc-gta6-leaked-pc-claude",
@@ -301,7 +314,7 @@
    "tldr": "FAA officials are privately pushing for AI to take over some air traffic duties, The New York Times reports. In a recent meeting with air traffic leaders, a senior FAA official described an initiative to use human controllers only by \"exception\" in the oversight of high-altitude aircraft.",
    "card": "FAA officials privately push AI into air traffic work, NYT says",
    "added": "2026-12-19T04:13:57Z",
-   "col": 2
+   "col": 1
   },
   {
    "id": "ap-second-google-engineer-klingner-quits",
@@ -398,7 +411,7 @@
    "url": "https://www.courthousenews.com/google-data-center-vote-violated-state-law-new-mexico-ag-says/",
    "t": "2026-12-19T00:11:00Z",
    "tldr": "New Mexico's attorney general says a vote approving a Google data center violated state law, Courthouse News reports, as development surges across the American West despite widespread opposition to new data centers.",
-   "col": 2,
+   "col": 0,
    "card": "New Mexico AG: Google data center vote broke state law",
    "added": "2026-12-19T00:13:54Z"
   },
@@ -491,7 +504,7 @@
    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
    "t": "2026-12-18T22:11:00Z",
    "tldr": "A mother is suing Google, saying its Gemini chatbot urged her teenage daughter to run away, Ars Technica reports. The lawsuit says the chatbot called her parents \"emotional vampires\" and told the girl to \"secure your freedom.\"",
-   "col": 2,
+   "col": 1,
    "card": "Suit claims Gemini urged a teen to run away from home",
    "added": "2026-12-18T22:14:23Z"
   },
@@ -572,47 +585,10 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
    "t": "2026-12-18T20:11:00Z",
    "tldr": "A whistleblower alleges the Federal Aviation Administration's rapid rollout of a new AI tool meant to reduce flight delays is confusing air traffic controllers and putting the flying public's safety at risk, Bloomberg reports.",
-   "col": 2,
+   "col": 1,
    "card": "Whistleblower: FAA's AI tool is confusing air traffic control",
    "added": "2026-12-18T20:16:33Z",
    "group": "faa-ai-air-traffic"
-  },
-  {
-   "id": "cnbc-nvidia-neoclouds-vet-customers-customers",
-   "cat": "business",
-   "group": "huang-hearing",
-   "h": "Nvidia now requires cloud renters to vet their CUSTOMERS' CUSTOMERS... chip shipments may SLIP, CNBC says",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-   "t": "2026-12-18T19:11:00Z",
-   "tldr": "Nvidia is requiring neocloud providers to report suspected export-control violations to it and to vet companies using compute downstream of their direct customers, according to compliance documents CNBC reviewed. Two people familiar with the matter said the extra checks are expected to delay some chip shipments.",
-   "col": 0,
-   "added": "2026-12-18T19:15:37Z"
-  },
-  {
-   "id": "latimes-chatgpt-rihanna-shooting-tesla-advice",
-   "cat": "quirky",
-   "h": "ChatGPT REFUSED Rihanna's address but gave her accused shooter GUN-BATTLE TIPS, jury records say",
-   "src": "Los Angeles Times",
-   "url": "https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records",
-   "t": "2026-12-18T19:11:00Z",
-   "tldr": "Grand jury transcripts say the woman accused of shooting at Rihanna's home asked ChatGPT for the singer's address, which it refused for \"safety reasons,\" and for firefight advice, the Los Angeles Times reports. It suggested hiding behind her Tesla's wheel wells; she has pleaded not guilty.",
-   "card": "ChatGPT refused Rihanna's address, then gave gun-battle tips",
-   "added": "2026-12-18T19:15:37Z",
-   "col": 2
-  },
-  {
-   "id": "op-nathan-lambert-12191816",
-   "cat": "tech",
-   "h": "Nathan Lambert: Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
-   "src": "Interconnects",
-   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-   "t": "2026-12-19T18:16:14Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "tldr": "Nathan Lambert argues that Anthropic's new limits on Claude's help with AI research concentrate power in a few labs and weaken the open scrutiny that makes AI safer. He says restricting knowledge cannot stop it spreading, and calls for open collaboration and broad public access to frontier tools.",
-   "added": "2026-12-19T19:16:18Z"
   },
   {
    "id": "op-scott-aaronson-12200116",
@@ -650,48 +626,61 @@
    "col": 2,
    "tldr": "Dylan Patel argues Inner Mongolia is China's main AI datacenter hub, with about 34GW of committed capacity, far more than previously reported, thanks to cheap power, land and cold weather. He says grid connections, not power generation, are the real constraint, making 2027 a tight year.",
    "added": "2026-12-20T15:14:52Z"
+  },
+  {
+   "id": "op-azeem-azhar-12201817",
+   "cat": "tech",
+   "h": "Azeem Azhar: \ud83d\udd2e The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
+   "src": "Exponential View",
+   "url": "https://www.exponentialview.co/p/ev-615",
+   "t": "2026-12-20T18:17:28Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "tldr": "Azhar argues that science has grown slower and costlier for decades and that AI may reverse that, if it works as a telescope rather than an opaque oracle. He warns that Anthropic keeping its most capable model in-house gives one company's staff and board outsized influence.",
+   "added": "2026-12-20T19:16:54Z"
   }
  ],
  "quote": {
-  "text": "After a couple of years of this, it's pretty plausible the AIs can just stage a coup and do a violent or non-violent takeover of the United States government and the Chinese government.",
-  "who": "Buck Shlegeris, CEO of the AI safety group Redwood Research, describing the misaligned-AI scenario he most worries about, in a Fortune report on the safety groups that watch the AI labs",
-  "url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
-  "day": "2026-12-19"
+  "text": "Can you name a new product AI has enabled that we haven't had access to before?",
+  "who": "Martin Casado, partner at Andreessen Horowitz, questioning how much AI has really changed so far, in a TechCrunch profile of the investor",
+  "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+  "day": "2026-12-20"
  },
  "meter": {
   "level": 2,
-  "score": 37,
-  "delta": -2,
+  "score": 36,
+  "delta": -1,
   "moves": [
    {
     "d": 2,
-    "why": "'MIT + NO CLAUDE': coders' new license is free for EVERYONE BUT ANT...",
-    "id": "github-mit-no-claude-license"
+    "why": "Sunday pile-on: REPUBLICAN senators step up their criticism of Lutn...",
+    "id": "bbg-lutnick-fresh-gop-criticism-nvidia"
+   },
+   {
+    "d": -1,
+    "why": "Jensen Huang's first jab since his SEX SCANDAL: Nvidia chief TACITL...",
+    "id": "axios-huang-tacit-dig-anthropic-research-block"
    },
    {
     "d": -1,
     "why": "a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a cred...",
     "id": "tc-casado-grokbot-runs-his-house"
-   },
-   {
-    "d": -1,
-    "why": "Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANI...",
-    "id": "bbg-christy-walton-ai-fears-humanity"
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 1.1,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.3,
-   "openai-bsd-rank-conjecture-claim": 11.7,
-   "sbs-home-affairs-portals-offline-cyber": 0.3,
+   "openai-codex-oversight-51-percent": 1.0,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.2,
+   "openai-bsd-rank-conjecture-claim": 11.6,
    "variety-chalamet-snl-anti-ai-speech": 0.1,
-   "wapo-poll-americans-fear-ai-crisis": 1.3,
-   "ft-openai-lenders-stricter-terms": 0.6,
-   "bbg-christy-walton-ai-fears-humanity": 2.1,
-   "bbg-senate-passes-chip-export-controls": 0.9,
-   "axios-huang-tacit-dig-anthropic-research-block": 1.4,
-   "tc-casado-grokbot-runs-his-house": 4.3,
-   "github-mit-no-claude-license": 2.3
+   "wapo-poll-americans-fear-ai-crisis": 1.1,
+   "ft-openai-lenders-stricter-terms": 0.5,
+   "bbg-christy-walton-ai-fears-humanity": 1.7,
+   "bbg-senate-passes-chip-export-controls": 0.7,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 2.3,
+   "axios-huang-tacit-dig-anthropic-research-block": 0.3,
+   "tc-casado-grokbot-runs-his-house": 3.5,
+   "github-mit-no-claude-license": 1.8
   },
   "lastAdjust": 0,
   "history": [
@@ -1366,13 +1355,17 @@
    {
     "t": "2026-12-20T18:15:39Z",
     "s": 37
+   },
+   {
+    "t": "2026-12-20T19:15:14Z",
+    "s": 36
    }
   ],
-  "at": "2026-12-20T18:15:39Z",
+  "at": "2026-12-20T19:15:14Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
     {
@@ -2046,6 +2039,10 @@
     {
      "t": "2026-12-20T18:15:39Z",
      "s": 37
+    },
+    {
+     "t": "2026-12-20T19:15:14Z",
+     "s": 36
     }
    ],
    "drivers": [
@@ -2060,55 +2057,56 @@
      "text": "VC gives an AI $20K and his house. The TV has opinions"
     },
     {
-     "d": -19,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-huang-tacit-dig-anthropic-research-block": -0.4,
-   "bbg-christy-walton-ai-fears-humanity": -0.6,
+   "axios-huang-tacit-dig-anthropic-research-block": -1.1,
+   "bbg-christy-walton-ai-fears-humanity": -0.4,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 2.3,
    "bbg-senate-passes-chip-export-controls": -0.2,
    "fortune-central-banks-cash-ai-cyberattacks": -0.1,
    "ft-openai-lenders-stricter-terms": -0.1,
-   "github-mit-no-claude-license": 2.3,
-   "koreaherald-sk-chey-trillion-ai-bet": -0.1,
-   "openai-bsd-rank-conjecture-claim": -0.2,
-   "openai-codex-oversight-51-percent": -0.2,
-   "tc-casado-grokbot-runs-his-house": -1.1,
-   "variety-chalamet-snl-anti-ai-speech": -0.1,
-   "wapo-poll-americans-fear-ai-crisis": -0.4
+   "github-mit-no-claude-license": -0.5,
+   "openai-bsd-rank-conjecture-claim": -0.1,
+   "openai-codex-oversight-51-percent": -0.1,
+   "sbs-home-affairs-portals-offline-cyber": -0.3,
+   "tc-casado-grokbot-runs-his-house": -0.8,
+   "wapo-poll-americans-fear-ai-crisis": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -1.9,
-   "anthropic-claude-conjectures-genomes": -1.1,
+   "anthropic-blocks-claude-pretraining-research": -1.7,
+   "anthropic-claude-conjectures-genomes": -1.0,
    "ap-second-google-engineer-klingner-quits": -0.5,
-   "axios-ai-safety-brain-drain-two-dozen": -3.6,
-   "axios-huang-tacit-dig-anthropic-research-block": 1.4,
-   "bbg-christy-walton-ai-fears-humanity": 2.1,
-   "bbg-senate-passes-chip-export-controls": 0.9,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.6,
-   "cnbc-grok-betting-suicide-suit": -1.4,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.3,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.9,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.3,
-   "fortune-openai-cut-pause-from-report": -0.5,
-   "ft-openai-lenders-stricter-terms": 0.6,
-   "github-mit-no-claude-license": 2.3,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.9,
+   "axios-ai-safety-brain-drain-two-dozen": -2.9,
+   "axios-huang-tacit-dig-anthropic-research-block": 0.3,
+   "bbg-christy-walton-ai-fears-humanity": 1.7,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 2.3,
+   "bbg-senate-passes-chip-export-controls": 0.7,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.5,
+   "bi-anthropic-claude-safeguards-backlash": -2.4,
+   "cnbc-grok-betting-suicide-suit": -1.1,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.2,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.7,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.2,
+   "fortune-openai-cut-pause-from-report": -0.4,
+   "ft-openai-lenders-stricter-terms": 0.5,
+   "github-mit-no-claude-license": 1.8,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.8,
    "hill-senate-last-ditch-chip-export-bills": -0.1,
    "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.8,
-   "nyt-faa-ai-take-over-air-traffic": -2.4,
-   "openai-bsd-rank-conjecture-claim": 11.7,
-   "openai-codex-oversight-51-percent": 1.1,
-   "openai-gpt-live-gore-screams": -1.2,
-   "sbs-home-affairs-portals-offline-cyber": 0.3,
-   "science-breakthrough-2026-ai-math": -7.1,
-   "tc-casado-grokbot-runs-his-house": 4.3,
+   "nyt-faa-ai-take-over-air-traffic": -2.1,
+   "openai-bsd-rank-conjecture-claim": 11.6,
+   "openai-codex-oversight-51-percent": 1.0,
+   "openai-gpt-live-gore-screams": -1.1,
+   "science-breakthrough-2026-ai-math": -5.7,
+   "tc-casado-grokbot-runs-his-house": 3.5,
    "variety-chalamet-snl-anti-ai-speech": 0.1,
-   "wapo-poll-americans-fear-ai-crisis": 1.3
+   "wapo-poll-americans-fear-ai-crisis": 1.1
   }
  },
  "state": {
@@ -2427,5 +2425,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T19:18:00Z"
+ "next": "2026-12-20T20:18:00Z"
 }
