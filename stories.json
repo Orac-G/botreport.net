@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:14:13Z",
+ "updated": "2026-12-20T15:14:28Z",
  "stories": [
   {
    "id": "bbg-senate-passes-chip-export-controls",
@@ -84,14 +84,13 @@
   {
    "id": "openai-bsd-rank-conjecture-claim",
    "cat": "tech",
-   "h": "OpenAI's machine now claims HALF of a MILLENNIUM PRIZE problem... an 896-PAGE proof of the BIRCH AND SWINNERTON-DYER rank conjecture",
-   "src": "OpenAI (preprint)",
-   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "h": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof",
+   "src": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
    "t": "2026-12-20T02:11:00Z",
    "lead": true,
    "red": true,
-   "label": "Preprint",
-   "sub": "Posted to OpenAI's GitHub math repository as its Dec. 19 batch, from an unnamed internal model: the rank of every elliptic curve over the rationals equals the order of vanishing of its L-function... the leading coefficient stays open, and no outside mathematician has checked it yet",
+   "sub": "MIT's Andrew Sutherland finished independently confirming the Lean proof close to 1 a.m. ET Sunday... the 896-page result doesn't fully prove the BSD formula, and only two of the seven Clay problems now remain fully intact",
    "img": {
     "src": "img/sam-altman.jpg",
     "alt": "OpenAI CEO Sam Altman in 2025 (file photo)",
@@ -106,8 +105,8 @@
     "url": "https://news.ycombinator.com/item?id=50972351",
     "comments": 14
    },
-   "card": "OpenAI's AI claims HALF a Millennium Prize problem",
-   "tldr": "OpenAI posted an 896-page preprint from an unnamed internal model claiming to prove that, for every elliptic curve over the rationals, the rank equals the order of vanishing of its L-function. The paper says the leading coefficient stays undetermined in general, and no outside mathematician has checked it yet.",
+   "card": "MIT mathematician confirms OpenAI's million-dollar math proof",
+   "tldr": "Scientific American reports that OpenAI has solved the million-dollar version of the Birch and Swinnerton-Dyer conjecture, and that MIT mathematician Andrew Sutherland independently confirmed its Lean proof early Sunday. The result doesn't fully prove the conjecture's formula, but resolves the Clay problem as written.",
    "added": "2026-12-20T02:17:20Z"
   },
   {
@@ -142,7 +141,7 @@
    "top": true,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50965083",
-    "comments": 869
+    "comments": 884
    }
   },
   {
@@ -628,19 +627,6 @@
    "col": 1
   },
   {
-   "id": "op-azeem-azhar-12191415",
-   "cat": "tech",
-   "h": "Azeem Azhar: \ud83d\udd2e AI in science: oracle or telescope?",
-   "src": "Exponential View",
-   "url": "https://www.exponentialview.co/p/fourth-era-science-ai",
-   "t": "2026-12-19T14:15:35Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "tldr": "Azhar argues that AI may usher in a 'fourth phase of science', connecting findings across fields faster than human researchers can and helping counter Eroom's law. He says this could make discovery cheaper and more accessible, while noting it has only worked a few times so far.",
-   "added": "2026-12-19T15:13:46Z"
-  },
-  {
    "id": "op-nathan-lambert-12191816",
    "cat": "tech",
    "h": "Nathan Lambert: Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
@@ -676,6 +662,19 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-20T06:15:51Z"
+  },
+  {
+   "id": "op-dylan-patel-12201415",
+   "cat": "tech",
+   "h": "Dylan Patel: China\u2019s West Texas: Inside Inner Mongolia\u2019s 34GW Datacenter Market",
+   "src": "SemiAnalysis",
+   "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+   "t": "2026-12-20T14:15:59Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "tldr": "Dylan Patel argues Inner Mongolia is China's main AI datacenter hub, with about 34GW of committed capacity, far more than previously reported, thanks to cheap power, land and cold weather. He says grid connections, not power generation, are the real constraint, making 2027 a tight year.",
+   "added": "2026-12-20T15:14:52Z"
   }
  ],
  "quote": {
@@ -686,44 +685,35 @@
  },
  "meter": {
   "level": 3,
-  "score": 46,
-  "delta": 5,
+  "score": 44,
+  "delta": -2,
   "moves": [
    {
-    "d": 10,
-    "why": "Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access......",
-    "id": "bbg-senate-passes-chip-export-controls"
-   },
-   {
-    "d": -2,
+    "d": -1,
     "why": "Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANI...",
     "id": "bbg-christy-walton-ai-fears-humanity"
    },
    {
     "d": -1,
-    "why": "OpenAI's machine now claims HALF of a MILLENNIUM PRIZE problem... a...",
-    "id": "openai-bsd-rank-conjecture-claim"
+    "why": "MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next ye...",
+    "id": "wapo-poll-americans-fear-ai-crisis"
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 1.6,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.8,
-   "cnbc-gta6-leaked-pc-claude": 0.3,
-   "openai-bsd-rank-conjecture-claim": 11.9,
-   "koreaherald-sk-chey-trillion-ai-bet": 0.2,
-   "sbs-home-affairs-portals-offline-cyber": 0.6,
+   "openai-codex-oversight-51-percent": 1.5,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.7,
+   "cnbc-gta6-leaked-pc-claude": 0.2,
+   "openai-bsd-rank-conjecture-claim": 11.8,
+   "koreaherald-sk-chey-trillion-ai-bet": 0.1,
+   "sbs-home-affairs-portals-offline-cyber": 0.5,
    "variety-chalamet-snl-anti-ai-speech": 0.3,
-   "wapo-poll-americans-fear-ai-crisis": 3.1,
-   "ft-openai-lenders-stricter-terms": 1.3,
-   "bbg-christy-walton-ai-fears-humanity": 4.9,
-   "bbg-senate-passes-chip-export-controls": 10.3
+   "wapo-poll-americans-fear-ai-crisis": 2.5,
+   "ft-openai-lenders-stricter-terms": 1.1,
+   "bbg-christy-walton-ai-fears-humanity": 4.0,
+   "bbg-senate-passes-chip-export-controls": 10.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T15:14:03Z",
-    "s": 43
-   },
    {
     "t": "2026-12-13T16:13:26Z",
     "s": 40
@@ -1391,19 +1381,19 @@
    {
     "t": "2026-12-20T14:13:47Z",
     "s": 46
+   },
+   {
+    "t": "2026-12-20T15:14:28Z",
+    "s": 44
    }
   ],
-  "at": "2026-12-20T14:13:47Z",
+  "at": "2026-12-20T15:14:28Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 4,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T15:14:03Z",
-     "s": 43
-    },
     {
      "t": "2026-12-13T16:13:26Z",
      "s": 40
@@ -2071,13 +2061,17 @@
     {
      "t": "2026-12-20T14:13:47Z",
      "s": 46
+    },
+    {
+     "t": "2026-12-20T15:14:28Z",
+     "s": 44
     }
    ],
    "drivers": [
     {
      "d": 12,
      "id": "openai-bsd-rank-conjecture-claim",
-     "text": "OpenAI's AI claims HALF a Millennium Prize problem"
+     "text": "MIT mathematician confirms OpenAI's million-dollar math proof"
     },
     {
      "d": 10,
@@ -2085,54 +2079,52 @@
      "text": "Senate passes AI chip export controls aimed at China"
     },
     {
-     "d": -18,
+     "d": -20,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-christy-walton-ai-fears-humanity": -1.6,
-   "bbg-senate-passes-chip-export-controls": 10.3,
+   "bbg-christy-walton-ai-fears-humanity": -0.9,
+   "bbg-senate-passes-chip-export-controls": -0.1,
    "cnbc-gta6-leaked-pc-claude": -0.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.4,
-   "ft-openai-lenders-stricter-terms": -0.4,
-   "openai-bsd-rank-conjecture-claim": -1.2,
-   "openai-codex-oversight-51-percent": -0.3,
-   "sbs-home-affairs-portals-offline-cyber": -0.2,
-   "variety-chalamet-snl-anti-ai-speech": -0.1,
-   "wapo-poll-americans-fear-ai-crisis": -1.0
+   "fortune-central-banks-cash-ai-cyberattacks": -0.1,
+   "ft-openai-lenders-stricter-terms": -0.2,
+   "koreaherald-sk-chey-trillion-ai-bet": -0.1,
+   "openai-bsd-rank-conjecture-claim": -0.1,
+   "openai-codex-oversight-51-percent": -0.1,
+   "sbs-home-affairs-portals-offline-cyber": -0.1,
+   "wapo-poll-americans-fear-ai-crisis": -0.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -2.9,
-   "anthropic-claude-conjectures-genomes": -1.6,
-   "ap-second-google-engineer-klingner-quits": -3.3,
+   "anthropic-blocks-claude-pretraining-research": -2.6,
+   "anthropic-claude-conjectures-genomes": -1.5,
+   "ap-second-google-engineer-klingner-quits": -0.7,
+   "axios-ai-safety-brain-drain-two-dozen": -6.9,
    "bbg-amazon-vistra-dozen-reactors-pa": -0.1,
-   "bbg-christy-walton-ai-fears-humanity": 4.9,
-   "bbg-oracle-openai-pipeline-delayed": -0.3,
-   "bbg-senate-passes-chip-export-controls": 10.3,
-   "bbg-wang-yi-unchecked-ai-safeguards": -1.5,
-   "chn-nm-ag-google-data-center-vote": -0.3,
-   "cnbc-anthropic-closes-above-2-trillion": -0.1,
-   "cnbc-grok-betting-suicide-suit": -3.5,
-   "cnbc-gta6-leaked-pc-claude": 0.3,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.4,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -2.2,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.8,
-   "fortune-openai-cut-pause-from-report": -0.7,
-   "ft-openai-lenders-stricter-terms": 1.3,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.5,
-   "hill-senate-last-ditch-chip-export-bills": -0.4,
-   "koreaherald-sk-chey-trillion-ai-bet": 0.2,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.3,
-   "nyt-faa-ai-take-over-air-traffic": -3.7,
-   "openai-bsd-rank-conjecture-claim": 11.9,
-   "openai-codex-oversight-51-percent": 1.6,
-   "openai-gpt-live-gore-screams": -1.8,
-   "sbs-home-affairs-portals-offline-cyber": 0.6,
+   "bbg-christy-walton-ai-fears-humanity": 4.0,
+   "bbg-senate-passes-chip-export-controls": 10.2,
+   "bbg-wang-yi-unchecked-ai-safeguards": -1.2,
+   "cnbc-grok-betting-suicide-suit": -2.8,
+   "cnbc-gta6-leaked-pc-claude": 0.2,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.3,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -1.7,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.7,
+   "fortune-openai-cut-pause-from-report": -0.6,
+   "ft-openai-lenders-stricter-terms": 1.1,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.3,
+   "hill-senate-last-ditch-chip-export-bills": -0.3,
+   "koreaherald-sk-chey-trillion-ai-bet": 0.1,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.2,
+   "nyt-faa-ai-take-over-air-traffic": -3.3,
+   "openai-bsd-rank-conjecture-claim": 11.8,
+   "openai-codex-oversight-51-percent": 1.5,
+   "openai-gpt-live-gore-screams": -1.6,
+   "sbs-home-affairs-portals-offline-cyber": 0.5,
    "variety-chalamet-snl-anti-ai-speech": 0.3,
-   "wapo-poll-americans-fear-ai-crisis": 3.1
+   "wapo-poll-americans-fear-ai-crisis": 2.5
   }
  },
  "state": {
@@ -2451,5 +2443,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T15:18:00Z"
+ "next": "2026-12-20T16:18:00Z"
 }
