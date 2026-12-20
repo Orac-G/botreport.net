@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:14:01Z",
+ "updated": "2026-12-20T17:13:44Z",
  "stories": [
   {
    "id": "axios-huang-tacit-dig-anthropic-research-block",
@@ -462,7 +462,7 @@
     "comments": 425
    },
    "tldr": "Anthropic has published Rattle, a research-preview, Rust-like language whose compiler aims to verify programs down to the x86 Linux executable. Anthropic says its proof system has translated nearly all of Mathlib and checked a Lean proof of the Generalized Riemann Hypothesis, which is not peer-reviewed.",
-   "col": 2,
+   "col": 1,
    "card": "Anthropic's Rattle aims to prove code correct down to the bytes",
    "added": "2026-12-18T22:14:23Z"
   },
@@ -518,12 +518,6 @@
    "red": true,
    "sub": "Neel Nanda says reading AIs' 'minds' won't be ready in time to notice before they 'GO ROGUE'... he's leaving to focus on 'BUYING THE WORLD TIME'",
    "tldr": "Neel Nanda, who led Google DeepMind's interpretability team, has resigned, warning the industry could trigger an \"AI Chernobyl\", the Guardian reports. In a Guardian essay he says AI is moving too fast for interpretability to be ready in time, and he is shifting to \"buying the world time.\"",
-   "img": {
-    "src": "img/googleplex.jpg",
-    "alt": "Google's headquarters in Mountain View, California (file photo); DeepMind is Google's AI division",
-    "credit": "Austin McKinley / CC BY 3.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
-   },
    "card": "DeepMind's interpretability chief quits: 'We must slow AI'",
    "added": "2026-12-18T20:16:33Z",
    "group": "google-safety-resignations",
@@ -594,18 +588,18 @@
    "tldr": "Grand jury transcripts say the woman accused of shooting at Rihanna's home asked ChatGPT for the singer's address, which it refused for \"safety reasons,\" and for firefight advice, the Los Angeles Times reports. It suggested hiding behind her Tesla's wheel wells; she has pleaded not guilty.",
    "card": "ChatGPT refused Rihanna's address, then gave gun-battle tips",
    "added": "2026-12-18T19:15:37Z",
-   "col": 1
+   "col": 2
   },
   {
    "id": "cnbc-micron-sold-out-2027-shares-fall",
    "cat": "business",
-   "h": "Micron's memory is SOLD OUT through 2027... and the stock SINKS ABOUT 8% anyway",
+   "h": "Micron's memory is SOLD OUT through 2027... and the stock SANK ABOUT 6% anyway",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
    "t": "2026-12-18T19:11:00Z",
-   "tldr": "Micron beat earnings expectations, said its HBM memory is sold out through 2027 and guided to revenue nearly tripling, but its shares fell about 8% on Friday, CNBC reports. Analysts say investors worry about what happens to memory demand in 2028.",
+   "tldr": "Micron beat earnings expectations, said its HBM memory is sold out through 2027 and guided to revenue nearly tripling, but its shares fell about 6% on Friday, CNBC reports. Analysts say investors worry about what happens to memory demand in 2028.",
    "col": 0,
-   "card": "Micron sold out through 2027, stock still sinks about 8%",
+   "card": "Micron sold out through 2027, stock still sank about 6%",
    "added": "2026-12-18T19:15:37Z"
   },
   {
@@ -619,18 +613,6 @@
    "tldr": "The Commerce Department added 47 companies, including Megaspeed's Indonesia operation and some firms in China, to its Entity List trade blacklist on national security grounds, CNBC reports. It came a day after Commerce Secretary Howard Lutnick was questioned in the Senate over Nvidia chips diverted to China.",
    "col": 0,
    "added": "2026-12-18T18:14:14Z"
-  },
-  {
-   "id": "cyberscoop-microsoft-pqc-2027-ai-threat",
-   "cat": "tech",
-   "h": "Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption",
-   "src": "CyberScoop",
-   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
-   "t": "2026-12-18T17:11:00Z",
-   "tldr": "Microsoft will move critical products and services to post-quantum cryptography by the end of 2027, citing an AI-accelerated threat landscape, CyberScoop reports. It joined the Linux Foundation-run Post-Quantum Cryptography Alliance and signed a joint statement with Amazon, Anthropic, Apple, Google, OpenAI and others backing faster adoption.",
-   "col": 0,
-   "card": "Microsoft races to quantum-proof encryption by 2027, citing AI",
-   "added": "2026-12-18T17:14:36Z"
   },
   {
    "id": "op-nathan-lambert-12191816",
@@ -690,46 +672,42 @@
   "day": "2026-12-19"
  },
  "meter": {
-  "level": 3,
-  "score": 48,
-  "delta": 4,
+  "level": 2,
+  "score": 39,
+  "delta": -9,
   "moves": [
    {
-    "d": 6,
-    "why": "a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a cred...",
-    "id": "tc-casado-grokbot-runs-his-house"
+    "d": -8,
+    "why": "Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access......",
+    "id": "bbg-senate-passes-chip-export-controls"
    },
    {
-    "d": 2,
-    "why": "Jensen Huang's first jab since his SEX SCANDAL: Nvidia chief TACITL...",
-    "id": "axios-huang-tacit-dig-anthropic-research-block"
+    "d": 1,
+    "why": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR m...",
+    "id": "openai-bsd-rank-conjecture-claim"
    },
    {
     "d": -1,
-    "why": "Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANI...",
-    "id": "bbg-christy-walton-ai-fears-humanity"
+    "why": "a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a cred...",
+    "id": "tc-casado-grokbot-runs-his-house"
    }
   ],
   "contrib": {
    "openai-codex-oversight-51-percent": 1.3,
    "fortune-central-banks-cash-ai-cyberattacks": 1.4,
-   "openai-bsd-rank-conjecture-claim": 11.0,
+   "openai-bsd-rank-conjecture-claim": 11.9,
    "koreaherald-sk-chey-trillion-ai-bet": 0.1,
-   "sbs-home-affairs-portals-offline-cyber": 0.4,
+   "sbs-home-affairs-portals-offline-cyber": 0.3,
    "variety-chalamet-snl-anti-ai-speech": 0.2,
-   "wapo-poll-americans-fear-ai-crisis": 1.9,
-   "ft-openai-lenders-stricter-terms": 0.8,
-   "bbg-christy-walton-ai-fears-humanity": 3.0,
-   "bbg-senate-passes-chip-export-controls": 9.4,
-   "axios-huang-tacit-dig-anthropic-research-block": 2.0,
-   "tc-casado-grokbot-runs-his-house": 6.0
+   "wapo-poll-americans-fear-ai-crisis": 1.7,
+   "ft-openai-lenders-stricter-terms": 0.7,
+   "bbg-christy-walton-ai-fears-humanity": 2.7,
+   "bbg-senate-passes-chip-export-controls": 1.1,
+   "axios-huang-tacit-dig-anthropic-research-block": 1.8,
+   "tc-casado-grokbot-runs-his-house": 5.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T17:12:52Z",
-    "s": 38
-   },
    {
     "t": "2026-12-13T18:13:37Z",
     "s": 37
@@ -1397,19 +1375,19 @@
    {
     "t": "2026-12-20T16:14:01Z",
     "s": 48
+   },
+   {
+    "t": "2026-12-20T17:13:23Z",
+    "s": 39
    }
   ],
-  "at": "2026-12-20T16:14:01Z",
+  "at": "2026-12-20T17:13:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 9,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T17:12:52Z",
-     "s": 38
-    },
     {
      "t": "2026-12-13T18:13:37Z",
      "s": 37
@@ -2077,68 +2055,68 @@
     {
      "t": "2026-12-20T16:14:01Z",
      "s": 48
+    },
+    {
+     "t": "2026-12-20T17:13:23Z",
+     "s": 39
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 12,
      "id": "openai-bsd-rank-conjecture-claim",
      "text": "MIT mathematician confirms OpenAI's million-dollar math proof"
     },
     {
-     "d": 9,
-     "id": "bbg-senate-passes-chip-export-controls",
-     "text": "Senate passes AI chip export controls aimed at China"
+     "d": 5,
+     "id": "tc-casado-grokbot-runs-his-house",
+     "text": "VC gives an AI $20K and his house. The TV has opinions"
     },
     {
-     "d": -11,
+     "d": -15,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-huang-tacit-dig-anthropic-research-block": 2.0,
-   "bbg-christy-walton-ai-fears-humanity": -1.0,
-   "bbg-senate-passes-chip-export-controls": -0.8,
-   "cnbc-gta6-leaked-pc-claude": -0.2,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.3,
-   "ft-openai-lenders-stricter-terms": -0.3,
-   "openai-bsd-rank-conjecture-claim": -0.8,
-   "openai-codex-oversight-51-percent": -0.2,
+   "axios-huang-tacit-dig-anthropic-research-block": -0.2,
+   "bbg-christy-walton-ai-fears-humanity": -0.3,
+   "bbg-senate-passes-chip-export-controls": -8.3,
+   "ft-openai-lenders-stricter-terms": -0.1,
+   "openai-bsd-rank-conjecture-claim": 0.9,
    "sbs-home-affairs-portals-offline-cyber": -0.1,
-   "tc-casado-grokbot-runs-his-house": 6.0,
-   "variety-chalamet-snl-anti-ai-speech": -0.1,
-   "wapo-poll-americans-fear-ai-crisis": -0.6
+   "tc-casado-grokbot-runs-his-house": -0.6,
+   "wapo-poll-americans-fear-ai-crisis": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -2.4,
-   "anthropic-claude-conjectures-genomes": -1.3,
-   "ap-second-google-engineer-klingner-quits": -0.7,
-   "axios-ai-safety-brain-drain-two-dozen": -5.7,
-   "axios-huang-tacit-dig-anthropic-research-block": 2.0,
-   "bbg-christy-walton-ai-fears-humanity": 3.0,
-   "bbg-senate-passes-chip-export-controls": 9.4,
-   "bbg-wang-yi-unchecked-ai-safeguards": -1.0,
-   "cnbc-grok-betting-suicide-suit": -2.3,
+   "anthropic-blocks-claude-pretraining-research": -2.2,
+   "anthropic-claude-conjectures-genomes": -1.2,
+   "ap-second-google-engineer-klingner-quits": -0.6,
+   "axios-ai-safety-brain-drain-two-dozen": -4.7,
+   "axios-huang-tacit-dig-anthropic-research-block": 1.8,
+   "bbg-christy-walton-ai-fears-humanity": 2.7,
+   "bbg-senate-passes-chip-export-controls": 1.1,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.8,
+   "cnbc-grok-betting-suicide-suit": -1.9,
    "cnbc-nvidia-neoclouds-vet-customers-customers": 0.3,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -1.4,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -1.2,
    "fortune-central-banks-cash-ai-cyberattacks": 1.4,
-   "fortune-openai-cut-pause-from-report": -0.6,
-   "ft-openai-lenders-stricter-terms": 0.8,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.2,
+   "fortune-openai-cut-pause-from-report": -0.5,
+   "ft-openai-lenders-stricter-terms": 0.7,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.1,
    "hill-senate-last-ditch-chip-export-bills": -0.2,
    "koreaherald-sk-chey-trillion-ai-bet": 0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.1,
-   "nyt-faa-ai-take-over-air-traffic": -3.0,
-   "openai-bsd-rank-conjecture-claim": 11.0,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.0,
+   "nyt-faa-ai-take-over-air-traffic": -2.8,
+   "openai-bsd-rank-conjecture-claim": 11.9,
    "openai-codex-oversight-51-percent": 1.3,
-   "openai-gpt-live-gore-screams": -1.5,
-   "sbs-home-affairs-portals-offline-cyber": 0.4,
-   "tc-casado-grokbot-runs-his-house": 6.0,
+   "openai-gpt-live-gore-screams": -1.4,
+   "sbs-home-affairs-portals-offline-cyber": 0.3,
+   "tc-casado-grokbot-runs-his-house": 5.4,
    "variety-chalamet-snl-anti-ai-speech": 0.2,
-   "wapo-poll-americans-fear-ai-crisis": 1.9
+   "wapo-poll-americans-fear-ai-crisis": 1.7
   }
  },
  "state": {
@@ -2457,5 +2435,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T17:18:00Z"
+ "next": "2026-12-20T18:18:00Z"
 }
