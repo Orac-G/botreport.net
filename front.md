@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 20, 2026, 07:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANITY... and says she's ALARMED by the spending](https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity) (Bloomberg)
 - [Lenders hand OpenAI STRICTER TERMS as its losses BALLOON... doubts about its future grow, FT says](https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f) (Financial Times)
 - [Zvi Mowshowitz: Trying to Avoid RSI and Misalignment](https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment) (Zvi Mowshowitz · Opinion)
 - [Australia's hacking wave hits HOME AFFAIRS: forms and portals OFFLINE after a 'cyber incident'... Aldi and Kmart hit too](https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef) (SBS News)
@@ -60,7 +61,6 @@ Updated Sunday, December 20, 2026, 07:14 ET. Every headline links to the origina
 - [Nvidia's board tells Congress it HAD TO bring Huang back... and details TRUMP TEAM talks, NYT says](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) (New York Times)
 - [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
 - [Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html) (CNBC)
-- [Sworn statements claim OpenAI CUT its failed test pause from its PUBLIC Hugging Face hack report... and a research lead called some safety protocols 'THEATER'](https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements) (Fortune)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Sunday, December 20, 2026, 07:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **39/100, Restless (level 2 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- OpenAI's AI claims HALF a Millennium Prize problem (+14)
-- Most Americans fear an AI crisis within a year, poll finds (+5)
-- Older stories cooling off (-28)
+- OpenAI's AI claims HALF a Millennium Prize problem (+13)
+- Walmart heiress warns AI will ultimately harm humanity (+6)
+- Older stories cooling off (-23)
 
-Last 24 hours: 42 at 10:13 ET, 40 at 13:14 ET, 41 at 16:13 ET, 44 at 19:13 ET, 55 at 22:14 ET, 46 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET.
+Last 24 hours: 39 at 11:13 ET, 45 at 14:16 ET, 41 at 17:14 ET, 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
