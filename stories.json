@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:15:14Z",
+ "updated": "2026-12-20T20:13:03Z",
  "stories": [
   {
    "id": "bbg-lutnick-fresh-gop-criticism-nvidia",
@@ -566,31 +566,6 @@
    "added": "2026-12-18T20:16:33Z"
   },
   {
-   "id": "hill-dc-blackouts-data-centers-summer",
-   "cat": "business",
-   "h": "Grid operator warns it may CUT DATA CENTERS' POWER to spare DC ROLLING BLACKOUTS next summer",
-   "src": "The Hill",
-   "url": "https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland/",
-   "t": "2026-12-18T20:11:00Z",
-   "tldr": "The operator of the Washington region's electric grid is warning it may have to cut power to data centers to prevent rolling blackouts across the metropolitan area next summer, The Hill reports.",
-   "card": "DC grid may pull the plug on data centers next summer",
-   "added": "2026-12-18T20:16:33Z",
-   "col": 1
-  },
-  {
-   "id": "bbg-faa-ai-tool-whistleblower",
-   "cat": "politics",
-   "h": "Whistleblower ALLEGES the FAA's rushed AI delay-cutter is CONFUSING AIR TRAFFIC CONTROLLERS... and putting flyers at risk, Bloomberg says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
-   "t": "2026-12-18T20:11:00Z",
-   "tldr": "A whistleblower alleges the Federal Aviation Administration's rapid rollout of a new AI tool meant to reduce flight delays is confusing air traffic controllers and putting the flying public's safety at risk, Bloomberg reports.",
-   "col": 1,
-   "card": "Whistleblower: FAA's AI tool is confusing air traffic control",
-   "added": "2026-12-18T20:16:33Z",
-   "group": "faa-ai-air-traffic"
-  },
-  {
    "id": "op-scott-aaronson-12200116",
    "cat": "tech",
    "h": "Scott Aaronson: Dispatches",
@@ -649,19 +624,9 @@
  },
  "meter": {
   "level": 2,
-  "score": 36,
-  "delta": -1,
+  "score": 33,
+  "delta": -3,
   "moves": [
-   {
-    "d": 2,
-    "why": "Sunday pile-on: REPUBLICAN senators step up their criticism of Lutn...",
-    "id": "bbg-lutnick-fresh-gop-criticism-nvidia"
-   },
-   {
-    "d": -1,
-    "why": "Jensen Huang's first jab since his SEX SCANDAL: Nvidia chief TACITL...",
-    "id": "axios-huang-tacit-dig-anthropic-research-block"
-   },
    {
     "d": -1,
     "why": "a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a cred...",
@@ -669,25 +634,21 @@
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 1.0,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.2,
-   "openai-bsd-rank-conjecture-claim": 11.6,
+   "openai-codex-oversight-51-percent": 0.9,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.1,
+   "openai-bsd-rank-conjecture-claim": 11.7,
    "variety-chalamet-snl-anti-ai-speech": 0.1,
-   "wapo-poll-americans-fear-ai-crisis": 1.1,
-   "ft-openai-lenders-stricter-terms": 0.5,
-   "bbg-christy-walton-ai-fears-humanity": 1.7,
-   "bbg-senate-passes-chip-export-controls": 0.7,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 2.3,
-   "axios-huang-tacit-dig-anthropic-research-block": 0.3,
-   "tc-casado-grokbot-runs-his-house": 3.5,
-   "github-mit-no-claude-license": 1.8
+   "wapo-poll-americans-fear-ai-crisis": 0.9,
+   "ft-openai-lenders-stricter-terms": 0.4,
+   "bbg-christy-walton-ai-fears-humanity": 1.4,
+   "bbg-senate-passes-chip-export-controls": 0.6,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.9,
+   "axios-huang-tacit-dig-anthropic-research-block": 0.2,
+   "tc-casado-grokbot-runs-his-house": 2.8,
+   "github-mit-no-claude-license": 1.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T19:15:33Z",
-    "s": 35
-   },
    {
     "t": "2026-12-13T20:13:52Z",
     "s": 42
@@ -1359,19 +1320,19 @@
    {
     "t": "2026-12-20T19:15:14Z",
     "s": 36
+   },
+   {
+    "t": "2026-12-20T20:13:03Z",
+    "s": 33
    }
   ],
-  "at": "2026-12-20T19:15:14Z",
+  "at": "2026-12-20T20:13:03Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -10,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T19:15:33Z",
-     "s": 35
-    },
     {
      "t": "2026-12-13T20:13:52Z",
      "s": 42
@@ -2043,6 +2004,10 @@
     {
      "t": "2026-12-20T19:15:14Z",
      "s": 36
+    },
+    {
+     "t": "2026-12-20T20:13:03Z",
+     "s": 33
     }
    ],
    "drivers": [
@@ -2052,7 +2017,7 @@
      "text": "MIT mathematician confirms OpenAI's million-dollar math proof"
     },
     {
-     "d": 4,
+     "d": 3,
      "id": "tc-casado-grokbot-runs-his-house",
      "text": "VC gives an AI $20K and his house. The TV has opinions"
     },
@@ -2063,50 +2028,48 @@
    ]
   },
   "change": {
-   "axios-huang-tacit-dig-anthropic-research-block": -1.1,
-   "bbg-christy-walton-ai-fears-humanity": -0.4,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 2.3,
-   "bbg-senate-passes-chip-export-controls": -0.2,
+   "axios-huang-tacit-dig-anthropic-research-block": -0.1,
+   "bbg-christy-walton-ai-fears-humanity": -0.3,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.4,
+   "bbg-senate-passes-chip-export-controls": -0.1,
    "fortune-central-banks-cash-ai-cyberattacks": -0.1,
    "ft-openai-lenders-stricter-terms": -0.1,
-   "github-mit-no-claude-license": -0.5,
-   "openai-bsd-rank-conjecture-claim": -0.1,
+   "github-mit-no-claude-license": -0.3,
+   "openai-bsd-rank-conjecture-claim": 0.1,
    "openai-codex-oversight-51-percent": -0.1,
-   "sbs-home-affairs-portals-offline-cyber": -0.3,
-   "tc-casado-grokbot-runs-his-house": -0.8,
+   "tc-casado-grokbot-runs-his-house": -0.7,
    "wapo-poll-americans-fear-ai-crisis": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -1.7,
-   "anthropic-claude-conjectures-genomes": -1.0,
-   "ap-second-google-engineer-klingner-quits": -0.5,
-   "axios-ai-safety-brain-drain-two-dozen": -2.9,
-   "axios-huang-tacit-dig-anthropic-research-block": 0.3,
-   "bbg-christy-walton-ai-fears-humanity": 1.7,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 2.3,
-   "bbg-senate-passes-chip-export-controls": 0.7,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.5,
-   "bi-anthropic-claude-safeguards-backlash": -2.4,
-   "cnbc-grok-betting-suicide-suit": -1.1,
+   "anthropic-blocks-claude-pretraining-research": -1.6,
+   "anthropic-claude-conjectures-genomes": -0.9,
+   "ap-second-google-engineer-klingner-quits": -0.4,
+   "axios-ai-safety-brain-drain-two-dozen": -2.4,
+   "axios-huang-tacit-dig-anthropic-research-block": 0.2,
+   "bbg-christy-walton-ai-fears-humanity": 1.4,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.9,
+   "bbg-senate-passes-chip-export-controls": 0.6,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.4,
+   "bi-anthropic-claude-safeguards-backlash": -2.0,
+   "cnbc-grok-betting-suicide-suit": -0.9,
    "cnbc-nvidia-neoclouds-vet-customers-customers": 0.2,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.7,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.2,
-   "fortune-openai-cut-pause-from-report": -0.4,
-   "ft-openai-lenders-stricter-terms": 0.5,
-   "github-mit-no-claude-license": 1.8,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.6,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.1,
+   "ft-openai-lenders-stricter-terms": 0.4,
+   "github-mit-no-claude-license": 1.5,
    "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.8,
    "hill-senate-last-ditch-chip-export-bills": -0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.8,
-   "nyt-faa-ai-take-over-air-traffic": -2.1,
-   "openai-bsd-rank-conjecture-claim": 11.6,
-   "openai-codex-oversight-51-percent": 1.0,
-   "openai-gpt-live-gore-screams": -1.1,
-   "science-breakthrough-2026-ai-math": -5.7,
-   "tc-casado-grokbot-runs-his-house": 3.5,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.7,
+   "nyt-faa-ai-take-over-air-traffic": -2.0,
+   "openai-bsd-rank-conjecture-claim": 11.7,
+   "openai-codex-oversight-51-percent": 0.9,
+   "openai-gpt-live-gore-screams": -1.0,
+   "science-breakthrough-2026-ai-math": -4.7,
+   "tc-casado-grokbot-runs-his-house": 2.8,
    "variety-chalamet-snl-anti-ai-speech": 0.1,
-   "wapo-poll-americans-fear-ai-crisis": 1.1
+   "wapo-poll-americans-fear-ai-crisis": 0.9
   }
  },
  "state": {
@@ -2257,21 +2220,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:58 ET",
+   "asOf": "15:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46717.0,
-     "chg": -0.22
+     "price": 46903.0,
+     "chg": 0.03
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1547.88,
-     "chg": 0.31
+     "price": 1555.9,
+     "chg": 0.81
     }
    ]
   },
@@ -2425,5 +2388,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T20:18:00Z"
+ "next": "2026-12-20T21:18:00Z"
 }

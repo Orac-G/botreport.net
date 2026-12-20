@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -56,8 +56,6 @@ Updated Sunday, December 20, 2026, 14:15 ET. Every headline links to the origina
 - [University of Toronto tells staff to be ready to WORK OFFLINE for two months... and PRINT OUT critical documents as AI-hacking fears grow, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks) (Bloomberg)
 - [Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development – now'](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown) (The Guardian)
 - [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
-- [Grid operator warns it may CUT DATA CENTERS' POWER to spare DC ROLLING BLACKOUTS next summer](https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland/) (The Hill)
-- [Whistleblower ALLEGES the FAA's rushed AI delay-cutter is CONFUSING AIR TRAFFIC CONTROLLERS... and putting flyers at risk, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety) (Bloomberg)
 
 ## Quote of the Day
 
@@ -66,15 +64,15 @@ Updated Sunday, December 20, 2026, 14:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **36/100, Restless (level 2 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **33/100, Restless (level 2 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - MIT mathematician confirms OpenAI's million-dollar math proof (+12)
-- VC gives an AI $20K and his house. The TV has opinions (+4)
+- VC gives an AI $20K and his house. The TV has opinions (+3)
 - Older stories cooling off (-25)
 
-Last 24 hours: 45 at 14:16 ET, 41 at 17:14 ET, 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET.
+Last 24 hours: 43 at 15:13 ET, 46 at 18:13 ET, 56 at 21:17 ET, 48 at 00:13 ET, 41 at 03:13 ET, 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
