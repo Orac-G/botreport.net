@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 19, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 19, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, December 19, 2026, 19:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Fans got a LEAKED GTA VI build running on PC with help from CLAUDE... one ran up $2,026 IN 12 HOURS](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html) (CNBC)
 - [Central bankers now tell people to KEEP CASH HANDY... as AI-fueled hacks hit banks: 'There are going to be OUTAGES'](https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/) (Fortune)
 - [Nathan Lambert: Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) (Interconnects · Opinion)
 - [Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakthrough of the Year... even as many proofs sit UNVERIFIED](https://www.science.org/content/article/breakthrough-2026) (Science)
@@ -66,15 +67,15 @@ Updated Saturday, December 19, 2026, 19:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **44/100, Uneasy (level 3 of 5), down 27 in 24 hours.**
+How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), down 20 in 24 hours.**
 
 What moved it:
 
-- Central bankers: keep cash handy, AI hacks mean OUTAGES (+10)
 - Epic's Sweeney: Anthropic's limits 'not a safety feature' (+9)
-- Older stories cooling off (-46)
+- Central bankers: keep cash handy, AI hacks mean OUTAGES (+8)
+- Older stories cooling off (-37)
 
-Last 24 hours: 71 at 19:13 ET, 67 at 22:14 ET, 59 at 01:13 ET, 52 at 04:13 ET, 48 at 07:13 ET, 42 at 10:13 ET, 40 at 13:14 ET, 41 at 16:13 ET, 44 at 19:13 ET.
+Last 24 hours: 66 at 20:15 ET, 67 at 23:13 ET, 55 at 02:13 ET, 49 at 05:14 ET, 45 at 08:13 ET, 39 at 11:13 ET, 45 at 14:16 ET, 41 at 17:14 ET, 46 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
