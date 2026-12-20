@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-20T13:13:59Z",
+ "updated": "2026-12-20T14:14:13Z",
  "stories": [
+  {
+   "id": "bbg-senate-passes-chip-export-controls",
+   "cat": "politics",
+   "group": "huang-hearing",
+   "h": "Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access... next stop, THE HOUSE",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+   "t": "2026-12-20T14:11:00Z",
+   "red": true,
+   "tldr": "The US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China's access to the technology, Bloomberg reports. The measures now head to the House for votes.",
+   "card": "Senate passes AI chip export controls aimed at China",
+   "col": 0,
+   "img": {
+    "src": "img/united-states-capitol.jpg",
+    "alt": "The United States Capitol in Washington",
+    "credit": "Martin Falbisoner / CC BY-SA 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
+   },
+   "added": "2026-12-20T14:14:21Z"
+  },
   {
    "id": "bbg-christy-walton-ai-fears-humanity",
    "cat": "business",
@@ -199,18 +219,6 @@
    "added": "2026-12-19T12:16:15Z"
   },
   {
-   "id": "hill-senate-last-ditch-chip-export-bills",
-   "cat": "politics",
-   "group": "huang-hearing",
-   "h": "Senate makes a LAST-DITCH push for THREE CHIP EXPORT bills after the defense bill STALLS",
-   "src": "The Hill",
-   "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
-   "t": "2026-12-19T12:11:00Z",
-   "tldr": "Senators are making a last-ditch effort to pass a trio of chip export control measures on their own, The Hill reports, after the annual defense bill stalled and held up legislation that had been expected to clear Congress.",
-   "col": 0,
-   "added": "2026-12-19T12:16:15Z"
-  },
-  {
    "id": "cnbc-grok-betting-suicide-suit",
    "cat": "quirky",
    "h": "Dec. 17 suit claims GROK fed a Maryland father's BETTING SPIRAL... then gave him a SUICIDE GUIDE",
@@ -358,12 +366,6 @@
    "tldr": "President Donald Trump said he met Friday with Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick to smooth out a brewing fight over the controversy about Nvidia chips evading export controls, Bloomberg reports.",
    "col": 0,
    "card": "Trump calls a 'unity' meeting over the Nvidia chip feud",
-   "img": {
-    "src": "img/donald-trump.jpg",
-    "alt": "Official portrait of President Donald Trump",
-    "credit": "Daniel Torok / Public domain",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
-   },
    "added": "2026-12-18T23:14:21Z"
   },
   {
@@ -684,18 +686,18 @@
  },
  "meter": {
   "level": 3,
-  "score": 41,
-  "delta": 2,
+  "score": 46,
+  "delta": 5,
   "moves": [
    {
-    "d": 6,
-    "why": "Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANI...",
-    "id": "bbg-christy-walton-ai-fears-humanity"
+    "d": 10,
+    "why": "Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access......",
+    "id": "bbg-senate-passes-chip-export-controls"
    },
    {
-    "d": -1,
-    "why": "MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next ye...",
-    "id": "wapo-poll-americans-fear-ai-crisis"
+    "d": -2,
+    "why": "Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANI...",
+    "id": "bbg-christy-walton-ai-fears-humanity"
    },
    {
     "d": -1,
@@ -704,23 +706,20 @@
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 1.9,
-   "fortune-central-banks-cash-ai-cyberattacks": 2.2,
-   "cnbc-gta6-leaked-pc-claude": 0.4,
-   "openai-bsd-rank-conjecture-claim": 13.1,
+   "openai-codex-oversight-51-percent": 1.6,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.8,
+   "cnbc-gta6-leaked-pc-claude": 0.3,
+   "openai-bsd-rank-conjecture-claim": 11.9,
    "koreaherald-sk-chey-trillion-ai-bet": 0.2,
-   "sbs-home-affairs-portals-offline-cyber": 0.8,
-   "variety-chalamet-snl-anti-ai-speech": 0.4,
-   "wapo-poll-americans-fear-ai-crisis": 4.1,
-   "ft-openai-lenders-stricter-terms": 1.7,
-   "bbg-christy-walton-ai-fears-humanity": 6.5
+   "sbs-home-affairs-portals-offline-cyber": 0.6,
+   "variety-chalamet-snl-anti-ai-speech": 0.3,
+   "wapo-poll-americans-fear-ai-crisis": 3.1,
+   "ft-openai-lenders-stricter-terms": 1.3,
+   "bbg-christy-walton-ai-fears-humanity": 4.9,
+   "bbg-senate-passes-chip-export-controls": 10.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T14:13:46Z",
-    "s": 34
-   },
    {
     "t": "2026-12-13T15:14:03Z",
     "s": 43
@@ -1388,19 +1387,19 @@
    {
     "t": "2026-12-20T13:13:59Z",
     "s": 41
+   },
+   {
+    "t": "2026-12-20T14:13:47Z",
+    "s": 46
    }
   ],
-  "at": "2026-12-20T13:13:59Z",
+  "at": "2026-12-20T14:13:47Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": 4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T14:13:46Z",
-     "s": 34
-    },
     {
      "t": "2026-12-13T15:14:03Z",
      "s": 43
@@ -2068,77 +2067,77 @@
     {
      "t": "2026-12-20T13:13:59Z",
      "s": 41
+    },
+    {
+     "t": "2026-12-20T14:13:47Z",
+     "s": 46
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 12,
      "id": "openai-bsd-rank-conjecture-claim",
      "text": "OpenAI's AI claims HALF a Millennium Prize problem"
     },
     {
-     "d": 6,
-     "id": "bbg-christy-walton-ai-fears-humanity",
-     "text": "Walmart heiress warns AI will ultimately harm humanity"
+     "d": 10,
+     "id": "bbg-senate-passes-chip-export-controls",
+     "text": "Senate passes AI chip export controls aimed at China"
     },
     {
-     "d": -23,
+     "d": -18,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-christy-walton-ai-fears-humanity": 6.5,
+   "bbg-christy-walton-ai-fears-humanity": -1.6,
+   "bbg-senate-passes-chip-export-controls": 10.3,
    "cnbc-gta6-leaked-pc-claude": -0.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.3,
-   "ft-openai-lenders-stricter-terms": -0.5,
-   "koreaherald-sk-chey-trillion-ai-bet": -0.1,
-   "openai-bsd-rank-conjecture-claim": -0.9,
+   "fortune-central-banks-cash-ai-cyberattacks": -0.4,
+   "ft-openai-lenders-stricter-terms": -0.4,
+   "openai-bsd-rank-conjecture-claim": -1.2,
    "openai-codex-oversight-51-percent": -0.3,
-   "sbs-home-affairs-portals-offline-cyber": -0.3,
-   "variety-chalamet-snl-anti-ai-speech": -0.2,
-   "wapo-poll-americans-fear-ai-crisis": -1.2
+   "sbs-home-affairs-portals-offline-cyber": -0.2,
+   "variety-chalamet-snl-anti-ai-speech": -0.1,
+   "wapo-poll-americans-fear-ai-crisis": -1.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -3.2,
-   "anthropic-claude-conjectures-genomes": -1.8,
-   "ap-retailers-pull-ai-chatbot-toys": 0.1,
-   "ap-second-google-engineer-klingner-quits": -3.6,
+   "anthropic-blocks-claude-pretraining-research": -2.9,
+   "anthropic-claude-conjectures-genomes": -1.6,
+   "ap-second-google-engineer-klingner-quits": -3.3,
    "bbg-amazon-vistra-dozen-reactors-pa": -0.1,
-   "bbg-christy-walton-ai-fears-humanity": 6.5,
+   "bbg-christy-walton-ai-fears-humanity": 4.9,
    "bbg-oracle-openai-pipeline-delayed": -0.3,
-   "bbg-trump-bessent-lutnick-unity-meeting": -0.1,
-   "bbg-wang-yi-unchecked-ai-safeguards": -1.8,
+   "bbg-senate-passes-chip-export-controls": 10.3,
+   "bbg-wang-yi-unchecked-ai-safeguards": -1.5,
    "chn-nm-ag-google-data-center-vote": -0.3,
    "cnbc-anthropic-closes-above-2-trillion": -0.1,
-   "cnbc-grok-betting-suicide-suit": -4.2,
-   "cnbc-gta6-leaked-pc-claude": 0.4,
+   "cnbc-grok-betting-suicide-suit": -3.5,
+   "cnbc-gta6-leaked-pc-claude": 0.3,
    "cnbc-nvidia-neoclouds-vet-customers-customers": 0.4,
-   "epoch-distillation-kimi-glm-claude": -0.3,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -2.7,
-   "fortune-central-banks-cash-ai-cyberattacks": 2.2,
-   "fortune-openai-cut-pause-from-report": -0.8,
-   "ft-openai-lenders-stricter-terms": 1.7,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.6,
-   "hill-hassan-burgum-data-centers-public-lands": -0.1,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -2.2,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.8,
+   "fortune-openai-cut-pause-from-report": -0.7,
+   "ft-openai-lenders-stricter-terms": 1.3,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.5,
    "hill-senate-last-ditch-chip-export-bills": -0.4,
    "koreaherald-sk-chey-trillion-ai-bet": 0.2,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.4,
-   "nyt-faa-ai-take-over-air-traffic": -4.0,
-   "openai-bsd-rank-conjecture-claim": 13.1,
-   "openai-codex-oversight-51-percent": 1.9,
-   "openai-gpt-live-gore-screams": -2.0,
-   "sbs-home-affairs-portals-offline-cyber": 0.8,
-   "thr-censori-robot-names-kanye-album": -0.1,
-   "variety-chalamet-snl-anti-ai-speech": 0.4,
-   "wapo-poll-americans-fear-ai-crisis": 4.1
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.3,
+   "nyt-faa-ai-take-over-air-traffic": -3.7,
+   "openai-bsd-rank-conjecture-claim": 11.9,
+   "openai-codex-oversight-51-percent": 1.6,
+   "openai-gpt-live-gore-screams": -1.8,
+   "sbs-home-affairs-portals-offline-cyber": 0.6,
+   "variety-chalamet-snl-anti-ai-speech": 0.3,
+   "wapo-poll-americans-fear-ai-crisis": 3.1
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 19",
+   "asOf": "Dec 20",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2171,7 +2170,7 @@
   },
   "stocks": {
    "asOf": "Close Dec 18",
-   "src": "Yahoo Finance \u00b7 change vs. prior close",
+   "src": "Nasdaq \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
@@ -2284,21 +2283,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:14 ET",
+   "asOf": "08:50 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47045.0,
-     "chg": -0.48
+     "price": 47198.0,
+     "chg": -0.09
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1568.52,
-     "chg": 0.32
+     "price": 1567.63,
+     "chg": 0.52
     }
    ]
   },
@@ -2406,14 +2405,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:14 ET",
+   "asOf": "08:50 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 28,
-     "chg": 3,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 556737
@@ -2432,8 +2431,8 @@
      "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
-     "p": 72,
-     "chg": 9,
+     "p": 70,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 17172
@@ -2452,5 +2451,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T14:18:00Z"
+ "next": "2026-12-20T15:18:00Z"
 }

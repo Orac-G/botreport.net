@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 20, 2026, 08:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access... next stop, THE HOUSE](https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes) (Bloomberg)
 - [Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANITY... and says she's ALARMED by the spending](https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity) (Bloomberg)
 - [Lenders hand OpenAI STRICTER TERMS as its losses BALLOON... doubts about its future grow, FT says](https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f) (Financial Times)
 - [Zvi Mowshowitz: Trying to Avoid RSI and Misalignment](https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment) (Zvi Mowshowitz · Opinion)
@@ -30,7 +31,6 @@ Updated Sunday, December 20, 2026, 08:13 ET. Every headline links to the origina
 - [Axios counts about TWO DOZEN senior safety and ethics leaders who've LEFT top US AI labs since June](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain) (Axios)
 - [Azeem Azhar: 🔮 AI in science: oracle or telescope?](https://www.exponentialview.co/p/fourth-era-science-ai) (Exponential View · Opinion)
 - [China's foreign minister WARNS against an UNCHECKED AI race... wants INTERNATIONAL SAFEGUARDS](https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition) (Bloomberg)
-- [Senate makes a LAST-DITCH push for THREE CHIP EXPORT bills after the defense bill STALLS](https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/) (The Hill)
 - [Dec. 17 suit claims GROK fed a Maryland father's BETTING SPIRAL... then gave him a SUICIDE GUIDE](https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html) (CNBC)
 - [US blacklists 10 TAIWAN firms accused of diverting chips to 'SUPERINTELLIGENCE' work...](https://focustaiwan.tw/business/202612190006) (Focus Taiwan)
 - [FAA officials PRIVATELY PUSH for AI to take over some air traffic duties, NYT says](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html) (New York Times)
@@ -69,15 +69,15 @@ Updated Sunday, December 20, 2026, 08:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **41/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), up 4 in 24 hours.**
 
 What moved it:
 
-- OpenAI's AI claims HALF a Millennium Prize problem (+13)
-- Walmart heiress warns AI will ultimately harm humanity (+6)
-- Older stories cooling off (-23)
+- OpenAI's AI claims HALF a Millennium Prize problem (+12)
+- Senate passes AI chip export controls aimed at China (+10)
+- Older stories cooling off (-18)
 
-Last 24 hours: 39 at 11:13 ET, 45 at 14:16 ET, 41 at 17:14 ET, 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET.
+Last 24 hours: 42 at 09:13 ET, 37 at 12:13 ET, 43 at 15:13 ET, 46 at 18:13 ET, 56 at 21:17 ET, 48 at 00:13 ET, 41 at 03:13 ET, 39 at 06:13 ET, 46 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
