@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Sunday, December 20, 2026, 15:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED of other users' CHAT TITLES... Google paid him $31,337](https://paul.koeck.dev/writeups/gemini-chat-titles) (Paul Koeck · Not yet verified)
 - [Sunday pile-on: REPUBLICAN senators step up their criticism of Lutnick over NVIDIA CHIPS... questioning his explanation, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips) (Bloomberg)
 - [Azeem Azhar: 🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++](https://www.exponentialview.co/p/ev-615) (Exponential View · Opinion)
 - ['MIT + NO CLAUDE': coders' new license is free for EVERYONE BUT ANTHROPIC...](https://github.com/the-shop/mitnc) (GitHub)
@@ -54,7 +55,6 @@ Updated Sunday, December 20, 2026, 15:13 ET. Every headline links to the origina
 - [Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (Ars Technica)
 - [Anthropic set THOUSANDS of Claude agents loose on public DNA data... now it's offering up to $100 MILLION to test what they found](https://www.anthropic.com/conjectures) (Anthropic · Company claim)
 - [University of Toronto tells staff to be ready to WORK OFFLINE for two months... and PRINT OUT critical documents as AI-hacking fears grow, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks) (Bloomberg)
-- [Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development – now'](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown) (The Guardian)
 - [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
 
 ## Quote of the Day
@@ -64,15 +64,15 @@ Updated Sunday, December 20, 2026, 15:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **33/100, Restless (level 2 of 5), down 10 in 24 hours.**
+How nervous should humanity be about AI today? **40/100, Uneasy (level 3 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- MIT mathematician confirms OpenAI's million-dollar math proof (+12)
-- VC gives an AI $20K and his house. The TV has opinions (+3)
-- Older stories cooling off (-25)
+- Gemini bug let strangers watch your chat titles, he says (+11)
+- MIT mathematician confirms OpenAI's million-dollar math proof (+11)
+- Older stories cooling off (-23)
 
-Last 24 hours: 43 at 15:13 ET, 46 at 18:13 ET, 56 at 21:17 ET, 48 at 00:13 ET, 41 at 03:13 ET, 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET.
+Last 24 hours: 44 at 19:13 ET, 55 at 22:14 ET, 46 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

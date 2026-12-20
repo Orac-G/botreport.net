@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-20T20:13:03Z",
+ "updated": "2026-12-20T21:13:56Z",
  "stories": [
+  {
+   "id": "koeck-gemini-chat-titles-live-feed",
+   "cat": "tech",
+   "h": "Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED of other users' CHAT TITLES... Google paid him $31,337",
+   "src": "Paul Koeck",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "t": "2026-12-20T21:11:00Z",
+   "label": "Not yet verified",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50980867",
+    "comments": 13
+   },
+   "tldr": "Security researcher Paul Koeck writes that a Gemini update service let an unauthenticated client receive chat titles and IDs from other users' conversations, though not full prompts or replies. He says Google fixed it on November 19, about 70 days after his report, and paid a $31,337 bounty.",
+   "col": 2,
+   "card": "Gemini bug let strangers watch your chat titles, he says",
+   "added": "2026-12-20T21:14:15Z"
+  },
   {
    "id": "bbg-lutnick-fresh-gop-criticism-nvidia",
    "cat": "politics",
@@ -539,21 +556,6 @@
    "added": "2026-12-18T21:14:11Z"
   },
   {
-   "id": "guardian-nanda-deepmind-resigns-ai-chernobyl",
-   "cat": "tech",
-   "h": "Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development \u2013 now'",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-   "t": "2026-12-18T20:11:00Z",
-   "red": true,
-   "sub": "Neel Nanda says reading AIs' 'minds' won't be ready in time to notice before they 'GO ROGUE'... he's leaving to focus on 'BUYING THE WORLD TIME'",
-   "tldr": "Neel Nanda, who led Google DeepMind's interpretability team, has resigned, warning the industry could trigger an \"AI Chernobyl\", the Guardian reports. In a Guardian essay he says AI is moving too fast for interpretability to be ready in time, and he is shifting to \"buying the world time.\"",
-   "card": "DeepMind's interpretability chief quits: 'We must slow AI'",
-   "added": "2026-12-18T20:16:33Z",
-   "group": "google-safety-resignations",
-   "col": 2
-  },
-  {
    "id": "bbg-musk-st-clair-grok-settlement",
    "cat": "quirky",
    "h": "Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says",
@@ -623,10 +625,20 @@
   "day": "2026-12-20"
  },
  "meter": {
-  "level": 2,
-  "score": 33,
-  "delta": -3,
+  "level": 3,
+  "score": 40,
+  "delta": 7,
   "moves": [
+   {
+    "d": 11,
+    "why": "Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED...",
+    "id": "koeck-gemini-chat-titles-live-feed"
+   },
+   {
+    "d": -1,
+    "why": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR m...",
+    "id": "openai-bsd-rank-conjecture-claim"
+   },
    {
     "d": -1,
     "why": "a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a cred...",
@@ -634,29 +646,21 @@
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 0.9,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.1,
-   "openai-bsd-rank-conjecture-claim": 11.7,
-   "variety-chalamet-snl-anti-ai-speech": 0.1,
-   "wapo-poll-americans-fear-ai-crisis": 0.9,
-   "ft-openai-lenders-stricter-terms": 0.4,
-   "bbg-christy-walton-ai-fears-humanity": 1.4,
-   "bbg-senate-passes-chip-export-controls": 0.6,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.9,
+   "openai-codex-oversight-51-percent": 0.8,
+   "fortune-central-banks-cash-ai-cyberattacks": 0.9,
+   "openai-bsd-rank-conjecture-claim": 10.6,
+   "wapo-poll-americans-fear-ai-crisis": 0.7,
+   "ft-openai-lenders-stricter-terms": 0.3,
+   "bbg-christy-walton-ai-fears-humanity": 1.0,
+   "bbg-senate-passes-chip-export-controls": 0.4,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.4,
    "axios-huang-tacit-dig-anthropic-research-block": 0.2,
-   "tc-casado-grokbot-runs-his-house": 2.8,
-   "github-mit-no-claude-license": 1.5
+   "tc-casado-grokbot-runs-his-house": 2.1,
+   "github-mit-no-claude-license": 1.1,
+   "koeck-gemini-chat-titles-live-feed": 11.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T20:13:52Z",
-    "s": 42
-   },
-   {
-    "t": "2026-12-13T21:13:05Z",
-    "s": 39
-   },
    {
     "t": "2026-12-13T22:13:39Z",
     "s": 36
@@ -1324,23 +1328,19 @@
    {
     "t": "2026-12-20T20:13:03Z",
     "s": 33
+   },
+   {
+    "t": "2026-12-20T21:13:56Z",
+    "s": 40
    }
   ],
-  "at": "2026-12-20T20:13:03Z",
+  "at": "2026-12-20T21:13:56Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -10,
+   "delta": -1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T20:13:52Z",
-     "s": 42
-    },
-    {
-     "t": "2026-12-13T21:13:05Z",
-     "s": 39
-    },
     {
      "t": "2026-12-13T22:13:39Z",
      "s": 36
@@ -2008,68 +2008,73 @@
     {
      "t": "2026-12-20T20:13:03Z",
      "s": 33
+    },
+    {
+     "t": "2026-12-20T21:13:56Z",
+     "s": 40
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
+     "id": "koeck-gemini-chat-titles-live-feed",
+     "text": "Gemini bug let strangers watch your chat titles, he says"
+    },
+    {
+     "d": 11,
      "id": "openai-bsd-rank-conjecture-claim",
      "text": "MIT mathematician confirms OpenAI's million-dollar math proof"
     },
     {
-     "d": 3,
-     "id": "tc-casado-grokbot-runs-his-house",
-     "text": "VC gives an AI $20K and his house. The TV has opinions"
-    },
-    {
-     "d": -25,
+     "d": -23,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-huang-tacit-dig-anthropic-research-block": -0.1,
-   "bbg-christy-walton-ai-fears-humanity": -0.3,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.4,
-   "bbg-senate-passes-chip-export-controls": -0.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.1,
+   "bbg-christy-walton-ai-fears-humanity": -0.4,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.5,
+   "bbg-senate-passes-chip-export-controls": -0.2,
+   "fortune-central-banks-cash-ai-cyberattacks": -0.2,
    "ft-openai-lenders-stricter-terms": -0.1,
-   "github-mit-no-claude-license": -0.3,
-   "openai-bsd-rank-conjecture-claim": 0.1,
+   "github-mit-no-claude-license": -0.4,
+   "koeck-gemini-chat-titles-live-feed": 11.0,
+   "openai-bsd-rank-conjecture-claim": -1.1,
    "openai-codex-oversight-51-percent": -0.1,
    "tc-casado-grokbot-runs-his-house": -0.7,
+   "variety-chalamet-snl-anti-ai-speech": -0.1,
    "wapo-poll-americans-fear-ai-crisis": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -1.6,
-   "anthropic-claude-conjectures-genomes": -0.9,
+   "anthropic-blocks-claude-pretraining-research": -1.4,
+   "anthropic-claude-conjectures-genomes": -0.8,
    "ap-second-google-engineer-klingner-quits": -0.4,
-   "axios-ai-safety-brain-drain-two-dozen": -2.4,
+   "axios-ai-safety-brain-drain-two-dozen": -1.9,
    "axios-huang-tacit-dig-anthropic-research-block": 0.2,
-   "bbg-christy-walton-ai-fears-humanity": 1.4,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.9,
-   "bbg-senate-passes-chip-export-controls": 0.6,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.4,
-   "bi-anthropic-claude-safeguards-backlash": -2.0,
-   "cnbc-grok-betting-suicide-suit": -0.9,
+   "bbg-christy-walton-ai-fears-humanity": 1.0,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.4,
+   "bbg-senate-passes-chip-export-controls": 0.4,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.3,
+   "bi-anthropic-claude-safeguards-backlash": -1.6,
+   "cnbc-grok-betting-suicide-suit": -0.8,
    "cnbc-nvidia-neoclouds-vet-customers-customers": 0.2,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.6,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.1,
-   "ft-openai-lenders-stricter-terms": 0.4,
-   "github-mit-no-claude-license": 1.5,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.8,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.5,
+   "fortune-central-banks-cash-ai-cyberattacks": 0.9,
+   "ft-openai-lenders-stricter-terms": 0.3,
+   "github-mit-no-claude-license": 1.1,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.7,
    "hill-senate-last-ditch-chip-export-bills": -0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.7,
-   "nyt-faa-ai-take-over-air-traffic": -2.0,
-   "openai-bsd-rank-conjecture-claim": 11.7,
-   "openai-codex-oversight-51-percent": 0.9,
-   "openai-gpt-live-gore-screams": -1.0,
-   "science-breakthrough-2026-ai-math": -4.7,
-   "tc-casado-grokbot-runs-his-house": 2.8,
-   "variety-chalamet-snl-anti-ai-speech": 0.1,
-   "wapo-poll-americans-fear-ai-crisis": 0.9
+   "koeck-gemini-chat-titles-live-feed": 11.0,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.6,
+   "nyt-faa-ai-take-over-air-traffic": -1.8,
+   "openai-bsd-rank-conjecture-claim": 10.6,
+   "openai-codex-oversight-51-percent": 0.8,
+   "openai-gpt-live-gore-screams": -0.9,
+   "science-breakthrough-2026-ai-math": -3.8,
+   "tc-casado-grokbot-runs-his-house": 2.1,
+   "wapo-poll-americans-fear-ai-crisis": 0.7
   }
  },
  "state": {
@@ -2220,21 +2225,21 @@
    ]
   },
   "crypto": {
-   "asOf": "15:19 ET",
+   "asOf": "15:25 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46903.0,
-     "chg": 0.03
+     "price": 46850.0,
+     "chg": -0.21
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1555.9,
-     "chg": 0.81
+     "price": 1555.33,
+     "chg": 0.59
     }
    ]
   },
@@ -2342,51 +2347,51 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:58 ET",
+   "asOf": "15:25 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 26,
-     "chg": 0,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 556737
+     "v24": 465442
+    },
+    {
+     "key": "ks:KXAIMILLENNIUM-29",
+     "q": "When will an AI lab solve another Millennium Prize Problem?",
+     "lead": "Before Jul 1, 2027",
+     "p": 99,
+     "chg": 16,
+     "src": "Kalshi",
+     "url": "https://kalshi.com/markets/kxaimillennium",
+     "v24": 59398
     },
     {
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
      "p": 94,
-     "chg": -1,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
-     "v24": 61253
+     "v24": 42722
     },
     {
-     "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
-     "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
-     "lead": "Nvidia",
-     "p": 70,
+     "key": "pm:p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+     "q": "P vs NP proven equal or unequal by end of 2027?",
+     "lead": "Not solved by Dec 31, 2027",
+     "p": 54,
      "chg": -2,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
-     "v24": 17172
-    },
-    {
-     "key": "pm:openais-broadcom-chip-serves-a-public-model-before-2028",
-     "q": "OpenAI's Broadcom chip serves a public model before 2028?",
-     "lead": "",
-     "p": 80,
-     "chg": -2,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/openais-broadcom-chip-serves-a-public-model-before-2028",
-     "v24": 16610
+     "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+     "v24": 30769
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T21:18:00Z"
+ "next": "2026-12-20T22:18:00Z"
 }

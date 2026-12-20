@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-20T20:13:03Z",
- "nextUpdate": "2026-12-20T21:18:00Z",
+ "updated": "2026-12-20T21:13:56Z",
+ "nextUpdate": "2026-12-20T22:18:00Z",
  "lead": [
   {
    "headline": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof: MIT's Andrew Sutherland finished independently confirming the Lean proof close to 1 a.m. ET Sunday... the 896-page result doesn't fully prove the BSD formula, and only two of the seven Clay problems now remain fully intact",
@@ -49,6 +49,18 @@
   }
  ],
  "stories": [
+  {
+   "headline": "Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED of other users' CHAT TITLES... Google paid him $31,337",
+   "source": "Paul Koeck",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "found": "2026-12-20T21:11:00Z",
+   "section": "tech",
+   "label": "Not yet verified",
+   "hackerNews": {
+    "url": "https://news.ycombinator.com/item?id=50980867",
+    "comments": 13
+   }
+  },
   {
    "headline": "Sunday pile-on: REPUBLICAN senators step up their criticism of Lutnick over NVIDIA CHIPS... questioning his explanation, Bloomberg says",
    "source": "Bloomberg",
@@ -337,13 +349,6 @@
    "section": "tech"
   },
   {
-   "headline": "Google DeepMind's interpretability chief QUITS with a warning of an 'AI CHERNOBYL'... 'We must SLOW AI development – now'",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-   "found": "2026-12-18T20:11:00Z",
-   "section": "tech"
-  },
-  {
    "headline": "Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says",
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit",
@@ -357,62 +362,58 @@
   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
  },
  "skynetOMeter": {
-  "score": 33,
+  "score": 40,
   "outOf": 100,
-  "level": 2,
-  "levelName": "Restless",
-  "change": -10,
+  "level": 3,
+  "levelName": "Uneasy",
+  "change": -1,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 12,
+    "points": 11,
+    "story": "Gemini bug let strangers watch your chat titles, he says"
+   },
+   {
+    "points": 11,
     "story": "MIT mathematician confirms OpenAI's million-dollar math proof"
    },
    {
-    "points": 3,
-    "story": "VC gives an AI $20K and his house. The TV has opinions"
-   },
-   {
-    "points": -25,
+    "points": -23,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-19T20:13:11Z",
-    "score": 43
+    "t": "2026-12-20T00:13:01Z",
+    "score": 44
    },
    {
-    "t": "2026-12-19T23:13:35Z",
+    "t": "2026-12-20T03:14:33Z",
+    "score": 55
+   },
+   {
+    "t": "2026-12-20T06:13:55Z",
     "score": 46
    },
    {
-    "t": "2026-12-20T02:17:00Z",
-    "score": 56
+    "t": "2026-12-20T09:12:56Z",
+    "score": 38
    },
    {
-    "t": "2026-12-20T05:13:34Z",
-    "score": 48
-   },
-   {
-    "t": "2026-12-20T08:13:02Z",
-    "score": 41
-   },
-   {
-    "t": "2026-12-20T11:13:44Z",
+    "t": "2026-12-20T12:14:24Z",
     "score": 39
    },
    {
-    "t": "2026-12-20T14:13:47Z",
-    "score": 46
+    "t": "2026-12-20T15:14:28Z",
+    "score": 44
    },
    {
-    "t": "2026-12-20T17:13:23Z",
-    "score": 39
+    "t": "2026-12-20T18:15:39Z",
+    "score": 37
    },
    {
-    "t": "2026-12-20T20:13:03Z",
-    "score": 33
+    "t": "2026-12-20T21:13:56Z",
+    "score": 40
    }
   ],
   "question": "How nervous should humanity be about AI today?",
