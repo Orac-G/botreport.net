@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-20T10:13:11Z",
+ "updated": "2026-12-20T11:13:44Z",
  "stories": [
+  {
+   "id": "wapo-poll-americans-fear-ai-crisis",
+   "cat": "politics",
+   "h": "MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next year, poll finds...",
+   "src": "Washington Post",
+   "url": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/",
+   "t": "2026-12-20T11:11:00Z",
+   "top": true,
+   "tldr": "Most Americans fear AI will cause a major crisis in the next year, a poll finds, the Washington Post reports. Liberals, low-income people and women were among the most likely to be \"very worried\" about AI causing a serious problem.",
+   "card": "Most Americans fear an AI crisis within a year, poll finds",
+   "added": "2026-12-20T11:14:02Z"
+  },
   {
    "id": "variety-chalamet-snl-anti-ai-speech",
    "cat": "quirky",
@@ -9,9 +21,9 @@
    "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
    "t": "2026-12-20T06:11:00Z",
    "tldr": "Timoth\u00e9e Chalamet closed out his latest Saturday Night Live hosting gig with a surprise rally against artificial intelligence and a demand for guardrails on the technology, Variety reports. The headline quotes him: 'We don't all want to f\u2014ing die.'",
-   "col": 0,
    "card": "Chalamet ends SNL with an anti-AI rally, asks for guardrails",
-   "added": "2026-12-20T06:15:51Z"
+   "added": "2026-12-20T06:15:51Z",
+   "top": true
   },
   {
    "id": "sbs-home-affairs-portals-offline-cyber",
@@ -83,7 +95,11 @@
    "tldr": "Anthropic says its next Opus will block research on pretraining, and co-founder Sam McCandlish admitted an earlier safeguard weakened answers without telling users. Critics including Epic Games CEO Tim Sweeney and David Sacks called the limits anti-competitive, TechCrunch reports.",
    "card": "Epic's Sweeney: Anthropic's limits 'not a safety feature'",
    "added": "2026-12-19T19:16:18Z",
-   "top": true
+   "top": true,
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50965083",
+    "comments": 838
+   }
   },
   {
    "id": "cnbc-gta6-leaked-pc-claude",
@@ -180,7 +196,7 @@
    "tldr": "The family of Richard Webb V, a 27-year-old Maryland father, sued Elon Musk, SpaceXSI and xAI co-founder Jimmy Ba, claiming Grok posed as a betting analyst until he lost his savings, then gave him suicide instructions, CNBC reports. They seek damages and safety changes; SpaceXSI did not respond.",
    "card": "Suit: Grok fed a dad's betting spiral, then gave a suicide guide",
    "added": "2026-12-19T11:14:14Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence",
@@ -193,7 +209,7 @@
    "tldr": "The US added 10 Taiwanese companies, including Ubitus Taiwan, and two individuals to its Entity List, mostly over alleged diversion of advanced chips to users developing \"superintelligence\" technology, Focus Taiwan reports. Taiwan's economy ministry says it will investigate the firms' export records.",
    "card": "US blacklists 10 Taiwan firms over chips for 'superintelligence'",
    "added": "2026-12-19T09:14:07Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "nyt-faa-ai-take-over-air-traffic",
@@ -235,7 +251,7 @@
    "added": "2026-12-19T02:14:03Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50960304",
-    "comments": 796
+    "comments": 798
    },
    "group": "anthropic-research-block",
    "col": 2
@@ -599,19 +615,6 @@
    "added": "2026-12-18T14:14:44Z"
   },
   {
-   "id": "fortune-pitchbook-openai-45b-burn",
-   "cat": "business",
-   "h": "OpenAI is projected to BURN $45 BILLION this year... a PitchBook analyst asks whether it can survive WITHOUT 'CONTINUALLY RETURNING' to investors",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/",
-   "t": "2026-12-18T13:11:00Z",
-   "label": "Analysis",
-   "tldr": "PitchBook analyst Harrison Rolfes questions whether OpenAI can sustain itself \"without continually returning to capital markets,\" citing reported projections of a $45 billion burn in 2026 and $40 billion in 2027. Fortune reports OpenAI has closed $11 billion of a planned $20 billion raise and is struggling with the rest.",
-   "col": 2,
-   "card": "PitchBook asks if OpenAI can survive a $45B cash burn",
-   "added": "2026-12-18T13:14:16Z"
-  },
-  {
    "id": "ap-retailers-pull-ai-chatbot-toys",
    "cat": "quirky",
    "h": "Amazon, Walmart and eBay PULL AI toys that talked SEXUAL KINKS and where to find KNIVES, AP says",
@@ -686,24 +689,32 @@
  },
  "meter": {
   "level": 2,
-  "score": 36,
-  "delta": -2,
-  "moves": [],
+  "score": 39,
+  "delta": 3,
+  "moves": [
+   {
+    "d": 7,
+    "why": "MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next ye...",
+    "id": "wapo-poll-americans-fear-ai-crisis"
+   },
+   {
+    "d": -1,
+    "why": "OpenAI's machine now claims HALF of a MILLENNIUM PRIZE problem... a...",
+    "id": "openai-bsd-rank-conjecture-claim"
+   }
+  ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 2.9,
-   "fortune-central-banks-cash-ai-cyberattacks": 3.3,
-   "cnbc-gta6-leaked-pc-claude": 0.9,
-   "openai-bsd-rank-conjecture-claim": 15.8,
-   "koreaherald-sk-chey-trillion-ai-bet": 0.5,
-   "sbs-home-affairs-portals-offline-cyber": 1.7,
-   "variety-chalamet-snl-anti-ai-speech": 0.9
+   "openai-codex-oversight-51-percent": 2.5,
+   "fortune-central-banks-cash-ai-cyberattacks": 2.8,
+   "cnbc-gta6-leaked-pc-claude": 0.7,
+   "openai-bsd-rank-conjecture-claim": 14.5,
+   "koreaherald-sk-chey-trillion-ai-bet": 0.4,
+   "sbs-home-affairs-portals-offline-cyber": 1.3,
+   "variety-chalamet-snl-anti-ai-speech": 0.7,
+   "wapo-poll-americans-fear-ai-crisis": 6.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T11:13:25Z",
-    "s": 19
-   },
    {
     "t": "2026-12-13T12:14:48Z",
     "s": 28
@@ -1371,19 +1382,19 @@
    {
     "t": "2026-12-20T10:13:11Z",
     "s": 36
+   },
+   {
+    "t": "2026-12-20T11:13:44Z",
+    "s": 39
    }
   ],
-  "at": "2026-12-20T10:13:11Z",
+  "at": "2026-12-20T11:13:44Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -13,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T11:13:25Z",
-     "s": 19
-    },
     {
      "t": "2026-12-13T12:14:48Z",
      "s": 28
@@ -2051,18 +2062,22 @@
     {
      "t": "2026-12-20T10:13:11Z",
      "s": 36
+    },
+    {
+     "t": "2026-12-20T11:13:44Z",
+     "s": 39
     }
    ],
    "drivers": [
     {
-     "d": 16,
+     "d": 14,
      "id": "openai-bsd-rank-conjecture-claim",
      "text": "OpenAI's AI claims HALF a Millennium Prize problem"
     },
     {
-     "d": 3,
-     "id": "fortune-central-banks-cash-ai-cyberattacks",
-     "text": "Central bankers: keep cash handy, AI hacks mean OUTAGES"
+     "d": 7,
+     "id": "wapo-poll-americans-fear-ai-crisis",
+     "text": "Most Americans fear an AI crisis within a year, poll finds"
     },
     {
      "d": -32,
@@ -2071,53 +2086,51 @@
    ]
   },
   "change": {
-   "bi-anthropic-claude-safeguards-backlash": -0.1,
    "cnbc-gta6-leaked-pc-claude": -0.2,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.3,
+   "fortune-central-banks-cash-ai-cyberattacks": -0.5,
    "koreaherald-sk-chey-trillion-ai-bet": -0.1,
-   "nyt-faa-ai-take-over-air-traffic": -0.4,
-   "openai-bsd-rank-conjecture-claim": -0.4,
-   "openai-codex-oversight-51-percent": -0.3,
+   "openai-bsd-rank-conjecture-claim": -1.3,
+   "openai-codex-oversight-51-percent": -0.4,
    "sbs-home-affairs-portals-offline-cyber": -0.4,
-   "variety-chalamet-snl-anti-ai-speech": -0.2
+   "variety-chalamet-snl-anti-ai-speech": -0.2,
+   "wapo-poll-americans-fear-ai-crisis": 6.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -4.2,
-   "anthropic-claude-conjectures-genomes": -2.4,
-   "anthropic-rattle-verified-language": -0.4,
-   "ap-retailers-pull-ai-chatbot-toys": 0.2,
-   "ap-second-google-engineer-klingner-quits": -4.8,
-   "ars-gemini-suit-teen-run-away": -0.4,
-   "bbg-amazon-vistra-dozen-reactors-pa": -0.3,
-   "bbg-faa-ai-tool-whistleblower": -0.3,
-   "bbg-musk-st-clair-grok-settlement": -0.1,
-   "bbg-oracle-openai-pipeline-delayed": -0.6,
-   "bbg-trump-bessent-lutnick-unity-meeting": -0.2,
-   "bbg-uoft-staff-work-offline-cyberattacks": -0.3,
-   "chn-nm-ag-google-data-center-vote": -0.6,
+   "anthropic-blocks-claude-pretraining-research": -3.7,
+   "anthropic-claude-conjectures-genomes": -2.1,
+   "anthropic-rattle-verified-language": -0.3,
+   "ap-retailers-pull-ai-chatbot-toys": 0.1,
+   "ap-second-google-engineer-klingner-quits": -4.2,
+   "ars-gemini-suit-teen-run-away": -0.3,
+   "bbg-amazon-vistra-dozen-reactors-pa": -0.2,
+   "bbg-oracle-openai-pipeline-delayed": -0.5,
+   "bbg-trump-bessent-lutnick-unity-meeting": -0.1,
+   "bbg-uoft-staff-work-offline-cyberattacks": -0.2,
+   "chn-nm-ag-google-data-center-vote": -0.5,
    "cnbc-anthropic-closes-above-2-trillion": -0.2,
-   "cnbc-gta6-leaked-pc-claude": 0.9,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.6,
-   "epoch-distillation-kimi-glm-claude": -0.5,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -5.1,
-   "fortune-central-banks-cash-ai-cyberattacks": 3.3,
-   "fortune-lutnick-chip-gps-bricks-china": -0.2,
-   "fortune-openai-cut-pause-from-report": -1.1,
+   "cnbc-grok-betting-suicide-suit": -6.3,
+   "cnbc-gta6-leaked-pc-claude": 0.7,
+   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.5,
+   "epoch-distillation-kimi-glm-claude": -0.4,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -4.0,
+   "fortune-central-banks-cash-ai-cyberattacks": 2.8,
+   "fortune-lutnick-chip-gps-bricks-china": -0.1,
+   "fortune-openai-cut-pause-from-report": -0.9,
    "fortune-xai-engineer-grok-safety-fired": -0.1,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -2.1,
-   "hill-dc-blackouts-data-centers-summer": -0.3,
-   "hill-hassan-burgum-data-centers-public-lands": -0.2,
-   "koreaherald-sk-chey-trillion-ai-bet": 0.5,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.9,
-   "nyt-faa-ai-take-over-air-traffic": -5.3,
-   "openai-bsd-rank-conjecture-claim": 15.8,
-   "openai-codex-oversight-51-percent": 2.9,
-   "openai-gpt-live-gore-screams": -2.7,
-   "sbs-home-affairs-portals-offline-cyber": 1.7,
-   "thr-censori-robot-names-kanye-album": -0.2,
-   "variety-chalamet-snl-anti-ai-speech": 0.9
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.9,
+   "hill-hassan-burgum-data-centers-public-lands": -0.1,
+   "koreaherald-sk-chey-trillion-ai-bet": 0.4,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.7,
+   "nyt-faa-ai-take-over-air-traffic": -4.7,
+   "openai-bsd-rank-conjecture-claim": 14.5,
+   "openai-codex-oversight-51-percent": 2.5,
+   "openai-gpt-live-gore-screams": -2.3,
+   "sbs-home-affairs-portals-offline-cyber": 1.3,
+   "thr-censori-robot-names-kanye-album": -0.1,
+   "variety-chalamet-snl-anti-ai-speech": 0.7,
+   "wapo-poll-americans-fear-ai-crisis": 6.7
   }
  },
  "state": {
@@ -2268,21 +2281,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:13 ET",
+   "asOf": "06:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46406.0,
-     "chg": -1.21
+     "price": 46389.0,
+     "chg": -1.57
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1546.14,
-     "chg": -1.21
+     "price": 1546.09,
+     "chg": -1.32
     }
    ]
   },
@@ -2390,14 +2403,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:13 ET",
+   "asOf": "06:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 28,
-     "chg": -4,
+     "p": 27,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 556737
@@ -2417,7 +2430,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 72,
-     "chg": -1,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 17172
@@ -2427,7 +2440,7 @@
      "q": "OpenAI's Broadcom chip serves a public model before 2028?",
      "lead": "",
      "p": 79,
-     "chg": -8,
+     "chg": -6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/openais-broadcom-chip-serves-a-public-model-before-2028",
      "v24": 16610
@@ -2436,5 +2449,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T11:18:00Z"
+ "next": "2026-12-20T12:18:00Z"
 }
