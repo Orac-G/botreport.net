@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-20T17:13:44Z",
+ "updated": "2026-12-20T18:15:56Z",
  "stories": [
+  {
+   "id": "github-mit-no-claude-license",
+   "cat": "quirky",
+   "h": "'MIT + NO CLAUDE': coders' new license is free for EVERYONE BUT ANTHROPIC...",
+   "src": "GitHub",
+   "url": "https://github.com/the-shop/mitnc",
+   "t": "2026-12-20T18:11:00Z",
+   "group": "anthropic-research-block",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50966598",
+    "comments": 488
+   },
+   "tldr": "Developers have published MITNC-1.0, an MIT-style software license that grants no rights to Anthropic, its crawlers or its training pipelines while leaving everyone else free to use the code. The repository cites Anthropic's Dec. 18 announcement restricting public AI research and had about 10,700 GitHub stars.",
+   "card": "A software license for everyone except Anthropic",
+   "col": 2,
+   "added": "2026-12-20T18:15:56Z"
+  },
   {
    "id": "axios-huang-tacit-dig-anthropic-research-block",
    "cat": "tech",
@@ -531,15 +548,9 @@
    "url": "https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit",
    "t": "2026-12-18T20:11:00Z",
    "tldr": "Elon Musk's xAI and Ashley St. Clair, the mother of one of his children, are finalizing an agreement to resolve her allegations that the Grok chatbot generated sexually explicit images of her without consent, Bloomberg reports, citing court filings.",
-   "col": 1,
+   "col": 0,
    "card": "Musk's xAI nears deal over Grok's alleged fakes of St. Clair",
-   "added": "2026-12-18T20:16:33Z",
-   "img": {
-    "src": "img/elon-musk.jpg",
-    "alt": "Elon Musk in 2025",
-    "credit": "Gage Skidmore / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
-   }
+   "added": "2026-12-18T20:16:33Z"
   },
   {
    "id": "hill-dc-blackouts-data-centers-summer",
@@ -589,30 +600,6 @@
    "card": "ChatGPT refused Rihanna's address, then gave gun-battle tips",
    "added": "2026-12-18T19:15:37Z",
    "col": 2
-  },
-  {
-   "id": "cnbc-micron-sold-out-2027-shares-fall",
-   "cat": "business",
-   "h": "Micron's memory is SOLD OUT through 2027... and the stock SANK ABOUT 6% anyway",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "t": "2026-12-18T19:11:00Z",
-   "tldr": "Micron beat earnings expectations, said its HBM memory is sold out through 2027 and guided to revenue nearly tripling, but its shares fell about 6% on Friday, CNBC reports. Analysts say investors worry about what happens to memory demand in 2028.",
-   "col": 0,
-   "card": "Micron sold out through 2027, stock still sank about 6%",
-   "added": "2026-12-18T19:15:37Z"
-  },
-  {
-   "id": "cnbc-commerce-blacklists-47-megaspeed-indonesia",
-   "cat": "politics",
-   "group": "huang-hearing",
-   "h": "A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-   "t": "2026-12-18T18:11:00Z",
-   "tldr": "The Commerce Department added 47 companies, including Megaspeed's Indonesia operation and some firms in China, to its Entity List trade blacklist on national security grounds, CNBC reports. It came a day after Commerce Secretary Howard Lutnick was questioned in the Senate over Nvidia chips diverted to China.",
-   "col": 0,
-   "added": "2026-12-18T18:14:14Z"
   },
   {
    "id": "op-nathan-lambert-12191816",
@@ -673,45 +660,41 @@
  },
  "meter": {
   "level": 2,
-  "score": 39,
-  "delta": -9,
+  "score": 37,
+  "delta": -2,
   "moves": [
    {
-    "d": -8,
-    "why": "Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access......",
-    "id": "bbg-senate-passes-chip-export-controls"
-   },
-   {
-    "d": 1,
-    "why": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR m...",
-    "id": "openai-bsd-rank-conjecture-claim"
+    "d": 2,
+    "why": "'MIT + NO CLAUDE': coders' new license is free for EVERYONE BUT ANT...",
+    "id": "github-mit-no-claude-license"
    },
    {
     "d": -1,
     "why": "a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a cred...",
     "id": "tc-casado-grokbot-runs-his-house"
+   },
+   {
+    "d": -1,
+    "why": "Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANI...",
+    "id": "bbg-christy-walton-ai-fears-humanity"
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 1.3,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.4,
-   "openai-bsd-rank-conjecture-claim": 11.9,
-   "koreaherald-sk-chey-trillion-ai-bet": 0.1,
+   "openai-codex-oversight-51-percent": 1.1,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.3,
+   "openai-bsd-rank-conjecture-claim": 11.7,
    "sbs-home-affairs-portals-offline-cyber": 0.3,
-   "variety-chalamet-snl-anti-ai-speech": 0.2,
-   "wapo-poll-americans-fear-ai-crisis": 1.7,
-   "ft-openai-lenders-stricter-terms": 0.7,
-   "bbg-christy-walton-ai-fears-humanity": 2.7,
-   "bbg-senate-passes-chip-export-controls": 1.1,
-   "axios-huang-tacit-dig-anthropic-research-block": 1.8,
-   "tc-casado-grokbot-runs-his-house": 5.4
+   "variety-chalamet-snl-anti-ai-speech": 0.1,
+   "wapo-poll-americans-fear-ai-crisis": 1.3,
+   "ft-openai-lenders-stricter-terms": 0.6,
+   "bbg-christy-walton-ai-fears-humanity": 2.1,
+   "bbg-senate-passes-chip-export-controls": 0.9,
+   "axios-huang-tacit-dig-anthropic-research-block": 1.4,
+   "tc-casado-grokbot-runs-his-house": 4.3,
+   "github-mit-no-claude-license": 2.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T18:13:37Z",
-    "s": 37
-   },
    {
     "t": "2026-12-13T19:15:33Z",
     "s": 35
@@ -1379,19 +1362,19 @@
    {
     "t": "2026-12-20T17:13:23Z",
     "s": 39
+   },
+   {
+    "t": "2026-12-20T18:15:39Z",
+    "s": 37
    }
   ],
-  "at": "2026-12-20T17:13:23Z",
+  "at": "2026-12-20T18:15:39Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T18:13:37Z",
-     "s": 37
-    },
     {
      "t": "2026-12-13T19:15:33Z",
      "s": 35
@@ -2059,6 +2042,10 @@
     {
      "t": "2026-12-20T17:13:23Z",
      "s": 39
+    },
+    {
+     "t": "2026-12-20T18:15:39Z",
+     "s": 37
     }
    ],
    "drivers": [
@@ -2068,55 +2055,60 @@
      "text": "MIT mathematician confirms OpenAI's million-dollar math proof"
     },
     {
-     "d": 5,
+     "d": 4,
      "id": "tc-casado-grokbot-runs-his-house",
      "text": "VC gives an AI $20K and his house. The TV has opinions"
     },
     {
-     "d": -15,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-huang-tacit-dig-anthropic-research-block": -0.2,
-   "bbg-christy-walton-ai-fears-humanity": -0.3,
-   "bbg-senate-passes-chip-export-controls": -8.3,
+   "axios-huang-tacit-dig-anthropic-research-block": -0.4,
+   "bbg-christy-walton-ai-fears-humanity": -0.6,
+   "bbg-senate-passes-chip-export-controls": -0.2,
+   "fortune-central-banks-cash-ai-cyberattacks": -0.1,
    "ft-openai-lenders-stricter-terms": -0.1,
-   "openai-bsd-rank-conjecture-claim": 0.9,
-   "sbs-home-affairs-portals-offline-cyber": -0.1,
-   "tc-casado-grokbot-runs-his-house": -0.6,
-   "wapo-poll-americans-fear-ai-crisis": -0.2
+   "github-mit-no-claude-license": 2.3,
+   "koreaherald-sk-chey-trillion-ai-bet": -0.1,
+   "openai-bsd-rank-conjecture-claim": -0.2,
+   "openai-codex-oversight-51-percent": -0.2,
+   "tc-casado-grokbot-runs-his-house": -1.1,
+   "variety-chalamet-snl-anti-ai-speech": -0.1,
+   "wapo-poll-americans-fear-ai-crisis": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -2.2,
-   "anthropic-claude-conjectures-genomes": -1.2,
-   "ap-second-google-engineer-klingner-quits": -0.6,
-   "axios-ai-safety-brain-drain-two-dozen": -4.7,
-   "axios-huang-tacit-dig-anthropic-research-block": 1.8,
-   "bbg-christy-walton-ai-fears-humanity": 2.7,
-   "bbg-senate-passes-chip-export-controls": 1.1,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.8,
-   "cnbc-grok-betting-suicide-suit": -1.9,
+   "anthropic-blocks-claude-pretraining-research": -1.9,
+   "anthropic-claude-conjectures-genomes": -1.1,
+   "ap-second-google-engineer-klingner-quits": -0.5,
+   "axios-ai-safety-brain-drain-two-dozen": -3.6,
+   "axios-huang-tacit-dig-anthropic-research-block": 1.4,
+   "bbg-christy-walton-ai-fears-humanity": 2.1,
+   "bbg-senate-passes-chip-export-controls": 0.9,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.6,
+   "cnbc-grok-betting-suicide-suit": -1.4,
    "cnbc-nvidia-neoclouds-vet-customers-customers": 0.3,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -1.2,
-   "fortune-central-banks-cash-ai-cyberattacks": 1.4,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.9,
+   "fortune-central-banks-cash-ai-cyberattacks": 1.3,
    "fortune-openai-cut-pause-from-report": -0.5,
-   "ft-openai-lenders-stricter-terms": 0.7,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -1.1,
-   "hill-senate-last-ditch-chip-export-bills": -0.2,
-   "koreaherald-sk-chey-trillion-ai-bet": 0.1,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -1.0,
-   "nyt-faa-ai-take-over-air-traffic": -2.8,
-   "openai-bsd-rank-conjecture-claim": 11.9,
-   "openai-codex-oversight-51-percent": 1.3,
-   "openai-gpt-live-gore-screams": -1.4,
+   "ft-openai-lenders-stricter-terms": 0.6,
+   "github-mit-no-claude-license": 2.3,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.9,
+   "hill-senate-last-ditch-chip-export-bills": -0.1,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.8,
+   "nyt-faa-ai-take-over-air-traffic": -2.4,
+   "openai-bsd-rank-conjecture-claim": 11.7,
+   "openai-codex-oversight-51-percent": 1.1,
+   "openai-gpt-live-gore-screams": -1.2,
    "sbs-home-affairs-portals-offline-cyber": 0.3,
-   "tc-casado-grokbot-runs-his-house": 5.4,
-   "variety-chalamet-snl-anti-ai-speech": 0.2,
-   "wapo-poll-americans-fear-ai-crisis": 1.7
+   "science-breakthrough-2026-ai-math": -7.1,
+   "tc-casado-grokbot-runs-his-house": 4.3,
+   "variety-chalamet-snl-anti-ai-speech": 0.1,
+   "wapo-poll-americans-fear-ai-crisis": 1.3
   }
  },
  "state": {
@@ -2267,21 +2259,21 @@
    ]
   },
   "crypto": {
-   "asOf": "11:14 ET",
+   "asOf": "12:58 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46483.0,
-     "chg": -1.52
+     "price": 46717.0,
+     "chg": -0.22
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1535.88,
-     "chg": -1.64
+     "price": 1547.88,
+     "chg": 0.31
     }
    ]
   },
@@ -2389,14 +2381,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "11:14 ET",
+   "asOf": "12:58 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 25,
-     "chg": -2,
+     "p": 26,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 556737
@@ -2405,8 +2397,8 @@
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
-     "p": 92,
-     "chg": -3,
+     "p": 94,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 61253
@@ -2416,7 +2408,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 70,
-     "chg": -3,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 17172
@@ -2435,5 +2427,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T18:18:00Z"
+ "next": "2026-12-20T19:18:00Z"
 }
