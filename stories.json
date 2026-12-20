@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:13:56Z",
+ "updated": "2026-12-20T22:12:56Z",
  "stories": [
   {
    "id": "koeck-gemini-chat-titles-live-feed",
@@ -625,39 +625,29 @@
   "day": "2026-12-20"
  },
  "meter": {
-  "level": 3,
-  "score": 40,
-  "delta": 7,
+  "level": 2,
+  "score": 38,
+  "delta": -2,
   "moves": [
    {
-    "d": 11,
+    "d": -1,
     "why": "Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED...",
     "id": "koeck-gemini-chat-titles-live-feed"
-   },
-   {
-    "d": -1,
-    "why": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR m...",
-    "id": "openai-bsd-rank-conjecture-claim"
-   },
-   {
-    "d": -1,
-    "why": "a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a cred...",
-    "id": "tc-casado-grokbot-runs-his-house"
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 0.8,
-   "fortune-central-banks-cash-ai-cyberattacks": 0.9,
-   "openai-bsd-rank-conjecture-claim": 10.6,
-   "wapo-poll-americans-fear-ai-crisis": 0.7,
-   "ft-openai-lenders-stricter-terms": 0.3,
-   "bbg-christy-walton-ai-fears-humanity": 1.0,
+   "openai-codex-oversight-51-percent": 0.7,
+   "fortune-central-banks-cash-ai-cyberattacks": 0.8,
+   "openai-bsd-rank-conjecture-claim": 10.7,
+   "wapo-poll-americans-fear-ai-crisis": 0.5,
+   "ft-openai-lenders-stricter-terms": 0.2,
+   "bbg-christy-walton-ai-fears-humanity": 0.8,
    "bbg-senate-passes-chip-export-controls": 0.4,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.4,
-   "axios-huang-tacit-dig-anthropic-research-block": 0.2,
-   "tc-casado-grokbot-runs-his-house": 2.1,
-   "github-mit-no-claude-license": 1.1,
-   "koeck-gemini-chat-titles-live-feed": 11.0
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.1,
+   "axios-huang-tacit-dig-anthropic-research-block": 0.1,
+   "tc-casado-grokbot-runs-his-house": 1.7,
+   "github-mit-no-claude-license": 0.9,
+   "koeck-gemini-chat-titles-live-feed": 10.1
   },
   "lastAdjust": 0,
   "history": [
@@ -1332,13 +1322,17 @@
    {
     "t": "2026-12-20T21:13:56Z",
     "s": 40
+   },
+   {
+    "t": "2026-12-20T22:12:56Z",
+    "s": 38
    }
   ],
-  "at": "2026-12-20T21:13:56Z",
+  "at": "2026-12-20T22:12:56Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -2012,69 +2006,72 @@
     {
      "t": "2026-12-20T21:13:56Z",
      "s": 40
+    },
+    {
+     "t": "2026-12-20T22:12:56Z",
+     "s": 38
     }
    ],
    "drivers": [
-    {
-     "d": 11,
-     "id": "koeck-gemini-chat-titles-live-feed",
-     "text": "Gemini bug let strangers watch your chat titles, he says"
-    },
     {
      "d": 11,
      "id": "openai-bsd-rank-conjecture-claim",
      "text": "MIT mathematician confirms OpenAI's million-dollar math proof"
     },
     {
-     "d": -23,
+     "d": 10,
+     "id": "koeck-gemini-chat-titles-live-feed",
+     "text": "Gemini bug let strangers watch your chat titles, he says"
+    },
+    {
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbg-christy-walton-ai-fears-humanity": -0.4,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.5,
-   "bbg-senate-passes-chip-export-controls": -0.2,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.2,
+   "axios-huang-tacit-dig-anthropic-research-block": -0.1,
+   "bbg-christy-walton-ai-fears-humanity": -0.2,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.3,
+   "fortune-central-banks-cash-ai-cyberattacks": -0.1,
    "ft-openai-lenders-stricter-terms": -0.1,
-   "github-mit-no-claude-license": -0.4,
-   "koeck-gemini-chat-titles-live-feed": 11.0,
-   "openai-bsd-rank-conjecture-claim": -1.1,
+   "github-mit-no-claude-license": -0.2,
+   "koeck-gemini-chat-titles-live-feed": -0.9,
+   "openai-bsd-rank-conjecture-claim": 0.1,
    "openai-codex-oversight-51-percent": -0.1,
-   "tc-casado-grokbot-runs-his-house": -0.7,
-   "variety-chalamet-snl-anti-ai-speech": -0.1,
+   "tc-casado-grokbot-runs-his-house": -0.4,
    "wapo-poll-americans-fear-ai-crisis": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -1.4,
-   "anthropic-claude-conjectures-genomes": -0.8,
-   "ap-second-google-engineer-klingner-quits": -0.4,
-   "axios-ai-safety-brain-drain-two-dozen": -1.9,
-   "axios-huang-tacit-dig-anthropic-research-block": 0.2,
-   "bbg-christy-walton-ai-fears-humanity": 1.0,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.4,
+   "anthropic-blocks-claude-pretraining-research": -1.2,
+   "anthropic-claude-conjectures-genomes": -0.7,
+   "ap-second-google-engineer-klingner-quits": -0.3,
+   "axios-ai-safety-brain-drain-two-dozen": -1.4,
+   "axios-huang-tacit-dig-anthropic-research-block": 0.1,
+   "bbg-christy-walton-ai-fears-humanity": 0.8,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 1.1,
    "bbg-senate-passes-chip-export-controls": 0.4,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.3,
-   "bi-anthropic-claude-safeguards-backlash": -1.6,
-   "cnbc-grok-betting-suicide-suit": -0.8,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.2,
+   "bi-anthropic-claude-safeguards-backlash": -1.2,
+   "cnbc-grok-betting-suicide-suit": -0.6,
    "cnbc-nvidia-neoclouds-vet-customers-customers": 0.2,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.5,
-   "fortune-central-banks-cash-ai-cyberattacks": 0.9,
-   "ft-openai-lenders-stricter-terms": 0.3,
-   "github-mit-no-claude-license": 1.1,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.7,
+   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.4,
+   "fortune-central-banks-cash-ai-cyberattacks": 0.8,
+   "ft-openai-lenders-stricter-terms": 0.2,
+   "github-mit-no-claude-license": 0.9,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.6,
    "hill-senate-last-ditch-chip-export-bills": -0.1,
-   "koeck-gemini-chat-titles-live-feed": 11.0,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.6,
-   "nyt-faa-ai-take-over-air-traffic": -1.8,
-   "openai-bsd-rank-conjecture-claim": 10.6,
-   "openai-codex-oversight-51-percent": 0.8,
-   "openai-gpt-live-gore-screams": -0.9,
-   "science-breakthrough-2026-ai-math": -3.8,
-   "tc-casado-grokbot-runs-his-house": 2.1,
-   "wapo-poll-americans-fear-ai-crisis": 0.7
+   "koeck-gemini-chat-titles-live-feed": 10.1,
+   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.5,
+   "nyt-faa-ai-take-over-air-traffic": -1.5,
+   "openai-bsd-rank-conjecture-claim": 10.7,
+   "openai-codex-oversight-51-percent": -11.2,
+   "openai-gpt-live-gore-screams": -0.7,
+   "science-breakthrough-2026-ai-math": -2.8,
+   "tc-casado-grokbot-runs-his-house": 1.7,
+   "wapo-poll-americans-fear-ai-crisis": 0.5
   }
  },
  "state": {
@@ -2225,21 +2222,21 @@
    ]
   },
   "crypto": {
-   "asOf": "15:25 ET",
+   "asOf": "16:57 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46850.0,
-     "chg": -0.21
+     "price": 46339.0,
+     "chg": -1.87
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1555.33,
-     "chg": 0.59
+     "price": 1535.47,
+     "chg": -1.63
     }
    ]
   },
@@ -2347,14 +2344,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "15:25 ET",
+   "asOf": "16:57 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 26,
-     "chg": -3,
+     "p": 25,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 465442
@@ -2362,9 +2359,9 @@
     {
      "key": "ks:KXAIMILLENNIUM-29",
      "q": "When will an AI lab solve another Millennium Prize Problem?",
-     "lead": "Before Jul 1, 2027",
+     "lead": "Before 2029",
      "p": 99,
-     "chg": 16,
+     "chg": 7,
      "src": "Kalshi",
      "url": "https://kalshi.com/markets/kxaimillennium",
      "v24": 59398
@@ -2373,8 +2370,8 @@
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
-     "p": 94,
-     "chg": -2,
+     "p": 93,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 42722
@@ -2393,5 +2390,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-20T22:18:00Z"
+ "next": "2026-12-20T23:18:00Z"
 }
