@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Sunday, December 20, 2026, 10:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Jensen Huang's first jab since his SEX SCANDAL: Nvidia chief TACITLY KNOCKS Anthropic's Claude research curbs, Axios says](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) (Axios)
+- [a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a credit card to run his house... then his bedroom TV TURNED ITSELF ON](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) (TechCrunch)
 - [Dylan Patel: China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market](https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias) (SemiAnalysis · Opinion)
 - [Senate PASSES new AI CHIP EXPORT CONTROLS to curb China's access... next stop, THE HOUSE](https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes) (Bloomberg)
 - [Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANITY... and says she's ALARMED by the spending](https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity) (Bloomberg)
@@ -58,9 +60,7 @@ Updated Sunday, December 20, 2026, 10:14 ET. Every headline links to the origina
 - [ChatGPT REFUSED Rihanna's address but gave her accused shooter GUN-BATTLE TIPS, jury records say](https://www.latimes.com/california/story/2026-12-17/chatgpt-rihanna-home-shooting-case-grand-jury-records) (Los Angeles Times)
 - [Micron's memory is SOLD OUT through 2027... and the stock SINKS ABOUT 8% anyway](https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html) (CNBC)
 - [A day after Lutnick's grilling, Commerce BLACKLISTS 47 more companies... MEGASPEED'S INDONESIA arm among them](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html) (CNBC)
-- [Nvidia's board tells Congress it HAD TO bring Huang back... and details TRUMP TEAM talks, NYT says](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html) (New York Times)
 - [Microsoft pulls its post-quantum deadline in to END OF 2027, citing an 'AI-ACCELERATED' threat to encryption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/) (CyberScoop)
-- [Anthropic set to join the NASDAQ-100... JPMorgan sees $18.7 BILLION of index money flowing in](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html) (CNBC)
 
 ## Quote of the Day
 
@@ -69,15 +69,15 @@ Updated Sunday, December 20, 2026, 10:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **44/100, Uneasy (level 3 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **48/100, Uneasy (level 3 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- MIT mathematician confirms OpenAI's million-dollar math proof (+12)
-- Senate passes AI chip export controls aimed at China (+10)
-- Older stories cooling off (-20)
+- MIT mathematician confirms OpenAI's million-dollar math proof (+11)
+- Senate passes AI chip export controls aimed at China (+9)
+- Older stories cooling off (-11)
 
-Last 24 hours: 40 at 13:14 ET, 41 at 16:13 ET, 44 at 19:13 ET, 55 at 22:14 ET, 46 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 44 at 10:14 ET.
+Last 24 hours: 45 at 14:16 ET, 41 at 17:14 ET, 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
