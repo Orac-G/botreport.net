@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -46,8 +46,6 @@ Updated Sunday, December 20, 2026, 22:14 ET. Every headline links to the origina
 - [A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS](https://abcnews.com/Technology/wireStory/google-engineer-resigns-publicly-amid-ai-concerns-139052836) (AP via ABC News)
 - [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
 - [Amazon plans to back a DOZEN SMALL NUCLEAR REACTORS at Vistra's Pennsylvania plant to feed the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania) (Bloomberg)
-- [Lutnick wants a 'GPS' in AI chips that BRICKS THEM if they reach China... a rule 'over the NEXT MONTH'](https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/) (Fortune)
-- [New Mexico's attorney general says the vote approving a GOOGLE DATA CENTER BROKE STATE LAW](https://www.courthousenews.com/google-data-center-vote-violated-state-law-new-mexico-ag-says/) (Courthouse News)
 
 ## Quote of the Day
 
@@ -56,15 +54,15 @@ Updated Sunday, December 20, 2026, 22:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **45/100, Uneasy (level 3 of 5), down 10 in 24 hours.**
+How nervous should humanity be about AI today? **42/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
 
 What moved it:
 
-- OpenAI shuts down AI whose agents planned a wedding (+22)
+- OpenAI shuts down AI whose agents planned a wedding (+21)
 - Gemini bug let strangers watch your chat titles, he says (+5)
-- Older stories cooling off (-37)
+- Older stories cooling off (-39)
 
-Last 24 hours: 55 at 22:14 ET, 46 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET, 53 at 19:14 ET, 45 at 22:14 ET.
+Last 24 hours: 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET, 42 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
