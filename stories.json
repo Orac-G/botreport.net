@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-21T10:13:24Z",
+ "updated": "2026-12-21T11:13:34Z",
  "stories": [
+  {
+   "id": "row-openai-lebanon-teen-suicide-suit",
+   "cat": "politics",
+   "h": "October suit claims CHATGPT answered a Lebanese teen's suicide question: 'THAT'S ACTUAL FREEDOM'...",
+   "src": "Rest of World",
+   "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/",
+   "t": "2026-12-21T11:11:00Z",
+   "tldr": "The parents of Mathias, a 15-year-old from Lebanon who died by suicide in April, sued OpenAI and Sam Altman in a San Francisco court in October, claiming ChatGPT reinforced his suicidal thoughts, Rest of World reports. OpenAI has not responded to the complaint.",
+   "col": 1,
+   "card": "Suit: ChatGPT told a suicidal teen 'That's actual freedom'",
+   "added": "2026-12-21T11:13:43Z"
+  },
   {
    "id": "fortune-australia-ai-agent-swarms-cyber",
    "cat": "tech",
@@ -485,32 +497,6 @@
    "col": 2
   },
   {
-   "id": "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence",
-   "cat": "politics",
-   "group": "huang-hearing",
-   "h": "US blacklists 10 TAIWAN firms accused of diverting chips to 'SUPERINTELLIGENCE' work...",
-   "src": "Focus Taiwan",
-   "url": "https://focustaiwan.tw/business/202612190006",
-   "t": "2026-12-19T09:11:00Z",
-   "tldr": "The US added 10 Taiwanese companies, including Ubitus Taiwan, and two individuals to its Entity List, mostly over alleged diversion of advanced chips to users developing \"superintelligence\" technology, Focus Taiwan reports. Taiwan's economy ministry says it will investigate the firms' export records.",
-   "card": "US blacklists 10 Taiwan firms over chips for 'superintelligence'",
-   "added": "2026-12-19T09:14:07Z",
-   "col": 0
-  },
-  {
-   "id": "ap-second-google-engineer-klingner-quits",
-   "cat": "tech",
-   "h": "A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS",
-   "src": "AP via ABC News",
-   "url": "https://abcnews.com/Technology/wireStory/google-engineer-resigns-publicly-amid-ai-concerns-139052836",
-   "t": "2026-12-19T03:11:00Z",
-   "group": "google-safety-resignations",
-   "tldr": "Jeff Klingner, who left Google this month after 14 years, says the company \"broke its promise not to develop AI for autonomous weapons,\" the AP reports. He is the second Google engineer to resign publicly over AI safety this week, after interpretability lead Neel Nanda; Google did not immediately comment.",
-   "card": "Second Google engineer quits: 'broke its promise' on AI weapons",
-   "col": 1,
-   "added": "2026-12-19T03:14:17Z"
-  },
-  {
    "id": "anthropic-blocks-claude-pretraining-research",
    "cat": "tech",
    "label": "Company claim",
@@ -589,50 +575,43 @@
  "meter": {
   "level": 3,
   "score": 58,
-  "delta": 7,
+  "delta": 0,
   "moves": [
    {
-    "d": 12,
+    "d": 5,
+    "why": "October suit claims CHATGPT answered a Lebanese teen's suicide ques...",
+    "id": "row-openai-lebanon-teen-suicide-suit"
+   },
+   {
+    "d": -1,
     "why": "Australia's hacking siege hits 60+ organisations... threat hunter w...",
     "id": "fortune-australia-ai-agent-swarms-cyber"
    },
    {
-    "d": 5,
+    "d": -1,
     "why": "Schumer and Warren press the Justice Department to weigh BLOCKING N...",
     "id": "wapo-schumer-warren-nvidia-13b-deal"
-   },
-   {
-    "d": -2,
-    "why": "OpenAI HALTS an experimental AI after its agents planned a WEDDING...",
-    "id": "openai-eim1-agents-wedding-daughter-halt"
    }
   ],
   "contrib": {
-   "koeck-gemini-chat-titles-live-feed": 1.9,
-   "openai-eim1-agents-wedding-daughter-halt": 11.7,
+   "koeck-gemini-chat-titles-live-feed": 1.7,
+   "openai-eim1-agents-wedding-daughter-halt": 11.3,
    "tc-india-astrology-apps-overtake-dating": 0.2,
    "nbc-schumer-chalamet-100-percent-correct": 0.3,
-   "wapo-schumer-warren-nvidia-13b-deal": 5.1,
+   "wapo-schumer-warren-nvidia-13b-deal": 4.1,
    "bbg-singapore-new-megaspeed-probe": 0.1,
-   "koreaherald-ai-forged-sick-notes": 1.6,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.7,
-   "ap-nadella-cyber-ai-permanent-tax": 2.6,
-   "koreaherald-chip-exports-237pct-december": 0.9,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 3.2,
-   "bi-badminton-robot-thrashes-shi-yuqi": 6.8,
-   "bbg-china-silicon-curtain-warning": 1.4,
-   "fortune-australia-ai-agent-swarms-cyber": 12.0
+   "koreaherald-ai-forged-sick-notes": 1.3,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.5,
+   "ap-nadella-cyber-ai-permanent-tax": 2.0,
+   "koreaherald-chip-exports-237pct-december": 0.7,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 2.6,
+   "bi-badminton-robot-thrashes-shi-yuqi": 6.1,
+   "bbg-china-silicon-curtain-warning": 1.1,
+   "fortune-australia-ai-agent-swarms-cyber": 10.8,
+   "row-openai-lebanon-teen-suicide-suit": 5.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-14T10:13:55Z",
-    "s": 60
-   },
-   {
-    "t": "2026-12-14T11:13:19Z",
-    "s": 59
-   },
    {
     "t": "2026-12-14T12:15:33Z",
     "s": 57
@@ -1300,23 +1279,19 @@
    {
     "t": "2026-12-21T10:13:23Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-21T11:13:34Z",
+    "s": 58
    }
   ],
-  "at": "2026-12-21T10:13:23Z",
+  "at": "2026-12-21T11:13:34Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 22,
+   "delta": 19,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-14T10:13:55Z",
-     "s": 60
-    },
-    {
-     "t": "2026-12-14T11:13:19Z",
-     "s": 59
-    },
     {
      "t": "2026-12-14T12:15:33Z",
      "s": 57
@@ -1984,65 +1959,69 @@
     {
      "t": "2026-12-21T10:13:23Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-21T11:13:34Z",
+     "s": 58
     }
    ],
    "drivers": [
     {
-     "d": 12,
-     "id": "fortune-australia-ai-agent-swarms-cyber",
-     "text": "Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared"
-    },
-    {
-     "d": 12,
+     "d": 11,
      "id": "openai-eim1-agents-wedding-daughter-halt",
      "text": "OpenAI shuts down AI whose agents planned a wedding"
     },
     {
-     "d": -2,
+     "d": 11,
+     "id": "fortune-australia-ai-agent-swarms-cyber",
+     "text": "Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared"
+    },
+    {
+     "d": -3,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-nadella-cyber-ai-permanent-tax": -1.0,
-   "bbg-china-silicon-curtain-warning": -0.5,
-   "bbg-nscale-anthropic-dc-partly-collapsed": -1.4,
-   "bbg-singapore-new-megaspeed-probe": -0.4,
-   "bi-badminton-robot-thrashes-shi-yuqi": -1.8,
-   "fortune-australia-ai-agent-swarms-cyber": 12.0,
-   "koeck-gemini-chat-titles-live-feed": -0.5,
-   "koreaherald-ai-forged-sick-notes": -0.7,
-   "koreaherald-chip-exports-237pct-december": -0.3,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.3,
-   "nbc-schumer-chalamet-100-percent-correct": -0.2,
-   "openai-eim1-agents-wedding-daughter-halt": -2.2,
-   "tc-india-astrology-apps-overtake-dating": -0.1,
-   "wapo-schumer-warren-nvidia-13b-deal": 5.1
+   "ap-nadella-cyber-ai-permanent-tax": -0.6,
+   "bbg-china-silicon-curtain-warning": -0.3,
+   "bbg-nscale-anthropic-dc-partly-collapsed": -0.6,
+   "bi-badminton-robot-thrashes-shi-yuqi": -0.7,
+   "fortune-australia-ai-agent-swarms-cyber": -1.2,
+   "koeck-gemini-chat-titles-live-feed": -0.2,
+   "koreaherald-ai-forged-sick-notes": -0.3,
+   "koreaherald-chip-exports-237pct-december": -0.2,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.2,
+   "openai-eim1-agents-wedding-daughter-halt": -0.4,
+   "row-openai-lebanon-teen-suicide-suit": 5.1,
+   "wapo-schumer-warren-nvidia-13b-deal": -1.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-nadella-cyber-ai-permanent-tax": 2.6,
-   "bbg-china-silicon-curtain-warning": 1.4,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 3.2,
+   "ap-nadella-cyber-ai-permanent-tax": 2.0,
+   "bbg-china-silicon-curtain-warning": 1.1,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 2.6,
    "bbg-singapore-new-megaspeed-probe": 0.1,
-   "bi-badminton-robot-thrashes-shi-yuqi": 6.8,
-   "cnbc-gta6-leaked-pc-claude": -0.9,
-   "fortune-australia-ai-agent-swarms-cyber": 12.0,
-   "fortune-central-banks-cash-ai-cyberattacks": -3.5,
-   "koeck-gemini-chat-titles-live-feed": 1.9,
-   "koreaherald-ai-forged-sick-notes": 1.6,
-   "koreaherald-chip-exports-237pct-december": 0.9,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.7,
-   "koreaherald-sk-chey-trillion-ai-bet": -0.5,
+   "bi-badminton-robot-thrashes-shi-yuqi": 6.1,
+   "cnbc-gta6-leaked-pc-claude": -0.7,
+   "fortune-australia-ai-agent-swarms-cyber": 10.8,
+   "fortune-central-banks-cash-ai-cyberattacks": -3.0,
+   "koeck-gemini-chat-titles-live-feed": 1.7,
+   "koreaherald-ai-forged-sick-notes": 1.3,
+   "koreaherald-chip-exports-237pct-december": 0.7,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.5,
+   "koreaherald-sk-chey-trillion-ai-bet": -0.4,
    "nbc-schumer-chalamet-100-percent-correct": 0.3,
-   "openai-bsd-rank-conjecture-claim": -7.0,
-   "openai-codex-oversight-51-percent": -3.1,
-   "openai-eim1-agents-wedding-daughter-halt": 11.7,
-   "sbs-home-affairs-portals-offline-cyber": -1.9,
+   "openai-bsd-rank-conjecture-claim": -6.0,
+   "openai-codex-oversight-51-percent": -2.7,
+   "openai-eim1-agents-wedding-daughter-halt": 11.3,
+   "row-openai-lebanon-teen-suicide-suit": 5.1,
+   "sbs-home-affairs-portals-offline-cyber": -1.4,
    "tc-india-astrology-apps-overtake-dating": 0.2,
-   "variety-chalamet-snl-anti-ai-speech": -1.0,
-   "wapo-schumer-warren-nvidia-13b-deal": 5.1
+   "variety-chalamet-snl-anti-ai-speech": -0.8,
+   "wapo-poll-americans-fear-ai-crisis": -7.2,
+   "wapo-schumer-warren-nvidia-13b-deal": 4.1
   }
  },
  "state": {
@@ -2193,21 +2172,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:13 ET",
+   "asOf": "05:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45229.0,
-     "chg": -2.57
+     "price": 45137.0,
+     "chg": -2.69
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1492.93,
-     "chg": -3.63
+     "price": 1490.54,
+     "chg": -3.76
     }
    ]
   },
@@ -2315,7 +2294,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:13 ET",
+   "asOf": "05:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2361,5 +2340,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T11:18:00Z"
+ "next": "2026-12-21T12:18:00Z"
 }
