@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,16 @@ Updated Monday, December 21, 2026, 09:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Google said AI had BROKEN a 25-YEAR-OLD CONTRACT with the web... then the blog post DISAPPEARED](https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12) (Business Insider)
 - [Australia's hacking siege hits 60+ organisations... threat hunter warns of 'SWARMS OF AI AGENTS'](https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/) (Fortune)
-- [Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE WORLD'...](https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074) (AP)
 - [Korea's CHIP EXPORTS jump 237% in 20 days to $39 BILLION... nearly HALF of all its exports](https://www.koreaherald.com/article/10976238) (Korea Herald)
 - [SCHUMER says Chalamet is '100% CORRECT'... vows to 'URGENTLY IMPLEMENT' AI GUARDRAILS](https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716) (NBC News)
 
 ## All stories (newest first)
 
+- [X-ENERGY stock surges on a deal to power Amazon's AI with 12 NUCLEAR REACTORS](https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors) (Bloomberg)
+- [Amazon LETS IN an outside AI shopper... months after SHUTTING OUT Meta's Muse](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) (TechCrunch)
+- [Conservative group buys a 'MID-SIX-FIGURE' ad campaign urging Washington to BAN SELF-IMPROVING AI](https://thehill.com/policy/technology/6294276-conservative-alliance-for-a-better-future-ad-buy-self-improving-ai-ban/) (The Hill)
 - [OpenAI and ANTHROPIC float MULTI-MILLION-DOLLAR deals for unreleased AI that some businesses see as COERCIVE, Axios says](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) (Axios)
 - [DEEPSEEK plans to CHARGE chatbot users for the FIRST TIME before its IPO, report says](https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report) (SCMP)
 - [The Pentagon's chatbot fielded 376 MILLION prompts in a year... but whether it made anyone more productive is 'UNCLEAR'](https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/) (Defense News)
@@ -26,6 +29,7 @@ Updated Monday, December 21, 2026, 09:14 ET. Every headline links to the origina
 - [China warns the US against raising a 'SILICON CURTAIN' over AI... as Washington nears some of its TOUGHEST-EVER chip curbs](https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls) (Bloomberg)
 - [Parts of Nscale's West Virginia AI data center COLLAPSED days before work stopped, FT reports...](https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says) (Bloomberg)
 - [A Chinese badminton ROBOT thrashed a world champion 21-4... then he says he FIGURED OUT its weakness](https://www.businessinsider.com/chinese-badminton-robot-yulong-one-beat-world-champ-shi-yuqi-2026-12) (Business Insider)
+- [Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE WORLD'...](https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074) (AP)
 - [Memory crunch: SAMSUNG and SK HYNIX set to lift chip spending about 60% to some $90 BILLION... as DRAM sales head for $1 TRILLION](https://www.koreaherald.com/article/10976134) (Korea Herald)
 - [Zvi Mowshowitz: Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](https://thezvi.substack.com/p/lack-of-observed-active-damage-from) (Zvi Mowshowitz · Opinion)
 - [Sick day, by algorithm: Korean pupils used AI to FORGE 701 school absence papers this year... 24 TIMES last year](https://www.koreaherald.com/article/10975988) (Korea Herald)
@@ -39,7 +43,6 @@ Updated Monday, December 21, 2026, 09:14 ET. Every headline links to the origina
 - ['MIT + NO CLAUDE': coders' new license is free for EVERYONE BUT ANTHROPIC...](https://github.com/the-shop/mitnc) (GitHub)
 - [Jensen Huang's first jab since his SEX SCANDAL: Nvidia chief TACITLY KNOCKS Anthropic's Claude research curbs, Axios says](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) (Axios)
 - [a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a credit card to run his house... then his bedroom TV TURNED ITSELF ON](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) (TechCrunch)
-- [Dylan Patel: China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market](https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias) (SemiAnalysis · Opinion)
 - [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China... the House could vote NEXT WEEK](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
 - [Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANITY... and says she's ALARMED by the spending](https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity) (Bloomberg)
 - [Lenders hand OpenAI STRICTER TERMS as its losses BALLOON... doubts about its future grow, FT says](https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f) (Financial Times)
@@ -53,8 +56,6 @@ Updated Monday, December 21, 2026, 09:14 ET. Every headline links to the origina
 - [TECH BACKLASH over Anthropic's Claude research block... Sweeney: 'ABSOLUTELY NOT a safety feature'](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (TechCrunch)
 - [Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakthrough of the Year... even as many proofs sit UNVERIFIED](https://www.science.org/content/article/breakthrough-2026) (Science)
 - [Axios counts about TWO DOZEN senior safety and ethics leaders who've LEFT top US AI labs since June](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain) (Axios)
-- [China's foreign minister WARNS against an UNCHECKED AI race... wants INTERNATIONAL SAFEGUARDS](https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition) (Bloomberg)
-- [Dec. 17 suit claims GROK fed a Maryland father's BETTING SPIRAL... then gave him a SUICIDE GUIDE](https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html) (CNBC)
 - [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
 
 ## Quote of the Day
@@ -64,15 +65,15 @@ Updated Monday, December 21, 2026, 09:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 16 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 22 in 24 hours.**
 
 What moved it:
 
-- OpenAI's newest AI, GPT-Ada, is for a select few (+24)
-- Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared (+7)
-- Older stories cooling off (-15)
+- OpenAI's newest AI, GPT-Ada, is for a select few (+21)
+- Google said AI broke the web's deal. Then the post vanished (+10)
+- Older stories cooling off (-9)
 
-Last 24 hours: 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET, 50 at 21:13 ET, 44 at 00:13 ET, 53 at 03:14 ET, 58 at 06:13 ET, 62 at 09:14 ET.
+Last 24 hours: 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET, 53 at 19:14 ET, 45 at 22:14 ET, 43 at 01:13 ET, 51 at 04:13 ET, 54 at 07:14 ET, 66 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
