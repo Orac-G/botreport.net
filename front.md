@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 03:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,14 +10,15 @@ Updated Monday, December 21, 2026, 02:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE WORLD'...](https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074) (AP)
+- [Korea's CHIP EXPORTS jump 237% in 20 days to $39 BILLION... nearly HALF of all its exports](https://www.koreaherald.com/article/10976238) (Korea Herald)
 - [SCHUMER says Chalamet is '100% CORRECT'... vows to 'URGENTLY IMPLEMENT' AI GUARDRAILS](https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716) (NBC News)
-- [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China... the House could vote NEXT WEEK](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
 - [MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next year, poll finds...](https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/) (Washington Post)
 
 ## All stories (newest first)
 
-- [Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE WORLD'... and wants cyber AI priced by COMPUTE, not tokens](https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074) (AP)
-- [Korea's CHIP EXPORTS jump 237% in 20 days to $39 BILLION... nearly HALF of everything the country sold abroad](https://www.koreaherald.com/article/10976238) (Korea Herald)
+- [Parts of Nscale's West Virginia AI data center COLLAPSED days before work stopped, FT reports...](https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says) (Bloomberg)
+- [A Chinese badminton ROBOT thrashed a world champion 21-4... then he says he FIGURED OUT its weakness](https://www.businessinsider.com/chinese-badminton-robot-yulong-one-beat-world-champ-shi-yuqi-2026-12) (Business Insider)
 - [Memory crunch: SAMSUNG and SK HYNIX set to lift chip spending about 60% to some $90 BILLION... as DRAM sales head for $1 TRILLION](https://www.koreaherald.com/article/10976134) (Korea Herald)
 - [Zvi Mowshowitz: Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](https://thezvi.substack.com/p/lack-of-observed-active-damage-from) (Zvi Mowshowitz · Opinion)
 - [Sick day, by algorithm: Korean pupils used AI to FORGE 701 school absence papers this year... 24 TIMES last year](https://www.koreaherald.com/article/10975988) (Korea Herald)
@@ -31,6 +32,7 @@ Updated Monday, December 21, 2026, 02:13 ET. Every headline links to the origina
 - [Jensen Huang's first jab since his SEX SCANDAL: Nvidia chief TACITLY KNOCKS Anthropic's Claude research curbs, Axios says](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) (Axios)
 - [a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a credit card to run his house... then his bedroom TV TURNED ITSELF ON](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) (TechCrunch)
 - [Dylan Patel: China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market](https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias) (SemiAnalysis · Opinion)
+- [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China... the House could vote NEXT WEEK](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
 - [Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANITY... and says she's ALARMED by the spending](https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity) (Bloomberg)
 - [Lenders hand OpenAI STRICTER TERMS as its losses BALLOON... doubts about its future grow, FT says](https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f) (Financial Times)
 - [Timothée Chalamet signs off SNL with a SURPRISE RALLY AGAINST AI: 'We don't all want to f—ing die'](https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/) (Variety)
@@ -49,7 +51,6 @@ Updated Monday, December 21, 2026, 02:13 ET. Every headline links to the origina
 - [FAA officials PRIVATELY PUSH for AI to take over some air traffic duties, NYT says](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html) (New York Times)
 - [A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS](https://abcnews.com/Technology/wireStory/google-engineer-resigns-publicly-amid-ai-concerns-139052836) (AP via ABC News)
 - [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
-- [Amazon plans to back a DOZEN SMALL NUCLEAR REACTORS at Vistra's Pennsylvania plant to feed the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania) (Bloomberg)
 
 ## Quote of the Day
 
@@ -58,15 +59,15 @@ Updated Monday, December 21, 2026, 02:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **53/100, Uneasy (level 3 of 5), up 12 in 24 hours.**
 
 What moved it:
 
-- OpenAI shuts down AI whose agents planned a wedding (+16)
-- Nadella: AI cyber pricing a 'permanent tax on the world' (+6)
-- Older stories cooling off (-20)
+- OpenAI shuts down AI whose agents planned a wedding (+14)
+- A Chinese badminton ROBOT thrashed a world champion 21-4... (+9)
+- Older stories cooling off (-11)
 
-Last 24 hours: 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET, 42 at 23:13 ET, 46 at 02:13 ET.
+Last 24 hours: 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET, 50 at 21:13 ET, 44 at 00:13 ET, 53 at 03:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
