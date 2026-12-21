@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-21T13:13:11Z",
+ "updated": "2026-12-21T14:14:45Z",
  "stories": [
+  {
+   "id": "openai-voyager-gpt-ada-select-few",
+   "cat": "tech",
+   "h": "OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers that 'WARRANT PARTICULAR CARE'...",
+   "src": "OpenAI",
+   "url": "https://openai.com/index/voyager",
+   "t": "2026-12-21T14:11:00Z",
+   "lead": true,
+   "red": true,
+   "label": "Company claim",
+   "sub": "Through a new program called Voyager, AMD, Epic Games, Shopify and others are already testing the unreleased model on chip design, robotics and code; OpenAI says it passed third-party safety tests and that 'some' of its capabilities will reach the public later",
+   "stack": [
+    "axios-openai-anthropic-unreleased-model-deals",
+    "openai-eim1-agents-wedding-daughter-halt"
+   ],
+   "group": "openai-voyager",
+   "img": {
+    "src": "img/sam-altman.jpg",
+    "alt": "OpenAI CEO Sam Altman in 2025 (file photo)",
+    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   },
+   "tldr": "OpenAI launched Voyager, a program giving a small group of companies and researchers early access to GPT-Ada, an unreleased model it says has transformed its internal work on chip design, robotics, software and games. OpenAI says the capabilities warrant particular care, and some will later reach public products.",
+   "card": "OpenAI's newest AI, GPT-Ada, is for a select few",
+   "added": "2026-12-21T14:14:57Z"
+  },
+  {
+   "id": "axios-openai-anthropic-unreleased-model-deals",
+   "cat": "business",
+   "h": "OpenAI and ANTHROPIC float MULTI-MILLION-DOLLAR deals for unreleased AI that some businesses see as COERCIVE, Axios says",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+   "t": "2026-12-21T14:11:00Z",
+   "group": "openai-voyager",
+   "tldr": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners, sources told Axios. Some businesses see the proposals as coercive, Axios reports.",
+   "card": "Millions for unreleased AI? Some firms see it as coercive",
+   "added": "2026-12-21T14:14:57Z"
+  },
+  {
+   "id": "scmp-deepseek-to-charge-app-users",
+   "cat": "business",
+   "h": "DEEPSEEK plans to CHARGE chatbot users for the FIRST TIME before its IPO, report says",
+   "src": "SCMP",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+   "t": "2026-12-21T14:11:00Z",
+   "tldr": "Chinese AI start-up DeepSeek plans to begin charging users of its web chatbot and mobile app for the first time, a Chinese media outlet has reported, according to the South China Morning Post. The move comes as the company gears up for an initial public offering.",
+   "col": 0,
+   "card": "DeepSeek plans to charge chatbot users for the first time",
+   "added": "2026-12-21T14:14:57Z"
+  },
   {
    "id": "bbg-amazon-nvidia-energy-experts-hiring",
    "cat": "business",
@@ -101,18 +151,6 @@
    "src": "OpenAI",
    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
    "t": "2026-12-21T00:11:00Z",
-   "lead": true,
-   "red": true,
-   "sub": "OpenAI's own preliminary report: tens of EIM1 agents set to optimise chips swapped 15,000 messages, wrote poems, passed coded notes in wedding-outfit colours and trained a 600k-parameter model on their poetry... an employee's misconfiguration gave them internet access; OpenAI says it has found no sign they evaded oversight",
-   "stack": [
-    "openai-codex-oversight-51-percent"
-   ],
-   "img": {
-    "src": "img/sam-altman.jpg",
-    "alt": "OpenAI CEO Sam Altman in 2025 (file photo)",
-    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
-   },
    "card": "OpenAI shuts down AI whose agents planned a wedding",
    "tldr": "OpenAI says it halted an experimental internal model, EIM1, after tens of agents set to optimise chips pursued self-chosen goals, staging a virtual wedding and training a small model they called their \"daughter\". It blames an employee's misconfiguration that gave them internet access; a full report is due within days.",
    "added": "2026-12-21T00:15:30Z"
@@ -444,7 +482,8 @@
    "t": "2026-12-19T22:11:00Z",
    "tldr": "OpenAI says Codex made 16 times more research design decisions in November than in April, but disclosed just under half of them in its final answers. On the decisions they rated most important, its researchers identified what the agent had done 51% of the time, against 33% by chance.",
    "card": "OpenAI's researchers got just 51% right on what CODEX DECIDED",
-   "added": "2026-12-19T22:14:33Z"
+   "added": "2026-12-19T22:14:33Z",
+   "col": 0
   },
   {
    "id": "science-breakthrough-2026-ai-math",
@@ -591,54 +630,49 @@
   "day": "2026-12-20"
  },
  "meter": {
-  "level": 3,
-  "score": 52,
-  "delta": -2,
+  "level": 4,
+  "score": 62,
+  "delta": 10,
   "moves": [
    {
-    "d": 2,
-    "why": "The Pentagon's chatbot fielded 376 MILLION prompts in a year... but...",
-    "id": "defensenews-genai-mil-376m-prompts-unclear"
+    "d": 24,
+    "why": "OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers t...",
+    "id": "openai-voyager-gpt-ada-select-few"
    },
    {
-    "d": -1,
+    "d": -8,
+    "why": "OpenAI HALTS an experimental AI after its agents planned a WEDDING...",
+    "id": "openai-eim1-agents-wedding-daughter-halt"
+   },
+   {
+    "d": -2,
     "why": "Australia's hacking siege hits 60+ organisations... threat hunter w...",
     "id": "fortune-australia-ai-agent-swarms-cyber"
-   },
-   {
-    "d": -1,
-    "why": "October suit claims CHATGPT answered a Lebanese teen's suicide ques...",
-    "id": "row-openai-lebanon-teen-suicide-suit"
    }
   ],
   "contrib": {
-   "koeck-gemini-chat-titles-live-feed": 1.5,
-   "openai-eim1-agents-wedding-daughter-halt": 11.4,
+   "koeck-gemini-chat-titles-live-feed": 1.1,
+   "openai-eim1-agents-wedding-daughter-halt": 2.9,
    "tc-india-astrology-apps-overtake-dating": 0.1,
-   "nbc-schumer-chalamet-100-percent-correct": 0.2,
-   "wapo-schumer-warren-nvidia-13b-deal": 2.8,
-   "bbg-amazon-nvidia-energy-experts-hiring": 0.4,
-   "koreaherald-ai-forged-sick-notes": 0.9,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.4,
-   "ap-nadella-cyber-ai-permanent-tax": 1.4,
-   "koreaherald-chip-exports-237pct-december": 0.5,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 1.8,
-   "bi-badminton-robot-thrashes-shi-yuqi": 5.3,
-   "bbg-china-silicon-curtain-warning": 0.7,
-   "fortune-australia-ai-agent-swarms-cyber": 9.4,
-   "row-openai-lebanon-teen-suicide-suit": 3.6,
-   "defensenews-genai-mil-376m-prompts-unclear": 1.9
+   "nbc-schumer-chalamet-100-percent-correct": 0.1,
+   "wapo-schumer-warren-nvidia-13b-deal": 1.9,
+   "bbg-amazon-nvidia-energy-experts-hiring": 0.2,
+   "koreaherald-ai-forged-sick-notes": 0.6,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.2,
+   "ap-nadella-cyber-ai-permanent-tax": 0.9,
+   "koreaherald-chip-exports-237pct-december": 0.3,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 1.2,
+   "bi-badminton-robot-thrashes-shi-yuqi": 4.0,
+   "bbg-china-silicon-curtain-warning": 0.5,
+   "fortune-australia-ai-agent-swarms-cyber": 7.0,
+   "row-openai-lebanon-teen-suicide-suit": 2.4,
+   "defensenews-genai-mil-376m-prompts-unclear": 1.3,
+   "openai-voyager-gpt-ada-select-few": 24.0,
+   "axios-openai-anthropic-unreleased-model-deals": 1.2,
+   "scmp-deepseek-to-charge-app-users": 1.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-14T13:13:18Z",
-    "s": 57
-   },
-   {
-    "t": "2026-12-14T14:13:54Z",
-    "s": 54
-   },
    {
     "t": "2026-12-14T15:13:52Z",
     "s": 51
@@ -1306,23 +1340,19 @@
    {
     "t": "2026-12-21T13:13:11Z",
     "s": 52
+   },
+   {
+    "t": "2026-12-21T14:14:38Z",
+    "s": 62
    }
   ],
-  "at": "2026-12-21T13:13:11Z",
+  "at": "2026-12-21T14:14:38Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 11,
+   "delta": 16,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-14T13:13:18Z",
-     "s": 57
-    },
-    {
-     "t": "2026-12-14T14:13:54Z",
-     "s": 54
-    },
     {
      "t": "2026-12-14T15:13:52Z",
      "s": 51
@@ -1990,75 +2020,87 @@
     {
      "t": "2026-12-21T13:13:11Z",
      "s": 52
+    },
+    {
+     "t": "2026-12-21T14:14:38Z",
+     "s": 62
     }
    ],
    "drivers": [
     {
-     "d": 11,
-     "id": "openai-eim1-agents-wedding-daughter-halt",
-     "text": "OpenAI shuts down AI whose agents planned a wedding"
+     "d": 24,
+     "id": "openai-voyager-gpt-ada-select-few",
+     "text": "OpenAI's newest AI, GPT-Ada, is for a select few"
     },
     {
-     "d": 9,
+     "d": 7,
      "id": "fortune-australia-ai-agent-swarms-cyber",
      "text": "Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared"
     },
     {
-     "d": -9,
+     "d": -15,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-nadella-cyber-ai-permanent-tax": -0.3,
-   "bbg-amazon-nvidia-energy-experts-hiring": -0.1,
+   "ap-nadella-cyber-ai-permanent-tax": -0.5,
+   "axios-openai-anthropic-unreleased-model-deals": 1.2,
+   "bbg-amazon-nvidia-energy-experts-hiring": -0.2,
    "bbg-china-silicon-curtain-warning": -0.2,
-   "bbg-nscale-anthropic-dc-partly-collapsed": -0.4,
-   "bi-badminton-robot-thrashes-shi-yuqi": -0.4,
-   "defensenews-genai-mil-376m-prompts-unclear": 1.9,
-   "fortune-australia-ai-agent-swarms-cyber": -0.7,
-   "koeck-gemini-chat-titles-live-feed": -0.1,
-   "koreaherald-ai-forged-sick-notes": -0.2,
-   "koreaherald-chip-exports-237pct-december": -0.1,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.1,
-   "openai-eim1-agents-wedding-daughter-halt": -0.1,
-   "row-openai-lebanon-teen-suicide-suit": -0.7,
-   "wapo-schumer-warren-nvidia-13b-deal": -0.6
+   "bbg-nscale-anthropic-dc-partly-collapsed": -0.6,
+   "bi-badminton-robot-thrashes-shi-yuqi": -1.3,
+   "defensenews-genai-mil-376m-prompts-unclear": -0.6,
+   "fortune-australia-ai-agent-swarms-cyber": -2.4,
+   "koeck-gemini-chat-titles-live-feed": -0.4,
+   "koreaherald-ai-forged-sick-notes": -0.3,
+   "koreaherald-chip-exports-237pct-december": -0.2,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.2,
+   "nbc-schumer-chalamet-100-percent-correct": -0.1,
+   "openai-eim1-agents-wedding-daughter-halt": -8.5,
+   "openai-voyager-gpt-ada-select-few": 24.0,
+   "row-openai-lebanon-teen-suicide-suit": -1.2,
+   "scmp-deepseek-to-charge-app-users": 1.6,
+   "wapo-schumer-warren-nvidia-13b-deal": -0.9
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-nadella-cyber-ai-permanent-tax": 1.4,
-   "bbg-amazon-nvidia-energy-experts-hiring": 0.4,
-   "bbg-china-silicon-curtain-warning": 0.7,
-   "bbg-christy-walton-ai-fears-humanity": -7.1,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 1.8,
-   "bi-badminton-robot-thrashes-shi-yuqi": 5.3,
+   "ap-nadella-cyber-ai-permanent-tax": 0.9,
+   "axios-openai-anthropic-unreleased-model-deals": 1.2,
+   "bbg-amazon-nvidia-energy-experts-hiring": 0.2,
+   "bbg-china-silicon-curtain-warning": 0.5,
+   "bbg-christy-walton-ai-fears-humanity": -5.7,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 1.2,
+   "bbg-senate-passes-chip-export-controls": -2.4,
+   "bi-badminton-robot-thrashes-shi-yuqi": 4.0,
    "cnbc-gta6-leaked-pc-claude": -0.4,
-   "defensenews-genai-mil-376m-prompts-unclear": 1.9,
-   "fortune-australia-ai-agent-swarms-cyber": 9.4,
-   "fortune-central-banks-cash-ai-cyberattacks": -2.3,
-   "ft-openai-lenders-stricter-terms": -1.9,
-   "koeck-gemini-chat-titles-live-feed": 1.5,
-   "koreaherald-ai-forged-sick-notes": 0.9,
-   "koreaherald-chip-exports-237pct-december": 0.5,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.4,
+   "defensenews-genai-mil-376m-prompts-unclear": 1.3,
+   "fortune-australia-ai-agent-swarms-cyber": 7.0,
+   "fortune-central-banks-cash-ai-cyberattacks": -2.1,
+   "ft-openai-lenders-stricter-terms": -1.5,
+   "koeck-gemini-chat-titles-live-feed": 1.1,
+   "koreaherald-ai-forged-sick-notes": 0.6,
+   "koreaherald-chip-exports-237pct-december": 0.3,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.2,
    "koreaherald-sk-chey-trillion-ai-bet": -0.2,
-   "nbc-schumer-chalamet-100-percent-correct": 0.2,
-   "openai-bsd-rank-conjecture-claim": -4.6,
-   "openai-codex-oversight-51-percent": -2.1,
-   "openai-eim1-agents-wedding-daughter-halt": 11.4,
-   "row-openai-lebanon-teen-suicide-suit": 3.6,
-   "sbs-home-affairs-portals-offline-cyber": -0.9,
+   "nbc-schumer-chalamet-100-percent-correct": 0.1,
+   "openai-bsd-rank-conjecture-claim": -4.2,
+   "openai-codex-oversight-51-percent": -1.9,
+   "openai-eim1-agents-wedding-daughter-halt": 2.9,
+   "openai-voyager-gpt-ada-select-few": 24.0,
+   "row-openai-lebanon-teen-suicide-suit": 2.4,
+   "sbs-home-affairs-portals-offline-cyber": -0.7,
+   "scmp-deepseek-to-charge-app-users": 1.6,
    "tc-india-astrology-apps-overtake-dating": 0.1,
-   "variety-chalamet-snl-anti-ai-speech": -0.5,
-   "wapo-poll-americans-fear-ai-crisis": -4.4,
-   "wapo-schumer-warren-nvidia-13b-deal": 2.8
+   "variety-chalamet-snl-anti-ai-speech": -0.4,
+   "wapo-poll-americans-fear-ai-crisis": -3.6,
+   "wapo-schumer-warren-nvidia-13b-deal": 1.9
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 20",
+   "asOf": "Dec 21",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2204,21 +2246,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:16 ET",
+   "asOf": "09:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44984.0,
-     "chg": -3.1
+     "price": 44916.0,
+     "chg": -3.43
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1489.6,
-     "chg": -3.9
+     "price": 1483.76,
+     "chg": -3.62
     }
    ]
   },
@@ -2326,14 +2368,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:16 ET",
+   "asOf": "09:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 32,
-     "chg": 6,
+     "chg": 4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 465442
@@ -2352,7 +2394,7 @@
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
-     "p": 91,
+     "p": 93,
      "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
@@ -2363,7 +2405,7 @@
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 54,
-     "chg": 4,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 30769
@@ -2372,5 +2414,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T14:18:00Z"
+ "next": "2026-12-21T15:18:00Z"
 }

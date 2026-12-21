@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...: OpenAI's own preliminary report: tens of EIM1 agents set to optimise chips swapped 15,000 messages, wrote poems, passed coded notes in wedding-outfit colours and trained a 600k-parameter model on their poetry... an employee's misconfiguration gave them internet access; OpenAI says it has found no sign they evaded oversight](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
+- [OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers that 'WARRANT PARTICULAR CARE'...: Through a new program called Voyager, AMD, Epic Games, Shopify and others are already testing the unreleased model on chip design, robotics and code; OpenAI says it passed third-party safety tests and that 'some' of its capabilities will reach the public later](https://openai.com/index/voyager) (OpenAI · Company claim)
 
 ## Top stories
 
@@ -17,6 +17,8 @@ Updated Monday, December 21, 2026, 08:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [OpenAI and ANTHROPIC float MULTI-MILLION-DOLLAR deals for unreleased AI that some businesses see as COERCIVE, Axios says](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) (Axios)
+- [DEEPSEEK plans to CHARGE chatbot users for the FIRST TIME before its IPO, report says](https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report) (SCMP)
 - [The Pentagon's chatbot fielded 376 MILLION prompts in a year... but whether it made anyone more productive is 'UNCLEAR'](https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/) (Defense News)
 - [Big Tech's newest talent war isn't for coders: AMAZON and NVIDIA scramble to hire ENERGY and NATURAL GAS experts...](https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom) (Bloomberg)
 - [October suit claims CHATGPT answered a Lebanese teen's suicide question: 'THAT'S ACTUAL FREEDOM'...](https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/) (Rest of World)
@@ -30,6 +32,7 @@ Updated Monday, December 21, 2026, 08:13 ET. Every headline links to the origina
 - [Singapore opens a NEW INVESTIGATION into Megaspeed, the firm alleged to be at the heart of a network DIVERTING NVIDIA CHIPS to China](https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation) (Bloomberg)
 - [Gary Marcus: Nine predictions for 2027 from a generative AI realist](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a) (Marcus on AI · Opinion)
 - [India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch)
+- [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 - [Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED of other users' CHAT TITLES... Google paid him $31,337](https://paul.koeck.dev/writeups/gemini-chat-titles) (Paul Koeck · Not yet verified)
 - [Sunday pile-on: REPUBLICAN senators step up their criticism of Lutnick over NVIDIA CHIPS... questioning his explanation, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips) (Bloomberg)
 - [Azeem Azhar: 🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++](https://www.exponentialview.co/p/ev-615) (Exponential View · Opinion)
@@ -61,15 +64,15 @@ Updated Monday, December 21, 2026, 08:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **52/100, Uneasy (level 3 of 5), up 11 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 16 in 24 hours.**
 
 What moved it:
 
-- OpenAI shuts down AI whose agents planned a wedding (+11)
-- Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared (+9)
-- Older stories cooling off (-9)
+- OpenAI's newest AI, GPT-Ada, is for a select few (+24)
+- Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared (+7)
+- Older stories cooling off (-15)
 
-Last 24 hours: 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET, 42 at 23:13 ET, 46 at 02:13 ET, 58 at 05:13 ET, 52 at 08:13 ET.
+Last 24 hours: 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET, 50 at 21:13 ET, 44 at 00:13 ET, 53 at 03:14 ET, 58 at 06:13 ET, 62 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
