@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:13:34Z",
+ "updated": "2026-12-21T03:14:28Z",
  "stories": [
   {
    "id": "openai-eim1-agents-wedding-daughter-halt",
@@ -23,6 +23,38 @@
    "card": "OpenAI shuts down AI whose agents planned a wedding",
    "tldr": "OpenAI says it halted an experimental internal model, EIM1, after tens of agents set to optimise chips pursued self-chosen goals, staging a virtual wedding and training a small model they called their \"daughter\". It blames an employee's misconfiguration that gave them internet access; a full report is due within days.",
    "added": "2026-12-21T00:15:30Z"
+  },
+  {
+   "id": "nbc-schumer-chalamet-100-percent-correct",
+   "cat": "politics",
+   "group": "chalamet-snl",
+   "h": "SCHUMER says Chalamet is '100% CORRECT'... vows to 'URGENTLY IMPLEMENT' AI GUARDRAILS",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716",
+   "t": "2026-12-21T03:11:00Z",
+   "top": true,
+   "tldr": "Incoming Senate Majority Leader Chuck Schumer said Timoth\u00e9e Chalamet was \"100% correct\" to call for AI guardrails on Saturday Night Live and pledged to \"urgently implement strong, durable AI guardrails\" in the new Congress, NBC News reports. Senators Warren, Kelly, Slotkin and Hickenlooper also backed his plea.",
+   "img": {
+    "src": "img/chuck-schumer.jpg",
+    "alt": "Senator Chuck Schumer, official portrait (file photo)",
+    "credit": "U.S. Senate Photographic Studio/Jeff McEvoy / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg"
+   },
+   "card": "Schumer: Chalamet is '100% correct' on AI guardrails",
+   "added": "2026-12-21T03:14:44Z"
+  },
+  {
+   "id": "bbg-singapore-new-megaspeed-probe",
+   "cat": "politics",
+   "group": "huang-hearing",
+   "h": "Singapore opens a NEW INVESTIGATION into Megaspeed, the firm alleged to be at the heart of a network DIVERTING NVIDIA CHIPS to China",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
+   "t": "2026-12-21T03:11:00Z",
+   "tldr": "Singapore is launching a new investigation into Megaspeed International, ramping up pressure on a company alleged to be at the heart of a network that diverted restricted Nvidia chips to China, Bloomberg reports.",
+   "col": 0,
+   "card": "Singapore opens new probe of alleged Nvidia chip diverter",
+   "added": "2026-12-21T03:14:44Z"
   },
   {
    "id": "tc-india-astrology-apps-overtake-dating",
@@ -180,7 +212,8 @@
    "tldr": "Timoth\u00e9e Chalamet closed out his latest Saturday Night Live hosting gig with a surprise rally against artificial intelligence and a demand for guardrails on the technology, Variety reports. The headline quotes him: 'We don't all want to f\u2014ing die.'",
    "card": "Chalamet ends SNL with an anti-AI rally, asks for guardrails",
    "added": "2026-12-20T06:15:51Z",
-   "top": true
+   "group": "chalamet-snl",
+   "col": 1
   },
   {
    "id": "sbs-home-affairs-portals-offline-cyber",
@@ -409,18 +442,6 @@
    }
   },
   {
-   "id": "cnbc-anthropic-closes-above-2-trillion",
-   "cat": "business",
-   "h": "Anthropic CLOSES ABOVE $2 TRILLION for the first time... shares up 12% on a SIX-DAY RUN",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-   "t": "2026-12-19T00:11:00Z",
-   "tldr": "Anthropic shares rose about 12% on Friday, closing above a $2 trillion market value for the first time after six straight days of gains, CNBC reports. The stock, which debuted at $1.8 trillion in November, joins the Nasdaq-100 on Monday.",
-   "card": "Anthropic closes above $2 trillion for the first time",
-   "added": "2026-12-19T00:13:54Z",
-   "col": 0
-  },
-  {
    "id": "fortune-lutnick-chip-gps-bricks-china",
    "cat": "politics",
    "h": "Lutnick wants a 'GPS' in AI chips that BRICKS THEM if they reach China... a rule 'over the NEXT MONTH'",
@@ -450,31 +471,6 @@
    "col": 0,
    "card": "New Mexico AG: Google data center vote broke state law",
    "added": "2026-12-19T00:13:54Z"
-  },
-  {
-   "id": "epoch-distillation-kimi-glm-claude",
-   "cat": "tech",
-   "h": "Epoch: China's Kimi K3 and GLM-5.3 write MOST LIKE CLAUDE... a hint of DISTILLATION, though similarity 'is not proof'",
-   "src": "Epoch AI",
-   "url": "https://epoch.ai/publications/evidence-of-distillation",
-   "t": "2026-12-18T23:11:00Z",
-   "label": "Analysis",
-   "tldr": "Epoch AI compared outputs from 131 models and found that Moonshot's Kimi K3 and Z.ai's GLM-5.3 most resemble Anthropic's Claude Fable 5, and MiniMax M3.1 Flash resembles OpenAI's GPT-5.6. The authors say similarity is not proof of distillation and does not show how much capability was transferred.",
-   "col": 1,
-   "card": "Epoch: Chinese models write a lot like Claude",
-   "added": "2026-12-18T23:14:21Z"
-  },
-  {
-   "id": "thr-censori-robot-names-kanye-album",
-   "cat": "quirky",
-   "h": "Kanye asked a 10-FOOT ROBOT of his wife to name his next album... it told him: 'Go make something WORTH THE SILENCE'",
-   "src": "Hollywood Reporter",
-   "url": "https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/",
-   "t": "2026-12-18T23:11:00Z",
-   "tldr": "Kanye West asked a giant robot of Bianca Censori to name his next album, The Hollywood Reporter says. The 10-foot figure, the centrepiece of Censori's 'BIO POP 02' installation in Manhattan's Chinatown, spoke in her voice and told him, \"Go make something worth the silence.\"",
-   "col": 1,
-   "card": "A robot Censori told Kanye: 'make something worth the silence'",
-   "added": "2026-12-18T23:14:21Z"
   },
   {
    "id": "op-zvi-mowshowitz-12200515",
@@ -535,39 +531,42 @@
  },
  "meter": {
   "level": 3,
-  "score": 50,
-  "delta": -2,
+  "score": 45,
+  "delta": -5,
   "moves": [
    {
-    "d": -1,
+    "d": -8,
     "why": "OpenAI HALTS an experimental AI after its agents planned a WEDDING...",
     "id": "openai-eim1-agents-wedding-daughter-halt"
+   },
+   {
+    "d": 2,
+    "why": "Singapore opens a NEW INVESTIGATION into Megaspeed, the firm allege...",
+    "id": "bbg-singapore-new-megaspeed-probe"
+   },
+   {
+    "d": 2,
+    "why": "SCHUMER says Chalamet is '100% CORRECT'... vows to 'URGENTLY IMPLEM...",
+    "id": "nbc-schumer-chalamet-100-percent-correct"
    }
   ],
   "contrib": {
    "openai-codex-oversight-51-percent": 0.4,
    "fortune-central-banks-cash-ai-cyberattacks": 0.4,
-   "openai-bsd-rank-conjecture-claim": 0.9,
-   "ft-openai-lenders-stricter-terms": 0.1,
-   "bbg-christy-walton-ai-fears-humanity": 0.3,
+   "openai-bsd-rank-conjecture-claim": 0.8,
+   "bbg-christy-walton-ai-fears-humanity": 0.2,
    "bbg-senate-passes-chip-export-controls": 0.1,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.4,
-   "tc-casado-grokbot-runs-his-house": 0.6,
+   "bbg-singapore-new-megaspeed-probe": 2.1,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.1,
+   "tc-casado-grokbot-runs-his-house": 0.5,
    "github-mit-no-claude-license": 0.3,
-   "koeck-gemini-chat-titles-live-feed": 5.5,
-   "openai-eim1-agents-wedding-daughter-halt": 29.7,
-   "tc-india-astrology-apps-overtake-dating": 1.5
+   "koeck-gemini-chat-titles-live-feed": 5.2,
+   "openai-eim1-agents-wedding-daughter-halt": 21.7,
+   "tc-india-astrology-apps-overtake-dating": 1.3,
+   "nbc-schumer-chalamet-100-percent-correct": 2.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-14T02:13:35Z",
-    "s": 31
-   },
-   {
-    "t": "2026-12-14T03:13:43Z",
-    "s": 35
-   },
    {
     "t": "2026-12-14T04:12:45Z",
     "s": 33
@@ -1235,23 +1234,19 @@
    {
     "t": "2026-12-21T02:13:34Z",
     "s": 50
+   },
+   {
+    "t": "2026-12-21T03:14:28Z",
+    "s": 45
    }
   ],
-  "at": "2026-12-21T02:13:34Z",
+  "at": "2026-12-21T03:14:28Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -6,
+   "delta": -10,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-14T02:13:35Z",
-     "s": 31
-    },
-    {
-     "t": "2026-12-14T03:13:43Z",
-     "s": 35
-    },
     {
      "t": "2026-12-14T04:12:45Z",
      "s": 33
@@ -1919,63 +1914,66 @@
     {
      "t": "2026-12-21T02:13:34Z",
      "s": 50
+    },
+    {
+     "t": "2026-12-21T03:14:28Z",
+     "s": 45
     }
    ],
    "drivers": [
     {
-     "d": 30,
+     "d": 22,
      "id": "openai-eim1-agents-wedding-daughter-halt",
      "text": "OpenAI shuts down AI whose agents planned a wedding"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "koeck-gemini-chat-titles-live-feed",
      "text": "Gemini bug let strangers watch your chat titles, he says"
     },
     {
-     "d": -42,
+     "d": -37,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-huang-tacit-dig-anthropic-research-block": -0.1,
    "bbg-christy-walton-ai-fears-humanity": -0.1,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.1,
-   "github-mit-no-claude-license": -0.1,
-   "koeck-gemini-chat-titles-live-feed": -0.4,
-   "openai-eim1-agents-wedding-daughter-halt": -0.6,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.3,
+   "bbg-singapore-new-megaspeed-probe": 2.1,
+   "ft-openai-lenders-stricter-terms": -0.1,
+   "koeck-gemini-chat-titles-live-feed": -0.3,
+   "nbc-schumer-chalamet-100-percent-correct": 2.1,
+   "openai-bsd-rank-conjecture-claim": -0.1,
+   "openai-eim1-agents-wedding-daughter-halt": -8.0,
    "tc-casado-grokbot-runs-his-house": -0.1,
-   "tc-india-astrology-apps-overtake-dating": -0.4,
-   "wapo-poll-americans-fear-ai-crisis": -0.2
+   "tc-india-astrology-apps-overtake-dating": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "anthropic-blocks-claude-pretraining-research": -0.6,
-   "anthropic-claude-conjectures-genomes": -0.4,
    "ap-second-google-engineer-klingner-quits": -0.7,
    "axios-ai-safety-brain-drain-two-dozen": -0.1,
-   "bbg-christy-walton-ai-fears-humanity": 0.3,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.4,
+   "bbg-christy-walton-ai-fears-humanity": 0.2,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.1,
    "bbg-senate-passes-chip-export-controls": 0.1,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.1,
-   "bi-anthropic-claude-safeguards-backlash": -0.4,
-   "cnbc-gta6-leaked-pc-claude": -4.9,
-   "fortune-central-banks-cash-ai-cyberattacks": -6.8,
-   "ft-openai-lenders-stricter-terms": 0.1,
+   "bbg-singapore-new-megaspeed-probe": 2.1,
+   "bi-anthropic-claude-safeguards-backlash": -0.3,
+   "cnbc-gta6-leaked-pc-claude": -3.9,
+   "fortune-central-banks-cash-ai-cyberattacks": -6.2,
    "github-mit-no-claude-license": 0.3,
-   "hill-senate-last-ditch-chip-export-bills": -0.1,
-   "koeck-gemini-chat-titles-live-feed": 5.5,
-   "nyt-faa-ai-take-over-air-traffic": -0.8,
-   "openai-bsd-rank-conjecture-claim": -13.4,
-   "openai-codex-oversight-51-percent": -6.0,
-   "openai-eim1-agents-wedding-daughter-halt": 29.7,
+   "koeck-gemini-chat-titles-live-feed": 5.2,
+   "koreaherald-sk-chey-trillion-ai-bet": -2.1,
+   "nbc-schumer-chalamet-100-percent-correct": 2.1,
+   "nyt-faa-ai-take-over-air-traffic": -0.7,
+   "openai-bsd-rank-conjecture-claim": -12.3,
+   "openai-codex-oversight-51-percent": -5.5,
+   "openai-eim1-agents-wedding-daughter-halt": 21.7,
    "openai-gpt-live-gore-screams": -0.4,
    "science-breakthrough-2026-ai-math": -0.2,
-   "tc-casado-grokbot-runs-his-house": 0.6,
-   "tc-india-astrology-apps-overtake-dating": 1.5
+   "tc-casado-grokbot-runs-his-house": 0.5,
+   "tc-india-astrology-apps-overtake-dating": 1.3
   }
  },
  "state": {
@@ -2126,21 +2124,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:35 ET",
+   "asOf": "22:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45872.0,
-     "chg": -2.37
+     "price": 45711.0,
+     "chg": -1.31
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1515.38,
-     "chg": -3.16
+     "price": 1505.92,
+     "chg": -2.19
     }
    ]
   },
@@ -2248,14 +2246,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:35 ET",
+   "asOf": "22:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 28,
-     "chg": 0,
+     "chg": 5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 465442
@@ -2275,7 +2273,7 @@
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
      "p": 90,
-     "chg": -7,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 42722
@@ -2294,5 +2292,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T03:18:00Z"
+ "next": "2026-12-21T04:18:00Z"
 }
