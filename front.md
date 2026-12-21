@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,7 @@ Updated Sunday, December 20, 2026, 23:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Sick day, by algorithm: Korean pupils used AI to FORGE 701 school absence papers this year... 24 TIMES last year](https://www.koreaherald.com/article/10975988) (Korea Herald)
 - [Singapore opens a NEW INVESTIGATION into Megaspeed, the firm alleged to be at the heart of a network DIVERTING NVIDIA CHIPS to China](https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation) (Bloomberg)
 - [Gary Marcus: Nine predictions for 2027 from a generative AI realist](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a) (Marcus on AI · Opinion)
 - [India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch)
@@ -54,15 +55,15 @@ Updated Sunday, December 20, 2026, 23:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **42/100, Uneasy (level 3 of 5), down 13 in 24 hours.**
+How nervous should humanity be about AI today? **44/100, Uneasy (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- OpenAI shuts down AI whose agents planned a wedding (+21)
-- Gemini bug let strangers watch your chat titles, he says (+5)
-- Older stories cooling off (-39)
+- OpenAI shuts down AI whose agents planned a wedding (+19)
+- Korean pupils used AI to forge 701 sick notes this year (+6)
+- Older stories cooling off (-29)
 
-Last 24 hours: 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET, 42 at 23:13 ET.
+Last 24 hours: 48 at 00:13 ET, 41 at 03:13 ET, 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET, 50 at 21:13 ET, 44 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
