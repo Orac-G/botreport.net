@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-21T19:16:05Z",
+ "updated": "2026-12-21T20:13:11Z",
  "stories": [
+  {
+   "id": "cbs-ai-dossiers-89-volunteers-shocked",
+   "cat": "tech",
+   "h": "For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of their volunteer subjects...",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
+   "t": "2026-12-21T20:11:00Z",
+   "label": "Preprint",
+   "tldr": "AI agents built personal dossiers on 89 volunteers for about $100 each in a preprint study led by Cedar Research's Simon Lermen, CBS News reports. Eighty percent said they were shocked by at least one fact, and the AI matched human investigators' accuracy at roughly 18 times less cost.",
+   "card": "AI dug up secrets on 89 volunteers for $100 a dossier",
+   "col": 0,
+   "added": "2026-12-21T20:13:24Z"
+  },
   {
    "id": "verge-anthropic-opus-sonnet-5-6-research-curbs",
    "cat": "tech",
@@ -679,53 +692,52 @@
  },
  "meter": {
   "level": 4,
-  "score": 71,
-  "delta": 4,
+  "score": 72,
+  "delta": 1,
   "moves": [
    {
-    "d": 11,
+    "d": 8,
+    "why": "For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of...",
+    "id": "cbs-ai-dossiers-89-volunteers-shocked"
+   },
+   {
+    "d": -1,
+    "why": "ECB official: keep EMERGENCY CASH AT HOME... Anthropic's Mythos is...",
+    "id": "f24-ecb-cash-at-home-mythos-game-changer"
+   },
+   {
+    "d": -1,
     "why": "Anthropic unveils CLAUDE OPUS 5.6 and Sonnet 5.6... with CONTROVERS...",
     "id": "verge-anthropic-opus-sonnet-5-6-research-curbs"
-   },
-   {
-    "d": -8,
-    "why": "Morning scare: ANTHROPIC SANK nearly 10% in its Nasdaq-100 debut am...",
-    "id": "cnbc-anthropic-plunges-10pct-nasdaq100-debut"
-   },
-   {
-    "d": 6,
-    "why": "Jensen Huang tells Nvidia staff 'I LET YOU DOWN'... vows STRICTER O...",
-    "id": "nyt-huang-note-i-let-you-down"
    }
   ],
   "contrib": {
-   "koeck-gemini-chat-titles-live-feed": 0.5,
-   "openai-eim1-agents-wedding-daughter-halt": 1.2,
-   "koreaherald-ai-forged-sick-notes": 0.1,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.1,
+   "koeck-gemini-chat-titles-live-feed": 0.4,
+   "openai-eim1-agents-wedding-daughter-halt": 1.1,
    "ap-nadella-cyber-ai-permanent-tax": 0.2,
    "koreaherald-chip-exports-237pct-december": 0.1,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 0.3,
-   "bi-badminton-robot-thrashes-shi-yuqi": 1.7,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 0.2,
+   "bi-badminton-robot-thrashes-shi-yuqi": 1.5,
    "bbg-china-silicon-curtain-warning": 0.1,
-   "fortune-australia-ai-agent-swarms-cyber": 3.1,
-   "nyt-huang-note-i-let-you-down": 6.3,
+   "fortune-australia-ai-agent-swarms-cyber": 2.7,
+   "nyt-huang-note-i-let-you-down": 5.8,
    "wapo-schumer-warren-nvidia-13b-deal": 0.1,
-   "row-openai-lebanon-teen-suicide-suit": 0.6,
-   "defensenews-genai-mil-376m-prompts-unclear": 0.3,
-   "openai-voyager-gpt-ada-select-few": 9.9,
-   "openai-gpt-ada-physics-preprints": 0.5,
+   "row-openai-lebanon-teen-suicide-suit": 0.4,
+   "defensenews-genai-mil-376m-prompts-unclear": 0.2,
+   "openai-voyager-gpt-ada-select-few": 9.0,
+   "openai-gpt-ada-physics-preprints": 0.4,
    "axios-openai-anthropic-unreleased-model-deals": 0.1,
-   "scmp-deepseek-to-charge-app-users": 0.4,
-   "bi-google-ai-broke-web-contract-post-gone": 1.5,
-   "bbg-xenergy-amazon-12-reactors-vistra": 0.5,
-   "tc-amazon-instinct-agent-after-muse-ban": 0.5,
-   "hill-abf-ad-ban-self-improving-ai": 0.5,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": 11.2,
-   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 0.5,
-   "jfrog-5000-malicious-agent-skills-infostealer": 6.2,
-   "f24-ecb-cash-at-home-mythos-game-changer": 10.6,
-   "lat-kaiser-nurses-strike-over-ai": 3.7
+   "scmp-deepseek-to-charge-app-users": 0.3,
+   "bi-google-ai-broke-web-contract-post-gone": 1.1,
+   "bbg-xenergy-amazon-12-reactors-vistra": 0.4,
+   "tc-amazon-instinct-agent-after-muse-ban": 0.4,
+   "hill-abf-ad-ban-self-improving-ai": 0.4,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": 10.2,
+   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 0.4,
+   "jfrog-5000-malicious-agent-skills-infostealer": 5.3,
+   "f24-ecb-cash-at-home-mythos-game-changer": 9.6,
+   "lat-kaiser-nurses-strike-over-ai": 2.9,
+   "cbs-ai-dossiers-89-volunteers-shocked": 8.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1400,13 +1412,17 @@
    {
     "t": "2026-12-21T19:16:05Z",
     "s": 71
+   },
+   {
+    "t": "2026-12-21T20:13:11Z",
+    "s": 72
    }
   ],
-  "at": "2026-12-21T19:16:05Z",
+  "at": "2026-12-21T20:13:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 35,
+   "delta": 39,
    "period": "in 24 hours",
    "line": [
     {
@@ -2080,52 +2096,53 @@
     {
      "t": "2026-12-21T19:16:05Z",
      "s": 71
+    },
+    {
+     "t": "2026-12-21T20:13:11Z",
+     "s": 72
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 10,
      "id": "verge-anthropic-opus-sonnet-5-6-research-curbs",
      "text": "Anthropic's Opus 5.6 arrives with curbs on AI research"
     },
     {
-     "d": 11,
+     "d": 10,
      "id": "f24-ecb-cash-at-home-mythos-game-changer",
      "text": "ECB official: keep cash; Mythos is a 'game changer' for hackers"
     },
     {
-     "d": 13,
+     "d": 19,
      "text": "Everything else"
     }
    ]
   },
   "change": {
-   "ap-nadella-cyber-ai-permanent-tax": -0.1,
-   "axios-openai-anthropic-unreleased-model-deals": -0.1,
-   "bbg-amazon-nvidia-energy-experts-hiring": -0.1,
-   "bbg-china-silicon-curtain-warning": -0.1,
    "bbg-nscale-anthropic-dc-partly-collapsed": -0.1,
-   "bbg-xenergy-amazon-12-reactors-vistra": -0.2,
-   "bi-badminton-robot-thrashes-shi-yuqi": -0.5,
-   "bi-google-ai-broke-web-contract-post-gone": -0.6,
-   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": -7.7,
+   "bbg-xenergy-amazon-12-reactors-vistra": -0.1,
+   "bi-badminton-robot-thrashes-shi-yuqi": -0.2,
+   "bi-google-ai-broke-web-contract-post-gone": -0.4,
+   "cbs-ai-dossiers-89-volunteers-shocked": 8.4,
+   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": -0.1,
    "defensenews-genai-mil-376m-prompts-unclear": -0.1,
-   "f24-ecb-cash-at-home-mythos-game-changer": -2.0,
-   "fortune-australia-ai-agent-swarms-cyber": -0.8,
-   "hill-abf-ad-ban-self-improving-ai": -0.2,
-   "jfrog-5000-malicious-agent-skills-infostealer": -1.5,
+   "f24-ecb-cash-at-home-mythos-game-changer": -1.0,
+   "fortune-australia-ai-agent-swarms-cyber": -0.4,
+   "hill-abf-ad-ban-self-improving-ai": -0.1,
+   "jfrog-5000-malicious-agent-skills-infostealer": -0.9,
    "koeck-gemini-chat-titles-live-feed": -0.1,
    "koreaherald-ai-forged-sick-notes": -0.1,
-   "lat-kaiser-nurses-strike-over-ai": 3.7,
-   "nyt-huang-note-i-let-you-down": 6.3,
-   "openai-eim1-agents-wedding-daughter-halt": -0.4,
-   "openai-gpt-ada-physics-preprints": -0.2,
-   "openai-voyager-gpt-ada-select-few": -1.8,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.1,
+   "lat-kaiser-nurses-strike-over-ai": -0.8,
+   "nyt-huang-note-i-let-you-down": -0.5,
+   "openai-eim1-agents-wedding-daughter-halt": -0.1,
+   "openai-gpt-ada-physics-preprints": -0.1,
+   "openai-voyager-gpt-ada-select-few": -0.9,
    "row-openai-lebanon-teen-suicide-suit": -0.2,
    "scmp-deepseek-to-charge-app-users": -0.1,
-   "tc-amazon-instinct-agent-after-muse-ban": -0.2,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": 11.2,
-   "wapo-schumer-warren-nvidia-13b-deal": -0.6
+   "tc-amazon-instinct-agent-after-muse-ban": -0.1,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": -1.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
@@ -2134,40 +2151,39 @@
    "axios-huang-tacit-dig-anthropic-research-block": -0.3,
    "axios-openai-anthropic-unreleased-model-deals": 0.1,
    "bbg-china-silicon-curtain-warning": 0.1,
-   "bbg-christy-walton-ai-fears-humanity": -1.9,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -2.5,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 0.3,
-   "bbg-senate-passes-chip-export-controls": -0.8,
-   "bbg-xenergy-amazon-12-reactors-vistra": 0.5,
-   "bi-badminton-robot-thrashes-shi-yuqi": 1.7,
-   "bi-google-ai-broke-web-contract-post-gone": 1.5,
-   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 0.5,
-   "defensenews-genai-mil-376m-prompts-unclear": 0.3,
-   "f24-ecb-cash-at-home-mythos-game-changer": 10.6,
-   "fortune-australia-ai-agent-swarms-cyber": 3.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -1.2,
-   "ft-openai-lenders-stricter-terms": -0.5,
-   "github-mit-no-claude-license": -2.0,
-   "hill-abf-ad-ban-self-improving-ai": 0.5,
-   "jfrog-5000-malicious-agent-skills-infostealer": 6.2,
-   "koeck-gemini-chat-titles-live-feed": 0.5,
-   "koreaherald-ai-forged-sick-notes": 0.1,
+   "bbg-christy-walton-ai-fears-humanity": -1.5,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -2.0,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 0.2,
+   "bbg-senate-passes-chip-export-controls": -0.6,
+   "bbg-xenergy-amazon-12-reactors-vistra": 0.4,
+   "bi-badminton-robot-thrashes-shi-yuqi": 1.5,
+   "bi-google-ai-broke-web-contract-post-gone": 1.1,
+   "cbs-ai-dossiers-89-volunteers-shocked": 8.4,
+   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 0.4,
+   "defensenews-genai-mil-376m-prompts-unclear": 0.2,
+   "f24-ecb-cash-at-home-mythos-game-changer": 9.6,
+   "fortune-australia-ai-agent-swarms-cyber": 2.7,
+   "fortune-central-banks-cash-ai-cyberattacks": -1.1,
+   "ft-openai-lenders-stricter-terms": -0.4,
+   "github-mit-no-claude-license": -1.6,
+   "hill-abf-ad-ban-self-improving-ai": 0.4,
+   "jfrog-5000-malicious-agent-skills-infostealer": 5.3,
+   "koeck-gemini-chat-titles-live-feed": 0.4,
    "koreaherald-chip-exports-237pct-december": 0.1,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.1,
-   "lat-kaiser-nurses-strike-over-ai": 3.7,
-   "nyt-huang-note-i-let-you-down": 6.3,
-   "openai-bsd-rank-conjecture-claim": -2.5,
-   "openai-codex-oversight-51-percent": -1.1,
-   "openai-eim1-agents-wedding-daughter-halt": 1.2,
-   "openai-gpt-ada-physics-preprints": 0.5,
-   "openai-voyager-gpt-ada-select-few": 9.9,
-   "row-openai-lebanon-teen-suicide-suit": 0.6,
-   "scmp-deepseek-to-charge-app-users": 0.4,
-   "tc-amazon-instinct-agent-after-muse-ban": 0.5,
-   "tc-casado-grokbot-runs-his-house": -3.7,
+   "lat-kaiser-nurses-strike-over-ai": 2.9,
+   "nyt-huang-note-i-let-you-down": 5.8,
+   "openai-bsd-rank-conjecture-claim": -2.3,
+   "openai-codex-oversight-51-percent": -1.0,
+   "openai-eim1-agents-wedding-daughter-halt": 1.1,
+   "openai-gpt-ada-physics-preprints": 0.4,
+   "openai-voyager-gpt-ada-select-few": 9.0,
+   "row-openai-lebanon-teen-suicide-suit": 0.4,
+   "scmp-deepseek-to-charge-app-users": 0.3,
+   "tc-amazon-instinct-agent-after-muse-ban": 0.4,
+   "tc-casado-grokbot-runs-his-house": -3.1,
    "variety-chalamet-snl-anti-ai-speech": -0.1,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": 11.2,
-   "wapo-poll-americans-fear-ai-crisis": -1.2,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": 10.2,
+   "wapo-poll-americans-fear-ai-crisis": -1.0,
    "wapo-schumer-warren-nvidia-13b-deal": 0.1
   }
  },
@@ -2205,51 +2221,51 @@
    ]
   },
   "stocks": {
-   "asOf": "13:15 ET",
+   "asOf": "15:13 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 141.85,
-     "chg": 0.45
+     "price": 141.1,
+     "chg": -0.08
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 144.41,
-     "chg": -6.87
+     "price": 147.84,
+     "chg": -4.66
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 139.46,
-     "chg": -2.15
+     "price": 139.43,
+     "chg": -2.17
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 55.11,
-     "chg": -0.72
+     "price": 54.84,
+     "chg": -1.2
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 100.98,
-     "chg": -4.89
+     "price": 100.05,
+     "chg": -5.76
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 208.67,
-     "chg": 2.16
+     "price": 208.32,
+     "chg": 1.99
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24962.92,
-     "chg": 0.3
+     "price": 25003.07,
+     "chg": 0.46
     }
    ]
   },
@@ -2319,21 +2335,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:15 ET",
+   "asOf": "15:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44804.0,
-     "chg": -4.18
+     "price": 44746.0,
+     "chg": -4.53
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1479.98,
-     "chg": -4.16
+     "price": 1475.3,
+     "chg": -5.09
     }
    ]
   },
@@ -2441,14 +2457,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:15 ET",
+   "asOf": "15:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 24,
-     "chg": -3,
+     "p": 25,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 420184
@@ -2456,9 +2472,9 @@
     {
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
-     "lead": "Dec 28",
-     "p": 99,
-     "chg": 38,
+     "lead": "Dec 31",
+     "p": ">99",
+     "chg": 39,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 151080
@@ -2467,8 +2483,8 @@
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 70,
-     "chg": -2,
+     "p": 74,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 35922
@@ -2487,5 +2503,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T20:18:00Z"
+ "next": "2026-12-21T21:18:00Z"
 }

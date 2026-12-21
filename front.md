@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 21, 2026, 14:16 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of their volunteer subjects...](https://www.cbsnews.com/news/ai-dossier-personal-information-study/) (CBS News · Preprint)
 - [Holiday walkout: Kaiser NURSES across California STRIKE over the use of AI... union says Kaiser has barely budged](https://www.latimes.com/business/story/2026-12-21/kaiser-nurses-across-california-strike-over-use-of-ai) (Los Angeles Times)
 - [Morning scare: ANTHROPIC SANK nearly 10% in its Nasdaq-100 debut amid the Claude research backlash](https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html) (CNBC)
 - [More than 5,000 booby-trapped 'SKILLS' told AI coding agents to install a PASSWORD STEALER, JFrog finds](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) (JFrog)
@@ -67,15 +68,15 @@ Updated Monday, December 21, 2026, 14:16 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 35 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 39 in 24 hours.**
 
 What moved it:
 
-- Anthropic's Opus 5.6 arrives with curbs on AI research (+11)
-- ECB official: keep cash; Mythos is a 'game changer' for hackers (+11)
-- Everything else (+13)
+- Anthropic's Opus 5.6 arrives with curbs on AI research (+10)
+- ECB official: keep cash; Mythos is a 'game changer' for hackers (+10)
+- Everything else (+19)
 
-Last 24 hours: 38 at 17:12 ET, 52 at 20:13 ET, 42 at 23:13 ET, 46 at 02:13 ET, 58 at 05:13 ET, 52 at 08:13 ET, 71 at 11:14 ET, 71 at 14:16 ET.
+Last 24 hours: 36 at 18:13 ET, 50 at 21:13 ET, 44 at 00:13 ET, 53 at 03:14 ET, 58 at 06:13 ET, 62 at 09:14 ET, 67 at 12:13 ET, 72 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
