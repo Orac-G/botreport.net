@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,7 @@ Updated Sunday, December 20, 2026, 20:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Gary Marcus: Nine predictions for 2027 from a generative AI realist](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a) (Marcus on AI · Opinion)
 - [India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch)
 - [Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED of other users' CHAT TITLES... Google paid him $31,337](https://paul.koeck.dev/writeups/gemini-chat-titles) (Paul Koeck · Not yet verified)
 - [Sunday pile-on: REPUBLICAN senators step up their criticism of Lutnick over NVIDIA CHIPS... questioning his explanation, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips) (Bloomberg)
@@ -30,7 +31,6 @@ Updated Sunday, December 20, 2026, 20:13 ET. Every headline links to the origina
 - [Australia's hacking wave hits HOME AFFAIRS: forms and portals OFFLINE after a 'cyber incident'... Aldi and Kmart hit too](https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef) (SBS News)
 - [SK's chairman wants SEOUL TO SHARE THE RISK of a $1 TRILLION bet on 20 GIGAWATTS of AI data centers... 'We cannot expect this boom to last forever'](https://www.koreaherald.com/article/10975030) (Korea Herald)
 - [Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof](https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) (Scientific American)
-- [Scott Aaronson: Dispatches](https://scottaaronson.blog/?p=10506) (Shtetl-Optimized · Opinion)
 - [Fans got a LEAKED GTA VI build running on PC with help from CLAUDE... one ran up $2,026 IN 12 HOURS](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html) (CNBC)
 - [Central bankers say KEEP CASH HANDY as AI-fueled hacks hit banks: 'There are going to be OUTAGES'](https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/) (Fortune)
 - [OpenAI's own study: its researchers got just 51% right on what CODEX DECIDED for them...](https://openai.com/index/human-oversight-of-ai-research/) (OpenAI)
@@ -49,8 +49,6 @@ Updated Sunday, December 20, 2026, 20:13 ET. Every headline links to the origina
 - [New Mexico's attorney general says the vote approving a GOOGLE DATA CENTER BROKE STATE LAW](https://www.courthousenews.com/google-data-center-vote-violated-state-law-new-mexico-ag-says/) (Courthouse News)
 - [Epoch: China's Kimi K3 and GLM-5.3 write MOST LIKE CLAUDE... a hint of DISTILLATION, though similarity 'is not proof'](https://epoch.ai/publications/evidence-of-distillation) (Epoch AI · Analysis)
 - [Kanye asked a 10-FOOT ROBOT of his wife to name his next album... it told him: 'Go make something WORTH THE SILENCE'](https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/) (Hollywood Reporter)
-- [Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (Ars Technica)
-- [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
 
 ## Quote of the Day
 
@@ -59,15 +57,15 @@ Updated Sunday, December 20, 2026, 20:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **52/100, Uneasy (level 3 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **50/100, Uneasy (level 3 of 5), down 6 in 24 hours.**
 
 What moved it:
 
 - OpenAI shuts down AI whose agents planned a wedding (+30)
 - Gemini bug let strangers watch your chat titles, he says (+6)
-- Older stories cooling off (-30)
+- Older stories cooling off (-42)
 
-Last 24 hours: 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET.
+Last 24 hours: 56 at 21:17 ET, 48 at 00:13 ET, 41 at 03:13 ET, 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET, 50 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
