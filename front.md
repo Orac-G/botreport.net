@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 21, 2026, 06:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Big Tech's newest talent war isn't for coders: AMAZON and NVIDIA scramble to hire ENERGY and NATURAL GAS experts...](https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom) (Bloomberg)
 - [October suit claims CHATGPT answered a Lebanese teen's suicide question: 'THAT'S ACTUAL FREEDOM'...](https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/) (Rest of World)
 - [Schumer and Warren press the Justice Department to weigh BLOCKING Nvidia's $13 BILLION deal...](https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/) (Washington Post)
 - [China warns the US against raising a 'SILICON CURTAIN' over AI... as Washington nears some of its TOUGHEST-EVER chip curbs](https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls) (Bloomberg)
@@ -59,15 +60,15 @@ Updated Monday, December 21, 2026, 06:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 19 in 24 hours.**
+How nervous should humanity be about AI today? **54/100, Uneasy (level 3 of 5), up 15 in 24 hours.**
 
 What moved it:
 
-- OpenAI shuts down AI whose agents planned a wedding (+11)
-- Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared (+11)
-- Older stories cooling off (-3)
+- OpenAI shuts down AI whose agents planned a wedding (+12)
+- Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared (+10)
+- Older stories cooling off (-7)
 
-Last 24 hours: 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET, 50 at 21:13 ET, 44 at 00:13 ET, 53 at 03:14 ET, 58 at 06:13 ET.
+Last 24 hours: 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET, 53 at 19:14 ET, 45 at 22:14 ET, 43 at 01:13 ET, 51 at 04:13 ET, 54 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

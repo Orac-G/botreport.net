@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T11:13:34Z",
+ "updated": "2026-12-21T12:14:38Z",
  "stories": [
+  {
+   "id": "bbg-amazon-nvidia-energy-experts-hiring",
+   "cat": "business",
+   "h": "Big Tech's newest talent war isn't for coders: AMAZON and NVIDIA scramble to hire ENERGY and NATURAL GAS experts...",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom",
+   "t": "2026-12-21T12:11:00Z",
+   "tldr": "The world's largest tech firms, among them Amazon and Nvidia, are racing to hire energy and natural gas experts in the scramble for the electricity needed to power massive data centers, Bloomberg reports.",
+   "col": 1,
+   "added": "2026-12-21T12:16:06Z"
+  },
   {
    "id": "row-openai-lebanon-teen-suicide-suit",
    "cat": "politics",
@@ -574,11 +585,11 @@
  },
  "meter": {
   "level": 3,
-  "score": 58,
-  "delta": 0,
+  "score": 54,
+  "delta": -4,
   "moves": [
    {
-    "d": 5,
+    "d": -1,
     "why": "October suit claims CHATGPT answered a Lebanese teen's suicide ques...",
     "id": "row-openai-lebanon-teen-suicide-suit"
    },
@@ -594,21 +605,21 @@
    }
   ],
   "contrib": {
-   "koeck-gemini-chat-titles-live-feed": 1.7,
-   "openai-eim1-agents-wedding-daughter-halt": 11.3,
-   "tc-india-astrology-apps-overtake-dating": 0.2,
-   "nbc-schumer-chalamet-100-percent-correct": 0.3,
-   "wapo-schumer-warren-nvidia-13b-deal": 4.1,
-   "bbg-singapore-new-megaspeed-probe": 0.1,
-   "koreaherald-ai-forged-sick-notes": 1.3,
+   "koeck-gemini-chat-titles-live-feed": 1.6,
+   "openai-eim1-agents-wedding-daughter-halt": 11.5,
+   "tc-india-astrology-apps-overtake-dating": 0.1,
+   "nbc-schumer-chalamet-100-percent-correct": 0.2,
+   "wapo-schumer-warren-nvidia-13b-deal": 3.4,
+   "bbg-amazon-nvidia-energy-experts-hiring": 0.5,
+   "koreaherald-ai-forged-sick-notes": 1.1,
    "koreaherald-samsung-skhynix-60pct-chip-spend": 0.5,
-   "ap-nadella-cyber-ai-permanent-tax": 2.0,
-   "koreaherald-chip-exports-237pct-december": 0.7,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 2.6,
-   "bi-badminton-robot-thrashes-shi-yuqi": 6.1,
-   "bbg-china-silicon-curtain-warning": 1.1,
-   "fortune-australia-ai-agent-swarms-cyber": 10.8,
-   "row-openai-lebanon-teen-suicide-suit": 5.1
+   "ap-nadella-cyber-ai-permanent-tax": 1.7,
+   "koreaherald-chip-exports-237pct-december": 0.6,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 2.2,
+   "bi-badminton-robot-thrashes-shi-yuqi": 5.7,
+   "bbg-china-silicon-curtain-warning": 0.9,
+   "fortune-australia-ai-agent-swarms-cyber": 10.1,
+   "row-openai-lebanon-teen-suicide-suit": 4.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1283,13 +1294,17 @@
    {
     "t": "2026-12-21T11:13:34Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-21T12:14:38Z",
+    "s": 54
    }
   ],
-  "at": "2026-12-21T11:13:34Z",
+  "at": "2026-12-21T12:14:38Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 19,
+   "delta": 15,
    "period": "in 24 hours",
    "line": [
     {
@@ -1963,65 +1978,73 @@
     {
      "t": "2026-12-21T11:13:34Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-21T12:14:38Z",
+     "s": 54
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 12,
      "id": "openai-eim1-agents-wedding-daughter-halt",
      "text": "OpenAI shuts down AI whose agents planned a wedding"
     },
     {
-     "d": 11,
+     "d": 10,
      "id": "fortune-australia-ai-agent-swarms-cyber",
      "text": "Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared"
     },
     {
-     "d": -3,
+     "d": -7,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-nadella-cyber-ai-permanent-tax": -0.6,
-   "bbg-china-silicon-curtain-warning": -0.3,
-   "bbg-nscale-anthropic-dc-partly-collapsed": -0.6,
-   "bi-badminton-robot-thrashes-shi-yuqi": -0.7,
-   "fortune-australia-ai-agent-swarms-cyber": -1.2,
-   "koeck-gemini-chat-titles-live-feed": -0.2,
-   "koreaherald-ai-forged-sick-notes": -0.3,
-   "koreaherald-chip-exports-237pct-december": -0.2,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.2,
-   "openai-eim1-agents-wedding-daughter-halt": -0.4,
-   "row-openai-lebanon-teen-suicide-suit": 5.1,
-   "wapo-schumer-warren-nvidia-13b-deal": -1.0
+   "ap-nadella-cyber-ai-permanent-tax": -0.3,
+   "bbg-amazon-nvidia-energy-experts-hiring": 0.5,
+   "bbg-china-silicon-curtain-warning": -0.2,
+   "bbg-nscale-anthropic-dc-partly-collapsed": -0.4,
+   "bbg-singapore-new-megaspeed-probe": -0.1,
+   "bi-badminton-robot-thrashes-shi-yuqi": -0.4,
+   "fortune-australia-ai-agent-swarms-cyber": -0.7,
+   "koeck-gemini-chat-titles-live-feed": -0.1,
+   "koreaherald-ai-forged-sick-notes": -0.2,
+   "koreaherald-chip-exports-237pct-december": -0.1,
+   "nbc-schumer-chalamet-100-percent-correct": -0.1,
+   "openai-eim1-agents-wedding-daughter-halt": 0.2,
+   "row-openai-lebanon-teen-suicide-suit": -0.8,
+   "tc-india-astrology-apps-overtake-dating": -0.1,
+   "wapo-schumer-warren-nvidia-13b-deal": -0.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-nadella-cyber-ai-permanent-tax": 2.0,
-   "bbg-china-silicon-curtain-warning": 1.1,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 2.6,
-   "bbg-singapore-new-megaspeed-probe": 0.1,
-   "bi-badminton-robot-thrashes-shi-yuqi": 6.1,
-   "cnbc-gta6-leaked-pc-claude": -0.7,
-   "fortune-australia-ai-agent-swarms-cyber": 10.8,
-   "fortune-central-banks-cash-ai-cyberattacks": -3.0,
-   "koeck-gemini-chat-titles-live-feed": 1.7,
-   "koreaherald-ai-forged-sick-notes": 1.3,
-   "koreaherald-chip-exports-237pct-december": 0.7,
+   "ap-nadella-cyber-ai-permanent-tax": 1.7,
+   "bbg-amazon-nvidia-energy-experts-hiring": 0.5,
+   "bbg-china-silicon-curtain-warning": 0.9,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 2.2,
+   "bi-badminton-robot-thrashes-shi-yuqi": 5.7,
+   "cnbc-gta6-leaked-pc-claude": -0.6,
+   "fortune-australia-ai-agent-swarms-cyber": 10.1,
+   "fortune-central-banks-cash-ai-cyberattacks": -2.7,
+   "ft-openai-lenders-stricter-terms": -2.4,
+   "koeck-gemini-chat-titles-live-feed": 1.6,
+   "koreaherald-ai-forged-sick-notes": 1.1,
+   "koreaherald-chip-exports-237pct-december": 0.6,
    "koreaherald-samsung-skhynix-60pct-chip-spend": 0.5,
-   "koreaherald-sk-chey-trillion-ai-bet": -0.4,
-   "nbc-schumer-chalamet-100-percent-correct": 0.3,
-   "openai-bsd-rank-conjecture-claim": -6.0,
-   "openai-codex-oversight-51-percent": -2.7,
-   "openai-eim1-agents-wedding-daughter-halt": 11.3,
-   "row-openai-lebanon-teen-suicide-suit": 5.1,
-   "sbs-home-affairs-portals-offline-cyber": -1.4,
-   "tc-india-astrology-apps-overtake-dating": 0.2,
-   "variety-chalamet-snl-anti-ai-speech": -0.8,
-   "wapo-poll-americans-fear-ai-crisis": -7.2,
-   "wapo-schumer-warren-nvidia-13b-deal": 4.1
+   "koreaherald-sk-chey-trillion-ai-bet": -0.3,
+   "nbc-schumer-chalamet-100-percent-correct": 0.2,
+   "openai-bsd-rank-conjecture-claim": -5.4,
+   "openai-codex-oversight-51-percent": -2.4,
+   "openai-eim1-agents-wedding-daughter-halt": 11.5,
+   "row-openai-lebanon-teen-suicide-suit": 4.3,
+   "sbs-home-affairs-portals-offline-cyber": -1.1,
+   "tc-india-astrology-apps-overtake-dating": 0.1,
+   "variety-chalamet-snl-anti-ai-speech": -0.6,
+   "wapo-poll-americans-fear-ai-crisis": -5.7,
+   "wapo-schumer-warren-nvidia-13b-deal": 3.4
   }
  },
  "state": {
@@ -2172,21 +2195,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:14 ET",
+   "asOf": "07:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45137.0,
-     "chg": -2.69
+     "price": 44981.0,
+     "chg": -3.11
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1490.54,
-     "chg": -3.76
+     "price": 1489.76,
+     "chg": -3.89
     }
    ]
   },
@@ -2294,14 +2317,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:14 ET",
+   "asOf": "07:16 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 32,
-     "chg": 5,
+     "chg": 6,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 465442
@@ -2320,8 +2343,8 @@
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
-     "p": 90,
-     "chg": 0,
+     "p": 91,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 42722
@@ -2340,5 +2363,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T12:18:00Z"
+ "next": "2026-12-21T13:18:00Z"
 }
