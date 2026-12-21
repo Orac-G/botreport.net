@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Monday, December 21, 2026, 04:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Australia's hacking siege hits 60+ organisations... threat hunter warns of 'SWARMS OF AI AGENTS'](https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/) (Fortune)
 - [Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE WORLD'...](https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074) (AP)
 - [Korea's CHIP EXPORTS jump 237% in 20 days to $39 BILLION... nearly HALF of all its exports](https://www.koreaherald.com/article/10976238) (Korea Herald)
 - [SCHUMER says Chalamet is '100% CORRECT'... vows to 'URGENTLY IMPLEMENT' AI GUARDRAILS](https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716) (NBC News)
-- [MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next year, poll finds...](https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/) (Washington Post)
 
 ## All stories (newest first)
 
+- [Schumer and Warren press the Justice Department to weigh BLOCKING Nvidia's $13 BILLION deal...](https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/) (Washington Post)
 - [China warns the US against raising a 'SILICON CURTAIN' over AI... as Washington nears some of its TOUGHEST-EVER chip curbs](https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls) (Bloomberg)
 - [Parts of Nscale's West Virginia AI data center COLLAPSED days before work stopped, FT reports...](https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says) (Bloomberg)
 - [A Chinese badminton ROBOT thrashed a world champion 21-4... then he says he FIGURED OUT its weakness](https://www.businessinsider.com/chinese-badminton-robot-yulong-one-beat-world-champ-shi-yuqi-2026-12) (Business Insider)
@@ -36,8 +37,8 @@ Updated Monday, December 21, 2026, 04:13 ET. Every headline links to the origina
 - [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China... the House could vote NEXT WEEK](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
 - [Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANITY... and says she's ALARMED by the spending](https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity) (Bloomberg)
 - [Lenders hand OpenAI STRICTER TERMS as its losses BALLOON... doubts about its future grow, FT says](https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f) (Financial Times)
+- [MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next year, poll finds...](https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/) (Washington Post)
 - [Timothée Chalamet signs off SNL with a SURPRISE RALLY AGAINST AI: 'We don't all want to f—ing die'](https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/) (Variety)
-- [Australia's hacking wave hits HOME AFFAIRS: forms and portals OFFLINE after a 'cyber incident'... Aldi and Kmart hit too](https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef) (SBS News)
 - [SK's chairman wants SEOUL TO SHARE THE RISK of a $1 TRILLION bet on 20 GIGAWATTS of AI data centers... 'We cannot expect this boom to last forever'](https://www.koreaherald.com/article/10975030) (Korea Herald)
 - [Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof](https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) (Scientific American)
 - [Fans got a LEAKED GTA VI build running on PC with help from CLAUDE... one ran up $2,026 IN 12 HOURS](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html) (CNBC)
@@ -59,15 +60,15 @@ Updated Monday, December 21, 2026, 04:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **51/100, Uneasy (level 3 of 5), up 13 in 24 hours.**
+How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 22 in 24 hours.**
 
 What moved it:
 
-- OpenAI shuts down AI whose agents planned a wedding (+14)
-- Robot thrashes badminton champ 21-4; he says he found its flaw (+9)
-- Older stories cooling off (-10)
+- Australia's cyber siege: 60+ hit, 'swarms of AI agents' feared (+12)
+- OpenAI shuts down AI whose agents planned a wedding (+12)
+- Older stories cooling off (-2)
 
-Last 24 hours: 39 at 07:14 ET, 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET, 53 at 19:14 ET, 45 at 22:14 ET, 43 at 01:13 ET, 51 at 04:13 ET.
+Last 24 hours: 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET, 42 at 23:13 ET, 46 at 02:13 ET, 58 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
