@@ -2,32 +2,35 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 17:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers that 'WARRANT PARTICULAR CARE'...: Through a new program called Voyager, AMD, Epic Games, Shopify and others are already testing the unreleased model on chip design, robotics and code; OpenAI says it passed third-party safety tests and that 'some' of its capabilities will reach the public later](https://openai.com/index/voyager) (OpenAI · Company claim)
+- [Congress SENDS Trump the 'STRONGEST' AI chip export controls ever... the House vote: 331 TO 0: The package curbs advanced AI chip sales to China, requires location tracking in the chips and pushes allies to match US rules; it is unclear whether Trump will sign it, and the EU says it 'regrets' the measure, which JPMorgan analysts estimate could cut ASML's revenue by about 10%](https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847) (NBC News)
 
 ## Top stories
 
+- [Sam Altman reportedly puts $30 MILLION into a compound with a possible DOOMSDAY BUNKER...](https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/) (The Hill)
 - [Anthropic unveils CLAUDE OPUS 5.6 and Sonnet 5.6... with CONTROVERSIAL CURBS on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) (The Verge)
-- [Jensen Huang tells Nvidia staff 'I LET YOU DOWN'... vows STRICTER OVERSIGHT after China-spy scandal](https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html) (New York Times)
 - [ECB official: keep EMERGENCY CASH AT HOME... Anthropic's Mythos is a 'GAME CHANGER' for hackers](https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge) (France 24)
 - [Google said AI was BREAKING the web's deal... now blames an 'EDITORIAL LAPSE' for the deleted post](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) (TechCrunch)
 
 ## All stories (newest first)
 
+- [Hugging Face CEO tells WARREN to BACK OFF her fight against Nvidia's takeover...](https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/) (The Hill)
+- [NVIDIA and SPACEXSI join the AI labs' SAFETY CLUB... 'Building SUPERINTELLIGENCE safely requires' standards](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) (Frontier Model Forum · Company claim)
 - [OpenAI's new GPT-6.2 CYBER chains exploits 'with little human guidance'... and cleared 100% of a REMOTE-HACKING test](https://openai.com/index/introducing-gpt-6-2-cyber/) (OpenAI · Company claim)
-- [White House WON'T SAY if Trump will SIGN or VETO the AI chip crackdown... as the House votes](https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation) (Semafor)
-- [Sam Altman reportedly puts $30 MILLION into a compound with a possible DOOMSDAY BUNKER...](https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/) (The Hill)
+- [White House WON'T SAY if Trump will SIGN or VETO the AI chip crackdown...](https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation) (Semafor)
 - [For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of their volunteer subjects...](https://www.cbsnews.com/news/ai-dossier-personal-information-study/) (CBS News · Preprint)
+- [Jensen Huang tells Nvidia staff 'I LET YOU DOWN'... vows STRICTER OVERSIGHT after China-spy scandal](https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html) (New York Times)
 - [Holiday walkout: Kaiser NURSES across California STRIKE over the use of AI... union says Kaiser has barely budged](https://www.latimes.com/business/story/2026-12-21/kaiser-nurses-across-california-strike-over-use-of-ai) (Los Angeles Times)
-- [Morning scare: ANTHROPIC SANK nearly 10% in its Nasdaq-100 debut amid the Claude research backlash](https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html) (CNBC)
+- [ANTHROPIC SANK about 10% in its Nasdaq-100 debut... snapping a six-day rally amid the Claude research backlash](https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html) (CNBC)
 - [More than 5,000 booby-trapped 'SKILLS' told AI coding agents to install a PASSWORD STEALER, JFrog finds](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) (JFrog)
 - [OpenAI says GPT-ADA helped physicists make progress on DECADES-OLD problems, from M-theory to the Standard Model](https://openai.com/index/gpt-ada-physics/) (OpenAI · Company claim)
 - [X-ENERGY stock surges on a deal to power Amazon's AI with 12 NUCLEAR REACTORS](https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors) (Bloomberg)
 - [Amazon LETS IN an outside AI shopper... months after SHUTTING OUT Meta's Muse](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) (TechCrunch)
 - [Conservative group buys a 'MID-SIX-FIGURE' ad campaign urging Washington to BAN SELF-IMPROVING AI](https://thehill.com/policy/technology/6294276-conservative-alliance-for-a-better-future-ad-buy-self-improving-ai-ban/) (The Hill)
+- [OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers that 'WARRANT PARTICULAR CARE'...](https://openai.com/index/voyager) (OpenAI · Company claim)
 - [OpenAI and ANTHROPIC float MULTI-MILLION-DOLLAR deals for unreleased AI that some businesses see as COERCIVE, Axios says](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) (Axios)
 - [DEEPSEEK plans to CHARGE chatbot users for the FIRST TIME before its IPO, report says](https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report) (SCMP)
 - [The Pentagon's chatbot fielded 376 MILLION prompts in a year... but whether it made anyone more productive is 'UNCLEAR'](https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/) (Defense News)
@@ -49,15 +52,10 @@ Updated Monday, December 21, 2026, 16:14 ET. Every headline links to the origina
 - [India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch)
 - [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 - [Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED of other users' CHAT TITLES... Google paid him $31,337](https://paul.koeck.dev/writeups/gemini-chat-titles) (Paul Koeck · Not yet verified)
-- [Sunday pile-on: REPUBLICAN senators step up their criticism of Lutnick over NVIDIA CHIPS... questioning his explanation, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips) (Bloomberg)
-- ['MIT + NO CLAUDE': coders' new license is free for EVERYONE BUT ANTHROPIC...](https://github.com/the-shop/mitnc) (GitHub)
 - [Jensen Huang's first jab since his SEX SCANDAL: Nvidia chief TACITLY KNOCKS Anthropic's Claude research curbs, Axios says](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) (Axios)
 - [a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a credit card to run his house... then his bedroom TV TURNED ITSELF ON](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) (TechCrunch)
 - [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
-- [Walmart heiress Christy Walton warns AI will ULTIMATELY HARM HUMANITY... and says she's ALARMED by the spending](https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity) (Bloomberg)
-- [Lenders hand OpenAI STRICTER TERMS as its losses BALLOON... doubts about its future grow, FT says](https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f) (Financial Times)
 - [MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next year, poll finds...](https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/) (Washington Post)
-- [Timothée Chalamet signs off SNL with a SURPRISE RALLY AGAINST AI: 'We don't all want to f—ing die'](https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/) (Variety)
 - [Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof](https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) (Scientific American)
 
 ## Quote of the Day
@@ -67,15 +65,15 @@ Updated Monday, December 21, 2026, 16:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 33 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 34 in 24 hours.**
 
 What moved it:
 
+- Congress sends Trump AI chip export curbs, 331 to 0 (+16)
 - OpenAI says its new hacking AI aced a remote-exploit test (+12)
-- Anthropic's Opus 5.6 arrives with curbs on AI research (+9)
-- Everything else (+12)
+- Everything else (+6)
 
-Last 24 hours: 53 at 19:14 ET, 45 at 22:14 ET, 43 at 01:13 ET, 51 at 04:13 ET, 54 at 07:14 ET, 66 at 10:14 ET, 67 at 13:14 ET, 73 at 16:14 ET.
+Last 24 hours: 52 at 20:13 ET, 42 at 23:13 ET, 46 at 02:13 ET, 58 at 05:13 ET, 52 at 08:13 ET, 71 at 11:14 ET, 71 at 14:16 ET, 72 at 17:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
