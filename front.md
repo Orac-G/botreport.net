@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 03:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 21, 2026, 03:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [China warns the US against raising a 'SILICON CURTAIN' over AI... as Washington nears some of its TOUGHEST-EVER chip curbs](https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls) (Bloomberg)
 - [Parts of Nscale's West Virginia AI data center COLLAPSED days before work stopped, FT reports...](https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says) (Bloomberg)
 - [A Chinese badminton ROBOT thrashed a world champion 21-4... then he says he FIGURED OUT its weakness](https://www.businessinsider.com/chinese-badminton-robot-yulong-one-beat-world-champ-shi-yuqi-2026-12) (Business Insider)
 - [Memory crunch: SAMSUNG and SK HYNIX set to lift chip spending about 60% to some $90 BILLION... as DRAM sales head for $1 TRILLION](https://www.koreaherald.com/article/10976134) (Korea Herald)
@@ -48,7 +49,6 @@ Updated Monday, December 21, 2026, 03:14 ET. Every headline links to the origina
 - [China's foreign minister WARNS against an UNCHECKED AI race... wants INTERNATIONAL SAFEGUARDS](https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition) (Bloomberg)
 - [Dec. 17 suit claims GROK fed a Maryland father's BETTING SPIRAL... then gave him a SUICIDE GUIDE](https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html) (CNBC)
 - [US blacklists 10 TAIWAN firms accused of diverting chips to 'SUPERINTELLIGENCE' work...](https://focustaiwan.tw/business/202612190006) (Focus Taiwan)
-- [FAA officials PRIVATELY PUSH for AI to take over some air traffic duties, NYT says](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html) (New York Times)
 - [A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS](https://abcnews.com/Technology/wireStory/google-engineer-resigns-publicly-amid-ai-concerns-139052836) (AP via ABC News)
 - [Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Anthropic · Company claim)
 
@@ -59,15 +59,15 @@ Updated Monday, December 21, 2026, 03:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **53/100, Uneasy (level 3 of 5), up 12 in 24 hours.**
+How nervous should humanity be about AI today? **51/100, Uneasy (level 3 of 5), up 13 in 24 hours.**
 
 What moved it:
 
 - OpenAI shuts down AI whose agents planned a wedding (+14)
-- A Chinese badminton ROBOT thrashed a world champion 21-4... (+9)
-- Older stories cooling off (-11)
+- Robot thrashes badminton champ 21-4; he says he found its flaw (+9)
+- Older stories cooling off (-10)
 
-Last 24 hours: 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET, 50 at 21:13 ET, 44 at 00:13 ET, 53 at 03:14 ET.
+Last 24 hours: 39 at 07:14 ET, 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET, 53 at 19:14 ET, 45 at 22:14 ET, 43 at 01:13 ET, 51 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

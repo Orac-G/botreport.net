@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-21T08:14:04Z",
+ "updated": "2026-12-21T09:13:23Z",
  "stories": [
+  {
+   "id": "bbg-china-silicon-curtain-warning",
+   "cat": "politics",
+   "group": "huang-hearing",
+   "h": "China warns the US against raising a 'SILICON CURTAIN' over AI... as Washington nears some of its TOUGHEST-EVER chip curbs",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls",
+   "t": "2026-12-21T09:11:00Z",
+   "tldr": "China warned the US against raising a \"silicon curtain\" over artificial intelligence as Washington moves closer to enacting some of its toughest-ever semiconductor curbs, Bloomberg reports.",
+   "col": 0,
+   "card": "China warns US against an AI 'silicon curtain'",
+   "added": "2026-12-21T09:13:32Z"
+  },
   {
    "id": "bbg-nscale-anthropic-dc-partly-collapsed",
    "cat": "business",
@@ -28,7 +41,7 @@
     "credit": "Fauziananta / CC BY 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Shi_Yuqi_-_Indonesia_Open_2018.jpg"
    },
-   "card": "Robot beats badminton world champ 21-4; he says he found its flaw",
+   "card": "Robot thrashes badminton champ 21-4; he says he found its flaw",
    "added": "2026-12-21T08:14:38Z"
   },
   {
@@ -471,19 +484,6 @@
    "col": 0
   },
   {
-   "id": "nyt-faa-ai-take-over-air-traffic",
-   "cat": "politics",
-   "h": "FAA officials PRIVATELY PUSH for AI to take over some air traffic duties, NYT says",
-   "src": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-   "t": "2026-12-19T04:11:00Z",
-   "group": "faa-ai-air-traffic",
-   "tldr": "FAA officials are privately pushing for AI to take over some air traffic duties, The New York Times reports. In a recent meeting with air traffic leaders, a senior FAA official described an initiative to use human controllers only by \"exception\" in the oversight of high-altitude aircraft.",
-   "card": "FAA officials privately push AI into air traffic work, NYT says",
-   "added": "2026-12-19T04:13:57Z",
-   "col": 1
-  },
-  {
    "id": "ap-second-google-engineer-klingner-quits",
    "cat": "tech",
    "h": "A SECOND Google engineer quits in public... says Google BROKE ITS PROMISE not to build AI for AUTONOMOUS WEAPONS",
@@ -574,38 +574,38 @@
  },
  "meter": {
   "level": 3,
-  "score": 53,
-  "delta": 7,
+  "score": 51,
+  "delta": -2,
   "moves": [
    {
-    "d": 9,
-    "why": "A Chinese badminton ROBOT thrashed a world champion 21-4... then he...",
-    "id": "bi-badminton-robot-thrashes-shi-yuqi"
+    "d": 2,
+    "why": "China warns the US against raising a 'SILICON CURTAIN' over AI... a...",
+    "id": "bbg-china-silicon-curtain-warning"
    },
    {
-    "d": 6,
+    "d": -1,
     "why": "Parts of Nscale's West Virginia AI data center COLLAPSED days befor...",
     "id": "bbg-nscale-anthropic-dc-partly-collapsed"
    },
    {
-    "d": -2,
-    "why": "OpenAI HALTS an experimental AI after its agents planned a WEDDING...",
-    "id": "openai-eim1-agents-wedding-daughter-halt"
+    "d": -1,
+    "why": "Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE...",
+    "id": "ap-nadella-cyber-ai-permanent-tax"
    }
   ],
   "contrib": {
-   "github-mit-no-claude-license": 0.1,
-   "bbg-singapore-new-megaspeed-probe": 0.6,
-   "koeck-gemini-chat-titles-live-feed": 2.6,
-   "openai-eim1-agents-wedding-daughter-halt": 14.2,
-   "tc-india-astrology-apps-overtake-dating": 0.4,
-   "nbc-schumer-chalamet-100-percent-correct": 0.6,
-   "koreaherald-ai-forged-sick-notes": 2.8,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 1.2,
-   "ap-nadella-cyber-ai-permanent-tax": 4.4,
-   "koreaherald-chip-exports-237pct-december": 1.5,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 5.6,
-   "bi-badminton-robot-thrashes-shi-yuqi": 9.3
+   "bbg-singapore-new-megaspeed-probe": 0.5,
+   "koeck-gemini-chat-titles-live-feed": 2.4,
+   "openai-eim1-agents-wedding-daughter-halt": 13.9,
+   "tc-india-astrology-apps-overtake-dating": 0.3,
+   "nbc-schumer-chalamet-100-percent-correct": 0.5,
+   "koreaherald-ai-forged-sick-notes": 2.3,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": 1.0,
+   "ap-nadella-cyber-ai-permanent-tax": 3.6,
+   "koreaherald-chip-exports-237pct-december": 1.2,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 4.6,
+   "bi-badminton-robot-thrashes-shi-yuqi": 8.6,
+   "bbg-china-silicon-curtain-warning": 1.9
   },
   "lastAdjust": 0,
   "history": [
@@ -1280,13 +1280,17 @@
    {
     "t": "2026-12-21T08:14:04Z",
     "s": 53
+   },
+   {
+    "t": "2026-12-21T09:13:23Z",
+    "s": 51
    }
   ],
-  "at": "2026-12-21T08:14:04Z",
+  "at": "2026-12-21T09:13:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 12,
+   "delta": 13,
    "period": "in 24 hours",
    "line": [
     {
@@ -1960,6 +1964,10 @@
     {
      "t": "2026-12-21T08:14:04Z",
      "s": 53
+    },
+    {
+     "t": "2026-12-21T09:13:23Z",
+     "s": 51
     }
    ],
    "drivers": [
@@ -1971,54 +1979,53 @@
     {
      "d": 9,
      "id": "bi-badminton-robot-thrashes-shi-yuqi",
-     "text": "A Chinese badminton ROBOT thrashed a world champion 21-4..."
+     "text": "Robot thrashes badminton champ 21-4; he says he found its flaw"
     },
     {
-     "d": -11,
+     "d": -10,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-nadella-cyber-ai-permanent-tax": -1.7,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 5.6,
-   "bbg-singapore-new-megaspeed-probe": -0.2,
-   "bi-badminton-robot-thrashes-shi-yuqi": 9.3,
-   "koeck-gemini-chat-titles-live-feed": -0.6,
-   "koreaherald-ai-forged-sick-notes": -1.1,
-   "koreaherald-chip-exports-237pct-december": -0.5,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.4,
-   "nbc-schumer-chalamet-100-percent-correct": -0.2,
-   "openai-bsd-rank-conjecture-claim": -0.5,
-   "openai-eim1-agents-wedding-daughter-halt": -2.3,
+   "ap-nadella-cyber-ai-permanent-tax": -0.8,
+   "bbg-china-silicon-curtain-warning": 1.9,
+   "bbg-nscale-anthropic-dc-partly-collapsed": -1.0,
+   "bbg-singapore-new-megaspeed-probe": -0.1,
+   "bi-badminton-robot-thrashes-shi-yuqi": -0.7,
+   "github-mit-no-claude-license": -0.1,
+   "koeck-gemini-chat-titles-live-feed": -0.2,
+   "koreaherald-ai-forged-sick-notes": -0.5,
+   "koreaherald-chip-exports-237pct-december": -0.3,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.2,
+   "nbc-schumer-chalamet-100-percent-correct": -0.1,
+   "openai-eim1-agents-wedding-daughter-halt": -0.3,
    "tc-india-astrology-apps-overtake-dating": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-nadella-cyber-ai-permanent-tax": 4.4,
-   "ap-second-google-engineer-klingner-quits": -0.4,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 5.6,
-   "bbg-singapore-new-megaspeed-probe": 0.6,
+   "ap-nadella-cyber-ai-permanent-tax": 3.6,
+   "bbg-china-silicon-curtain-warning": 1.9,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 4.6,
+   "bbg-singapore-new-megaspeed-probe": 0.5,
    "bi-anthropic-claude-safeguards-backlash": -0.1,
-   "bi-badminton-robot-thrashes-shi-yuqi": 9.3,
-   "cnbc-gta6-leaked-pc-claude": -1.4,
-   "fortune-central-banks-cash-ai-cyberattacks": -4.2,
-   "github-mit-no-claude-license": 0.1,
-   "koeck-gemini-chat-titles-live-feed": 2.6,
-   "koreaherald-ai-forged-sick-notes": 2.8,
-   "koreaherald-chip-exports-237pct-december": 1.5,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 1.2,
-   "koreaherald-sk-chey-trillion-ai-bet": -0.7,
-   "nbc-schumer-chalamet-100-percent-correct": 0.6,
-   "nyt-faa-ai-take-over-air-traffic": -0.5,
-   "openai-bsd-rank-conjecture-claim": -8.3,
-   "openai-codex-oversight-51-percent": -3.7,
-   "openai-eim1-agents-wedding-daughter-halt": 14.2,
-   "sbs-home-affairs-portals-offline-cyber": -2.8,
-   "science-breakthrough-2026-ai-math": -0.1,
-   "tc-india-astrology-apps-overtake-dating": 0.4,
-   "variety-chalamet-snl-anti-ai-speech": -1.5
+   "bi-badminton-robot-thrashes-shi-yuqi": 8.6,
+   "cnbc-gta6-leaked-pc-claude": -1.2,
+   "fortune-central-banks-cash-ai-cyberattacks": -3.9,
+   "koeck-gemini-chat-titles-live-feed": 2.4,
+   "koreaherald-ai-forged-sick-notes": 2.3,
+   "koreaherald-chip-exports-237pct-december": 1.2,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": 1.0,
+   "koreaherald-sk-chey-trillion-ai-bet": -0.6,
+   "nbc-schumer-chalamet-100-percent-correct": 0.5,
+   "nyt-faa-ai-take-over-air-traffic": -0.4,
+   "openai-bsd-rank-conjecture-claim": -7.6,
+   "openai-codex-oversight-51-percent": -3.4,
+   "openai-eim1-agents-wedding-daughter-halt": 13.9,
+   "sbs-home-affairs-portals-offline-cyber": -2.3,
+   "tc-india-astrology-apps-overtake-dating": 0.3,
+   "variety-chalamet-snl-anti-ai-speech": -1.2
   }
  },
  "state": {
@@ -2337,5 +2344,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T09:18:00Z"
+ "next": "2026-12-21T10:18:00Z"
 }
