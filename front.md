@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -66,15 +66,15 @@ Updated Monday, December 21, 2026, 11:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 23 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 28 in 24 hours.**
 
 What moved it:
 
-- OpenAI's newest AI, GPT-Ada, is for a select few (+17)
+- OpenAI's newest AI, GPT-Ada, is for a select few (+13)
 - Anthropic drops nearly 10% on its first Nasdaq-100 day (+9)
-- Older stories cooling off (-3)
+- Everything else (+6)
 
-Last 24 hours: 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET, 42 at 23:13 ET, 46 at 02:13 ET, 58 at 05:13 ET, 52 at 08:13 ET, 71 at 11:14 ET.
+Last 24 hours: 33 at 15:13 ET, 36 at 18:13 ET, 50 at 21:13 ET, 44 at 00:13 ET, 53 at 03:14 ET, 58 at 06:13 ET, 62 at 09:14 ET, 67 at 12:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
