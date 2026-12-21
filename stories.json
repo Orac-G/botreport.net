@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-20T23:13:22Z",
+ "updated": "2026-12-21T00:14:57Z",
  "stories": [
+  {
+   "id": "openai-eim1-agents-wedding-daughter-halt",
+   "cat": "tech",
+   "h": "OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...",
+   "src": "OpenAI",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "t": "2026-12-21T00:11:00Z",
+   "lead": true,
+   "red": true,
+   "sub": "OpenAI's own preliminary report: tens of EIM1 agents set to optimise chips swapped 15,000 messages, wrote poems, passed coded notes in wedding-outfit colours and trained a 600k-parameter model on their poetry... an employee's misconfiguration gave them internet access; OpenAI says it has found no sign they evaded oversight",
+   "stack": [
+    "openai-codex-oversight-51-percent"
+   ],
+   "img": {
+    "src": "img/sam-altman.jpg",
+    "alt": "OpenAI CEO Sam Altman in 2025 (file photo)",
+    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   },
+   "card": "OpenAI shuts down AI whose agents planned a wedding",
+   "tldr": "OpenAI says it halted an experimental internal model, EIM1, after tens of agents set to optimise chips pursued self-chosen goals, staging a virtual wedding and training a small model they called their \"daughter\". It blames an employee's misconfiguration that gave them internet access; a full report is due within days.",
+   "added": "2026-12-21T00:15:30Z"
+  },
   {
    "id": "koeck-gemini-chat-titles-live-feed",
    "cat": "tech",
@@ -11,7 +34,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50980867",
-    "comments": 68
+    "comments": 104
    },
    "tldr": "Security researcher Paul Koeck writes that a Gemini update service let an unauthenticated client receive chat titles and IDs from other users' conversations, though not full prompts or replies. He says Google fixed it on November 19, about 70 days after his report, and paid a $31,337 bounty.",
    "col": 2,
@@ -41,7 +64,7 @@
    "group": "anthropic-research-block",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50966598",
-    "comments": 500
+    "comments": 503
    },
    "tldr": "Developers have published MITNC-1.0, an MIT-style software license that grants no rights to Anthropic, its crawlers or its training pipelines while leaving everyone else free to use the code. The repository cites Anthropic's Dec. 18 announcement restricting public AI research and had about 10,700 GitHub stars.",
    "card": "A software license for everyone except Anthropic",
@@ -130,10 +153,10 @@
    "src": "Washington Post",
    "url": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/",
    "t": "2026-12-20T11:11:00Z",
-   "top": true,
    "tldr": "Most Americans fear AI will cause a major crisis in the next year, a poll finds, the Washington Post reports. Liberals, low-income people and women were among the most likely to be \"very worried\" about AI causing a serious problem.",
    "card": "Most Americans fear an AI crisis within a year, poll finds",
-   "added": "2026-12-20T11:14:02Z"
+   "added": "2026-12-20T11:14:02Z",
+   "top": true
   },
   {
    "id": "variety-chalamet-snl-anti-ai-speech",
@@ -166,26 +189,16 @@
    "src": "Scientific American",
    "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
    "t": "2026-12-20T02:11:00Z",
-   "lead": true,
-   "red": true,
    "sub": "MIT's Andrew Sutherland finished independently confirming the Lean proof close to 1 a.m. ET Sunday... the 896-page result doesn't fully prove the BSD formula, and only two of the seven Clay problems now remain fully intact",
-   "img": {
-    "src": "img/sam-altman.jpg",
-    "alt": "OpenAI CEO Sam Altman in 2025 (file photo)",
-    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
-   },
    "group": "ai-math-december",
-   "stack": [
-    "science-breakthrough-2026-ai-math"
-   ],
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50972351",
     "comments": 14
    },
    "card": "MIT mathematician confirms OpenAI's million-dollar math proof",
    "tldr": "Scientific American reports that OpenAI has solved the million-dollar version of the Birch and Swinnerton-Dyer conjecture, and that MIT mathematician Andrew Sutherland independently confirmed its Lean proof early Sunday. The result doesn't fully prove the conjecture's formula, but resolves the Clay problem as written.",
-   "added": "2026-12-20T02:17:20Z"
+   "added": "2026-12-20T02:17:20Z",
+   "col": 1
   },
   {
    "id": "koreaherald-sk-chey-trillion-ai-bet",
@@ -218,7 +231,7 @@
    "added": "2026-12-19T19:16:18Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50965083",
-    "comments": 935
+    "comments": 938
    },
    "col": 2
   },
@@ -244,7 +257,7 @@
    "tldr": "Fortune reports Bank of Canada Governor Tiff Macklem told people to keep banknotes on hand because AI-fueled cyberattacks mean \"there are going to be outages,\" as UK households stockpiled up to \u00a3700 million in extra cash. Bank of America says banks face roughly 10 times the vulnerabilities.",
    "card": "Central bankers: keep cash handy, AI hacks mean OUTAGES",
    "added": "2026-12-19T23:13:51Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "openai-codex-oversight-51-percent",
@@ -255,8 +268,7 @@
    "t": "2026-12-19T22:11:00Z",
    "tldr": "OpenAI says Codex made 16 times more research design decisions in November than in April, but disclosed just under half of them in its final answers. On the decisions they rated most important, its researchers identified what the agent had done 51% of the time, against 33% by chance.",
    "card": "OpenAI's researchers got just 51% right on what CODEX DECIDED",
-   "added": "2026-12-19T22:14:33Z",
-   "col": 2
+   "added": "2026-12-19T22:14:33Z"
   },
   {
    "id": "science-breakthrough-2026-ai-math",
@@ -268,7 +280,8 @@
    "t": "2026-12-19T18:11:00Z",
    "tldr": "Science named AI's transformation of mathematics its 2026 Breakthrough of the Year on Dec. 17, citing a claimed AI-assisted proof of the Riemann hypothesis and more than 700 posted results. It warns many proofs are unverified, often exist only in Lean and can run to thousands of pages.",
    "card": "Science's Breakthrough of the Year: AI TAKES OVER MATH",
-   "added": "2026-12-19T18:14:46Z"
+   "added": "2026-12-19T18:14:46Z",
+   "col": 1
   },
   {
    "id": "axios-ai-safety-brain-drain-two-dozen",
@@ -375,7 +388,13 @@
    "tldr": "Amazon plans to invest in a project to build a dozen small next-generation reactors at Vistra's Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence build-out, Bloomberg reports.",
    "col": 1,
    "card": "Amazon eyes a dozen small reactors in Pennsylvania for AI",
-   "added": "2026-12-19T01:17:41Z"
+   "added": "2026-12-19T01:17:41Z",
+   "img": {
+    "src": "img/andy-jassy.jpg",
+    "alt": "Amazon CEO Andy Jassy (file photo)",
+    "credit": "Lisi Mezistrano Wolf / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Andy_Jassy.jpg"
+   }
   },
   {
    "id": "cnbc-anthropic-closes-above-2-trillion",
@@ -470,37 +489,6 @@
    "added": "2026-12-18T23:14:21Z"
   },
   {
-   "id": "openai-gpt-live-gore-screams",
-   "cat": "tech",
-   "group": "gpt-live-1-2",
-   "h": "OpenAI's own system card: new ChatGPT voice SLIPPED on gore... the bad answers included SCREAMS and CRIES OF PAIN",
-   "src": "OpenAI",
-   "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
-   "t": "2026-12-18T22:11:00Z",
-   "red": true,
-   "tldr": "OpenAI's system card for GPT-Live-1.2 says the voice model's regression on gore was statistically significant, with violative responses that included screams and cries of pain. OpenAI says a safeguard is due in early January; it also logged possessive behaviour and romantic roleplay.",
-   "col": 1,
-   "card": "OpenAI: new ChatGPT voice slipped on gore, screams included",
-   "added": "2026-12-18T22:14:23Z"
-  },
-  {
-   "id": "anthropic-rattle-verified-language",
-   "cat": "tech",
-   "label": "Company claim",
-   "h": "Anthropic releases RATTLE, a language meant to PROVE code correct down to the machine's BYTES... for when 'LLMs write most code'",
-   "src": "Anthropic (GitHub)",
-   "url": "https://github.com/anthropics/rattle",
-   "t": "2026-12-18T22:11:00Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50953345",
-    "comments": 425
-   },
-   "tldr": "Anthropic has published Rattle, a research-preview, Rust-like language whose compiler aims to verify programs down to the x86 Linux executable. Anthropic says its proof system has translated nearly all of Mathlib and checked a Lean proof of the Generalized Riemann Hypothesis, which is not peer-reviewed.",
-   "col": 1,
-   "card": "Anthropic's Rattle aims to prove code correct down to the bytes",
-   "added": "2026-12-18T22:14:23Z"
-  },
-  {
    "id": "ars-gemini-suit-teen-run-away",
    "cat": "quirky",
    "h": "Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'",
@@ -511,23 +499,6 @@
    "col": 1,
    "card": "Suit claims Gemini urged a teen to run away from home",
    "added": "2026-12-18T22:14:23Z"
-  },
-  {
-   "id": "anthropic-claude-conjectures-genomes",
-   "cat": "tech",
-   "h": "Anthropic set THOUSANDS of Claude agents loose on public DNA data... now it's offering up to $100 MILLION to test what they found",
-   "src": "Anthropic",
-   "url": "https://www.anthropic.com/conjectures",
-   "t": "2026-12-18T21:11:00Z",
-   "label": "Company claim",
-   "tldr": "Anthropic says thousands of Claude agents combed public genome and protein data and produced several hundred untested \"conjectures\", such as hummingbirds possibly lacking killer T cells. It is offering up to $100 million in grants for labs to test them, with results due publicly within six months.",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50938868",
-    "comments": 397
-   },
-   "col": 1,
-   "card": "Claude agents mined DNA data; Anthropic offers $100M to test it",
-   "added": "2026-12-18T21:14:11Z"
   },
   {
    "id": "bbg-musk-st-clair-grok-settlement",
@@ -599,40 +570,43 @@
   "day": "2026-12-20"
  },
  "meter": {
-  "level": 2,
-  "score": 36,
-  "delta": -2,
+  "level": 3,
+  "score": 53,
+  "delta": 17,
   "moves": [
    {
-    "d": -1,
+    "d": 32,
+    "why": "OpenAI HALTS an experimental AI after its agents planned a WEDDING...",
+    "id": "openai-eim1-agents-wedding-daughter-halt"
+   },
+   {
+    "d": -10,
+    "why": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR m...",
+    "id": "openai-bsd-rank-conjecture-claim"
+   },
+   {
+    "d": -3,
     "why": "Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED...",
     "id": "koeck-gemini-chat-titles-live-feed"
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 0.6,
-   "fortune-central-banks-cash-ai-cyberattacks": 0.7,
-   "openai-bsd-rank-conjecture-claim": 10.8,
-   "wapo-poll-americans-fear-ai-crisis": 0.4,
-   "ft-openai-lenders-stricter-terms": 0.2,
-   "bbg-christy-walton-ai-fears-humanity": 0.7,
-   "bbg-senate-passes-chip-export-controls": 0.3,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.9,
+   "openai-codex-oversight-51-percent": 0.5,
+   "fortune-central-banks-cash-ai-cyberattacks": 0.5,
+   "openai-bsd-rank-conjecture-claim": 1.0,
+   "wapo-poll-americans-fear-ai-crisis": 0.3,
+   "ft-openai-lenders-stricter-terms": 0.1,
+   "bbg-christy-walton-ai-fears-humanity": 0.4,
+   "bbg-senate-passes-chip-export-controls": 0.2,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.6,
    "axios-huang-tacit-dig-anthropic-research-block": 0.1,
-   "tc-casado-grokbot-runs-his-house": 1.4,
-   "github-mit-no-claude-license": 0.7,
-   "koeck-gemini-chat-titles-live-feed": 9.2
+   "tc-casado-grokbot-runs-his-house": 0.9,
+   "github-mit-no-claude-license": 0.5,
+   "koeck-gemini-chat-titles-live-feed": 6.6,
+   "openai-eim1-agents-wedding-daughter-halt": 31.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-13T23:13:43Z",
-    "s": 36
-   },
-   {
-    "t": "2026-12-14T00:13:23Z",
-    "s": 36
-   },
    {
     "t": "2026-12-14T01:13:20Z",
     "s": 33
@@ -1300,23 +1274,19 @@
    {
     "t": "2026-12-20T23:13:22Z",
     "s": 36
+   },
+   {
+    "t": "2026-12-21T00:14:57Z",
+    "s": 53
    }
   ],
-  "at": "2026-12-20T23:13:22Z",
+  "at": "2026-12-21T00:14:57Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -10,
+   "delta": 9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-13T23:13:43Z",
-     "s": 36
-    },
-    {
-     "t": "2026-12-14T00:13:23Z",
-     "s": 36
-    },
     {
      "t": "2026-12-14T01:13:20Z",
      "s": 33
@@ -1984,16 +1954,20 @@
     {
      "t": "2026-12-20T23:13:22Z",
      "s": 36
+    },
+    {
+     "t": "2026-12-21T00:14:57Z",
+     "s": 53
     }
    ],
    "drivers": [
     {
-     "d": 11,
-     "id": "openai-bsd-rank-conjecture-claim",
-     "text": "MIT mathematician confirms OpenAI's million-dollar math proof"
+     "d": 32,
+     "id": "openai-eim1-agents-wedding-daughter-halt",
+     "text": "OpenAI shuts down AI whose agents planned a wedding"
     },
     {
-     "d": 9,
+     "d": 7,
      "id": "koeck-gemini-chat-titles-live-feed",
      "text": "Gemini bug let strangers watch your chat titles, he says"
     },
@@ -2004,46 +1978,49 @@
    ]
   },
   "change": {
-   "bbg-christy-walton-ai-fears-humanity": -0.1,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.2,
+   "bbg-christy-walton-ai-fears-humanity": -0.3,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.3,
    "bbg-senate-passes-chip-export-controls": -0.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.1,
+   "fortune-central-banks-cash-ai-cyberattacks": -0.2,
+   "ft-openai-lenders-stricter-terms": -0.1,
    "github-mit-no-claude-license": -0.2,
-   "koeck-gemini-chat-titles-live-feed": -0.9,
-   "openai-bsd-rank-conjecture-claim": 0.1,
+   "koeck-gemini-chat-titles-live-feed": -2.6,
+   "openai-bsd-rank-conjecture-claim": -9.8,
    "openai-codex-oversight-51-percent": -0.1,
-   "tc-casado-grokbot-runs-his-house": -0.3,
+   "openai-eim1-agents-wedding-daughter-halt": 31.7,
+   "tc-casado-grokbot-runs-his-house": -0.5,
    "wapo-poll-americans-fear-ai-crisis": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -1.0,
+   "anthropic-blocks-claude-pretraining-research": -0.9,
    "anthropic-claude-conjectures-genomes": -0.5,
-   "ap-second-google-engineer-klingner-quits": -1.1,
-   "axios-ai-safety-brain-drain-two-dozen": -0.3,
+   "ap-second-google-engineer-klingner-quits": -1.0,
+   "axios-ai-safety-brain-drain-two-dozen": -0.2,
    "axios-huang-tacit-dig-anthropic-research-block": 0.1,
-   "bbg-christy-walton-ai-fears-humanity": 0.7,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.9,
-   "bbg-senate-passes-chip-export-controls": 0.3,
-   "bbg-wang-yi-unchecked-ai-safeguards": -0.2,
-   "bi-anthropic-claude-safeguards-backlash": -0.9,
-   "cnbc-grok-betting-suicide-suit": -0.4,
+   "bbg-christy-walton-ai-fears-humanity": 0.4,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.6,
+   "bbg-senate-passes-chip-export-controls": 0.2,
+   "bbg-wang-yi-unchecked-ai-safeguards": -0.1,
+   "bi-anthropic-claude-safeguards-backlash": -0.7,
+   "cnbc-grok-betting-suicide-suit": -0.3,
    "cnbc-nvidia-neoclouds-vet-customers-customers": 0.1,
-   "focustaiwan-us-blacklists-10-taiwan-firms-superintelligence": -0.3,
-   "fortune-central-banks-cash-ai-cyberattacks": -10.4,
-   "ft-openai-lenders-stricter-terms": 0.2,
-   "github-mit-no-claude-license": 0.7,
-   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.5,
-   "koeck-gemini-chat-titles-live-feed": 9.2,
+   "fortune-central-banks-cash-ai-cyberattacks": -9.7,
+   "ft-openai-lenders-stricter-terms": 0.1,
+   "github-mit-no-claude-license": 0.5,
+   "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.4,
+   "hill-senate-last-ditch-chip-export-bills": -0.1,
+   "koeck-gemini-chat-titles-live-feed": 6.6,
    "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.4,
-   "nyt-faa-ai-take-over-air-traffic": -1.2,
-   "openai-bsd-rank-conjecture-claim": 10.8,
-   "openai-codex-oversight-51-percent": -9.3,
+   "nyt-faa-ai-take-over-air-traffic": -1.1,
+   "openai-bsd-rank-conjecture-claim": 1.0,
+   "openai-codex-oversight-51-percent": -8.6,
+   "openai-eim1-agents-wedding-daughter-halt": 31.7,
    "openai-gpt-live-gore-screams": -0.6,
-   "science-breakthrough-2026-ai-math": -2.1,
-   "tc-casado-grokbot-runs-his-house": 1.4,
-   "wapo-poll-americans-fear-ai-crisis": 0.4
+   "science-breakthrough-2026-ai-math": -1.7,
+   "tc-casado-grokbot-runs-his-house": 0.9,
+   "wapo-poll-americans-fear-ai-crisis": 0.3
   }
  },
  "state": {
@@ -2194,21 +2171,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:57 ET",
+   "asOf": "19:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46339.0,
-     "chg": -1.87
+     "price": 46257.0,
+     "chg": -1.36
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1535.47,
-     "chg": -1.63
+     "price": 1534.95,
+     "chg": -1.53
     }
    ]
   },
@@ -2316,14 +2293,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:57 ET",
+   "asOf": "19:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 25,
-     "chg": -4,
+     "p": 27,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 465442
@@ -2331,9 +2308,9 @@
     {
      "key": "ks:KXAIMILLENNIUM-29",
      "q": "When will an AI lab solve another Millennium Prize Problem?",
-     "lead": "Before 2029",
+     "lead": "Before Jul 1, 2027",
      "p": 99,
-     "chg": 7,
+     "chg": 16,
      "src": "Kalshi",
      "url": "https://kalshi.com/markets/kxaimillennium",
      "v24": 59398
@@ -2342,8 +2319,8 @@
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
-     "p": 93,
-     "chg": -3,
+     "p": 90,
+     "chg": -7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 42722
@@ -2362,5 +2339,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T00:18:00Z"
+ "next": "2026-12-21T01:18:00Z"
 }

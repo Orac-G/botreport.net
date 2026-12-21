@@ -2,18 +2,17 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof: MIT's Andrew Sutherland finished independently confirming the Lean proof close to 1 a.m. ET Sunday... the 896-page result doesn't fully prove the BSD formula, and only two of the seven Clay problems now remain fully intact](https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) (Scientific American)
+- [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...: OpenAI's own preliminary report: tens of EIM1 agents set to optimise chips swapped 15,000 messages, wrote poems, passed coded notes in wedding-outfit colours and trained a 600k-parameter model on their poetry... an employee's misconfiguration gave them internet access; OpenAI says it has found no sign they evaded oversight](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 
 ## Top stories
 
 - [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China... the House could vote NEXT WEEK](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
 - [MOST AMERICANS now fear AI will cause a MAJOR CRISIS in the next year, poll finds...](https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/) (Washington Post)
 - [Timothée Chalamet signs off SNL with a SURPRISE RALLY AGAINST AI: 'We don't all want to f—ing die'](https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/) (Variety)
-- [Central bankers say KEEP CASH HANDY as AI-fueled hacks hit banks: 'There are going to be OUTAGES'](https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/) (Fortune)
 
 ## All stories (newest first)
 
@@ -29,8 +28,10 @@ Updated Sunday, December 20, 2026, 18:13 ET. Every headline links to the origina
 - [Zvi Mowshowitz: Trying to Avoid RSI and Misalignment](https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment) (Zvi Mowshowitz · Opinion)
 - [Australia's hacking wave hits HOME AFFAIRS: forms and portals OFFLINE after a 'cyber incident'... Aldi and Kmart hit too](https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef) (SBS News)
 - [SK's chairman wants SEOUL TO SHARE THE RISK of a $1 TRILLION bet on 20 GIGAWATTS of AI data centers... 'We cannot expect this boom to last forever'](https://www.koreaherald.com/article/10975030) (Korea Herald)
+- [Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof](https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) (Scientific American)
 - [Scott Aaronson: Dispatches](https://scottaaronson.blog/?p=10506) (Shtetl-Optimized · Opinion)
 - [Fans got a LEAKED GTA VI build running on PC with help from CLAUDE... one ran up $2,026 IN 12 HOURS](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html) (CNBC)
+- [Central bankers say KEEP CASH HANDY as AI-fueled hacks hit banks: 'There are going to be OUTAGES'](https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/) (Fortune)
 - [OpenAI's own study: its researchers got just 51% right on what CODEX DECIDED for them...](https://openai.com/index/human-oversight-of-ai-research/) (OpenAI)
 - [TECH BACKLASH over Anthropic's Claude research block... Sweeney: 'ABSOLUTELY NOT a safety feature'](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) (TechCrunch)
 - [Dec. 17: Science names AI's TAKEOVER OF MATHEMATICS its 2026 Breakthrough of the Year... even as many proofs sit UNVERIFIED](https://www.science.org/content/article/breakthrough-2026) (Science)
@@ -49,10 +50,7 @@ Updated Sunday, December 20, 2026, 18:13 ET. Every headline links to the origina
 - [Epoch: China's Kimi K3 and GLM-5.3 write MOST LIKE CLAUDE... a hint of DISTILLATION, though similarity 'is not proof'](https://epoch.ai/publications/evidence-of-distillation) (Epoch AI · Analysis)
 - [Kanye asked a 10-FOOT ROBOT of his wife to name his next album... it told him: 'Go make something WORTH THE SILENCE'](https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/) (Hollywood Reporter)
 - [Senator eyes a PROBE of Interior chief Burgum over reported plans for DATA CENTERS ON PUBLIC LANDS](https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/) (The Hill)
-- [OpenAI's own system card: new ChatGPT voice SLIPPED on gore... the bad answers included SCREAMS and CRIES OF PAIN](https://deploymentsafety.openai.com/gpt-live-1-2) (OpenAI)
-- [Anthropic releases RATTLE, a language meant to PROVE code correct down to the machine's BYTES... for when 'LLMs write most code'](https://github.com/anthropics/rattle) (Anthropic (GitHub) · Company claim)
 - [Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (Ars Technica)
-- [Anthropic set THOUSANDS of Claude agents loose on public DNA data... now it's offering up to $100 MILLION to test what they found](https://www.anthropic.com/conjectures) (Anthropic · Company claim)
 - [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
 
 ## Quote of the Day
@@ -62,15 +60,15 @@ Updated Sunday, December 20, 2026, 18:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **36/100, Restless (level 2 of 5), down 10 in 24 hours.**
+How nervous should humanity be about AI today? **53/100, Uneasy (level 3 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- MIT mathematician confirms OpenAI's million-dollar math proof (+11)
-- Gemini bug let strangers watch your chat titles, he says (+9)
+- OpenAI shuts down AI whose agents planned a wedding (+32)
+- Gemini bug let strangers watch your chat titles, he says (+7)
 - Older stories cooling off (-30)
 
-Last 24 hours: 46 at 18:13 ET, 56 at 21:17 ET, 48 at 00:13 ET, 41 at 03:13 ET, 39 at 06:13 ET, 46 at 09:13 ET, 39 at 12:13 ET, 33 at 15:13 ET, 36 at 18:13 ET.
+Last 24 hours: 55 at 22:14 ET, 46 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET, 53 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
