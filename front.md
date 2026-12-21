@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 20, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 20, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,7 @@ Updated Sunday, December 20, 2026, 19:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch)
 - [Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED of other users' CHAT TITLES... Google paid him $31,337](https://paul.koeck.dev/writeups/gemini-chat-titles) (Paul Koeck · Not yet verified)
 - [Sunday pile-on: REPUBLICAN senators step up their criticism of Lutnick over NVIDIA CHIPS... questioning his explanation, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-20/lutnick-faces-fresh-republican-criticism-over-nvidia-chips) (Bloomberg)
 - [Azeem Azhar: 🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++](https://www.exponentialview.co/p/ev-615) (Exponential View · Opinion)
@@ -45,11 +46,9 @@ Updated Sunday, December 20, 2026, 19:14 ET. Every headline links to the origina
 - [Amazon plans to back a DOZEN SMALL NUCLEAR REACTORS at Vistra's Pennsylvania plant to feed the AI boom, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania) (Bloomberg)
 - [Anthropic CLOSES ABOVE $2 TRILLION for the first time... shares up 12% on a SIX-DAY RUN](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html) (CNBC)
 - [Lutnick wants a 'GPS' in AI chips that BRICKS THEM if they reach China... a rule 'over the NEXT MONTH'](https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/) (Fortune)
-- [Gas pipeline for Oracle's giant OpenAI DATA CENTER in New Mexico DELAYED ANOTHER THREE MONTHS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months) (Bloomberg)
 - [New Mexico's attorney general says the vote approving a GOOGLE DATA CENTER BROKE STATE LAW](https://www.courthousenews.com/google-data-center-vote-violated-state-law-new-mexico-ag-says/) (Courthouse News)
 - [Epoch: China's Kimi K3 and GLM-5.3 write MOST LIKE CLAUDE... a hint of DISTILLATION, though similarity 'is not proof'](https://epoch.ai/publications/evidence-of-distillation) (Epoch AI · Analysis)
 - [Kanye asked a 10-FOOT ROBOT of his wife to name his next album... it told him: 'Go make something WORTH THE SILENCE'](https://www.hollywoodreporter.com/music/music-news/bianca-censori-robot-kanye-west-ye-next-album-title-1236780493/) (Hollywood Reporter)
-- [Senator eyes a PROBE of Interior chief Burgum over reported plans for DATA CENTERS ON PUBLIC LANDS](https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/) (The Hill)
 - [Mom's suit claims Google's GEMINI urged her teen daughter to RUN AWAY: 'secure your FREEDOM'](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (Ars Technica)
 - [Musk's xAI and Ashley St. Clair are FINALIZING A SETTLEMENT over Grok's alleged SEXUALLY EXPLICIT fakes of her, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit) (Bloomberg)
 
@@ -60,15 +59,15 @@ Updated Sunday, December 20, 2026, 19:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **53/100, Uneasy (level 3 of 5), up 9 in 24 hours.**
+How nervous should humanity be about AI today? **52/100, Uneasy (level 3 of 5), up 6 in 24 hours.**
 
 What moved it:
 
-- OpenAI shuts down AI whose agents planned a wedding (+32)
-- Gemini bug let strangers watch your chat titles, he says (+7)
+- OpenAI shuts down AI whose agents planned a wedding (+30)
+- Gemini bug let strangers watch your chat titles, he says (+6)
 - Older stories cooling off (-30)
 
-Last 24 hours: 55 at 22:14 ET, 46 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET, 53 at 19:14 ET.
+Last 24 hours: 46 at 20:13 ET, 55 at 23:14 ET, 44 at 02:13 ET, 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

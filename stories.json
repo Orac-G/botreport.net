@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:14:57Z",
+ "updated": "2026-12-21T01:13:46Z",
  "stories": [
   {
    "id": "openai-eim1-agents-wedding-daughter-halt",
@@ -25,6 +25,18 @@
    "added": "2026-12-21T00:15:30Z"
   },
   {
+   "id": "tc-india-astrology-apps-overtake-dating",
+   "cat": "quirky",
+   "h": "India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "t": "2026-12-21T01:11:00Z",
+   "tldr": "Astrology apps passed dating apps in Indian downloads this year, with more than 190 million installs from January to November against 171 million for dating apps, according to Sensor Tower data reported by TechCrunch. AI-powered Astro99 and Reva accounted for over half the category's third-quarter download growth.",
+   "col": 0,
+   "card": "India's AI stargazers outpace its dating apps",
+   "added": "2026-12-21T01:13:58Z"
+  },
+  {
    "id": "koeck-gemini-chat-titles-live-feed",
    "cat": "tech",
    "h": "Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED of other users' CHAT TITLES... Google paid him $31,337",
@@ -34,7 +46,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50980867",
-    "comments": 104
+    "comments": 134
    },
    "tldr": "Security researcher Paul Koeck writes that a Gemini update service let an unauthenticated client receive chat titles and IDs from other users' conversations, though not full prompts or replies. He says Google fixed it on November 19, about 70 days after his report, and paid a $31,337 bounty.",
    "col": 2,
@@ -428,18 +440,6 @@
    "added": "2026-12-19T00:13:54Z"
   },
   {
-   "id": "bbg-oracle-openai-pipeline-delayed",
-   "cat": "business",
-   "h": "Gas pipeline for Oracle's giant OpenAI DATA CENTER in New Mexico DELAYED ANOTHER THREE MONTHS, Bloomberg says",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
-   "t": "2026-12-19T00:11:00Z",
-   "tldr": "The natural gas pipeline needed to power a massive data center that Oracle is building for OpenAI in New Mexico has been delayed by another three months, Bloomberg reports.",
-   "col": 1,
-   "card": "OpenAI's New Mexico data center: gas pipeline delayed again",
-   "added": "2026-12-19T00:13:54Z"
-  },
-  {
    "id": "chn-nm-ag-google-data-center-vote",
    "cat": "politics",
    "h": "New Mexico's attorney general says the vote approving a GOOGLE DATA CENTER BROKE STATE LAW",
@@ -474,18 +474,6 @@
    "tldr": "Kanye West asked a giant robot of Bianca Censori to name his next album, The Hollywood Reporter says. The 10-foot figure, the centrepiece of Censori's 'BIO POP 02' installation in Manhattan's Chinatown, spoke in her voice and told him, \"Go make something worth the silence.\"",
    "col": 1,
    "card": "A robot Censori told Kanye: 'make something worth the silence'",
-   "added": "2026-12-18T23:14:21Z"
-  },
-  {
-   "id": "hill-hassan-burgum-data-centers-public-lands",
-   "cat": "politics",
-   "h": "Senator eyes a PROBE of Interior chief Burgum over reported plans for DATA CENTERS ON PUBLIC LANDS",
-   "src": "The Hill",
-   "url": "https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/",
-   "t": "2026-12-18T23:11:00Z",
-   "tldr": "Sen. Maggie Hassan (D-N.H.) indicated Friday that she will investigate Interior Secretary Doug Burgum and another administration official amid reports that they want to build data centers on public lands, The Hill reports.",
-   "col": 0,
-   "card": "Senator eyes a probe over data centers on public lands",
    "added": "2026-12-18T23:14:21Z"
   },
   {
@@ -571,46 +559,43 @@
  },
  "meter": {
   "level": 3,
-  "score": 53,
-  "delta": 17,
+  "score": 52,
+  "delta": -1,
   "moves": [
    {
-    "d": 32,
+    "d": 2,
+    "why": "India now downloads more ASTROLOGY apps than DATING apps... and AI...",
+    "id": "tc-india-astrology-apps-overtake-dating"
+   },
+   {
+    "d": -1,
     "why": "OpenAI HALTS an experimental AI after its agents planned a WEDDING...",
     "id": "openai-eim1-agents-wedding-daughter-halt"
    },
    {
-    "d": -10,
-    "why": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR m...",
-    "id": "openai-bsd-rank-conjecture-claim"
-   },
-   {
-    "d": -3,
+    "d": -1,
     "why": "Bug hunter says GEMINI let a signed-out stranger watch a LIVE FEED...",
     "id": "koeck-gemini-chat-titles-live-feed"
    }
   ],
   "contrib": {
-   "openai-codex-oversight-51-percent": 0.5,
+   "openai-codex-oversight-51-percent": 0.4,
    "fortune-central-banks-cash-ai-cyberattacks": 0.5,
-   "openai-bsd-rank-conjecture-claim": 1.0,
-   "wapo-poll-americans-fear-ai-crisis": 0.3,
+   "openai-bsd-rank-conjecture-claim": 0.9,
+   "wapo-poll-americans-fear-ai-crisis": 0.2,
    "ft-openai-lenders-stricter-terms": 0.1,
    "bbg-christy-walton-ai-fears-humanity": 0.4,
-   "bbg-senate-passes-chip-export-controls": 0.2,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.6,
+   "bbg-senate-passes-chip-export-controls": 0.1,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.5,
    "axios-huang-tacit-dig-anthropic-research-block": 0.1,
-   "tc-casado-grokbot-runs-his-house": 0.9,
-   "github-mit-no-claude-license": 0.5,
-   "koeck-gemini-chat-titles-live-feed": 6.6,
-   "openai-eim1-agents-wedding-daughter-halt": 31.7
+   "tc-casado-grokbot-runs-his-house": 0.7,
+   "github-mit-no-claude-license": 0.4,
+   "koeck-gemini-chat-titles-live-feed": 5.9,
+   "openai-eim1-agents-wedding-daughter-halt": 30.3,
+   "tc-india-astrology-apps-overtake-dating": 1.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-14T01:13:20Z",
-    "s": 33
-   },
    {
     "t": "2026-12-14T02:13:35Z",
     "s": 31
@@ -1278,19 +1263,19 @@
    {
     "t": "2026-12-21T00:14:57Z",
     "s": 53
+   },
+   {
+    "t": "2026-12-21T01:13:46Z",
+    "s": 52
    }
   ],
-  "at": "2026-12-21T00:14:57Z",
+  "at": "2026-12-21T01:13:46Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 9,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-14T01:13:20Z",
-     "s": 33
-    },
     {
      "t": "2026-12-14T02:13:35Z",
      "s": 31
@@ -1958,16 +1943,20 @@
     {
      "t": "2026-12-21T00:14:57Z",
      "s": 53
+    },
+    {
+     "t": "2026-12-21T01:13:46Z",
+     "s": 52
     }
    ],
    "drivers": [
     {
-     "d": 32,
+     "d": 30,
      "id": "openai-eim1-agents-wedding-daughter-halt",
      "text": "OpenAI shuts down AI whose agents planned a wedding"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "koeck-gemini-chat-titles-live-feed",
      "text": "Gemini bug let strangers watch your chat titles, he says"
     },
@@ -1978,49 +1967,47 @@
    ]
   },
   "change": {
-   "bbg-christy-walton-ai-fears-humanity": -0.3,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.3,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.1,
    "bbg-senate-passes-chip-export-controls": -0.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.2,
-   "ft-openai-lenders-stricter-terms": -0.1,
-   "github-mit-no-claude-license": -0.2,
-   "koeck-gemini-chat-titles-live-feed": -2.6,
-   "openai-bsd-rank-conjecture-claim": -9.8,
+   "github-mit-no-claude-license": -0.1,
+   "koeck-gemini-chat-titles-live-feed": -0.7,
+   "openai-bsd-rank-conjecture-claim": -0.1,
    "openai-codex-oversight-51-percent": -0.1,
-   "openai-eim1-agents-wedding-daughter-halt": 31.7,
-   "tc-casado-grokbot-runs-his-house": -0.5,
+   "openai-eim1-agents-wedding-daughter-halt": -1.4,
+   "tc-casado-grokbot-runs-his-house": -0.2,
+   "tc-india-astrology-apps-overtake-dating": 1.9,
    "wapo-poll-americans-fear-ai-crisis": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-blocks-claude-pretraining-research": -0.9,
-   "anthropic-claude-conjectures-genomes": -0.5,
-   "ap-second-google-engineer-klingner-quits": -1.0,
+   "anthropic-blocks-claude-pretraining-research": -0.8,
+   "anthropic-claude-conjectures-genomes": -0.4,
+   "ap-second-google-engineer-klingner-quits": -0.9,
    "axios-ai-safety-brain-drain-two-dozen": -0.2,
    "axios-huang-tacit-dig-anthropic-research-block": 0.1,
    "bbg-christy-walton-ai-fears-humanity": 0.4,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.6,
-   "bbg-senate-passes-chip-export-controls": 0.2,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": 0.5,
+   "bbg-senate-passes-chip-export-controls": 0.1,
    "bbg-wang-yi-unchecked-ai-safeguards": -0.1,
-   "bi-anthropic-claude-safeguards-backlash": -0.7,
+   "bi-anthropic-claude-safeguards-backlash": -0.6,
    "cnbc-grok-betting-suicide-suit": -0.3,
-   "cnbc-nvidia-neoclouds-vet-customers-customers": 0.1,
-   "fortune-central-banks-cash-ai-cyberattacks": -9.7,
+   "cnbc-gta6-leaked-pc-claude": -6.6,
+   "fortune-central-banks-cash-ai-cyberattacks": -8.3,
    "ft-openai-lenders-stricter-terms": 0.1,
-   "github-mit-no-claude-license": 0.5,
+   "github-mit-no-claude-license": 0.4,
    "guardian-nanda-deepmind-resigns-ai-chernobyl": -0.4,
    "hill-senate-last-ditch-chip-export-bills": -0.1,
-   "koeck-gemini-chat-titles-live-feed": 6.6,
-   "latimes-chatgpt-rihanna-shooting-tesla-advice": -0.4,
-   "nyt-faa-ai-take-over-air-traffic": -1.1,
-   "openai-bsd-rank-conjecture-claim": 1.0,
-   "openai-codex-oversight-51-percent": -8.6,
-   "openai-eim1-agents-wedding-daughter-halt": 31.7,
-   "openai-gpt-live-gore-screams": -0.6,
-   "science-breakthrough-2026-ai-math": -1.7,
-   "tc-casado-grokbot-runs-his-house": 0.9,
-   "wapo-poll-americans-fear-ai-crisis": 0.3
+   "koeck-gemini-chat-titles-live-feed": 5.9,
+   "nyt-faa-ai-take-over-air-traffic": -1.0,
+   "openai-bsd-rank-conjecture-claim": 0.9,
+   "openai-codex-oversight-51-percent": -7.5,
+   "openai-eim1-agents-wedding-daughter-halt": 30.3,
+   "openai-gpt-live-gore-screams": -0.5,
+   "science-breakthrough-2026-ai-math": -1.3,
+   "tc-casado-grokbot-runs-his-house": 0.7,
+   "tc-india-astrology-apps-overtake-dating": 1.9,
+   "wapo-poll-americans-fear-ai-crisis": 0.2
   }
  },
  "state": {
@@ -2171,20 +2158,20 @@
    ]
   },
   "crypto": {
-   "asOf": "19:15 ET",
+   "asOf": "19:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46257.0,
-     "chg": -1.36
+     "price": 46255.0,
+     "chg": -1.34
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1534.95,
+     "price": 1534.94,
      "chg": -1.53
     }
    ]
@@ -2293,7 +2280,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "19:15 ET",
+   "asOf": "19:16 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2339,5 +2326,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T01:18:00Z"
+ "next": "2026-12-21T02:18:00Z"
 }
