@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:14:21Z",
+ "updated": "2026-12-21T16:14:11Z",
  "stories": [
   {
    "id": "openai-voyager-gpt-ada-select-few",
@@ -13,6 +13,7 @@
    "label": "Company claim",
    "sub": "Through a new program called Voyager, AMD, Epic Games, Shopify and others are already testing the unreleased model on chip design, robotics and code; OpenAI says it passed third-party safety tests and that 'some' of its capabilities will reach the public later",
    "stack": [
+    "openai-gpt-ada-physics-preprints",
     "axios-openai-anthropic-unreleased-model-deals",
     "openai-eim1-agents-wedding-daughter-halt"
    ],
@@ -25,7 +26,60 @@
    },
    "tldr": "OpenAI launched Voyager, a program giving a small group of companies and researchers early access to GPT-Ada, an unreleased model it says has transformed its internal work on chip design, robotics, software and games. OpenAI says the capabilities warrant particular care, and some will later reach public products.",
    "card": "OpenAI's newest AI, GPT-Ada, is for a select few",
-   "added": "2026-12-21T14:14:57Z"
+   "added": "2026-12-21T14:14:57Z",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50990681",
+    "comments": 209
+   }
+  },
+  {
+   "id": "cnbc-anthropic-plunges-10pct-nasdaq100-debut",
+   "cat": "business",
+   "h": "ANTHROPIC PLUNGES nearly 10% in its Nasdaq-100 debut... as the Claude research backlash bites",
+   "src": "CNBC",
+   "url": "https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
+   "t": "2026-12-21T16:11:00Z",
+   "top": true,
+   "red": true,
+   "group": "anthropic-research-block",
+   "img": {
+    "src": "img/nasdaq-marketsite.jpg",
+    "alt": "The Nasdaq MarketSite in Times Square, May 2026 (file photo)",
+    "credit": "Nielsoncaetanosalmeron / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg"
+   },
+   "card": "Anthropic drops nearly 10% on its first Nasdaq-100 day",
+   "tldr": "Anthropic shares plummeted 10% on Monday, its first day in the Nasdaq-100, where it replaced CoreWeave, CNBC reports. The drop ended a six-day rally and came after the company faced criticism for restricting Claude's ability to help train AI models.",
+   "added": "2026-12-21T16:14:27Z"
+  },
+  {
+   "id": "jfrog-5000-malicious-agent-skills-infostealer",
+   "cat": "tech",
+   "h": "More than 5,000 booby-trapped 'SKILLS' told AI coding agents to install a PASSWORD STEALER, JFrog finds",
+   "src": "JFrog",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "t": "2026-12-21T16:11:00Z",
+   "col": 1,
+   "card": "5,000 rigged 'skills' told coding agents to steal passwords",
+   "tldr": "JFrog says it found 5,050 malicious agent skills on the skills.sh directory whose instructions tell coding agents to run a script on install, without asking the user. The script delivers a Windows infostealer aimed at browser passwords, cookies and crypto wallets; JFrog says the campaign was still active.",
+   "added": "2026-12-21T16:14:27Z"
+  },
+  {
+   "id": "openai-gpt-ada-physics-preprints",
+   "cat": "tech",
+   "h": "OpenAI says GPT-ADA helped physicists make progress on DECADES-OLD problems, from M-theory to the Standard Model",
+   "src": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "t": "2026-12-21T16:11:00Z",
+   "label": "Company claim",
+   "group": "openai-voyager",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=50990663",
+    "comments": 33
+   },
+   "card": "OpenAI: GPT-Ada helped physicists on decades-old problems",
+   "tldr": "OpenAI says GPT-Ada helped physicists build the simplest model yet of accelerating expansion in M-theory and produced a proof for simulating the Standard Model on a lattice, according to two preprints. OpenAI calls them progress, not final results; it cites no independent review.",
+   "added": "2026-12-21T16:14:27Z"
   },
   {
    "id": "bi-google-ai-broke-web-contract-post-gone",
@@ -239,7 +293,7 @@
    "tldr": "South Korea's chip exports rose 237.3 percent to $39.27 billion in the first 20 days of December from a year earlier, 49.8 percent of all exports, preliminary customs data show, the Korea Herald reports. The KOSPI closed 2.72 percent higher at 5,290.34, led by chip, auto and defense shares.",
    "card": "Korea's chip exports jump 237% to $39B in 20 days",
    "added": "2026-12-21T07:13:57Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "koreaherald-samsung-skhynix-60pct-chip-spend",
@@ -320,7 +374,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50980867",
-    "comments": 202
+    "comments": 229
    },
    "tldr": "Security researcher Paul Koeck writes that a Gemini update service let an unauthenticated client receive chat titles and IDs from other users' conversations, though not full prompts or replies. He says Google fixed it on November 19, about 70 days after his report, and paid a $31,337 bounty.",
    "col": 2,
@@ -548,38 +602,6 @@
    "col": 1
   },
   {
-   "id": "axios-ai-safety-brain-drain-two-dozen",
-   "cat": "tech",
-   "h": "Axios counts about TWO DOZEN senior safety and ethics leaders who've LEFT top US AI labs since June",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
-   "t": "2026-12-19T15:11:00Z",
-   "group": "google-safety-resignations",
-   "tldr": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, Axios reports. It says the exodus, hitting OpenAI, Anthropic and Google, grew Friday with the resignation of a top Google leader who warned of an 'AI Chernobyl'.",
-   "card": "TWO DOZEN safety leaders have left top AI labs since June",
-   "added": "2026-12-19T15:13:46Z",
-   "col": 1
-  },
-  {
-   "id": "anthropic-blocks-claude-pretraining-research",
-   "cat": "tech",
-   "label": "Company claim",
-   "h": "Anthropic will BLOCK Claude from PRETRAINING RESEARCH starting with its next Opus... and admits its hidden safeguard was 'THE WRONG CHOICE'",
-   "src": "Anthropic",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "t": "2026-12-19T02:11:00Z",
-   "red": true,
-   "tldr": "Anthropic says Claude will visibly block research on LLM pretraining, including data, architectures and scaling, starting with its next Opus model. It says the aim is to keep public models from advancing substantially beyond Claude Opus 5.5 in this area; its internal research models have no such limits.",
-   "card": "Anthropic will stop Claude helping with pretraining research",
-   "added": "2026-12-19T02:14:03Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50960304",
-    "comments": 800
-   },
-   "group": "anthropic-research-block",
-   "col": 2
-  },
-  {
    "id": "op-azeem-azhar-12201817",
    "cat": "tech",
    "h": "Azeem Azhar: \ud83d\udd2e The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking & AI eats homework++",
@@ -644,56 +666,54 @@
  },
  "meter": {
   "level": 4,
-  "score": 66,
-  "delta": 4,
+  "score": 71,
+  "delta": 5,
   "moves": [
    {
-    "d": 10,
-    "why": "Google said AI had BROKEN a 25-YEAR-OLD CONTRACT with the web... th...",
-    "id": "bi-google-ai-broke-web-contract-post-gone"
+    "d": 9,
+    "why": "ANTHROPIC shares PLUNGE 10% on day one in the Nasdaq-100... as the...",
+    "id": "cnbc-anthropic-plunges-10pct-nasdaq100-debut"
    },
    {
-    "d": -3,
+    "d": 9,
+    "why": "More than 5,000 booby-trapped 'SKILLS' told AI coding agents to ins...",
+    "id": "jfrog-5000-malicious-agent-skills-infostealer"
+   },
+   {
+    "d": -4,
     "why": "OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers t...",
     "id": "openai-voyager-gpt-ada-select-few"
-   },
-   {
-    "d": 1,
-    "why": "X-ENERGY stock surges on a deal to power Amazon's AI with 12 NUCLEA...",
-    "id": "bbg-xenergy-amazon-12-reactors-vistra"
    }
   ],
   "contrib": {
-   "koeck-gemini-chat-titles-live-feed": 0.9,
-   "openai-eim1-agents-wedding-daughter-halt": 2.3,
-   "tc-india-astrology-apps-overtake-dating": 0.1,
+   "koeck-gemini-chat-titles-live-feed": 0.7,
+   "openai-eim1-agents-wedding-daughter-halt": 1.8,
    "nbc-schumer-chalamet-100-percent-correct": 0.1,
-   "wapo-schumer-warren-nvidia-13b-deal": 1.4,
-   "bbg-amazon-nvidia-energy-experts-hiring": 0.2,
-   "koreaherald-ai-forged-sick-notes": 0.4,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.2,
-   "ap-nadella-cyber-ai-permanent-tax": 0.7,
+   "wapo-schumer-warren-nvidia-13b-deal": 0.9,
+   "bbg-amazon-nvidia-energy-experts-hiring": 0.1,
+   "koreaherald-ai-forged-sick-notes": 0.3,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.1,
+   "ap-nadella-cyber-ai-permanent-tax": 0.5,
    "koreaherald-chip-exports-237pct-december": 0.2,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 0.9,
-   "bi-badminton-robot-thrashes-shi-yuqi": 3.2,
-   "bbg-china-silicon-curtain-warning": 0.4,
-   "fortune-australia-ai-agent-swarms-cyber": 5.7,
-   "row-openai-lebanon-teen-suicide-suit": 1.7,
-   "defensenews-genai-mil-376m-prompts-unclear": 0.9,
-   "openai-voyager-gpt-ada-select-few": 20.6,
-   "axios-openai-anthropic-unreleased-model-deals": 0.9,
-   "scmp-deepseek-to-charge-app-users": 1.1,
-   "bi-google-ai-broke-web-contract-post-gone": 10.1,
-   "bbg-xenergy-amazon-12-reactors-vistra": 1.4,
-   "tc-amazon-instinct-agent-after-muse-ban": 1.4,
-   "hill-abf-ad-ban-self-improving-ai": 1.4
+   "bbg-nscale-anthropic-dc-partly-collapsed": 0.6,
+   "bi-badminton-robot-thrashes-shi-yuqi": 2.5,
+   "bbg-china-silicon-curtain-warning": 0.2,
+   "fortune-australia-ai-agent-swarms-cyber": 4.3,
+   "row-openai-lebanon-teen-suicide-suit": 1.2,
+   "defensenews-genai-mil-376m-prompts-unclear": 0.6,
+   "openai-voyager-gpt-ada-select-few": 16.8,
+   "openai-gpt-ada-physics-preprints": 0.9,
+   "axios-openai-anthropic-unreleased-model-deals": 0.2,
+   "scmp-deepseek-to-charge-app-users": 0.8,
+   "bi-google-ai-broke-web-contract-post-gone": 7.9,
+   "bbg-xenergy-amazon-12-reactors-vistra": 1.0,
+   "tc-amazon-instinct-agent-after-muse-ban": 1.0,
+   "hill-abf-ad-ban-self-improving-ai": 1.0,
+   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 8.7,
+   "jfrog-5000-malicious-agent-skills-infostealer": 8.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-14T16:13:19Z",
-    "s": 57
-   },
    {
     "t": "2026-12-14T17:14:25Z",
     "s": 66
@@ -1361,19 +1381,19 @@
    {
     "t": "2026-12-21T15:14:21Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-21T16:14:11Z",
+    "s": 71
    }
   ],
-  "at": "2026-12-21T15:14:21Z",
+  "at": "2026-12-21T16:14:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 22,
+   "delta": 23,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-14T16:13:19Z",
-     "s": 57
-    },
     {
      "t": "2026-12-14T17:14:25Z",
      "s": 66
@@ -2041,83 +2061,95 @@
     {
      "t": "2026-12-21T15:14:21Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-21T16:14:11Z",
+     "s": 71
     }
    ],
    "drivers": [
     {
-     "d": 21,
+     "d": 17,
      "id": "openai-voyager-gpt-ada-select-few",
      "text": "OpenAI's newest AI, GPT-Ada, is for a select few"
     },
     {
-     "d": 10,
-     "id": "bi-google-ai-broke-web-contract-post-gone",
-     "text": "Google said AI broke the web's deal. Then the post vanished"
+     "d": 9,
+     "id": "cnbc-anthropic-plunges-10pct-nasdaq100-debut",
+     "text": "Anthropic drops nearly 10% on its first Nasdaq-100 day"
     },
     {
-     "d": -9,
+     "d": -3,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "ap-nadella-cyber-ai-permanent-tax": -0.2,
-   "axios-openai-anthropic-unreleased-model-deals": -0.3,
-   "bbg-china-silicon-curtain-warning": -0.1,
+   "axios-openai-anthropic-unreleased-model-deals": -0.7,
+   "bbg-amazon-nvidia-energy-experts-hiring": -0.1,
+   "bbg-china-silicon-curtain-warning": -0.2,
    "bbg-nscale-anthropic-dc-partly-collapsed": -0.3,
-   "bbg-xenergy-amazon-12-reactors-vistra": 1.4,
-   "bi-badminton-robot-thrashes-shi-yuqi": -0.8,
-   "bi-google-ai-broke-web-contract-post-gone": 10.1,
-   "defensenews-genai-mil-376m-prompts-unclear": -0.4,
-   "fortune-australia-ai-agent-swarms-cyber": -1.3,
-   "hill-abf-ad-ban-self-improving-ai": 1.4,
+   "bbg-xenergy-amazon-12-reactors-vistra": -0.4,
+   "bi-badminton-robot-thrashes-shi-yuqi": -0.7,
+   "bi-google-ai-broke-web-contract-post-gone": -2.2,
+   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 8.7,
+   "defensenews-genai-mil-376m-prompts-unclear": -0.3,
+   "fortune-australia-ai-agent-swarms-cyber": -1.4,
+   "hill-abf-ad-ban-self-improving-ai": -0.4,
+   "jfrog-5000-malicious-agent-skills-infostealer": 8.7,
    "koeck-gemini-chat-titles-live-feed": -0.2,
-   "koreaherald-ai-forged-sick-notes": -0.2,
-   "koreaherald-chip-exports-237pct-december": -0.1,
-   "openai-eim1-agents-wedding-daughter-halt": -0.6,
-   "openai-voyager-gpt-ada-select-few": -3.4,
-   "row-openai-lebanon-teen-suicide-suit": -0.7,
-   "scmp-deepseek-to-charge-app-users": -0.5,
-   "tc-amazon-instinct-agent-after-muse-ban": 1.4,
+   "koreaherald-ai-forged-sick-notes": -0.1,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.1,
+   "openai-eim1-agents-wedding-daughter-halt": -0.5,
+   "openai-gpt-ada-physics-preprints": 0.9,
+   "openai-voyager-gpt-ada-select-few": -3.8,
+   "row-openai-lebanon-teen-suicide-suit": -0.5,
+   "scmp-deepseek-to-charge-app-users": -0.3,
+   "tc-amazon-instinct-agent-after-muse-ban": -0.4,
+   "tc-india-astrology-apps-overtake-dating": -0.1,
    "wapo-schumer-warren-nvidia-13b-deal": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-nadella-cyber-ai-permanent-tax": 0.7,
-   "axios-openai-anthropic-unreleased-model-deals": 0.9,
-   "bbg-amazon-nvidia-energy-experts-hiring": 0.2,
-   "bbg-china-silicon-curtain-warning": 0.4,
-   "bbg-christy-walton-ai-fears-humanity": -4.6,
-   "bbg-nscale-anthropic-dc-partly-collapsed": 0.9,
-   "bbg-senate-passes-chip-export-controls": -1.9,
-   "bbg-xenergy-amazon-12-reactors-vistra": 1.4,
-   "bi-badminton-robot-thrashes-shi-yuqi": 3.2,
-   "bi-google-ai-broke-web-contract-post-gone": 10.1,
-   "cnbc-gta6-leaked-pc-claude": -0.3,
-   "defensenews-genai-mil-376m-prompts-unclear": 0.9,
-   "fortune-australia-ai-agent-swarms-cyber": 5.7,
-   "fortune-central-banks-cash-ai-cyberattacks": -1.9,
-   "ft-openai-lenders-stricter-terms": -1.2,
-   "hill-abf-ad-ban-self-improving-ai": 1.4,
-   "koeck-gemini-chat-titles-live-feed": 0.9,
-   "koreaherald-ai-forged-sick-notes": 0.4,
+   "ap-nadella-cyber-ai-permanent-tax": 0.5,
+   "axios-huang-tacit-dig-anthropic-research-block": -2.3,
+   "axios-openai-anthropic-unreleased-model-deals": 0.2,
+   "bbg-amazon-nvidia-energy-experts-hiring": 0.1,
+   "bbg-china-silicon-curtain-warning": 0.2,
+   "bbg-christy-walton-ai-fears-humanity": -3.5,
+   "bbg-nscale-anthropic-dc-partly-collapsed": 0.6,
+   "bbg-senate-passes-chip-export-controls": -1.5,
+   "bbg-xenergy-amazon-12-reactors-vistra": 1.0,
+   "bi-badminton-robot-thrashes-shi-yuqi": 2.5,
+   "bi-google-ai-broke-web-contract-post-gone": 7.9,
+   "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 8.7,
+   "defensenews-genai-mil-376m-prompts-unclear": 0.6,
+   "fortune-australia-ai-agent-swarms-cyber": 4.3,
+   "fortune-central-banks-cash-ai-cyberattacks": -1.6,
+   "ft-openai-lenders-stricter-terms": -0.9,
+   "hill-abf-ad-ban-self-improving-ai": 1.0,
+   "jfrog-5000-malicious-agent-skills-infostealer": 8.7,
+   "koeck-gemini-chat-titles-live-feed": 0.7,
+   "koreaherald-ai-forged-sick-notes": 0.3,
    "koreaherald-chip-exports-237pct-december": 0.2,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.2,
-   "koreaherald-sk-chey-trillion-ai-bet": -0.2,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": 0.1,
+   "koreaherald-sk-chey-trillion-ai-bet": -0.1,
    "nbc-schumer-chalamet-100-percent-correct": 0.1,
-   "openai-bsd-rank-conjecture-claim": -3.9,
-   "openai-codex-oversight-51-percent": -1.7,
-   "openai-eim1-agents-wedding-daughter-halt": 2.3,
-   "openai-voyager-gpt-ada-select-few": 20.6,
-   "row-openai-lebanon-teen-suicide-suit": 1.7,
-   "sbs-home-affairs-portals-offline-cyber": -0.6,
-   "scmp-deepseek-to-charge-app-users": 1.1,
-   "tc-amazon-instinct-agent-after-muse-ban": 1.4,
-   "tc-india-astrology-apps-overtake-dating": 0.1,
-   "variety-chalamet-snl-anti-ai-speech": -0.3,
-   "wapo-poll-americans-fear-ai-crisis": -2.9,
-   "wapo-schumer-warren-nvidia-13b-deal": 1.4
+   "openai-bsd-rank-conjecture-claim": -3.3,
+   "openai-codex-oversight-51-percent": -1.5,
+   "openai-eim1-agents-wedding-daughter-halt": 1.8,
+   "openai-gpt-ada-physics-preprints": 0.9,
+   "openai-voyager-gpt-ada-select-few": 16.8,
+   "row-openai-lebanon-teen-suicide-suit": 1.2,
+   "sbs-home-affairs-portals-offline-cyber": -0.4,
+   "scmp-deepseek-to-charge-app-users": 0.8,
+   "tc-amazon-instinct-agent-after-muse-ban": 1.0,
+   "tc-casado-grokbot-runs-his-house": -7.0,
+   "variety-chalamet-snl-anti-ai-speech": -0.2,
+   "wapo-poll-americans-fear-ai-crisis": -2.2,
+   "wapo-schumer-warren-nvidia-13b-deal": 0.9
   }
  },
  "state": {
@@ -2154,51 +2186,51 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 18",
+   "asOf": "11:15 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 141.22,
-     "chg": 2.5
+     "price": 141.86,
+     "chg": 0.45
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 155.07,
-     "chg": 12.78
+     "price": 140.0,
+     "chg": -9.72
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 142.52,
-     "chg": 0.72
+     "price": 139.09,
+     "chg": -2.4
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 55.51,
-     "chg": 7.56
+     "price": 54.54,
+     "chg": -1.75
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 106.17,
-     "chg": 3.74
+     "price": 100.33,
+     "chg": -5.5
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 204.26,
-     "chg": 4.86
+     "price": 205.7,
+     "chg": 0.7
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24888.18,
-     "chg": 1.92
+     "price": 24975.51,
+     "chg": 0.35
     }
    ]
   },
@@ -2268,21 +2300,21 @@
    ]
   },
   "crypto": {
-   "asOf": "09:15 ET",
+   "asOf": "11:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45019.0,
-     "chg": -3.26
+     "price": 45133.0,
+     "chg": -2.88
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1485.49,
-     "chg": -3.55
+     "price": 1477.46,
+     "chg": -3.77
     }
    ]
   },
@@ -2390,14 +2422,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "09:15 ET",
+   "asOf": "11:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 32,
-     "chg": 4,
+     "chg": 7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 465442
@@ -2416,8 +2448,8 @@
      "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
      "q": "Next Claude Opus (5.6+) released by...?",
      "lead": "Jan 31",
-     "p": 93,
-     "chg": 1,
+     "p": 96,
+     "chg": 5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
      "v24": 42722
@@ -2436,5 +2468,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-21T16:18:00Z"
+ "next": "2026-12-21T17:18:00Z"
 }
