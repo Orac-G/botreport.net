@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,8 @@ Updated Monday, December 21, 2026, 01:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE WORLD'... and wants cyber AI priced by COMPUTE, not tokens](https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074) (AP)
+- [Korea's CHIP EXPORTS jump 237% in 20 days to $39 BILLION... nearly HALF of everything the country sold abroad](https://www.koreaherald.com/article/10976238) (Korea Herald)
 - [Memory crunch: SAMSUNG and SK HYNIX set to lift chip spending about 60% to some $90 BILLION... as DRAM sales head for $1 TRILLION](https://www.koreaherald.com/article/10976134) (Korea Herald)
 - [Zvi Mowshowitz: Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](https://thezvi.substack.com/p/lack-of-observed-active-damage-from) (Zvi Mowshowitz · Opinion)
 - [Sick day, by algorithm: Korean pupils used AI to FORGE 701 school absence papers this year... 24 TIMES last year](https://www.koreaherald.com/article/10975988) (Korea Herald)
@@ -56,15 +58,15 @@ Updated Monday, December 21, 2026, 01:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **43/100, Uneasy (level 3 of 5), down 3 in 24 hours.**
+How nervous should humanity be about AI today? **46/100, Uneasy (level 3 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- OpenAI shuts down AI whose agents planned a wedding (+18)
-- Korean pupils used AI to forge 701 sick notes this year (+5)
-- Older stories cooling off (-26)
+- OpenAI shuts down AI whose agents planned a wedding (+16)
+- Nadella: AI cyber pricing a 'permanent tax on the world' (+6)
+- Older stories cooling off (-20)
 
-Last 24 hours: 46 at 01:13 ET, 38 at 04:12 ET, 39 at 07:14 ET, 44 at 10:14 ET, 37 at 13:15 ET, 40 at 16:13 ET, 53 at 19:14 ET, 45 at 22:14 ET, 43 at 01:13 ET.
+Last 24 hours: 36 at 05:13 ET, 41 at 08:13 ET, 48 at 11:14 ET, 36 at 14:15 ET, 38 at 17:12 ET, 52 at 20:13 ET, 42 at 23:13 ET, 46 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
