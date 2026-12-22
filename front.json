@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-22T20:15:45Z",
- "nextUpdate": "2026-12-22T21:18:00Z",
+ "updated": "2026-12-22T21:16:02Z",
+ "nextUpdate": "2026-12-22T22:18:00Z",
  "lead": [
   {
    "headline": "S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN: S&P lowered Nvidia one notch to AA- from AA, saying 'potential export-control violations and ongoing investigations pose downside credit risks'; the outlook stays negative, the shares fell 4.7% and the cost of insuring its debt jumped",
@@ -45,6 +45,35 @@
   }
  ],
  "stories": [
+  {
+   "headline": "NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...",
+   "source": "New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "found": "2026-12-22T21:11:00Z",
+   "section": "military"
+  },
+  {
+   "headline": "Fears GROW that Trump may VETO the AI chip crackdown... or quietly kill it with a POCKET VETO",
+   "source": "Semafor",
+   "url": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
+   "found": "2026-12-22T21:11:00Z",
+   "section": "politics"
+  },
+  {
+   "headline": "Anthropic quietly posts 222 cryptography notes signed 'BY CLAUDE'... one warns a BITCOIN quantum-upgrade design could let one party FREEZE another's funds",
+   "source": "Anthropic (GitHub)",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "found": "2026-12-22T21:11:00Z",
+   "section": "tech",
+   "label": "Preprint"
+  },
+  {
+   "headline": "Lionsgate used AI to REDUB 'Michael' after the Jackson biopic's third act was RETOOLED to remove the abuse allegations...",
+   "source": "Variety",
+   "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+   "found": "2026-12-22T21:11:00Z",
+   "section": "quirky"
+  },
   {
    "headline": "Figure's 400 ROBOTS wash dishes NONSTOP... and learn from each other's FAILURES",
    "source": "Figure",
@@ -336,44 +365,11 @@
    "label": "Company claim"
   },
   {
-   "headline": "White House WON'T SAY if Trump will SIGN or VETO the AI chip crackdown...",
-   "source": "Semafor",
-   "url": "https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation",
-   "found": "2026-12-21T21:11:00Z",
-   "section": "politics"
-  },
-  {
    "headline": "Sam Altman reportedly puts $30 MILLION into a compound with a possible DOOMSDAY BUNKER...",
    "source": "The Hill",
    "url": "https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/",
    "found": "2026-12-21T21:11:00Z",
    "section": "quirky"
-  },
-  {
-   "headline": "For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of their volunteer subjects...",
-   "source": "CBS News",
-   "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
-   "found": "2026-12-21T20:11:00Z",
-   "section": "tech",
-   "label": "Preprint"
-  },
-  {
-   "headline": "Anthropic unveils CLAUDE OPUS 5.6 and Sonnet 5.6... with CONTROVERSIAL CURBS on AI research",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "found": "2026-12-21T19:11:00Z",
-   "section": "tech",
-   "hackerNews": {
-    "url": "https://news.ycombinator.com/item?id=51002442",
-    "comments": 343
-   }
-  },
-  {
-   "headline": "Jensen Huang tells Nvidia staff 'I LET YOU DOWN'... vows STRICTER OVERSIGHT after China-spy scandal",
-   "source": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
-   "found": "2026-12-21T19:11:00Z",
-   "section": "business"
   }
  ],
  "quoteOfTheDay": {
@@ -382,58 +378,58 @@
   "url": "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/"
  },
  "skynetOMeter": {
-  "score": 73,
+  "score": 75,
   "outOf": 100,
   "level": 4,
   "levelName": "Feverish",
-  "change": 1,
+  "change": 2,
   "changePeriod": "in 24 hours",
   "movers": [
    {
     "points": 12,
+    "story": "Nvidia chips turned up in Iranian drones that hit US forces"
+   },
+   {
+    "points": 10,
     "story": "Evaluator warns humans can't fully monitor Anthropic's AI"
    },
    {
-    "points": 11,
-    "story": "S&P cuts Nvidia's rating over 'executive oversight'"
-   },
-   {
-    "points": -22,
+    "points": -20,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-21T23:14:25Z",
-    "score": 73
+    "t": "2026-12-22T00:14:21Z",
+    "score": 69
    },
    {
-    "t": "2026-12-22T02:13:38Z",
+    "t": "2026-12-22T03:14:42Z",
+    "score": 62
+   },
+   {
+    "t": "2026-12-22T06:13:23Z",
+    "score": 65
+   },
+   {
+    "t": "2026-12-22T09:14:28Z",
     "score": 64
    },
    {
-    "t": "2026-12-22T05:13:58Z",
-    "score": 58
+    "t": "2026-12-22T12:14:39Z",
+    "score": 69
    },
    {
-    "t": "2026-12-22T08:13:55Z",
-    "score": 67
+    "t": "2026-12-22T15:14:37Z",
+    "score": 72
    },
    {
-    "t": "2026-12-22T11:14:36Z",
-    "score": 70
-   },
-   {
-    "t": "2026-12-22T14:14:31Z",
-    "score": 74
-   },
-   {
-    "t": "2026-12-22T17:15:03Z",
+    "t": "2026-12-22T18:14:10Z",
     "score": 71
    },
    {
-    "t": "2026-12-22T20:15:45Z",
-    "score": 73
+    "t": "2026-12-22T21:16:02Z",
+    "score": 75
    }
   ],
   "question": "How nervous should humanity be about AI today?",

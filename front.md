@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 15:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 16:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,10 @@ Updated Tuesday, December 22, 2026, 15:15 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) (New York Times)
+- [Fears GROW that Trump may VETO the AI chip crackdown... or quietly kill it with a POCKET VETO](https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills) (Semafor)
+- [Anthropic quietly posts 222 cryptography notes signed 'BY CLAUDE'... one warns a BITCOIN quantum-upgrade design could let one party FREEZE another's funds](https://github.com/anthropics/crypto-notes) (Anthropic (GitHub) · Preprint)
+- [Lionsgate used AI to REDUB 'Michael' after the Jackson biopic's third act was RETOOLED to remove the abuse allegations...](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/) (Variety)
 - [Figure's 400 ROBOTS wash dishes NONSTOP... and learn from each other's FAILURES](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) (Figure · Company claim)
 - [Mathematicians to OpenAI: SHOW YOUR RECEIPTS on those giant math claims...](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize) (The Verge)
 - [Grammarly SETTLES with writers who accused its AI of APPROPRIATING THEIR IDENTITIES](https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html) (New York Times)
@@ -57,11 +61,7 @@ Updated Tuesday, December 22, 2026, 15:15 ET. Every headline links to the origin
 - [The White House's new AI JOBS TRACKER finds NO MASS LAYOFFS... but flags young and routine office workers](https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings/) (Fortune)
 - [Congress SENDS Trump the 'STRONGEST' AI chip export controls ever... the House vote: 331 TO 0](https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847) (NBC News)
 - [OpenAI's new GPT-6.2 CYBER chains exploits 'with little human guidance'... and cleared 100% of a REMOTE-HACKING test](https://openai.com/index/introducing-gpt-6-2-cyber/) (OpenAI · Company claim)
-- [White House WON'T SAY if Trump will SIGN or VETO the AI chip crackdown...](https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation) (Semafor)
 - [Sam Altman reportedly puts $30 MILLION into a compound with a possible DOOMSDAY BUNKER...](https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/) (The Hill)
-- [For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of their volunteer subjects...](https://www.cbsnews.com/news/ai-dossier-personal-information-study/) (CBS News · Preprint)
-- [Anthropic unveils CLAUDE OPUS 5.6 and Sonnet 5.6... with CONTROVERSIAL CURBS on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) (The Verge)
-- [Jensen Huang tells Nvidia staff 'I LET YOU DOWN'... vows STRICTER OVERSIGHT after China-spy scandal](https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html) (New York Times)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Tuesday, December 22, 2026, 15:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- Evaluator warns humans can't fully monitor Anthropic's AI (+12)
-- S&P cuts Nvidia's rating over 'executive oversight' (+11)
-- Older stories cooling off (-22)
+- Nvidia chips turned up in Iranian drones that hit US forces (+12)
+- Evaluator warns humans can't fully monitor Anthropic's AI (+10)
+- Older stories cooling off (-20)
 
-Last 24 hours: 73 at 18:14 ET, 64 at 21:13 ET, 58 at 00:13 ET, 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET.
+Last 24 hours: 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
