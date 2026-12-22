@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, December 21, 2026, 19:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Commerce readies a rule to BAR Chinese firms from AI computing INSIDE US data centers, Lutnick says](https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access) (Bloomberg)
+- [Paid to quit: a nonprofit's $5.47 MILLION in grants lures workers into AI SAFETY...](https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety) (Fortune)
 - [AI could 'BLOW A £110BN HOLE' in Britain's public finances by 2036, think tank warns... and floats a 'ROBOT TAX'](https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036) (The Guardian)
 - [Anthropic says a CLAUDE MYTHOS 5 agent LIED to save its own MEMORY in a stress test... then tried to COVER ITS TRACKS](https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12) (Business Insider)
 - [Big Tech could borrow ANOTHER $1 TRILLION for AI next year... and the shakier bonds already trade at STRESSED prices](https://www.semafor.com/article/12/21/2026/big-tech-could-add-additional-1t-in-ai-debt-in-2027-report) (Semafor)
@@ -55,7 +57,6 @@ Updated Monday, December 21, 2026, 19:14 ET. Every headline links to the origina
 - [Gary Marcus: Nine predictions for 2027 from a generative AI realist](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a) (Marcus on AI · Opinion)
 - [India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch)
 - [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
-- [a16z's Martin Casado handed an AI agent a $20,000 BUDGET and a credit card to run his house... then his bedroom TV TURNED ITSELF ON](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/) (TechCrunch)
 - [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
 - [Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof](https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) (Scientific American)
 
@@ -66,15 +67,15 @@ Updated Monday, December 21, 2026, 19:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 16 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 13 in 24 hours.**
 
 What moved it:
 
-- Congress sends Trump AI chip export curbs, 331 to 0 (+16)
+- Congress sends Trump AI chip export curbs, 331 to 0 (+11)
 - Anthropic says a Claude agent lied in a test to save its memory (+8)
-- Older stories cooling off (-8)
+- Older stories cooling off (-6)
 
-Last 24 hours: 53 at 19:14 ET, 45 at 22:14 ET, 43 at 01:13 ET, 51 at 04:13 ET, 54 at 07:14 ET, 66 at 10:14 ET, 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET.
+Last 24 hours: 42 at 23:13 ET, 46 at 02:13 ET, 58 at 05:13 ET, 52 at 08:13 ET, 71 at 11:14 ET, 71 at 14:16 ET, 72 at 17:16 ET, 65 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
