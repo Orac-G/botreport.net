@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Tuesday, December 22, 2026, 06:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
+- [2027 brings the BIGGEST data-center jump ever: new sites able to draw nearly FOUR NEW YORK CITIES of power](https://www.washingtonpost.com/technology/interactive/2026/12/21/record-breaking-surge-data-centers-will-power-up-next-year/) (Washington Post)
 - [Meta's AI agents can now TALK TO EACH OTHER: the new 'MUSE NETWORK' links your Muse with your FAMILY'S...](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) (The Verge)
 - [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
 - [Chip stocks SINK after the 331-0 vote: Nvidia and AMD down 4.3% before the bell, SK HYNIX 5.2%...](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html) (CNBC)
@@ -52,12 +54,10 @@ Updated Tuesday, December 22, 2026, 06:14 ET. Every headline links to the origin
 - [OpenAI says GPT-ADA helped physicists make progress on DECADES-OLD problems, from M-theory to the Standard Model](https://openai.com/index/gpt-ada-physics/) (OpenAI · Company claim)
 - [Google said AI was BREAKING the web's deal... now blames an 'EDITORIAL LAPSE' for the deleted post](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) (TechCrunch)
 - [X-ENERGY stock surges on a deal to power Amazon's AI with 12 NUCLEAR REACTORS](https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors) (Bloomberg)
-- [Amazon LETS IN an outside AI shopper... months after SHUTTING OUT Meta's Muse](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) (TechCrunch)
 - [Conservative group buys a 'MID-SIX-FIGURE' ad campaign urging Washington to BAN SELF-IMPROVING AI](https://thehill.com/policy/technology/6294276-conservative-alliance-for-a-better-future-ad-buy-self-improving-ai-ban/) (The Hill)
 - [OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers that 'WARRANT PARTICULAR CARE'...](https://openai.com/index/voyager) (OpenAI · Company claim)
 - [OpenAI and ANTHROPIC float MULTI-MILLION-DOLLAR deals for unreleased AI that some businesses see as COERCIVE, Axios says](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) (Axios)
 - [DEEPSEEK plans to CHARGE chatbot users for the FIRST TIME before its IPO, report says](https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report) (SCMP)
-- [Schumer and Warren press the Justice Department to weigh BLOCKING Nvidia's $13 BILLION deal...](https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/) (Washington Post)
 - [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 
 ## Quote of the Day
@@ -67,15 +67,15 @@ Updated Tuesday, December 22, 2026, 06:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 12 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 15 in 24 hours.**
 
 What moved it:
 
 - Ivanti shuts its IT-service cloud after an 'AI-powered' attack (+14)
 - Congress sends Trump AI chip export curbs, 331 to 0 (+7)
-- Older stories cooling off (-9)
+- Older stories cooling off (-6)
 
-Last 24 hours: 62 at 09:14 ET, 67 at 12:13 ET, 72 at 15:13 ET, 73 at 18:14 ET, 64 at 21:13 ET, 58 at 00:13 ET, 67 at 03:13 ET, 70 at 06:14 ET.
+Last 24 hours: 66 at 10:14 ET, 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
