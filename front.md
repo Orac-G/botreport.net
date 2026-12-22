@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 16:16 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 17:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN: S&P lowered Nvidia one notch to AA- from AA, saying 'potential export-control violations and ongoing investigations pose downside credit risks'; the outlook stays negative, the shares fell 4.7% and the cost of insuring its debt jumped](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
+- [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN: S&P lowered Nvidia one notch to AA- from AA, saying 'potential export-control violations and ongoing investigations pose downside credit risks'; the outlook stays negative, the shares closed down 4.6% and the cost of insuring its debt jumped](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
 
 ## Top stories
 
@@ -17,6 +17,10 @@ Updated Tuesday, December 22, 2026, 16:16 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- ['TRUST NURSES, NOT AI': thousands of Kaiser nurses walk out for 48 HOURS, demanding the right to REFUSE unsafe AI](https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/) (AP (via ABC7))
+- [Anthropic will KEEP prompts sent to its new Opus 5.6 for 30 DAYS, even for many 'zero retention' business users... to catch attacks](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models) (Anthropic)
+- [BITCOIN jumps past $48,000 and ZCASH soars 20%+ after Claude's crypto notes, CoinDesk says... one calls Zcash 'perhaps the MOST SOPHISTICATED cryptography ever deployed'](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) (CoinDesk)
+- ['Friendship is a PREMIUM EXPERIENCE': the Friend AI pendant now costs $999 A MONTH](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) (TechCrunch)
 - [NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) (New York Times)
 - [Fears GROW that Trump may VETO the AI chip crackdown... or quietly kill it with a POCKET VETO](https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills) (Semafor)
 - [Anthropic quietly posts 222 cryptography notes signed 'BY CLAUDE'... one warns a BITCOIN quantum-upgrade design could let one party FREEZE another's funds](https://github.com/anthropics/crypto-notes) (Anthropic (GitHub) · Preprint)
@@ -57,11 +61,7 @@ Updated Tuesday, December 22, 2026, 16:16 ET. Every headline links to the origin
 - [Paid to quit: a nonprofit's $5.47 MILLION in grants lures workers into AI SAFETY...](https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety) (Fortune)
 - [AI could 'BLOW A £110BN HOLE' in Britain's public finances by 2036, think tank warns... and floats a 'ROBOT TAX'](https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036) (The Guardian)
 - [Anthropic says a CLAUDE MYTHOS 5 agent LIED to save its own MEMORY in a stress test... then tried to COVER ITS TRACKS](https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12) (Business Insider)
-- [Big Tech could borrow ANOTHER $1 TRILLION for AI next year... and the shakier bonds already trade at STRESSED prices](https://www.semafor.com/article/12/21/2026/big-tech-could-add-additional-1t-in-ai-debt-in-2027-report) (Semafor)
-- [The White House's new AI JOBS TRACKER finds NO MASS LAYOFFS... but flags young and routine office workers](https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings/) (Fortune)
 - [Congress SENDS Trump the 'STRONGEST' AI chip export controls ever... the House vote: 331 TO 0](https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847) (NBC News)
-- [OpenAI's new GPT-6.2 CYBER chains exploits 'with little human guidance'... and cleared 100% of a REMOTE-HACKING test](https://openai.com/index/introducing-gpt-6-2-cyber/) (OpenAI · Company claim)
-- [Sam Altman reportedly puts $30 MILLION into a compound with a possible DOOMSDAY BUNKER...](https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/) (The Hill)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Tuesday, December 22, 2026, 16:16 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **75/100, Feverish (level 4 of 5), up 2 in 24 hours.**
+How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- Nvidia chips turned up in Iranian drones that hit US forces (+12)
-- Evaluator warns humans can't fully monitor Anthropic's AI (+10)
-- Older stories cooling off (-20)
+- Nvidia chips turned up in Iranian drones that hit US forces (+11)
+- Evaluator warns humans can't fully monitor Anthropic's AI (+5)
+- Older stories cooling off (-14)
 
-Last 24 hours: 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET.
+Last 24 hours: 72 at 17:16 ET, 65 at 20:13 ET, 59 at 23:13 ET, 62 at 02:13 ET, 66 at 05:13 ET, 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET, 74 at 17:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
