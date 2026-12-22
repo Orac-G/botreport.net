@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:13:56Z",
+ "updated": "2026-12-22T01:16:26Z",
  "stories": [
   {
    "id": "nbc-congress-clears-chip-export-bill-331-0",
@@ -630,19 +630,6 @@
    "col": 1
   },
   {
-   "id": "op-gary-marcus-12210115",
-   "cat": "tech",
-   "h": "Gary Marcus: Nine predictions for 2027 from a generative AI realist",
-   "src": "Marcus on AI",
-   "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
-   "t": "2026-12-21T01:15:20Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "added": "2026-12-21T02:13:43Z",
-   "tldr": "Gary Marcus argues that generative AI remains overhyped, that AGI has not arrived and that progress needs a mix of techniques rather than scale alone. He says his 2026 predictions mostly came true and offers nine more for 2027."
-  },
-  {
    "id": "op-zvi-mowshowitz-12210515",
    "cat": "tech",
    "h": "Zvi Mowshowitz: Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
@@ -666,6 +653,18 @@
    "col": 2,
    "card": "376 million Pentagon prompts, little sign they helped",
    "added": "2026-12-21T13:13:24Z"
+  },
+  {
+   "id": "op-simon-willison-12220116",
+   "cat": "tech",
+   "h": "Simon Willison: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "src": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "t": "2026-12-22T01:16:06Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 1,
+   "added": "2026-12-22T01:16:27Z"
   }
  ],
  "quote": {
@@ -2318,21 +2317,21 @@
    ]
   },
   "crypto": {
-   "asOf": "19:26 ET",
+   "asOf": "20:02 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44970.0,
-     "chg": -2.67
+     "price": 44914.0,
+     "chg": -2.28
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1483.39,
-     "chg": -3.19
+     "price": 1481.48,
+     "chg": -2.64
     }
    ]
   },
@@ -2440,37 +2439,27 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "15:14 ET",
+   "asOf": "20:02 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 25,
-     "chg": -2,
+     "p": 30,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 420184
-    },
-    {
-     "key": "pm:next-claude-opus-released-byptptpt-20260923144500000",
-     "q": "Next Claude Opus (5.6+) released by...?",
-     "lead": "Dec 31",
-     "p": ">99",
-     "chg": 39,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
-     "v24": 151080
+     "v24": 412672
     },
     {
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 74,
-     "chg": 3,
+     "p": 70,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-     "v24": 35922
+     "v24": 112182
     },
     {
      "key": "pm:etched-deal-with-a-major-ai-lab-announced-before-2028",
@@ -2480,7 +2469,17 @@
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/etched-deal-with-a-major-ai-lab-announced-before-2028",
-     "v24": 32723
+     "v24": 32722
+    },
+    {
+     "key": "ks:KXAIMILLENNIUM-29",
+     "q": "When will an AI lab solve another Millennium Prize Problem?",
+     "lead": "Before 2029",
+     "p": 99,
+     "chg": 0,
+     "src": "Kalshi",
+     "url": "https://kalshi.com/markets/kxaimillennium",
+     "v24": 30413
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
