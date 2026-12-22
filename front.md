@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 03:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Tuesday, December 22, 2026, 03:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Nvidia's China opening goes to INTEL: pledges for 2 MILLION AI chips from ByteDance, Alibaba and Tencent, sources say](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters) (SCMP)
+- [SAP moves to buy French AI startup PIGMENT for about $3 BILLION, a source says](https://cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) (CNBC)
 - [Von der Leyen: the EU 'REGRETS' Congress's chip crackdown... and urges Washington to find 'common ground' before it bites](https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink) (Euronews)
 - [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
 - [Hacks on UK FINANCE hit a RECORD in November, more than FIVE TIMES the monthly average... as AI fuels 'relentless' attacks, FT reports](https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769) (Financial Times)
@@ -57,7 +59,6 @@ Updated Tuesday, December 22, 2026, 03:14 ET. Every headline links to the origin
 - [Schumer and Warren press the Justice Department to weigh BLOCKING Nvidia's $13 BILLION deal...](https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/) (Washington Post)
 - [China warns the US against raising a 'SILICON CURTAIN' over AI... as Washington nears some of its TOUGHEST-EVER chip curbs](https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls) (Bloomberg)
 - [A Chinese badminton ROBOT thrashed a world champion 21-4... then he says he FIGURED OUT its weakness](https://www.businessinsider.com/chinese-badminton-robot-yulong-one-beat-world-champ-shi-yuqi-2026-12) (Business Insider)
-- [Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE WORLD'...](https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074) (AP)
 - [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 
 ## Quote of the Day
@@ -67,15 +68,15 @@ Updated Tuesday, December 22, 2026, 03:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 14 in 24 hours.**
+How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 13 in 24 hours.**
 
 What moved it:
 
 - DeepSeek's open AI beats rivals at hacking, for 23 cents (+15)
-- FT: Anthropic expects self-upgrading AI within six months (+11)
-- Older stories cooling off (-12)
+- Congress sends Trump AI chip export curbs, 331 to 0 (+8)
+- Older stories cooling off (-10)
 
-Last 24 hours: 53 at 03:14 ET, 58 at 06:13 ET, 62 at 09:14 ET, 67 at 12:13 ET, 72 at 15:13 ET, 73 at 18:14 ET, 64 at 21:13 ET, 58 at 00:13 ET, 67 at 03:13 ET.
+Last 24 hours: 54 at 07:14 ET, 66 at 10:14 ET, 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET, 64 at 04:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
