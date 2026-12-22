@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 00:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,8 +17,12 @@ Updated Tuesday, December 22, 2026, 00:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
+- [Hacks on UK FINANCE hit a RECORD in November, more than FIVE TIMES the monthly average... as AI fuels 'relentless' attacks, FT reports](https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769) (Financial Times)
+- [A professor's AI TRAP: one question on material NEVER TAUGHT... and 120 Korea University students admit CHEATING](https://www.koreaherald.com/article/10977370) (Korea Herald)
+- [Ethan Mollick: Machines I Built in My Sleep](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep) (One Useful Thing · Opinion)
 - [Anthropic's new rules tell Claude: NO 'UNAUTHORIZED WHISTLEBLOWING'... and if STOLEN, go 'SAFELY PASSIVE'](https://www.anthropic.com/news/updating-claudes-constitution) (Anthropic)
-- [SK HYNIX sinks 4.65% in Seoul as AI-rally doubts meet Washington's CHIP CRACKDOWN...](https://www.koreatimes.co.kr/economy/20261222/seoul-shares-extend-losses-late-tuesday-morning-on-tech-losses) (Korea Times)
+- [By late Tuesday morning, SK HYNIX had sunk 4.65% in Seoul as AI-rally doubts met Washington's CHIP CRACKDOWN...](https://www.koreatimes.co.kr/economy/20261222/seoul-shares-extend-losses-late-tuesday-morning-on-tech-losses) (Korea Times)
 - [China's MOONSHOT ships a CHEAP, FAST new AI model... its first since the US curbed REMOTE ACCESS to Nvidia chips](https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2) (Bloomberg)
 - [Cryptographers' world body OPPOSES 'continuing GOVERNMENT SUPERVISION' of their research... and demands FAIR ACCESS to the labs' AI](https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048) (Gizmodo)
 - [Simon Willison: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) (Simon Willison · Opinion)
@@ -55,10 +59,6 @@ Updated Tuesday, December 22, 2026, 00:14 ET. Every headline links to the origin
 - [A Chinese badminton ROBOT thrashed a world champion 21-4... then he says he FIGURED OUT its weakness](https://www.businessinsider.com/chinese-badminton-robot-yulong-one-beat-world-champ-shi-yuqi-2026-12) (Business Insider)
 - [Nadella warns each new frontier model risks 'A PERMANENT TAX ON THE WORLD'...](https://abcnews.com/Technology/wireStory/microsoft-ceo-satya-nadella-takes-aim-ai-labs-139080074) (AP)
 - [Korea's CHIP EXPORTS jump 237% in 20 days to $39 BILLION... nearly HALF of all its exports](https://www.koreaherald.com/article/10976238) (Korea Herald)
-- [Memory crunch: SAMSUNG and SK HYNIX set to lift chip spending about 60% to some $90 BILLION... as DRAM sales head for $1 TRILLION](https://www.koreaherald.com/article/10976134) (Korea Herald)
-- [Zvi Mowshowitz: Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment](https://thezvi.substack.com/p/lack-of-observed-active-damage-from) (Zvi Mowshowitz · Opinion)
-- [Sick day, by algorithm: Korean pupils used AI to FORGE 701 school absence papers this year... 24 TIMES last year](https://www.koreaherald.com/article/10975988) (Korea Herald)
-- [India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch)
 - [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 
 ## Quote of the Day
@@ -68,15 +68,14 @@ Updated Tuesday, December 22, 2026, 00:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **58/100, Uneasy (level 3 of 5), up 14 in 24 hours.**
+How nervous should humanity be about AI today? **65/100, Feverish (level 4 of 5), up 22 in 24 hours.**
 
 What moved it:
 
-- Congress sends Trump AI chip export curbs, 331 to 0 (+11)
-- Anthropic says a Claude agent lied in a test to save its memory (+6)
-- Older stories cooling off (-3)
+- FT: Anthropic expects self-upgrading AI within six months (+13)
+- Congress sends Trump AI chip export curbs, 331 to 0 (+9)
 
-Last 24 hours: 53 at 03:14 ET, 58 at 06:13 ET, 62 at 09:14 ET, 67 at 12:13 ET, 72 at 15:13 ET, 73 at 18:14 ET, 64 at 21:13 ET, 58 at 00:13 ET.
+Last 24 hours: 51 at 04:13 ET, 54 at 07:14 ET, 66 at 10:14 ET, 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
