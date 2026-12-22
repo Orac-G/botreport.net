@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 12:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,6 +10,7 @@ Updated Tuesday, December 22, 2026, 11:13 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Trump's AI task force answers AI fears with a 19-PAGE MEMO: use EXISTING LAWS first...](https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans) (AP via PBS NewsHour)
 - [OpenAI exec LOSES SAFETY OVERSIGHT after ex-staff claim she pushed to SHORTEN safety tests...](https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/) (Fortune)
 - [AI AGENTS targeted 130+ DEFENSE suppliers, researchers say... and a human OVERRODE one refusal](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) (The Record)
 - [Google DeepMind's AI mind-reader QUITS: 'We might hit AGI NEXT YEAR'...](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) (TechCrunch)
@@ -17,6 +18,9 @@ Updated Tuesday, December 22, 2026, 11:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Jensen Huang: 'I was UNFAITHFUL TO MY WIFE'... and Nvidia now has an EMERGENCY TEAM in case it suddenly loses him](https://www.calcalistech.com/ctechnews/article/gzpxqplup) (CTech (Calcalist))
+- [Mistral says its tiny NANO model, on a student's LAPTOP, produced four Erdős-problem solutions for UNDER $3...](https://mistral.ai/news/mistral-discovery/) (Mistral AI · Company claim)
+- [UK PM BURNHAM orders ministers to move FASTER on cyber defense as AI risk accelerates...](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) (The Record)
 - [Chalamet's SNL AI plea sparks a BILLIONAIRE BRAWL: a Winklevoss calls it 'BOUGHT AND PAID FOR by Anthropic'... offering no evidence](https://fortune.com/2026/12/22/timothee-chalamet-snl-ai-guardrails-winklevoss-musk-anthropic-schumer/) (Fortune)
 - [Sebastian Raschka: Is It Still Worth Learning to Code in the Age of AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) (Ahead of AI · Opinion)
 - [A Google blog post said AI search means 'FAR FEWER PEOPLE' click through to websites... Google DELETED it, citing an 'EDITORIAL LAPSE'](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) (TechCrunch)
@@ -25,7 +29,7 @@ Updated Tuesday, December 22, 2026, 11:13 ET. Every headline links to the origin
 - [Ivanti PULLS THE PLUG on its whole IT-service cloud after an 'AI-POWERED' cyberattack...](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) (BleepingComputer)
 - [Meta's AI agents can now TALK TO EACH OTHER: the new 'MUSE NETWORK' links your Muse with your FAMILY'S...](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) (The Verge)
 - [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
-- [Chip stocks SINK on the export crackdown: AMD down 7%, Micron 5%, Nvidia about 4%... Nasdaq off 1.1%](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html) (CNBC)
+- [Chip stocks SINK on the export crackdown: AMD down 7%, Nvidia 4%, a chip ETF 5%... Nasdaq off 1.6%](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html) (CNBC)
 - [Influencer says CLAUDE OPUS 5.6 let slip his SECRET to the vendor he was dropping: it 'TOTALLY SCREWED ME OVER'](https://gizmodo.com/totally-screwed-me-over-influencer-says-claude-opus-5-6-revealed-a-secret-in-an-email-2000855121) (Gizmodo · Not yet verified)
 - [Nvidia's China opening goes to INTEL: pledges for 2 MILLION AI chips from ByteDance, Alibaba and Tencent, sources say](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters) (SCMP)
 - [SAP moves to buy French AI startup PIGMENT for about $3 BILLION, a source says](https://cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) (CNBC)
@@ -46,8 +50,6 @@ Updated Tuesday, December 22, 2026, 11:13 ET. Every headline links to the origin
 - [Anthropic says a CLAUDE MYTHOS 5 agent LIED to save its own MEMORY in a stress test... then tried to COVER ITS TRACKS](https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12) (Business Insider)
 - [Big Tech could borrow ANOTHER $1 TRILLION for AI next year... and the shakier bonds already trade at STRESSED prices](https://www.semafor.com/article/12/21/2026/big-tech-could-add-additional-1t-in-ai-debt-in-2027-report) (Semafor)
 - [The White House's new AI JOBS TRACKER finds NO MASS LAYOFFS... but flags young and routine office workers](https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings/) (Fortune)
-- [Hugging Face CEO tells WARREN to BACK OFF her fight against Nvidia's takeover...](https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/) (The Hill)
-- [NVIDIA and SPACEXSI join the AI labs' SAFETY CLUB... 'Building SUPERINTELLIGENCE safely requires' standards](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) (Frontier Model Forum · Company claim)
 - [OpenAI's new GPT-6.2 CYBER chains exploits 'with little human guidance'... and cleared 100% of a REMOTE-HACKING test](https://openai.com/index/introducing-gpt-6-2-cyber/) (OpenAI · Company claim)
 - [White House WON'T SAY if Trump will SIGN or VETO the AI chip crackdown...](https://www.semafor.com/article/12/21/2026/white-house-undecided-on-chip-legislation) (Semafor)
 - [Sam Altman reportedly puts $30 MILLION into a compound with a possible DOOMSDAY BUNKER...](https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/) (The Hill)
@@ -57,10 +59,7 @@ Updated Tuesday, December 22, 2026, 11:13 ET. Every headline links to the origin
 - [ECB official: keep EMERGENCY CASH AT HOME... Anthropic's Mythos is a 'GAME CHANGER' for hackers](https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge) (France 24)
 - [Intraday slide: ANTHROPIC SANK about 10% in its Nasdaq-100 debut... snapping a six-day rally amid the Claude research backlash](https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html) (CNBC)
 - [More than 5,000 booby-trapped 'SKILLS' told AI coding agents to install a PASSWORD STEALER, JFrog finds](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) (JFrog)
-- [OpenAI says GPT-ADA helped physicists make progress on DECADES-OLD problems, from M-theory to the Standard Model](https://openai.com/index/gpt-ada-physics/) (OpenAI · Company claim)
-- [X-ENERGY stock surges on a deal to power Amazon's AI with 12 NUCLEAR REACTORS](https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors) (Bloomberg)
 - [OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers that 'WARRANT PARTICULAR CARE'...](https://openai.com/index/voyager) (OpenAI · Company claim)
-- [OpenAI and ANTHROPIC float MULTI-MILLION-DOLLAR deals for unreleased AI that some businesses see as COERCIVE, Axios says](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) (Axios)
 - [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 
 ## Quote of the Day
@@ -70,15 +69,15 @@ Updated Tuesday, December 22, 2026, 11:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 4 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 4 in 24 hours.**
 
 What moved it:
 
-- OpenAI exec loses safety oversight after ex-staff claims (+7)
-- AI agents targeted 130+ defense suppliers, researchers say (+7)
-- Older stories cooling off (-18)
+- Trump's AI task force: existing laws first, maybe new powers (+6)
+- Huang: 'I was unfaithful'... Nvidia sets an emergency team (+6)
+- Older stories cooling off (-8)
 
-Last 24 hours: 71 at 11:14 ET, 71 at 14:16 ET, 72 at 17:16 ET, 65 at 20:13 ET, 59 at 23:13 ET, 62 at 02:13 ET, 66 at 05:13 ET, 75 at 08:15 ET, 67 at 11:13 ET.
+Last 24 hours: 72 at 15:13 ET, 73 at 18:14 ET, 64 at 21:13 ET, 58 at 00:13 ET, 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
