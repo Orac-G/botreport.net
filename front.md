@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 15:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 22, 2026, 14:16 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Figure's 400 ROBOTS wash dishes NONSTOP... and learn from each other's FAILURES](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) (Figure · Company claim)
+- [Mathematicians to OpenAI: SHOW YOUR RECEIPTS on those giant math claims...](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize) (The Verge)
+- [Grammarly SETTLES with writers who accused its AI of APPROPRIATING THEIR IDENTITIES](https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html) (New York Times)
 - [Anthropic's AI is 'INFEASIBLE' for humans to fully monitor, an evaluator EMBEDDED inside the company warns...](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns) (Bloomberg)
 - [A German TEEN built a darknet DRUG MARKET with AI agents, police say... 11,000 customers, then an EXIT SCAM](https://koeln.t-online.de/region/koeln/id_101587118/darknet-drogen-imperium-bka-schnappt-teenager-aus-dem-rheinland.html) (t-online)
 - [Gary Marcus: How bad might things get?](https://garymarcus.substack.com/p/how-bad-might-things-get) (Marcus on AI · Opinion)
@@ -59,9 +62,6 @@ Updated Tuesday, December 22, 2026, 14:16 ET. Every headline links to the origin
 - [For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of their volunteer subjects...](https://www.cbsnews.com/news/ai-dossier-personal-information-study/) (CBS News · Preprint)
 - [Anthropic unveils CLAUDE OPUS 5.6 and Sonnet 5.6... with CONTROVERSIAL CURBS on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions) (The Verge)
 - [Jensen Huang tells Nvidia staff 'I LET YOU DOWN'... vows STRICTER OVERSIGHT after China-spy scandal](https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html) (New York Times)
-- [Holiday walkout: Kaiser NURSES across California STRIKE over the use of AI... union says Kaiser has barely budged](https://www.latimes.com/business/story/2026-12-21/kaiser-nurses-across-california-strike-over-use-of-ai) (Los Angeles Times)
-- [OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers that 'WARRANT PARTICULAR CARE'...](https://openai.com/index/voyager) (OpenAI · Company claim)
-- [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Tuesday, December 22, 2026, 14:16 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 3 in 24 hours.**
+How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 1 in 24 hours.**
 
 What moved it:
 
 - Evaluator warns humans can't fully monitor Anthropic's AI (+12)
 - S&P cuts Nvidia's rating over 'executive oversight' (+11)
-- Older stories cooling off (-20)
+- Older stories cooling off (-22)
 
-Last 24 hours: 72 at 17:16 ET, 65 at 20:13 ET, 59 at 23:13 ET, 62 at 02:13 ET, 66 at 05:13 ET, 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET.
+Last 24 hours: 73 at 18:14 ET, 64 at 21:13 ET, 58 at 00:13 ET, 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
