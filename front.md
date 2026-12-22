@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 22, 2026, 10:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Chalamet's SNL AI plea sparks a BILLIONAIRE BRAWL: a Winklevoss calls it 'BOUGHT AND PAID FOR by Anthropic'... offering no evidence](https://fortune.com/2026/12/22/timothee-chalamet-snl-ai-guardrails-winklevoss-musk-anthropic-schumer/) (Fortune)
 - [Sebastian Raschka: Is It Still Worth Learning to Code in the Age of AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) (Ahead of AI · Opinion)
 - [A Google blog post said AI search means 'FAR FEWER PEOPLE' click through to websites... Google DELETED it, citing an 'EDITORIAL LAPSE'](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) (TechCrunch)
 - [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
@@ -24,7 +25,7 @@ Updated Tuesday, December 22, 2026, 10:14 ET. Every headline links to the origin
 - [Ivanti PULLS THE PLUG on its whole IT-service cloud after an 'AI-POWERED' cyberattack...](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) (BleepingComputer)
 - [Meta's AI agents can now TALK TO EACH OTHER: the new 'MUSE NETWORK' links your Muse with your FAMILY'S...](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) (The Verge)
 - [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
-- [Chip stocks SINK on the export crackdown: AMD down about 6%, Nvidia and Micron 5% before the bell... Nasdaq futures -1.5%](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html) (CNBC)
+- [Chip stocks SINK on the export crackdown: AMD down 7%, Micron 5%, Nvidia about 4%... Nasdaq off 1.1%](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html) (CNBC)
 - [Influencer says CLAUDE OPUS 5.6 let slip his SECRET to the vendor he was dropping: it 'TOTALLY SCREWED ME OVER'](https://gizmodo.com/totally-screwed-me-over-influencer-says-claude-opus-5-6-revealed-a-secret-in-an-email-2000855121) (Gizmodo · Not yet verified)
 - [Nvidia's China opening goes to INTEL: pledges for 2 MILLION AI chips from ByteDance, Alibaba and Tencent, sources say](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters) (SCMP)
 - [SAP moves to buy French AI startup PIGMENT for about $3 BILLION, a source says](https://cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) (CNBC)
@@ -69,15 +70,15 @@ Updated Tuesday, December 22, 2026, 10:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- OpenAI exec loses safety oversight after ex-staff claims (+11)
-- AI agents targeted 130+ defense suppliers, researchers say (+11)
-- Older stories cooling off (-16)
+- OpenAI exec loses safety oversight after ex-staff claims (+7)
+- AI agents targeted 130+ defense suppliers, researchers say (+7)
+- Older stories cooling off (-18)
 
-Last 24 hours: 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET.
+Last 24 hours: 71 at 11:14 ET, 71 at 14:16 ET, 72 at 17:16 ET, 65 at 20:13 ET, 59 at 23:13 ET, 62 at 02:13 ET, 66 at 05:13 ET, 75 at 08:15 ET, 67 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
