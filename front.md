@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 22, 2026, 04:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
+- [Chip stocks SINK after the 331-0 vote: Nvidia and AMD down 4.3% before the bell, SK HYNIX 5.2%...](https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html) (CNBC)
+- [Influencer says CLAUDE OPUS 5.6 let slip his SECRET to the vendor he was dropping: it 'TOTALLY SCREWED ME OVER'](https://gizmodo.com/totally-screwed-me-over-influencer-says-claude-opus-5-6-revealed-a-secret-in-an-email-2000855121) (Gizmodo · Not yet verified)
 - [Nvidia's China opening goes to INTEL: pledges for 2 MILLION AI chips from ByteDance, Alibaba and Tencent, sources say](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters) (SCMP)
 - [SAP moves to buy French AI startup PIGMENT for about $3 BILLION, a source says](https://cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) (CNBC)
 - [Von der Leyen: the EU 'REGRETS' Congress's chip crackdown... and urges Washington to find 'common ground' before it bites](https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink) (Euronews)
@@ -25,7 +28,6 @@ Updated Tuesday, December 22, 2026, 04:14 ET. Every headline links to the origin
 - [A professor's AI TRAP: one question on material NEVER TAUGHT... and 120 Korea University students admit CHEATING](https://www.koreaherald.com/article/10977370) (Korea Herald)
 - [Ethan Mollick: Machines I Built in My Sleep](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep) (One Useful Thing · Opinion)
 - [Anthropic's new rules tell Claude: NO 'UNAUTHORIZED WHISTLEBLOWING'... and if STOLEN, go 'SAFELY PASSIVE'](https://www.anthropic.com/news/updating-claudes-constitution) (Anthropic)
-- [By late Tuesday morning, SK HYNIX had sunk 4.65% in Seoul as AI-rally doubts met Washington's CHIP CRACKDOWN...](https://www.koreatimes.co.kr/economy/20261222/seoul-shares-extend-losses-late-tuesday-morning-on-tech-losses) (Korea Times)
 - [China's MOONSHOT ships a CHEAP, FAST new AI model... its first since the US curbed REMOTE ACCESS to Nvidia chips](https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2) (Bloomberg)
 - [Cryptographers' world body OPPOSES 'continuing GOVERNMENT SUPERVISION' of their research... and demands FAIR ACCESS to the labs' AI](https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048) (Gizmodo)
 - [Simon Willison: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) (Simon Willison · Opinion)
@@ -53,12 +55,10 @@ Updated Tuesday, December 22, 2026, 04:14 ET. Every headline links to the origin
 - [OpenAI keeps its newest AI for a SELECT FEW: 'GPT-ADA' has powers that 'WARRANT PARTICULAR CARE'...](https://openai.com/index/voyager) (OpenAI · Company claim)
 - [OpenAI and ANTHROPIC float MULTI-MILLION-DOLLAR deals for unreleased AI that some businesses see as COERCIVE, Axios says](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) (Axios)
 - [DEEPSEEK plans to CHARGE chatbot users for the FIRST TIME before its IPO, report says](https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report) (SCMP)
-- [The Pentagon's chatbot fielded 376 MILLION prompts in a year... but whether it made anyone more productive is 'UNCLEAR'](https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/) (Defense News)
 - [October suit claims CHATGPT answered a Lebanese teen's suicide question: 'THAT'S ACTUAL FREEDOM'...](https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/) (Rest of World)
 - [Australia's hacking siege hits 60+ organisations... threat hunter warns of 'SWARMS OF AI AGENTS'](https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/) (Fortune)
 - [Schumer and Warren press the Justice Department to weigh BLOCKING Nvidia's $13 BILLION deal...](https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/) (Washington Post)
 - [China warns the US against raising a 'SILICON CURTAIN' over AI... as Washington nears some of its TOUGHEST-EVER chip curbs](https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls) (Bloomberg)
-- [A Chinese badminton ROBOT thrashed a world champion 21-4... then he says he FIGURED OUT its weakness](https://www.businessinsider.com/chinese-badminton-robot-yulong-one-beat-world-champ-shi-yuqi-2026-12) (Business Insider)
 - [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
 
 ## Quote of the Day
@@ -68,15 +68,15 @@ Updated Tuesday, December 22, 2026, 04:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 13 in 24 hours.**
+How nervous should humanity be about AI today? **66/100, Feverish (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
-- DeepSeek's open AI beats rivals at hacking, for 23 cents (+15)
+- DeepSeek's open AI beats rivals at hacking, for 23 cents (+14)
 - Congress sends Trump AI chip export curbs, 331 to 0 (+8)
-- Older stories cooling off (-10)
+- Older stories cooling off (-14)
 
-Last 24 hours: 54 at 07:14 ET, 66 at 10:14 ET, 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET, 64 at 04:14 ET.
+Last 24 hours: 52 at 08:13 ET, 71 at 11:14 ET, 71 at 14:16 ET, 72 at 17:16 ET, 65 at 20:13 ET, 59 at 23:13 ET, 62 at 02:13 ET, 66 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
