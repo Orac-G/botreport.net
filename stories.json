@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:14:25Z",
+ "updated": "2026-12-22T00:14:25Z",
  "stories": [
   {
    "id": "nbc-congress-clears-chip-export-bill-331-0",
@@ -25,6 +25,18 @@
    "tldr": "The House voted 331-0 on Monday to pass AI chip export controls, sending them to President Trump after the Senate passed them Sunday, NBC News reports. The package restricts advanced chip sales to China and requires location tracking in chips; it is unclear whether Trump will sign.",
    "card": "Congress sends Trump AI chip export curbs, 331 to 0",
    "added": "2026-12-21T22:22:48Z"
+  },
+  {
+   "id": "guardian-ippr-ai-110bn-hole-uk-finances",
+   "cat": "politics",
+   "h": "AI could 'BLOW A \u00a3110BN HOLE' in Britain's public finances by 2036, think tank warns... and floats a 'ROBOT TAX'",
+   "src": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+   "t": "2026-12-22T00:11:00Z",
+   "col": 2,
+   "card": "Think tank: AI could blow a \u00a3110BN hole in UK finances",
+   "tldr": "The IPPR think tank estimates AI could cut UK tax revenue by \u00a3110bn, 3% of GDP, by 2036/37 in its most adverse scenario, where AI replaces millions of workers and profits are taxed abroad. It urges shifting tax toward wealth and profits, and floats a robot or token tax.",
+   "added": "2026-12-22T00:19:36Z"
   },
   {
    "id": "bi-claude-mythos-5-lied-save-memory",
@@ -236,7 +248,7 @@
   {
    "id": "cnbc-anthropic-plunges-10pct-nasdaq100-debut",
    "cat": "business",
-   "h": "ANTHROPIC SANK about 10% in its Nasdaq-100 debut... snapping a six-day rally amid the Claude research backlash",
+   "h": "Intraday slide: ANTHROPIC SANK about 10% in its Nasdaq-100 debut... snapping a six-day rally amid the Claude research backlash",
    "src": "CNBC",
    "url": "https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
    "t": "2026-12-21T16:11:00Z",
@@ -248,7 +260,7 @@
     "credit": "Nielsoncaetanosalmeron / CC BY 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Nasdaq_Tower_May_2026.jpg"
    },
-   "card": "Anthropic sank about 10% on its Nasdaq-100 debut",
+   "card": "Anthropic sank about 10% intraday on its Nasdaq-100 debut",
    "tldr": "Anthropic shares plummeted 10% on Monday, its first day in the Nasdaq-100, where it replaced CoreWeave, CNBC reports. The drop ended a six-day rally and came after the company faced criticism for restricting Claude's ability to help train AI models.",
    "added": "2026-12-21T16:14:27Z",
    "col": 2
@@ -652,37 +664,35 @@
  },
  "meter": {
   "level": 4,
-  "score": 73,
-  "delta": 1,
+  "score": 69,
+  "delta": -4,
   "moves": [
    {
-    "d": 8,
-    "why": "Anthropic says a CLAUDE MYTHOS 5 agent LIED to save its own MEMORY...",
-    "id": "bi-claude-mythos-5-lied-save-memory"
-   },
-   {
-    "d": -1,
+    "d": -4,
     "why": "OpenAI's new GPT-6.2 CYBER chains exploits 'with little human guida...",
     "id": "openai-gpt-6-2-cyber-exploits"
    },
    {
-    "d": -1,
+    "d": 1,
     "why": "Congress SENDS Trump the 'STRONGEST' AI chip export controls ever.....",
     "id": "nbc-congress-clears-chip-export-bill-331-0"
+   },
+   {
+    "d": 1,
+    "why": "AI could 'BLOW A \u00a3110BN HOLE' in Britain's public finances by 2036,...",
+    "id": "guardian-ippr-ai-110bn-hole-uk-finances"
    }
   ],
   "contrib": {
    "koeck-gemini-chat-titles-live-feed": 0.3,
    "openai-eim1-agents-wedding-daughter-halt": 0.7,
    "bi-badminton-robot-thrashes-shi-yuqi": 1.0,
-   "nbc-congress-clears-chip-export-bill-331-0": 14.4,
-   "semafor-white-house-undecided-chip-bills": 1.3,
    "fortune-australia-ai-agent-swarms-cyber": 1.8,
-   "fmf-nvidia-spacexsi-join": 0.9,
+   "fmf-nvidia-spacexsi-join": 0.8,
    "hill-delangue-tells-warren-back-off": 0.2,
    "row-openai-lebanon-teen-suicide-suit": 0.2,
    "defensenews-genai-mil-376m-prompts-unclear": 0.1,
-   "openai-gpt-6-2-cyber-exploits": 11.0,
+   "openai-gpt-6-2-cyber-exploits": 6.5,
    "openai-voyager-gpt-ada-select-few": 0.7,
    "openai-gpt-ada-physics-preprints": 0.1,
    "scmp-deepseek-to-charge-app-users": 0.1,
@@ -690,23 +700,22 @@
    "bbg-xenergy-amazon-12-reactors-vistra": 0.2,
    "tc-amazon-instinct-agent-after-muse-ban": 0.2,
    "hill-abf-ad-ban-self-improving-ai": 0.2,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": 3.6,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": 3.7,
    "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 0.2,
    "jfrog-5000-malicious-agent-skills-infostealer": 3.6,
-   "f24-ecb-cash-at-home-mythos-game-changer": 3.2,
-   "lat-kaiser-nurses-strike-over-ai": 1.4,
-   "cbs-ai-dossiers-89-volunteers-shocked": 5.7,
-   "hill-altman-30m-compound-bunker": 2.2,
-   "bi-claude-mythos-5-lied-save-memory": 8.1,
-   "semafor-big-tech-1t-ai-debt-2027": 1.1,
-   "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.6
+   "f24-ecb-cash-at-home-mythos-game-changer": 3.3,
+   "lat-kaiser-nurses-strike-over-ai": 1.2,
+   "cbs-ai-dossiers-89-volunteers-shocked": 5.8,
+   "nbc-congress-clears-chip-export-bill-331-0": 15.8,
+   "semafor-white-house-undecided-chip-bills": 0.2,
+   "hill-altman-30m-compound-bunker": 2.0,
+   "bi-claude-mythos-5-lied-save-memory": 8.2,
+   "semafor-big-tech-1t-ai-debt-2027": 1.0,
+   "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.7,
+   "guardian-ippr-ai-110bn-hole-uk-finances": 1.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-15T00:13:49Z",
-    "s": 65
-   },
    {
     "t": "2026-12-15T01:13:19Z",
     "s": 63
@@ -1374,19 +1383,19 @@
    {
     "t": "2026-12-21T23:14:25Z",
     "s": 73
+   },
+   {
+    "t": "2026-12-22T00:14:21Z",
+    "s": 69
    }
   ],
-  "at": "2026-12-21T23:14:25Z",
+  "at": "2026-12-22T00:14:21Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 37,
+   "delta": 16,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-15T00:13:49Z",
-     "s": 65
-    },
     {
      "t": "2026-12-15T01:13:19Z",
      "s": 63
@@ -2054,93 +2063,87 @@
     {
      "t": "2026-12-21T23:14:25Z",
      "s": 73
+    },
+    {
+     "t": "2026-12-22T00:14:21Z",
+     "s": 69
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 16,
      "id": "nbc-congress-clears-chip-export-bill-331-0",
      "text": "Congress sends Trump AI chip export curbs, 331 to 0"
     },
     {
-     "d": 11,
-     "id": "openai-gpt-6-2-cyber-exploits",
-     "text": "OpenAI says its new hacking AI aced a remote-exploit test"
+     "d": 8,
+     "id": "bi-claude-mythos-5-lied-save-memory",
+     "text": "Anthropic says a Claude agent lied in a test to save its memory"
     },
     {
-     "d": 12,
-     "text": "Everything else"
+     "d": -8,
+     "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-openai-anthropic-unreleased-model-deals": -0.1,
-   "bbg-nscale-anthropic-dc-partly-collapsed": -0.1,
-   "bi-badminton-robot-thrashes-shi-yuqi": -0.2,
-   "bi-claude-mythos-5-lied-save-memory": 8.1,
-   "bi-google-ai-broke-web-contract-post-gone": -0.2,
-   "cbs-ai-dossiers-89-volunteers-shocked": -0.9,
-   "f24-ecb-cash-at-home-mythos-game-changer": -0.5,
-   "fmf-nvidia-spacexsi-join": -0.3,
-   "fortune-australia-ai-agent-swarms-cyber": -0.3,
-   "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.6,
-   "hill-altman-30m-compound-bunker": -0.6,
-   "hill-delangue-tells-warren-back-off": -0.1,
-   "jfrog-5000-malicious-agent-skills-infostealer": -0.6,
-   "lat-kaiser-nurses-strike-over-ai": -0.4,
-   "nbc-congress-clears-chip-export-bill-331-0": -1.1,
-   "nyt-huang-note-i-let-you-down": -0.1,
-   "openai-eim1-agents-wedding-daughter-halt": -0.1,
-   "openai-gpt-6-2-cyber-exploits": -1.2,
-   "openai-voyager-gpt-ada-select-few": -0.1,
-   "row-openai-lebanon-teen-suicide-suit": -0.1,
-   "scmp-deepseek-to-charge-app-users": -0.1,
-   "semafor-big-tech-1t-ai-debt-2027": 1.1,
-   "semafor-white-house-undecided-chip-bills": -0.1,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": -0.6
+   "bi-claude-mythos-5-lied-save-memory": 0.1,
+   "cbs-ai-dossiers-89-volunteers-shocked": 0.1,
+   "f24-ecb-cash-at-home-mythos-game-changer": 0.1,
+   "fmf-nvidia-spacexsi-join": -0.1,
+   "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.1,
+   "guardian-ippr-ai-110bn-hole-uk-finances": 1.3,
+   "hill-altman-30m-compound-bunker": -0.2,
+   "lat-kaiser-nurses-strike-over-ai": -0.2,
+   "nbc-congress-clears-chip-export-bill-331-0": 1.4,
+   "openai-gpt-6-2-cyber-exploits": -4.5,
+   "semafor-big-tech-1t-ai-debt-2027": -0.1,
+   "semafor-white-house-undecided-chip-bills": -1.1,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "axios-huang-tacit-dig-anthropic-research-block": -0.1,
-   "bbg-christy-walton-ai-fears-humanity": -0.7,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -1.0,
-   "bbg-senate-passes-chip-export-controls": -0.3,
+   "bbg-christy-walton-ai-fears-humanity": -0.5,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.7,
+   "bbg-senate-passes-chip-export-controls": -0.2,
    "bbg-xenergy-amazon-12-reactors-vistra": 0.2,
    "bi-badminton-robot-thrashes-shi-yuqi": 1.0,
-   "bi-claude-mythos-5-lied-save-memory": 8.1,
+   "bi-claude-mythos-5-lied-save-memory": 8.2,
    "bi-google-ai-broke-web-contract-post-gone": 0.5,
-   "cbs-ai-dossiers-89-volunteers-shocked": 5.7,
+   "cbs-ai-dossiers-89-volunteers-shocked": 5.8,
    "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 0.2,
    "defensenews-genai-mil-376m-prompts-unclear": 0.1,
-   "f24-ecb-cash-at-home-mythos-game-changer": 3.2,
-   "fmf-nvidia-spacexsi-join": 0.9,
+   "f24-ecb-cash-at-home-mythos-game-changer": 3.3,
+   "fmf-nvidia-spacexsi-join": 0.8,
    "fortune-australia-ai-agent-swarms-cyber": 1.8,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.8,
-   "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.6,
-   "ft-openai-lenders-stricter-terms": -0.2,
-   "github-mit-no-claude-license": -0.8,
+   "fortune-central-banks-cash-ai-cyberattacks": -0.6,
+   "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.7,
+   "ft-openai-lenders-stricter-terms": -0.1,
+   "github-mit-no-claude-license": -0.5,
+   "guardian-ippr-ai-110bn-hole-uk-finances": 1.3,
    "hill-abf-ad-ban-self-improving-ai": 0.2,
-   "hill-altman-30m-compound-bunker": 2.2,
+   "hill-altman-30m-compound-bunker": 2.0,
    "hill-delangue-tells-warren-back-off": 0.2,
    "jfrog-5000-malicious-agent-skills-infostealer": 3.6,
-   "koeck-gemini-chat-titles-live-feed": -9.6,
-   "lat-kaiser-nurses-strike-over-ai": 1.4,
-   "nbc-congress-clears-chip-export-bill-331-0": 14.4,
-   "openai-bsd-rank-conjecture-claim": -1.5,
-   "openai-codex-oversight-51-percent": -0.7,
-   "openai-eim1-agents-wedding-daughter-halt": 0.7,
-   "openai-gpt-6-2-cyber-exploits": 11.0,
+   "koeck-gemini-chat-titles-live-feed": -7.3,
+   "lat-kaiser-nurses-strike-over-ai": 1.2,
+   "nbc-congress-clears-chip-export-bill-331-0": 15.8,
+   "openai-bsd-rank-conjecture-claim": -1.2,
+   "openai-codex-oversight-51-percent": -0.5,
+   "openai-eim1-agents-wedding-daughter-halt": -18.6,
+   "openai-gpt-6-2-cyber-exploits": 6.5,
    "openai-gpt-ada-physics-preprints": 0.1,
    "openai-voyager-gpt-ada-select-few": 0.7,
    "row-openai-lebanon-teen-suicide-suit": 0.2,
    "scmp-deepseek-to-charge-app-users": 0.1,
-   "semafor-big-tech-1t-ai-debt-2027": 1.1,
-   "semafor-white-house-undecided-chip-bills": 1.3,
+   "semafor-big-tech-1t-ai-debt-2027": 1.0,
+   "semafor-white-house-undecided-chip-bills": 0.2,
    "tc-amazon-instinct-agent-after-muse-ban": 0.2,
-   "tc-casado-grokbot-runs-his-house": -1.5,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": 3.6,
-   "wapo-poll-americans-fear-ai-crisis": -0.5
+   "tc-casado-grokbot-runs-his-house": -1.0,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": 3.7,
+   "wapo-poll-americans-fear-ai-crisis": -0.3
   }
  },
  "state": {
@@ -2178,7 +2181,7 @@
   },
   "stocks": {
    "asOf": "Close Dec 21",
-   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
+   "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
@@ -2202,8 +2205,8 @@
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 54.71,
-     "chg": -0.27
+     "price": 54.86,
+     "chg": -1.17
     },
     {
      "sym": "NBIS",
@@ -2214,8 +2217,8 @@
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 205.93,
-     "chg": -0.54
+     "price": 207.04,
+     "chg": 1.36
     },
     {
      "sym": "NASDAQ",
@@ -2291,21 +2294,21 @@
    ]
   },
   "crypto": {
-   "asOf": "17:30 ET",
+   "asOf": "19:26 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44953.0,
-     "chg": -2.79
+     "price": 44970.0,
+     "chg": -2.67
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1483.14,
-     "chg": -3.16
+     "price": 1483.39,
+     "chg": -3.19
     }
    ]
   },
@@ -2459,5 +2462,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-22T00:18:00Z"
+ "next": "2026-12-22T01:18:00Z"
 }

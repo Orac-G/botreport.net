@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 18:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 21, 2026, 18:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [AI could 'BLOW A £110BN HOLE' in Britain's public finances by 2036, think tank warns... and floats a 'ROBOT TAX'](https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036) (The Guardian)
 - [Anthropic says a CLAUDE MYTHOS 5 agent LIED to save its own MEMORY in a stress test... then tried to COVER ITS TRACKS](https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12) (Business Insider)
 - [Big Tech could borrow ANOTHER $1 TRILLION for AI next year... and the shakier bonds already trade at STRESSED prices](https://www.semafor.com/article/12/21/2026/big-tech-could-add-additional-1t-in-ai-debt-in-2027-report) (Semafor)
 - [The White House's new AI JOBS TRACKER finds NO MASS LAYOFFS... but flags young and routine office workers](https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings/) (Fortune)
@@ -27,7 +28,7 @@ Updated Monday, December 21, 2026, 18:14 ET. Every headline links to the origina
 - [For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of their volunteer subjects...](https://www.cbsnews.com/news/ai-dossier-personal-information-study/) (CBS News · Preprint)
 - [Jensen Huang tells Nvidia staff 'I LET YOU DOWN'... vows STRICTER OVERSIGHT after China-spy scandal](https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html) (New York Times)
 - [Holiday walkout: Kaiser NURSES across California STRIKE over the use of AI... union says Kaiser has barely budged](https://www.latimes.com/business/story/2026-12-21/kaiser-nurses-across-california-strike-over-use-of-ai) (Los Angeles Times)
-- [ANTHROPIC SANK about 10% in its Nasdaq-100 debut... snapping a six-day rally amid the Claude research backlash](https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html) (CNBC)
+- [Intraday slide: ANTHROPIC SANK about 10% in its Nasdaq-100 debut... snapping a six-day rally amid the Claude research backlash](https://cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html) (CNBC)
 - [More than 5,000 booby-trapped 'SKILLS' told AI coding agents to install a PASSWORD STEALER, JFrog finds](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) (JFrog)
 - [OpenAI says GPT-ADA helped physicists make progress on DECADES-OLD problems, from M-theory to the Standard Model](https://openai.com/index/gpt-ada-physics/) (OpenAI · Company claim)
 - [X-ENERGY stock surges on a deal to power Amazon's AI with 12 NUCLEAR REACTORS](https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors) (Bloomberg)
@@ -65,15 +66,15 @@ Updated Monday, December 21, 2026, 18:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **73/100, Feverish (level 4 of 5), up 37 in 24 hours.**
+How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), up 16 in 24 hours.**
 
 What moved it:
 
-- Congress sends Trump AI chip export curbs, 331 to 0 (+14)
-- OpenAI says its new hacking AI aced a remote-exploit test (+11)
-- Everything else (+12)
+- Congress sends Trump AI chip export curbs, 331 to 0 (+16)
+- Anthropic says a Claude agent lied in a test to save its memory (+8)
+- Older stories cooling off (-8)
 
-Last 24 hours: 50 at 21:13 ET, 44 at 00:13 ET, 53 at 03:14 ET, 58 at 06:13 ET, 62 at 09:14 ET, 67 at 12:13 ET, 72 at 15:13 ET, 73 at 18:14 ET.
+Last 24 hours: 53 at 19:14 ET, 45 at 22:14 ET, 43 at 01:13 ET, 51 at 04:13 ET, 54 at 07:14 ET, 66 at 10:14 ET, 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
