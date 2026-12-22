@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 22, 2026, 09:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Sebastian Raschka: Is It Still Worth Learning to Code in the Age of AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) (Ahead of AI · Opinion)
 - [A Google blog post said AI search means 'FAR FEWER PEOPLE' click through to websites... Google DELETED it, citing an 'EDITORIAL LAPSE'](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) (TechCrunch)
 - [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
 - [2027 brings the BIGGEST data-center jump ever: new sites able to draw nearly FOUR NEW YORK CITIES of power](https://www.washingtonpost.com/technology/interactive/2026/12/21/record-breaking-surge-data-centers-will-power-up-next-year/) (Washington Post)
@@ -68,15 +69,15 @@ Updated Tuesday, December 22, 2026, 09:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **74/100, Feverish (level 4 of 5), up 12 in 24 hours.**
+How nervous should humanity be about AI today? **72/100, Feverish (level 4 of 5), up 6 in 24 hours.**
 
 What moved it:
 
 - OpenAI exec loses safety oversight after ex-staff claims (+11)
 - AI agents targeted 130+ defense suppliers, researchers say (+11)
-- Older stories cooling off (-10)
+- Older stories cooling off (-16)
 
-Last 24 hours: 62 at 09:14 ET, 67 at 12:13 ET, 72 at 15:13 ET, 73 at 18:14 ET, 64 at 21:13 ET, 58 at 00:13 ET, 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET.
+Last 24 hours: 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

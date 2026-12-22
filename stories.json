@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:14:36Z",
+ "updated": "2026-12-22T15:14:37Z",
  "stories": [
   {
    "id": "tc-google-deleted-post-far-fewer-clicks",
@@ -398,7 +398,7 @@
    "label": "Company claim",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50995231",
-    "comments": 114
+    "comments": 119
    },
    "tldr": "Nvidia and SpaceXSI have joined the Frontier Model Forum, the industry safety body whose members include Amazon, Anthropic, Google, Meta, Microsoft and OpenAI, the forum announced. SpaceXSI president Mike Nicolls said building superintelligence safely requires strong engineering and meaningful standards.",
    "col": 0,
@@ -479,7 +479,7 @@
    "added": "2026-12-21T19:16:39Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51002442",
-    "comments": 250
+    "comments": 343
    }
   },
   {
@@ -676,6 +676,18 @@
    "col": 0,
    "tldr": "Mollick argues that AI models now make many of the design and judgment choices on ambitious projects, so human expertise and taste matter most in directing and judging the work. He says people should deliberately decide which decisions to keep rather than drift into handing them to AI.",
    "added": "2026-12-22T06:13:45Z"
+  },
+  {
+   "id": "op-sebastian-raschka-12221416",
+   "cat": "tech",
+   "h": "Sebastian Raschka: Is It Still Worth Learning to Code in the Age of AI?",
+   "src": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+   "t": "2026-12-22T14:16:30Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-22T15:14:48Z"
   }
  ],
  "quote": {
@@ -686,60 +698,45 @@
  },
  "meter": {
   "level": 4,
-  "score": 74,
-  "delta": -1,
-  "moves": [
-   {
-    "d": -4,
-    "why": "Ivanti PULLS THE PLUG on its whole IT-service cloud after an 'AI-PO...",
-    "id": "bleeping-ivanti-itsm-cloud-ai-attack"
-   },
-   {
-    "d": 3,
-    "why": "A Google blog post said AI search means 'FAR FEWER PEOPLE' click th...",
-    "id": "tc-google-deleted-post-far-fewer-clicks"
-   }
-  ],
+  "score": 72,
+  "delta": -2,
+  "moves": [],
   "contrib": {
    "fortune-australia-ai-agent-swarms-cyber": 0.3,
-   "openai-gpt-6-2-cyber-exploits": 1.1,
+   "openai-gpt-6-2-cyber-exploits": 1.0,
    "openai-voyager-gpt-ada-select-few": 0.1,
    "jfrog-5000-malicious-agent-skills-infostealer": 0.6,
    "f24-ecb-cash-at-home-mythos-game-changer": 0.5,
    "verge-anthropic-opus-sonnet-5-6-research-curbs": 0.6,
-   "cbs-ai-dossiers-89-volunteers-shocked": 1.0,
-   "nbc-congress-clears-chip-export-bill-331-0": 5.2,
-   "f24-dutch-pm-match-act-unnecessary-beijing": 0.5,
+   "cbs-ai-dossiers-89-volunteers-shocked": 0.9,
+   "nbc-congress-clears-chip-export-bill-331-0": 5.6,
+   "f24-dutch-pm-match-act-unnecessary-beijing": 0.4,
    "euronews-von-der-leyen-regrets-match-act": 0.1,
    "bi-claude-mythos-5-lied-save-memory": 1.3,
    "fortune-bluedot-pays-people-quit-ai-safety": -0.3,
    "gizmodo-iacr-opposes-government-supervision-ai-access": 0.2,
-   "cnbc-chip-stocks-fall-export-bill": 1.3,
-   "scmp-intel-china-2m-chip-pledges": 0.3,
+   "cnbc-chip-stocks-fall-export-bill": 1.1,
+   "scmp-intel-china-2m-chip-pledges": 0.2,
    "anthropic-constitution-v2-no-whistleblowing": -0.4,
-   "koreatimes-seoul-chip-stocks-slide-export-bill": 0.4,
-   "ft-anthropic-self-improving-ai-next-summer": 2.2,
-   "ft-uk-finance-cyber-attacks-record-ai": 0.5,
-   "koreaherald-korea-uni-ai-trap-120-cheaters": 0.2,
-   "scmp-deepseek-open-weight-hacks-23-cents": 3.8,
+   "koreatimes-seoul-chip-stocks-slide-export-bill": 0.3,
+   "ft-anthropic-self-improving-ai-next-summer": 2.1,
+   "ft-uk-finance-cyber-attacks-record-ai": 0.4,
+   "koreaherald-korea-uni-ai-trap-120-cheaters": 0.1,
+   "scmp-deepseek-open-weight-hacks-23-cents": 3.7,
    "cnbc-sap-pigment-3bn": 0.3,
-   "axios-anthropic-pause-not-slowing": 1.3,
-   "gizmodo-shumer-opus-56-email-secret": 1.3,
-   "bleeping-ivanti-itsm-cloud-ai-attack": 5.4,
-   "verge-meta-muse-network-agents-talk": 3.8,
-   "wapo-2027-data-center-surge-four-nycs": 2.0,
-   "fortune-openai-glaese-loses-safety-oversight": 11.2,
-   "record-ai-agents-hack-defense-suppliers": 11.2,
-   "tc-neel-nanda-quits-deepmind-agi-next-year": 4.8,
-   "tc-google-deleted-post-far-fewer-clicks": 3.2,
+   "axios-anthropic-pause-not-slowing": 1.1,
+   "gizmodo-shumer-opus-56-email-secret": 1.1,
+   "bleeping-ivanti-itsm-cloud-ai-attack": 5.2,
+   "verge-meta-muse-network-agents-talk": 3.7,
+   "wapo-2027-data-center-surge-four-nycs": 1.8,
+   "fortune-openai-glaese-loses-safety-oversight": 11.3,
+   "record-ai-agents-hack-defense-suppliers": 11.3,
+   "tc-neel-nanda-quits-deepmind-agi-next-year": 4.7,
+   "tc-google-deleted-post-far-fewer-clicks": 2.8,
    "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-15T15:13:57Z",
-    "s": 71
-   },
    {
     "t": "2026-12-15T16:13:58Z",
     "s": 68
@@ -1407,19 +1404,19 @@
    {
     "t": "2026-12-22T14:14:31Z",
     "s": 74
+   },
+   {
+    "t": "2026-12-22T15:14:37Z",
+    "s": 72
    }
   ],
-  "at": "2026-12-22T14:14:31Z",
+  "at": "2026-12-22T15:14:37Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 12,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-15T15:13:57Z",
-     "s": 71
-    },
     {
      "t": "2026-12-15T16:13:58Z",
      "s": 68
@@ -2087,6 +2084,10 @@
     {
      "t": "2026-12-22T14:14:31Z",
      "s": 74
+    },
+    {
+     "t": "2026-12-22T15:14:37Z",
+     "s": 72
     }
    ],
    "drivers": [
@@ -2101,83 +2102,89 @@
      "text": "AI agents targeted 130+ defense suppliers, researchers say"
     },
     {
-     "d": -10,
+     "d": -16,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "axios-anthropic-pause-not-slowing": -0.2,
-   "bi-badminton-robot-thrashes-shi-yuqi": -0.2,
-   "bi-claude-mythos-5-lied-save-memory": -0.1,
-   "bleeping-ivanti-itsm-cloud-ai-attack": -4.1,
+   "bleeping-ivanti-itsm-cloud-ai-attack": -0.2,
+   "cbs-ai-dossiers-89-volunteers-shocked": -0.1,
    "cnbc-chip-stocks-fall-export-bill": -0.2,
-   "cnbc-sap-pigment-3bn": -0.1,
    "f24-dutch-pm-match-act-unnecessary-beijing": -0.1,
-   "fortune-openai-glaese-loses-safety-oversight": 0.3,
+   "fortune-openai-glaese-loses-safety-oversight": 0.1,
+   "ft-anthropic-self-improving-ai-next-summer": -0.1,
    "ft-uk-finance-cyber-attacks-record-ai": -0.1,
    "gizmodo-shumer-opus-56-email-secret": -0.2,
+   "koreaherald-korea-uni-ai-trap-120-cheaters": -0.1,
    "koreatimes-seoul-chip-stocks-slide-export-bill": -0.1,
-   "nbc-congress-clears-chip-export-bill-331-0": 0.3,
-   "record-ai-agents-hack-defense-suppliers": 0.3,
+   "nbc-congress-clears-chip-export-bill-331-0": 0.4,
+   "openai-gpt-6-2-cyber-exploits": -0.1,
+   "record-ai-agents-hack-defense-suppliers": 0.1,
    "scmp-deepseek-open-weight-hacks-23-cents": -0.1,
-   "tc-google-deleted-post-far-fewer-clicks": 3.2,
+   "scmp-intel-china-2m-chip-pledges": -0.1,
+   "tc-google-deleted-post-far-fewer-clicks": -0.4,
    "tc-neel-nanda-quits-deepmind-agi-next-year": -0.1,
    "verge-meta-muse-network-agents-talk": -0.1,
-   "wapo-2027-data-center-surge-four-nycs": -0.3
+   "wapo-2027-data-center-surge-four-nycs": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "anthropic-constitution-v2-no-whistleblowing": -0.4,
-   "ap-nadella-cyber-ai-permanent-tax": -1.1,
-   "axios-anthropic-pause-not-slowing": 1.3,
-   "axios-openai-anthropic-unreleased-model-deals": -1.4,
-   "bbg-amazon-nvidia-energy-experts-hiring": -0.3,
-   "bbg-china-silicon-curtain-warning": -0.6,
-   "bbg-nscale-anthropic-dc-partly-collapsed": -1.4,
-   "bi-badminton-robot-thrashes-shi-yuqi": -4.6,
+   "ap-nadella-cyber-ai-permanent-tax": -0.8,
+   "axios-anthropic-pause-not-slowing": 1.1,
+   "axios-openai-anthropic-unreleased-model-deals": -1.0,
+   "bbg-amazon-nvidia-energy-experts-hiring": -0.2,
+   "bbg-china-silicon-curtain-warning": -0.4,
+   "bbg-nscale-anthropic-dc-partly-collapsed": -1.0,
+   "bbg-xenergy-amazon-12-reactors-vistra": -1.7,
+   "bi-badminton-robot-thrashes-shi-yuqi": -3.9,
    "bi-claude-mythos-5-lied-save-memory": 1.3,
-   "bleeping-ivanti-itsm-cloud-ai-attack": 5.4,
-   "cbs-ai-dossiers-89-volunteers-shocked": 1.0,
-   "cnbc-chip-stocks-fall-export-bill": 1.3,
+   "bi-google-ai-broke-web-contract-post-gone": -5.2,
+   "bleeping-ivanti-itsm-cloud-ai-attack": 5.2,
+   "cbs-ai-dossiers-89-volunteers-shocked": 0.9,
+   "cnbc-chip-stocks-fall-export-bill": 1.1,
    "cnbc-sap-pigment-3bn": 0.3,
-   "defensenews-genai-mil-376m-prompts-unclear": -1.4,
+   "defensenews-genai-mil-376m-prompts-unclear": -1.1,
    "euronews-von-der-leyen-regrets-match-act": 0.1,
-   "f24-dutch-pm-match-act-unnecessary-beijing": 0.5,
+   "f24-dutch-pm-match-act-unnecessary-beijing": 0.4,
    "f24-ecb-cash-at-home-mythos-game-changer": 0.5,
-   "fortune-australia-ai-agent-swarms-cyber": -7.8,
+   "fortune-australia-ai-agent-swarms-cyber": -6.6,
    "fortune-bluedot-pays-people-quit-ai-safety": -0.3,
-   "fortune-openai-glaese-loses-safety-oversight": 11.2,
+   "fortune-openai-glaese-loses-safety-oversight": 11.3,
    "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.3,
-   "ft-anthropic-self-improving-ai-next-summer": 2.2,
-   "ft-uk-finance-cyber-attacks-record-ai": 0.5,
+   "ft-anthropic-self-improving-ai-next-summer": 2.1,
+   "ft-uk-finance-cyber-attacks-record-ai": 0.4,
    "gizmodo-iacr-opposes-government-supervision-ai-access": 0.2,
-   "gizmodo-shumer-opus-56-email-secret": 1.3,
+   "gizmodo-shumer-opus-56-email-secret": 1.1,
+   "hill-abf-ad-ban-self-improving-ai": -1.7,
    "jfrog-5000-malicious-agent-skills-infostealer": 0.6,
-   "koeck-gemini-chat-titles-live-feed": -1.3,
-   "koreaherald-ai-forged-sick-notes": -0.7,
-   "koreaherald-chip-exports-237pct-december": -0.4,
-   "koreaherald-korea-uni-ai-trap-120-cheaters": 0.2,
-   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.3,
-   "koreatimes-seoul-chip-stocks-slide-export-bill": 0.4,
-   "nbc-congress-clears-chip-export-bill-331-0": 5.2,
+   "koeck-gemini-chat-titles-live-feed": -1.1,
+   "koreaherald-ai-forged-sick-notes": -0.5,
+   "koreaherald-chip-exports-237pct-december": -0.3,
+   "koreaherald-korea-uni-ai-trap-120-cheaters": 0.1,
+   "koreaherald-samsung-skhynix-60pct-chip-spend": -0.2,
+   "koreatimes-seoul-chip-stocks-slide-export-bill": 0.3,
+   "nbc-congress-clears-chip-export-bill-331-0": 5.6,
    "nbc-schumer-chalamet-100-percent-correct": -0.1,
-   "openai-eim1-agents-wedding-daughter-halt": -3.3,
-   "openai-gpt-6-2-cyber-exploits": 1.1,
-   "openai-voyager-gpt-ada-select-few": -12.7,
-   "record-ai-agents-hack-defense-suppliers": 11.2,
-   "row-openai-lebanon-teen-suicide-suit": -2.7,
-   "scmp-deepseek-open-weight-hacks-23-cents": 3.8,
-   "scmp-deepseek-to-charge-app-users": -1.8,
-   "scmp-intel-china-2m-chip-pledges": 0.3,
-   "tc-google-deleted-post-far-fewer-clicks": 3.2,
+   "openai-eim1-agents-wedding-daughter-halt": -2.8,
+   "openai-gpt-6-2-cyber-exploits": 1.0,
+   "openai-voyager-gpt-ada-select-few": -10.8,
+   "record-ai-agents-hack-defense-suppliers": 11.3,
+   "row-openai-lebanon-teen-suicide-suit": -2.1,
+   "scmp-deepseek-open-weight-hacks-23-cents": 3.7,
+   "scmp-deepseek-to-charge-app-users": -1.4,
+   "scmp-intel-china-2m-chip-pledges": 0.2,
+   "tc-amazon-instinct-agent-after-muse-ban": -1.7,
+   "tc-google-deleted-post-far-fewer-clicks": 2.8,
    "tc-india-astrology-apps-overtake-dating": -0.1,
-   "tc-neel-nanda-quits-deepmind-agi-next-year": 4.8,
+   "tc-neel-nanda-quits-deepmind-agi-next-year": 4.7,
    "verge-anthropic-opus-sonnet-5-6-research-curbs": 0.6,
-   "verge-meta-muse-network-agents-talk": 3.8,
-   "wapo-2027-data-center-surge-four-nycs": 2.0,
-   "wapo-schumer-warren-nvidia-13b-deal": -2.2
+   "verge-meta-muse-network-agents-talk": 3.7,
+   "wapo-2027-data-center-surge-four-nycs": 1.8,
+   "wapo-schumer-warren-nvidia-13b-deal": -1.6
   }
  },
  "state": {
@@ -2328,21 +2335,21 @@
    ]
   },
   "crypto": {
-   "asOf": "09:14 ET",
+   "asOf": "09:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 45298.0,
-     "chg": 0.69
+     "price": 45327.0,
+     "chg": 0.66
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1472.1,
-     "chg": -0.9
+     "price": 1473.08,
+     "chg": -0.84
     }
    ]
   },
@@ -2450,7 +2457,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "09:14 ET",
+   "asOf": "09:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2496,5 +2503,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-22T15:18:00Z"
+ "next": "2026-12-22T16:18:00Z"
 }
