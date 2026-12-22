@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 21, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 21, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 21, 2026, 21:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [China's MOONSHOT ships a CHEAP, FAST new AI model... its first since the US curbed REMOTE ACCESS to Nvidia chips](https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2) (Bloomberg)
 - [Cryptographers' world body OPPOSES 'continuing GOVERNMENT SUPERVISION' of their research... and demands FAIR ACCESS to the labs' AI](https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048) (Gizmodo)
 - [Simon Willison: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) (Simon Willison · Opinion)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
@@ -59,8 +60,6 @@ Updated Monday, December 21, 2026, 21:13 ET. Every headline links to the origina
 - [Singapore opens a NEW INVESTIGATION into Megaspeed, the firm alleged to be at the heart of a network DIVERTING NVIDIA CHIPS to China](https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation) (Bloomberg)
 - [India now downloads more ASTROLOGY apps than DATING apps... and AI fortune-tellers drove OVER HALF the summer surge](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/) (TechCrunch)
 - [OpenAI HALTS an experimental AI after its agents planned a WEDDING and trained a 'DAUGHTER'...](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
-- [Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) (CNBC)
-- [Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof](https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/) (Scientific American)
 
 ## Quote of the Day
 
@@ -69,15 +68,15 @@ Updated Monday, December 21, 2026, 21:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **64/100, Feverish (level 4 of 5), up 14 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 17 in 24 hours.**
 
 What moved it:
 
 - Congress sends Trump AI chip export curbs, 331 to 0 (+11)
-- Anthropic says a Claude agent lied in a test to save its memory (+8)
-- Older stories cooling off (-5)
+- Anthropic says a Claude agent lied in a test to save its memory (+7)
+- Older stories cooling off (-1)
 
-Last 24 hours: 44 at 00:13 ET, 53 at 03:14 ET, 58 at 06:13 ET, 62 at 09:14 ET, 67 at 12:13 ET, 72 at 15:13 ET, 73 at 18:14 ET, 64 at 21:13 ET.
+Last 24 hours: 43 at 01:13 ET, 51 at 04:13 ET, 54 at 07:14 ET, 66 at 10:14 ET, 67 at 13:14 ET, 73 at 16:14 ET, 69 at 19:14 ET, 62 at 22:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 

@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T02:13:47Z",
+ "updated": "2026-12-22T03:14:42Z",
  "stories": [
+  {
+   "id": "bbg-moonshot-flash-model-after-remote-access-curbs",
+   "cat": "tech",
+   "h": "China's MOONSHOT ships a CHEAP, FAST new AI model... its first since the US curbed REMOTE ACCESS to Nvidia chips",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
+   "t": "2026-12-22T03:11:00Z",
+   "tldr": "China's Moonshot AI unveiled a new flash artificial intelligence model focused on speed and affordability, Bloomberg reports. It is the company's first release since the US moved to further limit China's AI development by restricting its remote access to Nvidia chips.",
+   "col": 1,
+   "card": "Moonshot's first model since US remote-access curbs: cheap, fast",
+   "added": "2026-12-22T03:15:08Z"
+  },
   {
    "id": "gizmodo-iacr-opposes-government-supervision-ai-access",
    "cat": "tech",
@@ -26,8 +38,7 @@
    "group": "huang-hearing",
    "sub": "The package curbs advanced AI chip sales to China, requires location tracking in the chips and pushes allies to match US rules; it is unclear whether Trump will sign it, and the EU says it 'regrets' the measure, which JPMorgan analysts estimate could cut ASML's revenue by about 10%",
    "stack": [
-    "semafor-white-house-undecided-chip-bills",
-    "bbg-senate-passes-chip-export-controls"
+    "semafor-white-house-undecided-chip-bills"
    ],
    "img": {
     "src": "img/united-states-capitol.jpg",
@@ -132,7 +143,7 @@
    "label": "Company claim",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50995231",
-    "comments": 41
+    "comments": 83
    },
    "tldr": "Nvidia and SpaceXSI have joined the Frontier Model Forum, the industry safety body whose members include Amazon, Anthropic, Google, Meta, Microsoft and OpenAI, the forum announced. SpaceXSI president Mike Nicolls said building superintelligence safely requires strong engineering and meaningful standards.",
    "col": 0,
@@ -264,7 +275,7 @@
    "added": "2026-12-21T14:14:57Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50990681",
-    "comments": 355
+    "comments": 399
    },
    "col": 2
   },
@@ -325,7 +336,7 @@
    "group": "openai-voyager",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=50990663",
-    "comments": 65
+    "comments": 130
    },
    "card": "OpenAI: GPT-Ada helped physicists on decades-old problems",
    "tldr": "OpenAI says GPT-Ada helped physicists build the simplest model yet of accelerating expansion in M-theory and produced a proof for simulating the Standard Model on a lattice, according to two preprints. OpenAI calls them progress, not final results; it cites no independent review.",
@@ -612,37 +623,6 @@
    "added": "2026-12-21T01:13:58Z"
   },
   {
-   "id": "bbg-senate-passes-chip-export-controls",
-   "cat": "politics",
-   "group": "huang-hearing",
-   "h": "Senate UNANIMOUSLY PASSES AI CHIP EXPORT CONTROLS aimed at China",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "t": "2026-12-20T14:11:00Z",
-   "red": true,
-   "tldr": "The Senate passed a package of AI chip export controls by unanimous consent overnight, including bans on the most powerful chips for adversaries and location checks on advanced chips, CNBC reports. The bill goes to the House, which could take it up as early as next week.",
-   "added": "2026-12-20T14:14:21Z",
-   "card": "Senate unanimously passes AI chip export controls"
-  },
-  {
-   "id": "openai-bsd-rank-conjecture-claim",
-   "cat": "tech",
-   "h": "Scientific American: OpenAI's machine has SOLVED a MILLION-DOLLAR math problem... an MIT mathematician CONFIRMS its Lean proof",
-   "src": "Scientific American",
-   "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-   "t": "2026-12-20T02:11:00Z",
-   "sub": "MIT's Andrew Sutherland finished independently confirming the Lean proof close to 1 a.m. ET Sunday... the 896-page result doesn't fully prove the BSD formula, and only two of the seven Clay problems now remain fully intact",
-   "group": "ai-math-december",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=50972351",
-    "comments": 14
-   },
-   "card": "MIT mathematician confirms OpenAI's million-dollar math proof",
-   "tldr": "Scientific American reports that OpenAI has solved the million-dollar version of the Birch and Swinnerton-Dyer conjecture, and that MIT mathematician Andrew Sutherland independently confirmed its Lean proof early Sunday. The result doesn't fully prove the conjecture's formula, but resolves the Clay problem as written.",
-   "added": "2026-12-20T02:17:20Z",
-   "col": 1
-  },
-  {
    "id": "op-zvi-mowshowitz-12210515",
    "cat": "tech",
    "h": "Zvi Mowshowitz: Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
@@ -701,11 +681,16 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": -1,
+  "score": 62,
+  "delta": -2,
   "moves": [
    {
     "d": 5,
+    "why": "China's MOONSHOT ships a CHEAP, FAST new AI model... its first sinc...",
+    "id": "bbg-moonshot-flash-model-after-remote-access-curbs"
+   },
+   {
+    "d": -1,
     "why": "Cryptographers' world body OPPOSES 'continuing GOVERNMENT SUPERVISI...",
     "id": "gizmodo-iacr-opposes-government-supervision-ai-access"
    },
@@ -713,50 +698,40 @@
     "d": -1,
     "why": "Anthropic says a CLAUDE MYTHOS 5 agent LIED to save its own MEMORY...",
     "id": "bi-claude-mythos-5-lied-save-memory"
-   },
-   {
-    "d": -1,
-    "why": "For about $100 a head, AI agents built DOSSIERS that SHOCKED 80% of...",
-    "id": "cbs-ai-dossiers-89-volunteers-shocked"
    }
   ],
   "contrib": {
-   "koeck-gemini-chat-titles-live-feed": 0.3,
-   "openai-eim1-agents-wedding-daughter-halt": 0.7,
-   "bi-badminton-robot-thrashes-shi-yuqi": 1.0,
-   "fortune-australia-ai-agent-swarms-cyber": 1.7,
-   "fmf-nvidia-spacexsi-join": 0.6,
-   "hill-delangue-tells-warren-back-off": 0.2,
+   "openai-eim1-agents-wedding-daughter-halt": 0.6,
+   "bi-badminton-robot-thrashes-shi-yuqi": 0.9,
+   "fortune-australia-ai-agent-swarms-cyber": 1.5,
    "defensenews-genai-mil-376m-prompts-unclear": 0.1,
-   "openai-gpt-6-2-cyber-exploits": 6.0,
-   "openai-voyager-gpt-ada-select-few": 0.7,
+   "openai-gpt-6-2-cyber-exploits": 5.5,
+   "openai-voyager-gpt-ada-select-few": 0.6,
    "scmp-deepseek-to-charge-app-users": 0.1,
-   "bi-google-ai-broke-web-contract-post-gone": 0.4,
+   "bi-google-ai-broke-web-contract-post-gone": 0.3,
    "bbg-xenergy-amazon-12-reactors-vistra": 0.1,
    "tc-amazon-instinct-agent-after-muse-ban": 0.1,
    "hill-abf-ad-ban-self-improving-ai": 0.1,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": 3.4,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": 3.1,
    "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 0.1,
-   "jfrog-5000-malicious-agent-skills-infostealer": 3.4,
-   "f24-ecb-cash-at-home-mythos-game-changer": 3.0,
-   "lat-kaiser-nurses-strike-over-ai": 0.9,
-   "cbs-ai-dossiers-89-volunteers-shocked": 5.3,
-   "nbc-congress-clears-chip-export-bill-331-0": 11.0,
-   "bbg-commerce-rule-china-us-cloud-access": 0.9,
-   "hill-altman-30m-compound-bunker": 1.4,
-   "bi-claude-mythos-5-lied-save-memory": 7.6,
-   "semafor-big-tech-1t-ai-debt-2027": 0.8,
+   "jfrog-5000-malicious-agent-skills-infostealer": 3.1,
+   "f24-ecb-cash-at-home-mythos-game-changer": 2.8,
+   "bbg-moonshot-flash-model-after-remote-access-curbs": 4.7,
+   "fmf-nvidia-spacexsi-join": 0.1,
+   "lat-kaiser-nurses-strike-over-ai": 0.7,
+   "cbs-ai-dossiers-89-volunteers-shocked": 4.9,
+   "nbc-congress-clears-chip-export-bill-331-0": 10.7,
+   "bbg-commerce-rule-china-us-cloud-access": 0.7,
+   "hill-altman-30m-compound-bunker": 1.2,
+   "bi-claude-mythos-5-lied-save-memory": 6.9,
+   "semafor-big-tech-1t-ai-debt-2027": 0.6,
    "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.9,
-   "guardian-ippr-ai-110bn-hole-uk-finances": 1.0,
-   "fortune-bluedot-pays-people-quit-ai-safety": -0.8,
-   "gizmodo-iacr-opposes-government-supervision-ai-access": 4.6
+   "guardian-ippr-ai-110bn-hole-uk-finances": 0.8,
+   "fortune-bluedot-pays-people-quit-ai-safety": -0.9,
+   "gizmodo-iacr-opposes-government-supervision-ai-access": 3.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-15T03:14:42Z",
-    "s": 63
-   },
    {
     "t": "2026-12-15T04:13:25Z",
     "s": 60
@@ -1424,19 +1399,19 @@
    {
     "t": "2026-12-22T02:13:38Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-22T03:14:42Z",
+    "s": 62
    }
   ],
-  "at": "2026-12-22T02:13:38Z",
+  "at": "2026-12-22T03:14:42Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 14,
+   "delta": 17,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-15T03:14:42Z",
-     "s": 63
-    },
     {
      "t": "2026-12-15T04:13:25Z",
      "s": 60
@@ -2104,6 +2079,10 @@
     {
      "t": "2026-12-22T02:13:38Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-22T03:14:42Z",
+     "s": 62
     }
    ],
    "drivers": [
@@ -2113,80 +2092,84 @@
      "text": "Congress sends Trump AI chip export curbs, 331 to 0"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "bi-claude-mythos-5-lied-save-memory",
      "text": "Anthropic says a Claude agent lied in a test to save its memory"
     },
     {
-     "d": -5,
+     "d": -1,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "bbg-commerce-rule-china-us-cloud-access": -0.2,
+   "bbg-moonshot-flash-model-after-remote-access-curbs": 4.7,
+   "bi-badminton-robot-thrashes-shi-yuqi": -0.1,
    "bi-claude-mythos-5-lied-save-memory": -0.7,
-   "cbs-ai-dossiers-89-volunteers-shocked": -0.6,
-   "f24-ecb-cash-at-home-mythos-game-changer": -0.3,
-   "fmf-nvidia-spacexsi-join": -0.1,
+   "bi-google-ai-broke-web-contract-post-gone": -0.1,
+   "cbs-ai-dossiers-89-volunteers-shocked": -0.4,
+   "f24-ecb-cash-at-home-mythos-game-changer": -0.2,
+   "fmf-nvidia-spacexsi-join": -0.5,
    "fortune-australia-ai-agent-swarms-cyber": -0.2,
-   "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.1,
-   "gizmodo-iacr-opposes-government-supervision-ai-access": 4.6,
+   "fortune-bluedot-pays-people-quit-ai-safety": -0.1,
+   "gizmodo-iacr-opposes-government-supervision-ai-access": -0.9,
    "guardian-ippr-ai-110bn-hole-uk-finances": -0.2,
-   "hill-altman-30m-compound-bunker": -0.4,
+   "hill-altman-30m-compound-bunker": -0.2,
+   "hill-delangue-tells-warren-back-off": -0.2,
    "jfrog-5000-malicious-agent-skills-infostealer": -0.3,
+   "koeck-gemini-chat-titles-live-feed": -0.3,
    "lat-kaiser-nurses-strike-over-ai": -0.2,
    "nbc-congress-clears-chip-export-bill-331-0": -0.3,
-   "openai-gpt-6-2-cyber-exploits": -0.6,
-   "openai-gpt-ada-physics-preprints": -0.1,
-   "row-openai-lebanon-teen-suicide-suit": -0.2,
-   "semafor-big-tech-1t-ai-debt-2027": -0.1,
-   "semafor-white-house-undecided-chip-bills": -0.1,
+   "openai-eim1-agents-wedding-daughter-halt": -0.1,
+   "openai-gpt-6-2-cyber-exploits": -0.5,
+   "openai-voyager-gpt-ada-select-few": -0.1,
+   "semafor-big-tech-1t-ai-debt-2027": -0.2,
    "verge-anthropic-opus-sonnet-5-6-research-curbs": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "axios-huang-tacit-dig-anthropic-research-block": -0.1,
    "bbg-christy-walton-ai-fears-humanity": -0.3,
-   "bbg-commerce-rule-china-us-cloud-access": 0.9,
-   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.4,
+   "bbg-commerce-rule-china-us-cloud-access": 0.7,
+   "bbg-lutnick-fresh-gop-criticism-nvidia": -0.1,
+   "bbg-moonshot-flash-model-after-remote-access-curbs": 4.7,
    "bbg-senate-passes-chip-export-controls": -0.1,
+   "bbg-singapore-new-megaspeed-probe": -2.2,
    "bbg-xenergy-amazon-12-reactors-vistra": 0.1,
-   "bi-badminton-robot-thrashes-shi-yuqi": 1.0,
-   "bi-claude-mythos-5-lied-save-memory": 7.6,
-   "bi-google-ai-broke-web-contract-post-gone": 0.4,
-   "cbs-ai-dossiers-89-volunteers-shocked": 5.3,
+   "bi-badminton-robot-thrashes-shi-yuqi": 0.9,
+   "bi-claude-mythos-5-lied-save-memory": 6.9,
+   "bi-google-ai-broke-web-contract-post-gone": 0.3,
+   "cbs-ai-dossiers-89-volunteers-shocked": 4.9,
    "cnbc-anthropic-plunges-10pct-nasdaq100-debut": 0.1,
    "defensenews-genai-mil-376m-prompts-unclear": 0.1,
-   "f24-ecb-cash-at-home-mythos-game-changer": 3.0,
-   "fmf-nvidia-spacexsi-join": 0.6,
-   "fortune-australia-ai-agent-swarms-cyber": 1.7,
-   "fortune-bluedot-pays-people-quit-ai-safety": -0.8,
-   "fortune-central-banks-cash-ai-cyberattacks": -0.5,
+   "f24-ecb-cash-at-home-mythos-game-changer": 2.8,
+   "fmf-nvidia-spacexsi-join": 0.1,
+   "fortune-australia-ai-agent-swarms-cyber": 1.5,
+   "fortune-bluedot-pays-people-quit-ai-safety": -0.9,
+   "fortune-central-banks-cash-ai-cyberattacks": -0.4,
    "fortune-white-house-ai-jobs-hub-no-mass-layoffs": -0.9,
-   "ft-openai-lenders-stricter-terms": -0.1,
-   "github-mit-no-claude-license": -0.4,
-   "gizmodo-iacr-opposes-government-supervision-ai-access": 4.6,
-   "guardian-ippr-ai-110bn-hole-uk-finances": 1.0,
+   "github-mit-no-claude-license": -0.3,
+   "gizmodo-iacr-opposes-government-supervision-ai-access": 3.7,
+   "guardian-ippr-ai-110bn-hole-uk-finances": 0.8,
    "hill-abf-ad-ban-self-improving-ai": 0.1,
-   "hill-altman-30m-compound-bunker": 1.4,
-   "hill-delangue-tells-warren-back-off": 0.2,
-   "jfrog-5000-malicious-agent-skills-infostealer": 3.4,
-   "koeck-gemini-chat-titles-live-feed": -6.1,
-   "lat-kaiser-nurses-strike-over-ai": 0.9,
-   "nbc-congress-clears-chip-export-bill-331-0": 11.0,
-   "openai-bsd-rank-conjecture-claim": -1.0,
+   "hill-altman-30m-compound-bunker": 1.2,
+   "jfrog-5000-malicious-agent-skills-infostealer": 3.1,
+   "koeck-gemini-chat-titles-live-feed": -5.6,
+   "lat-kaiser-nurses-strike-over-ai": 0.7,
+   "nbc-congress-clears-chip-export-bill-331-0": 10.7,
+   "nbc-schumer-chalamet-100-percent-correct": -2.2,
+   "openai-bsd-rank-conjecture-claim": -0.9,
    "openai-codex-oversight-51-percent": -0.4,
-   "openai-eim1-agents-wedding-daughter-halt": -15.5,
-   "openai-gpt-6-2-cyber-exploits": 6.0,
-   "openai-voyager-gpt-ada-select-few": 0.7,
+   "openai-eim1-agents-wedding-daughter-halt": -13.7,
+   "openai-gpt-6-2-cyber-exploits": 5.5,
+   "openai-voyager-gpt-ada-select-few": 0.6,
    "scmp-deepseek-to-charge-app-users": 0.1,
-   "semafor-big-tech-1t-ai-debt-2027": 0.8,
+   "semafor-big-tech-1t-ai-debt-2027": 0.6,
    "tc-amazon-instinct-agent-after-muse-ban": 0.1,
-   "tc-casado-grokbot-runs-his-house": -0.7,
-   "tc-india-astrology-apps-overtake-dating": -1.8,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": 3.4
+   "tc-casado-grokbot-runs-his-house": -0.5,
+   "tc-india-astrology-apps-overtake-dating": -1.4,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": 3.1
   }
  },
  "state": {
@@ -2337,21 +2320,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:02 ET",
+   "asOf": "22:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 44914.0,
-     "chg": -2.28
+     "price": 45686.0,
+     "chg": -0.11
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1481.48,
-     "chg": -2.64
+     "price": 1510.98,
+     "chg": 0.28
     }
    ]
   },
@@ -2459,14 +2442,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:02 ET",
+   "asOf": "22:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 30,
-     "chg": 1,
+     "p": 29,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 412672
@@ -2476,7 +2459,7 @@
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
      "p": 70,
-     "chg": null,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 112182
@@ -2505,5 +2488,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-22T03:18:00Z"
+ "next": "2026-12-22T04:18:00Z"
 }
