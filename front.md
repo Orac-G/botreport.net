@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 23, 2026, 06:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- ['We can SURVIVE OFF-GRID': Sam Altman's ranch has REINFORCED BASEMENTS and $2.2 MILLION of backup-power plans](https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/) (Fortune)
+- [A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials) (South China Morning Post)
 - [$512 MILLION of deals for Nvidia chips barred from China sat in PLAIN SIGHT in public filings, CBS finds](https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/) (CBS News)
 - [Hackers got into ServiceNow's AI Platform through a CRITICAL hole before it was patched, the company warns](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/) (BleepingComputer)
 - [Asked if he'll sign the 331-0 AI chip crackdown, Trump says: 'WE'LL SEE'...](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html) (CNBC)
@@ -55,8 +57,6 @@ Updated Wednesday, December 23, 2026, 06:14 ET. Every headline links to the orig
 - [AI AGENTS targeted 130+ DEFENSE suppliers, researchers say... and a human OVERRODE one refusal](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) (The Record)
 - [Google DeepMind's AI mind-reader QUITS: 'We might hit AGI NEXT YEAR'...](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) (TechCrunch)
 - [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
-- [2027 brings the BIGGEST data-center jump ever: new sites able to draw nearly FOUR NEW YORK CITIES of power](https://www.washingtonpost.com/technology/interactive/2026/12/21/record-breaking-surge-data-centers-will-power-up-next-year/) (Washington Post)
-- [Ivanti PULLS THE PLUG on its whole IT-service cloud after an 'AI-POWERED' cyberattack...](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) (BleepingComputer)
 - [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
 - [DeepSeek's new OPEN-WEIGHT AI beats rivals at hacking... for as little as 23 CENTS, SCMP says](https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents) (South China Morning Post)
 - [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
@@ -70,15 +70,15 @@ Updated Wednesday, December 23, 2026, 06:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **69/100, Surreal (level 4 of 5), down 1 in 24 hours.**
+How Sci-Fi is Today? **69/100, Surreal (level 4 of 5), unchanged in 24 hours.**
 
 What moved it:
 
 - China weighs a rare earth ban over the AI chip bill (+16)
 - Security chiefs brace for under SIX MONTHS to swap encryption (+14)
-- Older stories cooling off (-31)
+- Older stories cooling off (-30)
 
-Last 24 hours: 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET.
+Last 24 hours: 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
