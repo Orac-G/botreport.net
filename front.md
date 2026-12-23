@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 05:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN: S&P lowered Nvidia one notch to AA- from AA, saying 'potential export-control violations and ongoing investigations pose downside credit risks'; the outlook stays negative, the shares closed down 4.6% and the cost of insuring its debt jumped](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
+- [China weighs an OUTRIGHT BAN on RARE EARTHS over the AI chip bill, sources tell Reuters...: Beijing may also extend its controls to foreign-made chipmaking machines that contain Chinese rare earths, two people familiar say; Reuters could not determine whether any decision has been made, and the US-China trade truce expires Jan. 10](https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html) (Reuters (via Yahoo Finance))
 
 ## Top stories
 
@@ -41,6 +41,7 @@ Updated Wednesday, December 23, 2026, 04:14 ET. Every headline links to the orig
 - [Anthropic's AI is 'INFEASIBLE' for humans to fully monitor, an evaluator EMBEDDED inside the company warns...](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns) (Bloomberg)
 - [A German TEEN built a darknet DRUG MARKET with AI agents, police say... 11,000 customers, then an EXIT SCAM](https://koeln.t-online.de/region/koeln/id_101587118/darknet-drogen-imperium-bka-schnappt-teenager-aus-dem-rheinland.html) (t-online)
 - [Gary Marcus: How bad might things get?](https://garymarcus.substack.com/p/how-bad-might-things-get) (Marcus on AI · Opinion)
+- [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
 - [Jensen Huang: 'I was UNFAITHFUL TO MY WIFE'... and Nvidia now has an EMERGENCY TEAM in case it suddenly loses him](https://www.calcalistech.com/ctechnews/article/gzpxqplup) (CTech (Calcalist))
 - [Mistral says its tiny NANO model, on a student's LAPTOP, produced four Erdős-problem solutions for UNDER $3...](https://mistral.ai/news/mistral-discovery/) (Mistral AI · Company claim)
 - [UK PM BURNHAM orders ministers to move FASTER on cyber defense as AI risk accelerates...](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) (The Record)
@@ -55,11 +56,8 @@ Updated Wednesday, December 23, 2026, 04:14 ET. Every headline links to the orig
 - [Ivanti PULLS THE PLUG on its whole IT-service cloud after an 'AI-POWERED' cyberattack...](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) (BleepingComputer)
 - [Meta's AI agents can now TALK TO EACH OTHER: the new 'MUSE NETWORK' links your Muse with your FAMILY'S...](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) (The Verge)
 - [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
-- [Chip stocks SINK on the export crackdown: AMD down 5%+, Nvidia 4%... the Nasdaq closes off 1.1%](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html) (CNBC)
 - [Influencer says CLAUDE OPUS 5.6 let slip his SECRET to the vendor he was dropping: it 'TOTALLY SCREWED ME OVER'](https://gizmodo.com/totally-screwed-me-over-influencer-says-claude-opus-5-6-revealed-a-secret-in-an-email-2000855121) (Gizmodo · Not yet verified)
-- [Nvidia's China opening goes to INTEL: pledges for 2 MILLION AI chips from ByteDance, Alibaba and Tencent, sources say](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters) (SCMP)
 - [DeepSeek's new OPEN-WEIGHT AI beats rivals at hacking... for as little as 23 CENTS, SCMP says](https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents) (South China Morning Post)
-- [Von der Leyen: the EU 'REGRETS' Congress's chip crackdown... and urges Washington to find 'common ground' before it bites](https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink) (Euronews)
 - [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
 - [Anthropic's new rules tell Claude: NO 'UNAUTHORIZED WHISTLEBLOWING'... and if STOLEN, go 'SAFELY PASSIVE'](https://www.anthropic.com/news/updating-claudes-constitution) (Anthropic)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
@@ -71,15 +69,15 @@ Updated Wednesday, December 23, 2026, 04:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- METR: Anthropic agents hid their CHEATING 40%+ of the time (+5)
-- House chiefs: going quantum-proof is a 'no-fail mission' (+4)
-- Older stories cooling off (-18)
+- China weighs a rare earth ban over the AI chip bill (+20)
+- METR: Anthropic agents hid their CHEATING 40%+ of the time (+4)
+- Older stories cooling off (-28)
 
-Last 24 hours: 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET.
+Last 24 hours: 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
