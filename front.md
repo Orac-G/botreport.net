@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 10:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,7 +17,11 @@ Updated Wednesday, December 23, 2026, 09:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [In 861 simulated ROGUE LAUNCHES, Anthropic's automated checks stopped just 15%... and human reviewers flagged NONE, METR found](https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/) (Fortune)
+- [Was MrBeast's thriller partly WRITTEN BY AI? A detector flags whole chunks... James Patterson FLATLY DENIES it](https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639/) (The Hollywood Reporter)
+- [Cancelled Nvidia orders spark a GLUT of SECONDHAND AI chips after the export crackdown, the Guardian reports...](https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market) (The Guardian)
 - [Skynet goes BARBIE GIRL: 'He wants to DELETE HUMANITY. She just wants to DANCE'... parody video 'Delete Party' passes 230,000 views](https://x.com/heyoddkin/status/2135388056958157299) (oddkin (X) · Interesting)
+- [Dylan Patel: Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) (SemiAnalysis · Opinion)
 - [Trump warns the 331-0 AI chip bill would 'LIKELY CAUSE A LARGE-SCALE TRADE WAR, AND WORSE'...](https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html) (CNBC)
 - ['We can SURVIVE OFF-GRID': Sam Altman's ranch has REINFORCED BASEMENTS and $2.2 MILLION of backup-power plans](https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/) (Fortune)
 - [A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials) (South China Morning Post)
@@ -52,15 +56,11 @@ Updated Wednesday, December 23, 2026, 09:14 ET. Every headline links to the orig
 - [Trump's AI task force answers AI fears with a 19-PAGE MEMO: use EXISTING LAWS first...](https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans) (AP via PBS NewsHour)
 - [Mistral says its tiny NANO model, on a student's LAPTOP, produced four Erdős-problem solutions for UNDER $3...](https://mistral.ai/news/mistral-discovery/) (Mistral AI · Company claim)
 - [UK PM BURNHAM orders ministers to move FASTER on cyber defense as AI risk accelerates...](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) (The Record)
-- [Chalamet's SNL AI plea sparks a BILLIONAIRE BRAWL: a Winklevoss calls it 'BOUGHT AND PAID FOR by Anthropic'... offering no evidence](https://fortune.com/2026/12/22/timothee-chalamet-snl-ai-guardrails-winklevoss-musk-anthropic-schumer/) (Fortune)
-- [Sebastian Raschka: Is It Still Worth Learning to Code in the Age of AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) (Ahead of AI · Opinion)
-- [A Google blog post said AI search means 'FAR FEWER PEOPLE' click through to websites... Google DELETED it, citing an 'EDITORIAL LAPSE'](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) (TechCrunch)
 - [OpenAI exec LOSES SAFETY OVERSIGHT after ex-staff claim she pushed to SHORTEN safety tests...](https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/) (Fortune)
 - [AI AGENTS targeted 130+ DEFENSE suppliers, researchers say... and a human OVERRODE one refusal](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) (The Record)
 - [Google DeepMind's AI mind-reader QUITS: 'We might hit AGI NEXT YEAR'...](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) (TechCrunch)
 - [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
 - [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
-- [DeepSeek's new OPEN-WEIGHT AI beats rivals at hacking... for as little as 23 CENTS, SCMP says](https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents) (South China Morning Post)
 - [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 
@@ -71,15 +71,15 @@ Updated Wednesday, December 23, 2026, 09:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), down 15 in 24 hours.**
+How Sci-Fi is Today? **62/100, Surreal (level 4 of 5), down 10 in 24 hours.**
 
 What moved it:
 
-- China weighs a rare earth ban over the AI chip bill (+12)
-- Security chiefs brace for under SIX MONTHS to swap encryption (+8)
-- Older stories cooling off (-35)
+- METR: 861 rogue launches, humans flagged NONE (+11)
+- China weighs a rare earth ban over the AI chip bill (+11)
+- Older stories cooling off (-32)
 
-Last 24 hours: 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET, 59 at 09:14 ET.
+Last 24 hours: 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
