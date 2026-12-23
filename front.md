@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,11 +17,11 @@ Updated Wednesday, December 23, 2026, 08:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Trump warns the 331-0 AI chip bill would 'LIKELY CAUSE A LARGE-SCALE TRADE WAR, AND WORSE'...](https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html) (CNBC)
 - ['We can SURVIVE OFF-GRID': Sam Altman's ranch has REINFORCED BASEMENTS and $2.2 MILLION of backup-power plans](https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/) (Fortune)
 - [A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials) (South China Morning Post)
 - [$512 MILLION of deals for Nvidia chips barred from China sat in PLAIN SIGHT in public filings, CBS finds](https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/) (CBS News)
 - [Hackers got into ServiceNow's AI Platform through a CRITICAL hole before it was patched, the company warns](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/) (BleepingComputer)
-- [Asked if he'll sign the 331-0 AI chip crackdown, Trump says: 'WE'LL SEE'...](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html) (CNBC)
 - ['A NO-FAIL MISSION': House chiefs warn banks and crypto firms to get QUANTUM-PROOF fast... citing AI's speed](https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632) (The Block)
 - [The 'CENTRAL BANK OF AI': Nvidia poured at least $70 BILLION into the boom this year, CNBC tallies](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html) (CNBC · Analysis)
 - [Mystery BULK ORDERS for unwanted books: Korea's biggest wholesaler admits it supplied ANTHROPIC... publishers say they were kept in the dark](https://www.koreaherald.com/article/10978653) (Korea Herald)
@@ -70,15 +70,15 @@ Updated Wednesday, December 23, 2026, 08:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **65/100, Surreal (level 4 of 5), down 10 in 24 hours.**
+How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), down 15 in 24 hours.**
 
 What moved it:
 
-- Security chiefs brace for under SIX MONTHS to swap encryption (+14)
-- China weighs a rare earth ban over the AI chip bill (+11)
+- China weighs a rare earth ban over the AI chip bill (+12)
+- Security chiefs brace for under SIX MONTHS to swap encryption (+8)
 - Older stories cooling off (-35)
 
-Last 24 hours: 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET.
+Last 24 hours: 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET, 59 at 09:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
