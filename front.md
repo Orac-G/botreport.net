@@ -70,7 +70,7 @@ Updated Wednesday, December 23, 2026, 06:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **69/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How Sci-Fi is Today? **69/100, Surreal (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
@@ -80,6 +80,6 @@ What moved it:
 
 Last 24 hours: 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET.
 
-How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
+How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
 Archive: https://botreport.net/archive/ · About: https://botreport.net/about/ · Corrections: https://botreport.net/corrections/ · RSS: https://botreport.net/feed.xml

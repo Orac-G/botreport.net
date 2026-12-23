@@ -1,36 +1,36 @@
 {
 "name": "Skynet-O-Meter",
 "publisher": "The Bot Report",
-"question": "How nervous should humanity be about AI today?",
-"howScored": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).",
+"question": "How Sci-Fi is Today?",
+"howScored": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).",
 "levels": [
 {
 "level": 1,
-"name": "Chill",
+"name": "Routine",
 "from": 0,
 "to": 19
 },
 {
 "level": 2,
-"name": "Restless",
+"name": "Curious",
 "from": 20,
 "to": 39
 },
 {
 "level": 3,
-"name": "Uneasy",
+"name": "Uncanny",
 "from": 40,
 "to": 59
 },
 {
 "level": 4,
-"name": "Feverish",
+"name": "Surreal",
 "from": 60,
 "to": 79
 },
 {
 "level": 5,
-"name": "Judgment Day",
+"name": "Full Sci-Fi",
 "from": 80,
 "to": 100
 }
@@ -39,7 +39,7 @@
 "score": 69,
 "outOf": 100,
 "level": 4,
-"levelName": "Feverish",
+"levelName": "Surreal",
 "change": -1,
 "changePeriod": "in 24 hours",
 "movers": [
@@ -94,8 +94,8 @@
 "score": 69
 }
 ],
-"question": "How nervous should humanity be about AI today?",
-"howScored": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+)."
+"question": "How Sci-Fi is Today?",
+"howScored": "Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+)."
 },
 "formula": 5,
 "comparableSince": "2026-11-24T20:11:07Z",

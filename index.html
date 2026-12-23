@@ -466,7 +466,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
     <section class="box meter" aria-labelledby="meter-h">
       <div class="meter-title">
         <h2 id="meter-h">Skynet-O-Meter</h2>
-        <p class="meter-q">How nervous should humanity be about AI today?</p>
+        <p class="meter-q">How Sci-Fi is Today?</p>
       </div>
       <a class="dial" href="/skynet/" title="The Skynet-O-Meter: what moved it, the past week, records, how it works">
         <svg id="gauge" viewBox="0 0 200 128" role="img" aria-label="Skynet-O-Meter reading"></svg>
@@ -495,7 +495,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
           <button class="pop-x" type="button" popovertarget="levels-pop" popovertargetaction="hide" aria-label="Close">×</button>
         </div>
         <ol id="levels"></ol>
-        <p class="formula">The score measures what the AI news means, not how much of it there is. Each story is rated once, when it is added: capability, autonomy and control, and real-world harm (0 to 3 each), surprise (0 to 2), and good news, such as a new safeguard or a debunked scare, which pulls the meter down. A story earns half a point for being news plus its ratings; the lead and a red headline add 2 each, and Hacker News buzz up to 1. Its weight halves every 3, 6, 12 or 48 hours, depending on how big it is, and it keeps counting after it leaves the page. Related stories count once (then a quarter, then a tenth), except after a world-changing event, whose follow-ups all count. The total goes on a curve that starts at 10 and flattens out below 80. The siren adds 20; the editor can add or take away up to 10, always with a reason, and it fades out over 12 hours. Only the siren can take it to Judgment Day; otherwise it stops at 79. Version 5, Nov. 29, 2026.</p>
+        <p class="formula">The score measures what the AI news means, not how much of it there is. Each story is rated once, when it is added: capability, autonomy and control, and real-world harm (0 to 3 each), surprise (0 to 2), and good news, such as a new safeguard or a debunked scare, which pulls the meter down. A story earns half a point for being news plus its ratings; the lead and a red headline add 2 each, and Hacker News buzz up to 1. Its weight halves every 3, 6, 12 or 48 hours, depending on how big it is, and it keeps counting after it leaves the page. Related stories count once (then a quarter, then a tenth), except after a world-changing event, whose follow-ups all count. The total goes on a curve that starts at 10 and flattens out below 80. The siren adds 20; the editor can add or take away up to 10, always with a reason, and it fades out over 12 hours. Only the siren can take it to Full Sci-Fi; otherwise it stops at 79. Version 5, Nov. 29, 2026.</p>
       </div>
     </section>
     <section class="box quote" aria-labelledby="quote-h">
@@ -574,7 +574,7 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
 <li><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Boris Cherny: We are entering the software singularity</a> <small>(Boris Cherny (blog) · Opinion)</small></li>
 </ul>
 <p><strong>Quote of the Day:</strong> &ldquo;It was also widely known, in my opinion, that OpenAI’s mainline models were becoming increasingly misaligned&rdquo; &mdash; Mikita Balesni, a former OpenAI safety researcher, in a sworn statement filed in a multistate lawsuit against OpenAI, as reported by Fortune</p>
-<h2>Skynet-O-Meter</h2><p>How nervous should humanity be about AI today? <strong>69/100, Feverish (level 4 of 5), down 1 in 24 hours.</strong></p>
+<h2>Skynet-O-Meter</h2><p>How Sci-Fi is Today? <strong>69/100, Surreal (level 4 of 5), down 1 in 24 hours.</strong></p>
 <p>What moved it: China weighs a rare earth ban over the AI chip bill (+16); Security chiefs brace for under SIX MONTHS to swap encryption (+14); Older stories cooling off (-31).</p>
 <p>Last 24 hours: 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET.</p>
 <p><a href="/archive/">Past days</a> · <a href="/feed.xml">RSS feed</a></p>
@@ -682,11 +682,11 @@ b.querySelector('.x').addEventListener('click',function(){b.hidden=true;s('bb-ba
   const LABEL = Object.fromEntries(BEATS);
   // Skynet-O-Meter levels, like DEFCON stages: index 1 (green, calm) to 5 (red, all hands).
   const LEVELS = [null,
-    { name: "Chill", def: "Business as usual. Models ship, stocks drift, nobody panics." },
-    { name: "Restless", def: "Something's stirring. A big launch, a fresh lawsuit, a CEO saying something strange." },
-    { name: "Uneasy", def: "Real tremors. Regulators circling, markets jumpy, a scandal brewing." },
-    { name: "Feverish", def: "Full fever. Billion-dollar swings, executives ousted, Congress on the warpath." },
-    { name: "Judgment Day", def: "All hands. The kind of day they'll make documentaries about." },
+    { name: "Routine", def: "A machine wrote your morning newspaper. Apparently that’s routine now." },
+    { name: "Curious", def: "Something interesting is stirring." },
+    { name: "Uncanny", def: "You remember reading about this in a book." },
+    { name: "Surreal", def: "You remember watching this in a movie." },
+    { name: "Full Sci-Fi", def: "You’re in the movie." },
   ];
   const lc = (n) => "var(--l" + n + ")";
   // A headline turns red only while it is big (red: true in the data), under 3 hours old, and among the 5 newest such stories.
