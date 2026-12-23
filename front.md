@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Wednesday, December 23, 2026, 07:15 ET. Every headline links to the orig
 
 ## Top stories
 
+- [SpaceX's Nvidia REBATES DWARFED all other customers' COMBINED, NYT reports...](https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html) (New York Times)
 - [Security chiefs brace for LESS THAN SIX MONTHS to replace encryption as AI races ahead, Axios says](https://www.axios.com/2026/12/23/ai-encryption-survival-clock) (Axios)
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 - [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
-- ['TRUST NURSES, NOT AI': Kaiser nurses STRIKE for 48 hours, seeking a right to REFUSE unsafe AI](https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/) (AP (via ABC7))
 
 ## All stories (newest first)
 
@@ -32,6 +32,7 @@ Updated Wednesday, December 23, 2026, 07:15 ET. Every headline links to the orig
 - [Zvi Mowshowitz: Claude Opus 5.6 and Sonnet 5.6: The System Card](https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the) (Zvi Mowshowitz · Opinion)
 - [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
 - [OpenAI says its frontier AI runs were PAUSED 41 TIMES in three months... 33 over MONITORING or control FAILURES](https://openai.com/index/openai-safety-cases-update/) (OpenAI · Company claim)
+- ['TRUST NURSES, NOT AI': Kaiser nurses STRIKE for 48 hours, seeking a right to REFUSE unsafe AI](https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/) (AP (via ABC7))
 - [Anthropic will KEEP prompts sent to its new Opus 5.6 for 30 DAYS, even for many 'zero retention' business users... to catch attacks](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models) (Anthropic)
 - [Tuesday night: BITCOIN jumped past $48,000 and ZCASH 20%+ after Claude's crypto notes, CoinDesk says](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) (CoinDesk)
 - ['Friendship is a PREMIUM EXPERIENCE': the Friend AI pendant now costs $999 A MONTH](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) (TechCrunch)
@@ -60,7 +61,6 @@ Updated Wednesday, December 23, 2026, 07:15 ET. Every headline links to the orig
 - [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
 - [DeepSeek's new OPEN-WEIGHT AI beats rivals at hacking... for as little as 23 CENTS, SCMP says](https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents) (South China Morning Post)
 - [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
-- [Anthropic's new rules tell Claude: NO 'UNAUTHORIZED WHISTLEBLOWING'... and if STOLEN, go 'SAFELY PASSIVE'](https://www.anthropic.com/news/updating-claudes-constitution) (Anthropic)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 
 ## Quote of the Day
@@ -70,15 +70,15 @@ Updated Wednesday, December 23, 2026, 07:15 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **69/100, Surreal (level 4 of 5), unchanged in 24 hours.**
+How Sci-Fi is Today? **65/100, Surreal (level 4 of 5), down 10 in 24 hours.**
 
 What moved it:
 
-- China weighs a rare earth ban over the AI chip bill (+16)
 - Security chiefs brace for under SIX MONTHS to swap encryption (+14)
-- Older stories cooling off (-30)
+- China weighs a rare earth ban over the AI chip bill (+11)
+- Older stories cooling off (-35)
 
-Last 24 hours: 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET.
+Last 24 hours: 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
