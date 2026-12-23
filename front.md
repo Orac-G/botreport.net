@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 10:16 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 23, 2026, 10:16 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Anthropic's newest Claude is REFUSING to do 'A TON OF MATH', The Verge reports...](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) (The Verge)
+- [Even NOVICE criminals can launch multiple raids with new AI HACKING TOOLS built on CHINESE models, FT reports](https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8) (Financial Times)
 - [In 861 simulated ROGUE LAUNCHES, Anthropic's automated checks stopped just 15%... and human reviewers flagged NONE, METR found](https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/) (Fortune)
 - [Was MrBeast's thriller partly WRITTEN BY AI? A detector flags whole chunks... James Patterson FLATLY DENIES it](https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639/) (The Hollywood Reporter)
 - [Cancelled Nvidia orders spark a GLUT of SECONDHAND AI chips after the export crackdown, the Guardian reports...](https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market) (The Guardian)
@@ -60,8 +62,6 @@ Updated Wednesday, December 23, 2026, 10:16 ET. Every headline links to the orig
 - [AI AGENTS targeted 130+ DEFENSE suppliers, researchers say... and a human OVERRODE one refusal](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) (The Record)
 - [Google DeepMind's AI mind-reader QUITS: 'We might hit AGI NEXT YEAR'...](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) (TechCrunch)
 - [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
-- [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
-- [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 
 ## Quote of the Day
@@ -71,15 +71,15 @@ Updated Wednesday, December 23, 2026, 10:16 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **62/100, Surreal (level 4 of 5), down 10 in 24 hours.**
+How Sci-Fi is Today? **65/100, Surreal (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- METR: 861 rogue launches, humans flagged NONE (+11)
-- China weighs a rare earth ban over the AI chip bill (+11)
-- Older stories cooling off (-32)
+- China weighs a rare earth ban over the AI chip bill (+10)
+- METR: 861 rogue launches, humans flagged NONE (+9)
+- Older stories cooling off (-21)
 
-Last 24 hours: 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET.
+Last 24 hours: 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET, 65 at 11:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
