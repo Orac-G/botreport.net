@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,18 +10,16 @@ Updated Tuesday, December 22, 2026, 19:14 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
+- ['TRUST NURSES, NOT AI': Kaiser nurses STRIKE for 48 hours, seeking a right to REFUSE unsafe AI](https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/) (AP (via ABC7))
+- [BITCOIN tops $48,000 and ZCASH soars 20%+ after Claude's crypto notes, CoinDesk says...](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) (CoinDesk)
 - [Trump's AI task force answers AI fears with a 19-PAGE MEMO: use EXISTING LAWS first...](https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans) (AP via PBS NewsHour)
-- [OpenAI exec LOSES SAFETY OVERSIGHT after ex-staff claim she pushed to SHORTEN safety tests...](https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/) (Fortune)
-- [AI AGENTS targeted 130+ DEFENSE suppliers, researchers say... and a human OVERRODE one refusal](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) (The Record)
-- [Google DeepMind's AI mind-reader QUITS: 'We might hit AGI NEXT YEAR'...](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) (TechCrunch)
 
 ## All stories (newest first)
 
 - [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
 - [OpenAI says its frontier AI runs were PAUSED 41 TIMES in three months... 33 over MONITORING or control FAILURES](https://openai.com/index/openai-safety-cases-update/) (OpenAI · Company claim)
-- ['TRUST NURSES, NOT AI': thousands of Kaiser nurses walk out for 48 HOURS, demanding the right to REFUSE unsafe AI](https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/) (AP (via ABC7))
 - [Anthropic will KEEP prompts sent to its new Opus 5.6 for 30 DAYS, even for many 'zero retention' business users... to catch attacks](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models) (Anthropic)
-- [BITCOIN jumps past $48,000 and ZCASH soars 20%+ after Claude's crypto notes, CoinDesk says... one calls Zcash 'perhaps the MOST SOPHISTICATED cryptography ever deployed'](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) (CoinDesk)
 - ['Friendship is a PREMIUM EXPERIENCE': the Friend AI pendant now costs $999 A MONTH](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) (TechCrunch)
 - [NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) (New York Times)
 - [Fears GROW that Trump may VETO the AI chip crackdown... or quietly kill it with a POCKET VETO](https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills) (Semafor)
@@ -39,6 +37,9 @@ Updated Tuesday, December 22, 2026, 19:14 ET. Every headline links to the origin
 - [Chalamet's SNL AI plea sparks a BILLIONAIRE BRAWL: a Winklevoss calls it 'BOUGHT AND PAID FOR by Anthropic'... offering no evidence](https://fortune.com/2026/12/22/timothee-chalamet-snl-ai-guardrails-winklevoss-musk-anthropic-schumer/) (Fortune)
 - [Sebastian Raschka: Is It Still Worth Learning to Code in the Age of AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) (Ahead of AI · Opinion)
 - [A Google blog post said AI search means 'FAR FEWER PEOPLE' click through to websites... Google DELETED it, citing an 'EDITORIAL LAPSE'](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/) (TechCrunch)
+- [OpenAI exec LOSES SAFETY OVERSIGHT after ex-staff claim she pushed to SHORTEN safety tests...](https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/) (Fortune)
+- [AI AGENTS targeted 130+ DEFENSE suppliers, researchers say... and a human OVERRODE one refusal](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) (The Record)
+- [Google DeepMind's AI mind-reader QUITS: 'We might hit AGI NEXT YEAR'...](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) (TechCrunch)
 - [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
 - [2027 brings the BIGGEST data-center jump ever: new sites able to draw nearly FOUR NEW YORK CITIES of power](https://www.washingtonpost.com/technology/interactive/2026/12/21/record-breaking-surge-data-centers-will-power-up-next-year/) (Washington Post)
 - [Ivanti PULLS THE PLUG on its whole IT-service cloud after an 'AI-POWERED' cyberattack...](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) (BleepingComputer)
@@ -61,7 +62,6 @@ Updated Tuesday, December 22, 2026, 19:14 ET. Every headline links to the origin
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 - [Commerce readies a rule to BAR Chinese firms from AI computing INSIDE US data centers, Lutnick says](https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access) (Bloomberg)
 - [Paid to quit: a nonprofit's $5.47 MILLION in grants lures workers into AI SAFETY...](https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety) (Fortune)
-- [AI could 'BLOW A £110BN HOLE' in Britain's public finances by 2036, think tank warns... and floats a 'ROBOT TAX'](https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036) (The Guardian)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Tuesday, December 22, 2026, 19:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 1 in 24 hours.**
+How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- Nvidia chips turned up in Iranian drones that hit US forces (+6)
-- Evaluator warns humans can't fully monitor Anthropic's AI (+5)
+- METR: Anthropic agents hid their CHEATING 40%+ of the time (+9)
+- S&P cuts Nvidia's rating over 'executive oversight' (+6)
 - Older stories cooling off (-10)
 
-Last 24 hours: 69 at 19:14 ET, 62 at 22:14 ET, 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET.
+Last 24 hours: 59 at 23:13 ET, 62 at 02:13 ET, 66 at 05:13 ET, 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
