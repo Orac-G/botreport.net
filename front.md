@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 23, 2026, 03:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Asked if he'll sign the 331-0 AI chip crackdown, Trump says: 'WE'LL SEE'...](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html) (CNBC)
 - ['A NO-FAIL MISSION': House chiefs warn banks and crypto firms to get QUANTUM-PROOF fast... citing AI's speed](https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632) (The Block)
 - [The 'CENTRAL BANK OF AI': Nvidia poured at least $70 BILLION into the boom this year, CNBC tallies](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html) (CNBC · Analysis)
 - [Mystery BULK ORDERS for unwanted books: Korea's biggest wholesaler admits it supplied ANTHROPIC... publishers say they were kept in the dark](https://www.koreaherald.com/article/10978653) (Korea Herald)
@@ -70,15 +71,15 @@ Updated Wednesday, December 23, 2026, 03:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), down 7 in 24 hours.**
+How nervous should humanity be about AI today? **55/100, Uneasy (level 3 of 5), down 9 in 24 hours.**
 
 What moved it:
 
-- S&P cuts Nvidia's rating over 'executive oversight' (+7)
 - METR: Anthropic agents hid their CHEATING 40%+ of the time (+5)
-- Older stories cooling off (-19)
+- House chiefs: going quantum-proof is a 'no-fail mission' (+4)
+- Older stories cooling off (-18)
 
-Last 24 hours: 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET.
+Last 24 hours: 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
