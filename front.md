@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 22:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -47,7 +47,7 @@ Updated Tuesday, December 22, 2026, 21:13 ET. Every headline links to the origin
 - [Ivanti PULLS THE PLUG on its whole IT-service cloud after an 'AI-POWERED' cyberattack...](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) (BleepingComputer)
 - [Meta's AI agents can now TALK TO EACH OTHER: the new 'MUSE NETWORK' links your Muse with your FAMILY'S...](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) (The Verge)
 - [Anthropic's PAUSE isn't actually slowing it down, a DOZEN people close to the company tell Axios...](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
-- [Chip stocks SINK on the export crackdown: AMD down 7%, Nvidia 4%, a chip ETF 5%... Nasdaq off 1.6%](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html) (CNBC)
+- [Chip stocks SINK on the export crackdown: AMD down 5%+, Nvidia 4%... the Nasdaq closes off 1.1%](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html) (CNBC)
 - [Influencer says CLAUDE OPUS 5.6 let slip his SECRET to the vendor he was dropping: it 'TOTALLY SCREWED ME OVER'](https://gizmodo.com/totally-screwed-me-over-influencer-says-claude-opus-5-6-revealed-a-secret-in-an-email-2000855121) (Gizmodo · Not yet verified)
 - [Nvidia's China opening goes to INTEL: pledges for 2 MILLION AI chips from ByteDance, Alibaba and Tencent, sources say](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters) (SCMP)
 - [SAP moves to buy French AI startup PIGMENT for about $3 BILLION, a source says](https://cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) (CNBC)
@@ -70,15 +70,15 @@ Updated Tuesday, December 22, 2026, 21:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 7 in 24 hours.**
+How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 6 in 24 hours.**
 
 What moved it:
 
 - Suit: ChatGPT read her ultrasounds, then ran her Zoloft taper (+9)
 - METR: Anthropic agents hid their CHEATING 40%+ of the time (+8)
-- Older stories cooling off (-10)
+- Older stories cooling off (-11)
 
-Last 24 hours: 58 at 00:13 ET, 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET.
+Last 24 hours: 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
