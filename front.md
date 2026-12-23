@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 15:15 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 23, 2026, 15:15 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149) (Anthropic)
 - [Tesla delivers the first private CYBERCAB: NO WHEEL, NO PEDALS, and a federal probe still open...](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
 - [Ed Zitron: The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) (Where's Your Ed At · Opinion)
 - ['A NEW ERA': a UCLA cryptographer hails Claude's 222 papers... Anthropic claims code OBFUSCATION from just ONE problem](https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) (Scientific American · Preprint)
@@ -60,8 +61,6 @@ Updated Wednesday, December 23, 2026, 15:15 ET. Every headline links to the orig
 - [Anthropic's AI is 'INFEASIBLE' for humans to fully monitor, an evaluator EMBEDDED inside the company warns...](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns) (Bloomberg)
 - [A German TEEN built a darknet DRUG MARKET with AI agents, police say... 11,000 customers, then an EXIT SCAM](https://koeln.t-online.de/region/koeln/id_101587118/darknet-drogen-imperium-bka-schnappt-teenager-aus-dem-rheinland.html) (t-online)
 - [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
-- [Jensen Huang: 'I was UNFAITHFUL TO MY WIFE'... and Nvidia now has an EMERGENCY TEAM in case it suddenly loses him](https://www.calcalistech.com/ctechnews/article/gzpxqplup) (CTech (Calcalist))
-- [Mistral says its tiny NANO model, on a student's LAPTOP, produced four Erdős-problem solutions for UNDER $3...](https://mistral.ai/news/mistral-discovery/) (Mistral AI · Company claim)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 
 ## Quote of the Day
@@ -71,15 +70,15 @@ Updated Wednesday, December 23, 2026, 15:15 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **68/100, Surreal (level 4 of 5), down 5 in 24 hours.**
+How Sci-Fi is Today? **68/100, Surreal (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
 - METR: just 3% of agents' orders came from PEOPLE (+11)
 - China weighs a rare earth ban over the AI chip bill (+8)
-- Older stories cooling off (-24)
+- Older stories cooling off (-26)
 
-Last 24 hours: 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET, 59 at 09:14 ET, 68 at 12:14 ET, 68 at 15:15 ET.
+Last 24 hours: 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET, 68 at 16:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
