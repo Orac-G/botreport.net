@@ -17,6 +17,7 @@ Updated Wednesday, December 23, 2026, 09:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Skynet goes BARBIE GIRL: 'He wants to DELETE HUMANITY. She just wants to DANCE'... parody video 'Delete Party' passes 230,000 views](https://x.com/heyoddkin/status/2135388056958157299) (oddkin (X) · Interesting)
 - [Trump warns the 331-0 AI chip bill would 'LIKELY CAUSE A LARGE-SCALE TRADE WAR, AND WORSE'...](https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html) (CNBC)
 - ['We can SURVIVE OFF-GRID': Sam Altman's ranch has REINFORCED BASEMENTS and $2.2 MILLION of backup-power plans](https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/) (Fortune)
 - [A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials) (South China Morning Post)
