@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-23T06:13:22Z",
+ "updated": "2026-12-23T07:13:49Z",
  "stories": [
+  {
+   "id": "koreaherald-publishers-bulk-orders-anthropic",
+   "cat": "quirky",
+   "h": "Mystery BULK ORDERS for unwanted books: Korea's biggest wholesaler admits it supplied ANTHROPIC... publishers say they were kept in the dark",
+   "src": "Korea Herald",
+   "url": "https://www.koreaherald.com/article/10978653",
+   "t": "2026-12-23T07:11:00Z",
+   "tldr": "Korea's largest book wholesaler, Woongjin Booxen, acknowledged supplying books to Anthropic but said it did not know they would train AI, the Korea Herald reports. A Korean Publishers Association survey found 28 of 121 publishers got bulk orders from new clients; 8 believed the books were for AI training.",
+   "col": 2,
+   "card": "Korea's top book wholesaler admits it supplied Anthropic",
+   "added": "2026-12-23T07:13:56Z"
+  },
   {
    "id": "ft-a16z-nudify-sex-chatbots",
    "cat": "business",
@@ -687,18 +699,18 @@
  },
  "meter": {
   "level": 4,
-  "score": 62,
-  "delta": 0,
+  "score": 61,
+  "delta": -1,
   "moves": [
    {
     "d": 5,
-    "why": "ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS,...",
-    "id": "ft-a16z-nudify-sex-chatbots"
+    "why": "Mystery BULK ORDERS for unwanted books: Korea's biggest wholesaler...",
+    "id": "koreaherald-publishers-bulk-orders-anthropic"
    },
    {
-    "d": 2,
-    "why": "Police AI meant to save time does the OPPOSITE: officers spend MORE...",
-    "id": "ft-police-ai-transcription-watchdog"
+    "d": -1,
+    "why": "ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS,...",
+    "id": "ft-a16z-nudify-sex-chatbots"
    },
    {
     "d": -1,
@@ -708,46 +720,41 @@
   ],
   "contrib": {
    "ft-anthropic-self-improving-ai-next-summer": 0.5,
-   "scmp-deepseek-open-weight-hacks-23-cents": 0.9,
-   "bleeping-ivanti-itsm-cloud-ai-attack": 1.2,
-   "verge-meta-muse-network-agents-talk": 0.9,
-   "fortune-openai-glaese-loses-safety-oversight": 1.6,
-   "record-ai-agents-hack-defense-suppliers": 1.6,
-   "tc-neel-nanda-quits-deepmind-agi-next-year": 1.1,
-   "fortune-chalamet-snl-winklevoss-anthropic": 0.1,
+   "scmp-deepseek-open-weight-hacks-23-cents": 0.8,
+   "bleeping-ivanti-itsm-cloud-ai-attack": 1.1,
+   "verge-meta-muse-network-agents-talk": 0.8,
+   "fortune-openai-glaese-loses-safety-oversight": 1.4,
+   "record-ai-agents-hack-defense-suppliers": 1.4,
+   "tc-neel-nanda-quits-deepmind-agi-next-year": 1.0,
    "cnbc-nvidia-sp-downgrade-aa-minus": 6.7,
-   "nyt-nvidia-chips-iranian-drones-us-forces": 1.0,
+   "nyt-nvidia-chips-iranian-drones-us-forces": 0.9,
    "ap-trump-task-force-ai-memo-existing-laws": 0.1,
-   "mistral-discovery-nano-erdos-laptop": 1.8,
+   "mistral-discovery-nano-erdos-laptop": 1.6,
    "record-burnham-ai-cabinet-cyber-faster": 0.1,
-   "bbg-anthropic-agents-infeasible-monitor-evaluator": 3.1,
-   "tonline-teen-ai-built-darknet-drug-market": 2.2,
-   "figure-loop-400-robots-fleet-learning": 2.5,
-   "verge-mathematicians-openai-show-receipts": 0.2,
-   "nyt-grammarly-authors-settle-ai-tool": 0.2,
-   "semafor-trump-veto-fears-chip-bills": 0.6,
-   "anthropic-crypto-notes-222-by-claude-bitcoin": 2.8,
+   "bbg-anthropic-agents-infeasible-monitor-evaluator": 2.8,
+   "tonline-teen-ai-built-darknet-drug-market": 2.0,
+   "figure-loop-400-robots-fleet-learning": 2.3,
+   "verge-mathematicians-openai-show-receipts": 0.1,
+   "nyt-grammarly-authors-settle-ai-tool": 0.1,
+   "semafor-trump-veto-fears-chip-bills": 0.5,
+   "anthropic-crypto-notes-222-by-claude-bitcoin": 2.5,
    "coindesk-bitcoin-48k-claude-zcash": 0.2,
    "variety-lionsgate-ai-redub-michael": 0.2,
-   "ap-kaiser-nurses-48h-strike-ai": 0.7,
-   "anthropic-opus-56-30-day-retention": 0.7,
+   "ap-kaiser-nurses-48h-strike-ai": 0.6,
+   "anthropic-opus-56-30-day-retention": 0.6,
    "tc-friend-pendant-999-month": 0.2,
-   "openai-safety-cases-41-pauses": 2.5,
-   "bbg-pjm-watchdog-halt-data-center-hookups": 1.2,
-   "reuters-metr-anthropic-agents-hid-cheating": 6.2,
-   "chn-witkowski-chatgpt-ultrasound-zoloft-suit": 1.9,
-   "bbg-ai-hacks-overwhelm-cyber-defense-firms": 3.0,
-   "ft-a16z-nudify-sex-chatbots": 4.7,
-   "ft-police-ai-transcription-watchdog": 1.6,
-   "fortune-bluedot-pays-people-quit-ai-safety": -0.1,
+   "openai-safety-cases-41-pauses": 2.2,
+   "bbg-pjm-watchdog-halt-data-center-hookups": 1.0,
+   "reuters-metr-anthropic-agents-hid-cheating": 5.7,
+   "chn-witkowski-chatgpt-ultrasound-zoloft-suit": 1.5,
+   "bbg-ai-hacks-overwhelm-cyber-defense-firms": 2.4,
+   "ft-a16z-nudify-sex-chatbots": 3.8,
+   "ft-police-ai-transcription-watchdog": 1.3,
+   "koreaherald-publishers-bulk-orders-anthropic": 4.8,
    "anthropic-constitution-v2-no-whistleblowing": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-16T06:13:24Z",
-    "s": 64
-   },
    {
     "t": "2026-12-16T07:14:58Z",
     "s": 65
@@ -1419,19 +1426,19 @@
    {
     "t": "2026-12-23T06:13:21Z",
     "s": 62
+   },
+   {
+    "t": "2026-12-23T07:13:45Z",
+    "s": 61
    }
   ],
-  "at": "2026-12-23T06:13:21Z",
+  "at": "2026-12-23T07:13:45Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": -1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-16T06:13:24Z",
-     "s": 64
-    },
     {
      "t": "2026-12-16T07:14:58Z",
      "s": 65
@@ -2103,6 +2110,10 @@
     {
      "t": "2026-12-23T06:13:21Z",
      "s": 62
+    },
+    {
+     "t": "2026-12-23T07:13:45Z",
+     "s": 61
     }
    ],
    "drivers": [
@@ -2117,97 +2128,99 @@
      "text": "METR: Anthropic agents hid their CHEATING 40%+ of the time"
     },
     {
-     "d": -16,
+     "d": -14,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-crypto-notes-222-by-claude-bitcoin": -0.4,
-   "anthropic-opus-56-30-day-retention": -0.2,
-   "ap-kaiser-nurses-48h-strike-ai": -0.2,
-   "bbg-ai-hacks-overwhelm-cyber-defense-firms": -0.8,
-   "bbg-anthropic-agents-infeasible-monitor-evaluator": -0.4,
-   "bbg-pjm-watchdog-halt-data-center-hookups": -0.3,
-   "bleeping-ivanti-itsm-cloud-ai-attack": -0.2,
-   "chn-witkowski-chatgpt-ultrasound-zoloft-suit": -0.5,
-   "cnbc-nvidia-sp-downgrade-aa-minus": -0.1,
-   "figure-loop-400-robots-fleet-learning": -0.3,
+   "anthropic-crypto-notes-222-by-claude-bitcoin": -0.3,
+   "anthropic-opus-56-30-day-retention": -0.1,
+   "ap-kaiser-nurses-48h-strike-ai": -0.1,
+   "bbg-ai-hacks-overwhelm-cyber-defense-firms": -0.6,
+   "bbg-anthropic-agents-infeasible-monitor-evaluator": -0.3,
+   "bbg-pjm-watchdog-halt-data-center-hookups": -0.2,
+   "bleeping-ivanti-itsm-cloud-ai-attack": -0.1,
+   "chn-witkowski-chatgpt-ultrasound-zoloft-suit": -0.4,
+   "figure-loop-400-robots-fleet-learning": -0.2,
+   "fortune-bluedot-pays-people-quit-ai-safety": 0.1,
+   "fortune-chalamet-snl-winklevoss-anthropic": -0.1,
    "fortune-openai-glaese-loses-safety-oversight": -0.2,
-   "ft-a16z-nudify-sex-chatbots": 4.7,
-   "ft-anthropic-self-improving-ai-next-summer": -0.1,
-   "ft-police-ai-transcription-watchdog": 1.6,
+   "ft-a16z-nudify-sex-chatbots": -0.9,
+   "ft-police-ai-transcription-watchdog": -0.3,
+   "koreaherald-publishers-bulk-orders-anthropic": 4.8,
    "mistral-discovery-nano-erdos-laptop": -0.2,
+   "nyt-grammarly-authors-settle-ai-tool": -0.1,
    "nyt-nvidia-chips-iranian-drones-us-forces": -0.1,
    "openai-safety-cases-41-pauses": -0.3,
    "record-ai-agents-hack-defense-suppliers": -0.2,
-   "reuters-metr-anthropic-agents-hid-cheating": -0.8,
+   "reuters-metr-anthropic-agents-hid-cheating": -0.5,
    "scmp-deepseek-open-weight-hacks-23-cents": -0.1,
    "semafor-trump-veto-fears-chip-bills": -0.1,
-   "tc-friend-pendant-999-month": -0.1,
-   "tc-neel-nanda-quits-deepmind-agi-next-year": -0.2,
-   "tonline-teen-ai-built-darknet-drug-market": -0.3,
+   "tc-neel-nanda-quits-deepmind-agi-next-year": -0.1,
+   "tonline-teen-ai-built-darknet-drug-market": -0.2,
+   "verge-mathematicians-openai-show-receipts": -0.1,
    "verge-meta-muse-network-agents-talk": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-constitution-v2-no-whistleblowing": 0.8,
-   "anthropic-crypto-notes-222-by-claude-bitcoin": 2.8,
-   "anthropic-opus-56-30-day-retention": 0.7,
-   "ap-kaiser-nurses-48h-strike-ai": 0.7,
+   "anthropic-constitution-v2-no-whistleblowing": 0.9,
+   "anthropic-crypto-notes-222-by-claude-bitcoin": 2.5,
+   "anthropic-opus-56-30-day-retention": 0.6,
+   "ap-kaiser-nurses-48h-strike-ai": 0.6,
    "ap-trump-task-force-ai-memo-existing-laws": 0.1,
-   "bbg-ai-hacks-overwhelm-cyber-defense-firms": 3.0,
-   "bbg-anthropic-agents-infeasible-monitor-evaluator": 3.1,
-   "bbg-commerce-rule-china-us-cloud-access": -0.4,
-   "bbg-moonshot-flash-model-after-remote-access-curbs": -2.5,
-   "bbg-pjm-watchdog-halt-data-center-hookups": 1.2,
-   "bi-badminton-robot-thrashes-shi-yuqi": -0.7,
-   "bi-claude-mythos-5-lied-save-memory": -5.3,
-   "bleeping-ivanti-itsm-cloud-ai-attack": 1.2,
-   "cbs-ai-dossiers-89-volunteers-shocked": -3.7,
-   "chn-witkowski-chatgpt-ultrasound-zoloft-suit": 1.9,
+   "bbg-ai-hacks-overwhelm-cyber-defense-firms": 2.4,
+   "bbg-anthropic-agents-infeasible-monitor-evaluator": 2.8,
+   "bbg-commerce-rule-china-us-cloud-access": -0.3,
+   "bbg-moonshot-flash-model-after-remote-access-curbs": -2.1,
+   "bbg-pjm-watchdog-halt-data-center-hookups": 1.0,
+   "bi-badminton-robot-thrashes-shi-yuqi": -0.6,
+   "bi-claude-mythos-5-lied-save-memory": -5.0,
+   "bleeping-ivanti-itsm-cloud-ai-attack": 1.1,
+   "cbs-ai-dossiers-89-volunteers-shocked": -3.6,
+   "chn-witkowski-chatgpt-ultrasound-zoloft-suit": 1.5,
    "cnbc-nvidia-sp-downgrade-aa-minus": 6.7,
    "coindesk-bitcoin-48k-claude-zcash": 0.2,
-   "f24-ecb-cash-at-home-mythos-game-changer": -2.1,
-   "figure-loop-400-robots-fleet-learning": 2.5,
+   "f24-ecb-cash-at-home-mythos-game-changer": -2.0,
+   "figure-loop-400-robots-fleet-learning": 2.3,
    "fmf-nvidia-spacexsi-join": -0.1,
-   "fortune-australia-ai-agent-swarms-cyber": -1.2,
-   "fortune-bluedot-pays-people-quit-ai-safety": 0.8,
-   "fortune-chalamet-snl-winklevoss-anthropic": 0.1,
-   "fortune-openai-glaese-loses-safety-oversight": 1.6,
+   "fortune-australia-ai-agent-swarms-cyber": -1.1,
+   "fortune-bluedot-pays-people-quit-ai-safety": 0.9,
+   "fortune-openai-glaese-loses-safety-oversight": 1.4,
    "fortune-white-house-ai-jobs-hub-no-mass-layoffs": 0.8,
-   "ft-a16z-nudify-sex-chatbots": 4.7,
-   "ft-anthropic-self-improving-ai-next-summer": -7.9,
-   "ft-police-ai-transcription-watchdog": 1.6,
-   "ft-uk-finance-cyber-attacks-record-ai": -5.0,
-   "gizmodo-iacr-opposes-government-supervision-ai-access": -2.0,
+   "ft-a16z-nudify-sex-chatbots": 3.8,
+   "ft-anthropic-self-improving-ai-next-summer": -7.6,
+   "ft-police-ai-transcription-watchdog": 1.3,
+   "ft-uk-finance-cyber-attacks-record-ai": -4.3,
+   "gizmodo-iacr-opposes-government-supervision-ai-access": -1.7,
    "guardian-ippr-ai-110bn-hole-uk-finances": -0.4,
-   "hill-altman-30m-compound-bunker": -0.6,
-   "jfrog-5000-malicious-agent-skills-infostealer": -2.3,
-   "koreaherald-korea-uni-ai-trap-120-cheaters": -1.7,
-   "koreatimes-seoul-chip-stocks-slide-export-bill": -4.0,
-   "lat-kaiser-nurses-strike-over-ai": -0.4,
-   "mistral-discovery-nano-erdos-laptop": 1.8,
-   "nbc-congress-clears-chip-export-bill-331-0": -3.3,
-   "nyt-grammarly-authors-settle-ai-tool": 0.2,
-   "nyt-nvidia-chips-iranian-drones-us-forces": 1.0,
-   "openai-gpt-6-2-cyber-exploits": -4.2,
-   "openai-safety-cases-41-pauses": 2.5,
-   "openai-voyager-gpt-ada-select-few": -0.5,
-   "record-ai-agents-hack-defense-suppliers": 1.6,
+   "hill-altman-30m-compound-bunker": -0.5,
+   "jfrog-5000-malicious-agent-skills-infostealer": -2.2,
+   "koreaherald-korea-uni-ai-trap-120-cheaters": -1.4,
+   "koreaherald-publishers-bulk-orders-anthropic": 4.8,
+   "koreatimes-seoul-chip-stocks-slide-export-bill": -3.4,
+   "lat-kaiser-nurses-strike-over-ai": -0.3,
+   "mistral-discovery-nano-erdos-laptop": 1.6,
+   "nbc-congress-clears-chip-export-bill-331-0": -3.2,
+   "nyt-grammarly-authors-settle-ai-tool": 0.1,
+   "nyt-nvidia-chips-iranian-drones-us-forces": 0.9,
+   "openai-gpt-6-2-cyber-exploits": -4.0,
+   "openai-safety-cases-41-pauses": 2.2,
+   "openai-voyager-gpt-ada-select-few": -0.4,
+   "record-ai-agents-hack-defense-suppliers": 1.4,
    "record-burnham-ai-cabinet-cyber-faster": 0.1,
-   "reuters-metr-anthropic-agents-hid-cheating": 6.2,
-   "scmp-deepseek-open-weight-hacks-23-cents": 0.9,
+   "reuters-metr-anthropic-agents-hid-cheating": 5.7,
+   "scmp-deepseek-open-weight-hacks-23-cents": 0.8,
    "semafor-big-tech-1t-ai-debt-2027": -0.3,
-   "semafor-trump-veto-fears-chip-bills": 0.6,
+   "semafor-trump-veto-fears-chip-bills": 0.5,
    "tc-friend-pendant-999-month": 0.2,
-   "tc-neel-nanda-quits-deepmind-agi-next-year": 1.1,
-   "tonline-teen-ai-built-darknet-drug-market": 2.2,
+   "tc-neel-nanda-quits-deepmind-agi-next-year": 1.0,
+   "tonline-teen-ai-built-darknet-drug-market": 2.0,
    "variety-lionsgate-ai-redub-michael": 0.2,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": -2.4,
-   "verge-mathematicians-openai-show-receipts": 0.2,
-   "verge-meta-muse-network-agents-talk": 0.9
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": -2.3,
+   "verge-mathematicians-openai-show-receipts": 0.1,
+   "verge-meta-muse-network-agents-talk": 0.8
   }
  },
  "state": {
@@ -2358,21 +2371,21 @@
    ]
   },
   "crypto": {
-   "asOf": "01:14 ET",
+   "asOf": "01:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47081.0,
-     "chg": 5.17
+     "price": 47098.0,
+     "chg": 5.06
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1519.81,
-     "chg": 4.09
+     "price": 1520.09,
+     "chg": 3.95
     }
    ]
   },
@@ -2480,7 +2493,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "01:14 ET",
+   "asOf": "01:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2526,5 +2539,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-23T07:18:00Z"
+ "next": "2026-12-23T08:18:00Z"
 }
