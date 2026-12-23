@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 20:16 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 20:17 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 22, 2026, 20:16 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: Claude Opus 5.6 and Sonnet 5.6: The System Card](https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the) (Zvi Mowshowitz · Opinion)
 - [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
 - [OpenAI says its frontier AI runs were PAUSED 41 TIMES in three months... 33 over MONITORING or control FAILURES](https://openai.com/index/openai-safety-cases-update/) (OpenAI · Company claim)
 - [Anthropic will KEEP prompts sent to its new Opus 5.6 for 30 DAYS, even for many 'zero retention' business users... to catch attacks](https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models) (Anthropic)
@@ -58,7 +59,6 @@ Updated Tuesday, December 22, 2026, 20:16 ET. Every headline links to the origin
 - [Anthropic's new rules tell Claude: NO 'UNAUTHORIZED WHISTLEBLOWING'... and if STOLEN, go 'SAFELY PASSIVE'](https://www.anthropic.com/news/updating-claudes-constitution) (Anthropic)
 - [China's MOONSHOT ships a CHEAP, FAST new AI model... its first since the US curbed REMOTE ACCESS to Nvidia chips](https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2) (Bloomberg)
 - [Cryptographers' world body OPPOSES 'continuing GOVERNMENT SUPERVISION' of their research... and demands FAIR ACCESS to the labs' AI](https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048) (Gizmodo)
-- [Simon Willison: Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) (Simon Willison · Opinion)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 - [Commerce readies a rule to BAR Chinese firms from AI computing INSIDE US data centers, Lutnick says](https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access) (Bloomberg)
 - [Paid to quit: a nonprofit's $5.47 MILLION in grants lures workers into AI SAFETY...](https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety) (Fortune)
