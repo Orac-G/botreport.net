@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 20:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 20:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -12,7 +12,7 @@ Updated Tuesday, December 22, 2026, 20:14 ET. Every headline links to the origin
 
 - [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
 - ['TRUST NURSES, NOT AI': Kaiser nurses STRIKE for 48 hours, seeking a right to REFUSE unsafe AI](https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/) (AP (via ABC7))
-- [BITCOIN tops $48,000 and ZCASH soars 20%+ after Claude's crypto notes, CoinDesk says...](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) (CoinDesk)
+- [Tuesday night: BITCOIN jumped past $48,000 and ZCASH 20%+ after Claude's crypto notes, CoinDesk says](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) (CoinDesk)
 - [Trump's AI task force answers AI fears with a 19-PAGE MEMO: use EXISTING LAWS first...](https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans) (AP via PBS NewsHour)
 
 ## All stories (newest first)
