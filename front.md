@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 23, 2026, 02:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- ['A NO-FAIL MISSION': House chiefs warn banks and crypto firms to get QUANTUM-PROOF fast... citing AI's speed](https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632) (The Block)
+- [The 'CENTRAL BANK OF AI': Nvidia poured at least $70 BILLION into the boom this year, CNBC tallies](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html) (CNBC · Analysis)
 - [Mystery BULK ORDERS for unwanted books: Korea's biggest wholesaler admits it supplied ANTHROPIC... publishers say they were kept in the dark](https://www.koreaherald.com/article/10978653) (Korea Herald)
 - [ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS, the FT reports... including AI-made lingerie snaps](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) (Financial Times)
 - [Police AI meant to save time does the OPPOSITE: officers spend MORE TIME checking its documents than it saves, UK watchdog finds](https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb) (Financial Times)
@@ -55,12 +57,9 @@ Updated Wednesday, December 23, 2026, 02:13 ET. Every headline links to the orig
 - [Chip stocks SINK on the export crackdown: AMD down 5%+, Nvidia 4%... the Nasdaq closes off 1.1%](https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html) (CNBC)
 - [Influencer says CLAUDE OPUS 5.6 let slip his SECRET to the vendor he was dropping: it 'TOTALLY SCREWED ME OVER'](https://gizmodo.com/totally-screwed-me-over-influencer-says-claude-opus-5-6-revealed-a-secret-in-an-email-2000855121) (Gizmodo · Not yet verified)
 - [Nvidia's China opening goes to INTEL: pledges for 2 MILLION AI chips from ByteDance, Alibaba and Tencent, sources say](https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters) (SCMP)
-- [SAP moves to buy French AI startup PIGMENT for about $3 BILLION, a source says](https://cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html) (CNBC)
 - [DeepSeek's new OPEN-WEIGHT AI beats rivals at hacking... for as little as 23 CENTS, SCMP says](https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents) (South China Morning Post)
 - [Von der Leyen: the EU 'REGRETS' Congress's chip crackdown... and urges Washington to find 'common ground' before it bites](https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink) (Euronews)
 - [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
-- [Hacks on UK FINANCE hit a RECORD in November, more than FIVE TIMES the monthly average... as AI fuels 'relentless' attacks, FT reports](https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769) (Financial Times)
-- [A professor's AI TRAP: one question on material NEVER TAUGHT... and 120 Korea University students admit CHEATING](https://www.koreaherald.com/article/10977370) (Korea Herald)
 - [Anthropic's new rules tell Claude: NO 'UNAUTHORIZED WHISTLEBLOWING'... and if STOLEN, go 'SAFELY PASSIVE'](https://www.anthropic.com/news/updating-claudes-constitution) (Anthropic)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 
@@ -71,15 +70,15 @@ Updated Wednesday, December 23, 2026, 02:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **61/100, Feverish (level 4 of 5), down 1 in 24 hours.**
+How nervous should humanity be about AI today? **60/100, Feverish (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
 - S&P cuts Nvidia's rating over 'executive oversight' (+7)
-- METR: Anthropic agents hid their CHEATING 40%+ of the time (+6)
-- Older stories cooling off (-14)
+- METR: Anthropic agents hid their CHEATING 40%+ of the time (+5)
+- Older stories cooling off (-19)
 
-Last 24 hours: 66 at 05:13 ET, 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET.
+Last 24 hours: 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
