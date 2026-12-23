@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 20:17 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 22, 2026, 20:17 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 - [Zvi Mowshowitz: Claude Opus 5.6 and Sonnet 5.6: The System Card](https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the) (Zvi Mowshowitz · Opinion)
 - [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
 - [OpenAI says its frontier AI runs were PAUSED 41 TIMES in three months... 33 over MONITORING or control FAILURES](https://openai.com/index/openai-safety-cases-update/) (OpenAI · Company claim)
@@ -61,7 +62,6 @@ Updated Tuesday, December 22, 2026, 20:17 ET. Every headline links to the origin
 - [Cryptographers' world body OPPOSES 'continuing GOVERNMENT SUPERVISION' of their research... and demands FAIR ACCESS to the labs' AI](https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048) (Gizmodo)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 - [Commerce readies a rule to BAR Chinese firms from AI computing INSIDE US data centers, Lutnick says](https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access) (Bloomberg)
-- [Paid to quit: a nonprofit's $5.47 MILLION in grants lures workers into AI SAFETY...](https://fortune.com/2026/12/21/this-nonprofit-is-paying-people-to-quit-their-jobs-and-switch-to-working-on-ai-safety) (Fortune)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Tuesday, December 22, 2026, 20:17 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **70/100, Feverish (level 4 of 5), up 5 in 24 hours.**
+How nervous should humanity be about AI today? **71/100, Feverish (level 4 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- METR: Anthropic agents hid their CHEATING 40%+ of the time (+9)
-- S&P cuts Nvidia's rating over 'executive oversight' (+6)
+- Suit: ChatGPT read her ultrasounds, then ran her Zoloft taper (+9)
+- METR: Anthropic agents hid their CHEATING 40%+ of the time (+8)
 - Older stories cooling off (-10)
 
-Last 24 hours: 59 at 23:13 ET, 62 at 02:13 ET, 66 at 05:13 ET, 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET.
+Last 24 hours: 58 at 00:13 ET, 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
