@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 23, 2026, 12:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- ['A NEW ERA': a UCLA cryptographer hails Claude's 222 papers... Anthropic claims code OBFUSCATION from just ONE problem](https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) (Scientific American · Preprint)
 - [Trump signals he's LEANING TOWARD A VETO of the AI chip crackdown... as China weighs RETALIATION, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation) (Bloomberg)
 - [Scientists PUSH BACK on Claude's new limits... one lab is SWITCHING TO CHINESE models, Scientific American reports](https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) (Scientific American)
 - [Cloudflare says emergency calls to its hack-response team are up 3,000% THIS MONTH... blaming AUTONOMOUS AI attack tools](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) (TechCrunch · Company claim)
@@ -71,15 +72,15 @@ Updated Wednesday, December 23, 2026, 12:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **68/100, Surreal (level 4 of 5), down 3 in 24 hours.**
+How Sci-Fi is Today? **66/100, Surreal (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- Trump leans toward VETOING the AI chip crackdown (+10)
-- METR: 861 rogue launches, humans flagged NONE (+8)
+- Trump leans toward VETOING the AI chip crackdown (+9)
+- Claude's 222 crypto papers: 'a new era', says a UCLA expert (+7)
 - Older stories cooling off (-21)
 
-Last 24 hours: 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET, 59 at 09:14 ET, 68 at 12:14 ET.
+Last 24 hours: 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
