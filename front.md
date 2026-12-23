@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 22, 2026, 22:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 22, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 22, 2026, 22:15 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [AI-powered HACKS are swamping the very firms hired to stop them... and experts say it will get WORSE](https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms) (Bloomberg)
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 - [Zvi Mowshowitz: Claude Opus 5.6 and Sonnet 5.6: The System Card](https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the) (Zvi Mowshowitz · Opinion)
 - [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
@@ -59,7 +60,6 @@ Updated Tuesday, December 22, 2026, 22:15 ET. Every headline links to the origin
 - [Ethan Mollick: Machines I Built in My Sleep](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep) (One Useful Thing · Opinion)
 - [Anthropic's new rules tell Claude: NO 'UNAUTHORIZED WHISTLEBLOWING'... and if STOLEN, go 'SAFELY PASSIVE'](https://www.anthropic.com/news/updating-claudes-constitution) (Anthropic)
 - [China's MOONSHOT ships a CHEAP, FAST new AI model... its first since the US curbed REMOTE ACCESS to Nvidia chips](https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2) (Bloomberg)
-- [Cryptographers' world body OPPOSES 'continuing GOVERNMENT SUPERVISION' of their research... and demands FAIR ACCESS to the labs' AI](https://gizmodo.com/cryptography-group-calls-for-fair-and-non-discriminatory-ai-access-2000855048) (Gizmodo)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 - [Commerce readies a rule to BAR Chinese firms from AI computing INSIDE US data centers, Lutnick says](https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access) (Bloomberg)
 
@@ -70,15 +70,15 @@ Updated Tuesday, December 22, 2026, 22:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **68/100, Feverish (level 4 of 5), up 6 in 24 hours.**
+How nervous should humanity be about AI today? **67/100, Feverish (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
-- Suit: ChatGPT read her ultrasounds, then ran her Zoloft taper (+9)
-- METR: Anthropic agents hid their CHEATING 40%+ of the time (+8)
-- Older stories cooling off (-11)
+- Suit: ChatGPT read her ultrasounds, then ran her Zoloft taper (+8)
+- METR: Anthropic agents hid their CHEATING 40%+ of the time (+7)
+- Older stories cooling off (-7)
 
-Last 24 hours: 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET.
+Last 24 hours: 62 at 02:13 ET, 66 at 05:13 ET, 75 at 08:15 ET, 67 at 11:13 ET, 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
