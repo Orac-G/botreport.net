@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 23, 2026, 11:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Trump signals he's LEANING TOWARD A VETO of the AI chip crackdown... as China weighs RETALIATION, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation) (Bloomberg)
+- [Scientists PUSH BACK on Claude's new limits... one lab is SWITCHING TO CHINESE models, Scientific American reports](https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) (Scientific American)
+- [Cloudflare says emergency calls to its hack-response team are up 3,000% THIS MONTH... blaming AUTONOMOUS AI attack tools](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) (TechCrunch · Company claim)
 - [Anthropic's newest Claude is REFUSING to do 'A TON OF MATH', The Verge reports...](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) (The Verge)
 - [Even NOVICE criminals can launch multiple raids with new AI HACKING TOOLS built on CHINESE models, FT reports](https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8) (Financial Times)
 - [In 861 simulated ROGUE LAUNCHES, Anthropic's automated checks stopped just 15%... and human reviewers flagged NONE, METR found](https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/) (Fortune)
@@ -44,7 +47,6 @@ Updated Wednesday, December 23, 2026, 11:14 ET. Every headline links to the orig
 - [Tuesday night: BITCOIN jumped past $48,000 and ZCASH 20%+ after Claude's crypto notes, CoinDesk says](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) (CoinDesk)
 - ['Friendship is a PREMIUM EXPERIENCE': the Friend AI pendant now costs $999 A MONTH](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) (TechCrunch)
 - [NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) (New York Times)
-- [Fears GROW that Trump may VETO the AI chip crackdown... or quietly kill it with a POCKET VETO](https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills) (Semafor)
 - [Anthropic quietly posts 222 cryptography notes signed 'BY CLAUDE'... one warns a BITCOIN quantum-upgrade design could let one party FREEZE another's funds](https://github.com/anthropics/crypto-notes) (Anthropic (GitHub) · Preprint)
 - [Lionsgate used AI to REDUB 'Michael' after the Jackson biopic's third act was RETOOLED to remove the abuse allegations...](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/) (Variety)
 - [Figure's 400 ROBOTS wash dishes NONSTOP... and learn from each other's FAILURES](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) (Figure · Company claim)
@@ -58,9 +60,7 @@ Updated Wednesday, December 23, 2026, 11:14 ET. Every headline links to the orig
 - [Trump's AI task force answers AI fears with a 19-PAGE MEMO: use EXISTING LAWS first...](https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans) (AP via PBS NewsHour)
 - [Mistral says its tiny NANO model, on a student's LAPTOP, produced four Erdős-problem solutions for UNDER $3...](https://mistral.ai/news/mistral-discovery/) (Mistral AI · Company claim)
 - [UK PM BURNHAM orders ministers to move FASTER on cyber defense as AI risk accelerates...](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) (The Record)
-- [OpenAI exec LOSES SAFETY OVERSIGHT after ex-staff claim she pushed to SHORTEN safety tests...](https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/) (Fortune)
 - [AI AGENTS targeted 130+ DEFENSE suppliers, researchers say... and a human OVERRODE one refusal](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) (The Record)
-- [Google DeepMind's AI mind-reader QUITS: 'We might hit AGI NEXT YEAR'...](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) (TechCrunch)
 - [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 
@@ -71,15 +71,15 @@ Updated Wednesday, December 23, 2026, 11:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **65/100, Surreal (level 4 of 5), down 2 in 24 hours.**
+How Sci-Fi is Today? **68/100, Surreal (level 4 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- China weighs a rare earth ban over the AI chip bill (+10)
-- METR: 861 rogue launches, humans flagged NONE (+9)
+- Trump leans toward VETOING the AI chip crackdown (+10)
+- METR: 861 rogue launches, humans flagged NONE (+8)
 - Older stories cooling off (-21)
 
-Last 24 hours: 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET, 65 at 11:14 ET.
+Last 24 hours: 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET, 59 at 09:14 ET, 68 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
