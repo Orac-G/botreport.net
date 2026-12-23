@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Wednesday, December 23, 2026, 00:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS, the FT reports... including AI-made lingerie snaps](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) (Financial Times)
+- [Police AI meant to save time does the OPPOSITE: officers spend MORE TIME checking its documents than it saves, UK watchdog finds](https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb) (Financial Times)
+- [Dwarkesh Patel: Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2) (Dwarkesh Patel · Opinion)
 - [AI-powered HACKS are swamping the very firms hired to stop them... and experts say it will get WORSE](https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms) (Bloomberg)
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 - [Zvi Mowshowitz: Claude Opus 5.6 and Sonnet 5.6: The System Card](https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the) (Zvi Mowshowitz · Opinion)
@@ -57,11 +60,8 @@ Updated Wednesday, December 23, 2026, 00:13 ET. Every headline links to the orig
 - [Anthropic expects AI that BUILDS AND UPGRADES ITSELF without humans within SIX MONTHS, FT reports...](https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7) (Financial Times · Not yet verified)
 - [Hacks on UK FINANCE hit a RECORD in November, more than FIVE TIMES the monthly average... as AI fuels 'relentless' attacks, FT reports](https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769) (Financial Times)
 - [A professor's AI TRAP: one question on material NEVER TAUGHT... and 120 Korea University students admit CHEATING](https://www.koreaherald.com/article/10977370) (Korea Herald)
-- [Ethan Mollick: Machines I Built in My Sleep](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep) (One Useful Thing · Opinion)
 - [Anthropic's new rules tell Claude: NO 'UNAUTHORIZED WHISTLEBLOWING'... and if STOLEN, go 'SAFELY PASSIVE'](https://www.anthropic.com/news/updating-claudes-constitution) (Anthropic)
-- [China's MOONSHOT ships a CHEAP, FAST new AI model... its first since the US curbed REMOTE ACCESS to Nvidia chips](https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2) (Bloomberg)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
-- [Commerce readies a rule to BAR Chinese firms from AI computing INSIDE US data centers, Lutnick says](https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access) (Bloomberg)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Wednesday, December 23, 2026, 00:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), up 4 in 24 hours.**
+How nervous should humanity be about AI today? **62/100, Feverish (level 4 of 5), down 3 in 24 hours.**
 
 What moved it:
 
-- METR: Anthropic agents hid their CHEATING 40%+ of the time (+7)
 - S&P cuts Nvidia's rating over 'executive oversight' (+7)
-- Older stories cooling off (-10)
+- METR: Anthropic agents hid their CHEATING 40%+ of the time (+6)
+- Older stories cooling off (-16)
 
-Last 24 hours: 58 at 00:13 ET, 67 at 03:13 ET, 70 at 06:14 ET, 74 at 09:14 ET, 71 at 12:15 ET, 73 at 15:15 ET, 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET.
+Last 24 hours: 65 at 01:13 ET, 64 at 04:14 ET, 69 at 07:14 ET, 72 at 10:14 ET, 71 at 13:14 ET, 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Judgment Day (80+).
 
