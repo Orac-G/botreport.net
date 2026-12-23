@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Wednesday, December 23, 2026, 13:14 ET. Every headline links to the orig
 
 ## Top stories
 
+- [Just 3% of orders to Anthropic's AI agents came FROM PEOPLE, METR found... 45% from OTHER AGENTS](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) (TechCrunch)
+- [Canadian bank branches RUN OUT OF CASH after Ottawa says keep bills handy for AI CYBERATTACKS](https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/) (Global News)
 - [SpaceX's Nvidia REBATES DWARFED all other customers' COMBINED, NYT reports...](https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html) (New York Times)
 - [Security chiefs brace for LESS THAN SIX MONTHS to replace encryption as AI races ahead, Axios says](https://www.axios.com/2026/12/23/ai-encryption-survival-clock) (Axios)
-- [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
-- [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
 
 ## All stories (newest first)
 
+- [Ed Zitron: The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) (Where's Your Ed At · Opinion)
 - ['A NEW ERA': a UCLA cryptographer hails Claude's 222 papers... Anthropic claims code OBFUSCATION from just ONE problem](https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) (Scientific American · Preprint)
 - [Trump signals he's LEANING TOWARD A VETO of the AI chip crackdown... as China weighs RETALIATION, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation) (Bloomberg)
 - [Scientists PUSH BACK on Claude's new limits... one lab is SWITCHING TO CHINESE models, Scientific American reports](https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) (Scientific American)
@@ -40,7 +41,9 @@ Updated Wednesday, December 23, 2026, 13:14 ET. Every headline links to the orig
 - [Police AI meant to save time does the OPPOSITE: officers spend MORE TIME checking its documents than it saves, UK watchdog finds](https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb) (Financial Times)
 - [Dwarkesh Patel: Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2) (Dwarkesh Patel · Opinion)
 - [AI-powered HACKS are swamping the very firms hired to stop them... and experts say it will get WORSE](https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms) (Bloomberg)
+- [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 - [Zvi Mowshowitz: Claude Opus 5.6 and Sonnet 5.6: The System Card](https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the) (Zvi Mowshowitz · Opinion)
+- [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
 - [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
 - [OpenAI says its frontier AI runs were PAUSED 41 TIMES in three months... 33 over MONITORING or control FAILURES](https://openai.com/index/openai-safety-cases-update/) (OpenAI · Company claim)
 - ['TRUST NURSES, NOT AI': Kaiser nurses STRIKE for 48 hours, seeking a right to REFUSE unsafe AI](https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/) (AP (via ABC7))
@@ -55,32 +58,29 @@ Updated Wednesday, December 23, 2026, 13:14 ET. Every headline links to the orig
 - [Grammarly SETTLES with writers who accused its AI of APPROPRIATING THEIR IDENTITIES](https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html) (New York Times)
 - [Anthropic's AI is 'INFEASIBLE' for humans to fully monitor, an evaluator EMBEDDED inside the company warns...](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns) (Bloomberg)
 - [A German TEEN built a darknet DRUG MARKET with AI agents, police say... 11,000 customers, then an EXIT SCAM](https://koeln.t-online.de/region/koeln/id_101587118/darknet-drogen-imperium-bka-schnappt-teenager-aus-dem-rheinland.html) (t-online)
-- [Gary Marcus: How bad might things get?](https://garymarcus.substack.com/p/how-bad-might-things-get) (Marcus on AI · Opinion)
 - [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
 - [Jensen Huang: 'I was UNFAITHFUL TO MY WIFE'... and Nvidia now has an EMERGENCY TEAM in case it suddenly loses him](https://www.calcalistech.com/ctechnews/article/gzpxqplup) (CTech (Calcalist))
-- [Trump's AI task force answers AI fears with a 19-PAGE MEMO: use EXISTING LAWS first...](https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans) (AP via PBS NewsHour)
 - [Mistral says its tiny NANO model, on a student's LAPTOP, produced four Erdős-problem solutions for UNDER $3...](https://mistral.ai/news/mistral-discovery/) (Mistral AI · Company claim)
 - [UK PM BURNHAM orders ministers to move FASTER on cyber defense as AI risk accelerates...](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) (The Record)
-- [AI AGENTS targeted 130+ DEFENSE suppliers, researchers say... and a human OVERRODE one refusal](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) (The Record)
 - [Dutch PM calls the US chip crackdown 'UNNECESSARY'... and Beijing vows 'RESOLUTE MEASURES'](https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china) (France 24)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 
 ## Quote of the Day
 
-> “It was also widely known, in my opinion, that OpenAI’s mainline models were becoming increasingly misaligned”
-> — Mikita Balesni, a former OpenAI safety researcher, in a sworn statement filed in a multistate lawsuit against OpenAI, as reported by Fortune ([source](https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/))
+> “Top safety experts can look at the exact same data and form very different conclusions on how safe it is to proceed”
+> — Gavin Weinberg, a former Anthropic researcher who now leads policy at Encode, on METR's review of Anthropic's AI agents, to TechCrunch ([source](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **66/100, Surreal (level 4 of 5), down 5 in 24 hours.**
+How Sci-Fi is Today? **69/100, Surreal (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- Trump leans toward VETOING the AI chip crackdown (+9)
-- Claude's 222 crypto papers: 'a new era', says a UCLA expert (+7)
-- Older stories cooling off (-21)
+- METR: just 3% of agents' orders came from PEOPLE (+12)
+- Trump leans toward VETOING the AI chip crackdown (+8)
+- Older stories cooling off (-25)
 
-Last 24 hours: 75 at 16:16 ET, 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET.
+Last 24 hours: 74 at 14:16 ET, 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET, 65 at 11:14 ET, 69 at 14:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
