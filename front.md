@@ -2,21 +2,22 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [China weighs an OUTRIGHT BAN on RARE EARTHS over the AI chip bill, sources tell Reuters...: Beijing may also extend its controls to foreign-made chipmaking machines that contain Chinese rare earths, two people familiar say; Reuters could not determine whether any decision has been made, and the US-China trade truce expires Jan. 10](https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html) (Reuters (via Yahoo Finance))
+- [China weighs an OUTRIGHT BAN on RARE EARTHS over the AI chip bill, sources tell Reuters...: Beijing may also extend its controls to foreign-made chipmaking machines that contain Chinese rare earths, two people familiar say; Reuters could not determine whether any decision has been made; on Wednesday the two sides extended their trade truce to July 10](https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html) (Reuters (via Yahoo Finance))
 
 ## Top stories
 
+- [Sam Altman wants a FEDERAL AGENCY that could CAP how smart AI gets relative to HUMANS...](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) (TechCrunch)
 - [AI adoption STALLS near 25%, Goldman finds... OpenAI-Anthropic growth sinks BELOW 30%, investor says](https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html) (CNBC)
 - [Just 3% of orders to Anthropic's AI agents came FROM PEOPLE, METR found... 45% from OTHER AGENTS](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) (TechCrunch)
 - [Canadian bank branches RUN OUT OF CASH after Ottawa says keep bills handy for AI CYBERATTACKS](https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/) (Global News)
-- [SpaceX's Nvidia REBATES DWARFED all other customers' COMBINED, NYT reports...](https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html) (New York Times)
 
 ## All stories (newest first)
 
+- [US and China EXTEND their trade truce to JULY 10... while Trump still won't say if he'll sign the AI chip bill](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) (CNBC)
 - [Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149) (Anthropic)
 - [Tesla delivers the first private CYBERCAB: NO WHEEL, NO PEDALS, and a federal probe still open...](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
 - [Ed Zitron: The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) (Where's Your Ed At · Opinion)
@@ -32,6 +33,7 @@ Updated Wednesday, December 23, 2026, 17:14 ET. Every headline links to the orig
 - [Skynet goes BARBIE GIRL: 'He wants to DELETE HUMANITY. She just wants to DANCE'... parody video 'Delete Party' passes 230,000 views](https://x.com/heyoddkin/status/2135388056958157299) (oddkin (X) · Interesting)
 - [Dylan Patel: Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) (SemiAnalysis · Opinion)
 - [Trump warns the 331-0 AI chip bill would 'LIKELY CAUSE A LARGE-SCALE TRADE WAR, AND WORSE'...](https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html) (CNBC)
+- [SpaceX's Nvidia REBATES DWARFED all other customers' COMBINED, NYT reports...](https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html) (New York Times)
 - ['We can SURVIVE OFF-GRID': Sam Altman's ranch has REINFORCED BASEMENTS and $2.2 MILLION of backup-power plans](https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/) (Fortune)
 - [A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials) (South China Morning Post)
 - [Security chiefs brace for LESS THAN SIX MONTHS to replace encryption as AI races ahead, Axios says](https://www.axios.com/2026/12/23/ai-encryption-survival-clock) (Axios)
@@ -58,7 +60,6 @@ Updated Wednesday, December 23, 2026, 17:14 ET. Every headline links to the orig
 - [Lionsgate used AI to REDUB 'Michael' after the Jackson biopic's third act was RETOOLED to remove the abuse allegations...](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/) (Variety)
 - [Figure's 400 ROBOTS wash dishes NONSTOP... and learn from each other's FAILURES](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) (Figure · Company claim)
 - [Mathematicians to OpenAI: SHOW YOUR RECEIPTS on those giant math claims...](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize) (The Verge)
-- [Grammarly SETTLES with writers who accused its AI of APPROPRIATING THEIR IDENTITIES](https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html) (New York Times)
 - [A German TEEN built a darknet DRUG MARKET with AI agents, police say... 11,000 customers, then an EXIT SCAM](https://koeln.t-online.de/region/koeln/id_101587118/darknet-drogen-imperium-bka-schnappt-teenager-aus-dem-rheinland.html) (t-online)
 - [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
 - [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
@@ -70,15 +71,15 @@ Updated Wednesday, December 23, 2026, 17:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **66/100, Surreal (level 4 of 5), down 8 in 24 hours.**
+How Sci-Fi is Today? **68/100, Surreal (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- China weighs a rare earth ban over the AI chip bill (+8)
-- AI adoption STALLS near 25%... growth slows BELOW 30% (+7)
-- Older stories cooling off (-23)
+- Altman wants an agency that could CAP how smart AI gets (+12)
+- China weighs a rare earth ban over the AI chip bill (+7)
+- Older stories cooling off (-24)
 
-Last 24 hours: 74 at 17:15 ET, 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET, 65 at 11:14 ET, 69 at 14:16 ET, 66 at 17:14 ET.
+Last 24 hours: 73 at 18:13 ET, 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET, 59 at 09:14 ET, 68 at 12:14 ET, 68 at 15:15 ET, 68 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

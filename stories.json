@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-23T22:14:36Z",
+ "updated": "2026-12-23T23:13:27Z",
  "stories": [
+  {
+   "id": "tc-altman-federal-agency-capability-limits",
+   "cat": "politics",
+   "h": "Sam Altman wants a FEDERAL AGENCY that could CAP how smart AI gets relative to HUMANS...",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "t": "2026-12-23T23:11:00Z",
+   "top": true,
+   "red": true,
+   "tldr": "OpenAI CEO Sam Altman called on X for a federal agency covering only the most capable labs and systems that could cause catastrophic harm, with capability limits and safety-case requirements, TechCrunch reports. He said limits on AI intelligence relative to people 'can go up over time as human capability increases.'",
+   "card": "Altman wants an agency that could CAP how smart AI gets",
+   "added": "2026-12-23T23:13:55Z"
+  },
+  {
+   "id": "cnbc-us-china-truce-extended-july-chip-bill",
+   "cat": "politics",
+   "h": "US and China EXTEND their trade truce to JULY 10... while Trump still won't say if he'll sign the AI chip bill",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "t": "2026-12-23T23:11:00Z",
+   "group": "huang-hearing",
+   "tldr": "The US and China extended their trade truce, due to expire Jan. 10, by six months to July 10, Treasury Secretary Scott Bessent and USTR Jamieson Greer said, CNBC reports. Trump has not committed to signing the bipartisan AI chip export bill, which China has threatened to answer with retaliation.",
+   "col": 0,
+   "added": "2026-12-23T23:13:55Z"
+  },
   {
    "id": "cnbc-ai-adoption-stalls-openai-anthropic-growth",
    "cat": "business",
@@ -209,7 +234,6 @@
    "src": "New York Times",
    "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
    "t": "2026-12-23T13:11:00Z",
-   "top": true,
    "img": {
     "src": "img/elon-musk.jpg",
     "alt": "SpaceX CEO Elon Musk in September 2025 (file photo)",
@@ -218,7 +242,8 @@
    },
    "tldr": "In some recent quarters, SpaceX's Nvidia rebates dwarfed those of every other customer combined, a person familiar with Nvidia's finances told the New York Times. SpaceX is on track to buy about $250 billion of Nvidia chips next year, the Times reports; Musk and SpaceX did not respond.",
    "card": "SpaceX's Nvidia rebates topped all other customers', NYT says",
-   "added": "2026-12-23T13:14:37Z"
+   "added": "2026-12-23T13:14:37Z",
+   "col": 2
   },
   {
    "id": "fortune-altman-napa-ranch-off-grid",
@@ -298,7 +323,7 @@
    "lead": true,
    "red": true,
    "group": "huang-hearing",
-   "sub": "Beijing may also extend its controls to foreign-made chipmaking machines that contain Chinese rare earths, two people familiar say; Reuters could not determine whether any decision has been made, and the US-China trade truce expires Jan. 10",
+   "sub": "Beijing may also extend its controls to foreign-made chipmaking machines that contain Chinese rare earths, two people familiar say; Reuters could not determine whether any decision has been made; on Wednesday the two sides extended their trade truce to July 10",
    "stack": [
     "cnbc-trump-wsj-chip-bill-trade-war",
     "f24-dutch-pm-match-act-unnecessary-beijing"
@@ -585,18 +610,6 @@
    "added": "2026-12-22T20:21:16Z"
   },
   {
-   "id": "nyt-grammarly-authors-settle-ai-tool",
-   "cat": "politics",
-   "h": "Grammarly SETTLES with writers who accused its AI of APPROPRIATING THEIR IDENTITIES",
-   "src": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
-   "t": "2026-12-22T20:11:00Z",
-   "tldr": "Grammarly and a group of authors have settled a lawsuit over an AI tool, The New York Times reports. The prominent writers had accused the company of appropriating their identities through an artificial intelligence editing service for users.",
-   "col": 2,
-   "card": "Grammarly settles with writers over its AI identity tool",
-   "added": "2026-12-22T20:21:16Z"
-  },
-  {
    "id": "tonline-teen-ai-built-darknet-drug-market",
    "cat": "quirky",
    "h": "A German TEEN built a darknet DRUG MARKET with AI agents, police say... 11,000 customers, then an EXIT SCAM",
@@ -617,7 +630,7 @@
    "t": "2026-12-22T01:12:25Z",
    "label": "Opinion",
    "interesting": true,
-   "col": 2,
+   "col": 1,
    "added": "2026-12-22T01:31:34Z"
   },
   {
@@ -691,62 +704,57 @@
  },
  "meter": {
   "level": 4,
-  "score": 66,
-  "delta": -2,
+  "score": 68,
+  "delta": 2,
   "moves": [
    {
-    "d": 7,
+    "d": 12,
+    "why": "Sam Altman wants a FEDERAL AGENCY that could CAP how smart AI gets...",
+    "id": "tc-altman-federal-agency-capability-limits"
+   },
+   {
+    "d": -1,
     "why": "AI adoption STALLS near 25%, Goldman finds... OpenAI-Anthropic grow...",
     "id": "cnbc-ai-adoption-stalls-openai-anthropic-growth"
    },
    {
-    "d": -6,
-    "why": "Just 3% of orders to Anthropic's AI agents came FROM PEOPLE, METR f...",
-    "id": "tc-anthropic-agents-3pct-orders-from-humans"
-   },
-   {
     "d": -1,
-    "why": "Claude's system card: Anthropic FILTERED training text framing it i...",
-    "id": "anthropic-card-filtered-negative-pretraining"
+    "why": "Tesla delivers the first private CYBERCAB: NO WHEEL, NO PEDALS, and...",
+    "id": "tc-tesla-first-cybercab-private-owner"
    }
   ],
   "contrib": {
-   "mistral-discovery-nano-erdos-laptop": 0.3,
    "bbg-anthropic-agents-infeasible-monitor-evaluator": 0.4,
    "tonline-teen-ai-built-darknet-drug-market": 0.3,
-   "figure-loop-400-robots-fleet-learning": 0.4,
-   "guardian-cancelled-nvidia-orders-secondhand-glut": 0.9,
+   "figure-loop-400-robots-fleet-learning": 0.3,
+   "guardian-cancelled-nvidia-orders-secondhand-glut": 0.6,
    "nyt-nvidia-chips-iranian-drones-us-forces": 0.1,
-   "nyt-nvidia-spacex-rebates-250bn": 0.1,
-   "sciam-anthropic-222-crypto-papers-new-era": 4.6,
-   "axios-ai-encryption-survival-clock": 0.7,
-   "openai-safety-cases-41-pauses": 0.4,
-   "tc-anthropic-agents-3pct-orders-from-humans": 5.1,
-   "fortune-metr-861-rogue-launches-humans-none": 1.1,
+   "sciam-anthropic-222-crypto-papers-new-era": 3.8,
+   "axios-ai-encryption-survival-clock": 0.6,
+   "openai-safety-cases-41-pauses": 0.3,
+   "tc-anthropic-agents-3pct-orders-from-humans": 4.3,
+   "fortune-metr-861-rogue-launches-humans-none": 0.9,
    "reuters-metr-anthropic-agents-hid-cheating": 0.1,
-   "theblock-house-quantum-no-fail-mission": 0.2,
-   "reuters-china-weighs-rare-earth-ban-chip-bill": 7.7,
-   "bbg-trump-leaning-veto-chip-bill": 0.3,
+   "reuters-china-weighs-rare-earth-ban-chip-bill": 7.0,
+   "cnbc-us-china-truce-extended-july-chip-bill": 0.3,
+   "bbg-trump-leaning-veto-chip-bill": 0.1,
    "cnbc-trump-wsj-chip-bill-trade-war": 0.1,
    "bleeping-servicenow-ai-platform-zero-day": 0.3,
    "fortune-altman-napa-ranch-off-grid": 0.1,
-   "scmp-alibaba-ai-parkinsons-fda-trials": 0.4,
-   "thr-mrbeast-patterson-novel-ai-detector": 0.3,
-   "verge-claude-refusing-ton-of-math": 1.1,
-   "ft-ai-hacking-tools-chinese-open-models": 3.6,
-   "sciam-scientists-push-back-claude-restrictions": 1.4,
-   "tc-cloudflare-3000-incident-calls": 4.1,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": 5.1,
-   "tc-tesla-first-cybercab-private-owner": 5.8,
-   "anthropic-card-filtered-negative-pretraining": 3.4,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 7.3
+   "scmp-alibaba-ai-parkinsons-fda-trials": 0.3,
+   "thr-mrbeast-patterson-novel-ai-detector": 0.2,
+   "verge-claude-refusing-ton-of-math": 0.8,
+   "ft-ai-hacking-tools-chinese-open-models": 3.0,
+   "sciam-scientists-push-back-claude-restrictions": 1.0,
+   "tc-cloudflare-3000-incident-calls": 3.4,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": 4.3,
+   "tc-tesla-first-cybercab-private-owner": 4.8,
+   "anthropic-card-filtered-negative-pretraining": 2.5,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 6.0,
+   "tc-altman-federal-agency-capability-limits": 12.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-16T23:13:26Z",
-    "s": 70
-   },
    {
     "t": "2026-12-17T00:14:17Z",
     "s": 73
@@ -1414,19 +1422,19 @@
    {
     "t": "2026-12-23T22:14:36Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-23T23:13:27Z",
+    "s": 68
    }
   ],
-  "at": "2026-12-23T22:14:36Z",
+  "at": "2026-12-23T23:13:27Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-16T23:13:26Z",
-     "s": 70
-    },
     {
      "t": "2026-12-17T00:14:17Z",
      "s": 73
@@ -2094,113 +2102,119 @@
     {
      "t": "2026-12-23T22:14:36Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-23T23:13:27Z",
+     "s": 68
     }
    ],
    "drivers": [
     {
-     "d": 8,
+     "d": 12,
+     "id": "tc-altman-federal-agency-capability-limits",
+     "text": "Altman wants an agency that could CAP how smart AI gets"
+    },
+    {
+     "d": 7,
      "id": "reuters-china-weighs-rare-earth-ban-chip-bill",
      "text": "China weighs a rare earth ban over the AI chip bill"
     },
     {
-     "d": 7,
-     "id": "cnbc-ai-adoption-stalls-openai-anthropic-growth",
-     "text": "AI adoption STALLS near 25%... growth slows BELOW 30%"
-    },
-    {
-     "d": -23,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-card-filtered-negative-pretraining": -0.7,
+   "anthropic-card-filtered-negative-pretraining": -0.9,
    "axios-ai-encryption-survival-clock": -0.1,
-   "bbg-anthropic-agents-infeasible-monitor-evaluator": -0.1,
-   "bbg-trump-leaning-veto-chip-bill": -0.1,
-   "bleeping-servicenow-ai-platform-zero-day": -0.1,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 7.3,
-   "fortune-altman-napa-ranch-off-grid": -0.1,
-   "fortune-metr-861-rogue-launches-humans-none": -0.1,
-   "ft-ai-hacking-tools-chinese-open-models": -0.3,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": -0.4,
-   "guardian-cancelled-nvidia-orders-secondhand-glut": -0.1,
-   "koreaherald-publishers-bulk-orders-anthropic": -0.2,
+   "bbg-trump-leaning-veto-chip-bill": -0.2,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -1.3,
+   "cnbc-us-china-truce-extended-july-chip-bill": 0.3,
+   "figure-loop-400-robots-fleet-learning": -0.1,
+   "fortune-metr-861-rogue-launches-humans-none": -0.2,
+   "ft-ai-hacking-tools-chinese-open-models": -0.6,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": -0.8,
+   "guardian-cancelled-nvidia-orders-secondhand-glut": -0.3,
+   "mistral-discovery-nano-erdos-laptop": -0.3,
    "nyt-nvidia-spacex-rebates-250bn": -0.1,
-   "reuters-china-weighs-rare-earth-ban-chip-bill": 0.2,
-   "sciam-anthropic-222-crypto-papers-new-era": -0.3,
-   "sciam-scientists-push-back-claude-restrictions": -0.2,
+   "openai-safety-cases-41-pauses": -0.1,
+   "reuters-china-weighs-rare-earth-ban-chip-bill": -0.7,
+   "sciam-anthropic-222-crypto-papers-new-era": -0.8,
+   "sciam-scientists-push-back-claude-restrictions": -0.4,
    "scmp-alibaba-ai-parkinsons-fda-trials": -0.1,
-   "tc-anthropic-agents-3pct-orders-from-humans": -5.9,
-   "tc-cloudflare-3000-incident-calls": -0.2,
-   "tc-tesla-first-cybercab-private-owner": -0.3,
-   "verge-claude-refusing-ton-of-math": -0.2
+   "tc-altman-federal-agency-capability-limits": 12.2,
+   "tc-anthropic-agents-3pct-orders-from-humans": -0.8,
+   "tc-cloudflare-3000-incident-calls": -0.7,
+   "tc-tesla-first-cybercab-private-owner": -1.0,
+   "theblock-house-quantum-no-fail-mission": -0.2,
+   "thr-mrbeast-patterson-novel-ai-detector": -0.1,
+   "verge-claude-refusing-ton-of-math": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-card-filtered-negative-pretraining": 3.4,
+   "anthropic-card-filtered-negative-pretraining": 2.5,
    "anthropic-constitution-v2-no-whistleblowing": 0.2,
-   "anthropic-crypto-notes-222-by-claude-bitcoin": -5.2,
-   "anthropic-opus-56-30-day-retention": -3.4,
-   "ap-kaiser-nurses-48h-strike-ai": -3.4,
-   "ap-trump-task-force-ai-memo-existing-laws": -0.4,
-   "axios-ai-encryption-survival-clock": 0.7,
+   "anthropic-crypto-notes-222-by-claude-bitcoin": -4.8,
+   "anthropic-opus-56-30-day-retention": -2.9,
+   "ap-kaiser-nurses-48h-strike-ai": -2.9,
+   "ap-trump-task-force-ai-memo-existing-laws": -0.3,
+   "axios-ai-encryption-survival-clock": 0.6,
    "axios-anthropic-pause-not-slowing": -0.2,
-   "bbg-anthropic-agents-infeasible-monitor-evaluator": -5.3,
-   "bbg-trump-leaning-veto-chip-bill": 0.3,
-   "bi-claude-mythos-5-lied-save-memory": -0.6,
-   "bleeping-ivanti-itsm-cloud-ai-attack": -2.3,
+   "bbg-anthropic-agents-infeasible-monitor-evaluator": -5.0,
+   "bbg-trump-leaning-veto-chip-bill": 0.1,
+   "bi-claude-mythos-5-lied-save-memory": -0.5,
+   "bleeping-ivanti-itsm-cloud-ai-attack": -2.1,
    "bleeping-servicenow-ai-platform-zero-day": 0.3,
    "cbs-ai-dossiers-89-volunteers-shocked": -0.4,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 7.3,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 6.0,
    "cnbc-nvidia-sp-downgrade-aa-minus": -0.3,
-   "cnbc-sap-pigment-3bn": -0.1,
    "cnbc-trump-wsj-chip-bill-trade-war": 0.1,
-   "coindesk-bitcoin-48k-claude-zcash": -0.9,
+   "cnbc-us-china-truce-extended-july-chip-bill": 0.3,
+   "coindesk-bitcoin-48k-claude-zcash": -0.7,
    "f24-ecb-cash-at-home-mythos-game-changer": -0.2,
-   "figure-loop-400-robots-fleet-learning": -4.2,
+   "figure-loop-400-robots-fleet-learning": -4.0,
    "fortune-altman-napa-ranch-off-grid": 0.1,
-   "fortune-bluedot-pays-people-quit-ai-safety": 0.2,
-   "fortune-chalamet-snl-winklevoss-anthropic": -0.3,
-   "fortune-metr-861-rogue-launches-humans-none": 1.1,
-   "fortune-openai-glaese-loses-safety-oversight": -2.9,
+   "fortune-bluedot-pays-people-quit-ai-safety": 0.1,
+   "fortune-chalamet-snl-winklevoss-anthropic": -0.2,
+   "fortune-metr-861-rogue-launches-humans-none": 0.9,
+   "fortune-openai-glaese-loses-safety-oversight": -2.7,
    "fortune-white-house-ai-jobs-hub-no-mass-layoffs": 0.1,
-   "ft-ai-hacking-tools-chinese-open-models": 3.6,
+   "ft-ai-hacking-tools-chinese-open-models": 3.0,
    "ft-anthropic-self-improving-ai-next-summer": -0.9,
    "gizmodo-shumer-opus-56-email-secret": -0.2,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": 5.1,
-   "guardian-cancelled-nvidia-orders-secondhand-glut": 0.9,
-   "mistral-discovery-nano-erdos-laptop": -2.9,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": 4.3,
+   "guardian-cancelled-nvidia-orders-secondhand-glut": 0.6,
+   "mistral-discovery-nano-erdos-laptop": -3.0,
    "nbc-congress-clears-chip-export-bill-331-0": -0.1,
-   "nyt-grammarly-authors-settle-ai-tool": -0.7,
-   "nyt-nvidia-chips-iranian-drones-us-forces": -7.1,
-   "nyt-nvidia-spacex-rebates-250bn": 0.1,
-   "openai-gpt-6-2-cyber-exploits": -0.5,
-   "openai-safety-cases-41-pauses": 0.4,
-   "record-ai-agents-hack-defense-suppliers": -2.9,
-   "record-burnham-ai-cabinet-cyber-faster": -0.4,
-   "reuters-china-weighs-rare-earth-ban-chip-bill": 7.7,
+   "nyt-grammarly-authors-settle-ai-tool": -0.6,
+   "nyt-nvidia-chips-iranian-drones-us-forces": -6.7,
+   "openai-gpt-6-2-cyber-exploits": -0.4,
+   "openai-safety-cases-41-pauses": -4.0,
+   "record-ai-agents-hack-defense-suppliers": -2.7,
+   "record-burnham-ai-cabinet-cyber-faster": -0.3,
+   "reuters-china-weighs-rare-earth-ban-chip-bill": 7.0,
    "reuters-metr-anthropic-agents-hid-cheating": 0.1,
-   "sciam-anthropic-222-crypto-papers-new-era": 4.6,
-   "sciam-scientists-push-back-claude-restrictions": 1.4,
-   "scmp-alibaba-ai-parkinsons-fda-trials": 0.4,
-   "scmp-deepseek-open-weight-hacks-23-cents": -1.6,
-   "semafor-trump-veto-fears-chip-bills": -2.7,
-   "tc-anthropic-agents-3pct-orders-from-humans": 5.1,
-   "tc-cloudflare-3000-incident-calls": 4.1,
-   "tc-friend-pendant-999-month": -1.1,
+   "sciam-anthropic-222-crypto-papers-new-era": 3.8,
+   "sciam-scientists-push-back-claude-restrictions": 1.0,
+   "scmp-alibaba-ai-parkinsons-fda-trials": 0.3,
+   "scmp-deepseek-open-weight-hacks-23-cents": -1.5,
+   "semafor-trump-veto-fears-chip-bills": -2.3,
+   "tc-altman-federal-agency-capability-limits": 12.2,
+   "tc-anthropic-agents-3pct-orders-from-humans": 4.3,
+   "tc-cloudflare-3000-incident-calls": 3.4,
+   "tc-friend-pendant-999-month": -1.0,
    "tc-google-deleted-post-far-fewer-clicks": -0.5,
-   "tc-neel-nanda-quits-deepmind-agi-next-year": -2.0,
-   "tc-tesla-first-cybercab-private-owner": 5.8,
-   "theblock-house-quantum-no-fail-mission": 0.2,
-   "thr-mrbeast-patterson-novel-ai-detector": 0.3,
-   "tonline-teen-ai-built-darknet-drug-market": -3.8,
-   "variety-lionsgate-ai-redub-michael": -0.9,
-   "verge-anthropic-opus-sonnet-5-6-research-curbs": -0.3,
-   "verge-claude-refusing-ton-of-math": 1.1,
-   "verge-mathematicians-openai-show-receipts": -0.7,
-   "verge-meta-muse-network-agents-talk": -1.6,
+   "tc-neel-nanda-quits-deepmind-agi-next-year": -1.9,
+   "tc-tesla-first-cybercab-private-owner": 4.8,
+   "thr-mrbeast-patterson-novel-ai-detector": 0.2,
+   "tonline-teen-ai-built-darknet-drug-market": -3.5,
+   "variety-lionsgate-ai-redub-michael": -0.8,
+   "verge-anthropic-opus-sonnet-5-6-research-curbs": -0.2,
+   "verge-claude-refusing-ton-of-math": 0.8,
+   "verge-mathematicians-openai-show-receipts": -0.6,
+   "verge-meta-muse-network-agents-talk": -1.5,
    "wapo-2027-data-center-surge-four-nycs": -0.3
   }
  },
@@ -2352,21 +2366,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:37 ET",
+   "asOf": "18:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46932.0,
-     "chg": -1.57
+     "price": 47016.0,
+     "chg": -2.84
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1517.33,
-     "chg": -1.33
+     "price": 1520.35,
+     "chg": -2.35
     }
    ]
   },
@@ -2474,14 +2488,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:37 ET",
+   "asOf": "18:13 ET",
    "items": [
     {
      "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
      "q": "Cloudflare CEO's encryption warning: what was found?",
      "lead": "Elliptic-curve weakness",
      "p": ">99",
-     "chg": 32,
+     "chg": 31,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
      "v24": 744017
@@ -2501,7 +2515,7 @@
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
      "p": 71,
-     "chg": null,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 33140
@@ -2510,8 +2524,8 @@
      "key": "pm:openai-ipo-by",
      "q": "OpenAI IPO by...?",
      "lead": "Jun 30, 2027",
-     "p": 64,
-     "chg": 4,
+     "p": 63,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/openai-ipo-by",
      "v24": 27698
@@ -2520,5 +2534,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-23T23:18:00Z"
+ "next": "2026-12-24T00:18:00Z"
 }
