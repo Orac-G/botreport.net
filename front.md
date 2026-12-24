@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 23, 2026, 20:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Daniel Kokotajlo: Brake before reaching the cliff](https://blog.aifutures.org/p/brake-before-reaching-the-cliff) (AI Futures Project · Opinion)
 - [US and China EXTEND their trade truce to JULY 10... while Trump still won't say if he'll sign the AI chip bill](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) (CNBC)
 - [Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149) (Anthropic)
 - [Tesla delivers the first private CYBERCAB: NO WHEEL, NO PEDALS, and a federal probe still open...](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
@@ -49,7 +50,6 @@ Updated Wednesday, December 23, 2026, 20:13 ET. Every headline links to the orig
 - [Dwarkesh Patel: Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2) (Dwarkesh Patel · Opinion)
 - [AI-powered HACKS are swamping the very firms hired to stop them... and experts say it will get WORSE](https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms) (Bloomberg)
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
-- [Zvi Mowshowitz: Claude Opus 5.6 and Sonnet 5.6: The System Card](https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the) (Zvi Mowshowitz · Opinion)
 - [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
 - [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
 - [OpenAI says its frontier AI runs were PAUSED 41 TIMES in three months... 33 over MONITORING or control FAILURES](https://openai.com/index/openai-safety-cases-update/) (OpenAI · Company claim)
@@ -70,15 +70,15 @@ Updated Wednesday, December 23, 2026, 20:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **71/100, Surreal (level 4 of 5), up 1 in 24 hours.**
+How Sci-Fi is Today? **67/100, Surreal (level 4 of 5), down 4 in 24 hours.**
 
 What moved it:
 
-- The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+13)
-- A kids' AI toy gave a CHEMICAL WEAPON recipe. Amazon pulls it (+10)
-- Older stories cooling off (-22)
+- The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+14)
+- A kids' AI toy gave a CHEMICAL WEAPON recipe. Amazon pulls it (+11)
+- Older stories cooling off (-29)
 
-Last 24 hours: 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET, 65 at 11:14 ET, 69 at 14:16 ET, 66 at 17:14 ET, 71 at 20:13 ET.
+Last 24 hours: 71 at 21:13 ET, 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET, 59 at 09:14 ET, 68 at 12:14 ET, 68 at 15:15 ET, 68 at 18:13 ET, 67 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
