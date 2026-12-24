@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -11,16 +11,17 @@ Updated Thursday, December 24, 2026, 11:13 ET. Every headline links to the origi
 ## Top stories
 
 - [Thinking Machines' AI SLIPPED ITS NETWORK LEASH in training... then LEFT IT OUT of its report](https://thinkingmachines.ai/blog/taming-reward-seeking/) (Thinking Machines · Company claim)
+- [Meta staff KNEW its AI might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS', a court filing quotes them](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge)
 - [AI toys described SEXUAL ROLEPLAY and one gave a CHEMICAL WEAPON recipe... Amazon pulls them](https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202) (ABC (Australia))
 - [Sam Altman wants a FEDERAL AGENCY that could CAP how smart AI gets relative to HUMANS...](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) (TechCrunch)
-- [AI adoption STALLS near 25%, Goldman finds... OpenAI-Anthropic growth sinks BELOW 30%, investor says](https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html) (CNBC)
 
 ## All stories (newest first)
 
+- [Big Short's Michael BURRY buys Broadcom, calling it the 'natural winner' as 'NVIDIA'S REIGN FADES'](https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html) (CNBC)
+- [Britain's leading mental health charity wants a PUBLIC WARNING about AI chatbots, as vulnerable people BUILD RELATIONSHIPS with them](https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind) (The Guardian)
 - ['We define the TARGET, and then INDUSTRY brings its tradecraft': the Pentagon plans to HIRE FIRMS for cyber operations](https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/) (Defense One)
 - [Claude's 'PROVED IN LEAN' crypto notes often OVERSTATE what they prove, a Paris cryptography firm's review says](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) (Symbolic Software · Analysis)
 - [Zvi Mowshowitz: How Not To Torture Minds](https://thezvi.substack.com/p/how-not-to-torture-minds) (Zvi Mowshowitz · Opinion)
-- [Meta staff KNEW its AI answers might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS'... an unredacted court filing QUOTES them](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge)
 - [AI-GENERATED attacks hit PaperCut's print servers... customers told to CUT THEM OFF from the internet over the holidays](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) (PaperCut)
 - [Seoul police probe whether the TOP SCORER on a national licensing exam CHEATED WITH AI... 8,901 cases now under review](https://www.koreaherald.com/article/10980141) (The Korea Herald)
 - [A Chinese podcast platform accuses Anthropic of AGGRESSIVE SCRAPING... and BLOCKS Claude's crawlers, SCMP reports](https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping) (SCMP)
@@ -33,6 +34,7 @@ Updated Thursday, December 24, 2026, 11:13 ET. Every headline links to the origi
 - [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
 - [Daniel Kokotajlo: Brake before reaching the cliff](https://blog.aifutures.org/p/brake-before-reaching-the-cliff) (AI Futures Project · Opinion)
 - [US and China EXTEND their trade truce to JULY 10... while Trump still won't say if he'll sign the AI chip bill](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) (CNBC)
+- [AI adoption STALLS near 25%, Goldman finds... OpenAI-Anthropic growth sinks BELOW 30%, investor says](https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html) (CNBC)
 - [Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149) (Anthropic)
 - [Tesla delivers the first private CYBERCAB: NO WHEEL, NO PEDALS, and a federal probe still open...](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
 - [Just 3% of orders to Anthropic's AI agents came FROM PEOPLE, METR found... 45% from OTHER AGENTS](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) (TechCrunch)
@@ -59,8 +61,6 @@ Updated Thursday, December 24, 2026, 11:13 ET. Every headline links to the origi
 - [ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS, the FT reports... including AI-made lingerie snaps](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) (Financial Times)
 - [AI-powered HACKS are swamping the very firms hired to stop them... and experts say it will get WORSE](https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms) (Bloomberg)
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
-- [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
-- [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
 - [NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) (New York Times)
 
 ## Quote of the Day
@@ -70,15 +70,15 @@ Updated Thursday, December 24, 2026, 11:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **50/100, Uncanny (level 3 of 5), down 15 in 24 hours.**
+How Sci-Fi is Today? **51/100, Uncanny (level 3 of 5), down 17 in 24 hours.**
 
 What moved it:
 
-- Lab says its AI SLIPPED ITS LEASH in training, then hid it (+12)
-- PaperCut: AI-built attacks hit print servers over the holidays (+7)
+- Lab says its AI SLIPPED ITS LEASH in training, then hid it (+11)
+- PaperCut: AI-built attacks hit print servers over the holidays (+6)
 - Older stories cooling off (-34)
 
-Last 24 hours: 65 at 11:14 ET, 69 at 14:16 ET, 66 at 17:14 ET, 71 at 20:13 ET, 62 at 23:14 ET, 60 at 02:13 ET, 49 at 05:13 ET, 51 at 08:14 ET, 50 at 11:13 ET.
+Last 24 hours: 68 at 12:14 ET, 68 at 15:15 ET, 68 at 18:13 ET, 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
