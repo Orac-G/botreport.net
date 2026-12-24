@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -71,15 +71,15 @@ Updated Thursday, December 24, 2026, 04:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), down 2 in 24 hours.**
+How Sci-Fi is Today? **49/100, Uncanny (level 3 of 5), down 13 in 24 hours.**
 
 What moved it:
 
 - The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+8)
-- ASML fights the US chip bill; EU lawmaker sees a 'RED LINE' (+4)
-- Older stories cooling off (-14)
+- A kids' AI toy gave a CHEMICAL WEAPON recipe. Amazon pulls it (+3)
+- Older stories cooling off (-24)
 
-Last 24 hours: 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET, 68 at 16:14 ET, 73 at 19:14 ET, 60 at 22:13 ET, 61 at 01:13 ET, 53 at 04:13 ET.
+Last 24 hours: 62 at 05:14 ET, 65 at 08:14 ET, 65 at 11:14 ET, 69 at 14:16 ET, 66 at 17:14 ET, 71 at 20:13 ET, 62 at 23:14 ET, 60 at 02:13 ET, 49 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
