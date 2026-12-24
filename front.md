@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [The SEC PRESSED Anthropic's CEO to adopt Trump's new name for AI: 'SUPER INTELLIGENCE'...: Correspondence released by the financial regulator shows it asked Anthropic's CEO to adopt the term 'SI', in line with Trump's order renaming AI, the Washington Post reports](https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/) (Washington Post)
+- [Trump drops his veto threat over the AI chip crackdown: 'WE CAN LIVE WITH IT'...: 'I think it's a bill that can cause lots of problems but I'm going to sign it,' Trump told NBC News on Thursday, a day after warning the Export Controls Modernization Act would 'likely cause a large-scale trade war'; China's foreign ministry says it will respond with 'resolute countermeasures' if the US doesn't halt it](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312) (NBC News)
 
 ## Top stories
 
@@ -33,6 +33,7 @@ Updated Thursday, December 24, 2026, 12:14 ET. Every headline links to the origi
 - [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
 - [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
 - [Daniel Kokotajlo: Brake before reaching the cliff](https://blog.aifutures.org/p/brake-before-reaching-the-cliff) (AI Futures Project · Opinion)
+- [The SEC PRESSED Anthropic's CEO to adopt Trump's new name for AI: 'SUPER INTELLIGENCE'...](https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/) (Washington Post)
 - [US and China EXTEND their trade truce to JULY 10... while Trump still won't say if he'll sign the AI chip bill](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) (CNBC)
 - [AI adoption STALLS near 25%, Goldman finds... OpenAI-Anthropic growth sinks BELOW 30%, investor says](https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html) (CNBC)
 - [Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149) (Anthropic)
@@ -41,7 +42,6 @@ Updated Thursday, December 24, 2026, 12:14 ET. Every headline links to the origi
 - [Canadian bank branches RUN OUT OF CASH after Ottawa says keep bills handy for AI CYBERATTACKS](https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/) (Global News)
 - [Ed Zitron: The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) (Where's Your Ed At · Opinion)
 - ['A NEW ERA': a UCLA cryptographer hails Claude's 222 papers... Anthropic claims code OBFUSCATION from just ONE problem](https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) (Scientific American · Preprint)
-- [Trump signals he's LEANING TOWARD A VETO of the AI chip crackdown... as China weighs RETALIATION, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation) (Bloomberg)
 - [Scientists PUSH BACK on Claude's new limits... one lab is SWITCHING TO CHINESE models, Scientific American reports](https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) (Scientific American)
 - [Cloudflare says emergency calls to its hack-response team are up 3,000% THIS MONTH... blaming AUTONOMOUS AI attack tools](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) (TechCrunch · Company claim)
 - [Anthropic's newest Claude is REFUSING to do 'A TON OF MATH', The Verge reports...](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) (The Verge)
@@ -70,15 +70,15 @@ Updated Thursday, December 24, 2026, 12:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **51/100, Uncanny (level 3 of 5), down 17 in 24 hours.**
+How Sci-Fi is Today? **60/100, Surreal (level 4 of 5), down 6 in 24 hours.**
 
 What moved it:
 
-- Lab says its AI SLIPPED ITS LEASH in training, then hid it (+11)
-- PaperCut: AI-built attacks hit print servers over the holidays (+6)
-- Older stories cooling off (-34)
+- Trump on the AI chip crackdown: 'We can live with it' (+21)
+- Lab says its AI SLIPPED ITS LEASH in training, then hid it (+8)
+- Older stories cooling off (-35)
 
-Last 24 hours: 68 at 12:14 ET, 68 at 15:15 ET, 68 at 18:13 ET, 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET.
+Last 24 hours: 66 at 13:14 ET, 68 at 16:14 ET, 73 at 19:14 ET, 60 at 22:13 ET, 61 at 01:13 ET, 53 at 04:13 ET, 47 at 07:14 ET, 54 at 10:13 ET, 60 at 13:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
