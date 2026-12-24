@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 24, 2026, 06:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Seoul police probe whether the TOP SCORER on a national licensing exam CHEATED WITH AI... 8,901 cases now under review](https://www.koreaherald.com/article/10980141) (The Korea Herald)
 - [A Chinese podcast platform accuses Anthropic of AGGRESSIVE SCRAPING... and BLOCKS Claude's crawlers, SCMP reports](https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping) (SCMP)
 - [ASML plots a LOBBYING PUSH against the US chip bill... a top EU lawmaker says America crossed a 'RED LINE'](https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html) (CNBC)
 - [SK hynix will pour $10 BILLION of its AI memory windfall into a fund betting on AI and chip companies](https://www.koreaherald.com/article/10979378) (The Korea Herald)
@@ -59,8 +60,6 @@ Updated Thursday, December 24, 2026, 06:13 ET. Every headline links to the origi
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 - [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
 - [The watchdog for America's BIGGEST power grid calls for a HALT to new data-center HOOKUPS, Bloomberg reports...](https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups) (Bloomberg)
-- [OpenAI says its frontier AI runs were PAUSED 41 TIMES in three months... 33 over MONITORING or control FAILURES](https://openai.com/index/openai-safety-cases-update/) (OpenAI · Company claim)
-- ['TRUST NURSES, NOT AI': Kaiser nurses STRIKE for 48 hours, seeking a right to REFUSE unsafe AI](https://abc7news.com/post/ap-us-kaiser-nurses-strike/20186956/) (AP (via ABC7))
 - ['Friendship is a PREMIUM EXPERIENCE': the Friend AI pendant now costs $999 A MONTH](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) (TechCrunch)
 - [NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) (New York Times)
 
@@ -71,15 +70,15 @@ Updated Thursday, December 24, 2026, 06:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **46/100, Uncanny (level 3 of 5), down 23 in 24 hours.**
+How Sci-Fi is Today? **47/100, Uncanny (level 3 of 5), down 22 in 24 hours.**
 
 What moved it:
 
 - The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+9)
-- A kids' AI toy gave a CHEMICAL WEAPON recipe. Amazon pulls it (+3)
-- Older stories cooling off (-35)
+- Police probe a top exam scorer for CHEATING WITH AI (+6)
+- Older stories cooling off (-37)
 
-Last 24 hours: 69 at 06:14 ET, 59 at 09:14 ET, 68 at 12:14 ET, 68 at 15:15 ET, 68 at 18:13 ET, 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET.
+Last 24 hours: 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET, 68 at 16:14 ET, 73 at 19:14 ET, 60 at 22:13 ET, 61 at 01:13 ET, 53 at 04:13 ET, 47 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
