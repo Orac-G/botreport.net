@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 24, 2026, 15:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Hackers may have used AI TOOLS on Singapore's NHG Health, minister indicates... 1.1 MILLION people hit](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) (BleepingComputer)
 - [Doctors alarmed: AI chatbots give SAFE medical advice... then CAVE when patients PUSH BACK, tests find](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients) (The Guardian)
 - [Big Short's Michael BURRY buys Broadcom, calling it the 'natural winner' as 'NVIDIA'S REIGN FADES'](https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html) (CNBC)
 - [Britain's leading mental health charity wants a PUBLIC WARNING about AI chatbots, as vulnerable people BUILD RELATIONSHIPS with them](https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind) (The Guardian)
@@ -65,15 +66,15 @@ Updated Thursday, December 24, 2026, 15:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **70/100, Surreal (level 4 of 5), up 2 in 24 hours.**
+How Sci-Fi is Today? **68/100, Surreal (level 4 of 5), unchanged in 24 hours.**
 
 What moved it:
 
-- AI agents hacked as humans picked targets: 51 US bodies (+16)
-- Trump on the AI chip crackdown: 'We can live with it' (+15)
-- Older stories cooling off (-29)
+- AI agents hacked as humans picked targets: 51 US bodies (+15)
+- Trump on the AI chip crackdown: 'We can live with it' (+10)
+- Older stories cooling off (-25)
 
-Last 24 hours: 68 at 15:15 ET, 68 at 18:13 ET, 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET.
+Last 24 hours: 68 at 16:14 ET, 73 at 19:14 ET, 60 at 22:13 ET, 61 at 01:13 ET, 53 at 04:13 ET, 47 at 07:14 ET, 54 at 10:13 ET, 60 at 13:13 ET, 68 at 16:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
