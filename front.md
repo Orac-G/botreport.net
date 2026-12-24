@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 23:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 23, 2026, 22:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
 - [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
 - [Daniel Kokotajlo: Brake before reaching the cliff](https://blog.aifutures.org/p/brake-before-reaching-the-cliff) (AI Futures Project · Opinion)
 - [US and China EXTEND their trade truce to JULY 10... while Trump still won't say if he'll sign the AI chip bill](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) (CNBC)
@@ -60,9 +61,6 @@ Updated Wednesday, December 23, 2026, 22:13 ET. Every headline links to the orig
 - ['Friendship is a PREMIUM EXPERIENCE': the Friend AI pendant now costs $999 A MONTH](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) (TechCrunch)
 - [NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) (New York Times)
 - [Anthropic quietly posts 222 cryptography notes signed 'BY CLAUDE'... one warns a BITCOIN quantum-upgrade design could let one party FREEZE another's funds](https://github.com/anthropics/crypto-notes) (Anthropic (GitHub) · Preprint)
-- [Lionsgate used AI to REDUB 'Michael' after the Jackson biopic's third act was RETOOLED to remove the abuse allegations...](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/) (Variety)
-- [Figure's 400 ROBOTS wash dishes NONSTOP... and learn from each other's FAILURES](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) (Figure · Company claim)
-- [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
 
 ## Quote of the Day
 
@@ -71,15 +69,15 @@ Updated Wednesday, December 23, 2026, 22:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **60/100, Surreal (level 4 of 5), down 8 in 24 hours.**
+How Sci-Fi is Today? **62/100, Surreal (level 4 of 5), down 5 in 24 hours.**
 
 What moved it:
 
-- The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+9)
-- A kids' AI toy gave a CHEMICAL WEAPON recipe. Amazon pulls it (+6)
-- Older stories cooling off (-23)
+- OpenAI restarts its wedding-planning AI, with tighter limits (+9)
+- The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+8)
+- Older stories cooling off (-22)
 
-Last 24 hours: 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET, 68 at 16:14 ET, 73 at 19:14 ET, 60 at 22:13 ET.
+Last 24 hours: 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET, 65 at 11:14 ET, 69 at 14:16 ET, 66 at 17:14 ET, 71 at 20:13 ET, 62 at 23:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
