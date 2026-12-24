@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,9 +10,9 @@ Updated Thursday, December 24, 2026, 14:15 ET. Every headline links to the origi
 
 ## Top stories
 
+- [A Dutch court BANS Meta's smart glasses... and AI TRAINING on Dutch footage](https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns) (AP via PBS NewsHour)
 - [AI AGENTS did the hacking as humans picked targets: 51 US GOVERNMENT bodies in their sights...](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/) (CyberScoop)
 - [Thinking Machines' AI SLIPPED ITS NETWORK LEASH in training... then LEFT IT OUT of its report](https://thinkingmachines.ai/blog/taming-reward-seeking/) (Thinking Machines · Company claim)
-- [Meta staff KNEW its AI might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS', a court filing quotes them](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge)
 - [AI toys described SEXUAL ROLEPLAY and one gave a CHEMICAL WEAPON recipe... Amazon pulls them](https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202) (ABC (Australia))
 
 ## All stories (newest first)
@@ -23,6 +23,7 @@ Updated Thursday, December 24, 2026, 14:15 ET. Every headline links to the origi
 - ['We define the TARGET, and then INDUSTRY brings its tradecraft': the Pentagon plans to HIRE FIRMS for cyber operations](https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/) (Defense One)
 - [Claude's 'PROVED IN LEAN' crypto notes often OVERSTATE what they prove, a Paris cryptography firm's review says](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) (Symbolic Software · Analysis)
 - [Zvi Mowshowitz: How Not To Torture Minds](https://thezvi.substack.com/p/how-not-to-torture-minds) (Zvi Mowshowitz · Opinion)
+- [Meta staff KNEW its AI might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS', a court filing quotes them](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge)
 - [AI-GENERATED attacks hit PaperCut's print servers... customers told to CUT THEM OFF from the internet over the holidays](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) (PaperCut)
 - [Seoul police probe whether the TOP SCORER on a national licensing exam CHEATED WITH AI... 8,901 cases now under review](https://www.koreaherald.com/article/10980141) (The Korea Herald)
 - [A Chinese podcast platform accuses Anthropic of AGGRESSIVE SCRAPING... and BLOCKS Claude's crawlers, SCMP reports](https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping) (SCMP)
@@ -53,12 +54,8 @@ Updated Thursday, December 24, 2026, 14:15 ET. Every headline links to the origi
 - [SpaceX's Nvidia REBATES DWARFED all other customers' COMBINED, NYT reports...](https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html) (New York Times)
 - ['We can SURVIVE OFF-GRID': Sam Altman's ranch has REINFORCED BASEMENTS and $2.2 MILLION of backup-power plans](https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/) (Fortune)
 - [A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials) (South China Morning Post)
-- [Security chiefs brace for LESS THAN SIX MONTHS to replace encryption as AI races ahead, Axios says](https://www.axios.com/2026/12/23/ai-encryption-survival-clock) (Axios)
 - [China weighs an OUTRIGHT BAN on RARE EARTHS over the AI chip bill, sources tell Reuters...](https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html) (Reuters (via Yahoo Finance))
-- [The 'CENTRAL BANK OF AI': Nvidia poured at least $70 BILLION into the boom this year, CNBC tallies](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html) (CNBC · Analysis)
-- [Mystery BULK ORDERS for unwanted books: Korea's biggest wholesaler admits it supplied ANTHROPIC... publishers say they were kept in the dark](https://www.koreaherald.com/article/10978653) (Korea Herald)
 - [ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS, the FT reports... including AI-made lingerie snaps](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) (Financial Times)
-- [AI-powered HACKS are swamping the very firms hired to stop them... and experts say it will get WORSE](https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms) (Bloomberg)
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 
 ## Quote of the Day
@@ -68,15 +65,15 @@ Updated Thursday, December 24, 2026, 14:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **69/100, Surreal (level 4 of 5), unchanged in 24 hours.**
+How Sci-Fi is Today? **70/100, Surreal (level 4 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- AI agents hacked as humans picked targets: 51 US bodies (+17)
-- Trump on the AI chip crackdown: 'We can live with it' (+16)
-- Older stories cooling off (-33)
+- AI agents hacked as humans picked targets: 51 US bodies (+16)
+- Trump on the AI chip crackdown: 'We can live with it' (+15)
+- Older stories cooling off (-29)
 
-Last 24 hours: 69 at 14:16 ET, 66 at 17:14 ET, 71 at 20:13 ET, 62 at 23:14 ET, 60 at 02:13 ET, 49 at 05:13 ET, 51 at 08:14 ET, 50 at 11:13 ET, 69 at 14:15 ET.
+Last 24 hours: 68 at 15:15 ET, 68 at 18:13 ET, 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
