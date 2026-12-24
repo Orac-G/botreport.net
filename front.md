@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 24, 2026, 08:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Meta staff KNEW its AI answers might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS'... an unredacted court filing QUOTES them](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge)
 - [AI-GENERATED attacks hit PaperCut's print servers... customers told to CUT THEM OFF from the internet over the holidays](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) (PaperCut)
 - [Seoul police probe whether the TOP SCORER on a national licensing exam CHEATED WITH AI... 8,901 cases now under review](https://www.koreaherald.com/article/10980141) (The Korea Herald)
 - [A Chinese podcast platform accuses Anthropic of AGGRESSIVE SCRAPING... and BLOCKS Claude's crawlers, SCMP reports](https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping) (SCMP)
@@ -70,15 +71,15 @@ Updated Thursday, December 24, 2026, 08:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **51/100, Uncanny (level 3 of 5), down 14 in 24 hours.**
+How Sci-Fi is Today? **51/100, Uncanny (level 3 of 5), down 8 in 24 hours.**
 
 What moved it:
 
-- PaperCut: AI-built attacks hit print servers over the holidays (+10)
+- PaperCut: AI-built attacks hit print servers over the holidays (+8)
 - The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+8)
-- Older stories cooling off (-32)
+- Older stories cooling off (-24)
 
-Last 24 hours: 65 at 08:14 ET, 65 at 11:14 ET, 69 at 14:16 ET, 66 at 17:14 ET, 71 at 20:13 ET, 62 at 23:14 ET, 60 at 02:13 ET, 49 at 05:13 ET, 51 at 08:14 ET.
+Last 24 hours: 59 at 09:14 ET, 68 at 12:14 ET, 68 at 15:15 ET, 68 at 18:13 ET, 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

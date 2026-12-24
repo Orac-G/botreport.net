@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T13:14:20Z",
+ "updated": "2026-12-24T14:13:51Z",
  "stories": [
+  {
+   "id": "verge-meta-staff-ai-drive-traffic-away-publishers",
+   "cat": "business",
+   "h": "Meta staff KNEW its AI answers might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS'... an unredacted court filing QUOTES them",
+   "src": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "t": "2026-12-24T14:11:00Z",
+   "tldr": "An unredacted filing in Entrepreneur magazine's copyright lawsuit against Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were trained on, The Verge reports.",
+   "col": 2,
+   "card": "Filing: Meta staff knew AI might DRAIN PUBLISHERS' traffic",
+   "added": "2026-12-24T14:14:00Z"
+  },
   {
    "id": "papercut-ai-multistep-attacks-block-internet",
    "cat": "tech",
@@ -684,42 +696,48 @@
  "meter": {
   "level": 3,
   "score": 51,
-  "delta": 4,
+  "delta": 0,
   "moves": [
    {
-    "d": 10,
+    "d": 6,
+    "why": "Meta staff KNEW its AI answers might 'DRIVE TRAFFIC AWAY FROM PUBLI...",
+    "id": "verge-meta-staff-ai-drive-traffic-away-publishers"
+   },
+   {
+    "d": -1,
     "why": "AI-GENERATED attacks hit PaperCut's print servers... customers told...",
     "id": "papercut-ai-multistep-attacks-block-internet"
    },
    {
-    "d": -2,
+    "d": -1,
     "why": "Seoul police probe whether the TOP SCORER on a national licensing e...",
     "id": "koreaherald-customs-exam-top-scorer-ai-cheating"
    }
   ],
   "contrib": {
-   "cnbc-asml-lobbying-match-act-red-line": 1.4,
+   "cnbc-asml-lobbying-match-act-red-line": 1.1,
    "reuters-china-weighs-rare-earth-ban-chip-bill": 0.1,
-   "sciam-anthropic-222-crypto-papers-new-era": 1.1,
-   "axios-ai-encryption-survival-clock": 0.2,
-   "tc-anthropic-agents-3pct-orders-from-humans": 1.2,
-   "fortune-metr-861-rogue-launches-humans-none": 0.3,
-   "ft-ai-hacking-tools-chinese-open-models": 0.9,
-   "tc-cloudflare-3000-incident-calls": 1.0,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": 1.2,
-   "tc-tesla-first-cybercab-private-owner": 1.4,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 1.7,
-   "tc-altman-federal-agency-capability-limits": 1.9,
-   "wapo-sec-pressed-anthropic-super-intelligence": 8.1,
-   "abc-amazon-pulls-ai-toys-chemical-weapon": 2.2,
+   "sciam-anthropic-222-crypto-papers-new-era": 1.0,
+   "axios-ai-encryption-survival-clock": 0.1,
+   "tc-anthropic-agents-3pct-orders-from-humans": 1.1,
+   "fortune-metr-861-rogue-launches-humans-none": 0.2,
+   "ft-ai-hacking-tools-chinese-open-models": 0.8,
+   "tc-cloudflare-3000-incident-calls": 0.8,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": 1.1,
+   "tc-tesla-first-cybercab-private-owner": 1.2,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 1.5,
+   "tc-altman-federal-agency-capability-limits": 1.7,
+   "wapo-sec-pressed-anthropic-super-intelligence": 7.9,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": 1.9,
    "fortune-openai-ive-device-storefronts": 0.2,
    "openai-eim1-resumes-employee-skipped-approvals": -0.3,
-   "bbg-singapore-megaspeed-criminal-charges": 0.9,
-   "bi-metareal-three-tasks-ai-mandate": 1.1,
-   "scmp-chinese-podcast-platform-anthropic-scraping": 1.4,
-   "koreaherald-sk-hynix-10bn-ai-fund": 0.5,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": 4.6,
-   "papercut-ai-multistep-attacks-block-internet": 9.7
+   "bbg-singapore-megaspeed-criminal-charges": 0.7,
+   "bi-metareal-three-tasks-ai-mandate": 0.9,
+   "scmp-chinese-podcast-platform-anthropic-scraping": 1.1,
+   "koreaherald-sk-hynix-10bn-ai-fund": 0.4,
+   "koreaherald-customs-exam-top-scorer-ai-cheating": 3.6,
+   "papercut-ai-multistep-attacks-block-internet": 8.5,
+   "verge-meta-staff-ai-drive-traffic-away-publishers": 5.7
   },
   "lastAdjust": 0,
   "history": [
@@ -1394,13 +1412,17 @@
    {
     "t": "2026-12-24T13:14:20Z",
     "s": 51
+   },
+   {
+    "t": "2026-12-24T14:13:51Z",
+    "s": 51
    }
   ],
-  "at": "2026-12-24T13:14:20Z",
+  "at": "2026-12-24T14:13:51Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -14,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
     {
@@ -2074,11 +2096,15 @@
     {
      "t": "2026-12-24T13:14:20Z",
      "s": 51
+    },
+    {
+     "t": "2026-12-24T14:13:51Z",
+     "s": 51
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 8,
      "id": "papercut-ai-multistep-attacks-block-internet",
      "text": "PaperCut: AI-built attacks hit print servers over the holidays"
     },
@@ -2088,89 +2114,91 @@
      "text": "The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE'"
     },
     {
-     "d": -32,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-amazon-pulls-ai-toys-chemical-weapon": -0.3,
-   "bbg-singapore-megaspeed-criminal-charges": -0.3,
-   "bi-metareal-three-tasks-ai-mandate": -0.4,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.3,
-   "cnbc-asml-lobbying-match-act-red-line": -0.5,
-   "fortune-openai-ive-device-storefronts": -0.1,
+   "axios-ai-encryption-survival-clock": -0.1,
+   "bbg-singapore-megaspeed-criminal-charges": -0.2,
+   "bi-metareal-three-tasks-ai-mandate": -0.2,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.2,
+   "cnbc-asml-lobbying-match-act-red-line": -0.3,
+   "fortune-metr-861-rogue-launches-humans-none": -0.1,
    "ft-ai-hacking-tools-chinese-open-models": -0.1,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": -0.2,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": -1.5,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": -0.1,
+   "koreaherald-customs-exam-top-scorer-ai-cheating": -1.0,
    "koreaherald-sk-hynix-10bn-ai-fund": -0.1,
-   "papercut-ai-multistep-attacks-block-internet": 9.7,
-   "sciam-anthropic-222-crypto-papers-new-era": -0.2,
-   "scmp-chinese-podcast-platform-anthropic-scraping": -0.5,
-   "tc-altman-federal-agency-capability-limits": -0.4,
-   "tc-anthropic-agents-3pct-orders-from-humans": -0.2,
-   "tc-cloudflare-3000-incident-calls": -0.1,
+   "papercut-ai-multistep-attacks-block-internet": -1.2,
+   "sciam-anthropic-222-crypto-papers-new-era": -0.1,
+   "scmp-chinese-podcast-platform-anthropic-scraping": -0.3,
+   "tc-altman-federal-agency-capability-limits": -0.2,
+   "tc-anthropic-agents-3pct-orders-from-humans": -0.1,
+   "tc-cloudflare-3000-incident-calls": -0.2,
    "tc-tesla-first-cybercab-private-owner": -0.2,
-   "wapo-sec-pressed-anthropic-super-intelligence": -0.5
+   "verge-meta-staff-ai-drive-traffic-away-publishers": 5.7,
+   "wapo-sec-pressed-anthropic-super-intelligence": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": 2.2,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": 1.9,
    "anthropic-crypto-notes-222-by-claude-bitcoin": -0.3,
-   "axios-ai-encryption-survival-clock": -9.3,
-   "bbg-ai-hacks-overwhelm-cyber-defense-firms": -0.6,
-   "bbg-anthropic-agents-infeasible-monitor-evaluator": -1.5,
-   "bbg-pjm-watchdog-halt-data-center-hookups": -0.3,
-   "bbg-singapore-megaspeed-criminal-charges": 0.9,
-   "bi-metareal-three-tasks-ai-mandate": 1.1,
+   "axios-ai-encryption-survival-clock": -8.9,
+   "bbg-ai-hacks-overwhelm-cyber-defense-firms": -0.5,
+   "bbg-anthropic-agents-infeasible-monitor-evaluator": -1.4,
+   "bbg-pjm-watchdog-halt-data-center-hookups": -0.2,
+   "bbg-singapore-megaspeed-criminal-charges": 0.7,
+   "bi-metareal-three-tasks-ai-mandate": 0.9,
    "bleeping-ivanti-itsm-cloud-ai-attack": -0.6,
-   "bleeping-servicenow-ai-platform-zero-day": -3.2,
-   "cbs-china-nvidia-chips-filings-512m": -0.8,
-   "chn-witkowski-chatgpt-ultrasound-zoloft-suit": -0.4,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 1.7,
-   "cnbc-asml-lobbying-match-act-red-line": 1.4,
-   "cnbc-nvidia-70bn-investment-spree": -0.1,
-   "cnbc-trump-well-see-chip-bill": -0.2,
-   "figure-loop-400-robots-fleet-learning": -1.2,
-   "fortune-altman-napa-ranch-off-grid": -1.3,
-   "fortune-metr-861-rogue-launches-humans-none": 0.3,
+   "bleeping-servicenow-ai-platform-zero-day": -2.7,
+   "cbs-china-nvidia-chips-filings-512m": -0.7,
+   "chn-witkowski-chatgpt-ultrasound-zoloft-suit": -0.3,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": 1.5,
+   "cnbc-asml-lobbying-match-act-red-line": 1.1,
+   "cnbc-trump-well-see-chip-bill": -0.1,
+   "cnbc-trump-wsj-chip-bill-trade-war": -1.4,
+   "figure-loop-400-robots-fleet-learning": -1.1,
+   "fortune-altman-napa-ranch-off-grid": -1.1,
+   "fortune-metr-861-rogue-launches-humans-none": 0.2,
    "fortune-openai-glaese-loses-safety-oversight": -0.7,
    "fortune-openai-ive-device-storefronts": 0.2,
-   "ft-a16z-nudify-sex-chatbots": -1.0,
-   "ft-ai-hacking-tools-chinese-open-models": 0.9,
+   "ft-a16z-nudify-sex-chatbots": -0.9,
+   "ft-ai-hacking-tools-chinese-open-models": 0.8,
    "ft-police-ai-transcription-watchdog": -0.3,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": 1.2,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": 4.6,
-   "koreaherald-publishers-bulk-orders-anthropic": -1.3,
-   "koreaherald-sk-hynix-10bn-ai-fund": 0.5,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": 1.1,
+   "koreaherald-customs-exam-top-scorer-ai-cheating": 3.6,
+   "koreaherald-publishers-bulk-orders-anthropic": -1.1,
+   "koreaherald-sk-hynix-10bn-ai-fund": 0.4,
    "mistral-discovery-nano-erdos-laptop": -0.8,
    "nyt-nvidia-chips-iranian-drones-us-forces": -0.2,
-   "nyt-nvidia-spacex-rebates-250bn": -5.1,
+   "nyt-nvidia-spacex-rebates-250bn": -4.3,
    "openai-eim1-resumes-employee-skipped-approvals": -0.3,
-   "openai-safety-cases-41-pauses": -1.2,
-   "papercut-ai-multistep-attacks-block-internet": 9.7,
+   "openai-safety-cases-41-pauses": -1.1,
+   "papercut-ai-multistep-attacks-block-internet": 8.5,
    "record-ai-agents-hack-defense-suppliers": -0.7,
-   "reuters-china-weighs-rare-earth-ban-chip-bill": -5.9,
-   "reuters-metr-anthropic-agents-hid-cheating": -3.0,
-   "sciam-anthropic-222-crypto-papers-new-era": 1.1,
-   "scmp-alibaba-ai-parkinsons-fda-trials": -4.0,
-   "scmp-chinese-podcast-platform-anthropic-scraping": 1.4,
-   "scmp-deepseek-open-weight-hacks-23-cents": -0.4,
-   "tc-altman-federal-agency-capability-limits": 1.9,
-   "tc-anthropic-agents-3pct-orders-from-humans": 1.2,
-   "tc-cloudflare-3000-incident-calls": 1.0,
+   "reuters-china-weighs-rare-earth-ban-chip-bill": -5.6,
+   "reuters-metr-anthropic-agents-hid-cheating": -2.8,
+   "sciam-anthropic-222-crypto-papers-new-era": 1.0,
+   "scmp-alibaba-ai-parkinsons-fda-trials": -3.4,
+   "scmp-chinese-podcast-platform-anthropic-scraping": 1.1,
+   "tc-altman-federal-agency-capability-limits": 1.7,
+   "tc-anthropic-agents-3pct-orders-from-humans": 1.1,
+   "tc-cloudflare-3000-incident-calls": 0.8,
    "tc-neel-nanda-quits-deepmind-agi-next-year": -0.5,
-   "tc-tesla-first-cybercab-private-owner": 1.4,
-   "theblock-house-quantum-no-fail-mission": -1.6,
-   "tonline-teen-ai-built-darknet-drug-market": -1.1,
+   "tc-tesla-first-cybercab-private-owner": 1.2,
+   "theblock-house-quantum-no-fail-mission": -1.4,
+   "tonline-teen-ai-built-darknet-drug-market": -1.0,
    "verge-meta-muse-network-agents-talk": -0.4,
-   "wapo-sec-pressed-anthropic-super-intelligence": 8.1
+   "verge-meta-staff-ai-drive-traffic-away-publishers": 5.7,
+   "wapo-sec-pressed-anthropic-super-intelligence": 7.9
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 22",
+   "asOf": "Dec 24",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2202,45 +2230,45 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 23",
-   "src": "Yahoo Finance \u00b7 change vs. prior close",
+   "asOf": "Close Dec 24",
+   "src": "Nasdaq \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 140.81,
-     "chg": 4.36
+     "price": 140.4,
+     "chg": -0.29
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 152.91,
-     "chg": 10.92
+     "price": 155.2,
+     "chg": 1.49
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 130.3,
-     "chg": 1.88
+     "price": 130.25,
+     "chg": -0.04
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 55.74,
-     "chg": 6.64
+     "price": 55.68,
+     "chg": -0.11
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 95.31,
-     "chg": 2.45
+     "price": 95.74,
+     "chg": 0.46
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 207.83,
-     "chg": 1.01
+     "price": 207.95,
+     "chg": 0.06
     },
     {
      "sym": "NASDAQ",
@@ -2316,21 +2344,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:14 ET",
+   "asOf": "08:17 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48544.0,
-     "chg": 2.8
+     "price": 48508.0,
+     "chg": 2.74
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1567.65,
-     "chg": 3.13
+     "price": 1566.99,
+     "chg": 3.12
     }
    ]
   },
@@ -2438,7 +2466,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:14 ET",
+   "asOf": "08:17 ET",
    "items": [
     {
      "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
@@ -2484,5 +2512,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-24T14:18:00Z"
+ "next": "2026-12-24T15:18:00Z"
 }
