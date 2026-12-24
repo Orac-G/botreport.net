@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 24, 2026, 17:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill) (WAMC via WRVO)
 - [Hackers may have used AI TOOLS on Singapore's NHG Health, minister indicates... 1.1 MILLION people hit](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) (BleepingComputer)
 - [Doctors alarmed: AI chatbots give SAFE medical advice... then CAVE when patients PUSH BACK, tests find](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients) (The Guardian)
 - [Big Short's Michael BURRY buys Broadcom, calling it the 'natural winner' as 'NVIDIA'S REIGN FADES'](https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html) (CNBC)
@@ -53,9 +54,7 @@ Updated Thursday, December 24, 2026, 17:13 ET. Every headline links to the origi
 - [Skynet goes BARBIE GIRL: 'He wants to DELETE HUMANITY. She just wants to DANCE'... parody video 'Delete Party' passes 230,000 views](https://x.com/heyoddkin/status/2135388056958157299) (oddkin (X) · Interesting)
 - [Trump warns the 331-0 AI chip bill would 'LIKELY CAUSE A LARGE-SCALE TRADE WAR, AND WORSE'...](https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html) (CNBC)
 - [SpaceX's Nvidia REBATES DWARFED all other customers' COMBINED, NYT reports...](https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html) (New York Times)
-- ['We can SURVIVE OFF-GRID': Sam Altman's ranch has REINFORCED BASEMENTS and $2.2 MILLION of backup-power plans](https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/) (Fortune)
 - [A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials) (South China Morning Post)
-- [China weighs an OUTRIGHT BAN on RARE EARTHS over the AI chip bill, sources tell Reuters...](https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html) (Reuters (via Yahoo Finance))
 - [ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS, the FT reports... including AI-made lingerie snaps](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) (Financial Times)
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 
@@ -66,15 +65,15 @@ Updated Thursday, December 24, 2026, 17:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **66/100, Surreal (level 4 of 5), unchanged in 24 hours.**
+How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), down 9 in 24 hours.**
 
 What moved it:
 
-- AI agents hacked as humans picked targets: 51 US bodies (+15)
-- Trump on the AI chip crackdown: 'We can live with it' (+10)
-- Older stories cooling off (-25)
+- Trump on the AI chip crackdown: 'We can live with it' (+12)
+- AI agents hacked as humans picked targets: 51 US bodies (+10)
+- Older stories cooling off (-31)
 
-Last 24 hours: 66 at 17:14 ET, 71 at 20:13 ET, 62 at 23:14 ET, 60 at 02:13 ET, 49 at 05:13 ET, 51 at 08:14 ET, 50 at 11:13 ET, 69 at 14:15 ET, 66 at 17:13 ET.
+Last 24 hours: 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET, 59 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
