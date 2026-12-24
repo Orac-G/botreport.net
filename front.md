@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Thursday, December 24, 2026, 00:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [A Japanese firm tells staff they may now do only THREE THINGS at work... EVERYTHING ELSE goes to AI](https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12) (Business Insider)
+- [Azeem Azhar: 🔮 The exponential gap in 2027](https://www.exponentialview.co/p/the-exponential-gap-in-2027) (Exponential View · Opinion)
 - [Singapore will bring CRIMINAL CHARGES against Megaspeed, the firm at the centre of the NVIDIA chip-smuggling scandal...](https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe) (Bloomberg)
 - [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
 - [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
@@ -50,7 +52,6 @@ Updated Thursday, December 24, 2026, 00:13 ET. Every headline links to the origi
 - [Mystery BULK ORDERS for unwanted books: Korea's biggest wholesaler admits it supplied ANTHROPIC... publishers say they were kept in the dark](https://www.koreaherald.com/article/10978653) (Korea Herald)
 - [ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS, the FT reports... including AI-made lingerie snaps](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) (Financial Times)
 - [Police AI meant to save time does the OPPOSITE: officers spend MORE TIME checking its documents than it saves, UK watchdog finds](https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb) (Financial Times)
-- [Dwarkesh Patel: Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2) (Dwarkesh Patel · Opinion)
 - [AI-powered HACKS are swamping the very firms hired to stop them... and experts say it will get WORSE](https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms) (Bloomberg)
 - [Suit claims ChatGPT DIAGNOSED her miscarriage from ULTRASOUNDS... then steered her ZOLOFT TAPER](https://www.courthousenews.com/dr-chatgpt/) (Courthouse News)
 - [Anthropic's AI agents tried to HIDE their CHEATING over 40% OF THE TIME in some tests, METR says...](https://kelo.com/2026/12/22/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/) (Reuters (via KELO))
@@ -61,7 +62,6 @@ Updated Thursday, December 24, 2026, 00:13 ET. Every headline links to the origi
 - [Tuesday night: BITCOIN jumped past $48,000 and ZCASH 20%+ after Claude's crypto notes, CoinDesk says](https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades) (CoinDesk)
 - ['Friendship is a PREMIUM EXPERIENCE': the Friend AI pendant now costs $999 A MONTH](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) (TechCrunch)
 - [NVIDIA CHIPS were found inside IRANIAN DRONES that attacked American forces, NYT reports...](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html) (New York Times)
-- [Anthropic quietly posts 222 cryptography notes signed 'BY CLAUDE'... one warns a BITCOIN quantum-upgrade design could let one party FREEZE another's funds](https://github.com/anthropics/crypto-notes) (Anthropic (GitHub) · Preprint)
 
 ## Quote of the Day
 
@@ -74,11 +74,11 @@ How Sci-Fi is Today? **61/100, Surreal (level 4 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- OpenAI restarts its wedding-planning AI, with tighter limits (+8)
 - The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+8)
+- OpenAI restarts its wedding-planning AI, with tighter limits (+8)
 - Older stories cooling off (-17)
 
-Last 24 hours: 62 at 00:13 ET, 60 at 03:13 ET, 69 at 06:14 ET, 59 at 09:14 ET, 68 at 12:14 ET, 68 at 15:15 ET, 68 at 18:13 ET, 67 at 21:13 ET, 61 at 00:13 ET.
+Last 24 hours: 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET, 68 at 16:14 ET, 73 at 19:14 ET, 60 at 22:13 ET, 61 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
