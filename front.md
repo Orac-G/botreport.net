@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 23, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 23, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -62,7 +62,6 @@ Updated Wednesday, December 23, 2026, 19:14 ET. Every headline links to the orig
 - [Lionsgate used AI to REDUB 'Michael' after the Jackson biopic's third act was RETOOLED to remove the abuse allegations...](https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/) (Variety)
 - [Figure's 400 ROBOTS wash dishes NONSTOP... and learn from each other's FAILURES](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale) (Figure · Company claim)
 - [S&P CUTS Nvidia's credit rating over 'DEFICIENCIES IN EXECUTIVE OVERSIGHT'... and warns it could cut AGAIN](https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html) (CNBC)
-- [Boris Cherny: We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny (blog) · Opinion)
 
 ## Quote of the Day
 
@@ -71,15 +70,15 @@ Updated Wednesday, December 23, 2026, 19:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **73/100, Surreal (level 4 of 5), up 3 in 24 hours.**
+How Sci-Fi is Today? **71/100, Surreal (level 4 of 5), up 1 in 24 hours.**
 
 What moved it:
 
 - The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+13)
 - A kids' AI toy gave a CHEMICAL WEAPON recipe. Amazon pulls it (+10)
-- Older stories cooling off (-20)
+- Older stories cooling off (-22)
 
-Last 24 hours: 70 at 19:14 ET, 68 at 22:15 ET, 62 at 01:13 ET, 55 at 04:14 ET, 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET, 68 at 16:14 ET, 73 at 19:14 ET.
+Last 24 hours: 70 at 20:14 ET, 67 at 23:13 ET, 61 at 02:13 ET, 62 at 05:14 ET, 65 at 08:14 ET, 65 at 11:14 ET, 69 at 14:16 ET, 66 at 17:14 ET, 71 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
