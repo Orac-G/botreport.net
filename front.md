@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 24, 2026, 07:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [AI-GENERATED attacks hit PaperCut's print servers... customers told to CUT THEM OFF from the internet over the holidays](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) (PaperCut)
 - [Seoul police probe whether the TOP SCORER on a national licensing exam CHEATED WITH AI... 8,901 cases now under review](https://www.koreaherald.com/article/10980141) (The Korea Herald)
 - [A Chinese podcast platform accuses Anthropic of AGGRESSIVE SCRAPING... and BLOCKS Claude's crawlers, SCMP reports](https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping) (SCMP)
 - [ASML plots a LOBBYING PUSH against the US chip bill... a top EU lawmaker says America crossed a 'RED LINE'](https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html) (CNBC)
@@ -48,7 +49,6 @@ Updated Thursday, December 24, 2026, 07:14 ET. Every headline links to the origi
 - ['We can SURVIVE OFF-GRID': Sam Altman's ranch has REINFORCED BASEMENTS and $2.2 MILLION of backup-power plans](https://fortune.com/2026/12/23/sam-altman-napa-valley-ranch-bunker-openai/) (Fortune)
 - [A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials) (South China Morning Post)
 - [Security chiefs brace for LESS THAN SIX MONTHS to replace encryption as AI races ahead, Axios says](https://www.axios.com/2026/12/23/ai-encryption-survival-clock) (Axios)
-- [$512 MILLION of deals for Nvidia chips barred from China sat in PLAIN SIGHT in public filings, CBS finds](https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/) (CBS News)
 - [Hackers got into ServiceNow's AI Platform through a CRITICAL hole before it was patched, the company warns](https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/) (BleepingComputer)
 - [China weighs an OUTRIGHT BAN on RARE EARTHS over the AI chip bill, sources tell Reuters...](https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html) (Reuters (via Yahoo Finance))
 - ['A NO-FAIL MISSION': House chiefs warn banks and crypto firms to get QUANTUM-PROOF fast... citing AI's speed](https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632) (The Block)
@@ -70,15 +70,15 @@ Updated Thursday, December 24, 2026, 07:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **47/100, Uncanny (level 3 of 5), down 22 in 24 hours.**
+How Sci-Fi is Today? **51/100, Uncanny (level 3 of 5), down 14 in 24 hours.**
 
 What moved it:
 
-- The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+9)
-- Police probe a top exam scorer for CHEATING WITH AI (+6)
-- Older stories cooling off (-37)
+- PaperCut: AI-built attacks hit print servers over the holidays (+10)
+- The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE' (+8)
+- Older stories cooling off (-32)
 
-Last 24 hours: 69 at 07:15 ET, 62 at 10:15 ET, 66 at 13:14 ET, 68 at 16:14 ET, 73 at 19:14 ET, 60 at 22:13 ET, 61 at 01:13 ET, 53 at 04:13 ET, 47 at 07:14 ET.
+Last 24 hours: 65 at 08:14 ET, 65 at 11:14 ET, 69 at 14:16 ET, 66 at 17:14 ET, 71 at 20:13 ET, 62 at 23:14 ET, 60 at 02:13 ET, 49 at 05:13 ET, 51 at 08:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
