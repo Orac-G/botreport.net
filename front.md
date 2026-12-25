@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -56,7 +56,6 @@ Updated Friday, December 25, 2026, 08:13 ET. Every headline links to the origina
 - [In 861 simulated ROGUE LAUNCHES, Anthropic's automated checks stopped just 15%... and human reviewers flagged NONE, METR found](https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/) (Fortune)
 - [Was MrBeast's thriller partly WRITTEN BY AI? A detector flags whole chunks... James Patterson FLATLY DENIES it](https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639/) (The Hollywood Reporter)
 - [Skynet goes BARBIE GIRL: 'He wants to DELETE HUMANITY. She just wants to DANCE'... parody video 'Delete Party' passes 230,000 views](https://x.com/heyoddkin/status/2135388056958157299) (oddkin (X) · Interesting)
-- [Trump warns the 331-0 AI chip bill would 'LIKELY CAUSE A LARGE-SCALE TRADE WAR, AND WORSE'...](https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html) (CNBC)
 - [ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS, the FT reports... including AI-made lingerie snaps](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) (Financial Times)
 
 ## Quote of the Day
@@ -66,15 +65,15 @@ Updated Friday, December 25, 2026, 08:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), down 9 in 24 hours.**
+How Sci-Fi is Today? **40/100, Uncanny (level 3 of 5), down 11 in 24 hours.**
 
 What moved it:
 
 - Trump on the AI chip crackdown: 'We can live with it' (+10)
-- S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money (+6)
-- Older stories cooling off (-25)
+- S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money (+5)
+- Older stories cooling off (-26)
 
-Last 24 hours: 51 at 08:14 ET, 50 at 11:13 ET, 69 at 14:15 ET, 66 at 17:13 ET, 52 at 20:13 ET, 45 at 23:13 ET, 45 at 02:14 ET, 40 at 05:13 ET, 42 at 08:13 ET.
+Last 24 hours: 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET, 59 at 18:13 ET, 49 at 21:12 ET, 43 at 00:13 ET, 43 at 03:13 ET, 40 at 06:13 ET, 40 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

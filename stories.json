@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:13:58Z",
+ "updated": "2026-12-25T14:13:29Z",
  "stories": [
   {
    "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees",
@@ -582,22 +582,9 @@
    "url": "https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639/",
    "t": "2026-12-23T15:11:00Z",
    "tldr": "An online sleuth ran MrBeast and James Patterson's novel The Most Dangerous Games through the AI detector Pangram and said parts were AI-assisted; The Hollywood Reporter's own Pangram check flagged the prologue at 57%. Patterson told THR he used no AI, and a Beast Industries spokesperson categorically denied the claim.",
-   "col": 1,
+   "col": 0,
    "card": "MrBeast's novel AI-written? Patterson DENIES it",
    "added": "2026-12-23T15:16:50Z"
-  },
-  {
-   "id": "cnbc-trump-wsj-chip-bill-trade-war",
-   "cat": "politics",
-   "h": "Trump warns the 331-0 AI chip bill would 'LIKELY CAUSE A LARGE-SCALE TRADE WAR, AND WORSE'...",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
-   "t": "2026-12-23T14:11:00Z",
-   "group": "huang-hearing",
-   "tldr": "President Trump told The Wall Street Journal on Tuesday that the AI chip export control bill could harm chip stocks and \"likely cause a large-scale trade war, and worse,\" CNBC reports. Asked by reporters whether he would sign it, he said \"We'll see.\"",
-   "card": "Trump: chip bill could 'likely cause a large-scale trade war'",
-   "added": "2026-12-23T14:14:32Z",
-   "col": 0
   },
   {
    "id": "ft-a16z-nudify-sex-chatbots",
@@ -645,36 +632,30 @@
  },
  "meter": {
   "level": 3,
-  "score": 42,
-  "delta": 3,
+  "score": 40,
+  "delta": -2,
   "moves": [
    {
-    "d": 6,
+    "d": -1,
     "why": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...",
     "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees"
-   },
-   {
-    "d": -1,
-    "why": "Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed...",
-    "id": "koreaherald-customs-ai-breach-860k"
    }
   ],
   "contrib": {
-   "papercut-ai-multistep-attacks-block-internet": 0.7,
-   "tml-inkling2-checkpoint-bypassed-network-limits": 1.2,
-   "nbc-trump-wont-veto-chip-bill": 9.9,
-   "cyberscoop-artex-ai-agents-us-government": 2.4,
-   "guardian-ai-abandons-medical-advice-pushback": 1.4,
-   "bleeping-nhg-health-breach-ai-tools": 1.7,
-   "wamc-hochul-signs-data-center-moratorium": 0.1,
-   "jt-softbank-sb-energy-ipo-pause": 0.3,
-   "koreaherald-customs-ai-breach-860k": 4.8,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 1.1,
-   "ap-pope-leo-christmas-ai-urgent": 1.4,
-   "wsj-jassy-watched-altman-film-artificial": 1.7,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 6.5,
-   "symbolic-review-claude-crypto-notes-overstate": -0.3,
-   "ap-dutch-court-bans-meta-glasses": -0.5
+   "papercut-ai-multistep-attacks-block-internet": 0.6,
+   "tml-inkling2-checkpoint-bypassed-network-limits": 1.1,
+   "nbc-trump-wont-veto-chip-bill": 10.1,
+   "cyberscoop-artex-ai-agents-us-government": 2.3,
+   "guardian-ai-abandons-medical-advice-pushback": 1.3,
+   "bleeping-nhg-health-breach-ai-tools": 1.6,
+   "jt-softbank-sb-energy-ipo-pause": 0.2,
+   "koreaherald-customs-ai-breach-860k": 4.4,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.9,
+   "ap-pope-leo-christmas-ai-urgent": 1.1,
+   "wsj-jassy-watched-altman-film-artificial": 1.4,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 5.3,
+   "symbolic-review-claude-crypto-notes-overstate": -0.2,
+   "ap-dutch-court-bans-meta-glasses": -0.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1349,13 +1330,17 @@
    {
     "t": "2026-12-25T13:13:54Z",
     "s": 42
+   },
+   {
+    "t": "2026-12-25T14:13:29Z",
+    "s": 40
    }
   ],
-  "at": "2026-12-25T13:13:54Z",
+  "at": "2026-12-25T14:13:29Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
     {
@@ -2029,6 +2014,10 @@
     {
      "t": "2026-12-25T13:13:54Z",
      "s": 42
+    },
+    {
+     "t": "2026-12-25T14:13:29Z",
+     "s": 40
     }
    ],
    "drivers": [
@@ -2038,73 +2027,77 @@
      "text": "Trump on the AI chip crackdown: 'We can live with it'"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees",
      "text": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money"
     },
     {
-     "d": -25,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-pope-leo-christmas-ai-urgent": -0.4,
-   "bleeping-nhg-health-breach-ai-tools": -0.3,
-   "cyberscoop-artex-ai-agents-us-government": -0.4,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 6.5,
-   "guardian-ai-abandons-medical-advice-pushback": -0.2,
-   "koreaherald-customs-ai-breach-860k": -0.8,
-   "nbc-trump-wont-veto-chip-bill": -0.5,
+   "ap-dutch-court-bans-meta-glasses": 0.1,
+   "ap-pope-leo-christmas-ai-urgent": -0.3,
+   "bleeping-nhg-health-breach-ai-tools": -0.1,
+   "cyberscoop-artex-ai-agents-us-government": -0.1,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -1.2,
+   "guardian-ai-abandons-medical-advice-pushback": -0.1,
+   "jt-softbank-sb-energy-ipo-pause": -0.1,
+   "koreaherald-customs-ai-breach-860k": -0.4,
+   "nbc-trump-wont-veto-chip-bill": 0.2,
    "papercut-ai-multistep-attacks-block-internet": -0.1,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.3,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -0.2,
-   "wsj-jassy-watched-altman-film-artificial": -0.5
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.2,
+   "symbolic-review-claude-crypto-notes-overstate": 0.1,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -0.1,
+   "wamc-hochul-signs-data-center-moratorium": -0.1,
+   "wsj-jassy-watched-altman-film-artificial": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -2.3,
-   "ap-dutch-court-bans-meta-glasses": -0.5,
-   "ap-pope-leo-christmas-ai-urgent": 1.4,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": -2.0,
+   "ap-dutch-court-bans-meta-glasses": -0.4,
+   "ap-pope-leo-christmas-ai-urgent": 1.1,
    "axios-ai-encryption-survival-clock": -0.2,
-   "bbg-singapore-megaspeed-criminal-charges": -1.0,
-   "bi-metareal-three-tasks-ai-mandate": -1.2,
-   "bleeping-nhg-health-breach-ai-tools": 1.7,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -1.8,
-   "cnbc-asml-lobbying-match-act-red-line": -1.6,
-   "cyberscoop-artex-ai-agents-us-government": 2.4,
+   "bbg-singapore-megaspeed-criminal-charges": -0.8,
+   "bi-metareal-three-tasks-ai-mandate": -1.0,
+   "bleeping-nhg-health-breach-ai-tools": 1.6,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -1.6,
+   "cnbc-asml-lobbying-match-act-red-line": -1.2,
+   "cyberscoop-artex-ai-agents-us-government": 2.3,
    "fortune-metr-861-rogue-launches-humans-none": -0.3,
    "fortune-openai-ive-device-storefronts": -0.2,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 6.5,
-   "ft-ai-hacking-tools-chinese-open-models": -0.9,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": -1.3,
-   "guardian-ai-abandons-medical-advice-pushback": 1.4,
-   "jt-softbank-sb-energy-ipo-pause": 0.3,
-   "koreaherald-customs-ai-breach-860k": 4.8,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": -4.9,
-   "koreaherald-sk-hynix-10bn-ai-fund": -0.5,
-   "nbc-trump-wont-veto-chip-bill": 9.9,
-   "openai-eim1-resumes-employee-skipped-approvals": 0.3,
-   "papercut-ai-multistep-attacks-block-internet": -9.7,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 5.3,
+   "ft-ai-hacking-tools-chinese-open-models": -0.8,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": -1.1,
+   "guardian-ai-abandons-medical-advice-pushback": 1.3,
+   "jt-softbank-sb-energy-ipo-pause": 0.2,
+   "koreaherald-customs-ai-breach-860k": 4.4,
+   "koreaherald-customs-exam-top-scorer-ai-cheating": -3.9,
+   "koreaherald-sk-hynix-10bn-ai-fund": -0.4,
+   "nbc-trump-wont-veto-chip-bill": 10.1,
+   "openai-eim1-resumes-employee-skipped-approvals": 0.4,
+   "papercut-ai-multistep-attacks-block-internet": -8.6,
    "reuters-china-weighs-rare-earth-ban-chip-bill": -0.1,
-   "sciam-anthropic-222-crypto-papers-new-era": -1.2,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 1.1,
-   "scmp-chinese-podcast-platform-anthropic-scraping": -1.6,
-   "symbolic-review-claude-crypto-notes-overstate": -0.3,
-   "tc-altman-federal-agency-capability-limits": -2.1,
-   "tc-anthropic-agents-3pct-orders-from-humans": -1.3,
-   "tc-cloudflare-3000-incident-calls": -1.0,
-   "tc-tesla-first-cybercab-private-owner": -1.5,
-   "tml-inkling2-checkpoint-bypassed-network-limits": 1.2,
-   "wamc-hochul-signs-data-center-moratorium": 0.1,
-   "wapo-sec-pressed-anthropic-super-intelligence": -0.3,
-   "wsj-jassy-watched-altman-film-artificial": 1.7
+   "sciam-anthropic-222-crypto-papers-new-era": -1.0,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.9,
+   "scmp-chinese-podcast-platform-anthropic-scraping": -1.2,
+   "symbolic-review-claude-crypto-notes-overstate": -0.2,
+   "tc-altman-federal-agency-capability-limits": -1.8,
+   "tc-anthropic-agents-3pct-orders-from-humans": -1.1,
+   "tc-cloudflare-3000-incident-calls": -0.9,
+   "tc-tesla-first-cybercab-private-owner": -1.3,
+   "tml-inkling2-checkpoint-bypassed-network-limits": 1.1,
+   "verge-meta-staff-ai-drive-traffic-away-publishers": -6.2,
+   "wapo-sec-pressed-anthropic-super-intelligence": -0.2,
+   "wsj-jassy-watched-altman-film-artificial": 1.4
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 24",
+   "asOf": "Dec 25",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2250,21 +2243,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:19 ET",
+   "asOf": "08:24 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49555.0,
-     "chg": 1.98
+     "price": 49532.0,
+     "chg": 2.13
     },
     {
      "sym": "ETH",
      "name": "Ether",
      "price": 1585.82,
-     "chg": 1.02
+     "chg": 1.16
     }
    ]
   },
@@ -2372,7 +2365,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:19 ET",
+   "asOf": "08:24 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2418,5 +2411,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-25T14:18:00Z"
+ "next": "2026-12-25T15:18:00Z"
 }
