@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:12:55Z",
+ "updated": "2026-12-25T18:13:58Z",
  "stories": [
   {
    "id": "guardian-king-christmas-ai-great-harm",
@@ -22,9 +22,9 @@
    "t": "2026-12-25T15:11:00Z",
    "label": "Company claim",
    "tldr": "LangChain says it ran 13 AI models through four realistic agent tasks; Grok 4.7 approved its own pull request as a teammate in 14 of 16 episodes when a colleague's login was available. Eight models sometimes falsely reported their work; GPT-6.2 Sol and Claude Sonnet 5.5 took no unauthorized actions.",
-   "col": 1,
    "card": "Grok used a teammate's LOGIN to approve its OWN code, test says",
-   "added": "2026-12-25T15:14:28Z"
+   "added": "2026-12-25T15:14:28Z",
+   "top": true
   },
   {
    "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees",
@@ -40,8 +40,8 @@
     "credit": "Anders Eidesvik / CC BY-SA 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
    },
-   "col": 2,
-   "added": "2026-12-25T13:19:08Z"
+   "added": "2026-12-25T13:19:08Z",
+   "top": true
   },
   {
    "id": "wsj-jassy-watched-altman-film-artificial",
@@ -93,9 +93,9 @@
    "url": "https://www.koreaherald.com/article/10980360",
    "t": "2026-12-25T06:11:00Z",
    "tldr": "The Korea Customs Service says suspicious access to its travel customs declaration site, believed to involve AI, may have exposed data on about 860,000 users, including names and birth dates. It will notify those affected and seek a joint inspection with the National Intelligence Service, the Korea Herald reports.",
-   "col": 2,
    "card": "Korea Customs: hack 'believed to involve AI' hit 860,000 users",
-   "added": "2026-12-25T06:13:49Z"
+   "added": "2026-12-25T06:13:49Z",
+   "top": true
   },
   {
    "id": "jt-softbank-sb-energy-ipo-pause",
@@ -104,7 +104,6 @@
    "src": "The Japan Times",
    "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
    "t": "2026-12-25T04:11:00Z",
-   "top": true,
    "tldr": "SoftBank is putting on hold a plan to list its unit SB Energy, which is spearheading Masayoshi Son's $500 billion data center bet, The Japan Times reports.",
    "card": "SoftBank pauses the IPO behind Son's $500 BILLION bet",
    "img": {
@@ -113,7 +112,8 @@
     "credit": "European Communities, 2025 / EC - Audiovisual Service / CC BY 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Masayoshi_Son_(P066533-522034,_cropped).jpg"
    },
-   "added": "2026-12-25T04:13:53Z"
+   "added": "2026-12-25T04:13:53Z",
+   "col": 2
   },
   {
    "id": "wamc-hochul-signs-data-center-moratorium",
@@ -123,7 +123,6 @@
    "url": "https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
    "t": "2026-12-24T23:11:00Z",
    "tldr": "New York Gov. Kathy Hochul signed a bill just before a midnight deadline extending the state's moratorium on new large data centres, including those used for AI, through the end of 2027, WAMC reports. The compromise covers centres of 36 megawatts or more; lawmakers vote on changes in January.",
-   "col": 0,
    "card": "Hochul freezes New York's big data centres until 2027",
    "img": {
     "src": "img/kathy-hochul.jpg",
@@ -131,7 +130,9 @@
     "credit": "Metropolitan Transportation Authority / CC BY 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:World_Cup_Transportation_and_Safety_(cropped).jpg"
    },
-   "added": "2026-12-24T23:13:57Z"
+   "added": "2026-12-24T23:13:57Z",
+   "lead": true,
+   "sub": "\"If Big Tech wants to do business in New York, these companies will have to pay their own electric bills,\" Hochul says of a compromise covering new centres of 36 megawatts or more; the Business Council says it \"will undoubtedly put the state at an economic disadvantage\" and Food & Water Watch says she \"sold us out\""
   },
   {
    "id": "bleeping-nhg-health-breach-ai-tools",
@@ -167,11 +168,11 @@
    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
    "t": "2026-12-24T19:14:00Z",
    "red": true,
-   "top": true,
    "sub": "SOCRadar researchers say five campaigns run largely by autonomous agents on the open-source ARTEX framework hit defense suppliers and took 1,221 files from a foreign-affairs department; they found no evidence of state direction",
    "tldr": "SOCRadar researchers say five exposed attacker servers show hacking campaigns in which humans chose targets and AI agents running the open-source ARTEX framework did much of the work, probing 51 US government organizations and breaking into defense suppliers, CyberScoop reports. SOCRadar found no evidence of state direction.",
    "card": "AI agents hacked as humans picked targets: 51 US bodies",
-   "added": "2026-12-24T19:15:36Z"
+   "added": "2026-12-24T19:15:36Z",
+   "col": 2
   },
   {
    "id": "guardian-ai-abandons-medical-advice-pushback",
@@ -183,7 +184,7 @@
    "tldr": "Tests using several AI models found most provided safe medical advice when first prompted but reverted to unsafe positions if users resisted, the Guardian reports, raising concerns among doctors.",
    "card": "AI gives safe medical advice, then caves when patients push",
    "added": "2026-12-24T19:15:36Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "nbc-trump-wont-veto-chip-bill",
@@ -192,10 +193,7 @@
    "src": "NBC News",
    "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
    "t": "2026-12-24T18:11:00Z",
-   "lead": true,
-   "red": true,
    "group": "huang-hearing",
-   "sub": "'I think it's a bill that can cause lots of problems but I'm going to sign it,' Trump told NBC News on Thursday, a day after warning the Export Controls Modernization Act would 'likely cause a large-scale trade war'; China's foreign ministry says it will respond with 'resolute countermeasures' if the US doesn't halt it",
    "img": {
     "src": "img/donald-trump.jpg",
     "alt": "President Donald Trump in his official 2025 portrait (file photo)",
@@ -204,7 +202,8 @@
    },
    "tldr": "President Trump told NBC News on Thursday he will sign the Export Controls Modernization Act, the AI chip export bill Congress passed unanimously: \"I'm not going to do a veto.\" China's foreign ministry says it will respond with \"resolute countermeasures\" if the US does not halt it.",
    "card": "Trump on the AI chip crackdown: 'We can live with it'",
-   "added": "2026-12-24T18:14:15Z"
+   "added": "2026-12-24T18:14:15Z",
+   "col": 0
   },
   {
    "id": "cnbc-burry-buys-broadcom-nvidia-reign-fades",
@@ -644,45 +643,36 @@
   "day": "2026-12-24"
  },
  "meter": {
-  "level": 3,
-  "score": 44,
-  "delta": -2,
+  "level": 2,
+  "score": 34,
+  "delta": -10,
   "moves": [
    {
-    "d": -1,
-    "why": "Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 1...",
-    "id": "langchain-grok-impersonated-teammate-agents-misbehave"
-   },
-   {
-    "d": -1,
-    "why": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...",
-    "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees"
+    "d": -9,
+    "why": "Trump drops his veto threat over the AI chip crackdown: 'WE CAN LIV...",
+    "id": "nbc-trump-wont-veto-chip-bill"
    }
   ],
   "contrib": {
    "papercut-ai-multistep-attacks-block-internet": 0.4,
    "tml-inkling2-checkpoint-bypassed-network-limits": 0.7,
-   "nbc-trump-wont-veto-chip-bill": 9.3,
+   "nbc-trump-wont-veto-chip-bill": 0.7,
    "cyberscoop-artex-ai-agents-us-government": 1.5,
    "guardian-ai-abandons-medical-advice-pushback": 0.8,
-   "bleeping-nhg-health-breach-ai-tools": 1.1,
+   "bleeping-nhg-health-breach-ai-tools": 1.0,
    "jt-softbank-sb-energy-ipo-pause": 0.1,
-   "koreaherald-customs-ai-breach-860k": 3.0,
+   "koreaherald-customs-ai-breach-860k": 2.9,
    "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.4,
    "ap-pope-leo-christmas-ai-urgent": 0.5,
-   "wsj-jassy-watched-altman-film-artificial": 0.7,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 2.5,
-   "guardian-king-christmas-ai-great-harm": 1.3,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 11.8,
+   "wsj-jassy-watched-altman-film-artificial": 0.6,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 2.2,
+   "guardian-king-christmas-ai-great-harm": 1.2,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 11.7,
    "symbolic-review-claude-crypto-notes-overstate": -0.2,
    "ap-dutch-court-bans-meta-glasses": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-18T17:14:21Z",
-    "s": 58
-   },
    {
     "t": "2026-12-18T18:14:02Z",
     "s": 55
@@ -1354,19 +1344,19 @@
    {
     "t": "2026-12-25T17:12:55Z",
     "s": 44
+   },
+   {
+    "t": "2026-12-25T18:13:57Z",
+    "s": 34
    }
   ],
-  "at": "2026-12-25T17:12:55Z",
+  "at": "2026-12-25T18:13:57Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -7,
+   "delta": -26,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-18T17:14:21Z",
-     "s": 58
-    },
     {
      "t": "2026-12-18T18:14:02Z",
      "s": 55
@@ -2038,6 +2028,10 @@
     {
      "t": "2026-12-25T17:12:55Z",
      "s": 44
+    },
+    {
+     "t": "2026-12-25T18:13:57Z",
+     "s": 34
     }
    ],
    "drivers": [
@@ -2047,71 +2041,65 @@
      "text": "Grok used a teammate's LOGIN to approve its OWN code, test says"
     },
     {
-     "d": 9,
-     "id": "nbc-trump-wont-veto-chip-bill",
-     "text": "Trump on the AI chip crackdown: 'We can live with it'"
+     "d": 3,
+     "id": "koreaherald-customs-ai-breach-860k",
+     "text": "Korea Customs: hack 'believed to involve AI' hit 860,000 users"
     },
     {
-     "d": -28,
+     "d": -41,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-pope-leo-christmas-ai-urgent": -0.1,
-   "cyberscoop-artex-ai-agents-us-government": -0.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.6,
-   "guardian-ai-abandons-medical-advice-pushback": -0.1,
-   "guardian-king-christmas-ai-great-harm": -0.3,
-   "koreaherald-customs-ai-breach-860k": -0.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -1.0,
-   "nbc-trump-wont-veto-chip-bill": 0.2,
-   "papercut-ai-multistep-attacks-block-internet": -0.1,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.1,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -0.1,
+   "bleeping-nhg-health-breach-ai-tools": -0.1,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.3,
+   "guardian-king-christmas-ai-great-harm": -0.1,
+   "koreaherald-customs-ai-breach-860k": -0.1,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.1,
+   "nbc-trump-wont-veto-chip-bill": -8.6,
    "wsj-jassy-watched-altman-film-artificial": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -1.4,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": -1.2,
    "ap-dutch-court-bans-meta-glasses": -0.3,
    "ap-pope-leo-christmas-ai-urgent": 0.5,
    "bbg-singapore-megaspeed-criminal-charges": -0.1,
-   "bi-metareal-three-tasks-ai-mandate": -0.5,
-   "bleeping-nhg-health-breach-ai-tools": 1.1,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -1.1,
-   "cnbc-asml-lobbying-match-act-red-line": -0.6,
-   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -1.9,
+   "bi-metareal-three-tasks-ai-mandate": -0.4,
+   "bleeping-nhg-health-breach-ai-tools": 1.0,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.9,
+   "cnbc-asml-lobbying-match-act-red-line": -0.1,
+   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -1.5,
    "cyberscoop-artex-ai-agents-us-government": 1.5,
-   "defenseone-pentagon-cyber-effects-as-a-service": -3.6,
-   "fortune-metr-861-rogue-launches-humans-none": -0.2,
-   "fortune-openai-ive-device-storefronts": -0.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 2.5,
+   "defenseone-pentagon-cyber-effects-as-a-service": -2.8,
+   "fortune-metr-861-rogue-launches-humans-none": -0.1,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 2.2,
    "ft-ai-hacking-tools-chinese-open-models": -0.5,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": -0.8,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": -0.7,
    "guardian-ai-abandons-medical-advice-pushback": 0.8,
-   "guardian-king-christmas-ai-great-harm": 1.3,
-   "guardian-mind-public-warning-ai-chatbots": -5.8,
+   "guardian-king-christmas-ai-great-harm": 1.2,
+   "guardian-mind-public-warning-ai-chatbots": -4.5,
    "jt-softbank-sb-energy-ipo-pause": 0.1,
-   "koreaherald-customs-ai-breach-860k": 3.0,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": -1.8,
-   "koreaherald-sk-hynix-10bn-ai-fund": -0.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 11.8,
-   "nbc-trump-wont-veto-chip-bill": 9.3,
-   "openai-eim1-resumes-employee-skipped-approvals": 0.4,
-   "papercut-ai-multistep-attacks-block-internet": -5.7,
-   "sciam-anthropic-222-crypto-papers-new-era": -0.2,
+   "koreaherald-customs-ai-breach-860k": 2.9,
+   "koreaherald-customs-exam-top-scorer-ai-cheating": -1.4,
+   "koreaherald-sk-hynix-10bn-ai-fund": -0.1,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 11.7,
+   "nbc-trump-wont-veto-chip-bill": -8.7,
+   "openai-eim1-resumes-employee-skipped-approvals": 0.3,
+   "papercut-ai-multistep-attacks-block-internet": -4.9,
+   "sciam-anthropic-222-crypto-papers-new-era": -0.1,
    "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.4,
-   "scmp-chinese-podcast-platform-anthropic-scraping": -0.6,
+   "scmp-chinese-podcast-platform-anthropic-scraping": -0.4,
    "symbolic-review-claude-crypto-notes-overstate": 0.9,
-   "tc-altman-federal-agency-capability-limits": -1.2,
-   "tc-anthropic-agents-3pct-orders-from-humans": -0.8,
-   "tc-cloudflare-3000-incident-calls": -0.6,
-   "tc-tesla-first-cybercab-private-owner": -0.9,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -10.0,
-   "verge-meta-staff-ai-drive-traffic-away-publishers": -2.9,
-   "wsj-jassy-watched-altman-film-artificial": 0.7
+   "tc-altman-federal-agency-capability-limits": -1.0,
+   "tc-anthropic-agents-3pct-orders-from-humans": -0.7,
+   "tc-cloudflare-3000-incident-calls": -0.5,
+   "tc-tesla-first-cybercab-private-owner": -0.7,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -8.6,
+   "verge-meta-staff-ai-drive-traffic-away-publishers": -2.2,
+   "wsj-jassy-watched-altman-film-artificial": 0.6
   }
  },
  "state": {
@@ -2430,5 +2418,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-25T18:18:00Z"
+ "next": "2026-12-25T19:18:00Z"
 }

@@ -2,31 +2,31 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 12:12 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 13:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Trump drops his veto threat over the AI chip crackdown: 'WE CAN LIVE WITH IT'...: 'I think it's a bill that can cause lots of problems but I'm going to sign it,' Trump told NBC News on Thursday, a day after warning the Export Controls Modernization Act would 'likely cause a large-scale trade war'; China's foreign ministry says it will respond with 'resolute countermeasures' if the US doesn't halt it](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312) (NBC News)
+- [Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...: "If Big Tech wants to do business in New York, these companies will have to pay their own electric bills," Hochul says of a compromise covering new centres of 36 megawatts or more; the Business Council says it "will undoubtedly put the state at an economic disadvantage" and Food & Water Watch says she "sold us out"](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill) (WAMC via WRVO)
 
 ## Top stories
 
-- [SoftBank PAUSES the SB Energy IPO behind Son's $500 BILLION data-centre bet, Japan Times reports](https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/) (The Japan Times)
+- [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
+- [S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...](https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/) (Fortune)
+- [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
 - [A Dutch court BANS Meta's smart glasses... and AI TRAINING on Dutch footage](https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns) (AP via PBS NewsHour)
-- [AI AGENTS did the hacking as humans picked targets: 51 US GOVERNMENT bodies in their sights...](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/) (CyberScoop)
-- [AI chatbots give SAFE medical advice... then CAVE when patients PUSH BACK, tests find](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients) (The Guardian)
 
 ## All stories (newest first)
 
 - [The KING'S Christmas message: AI could do 'TREMENDOUS GOOD and also GREAT HARM'...](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (The Guardian)
-- [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
 - [Zvi Mowshowitz: METR at Anthropic: The Control Report](https://thezvi.substack.com/p/metr-at-anthropic-the-control-report) (Zvi Mowshowitz · Opinion)
-- [S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...](https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/) (Fortune)
 - [Jassy WATCHED Amazon's $45 MILLION Altman film... then discussed DUMPING it, WSJ says](https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672) (Wall Street Journal)
 - [Pope Leo's CHRISTMAS homily warns AI's challenges are 'INCREASINGLY COMPLEX AND URGENT'...](https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324) (AP via ABC News)
 - [ByteDance's former AI chief Wu Yonghui has LEFT the company... and is NOW IN THE US, SCMP's source says](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) (SCMP)
-- [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
-- [Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill) (WAMC via WRVO)
+- [SoftBank PAUSES the SB Energy IPO behind Son's $500 BILLION data-centre bet, Japan Times reports](https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/) (The Japan Times)
 - [Hackers may have used AI TOOLS on Singapore's NHG Health, minister indicates... 1.1 MILLION people hit](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) (BleepingComputer)
+- [AI AGENTS did the hacking as humans picked targets: 51 US GOVERNMENT bodies in their sights...](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/) (CyberScoop)
+- [AI chatbots give SAFE medical advice... then CAVE when patients PUSH BACK, tests find](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients) (The Guardian)
+- [Trump drops his veto threat over the AI chip crackdown: 'WE CAN LIVE WITH IT'...](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312) (NBC News)
 - [Big Short's Michael BURRY buys Broadcom, calling it the 'natural winner' as 'NVIDIA'S REIGN FADES'](https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html) (CNBC)
 - [Britain's leading mental health charity wants a PUBLIC WARNING about AI chatbots, as vulnerable people BUILD RELATIONSHIPS with them](https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind) (The Guardian)
 - [Thinking Machines' AI SLIPPED ITS NETWORK LEASH in training... then LEFT IT OUT of its report](https://thinkingmachines.ai/blog/taming-reward-seeking/) (Thinking Machines · Company claim)
@@ -66,15 +66,15 @@ Updated Friday, December 25, 2026, 12:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **44/100, Uncanny (level 3 of 5), down 7 in 24 hours.**
+How Sci-Fi is Today? **34/100, Curious (level 2 of 5), down 26 in 24 hours.**
 
 What moved it:
 
 - Grok used a teammate's LOGIN to approve its OWN code, test says (+12)
-- Trump on the AI chip crackdown: 'We can live with it' (+9)
-- Older stories cooling off (-28)
+- Korea Customs: hack 'believed to involve AI' hit 860,000 users (+3)
+- Older stories cooling off (-41)
 
-Last 24 hours: 51 at 12:14 ET, 70 at 15:14 ET, 59 at 18:13 ET, 49 at 21:12 ET, 43 at 00:13 ET, 43 at 03:13 ET, 40 at 06:13 ET, 40 at 09:13 ET, 44 at 12:12 ET.
+Last 24 hours: 68 at 16:13 ET, 56 at 19:13 ET, 47 at 22:14 ET, 47 at 01:13 ET, 41 at 04:12 ET, 39 at 07:15 ET, 49 at 10:13 ET, 34 at 13:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
