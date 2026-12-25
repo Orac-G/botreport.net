@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 04:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -64,15 +64,15 @@ Updated Friday, December 25, 2026, 03:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **43/100, Uncanny (level 3 of 5), down 13 in 24 hours.**
+How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), down 12 in 24 hours.**
 
 What moved it:
 
 - Trump on the AI chip crackdown: 'We can live with it' (+11)
-- Korea Customs: hack 'believed to involve AI' hit 860,000 users (+9)
-- Older stories cooling off (-33)
+- Korea Customs: hack 'believed to involve AI' hit 860,000 users (+8)
+- Older stories cooling off (-31)
 
-Last 24 hours: 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET, 59 at 18:13 ET, 49 at 21:12 ET, 43 at 00:13 ET, 43 at 03:13 ET.
+Last 24 hours: 53 at 04:13 ET, 47 at 07:14 ET, 54 at 10:13 ET, 60 at 13:13 ET, 68 at 16:13 ET, 56 at 19:13 ET, 47 at 22:14 ET, 47 at 01:13 ET, 41 at 04:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

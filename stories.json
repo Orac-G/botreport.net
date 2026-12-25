@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:13:57Z",
+ "updated": "2026-12-25T09:12:59Z",
  "stories": [
   {
    "id": "koreaherald-customs-ai-breach-860k",
@@ -616,7 +616,7 @@
  },
  "meter": {
   "level": 3,
-  "score": 43,
+  "score": 41,
   "delta": -2,
   "moves": [
    {
@@ -626,18 +626,18 @@
    }
   ],
   "contrib": {
-   "papercut-ai-multistep-attacks-block-internet": 1.2,
-   "tml-inkling2-checkpoint-bypassed-network-limits": 2.1,
+   "papercut-ai-multistep-attacks-block-internet": 1.1,
+   "tml-inkling2-checkpoint-bypassed-network-limits": 1.9,
    "nbc-trump-wont-veto-chip-bill": 10.8,
-   "cyberscoop-artex-ai-agents-us-government": 4.3,
-   "guardian-ai-abandons-medical-advice-pushback": 2.4,
+   "cyberscoop-artex-ai-agents-us-government": 4.0,
+   "guardian-ai-abandons-medical-advice-pushback": 2.2,
    "ap-dutch-court-bans-meta-glasses": -0.4,
-   "bleeping-nhg-health-breach-ai-tools": 3.0,
-   "wamc-hochul-signs-data-center-moratorium": 0.3,
-   "jt-softbank-sb-energy-ipo-pause": 0.9,
-   "koreaherald-customs-ai-breach-860k": 8.6,
+   "bleeping-nhg-health-breach-ai-tools": 2.8,
+   "wamc-hochul-signs-data-center-moratorium": 0.2,
+   "jt-softbank-sb-energy-ipo-pause": 0.7,
+   "koreaherald-customs-ai-breach-860k": 7.8,
    "openai-eim1-resumes-employee-skipped-approvals": -0.1,
-   "symbolic-review-claude-crypto-notes-overstate": -0.5
+   "symbolic-review-claude-crypto-notes-overstate": -0.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1312,13 +1312,17 @@
    {
     "t": "2026-12-25T08:13:56Z",
     "s": 43
+   },
+   {
+    "t": "2026-12-25T09:12:59Z",
+    "s": 41
    }
   ],
-  "at": "2026-12-25T08:13:56Z",
+  "at": "2026-12-25T09:12:59Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -13,
+   "delta": -12,
    "period": "in 24 hours",
    "line": [
     {
@@ -1992,6 +1996,10 @@
     {
      "t": "2026-12-25T08:13:56Z",
      "s": 43
+    },
+    {
+     "t": "2026-12-25T09:12:59Z",
+     "s": 41
     }
    ],
    "drivers": [
@@ -2001,63 +2009,62 @@
      "text": "Trump on the AI chip crackdown: 'We can live with it'"
     },
     {
-     "d": 9,
+     "d": 8,
      "id": "koreaherald-customs-ai-breach-860k",
      "text": "Korea Customs: hack 'believed to involve AI' hit 860,000 users"
     },
     {
-     "d": -33,
+     "d": -31,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bleeping-nhg-health-breach-ai-tools": -0.3,
-   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.1,
-   "cyberscoop-artex-ai-agents-us-government": -0.4,
+   "bleeping-nhg-health-breach-ai-tools": -0.2,
+   "cyberscoop-artex-ai-agents-us-government": -0.3,
    "guardian-ai-abandons-medical-advice-pushback": -0.2,
-   "guardian-mind-public-warning-ai-chatbots": -0.2,
-   "jt-softbank-sb-energy-ipo-pause": -0.1,
-   "koreaherald-customs-ai-breach-860k": -0.7,
-   "nbc-trump-wont-veto-chip-bill": 0.1,
+   "jt-softbank-sb-energy-ipo-pause": -0.2,
+   "koreaherald-customs-ai-breach-860k": -0.8,
    "papercut-ai-multistep-attacks-block-internet": -0.1,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -0.2
+   "symbolic-review-claude-crypto-notes-overstate": 0.1,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -0.2,
+   "wamc-hochul-signs-data-center-moratorium": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -3.8,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": -3.6,
    "anthropic-card-filtered-negative-pretraining": -0.4,
    "ap-dutch-court-bans-meta-glasses": -0.4,
    "axios-ai-encryption-survival-clock": -0.3,
-   "bbg-singapore-megaspeed-criminal-charges": -2.8,
-   "bi-metareal-three-tasks-ai-mandate": -3.6,
-   "bleeping-nhg-health-breach-ai-tools": 3.0,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -3.0,
-   "cnbc-asml-lobbying-match-act-red-line": -4.5,
-   "cyberscoop-artex-ai-agents-us-government": 4.3,
-   "fortune-metr-861-rogue-launches-humans-none": -0.5,
-   "fortune-openai-ive-device-storefronts": -0.6,
-   "ft-ai-hacking-tools-chinese-open-models": -1.5,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": -2.1,
-   "guardian-ai-abandons-medical-advice-pushback": 2.4,
-   "jt-softbank-sb-energy-ipo-pause": 0.9,
-   "koreaherald-customs-ai-breach-860k": 8.6,
-   "koreaherald-sk-hynix-10bn-ai-fund": -1.5,
+   "bbg-singapore-megaspeed-criminal-charges": -2.4,
+   "bi-metareal-three-tasks-ai-mandate": -3.0,
+   "bleeping-nhg-health-breach-ai-tools": 2.8,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -2.8,
+   "cnbc-asml-lobbying-match-act-red-line": -3.8,
+   "cyberscoop-artex-ai-agents-us-government": 4.0,
+   "fortune-metr-861-rogue-launches-humans-none": -0.4,
+   "fortune-openai-ive-device-storefronts": -0.5,
+   "ft-ai-hacking-tools-chinese-open-models": -1.4,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": -2.0,
+   "guardian-ai-abandons-medical-advice-pushback": 2.2,
+   "jt-softbank-sb-energy-ipo-pause": 0.7,
+   "koreaherald-customs-ai-breach-860k": 7.8,
+   "koreaherald-sk-hynix-10bn-ai-fund": -1.3,
    "nbc-trump-wont-veto-chip-bill": 10.8,
-   "openai-eim1-resumes-employee-skipped-approvals": -0.6,
-   "papercut-ai-multistep-attacks-block-internet": 1.2,
+   "openai-eim1-resumes-employee-skipped-approvals": -0.3,
+   "papercut-ai-multistep-attacks-block-internet": 1.1,
    "reuters-china-weighs-rare-earth-ban-chip-bill": -0.2,
-   "sciam-anthropic-222-crypto-papers-new-era": -1.9,
-   "scmp-chinese-podcast-platform-anthropic-scraping": -4.5,
-   "symbolic-review-claude-crypto-notes-overstate": -0.5,
-   "tc-altman-federal-agency-capability-limits": -3.4,
-   "tc-anthropic-agents-3pct-orders-from-humans": -2.1,
-   "tc-cloudflare-3000-incident-calls": -1.7,
-   "tc-tesla-first-cybercab-private-owner": -2.4,
-   "tml-inkling2-checkpoint-bypassed-network-limits": 2.1,
-   "wamc-hochul-signs-data-center-moratorium": 0.3,
-   "wapo-sec-pressed-anthropic-super-intelligence": -0.9
+   "sciam-anthropic-222-crypto-papers-new-era": -1.8,
+   "scmp-chinese-podcast-platform-anthropic-scraping": -3.8,
+   "symbolic-review-claude-crypto-notes-overstate": -0.4,
+   "tc-altman-federal-agency-capability-limits": -3.2,
+   "tc-anthropic-agents-3pct-orders-from-humans": -2.0,
+   "tc-cloudflare-3000-incident-calls": -1.6,
+   "tc-tesla-first-cybercab-private-owner": -2.3,
+   "tml-inkling2-checkpoint-bypassed-network-limits": 1.9,
+   "wamc-hochul-signs-data-center-moratorium": 0.2,
+   "wapo-sec-pressed-anthropic-super-intelligence": -0.8
   }
  },
  "state": {
@@ -2208,21 +2215,21 @@
    ]
   },
   "crypto": {
-   "asOf": "02:15 ET",
+   "asOf": "04:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49769.0,
-     "chg": 4.35
+     "price": 49945.0,
+     "chg": 3.94
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1575.27,
-     "chg": 2.14
+     "price": 1591.71,
+     "chg": 1.6
     }
    ]
   },
@@ -2330,7 +2337,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "02:15 ET",
+   "asOf": "04:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2346,8 +2353,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 14,
-     "chg": -44,
+     "p": 10,
+     "chg": -56,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 17057
@@ -2356,8 +2363,8 @@
      "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
      "q": "Cloudflare CEO's encryption warning: what was found?",
      "lead": "RSA weakness",
-     "p": 14,
-     "chg": -6,
+     "p": 15,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
      "v24": 13683
@@ -2366,8 +2373,8 @@
      "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
-     "p": 75,
-     "chg": 0,
+     "p": 74,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 13096
@@ -2376,5 +2383,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-25T09:18:00Z"
+ "next": "2026-12-25T10:18:00Z"
 }
