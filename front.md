@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 21:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -36,7 +36,6 @@ Updated Thursday, December 24, 2026, 20:13 ET. Every headline links to the origi
 - [Singapore will bring CRIMINAL CHARGES against Megaspeed, the firm at the centre of the NVIDIA chip-smuggling scandal...](https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe) (Bloomberg)
 - [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
 - [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
-- [Daniel Kokotajlo: Brake before reaching the cliff](https://blog.aifutures.org/p/brake-before-reaching-the-cliff) (AI Futures Project · Opinion)
 - [The SEC PRESSED Anthropic's CEO to adopt Trump's new name for AI: 'SUPER INTELLIGENCE'...](https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/) (Washington Post)
 - [Sam Altman wants a FEDERAL AGENCY that could CAP how smart AI gets relative to HUMANS...](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) (TechCrunch)
 - [AI adoption STALLS near 25%, Goldman finds... OpenAI-Anthropic growth sinks BELOW 30%, investor says](https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html) (CNBC)
@@ -65,15 +64,15 @@ Updated Thursday, December 24, 2026, 20:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **52/100, Uncanny (level 3 of 5), down 19 in 24 hours.**
+How Sci-Fi is Today? **49/100, Uncanny (level 3 of 5), down 18 in 24 hours.**
 
 What moved it:
 
 - Trump on the AI chip crackdown: 'We can live with it' (+12)
-- AI agents hacked as humans picked targets: 51 US bodies (+9)
-- Older stories cooling off (-40)
+- AI agents hacked as humans picked targets: 51 US bodies (+8)
+- Older stories cooling off (-38)
 
-Last 24 hours: 62 at 23:14 ET, 60 at 02:13 ET, 49 at 05:13 ET, 51 at 08:14 ET, 50 at 11:13 ET, 69 at 14:15 ET, 66 at 17:13 ET, 52 at 20:13 ET.
+Last 24 hours: 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET, 59 at 18:13 ET, 49 at 21:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
