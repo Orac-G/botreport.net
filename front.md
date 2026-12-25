@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 17:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -66,15 +66,15 @@ Updated Friday, December 25, 2026, 16:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **35/100, Curious (level 2 of 5), down 33 in 24 hours.**
+How Sci-Fi is Today? **33/100, Curious (level 2 of 5), down 33 in 24 hours.**
 
 What moved it:
 
-- S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money (+11)
+- S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money (+10)
 - Grok used a teammate's LOGIN to approve its OWN code, test says (+8)
-- Older stories cooling off (-52)
+- Older stories cooling off (-51)
 
-Last 24 hours: 68 at 16:13 ET, 56 at 19:13 ET, 47 at 22:14 ET, 47 at 01:13 ET, 41 at 04:12 ET, 39 at 07:15 ET, 49 at 10:13 ET, 34 at 13:13 ET, 35 at 16:13 ET.
+Last 24 hours: 66 at 17:13 ET, 52 at 20:13 ET, 45 at 23:13 ET, 45 at 02:14 ET, 40 at 05:13 ET, 42 at 08:13 ET, 46 at 11:13 ET, 31 at 14:14 ET, 33 at 17:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

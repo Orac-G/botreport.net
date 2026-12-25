@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:13:27Z",
+ "updated": "2026-12-25T22:12:38Z",
  "stories": [
   {
    "id": "guardian-king-christmas-ai-great-harm",
@@ -639,45 +639,31 @@
  },
  "meter": {
   "level": 2,
-  "score": 35,
-  "delta": 6,
+  "score": 33,
+  "delta": -2,
   "moves": [
    {
-    "d": 9,
-    "why": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...",
-    "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees"
-   },
-   {
-    "d": -2,
+    "d": -1,
     "why": "Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 1...",
     "id": "langchain-grok-impersonated-teammate-agents-misbehave"
-   },
-   {
-    "d": -1,
-    "why": "Thinking Machines' AI SLIPPED ITS NETWORK LEASH in training... then...",
-    "id": "tml-inkling2-checkpoint-bypassed-network-limits"
    }
   ],
   "contrib": {
    "nbc-trump-wont-veto-chip-bill": 0.5,
-   "cyberscoop-artex-ai-agents-us-government": 1.1,
-   "guardian-ai-abandons-medical-advice-pushback": 0.6,
+   "cyberscoop-artex-ai-agents-us-government": 1.0,
+   "guardian-ai-abandons-medical-advice-pushback": 0.5,
    "bleeping-nhg-health-breach-ai-tools": 0.7,
-   "koreaherald-customs-ai-breach-860k": 2.1,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.2,
+   "koreaherald-customs-ai-breach-860k": 1.9,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.1,
    "ap-pope-leo-christmas-ai-urgent": 0.2,
-   "wsj-jassy-watched-altman-film-artificial": 0.3,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 10.6,
-   "guardian-king-christmas-ai-great-harm": 0.6,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 8.2,
+   "wsj-jassy-watched-altman-film-artificial": 0.2,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 10.5,
+   "guardian-king-christmas-ai-great-harm": 0.5,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 7.5,
    "ap-dutch-court-bans-meta-glasses": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-18T21:13:55Z",
-    "s": 67
-   },
    {
     "t": "2026-12-18T22:14:07Z",
     "s": 71
@@ -1349,19 +1335,19 @@
    {
     "t": "2026-12-25T21:13:27Z",
     "s": 35
+   },
+   {
+    "t": "2026-12-25T22:12:38Z",
+    "s": 33
    }
   ],
-  "at": "2026-12-25T21:13:27Z",
+  "at": "2026-12-25T22:12:38Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -33,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-18T21:13:55Z",
-     "s": 67
-    },
     {
      "t": "2026-12-18T22:14:07Z",
      "s": 71
@@ -2033,11 +2019,15 @@
     {
      "t": "2026-12-25T21:13:27Z",
      "s": 35
+    },
+    {
+     "t": "2026-12-25T22:12:38Z",
+     "s": 33
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 10,
      "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees",
      "text": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money"
     },
@@ -2047,60 +2037,53 @@
      "text": "Grok used a teammate's LOGIN to approve its OWN code, test says"
     },
     {
-     "d": -52,
+     "d": -51,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-pope-leo-christmas-ai-urgent": -0.1,
-   "bleeping-nhg-health-breach-ai-tools": -0.2,
-   "cyberscoop-artex-ai-agents-us-government": -0.2,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 9.1,
+   "cyberscoop-artex-ai-agents-us-government": -0.1,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.1,
    "guardian-ai-abandons-medical-advice-pushback": -0.1,
-   "guardian-king-christmas-ai-great-harm": -0.2,
-   "koreaherald-customs-ai-breach-860k": -0.4,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -1.6,
-   "nbc-trump-wont-veto-chip-bill": -0.1,
-   "symbolic-review-claude-crypto-notes-overstate": 0.1,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -0.6,
+   "guardian-king-christmas-ai-great-harm": -0.1,
+   "koreaherald-customs-ai-breach-860k": -0.2,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.7,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.1,
    "wsj-jassy-watched-altman-film-artificial": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "abc-amazon-pulls-ai-toys-chemical-weapon": -0.7,
-   "ap-dutch-court-bans-meta-glasses": -1.9,
+   "ap-dutch-court-bans-meta-glasses": -1.4,
    "ap-pope-leo-christmas-ai-urgent": 0.2,
-   "bleeping-nhg-health-breach-ai-tools": -7.4,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.6,
-   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.6,
-   "cyberscoop-artex-ai-agents-us-government": -10.6,
-   "defenseone-pentagon-cyber-effects-as-a-service": -1.2,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 10.6,
-   "ft-ai-hacking-tools-chinese-open-models": -0.3,
+   "bleeping-nhg-health-breach-ai-tools": -7.1,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.5,
+   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.5,
+   "cyberscoop-artex-ai-agents-us-government": -10.2,
+   "defenseone-pentagon-cyber-effects-as-a-service": -1.0,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 10.5,
    "globalnews-canada-banks-run-out-cash-ai-attacks": -0.4,
-   "guardian-ai-abandons-medical-advice-pushback": -5.9,
-   "guardian-king-christmas-ai-great-harm": 0.6,
-   "guardian-mind-public-warning-ai-chatbots": -1.9,
-   "koreaherald-customs-ai-breach-860k": 2.1,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": -0.6,
-   "koreaherald-sk-hynix-10bn-ai-fund": -0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 8.2,
-   "nbc-trump-wont-veto-chip-bill": -5.2,
+   "guardian-ai-abandons-medical-advice-pushback": -5.7,
+   "guardian-king-christmas-ai-great-harm": 0.5,
+   "guardian-mind-public-warning-ai-chatbots": -1.6,
+   "koreaherald-customs-ai-breach-860k": 1.9,
+   "koreaherald-customs-exam-top-scorer-ai-cheating": -0.5,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 7.5,
+   "nbc-trump-wont-veto-chip-bill": -5.0,
    "openai-eim1-resumes-employee-skipped-approvals": 0.3,
-   "papercut-ai-multistep-attacks-block-internet": -3.2,
+   "papercut-ai-multistep-attacks-block-internet": -3.1,
    "sciam-anthropic-222-crypto-papers-new-era": -0.1,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.2,
-   "scmp-chinese-podcast-platform-anthropic-scraping": -0.2,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.1,
    "symbolic-review-claude-crypto-notes-overstate": 0.8,
    "tc-altman-federal-agency-capability-limits": -0.6,
    "tc-anthropic-agents-3pct-orders-from-humans": -0.4,
    "tc-cloudflare-3000-incident-calls": -0.3,
-   "tc-tesla-first-cybercab-private-owner": -0.5,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -5.7,
-   "verge-meta-staff-ai-drive-traffic-away-publishers": -1.0,
-   "wsj-jassy-watched-altman-film-artificial": 0.3
+   "tc-tesla-first-cybercab-private-owner": -0.4,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -5.4,
+   "verge-meta-staff-ai-drive-traffic-away-publishers": -0.8,
+   "wsj-jassy-watched-altman-film-artificial": 0.2
   }
  },
  "state": {
@@ -2251,21 +2234,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:13 ET",
+   "asOf": "16:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49463.0,
-     "chg": 2.02
+     "price": 49458.0,
+     "chg": 1.97
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1574.74,
-     "chg": 1.87
+     "price": 1574.26,
+     "chg": 1.84
     }
    ]
   },
@@ -2373,7 +2356,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:13 ET",
+   "asOf": "16:14 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2419,5 +2402,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-25T22:18:00Z"
+ "next": "2026-12-25T23:18:00Z"
 }
