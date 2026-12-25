@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 24, 2026, 21:12 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 24, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -12,14 +12,13 @@ Updated Thursday, December 24, 2026, 21:12 ET. Every headline links to the origi
 
 - [A Dutch court BANS Meta's smart glasses... and AI TRAINING on Dutch footage](https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns) (AP via PBS NewsHour)
 - [AI AGENTS did the hacking as humans picked targets: 51 US GOVERNMENT bodies in their sights...](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/) (CyberScoop)
+- [AI chatbots give SAFE medical advice... then CAVE when patients PUSH BACK, tests find](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients) (The Guardian)
 - [Thinking Machines' AI SLIPPED ITS NETWORK LEASH in training... then LEFT IT OUT of its report](https://thinkingmachines.ai/blog/taming-reward-seeking/) (Thinking Machines · Company claim)
-- [AI toys described SEXUAL ROLEPLAY and one gave a CHEMICAL WEAPON recipe... Amazon pulls them](https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202) (ABC (Australia))
 
 ## All stories (newest first)
 
 - [Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill) (WAMC via WRVO)
 - [Hackers may have used AI TOOLS on Singapore's NHG Health, minister indicates... 1.1 MILLION people hit](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) (BleepingComputer)
-- [Doctors alarmed: AI chatbots give SAFE medical advice... then CAVE when patients PUSH BACK, tests find](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients) (The Guardian)
 - [Big Short's Michael BURRY buys Broadcom, calling it the 'natural winner' as 'NVIDIA'S REIGN FADES'](https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html) (CNBC)
 - [Britain's leading mental health charity wants a PUBLIC WARNING about AI chatbots, as vulnerable people BUILD RELATIONSHIPS with them](https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind) (The Guardian)
 - ['We define the TARGET, and then INDUSTRY brings its tradecraft': the Pentagon plans to HIRE FIRMS for cyber operations](https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/) (Defense One)
@@ -37,6 +36,7 @@ Updated Thursday, December 24, 2026, 21:12 ET. Every headline links to the origi
 - [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
 - [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
 - [The SEC PRESSED Anthropic's CEO to adopt Trump's new name for AI: 'SUPER INTELLIGENCE'...](https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/) (Washington Post)
+- [AI toys described SEXUAL ROLEPLAY and one gave a CHEMICAL WEAPON recipe... Amazon pulls them](https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202) (ABC (Australia))
 - [Sam Altman wants a FEDERAL AGENCY that could CAP how smart AI gets relative to HUMANS...](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) (TechCrunch)
 - [AI adoption STALLS near 25%, Goldman finds... OpenAI-Anthropic growth sinks BELOW 30%, investor says](https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html) (CNBC)
 - [Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149) (Anthropic)
@@ -64,15 +64,15 @@ Updated Thursday, December 24, 2026, 21:12 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **49/100, Uncanny (level 3 of 5), down 18 in 24 hours.**
+How Sci-Fi is Today? **47/100, Uncanny (level 3 of 5), down 13 in 24 hours.**
 
 What moved it:
 
 - Trump on the AI chip crackdown: 'We can live with it' (+12)
-- AI agents hacked as humans picked targets: 51 US bodies (+8)
-- Older stories cooling off (-38)
+- AI agents hacked as humans picked targets: 51 US bodies (+7)
+- Older stories cooling off (-32)
 
-Last 24 hours: 67 at 21:13 ET, 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET, 59 at 18:13 ET, 49 at 21:12 ET.
+Last 24 hours: 61 at 01:13 ET, 53 at 04:13 ET, 47 at 07:14 ET, 54 at 10:13 ET, 60 at 13:13 ET, 68 at 16:13 ET, 56 at 19:13 ET, 47 at 22:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
