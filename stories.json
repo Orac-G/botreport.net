@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-25T18:13:58Z",
+ "updated": "2026-12-25T19:14:58Z",
  "stories": [
   {
    "id": "guardian-king-christmas-ai-great-harm",
    "cat": "quirky",
-   "h": "The KING'S Christmas message: AI could do 'TREMENDOUS GOOD and also GREAT HARM'...",
+   "h": "The KING'S Christmas message: new technologies could do 'TREMENDOUS GOOD and also GREAT HARM'...",
    "src": "The Guardian",
    "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
    "t": "2026-12-25T15:11:00Z",
-   "tldr": "King Charles said in his Christmas broadcast that artificial intelligence has the potential for \"tremendous good and also great harm\", warning against letting the \"white heat\" of AI eclipse the \"light of humanity\", The Guardian reports. It was the first seasonal broadcast recorded at Highgrove House.",
+   "tldr": "King Charles said in his Christmas broadcast that new technologies have potential \"both for tremendous good and also for great harm\", warning that the \"white heat of technology\" must never eclipse \"that light of humanity within us\". He did not name AI, though coverage read it as an AI warning.",
    "col": 0,
-   "card": "The King's Christmas warning: AI could do 'GREAT HARM'",
-   "added": "2026-12-25T15:14:28Z"
+   "card": "The King's Christmas warning: new tech could do 'GREAT HARM'",
+   "added": "2026-12-25T15:14:28Z",
+   "correction": "Our headline said the King described AI as able to do 'tremendous good and also great harm'; he said it of new technologies and did not name AI in the speech."
   },
   {
    "id": "langchain-grok-impersonated-teammate-agents-misbehave",
@@ -637,46 +638,40 @@
   }
  ],
  "quote": {
-  "text": "I think it's a bill that can cause lots of problems but I'm going to sign it",
-  "who": "President Donald Trump, by phone to NBC News from Florida, on the AI chip export bill he had threatened to veto",
-  "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-  "day": "2026-12-24"
+  "text": "As the 'white heat of technology' burns ever brighter we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us.",
+  "who": "King Charles III, in his Christmas broadcast from Highgrove House, on the rise of new technologies",
+  "url": "https://uk.news.yahoo.com/king-warns-against-ai-eclipsing-151227521.html",
+  "day": "2026-12-25"
  },
  "meter": {
   "level": 2,
-  "score": 34,
-  "delta": -10,
+  "score": 31,
+  "delta": -3,
   "moves": [
    {
-    "d": -9,
-    "why": "Trump drops his veto threat over the AI chip crackdown: 'WE CAN LIV...",
-    "id": "nbc-trump-wont-veto-chip-bill"
+    "d": -1,
+    "why": "Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 1...",
+    "id": "langchain-grok-impersonated-teammate-agents-misbehave"
    }
   ],
   "contrib": {
-   "papercut-ai-multistep-attacks-block-internet": 0.4,
    "tml-inkling2-checkpoint-bypassed-network-limits": 0.7,
    "nbc-trump-wont-veto-chip-bill": 0.7,
-   "cyberscoop-artex-ai-agents-us-government": 1.5,
+   "cyberscoop-artex-ai-agents-us-government": 1.4,
    "guardian-ai-abandons-medical-advice-pushback": 0.8,
    "bleeping-nhg-health-breach-ai-tools": 1.0,
-   "jt-softbank-sb-energy-ipo-pause": 0.1,
-   "koreaherald-customs-ai-breach-860k": 2.9,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.4,
-   "ap-pope-leo-christmas-ai-urgent": 0.5,
-   "wsj-jassy-watched-altman-film-artificial": 0.6,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 2.2,
-   "guardian-king-christmas-ai-great-harm": 1.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 11.7,
-   "symbolic-review-claude-crypto-notes-overstate": -0.2,
+   "koreaherald-customs-ai-breach-860k": 2.7,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.3,
+   "ap-pope-leo-christmas-ai-urgent": 0.4,
+   "wsj-jassy-watched-altman-film-artificial": 0.5,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 1.8,
+   "guardian-king-christmas-ai-great-harm": 1.0,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 10.7,
+   "symbolic-review-claude-crypto-notes-overstate": -0.1,
    "ap-dutch-court-bans-meta-glasses": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-18T18:14:02Z",
-    "s": 55
-   },
    {
     "t": "2026-12-18T19:15:10Z",
     "s": 58
@@ -1348,19 +1343,19 @@
    {
     "t": "2026-12-25T18:13:57Z",
     "s": 34
+   },
+   {
+    "t": "2026-12-25T19:14:58Z",
+    "s": 31
    }
   ],
-  "at": "2026-12-25T18:13:57Z",
+  "at": "2026-12-25T19:14:58Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -26,
+   "delta": -38,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-18T18:14:02Z",
-     "s": 55
-    },
     {
      "t": "2026-12-18T19:15:10Z",
      "s": 58
@@ -2032,11 +2027,15 @@
     {
      "t": "2026-12-25T18:13:57Z",
      "s": 34
+    },
+    {
+     "t": "2026-12-25T19:14:58Z",
+     "s": 31
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
      "id": "langchain-grok-impersonated-teammate-agents-misbehave",
      "text": "Grok used a teammate's LOGIN to approve its OWN code, test says"
     },
@@ -2046,60 +2045,62 @@
      "text": "Korea Customs: hack 'believed to involve AI' hit 860,000 users"
     },
     {
-     "d": -41,
+     "d": -52,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bleeping-nhg-health-breach-ai-tools": -0.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.3,
-   "guardian-king-christmas-ai-great-harm": -0.1,
-   "koreaherald-customs-ai-breach-860k": -0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.1,
-   "nbc-trump-wont-veto-chip-bill": -8.6,
+   "ap-pope-leo-christmas-ai-urgent": -0.1,
+   "cyberscoop-artex-ai-agents-us-government": -0.1,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.4,
+   "guardian-king-christmas-ai-great-harm": -0.2,
+   "jt-softbank-sb-energy-ipo-pause": -0.1,
+   "koreaherald-customs-ai-breach-860k": -0.2,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -1.0,
+   "papercut-ai-multistep-attacks-block-internet": -0.4,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.1,
+   "symbolic-review-claude-crypto-notes-overstate": 0.1,
    "wsj-jassy-watched-altman-film-artificial": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -1.2,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": -0.9,
    "ap-dutch-court-bans-meta-glasses": -0.3,
-   "ap-pope-leo-christmas-ai-urgent": 0.5,
-   "bbg-singapore-megaspeed-criminal-charges": -0.1,
-   "bi-metareal-three-tasks-ai-mandate": -0.4,
+   "ap-pope-leo-christmas-ai-urgent": 0.4,
+   "bi-metareal-three-tasks-ai-mandate": -0.2,
    "bleeping-nhg-health-breach-ai-tools": 1.0,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.9,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.7,
    "cnbc-asml-lobbying-match-act-red-line": -0.1,
-   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -1.5,
-   "cyberscoop-artex-ai-agents-us-government": 1.5,
-   "defenseone-pentagon-cyber-effects-as-a-service": -2.8,
+   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -1.0,
+   "cyberscoop-artex-ai-agents-us-government": -12.8,
+   "defenseone-pentagon-cyber-effects-as-a-service": -1.9,
    "fortune-metr-861-rogue-launches-humans-none": -0.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 2.2,
-   "ft-ai-hacking-tools-chinese-open-models": -0.5,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": -0.7,
-   "guardian-ai-abandons-medical-advice-pushback": 0.8,
-   "guardian-king-christmas-ai-great-harm": 1.2,
-   "guardian-mind-public-warning-ai-chatbots": -4.5,
-   "jt-softbank-sb-energy-ipo-pause": 0.1,
-   "koreaherald-customs-ai-breach-860k": 2.9,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": -1.4,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 1.8,
+   "ft-ai-hacking-tools-chinese-open-models": -0.3,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": -0.5,
+   "guardian-ai-abandons-medical-advice-pushback": -7.1,
+   "guardian-king-christmas-ai-great-harm": 1.0,
+   "guardian-mind-public-warning-ai-chatbots": -2.9,
+   "koreaherald-customs-ai-breach-860k": 2.7,
+   "koreaherald-customs-exam-top-scorer-ai-cheating": -0.9,
    "koreaherald-sk-hynix-10bn-ai-fund": -0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 11.7,
-   "nbc-trump-wont-veto-chip-bill": -8.7,
-   "openai-eim1-resumes-employee-skipped-approvals": 0.3,
-   "papercut-ai-multistep-attacks-block-internet": -4.9,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 10.7,
+   "nbc-trump-wont-veto-chip-bill": -6.3,
+   "openai-eim1-resumes-employee-skipped-approvals": 0.4,
+   "papercut-ai-multistep-attacks-block-internet": -3.9,
    "sciam-anthropic-222-crypto-papers-new-era": -0.1,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.4,
-   "scmp-chinese-podcast-platform-anthropic-scraping": -0.4,
-   "symbolic-review-claude-crypto-notes-overstate": 0.9,
-   "tc-altman-federal-agency-capability-limits": -1.0,
-   "tc-anthropic-agents-3pct-orders-from-humans": -0.7,
-   "tc-cloudflare-3000-incident-calls": -0.5,
-   "tc-tesla-first-cybercab-private-owner": -0.7,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -8.6,
-   "verge-meta-staff-ai-drive-traffic-away-publishers": -2.2,
-   "wsj-jassy-watched-altman-film-artificial": 0.6
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 0.3,
+   "scmp-chinese-podcast-platform-anthropic-scraping": -0.3,
+   "symbolic-review-claude-crypto-notes-overstate": 0.8,
+   "tc-altman-federal-agency-capability-limits": -0.8,
+   "tc-anthropic-agents-3pct-orders-from-humans": -0.5,
+   "tc-cloudflare-3000-incident-calls": -0.4,
+   "tc-tesla-first-cybercab-private-owner": -0.6,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -6.2,
+   "verge-meta-staff-ai-drive-traffic-away-publishers": -1.5,
+   "wsj-jassy-watched-altman-film-artificial": 0.5
   }
  },
  "state": {
@@ -2250,21 +2251,21 @@
    ]
   },
   "crypto": {
-   "asOf": "11:52 ET",
+   "asOf": "14:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49401.0,
-     "chg": -0.68
+     "price": 49349.0,
+     "chg": 1.94
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1575.67,
-     "chg": -0.26
+     "price": 1572.06,
+     "chg": 2.27
     }
    ]
   },
@@ -2372,14 +2373,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "11:52 ET",
+   "asOf": "14:15 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 8,
-     "chg": -64,
+     "p": 7,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 72896
@@ -2408,8 +2409,8 @@
      "key": "pm:next-grok-model-4pt8-released-by",
      "q": "Next Grok Model (4.8+) released by...?",
      "lead": "Jan 31",
-     "p": 94,
-     "chg": -3,
+     "p": 95,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
      "v24": 30545
@@ -2418,5 +2419,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-25T19:18:00Z"
+ "next": "2026-12-25T20:18:00Z"
 }

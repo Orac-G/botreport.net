@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 13:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,7 +17,7 @@ Updated Friday, December 25, 2026, 13:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
-- [The KING'S Christmas message: AI could do 'TREMENDOUS GOOD and also GREAT HARM'...](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (The Guardian)
+- [The KING'S Christmas message: new technologies could do 'TREMENDOUS GOOD and also GREAT HARM'...](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (The Guardian · Corrected: Our headline said the King described AI as able to do 'tremendous good and also great harm'; he said it of new technologies and did not name AI in the speech.)
 - [Zvi Mowshowitz: METR at Anthropic: The Control Report](https://thezvi.substack.com/p/metr-at-anthropic-the-control-report) (Zvi Mowshowitz · Opinion)
 - [Jassy WATCHED Amazon's $45 MILLION Altman film... then discussed DUMPING it, WSJ says](https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672) (Wall Street Journal)
 - [Pope Leo's CHRISTMAS homily warns AI's challenges are 'INCREASINGLY COMPLEX AND URGENT'...](https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324) (AP via ABC News)
@@ -61,20 +61,20 @@ Updated Friday, December 25, 2026, 13:13 ET. Every headline links to the origina
 
 ## Quote of the Day
 
-> “I think it's a bill that can cause lots of problems but I'm going to sign it”
-> — President Donald Trump, by phone to NBC News from Florida, on the AI chip export bill he had threatened to veto ([source](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312))
+> “As the 'white heat of technology' burns ever brighter we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us.”
+> — King Charles III, in his Christmas broadcast from Highgrove House, on the rise of new technologies ([source](https://uk.news.yahoo.com/king-warns-against-ai-eclipsing-151227521.html))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **34/100, Curious (level 2 of 5), down 26 in 24 hours.**
+How Sci-Fi is Today? **31/100, Curious (level 2 of 5), down 38 in 24 hours.**
 
 What moved it:
 
-- Grok used a teammate's LOGIN to approve its OWN code, test says (+12)
+- Grok used a teammate's LOGIN to approve its OWN code, test says (+11)
 - Korea Customs: hack 'believed to involve AI' hit 860,000 users (+3)
-- Older stories cooling off (-41)
+- Older stories cooling off (-52)
 
-Last 24 hours: 68 at 16:13 ET, 56 at 19:13 ET, 47 at 22:14 ET, 47 at 01:13 ET, 41 at 04:12 ET, 39 at 07:15 ET, 49 at 10:13 ET, 34 at 13:13 ET.
+Last 24 hours: 69 at 14:15 ET, 66 at 17:13 ET, 52 at 20:13 ET, 45 at 23:13 ET, 45 at 02:14 ET, 40 at 05:13 ET, 42 at 08:13 ET, 46 at 11:13 ET, 31 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
