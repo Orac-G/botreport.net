@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:13:49Z",
+ "updated": "2026-12-25T05:13:20Z",
  "stories": [
   {
    "id": "jt-softbank-sb-energy-ipo-pause",
@@ -617,37 +617,24 @@
  },
  "meter": {
   "level": 3,
-  "score": 45,
+  "score": 43,
   "delta": -2,
-  "moves": [
-   {
-    "d": 2,
-    "why": "SoftBank PAUSES the SB Energy IPO behind Son's $500 BILLION data-ce...",
-    "id": "jt-softbank-sb-energy-ipo-pause"
-   },
-   {
-    "d": -1,
-    "why": "AI AGENTS did the hacking as humans picked targets: 51 US GOVERNMEN...",
-    "id": "cyberscoop-artex-ai-agents-us-government"
-   }
-  ],
+  "moves": [],
   "contrib": {
-   "tc-altman-federal-agency-capability-limits": 0.4,
    "abc-amazon-pulls-ai-toys-chemical-weapon": 0.4,
-   "papercut-ai-multistep-attacks-block-internet": 1.8,
-   "verge-meta-staff-ai-drive-traffic-away-publishers": 0.2,
-   "tml-inkling2-checkpoint-bypassed-network-limits": 3.2,
+   "papercut-ai-multistep-attacks-block-internet": 1.7,
+   "tml-inkling2-checkpoint-bypassed-network-limits": 3.0,
    "defenseone-pentagon-cyber-effects-as-a-service": 0.3,
    "symbolic-review-claude-crypto-notes-overstate": -0.6,
-   "cnbc-burry-buys-broadcom-nvidia-reign-fades": 0.2,
-   "guardian-mind-public-warning-ai-chatbots": 0.5,
+   "cnbc-burry-buys-broadcom-nvidia-reign-fades": 0.1,
+   "guardian-mind-public-warning-ai-chatbots": 0.4,
    "nbc-trump-wont-veto-chip-bill": 11.7,
-   "cyberscoop-artex-ai-agents-us-government": 6.7,
-   "guardian-ai-abandons-medical-advice-pushback": 3.7,
+   "cyberscoop-artex-ai-agents-us-government": 6.2,
+   "guardian-ai-abandons-medical-advice-pushback": 3.4,
    "ap-dutch-court-bans-meta-glasses": -0.3,
-   "bleeping-nhg-health-breach-ai-tools": 4.6,
-   "wamc-hochul-signs-data-center-moratorium": 0.7,
-   "jt-softbank-sb-energy-ipo-pause": 2.1,
+   "bleeping-nhg-health-breach-ai-tools": 4.3,
+   "wamc-hochul-signs-data-center-moratorium": 0.5,
+   "jt-softbank-sb-energy-ipo-pause": 1.7,
    "openai-eim1-resumes-employee-skipped-approvals": -0.2
   },
   "lastAdjust": 0,
@@ -1323,13 +1310,17 @@
    {
     "t": "2026-12-25T04:13:49Z",
     "s": 45
+   },
+   {
+    "t": "2026-12-25T05:13:20Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-25T04:13:49Z",
+  "at": "2026-12-25T05:13:20Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -17,
+   "delta": -18,
    "period": "in 24 hours",
    "line": [
     {
@@ -2003,6 +1994,10 @@
     {
      "t": "2026-12-25T04:13:49Z",
      "s": 45
+    },
+    {
+     "t": "2026-12-25T05:13:20Z",
+     "s": 43
     }
    ],
    "drivers": [
@@ -2012,7 +2007,7 @@
      "text": "Trump on the AI chip crackdown: 'We can live with it'"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "cyberscoop-artex-ai-agents-us-government",
      "text": "AI agents hacked as humans picked targets: 51 US bodies"
     },
@@ -2023,61 +2018,57 @@
    ]
   },
   "change": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -0.1,
-   "ap-dutch-court-bans-meta-glasses": -0.1,
-   "bleeping-nhg-health-breach-ai-tools": -0.5,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.4,
-   "cyberscoop-artex-ai-agents-us-government": -0.7,
-   "defenseone-pentagon-cyber-effects-as-a-service": -0.1,
-   "guardian-ai-abandons-medical-advice-pushback": -0.4,
+   "bleeping-nhg-health-breach-ai-tools": -0.3,
+   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.1,
+   "cyberscoop-artex-ai-agents-us-government": -0.5,
+   "guardian-ai-abandons-medical-advice-pushback": -0.3,
    "guardian-mind-public-warning-ai-chatbots": -0.1,
-   "jt-softbank-sb-energy-ipo-pause": 2.1,
-   "nbc-trump-wont-veto-chip-bill": -0.2,
-   "papercut-ai-multistep-attacks-block-internet": -0.2,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -0.4,
-   "verge-meta-staff-ai-drive-traffic-away-publishers": -0.1,
-   "wamc-hochul-signs-data-center-moratorium": -0.1
+   "jt-softbank-sb-energy-ipo-pause": -0.4,
+   "papercut-ai-multistep-attacks-block-internet": -0.1,
+   "tc-altman-federal-agency-capability-limits": -0.4,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -0.2,
+   "verge-meta-staff-ai-drive-traffic-away-publishers": -0.2,
+   "wamc-hochul-signs-data-center-moratorium": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -5.3,
-   "anthropic-card-filtered-negative-pretraining": -1.1,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": -4.8,
+   "anthropic-card-filtered-negative-pretraining": -0.9,
    "ap-dutch-court-bans-meta-glasses": -0.3,
    "axios-ai-encryption-survival-clock": -0.4,
-   "bleeping-nhg-health-breach-ai-tools": 4.6,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -4.6,
-   "cnbc-burry-buys-broadcom-nvidia-reign-fades": 0.2,
+   "bbg-singapore-megaspeed-criminal-charges": -5.5,
+   "bleeping-nhg-health-breach-ai-tools": 4.3,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -4.1,
+   "cnbc-burry-buys-broadcom-nvidia-reign-fades": 0.1,
    "cnbc-us-china-truce-extended-july-chip-bill": -0.1,
-   "cyberscoop-artex-ai-agents-us-government": 6.7,
+   "cyberscoop-artex-ai-agents-us-government": 6.2,
    "defenseone-pentagon-cyber-effects-as-a-service": 0.3,
-   "fortune-metr-861-rogue-launches-humans-none": -0.7,
-   "fortune-openai-ive-device-storefronts": -1.4,
-   "ft-ai-hacking-tools-chinese-open-models": -2.3,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": -3.2,
-   "guardian-ai-abandons-medical-advice-pushback": 3.7,
-   "guardian-cancelled-nvidia-orders-secondhand-glut": -0.3,
-   "guardian-mind-public-warning-ai-chatbots": 0.5,
-   "jt-softbank-sb-energy-ipo-pause": 2.1,
+   "fortune-metr-861-rogue-launches-humans-none": -0.6,
+   "fortune-openai-ive-device-storefronts": -1.2,
+   "ft-ai-hacking-tools-chinese-open-models": -2.1,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": -2.9,
+   "guardian-ai-abandons-medical-advice-pushback": 3.4,
+   "guardian-cancelled-nvidia-orders-secondhand-glut": -0.1,
+   "guardian-mind-public-warning-ai-chatbots": 0.4,
+   "jt-softbank-sb-energy-ipo-pause": 1.7,
    "nbc-trump-wont-veto-chip-bill": 11.7,
-   "openai-eim1-resumes-employee-skipped-approvals": -2.9,
-   "openai-safety-cases-41-pauses": -0.2,
-   "papercut-ai-multistep-attacks-block-internet": 1.8,
-   "reuters-china-weighs-rare-earth-ban-chip-bill": -1.1,
+   "openai-eim1-resumes-employee-skipped-approvals": -2.1,
+   "papercut-ai-multistep-attacks-block-internet": 1.7,
+   "reuters-china-weighs-rare-earth-ban-chip-bill": -1.0,
    "reuters-metr-anthropic-agents-hid-cheating": -0.1,
-   "sciam-anthropic-222-crypto-papers-new-era": -2.9,
-   "sciam-scientists-push-back-claude-restrictions": -0.4,
+   "sciam-anthropic-222-crypto-papers-new-era": -2.6,
+   "sciam-scientists-push-back-claude-restrictions": -0.3,
    "symbolic-review-claude-crypto-notes-overstate": -0.6,
-   "tc-altman-federal-agency-capability-limits": -4.7,
-   "tc-anthropic-agents-3pct-orders-from-humans": -3.2,
-   "tc-cloudflare-3000-incident-calls": -2.6,
-   "tc-tesla-first-cybercab-private-owner": -3.6,
+   "tc-altman-federal-agency-capability-limits": -4.6,
+   "tc-anthropic-agents-3pct-orders-from-humans": -2.9,
+   "tc-cloudflare-3000-incident-calls": -2.3,
+   "tc-tesla-first-cybercab-private-owner": -3.3,
    "thr-mrbeast-patterson-novel-ai-detector": -0.1,
-   "tml-inkling2-checkpoint-bypassed-network-limits": 3.2,
+   "tml-inkling2-checkpoint-bypassed-network-limits": 3.0,
    "verge-claude-refusing-ton-of-math": -0.3,
-   "verge-meta-staff-ai-drive-traffic-away-publishers": 0.2,
-   "wamc-hochul-signs-data-center-moratorium": 0.7,
-   "wapo-sec-pressed-anthropic-super-intelligence": -2.2
+   "wamc-hochul-signs-data-center-moratorium": 0.5,
+   "wapo-sec-pressed-anthropic-super-intelligence": -1.7
   }
  },
  "state": {
@@ -2228,26 +2219,26 @@
    ]
   },
   "crypto": {
-   "asOf": "21:46 ET",
+   "asOf": "00:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49469.0,
-     "chg": 4.94
+     "price": 49496.0,
+     "chg": 4.88
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1566.64,
-     "chg": 2.34
+     "price": 1567.8,
+     "chg": 2.35
     }
    ]
   },
   "deals": {
-   "asOf": "Dec 24",
+   "asOf": "Dec 25",
    "total": "$1.48 trillion",
    "count": 31,
    "since": "Jan 6",
@@ -2305,7 +2296,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Dec 24",
+   "asOf": "Dec 25",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -2350,14 +2341,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:46 ET",
+   "asOf": "00:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 28,
-     "chg": -1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 107523
@@ -2366,8 +2357,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 7,
-     "chg": -69,
+     "p": 8,
+     "chg": -57,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 17057
@@ -2377,7 +2368,7 @@
      "q": "Cloudflare CEO's encryption warning: what was found?",
      "lead": "RSA weakness",
      "p": 14,
-     "chg": -8,
+     "chg": -7,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
      "v24": 13683
@@ -2396,5 +2387,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-25T05:18:00Z"
+ "next": "2026-12-25T06:18:00Z"
 }
