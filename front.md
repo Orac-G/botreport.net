@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 07:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 25, 2026, 06:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Jassy WATCHED Amazon's $45 MILLION Altman film... then discussed DUMPING it, WSJ says](https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672) (Wall Street Journal)
 - [Pope Leo's CHRISTMAS homily warns AI's challenges are 'INCREASINGLY COMPLEX AND URGENT'...](https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324) (AP via ABC News)
 - [ByteDance's former AI chief Wu Yonghui has LEFT the company... and is NOW IN THE US, SCMP's source says](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) (SCMP)
 - [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
@@ -66,15 +67,15 @@ Updated Friday, December 25, 2026, 06:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **40/100, Uncanny (level 3 of 5), down 6 in 24 hours.**
+How Sci-Fi is Today? **39/100, Curious (level 2 of 5), down 8 in 24 hours.**
 
 What moved it:
 
 - Trump on the AI chip crackdown: 'We can live with it' (+10)
 - Korea Customs: hack 'believed to involve AI' hit 860,000 users (+6)
-- Older stories cooling off (-22)
+- Older stories cooling off (-24)
 
-Last 24 hours: 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET, 59 at 18:13 ET, 49 at 21:12 ET, 43 at 00:13 ET, 43 at 03:13 ET, 40 at 06:13 ET.
+Last 24 hours: 54 at 10:13 ET, 60 at 13:13 ET, 68 at 16:13 ET, 56 at 19:13 ET, 47 at 22:14 ET, 47 at 01:13 ET, 41 at 04:12 ET, 39 at 07:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
