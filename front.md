@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, December 25, 2026, 00:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
 - [Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill) (WAMC via WRVO)
 - [Hackers may have used AI TOOLS on Singapore's NHG Health, minister indicates... 1.1 MILLION people hit](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) (BleepingComputer)
 - [Big Short's Michael BURRY buys Broadcom, calling it the 'natural winner' as 'NVIDIA'S REIGN FADES'](https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html) (CNBC)
@@ -32,7 +33,6 @@ Updated Friday, December 25, 2026, 00:13 ET. Every headline links to the origina
 - [ASML plots a LOBBYING PUSH against the US chip bill... a top EU lawmaker says America crossed a 'RED LINE'](https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html) (CNBC)
 - [SK hynix will pour $10 BILLION of its AI memory windfall into a fund betting on AI and chip companies](https://www.koreaherald.com/article/10979378) (The Korea Herald)
 - [A Japanese firm tells staff they may now do only THREE THINGS at work... EVERYTHING ELSE goes to AI](https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12) (Business Insider)
-- [Azeem Azhar: 🔮 The exponential gap in 2027](https://www.exponentialview.co/p/the-exponential-gap-in-2027) (Exponential View · Opinion)
 - [Singapore will bring CRIMINAL CHARGES against Megaspeed, the firm at the centre of the NVIDIA chip-smuggling scandal...](https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe) (Bloomberg)
 - [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
 - [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
@@ -64,15 +64,15 @@ Updated Friday, December 25, 2026, 00:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **43/100, Uncanny (level 3 of 5), down 18 in 24 hours.**
+How Sci-Fi is Today? **47/100, Uncanny (level 3 of 5), down 14 in 24 hours.**
 
 What moved it:
 
-- Trump on the AI chip crackdown: 'We can live with it' (+12)
-- AI agents hacked as humans picked targets: 51 US bodies (+6)
-- Older stories cooling off (-36)
+- Trump on the AI chip crackdown: 'We can live with it' (+11)
+- Korea Customs: hack 'believed to involve AI' hit 860,000 users (+10)
+- Older stories cooling off (-35)
 
-Last 24 hours: 61 at 00:13 ET, 56 at 03:13 ET, 46 at 06:13 ET, 51 at 09:13 ET, 51 at 12:14 ET, 70 at 15:14 ET, 59 at 18:13 ET, 49 at 21:12 ET, 43 at 00:13 ET.
+Last 24 hours: 53 at 04:13 ET, 47 at 07:14 ET, 54 at 10:13 ET, 60 at 13:13 ET, 68 at 16:13 ET, 56 at 19:13 ET, 47 at 22:14 ET, 47 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
