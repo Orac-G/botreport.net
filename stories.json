@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-25T12:15:15Z",
+ "updated": "2026-12-25T13:13:58Z",
  "stories": [
+  {
+   "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees",
+   "cat": "business",
+   "h": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/",
+   "t": "2026-12-25T13:11:00Z",
+   "tldr": "S&P cut Nvidia's credit rating to AA- with a negative outlook, citing weak internal controls, executive oversight and export-compliance probes rather than its finances, Fortune reports. Nvidia's filings show guarantees of up to $118 billion of others' obligations, the largest for an Ohio data centre OpenAI will lease.",
+   "img": {
+    "src": "img/jensen-huang.jpg",
+    "alt": "Nvidia CEO Jensen Huang",
+    "credit": "Anders Eidesvik / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+   },
+   "col": 2,
+   "added": "2026-12-25T13:19:08Z"
+  },
   {
    "id": "wsj-jassy-watched-altman-film-artificial",
    "cat": "business",
@@ -583,36 +600,6 @@
    "col": 0
   },
   {
-   "id": "nyt-nvidia-spacex-rebates-250bn",
-   "cat": "business",
-   "h": "SpaceX's Nvidia REBATES DWARFED all other customers' COMBINED, NYT reports...",
-   "src": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
-   "t": "2026-12-23T13:11:00Z",
-   "img": {
-    "src": "img/elon-musk.jpg",
-    "alt": "SpaceX CEO Elon Musk in September 2025 (file photo)",
-    "credit": "Gage Skidmore / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
-   },
-   "tldr": "In some recent quarters, SpaceX's Nvidia rebates dwarfed those of every other customer combined, a person familiar with Nvidia's finances told the New York Times. SpaceX is on track to buy about $250 billion of Nvidia chips next year, the Times reports; Musk and SpaceX did not respond.",
-   "card": "SpaceX's Nvidia rebates topped all other customers', NYT says",
-   "added": "2026-12-23T13:14:37Z",
-   "col": 2
-  },
-  {
-   "id": "scmp-alibaba-ai-parkinsons-fda-trials",
-   "cat": "tech",
-   "h": "A Parkinson's therapy built with an ALIBABA AI model is cleared for US CLINICAL TRIALS, SCMP reports",
-   "src": "South China Morning Post",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
-   "t": "2026-12-23T12:11:00Z",
-   "tldr": "An experimental Parkinson's disease therapy co-developed by Hangzhou's West Lake University and Alibaba's Damo Academy, built with an Alibaba AI model, has won US FDA approval for clinical trials, the South China Morning Post reports.",
-   "col": 0,
-   "card": "An AI-built Parkinson's therapy heads to US trials",
-   "added": "2026-12-23T12:17:20Z"
-  },
-  {
    "id": "ft-a16z-nudify-sex-chatbots",
    "cat": "business",
    "h": "ANDREESSEN HOROWITZ has invested in 'NUDIFY' apps and SEX CHATBOTS, the FT reports... including AI-made lingerie snaps",
@@ -657,14 +644,14 @@
   "day": "2026-12-24"
  },
  "meter": {
-  "level": 2,
-  "score": 39,
-  "delta": -1,
+  "level": 3,
+  "score": 42,
+  "delta": 3,
   "moves": [
    {
-    "d": 2,
-    "why": "Jassy WATCHED Amazon's $45 MILLION Altman film... then discussed DU...",
-    "id": "wsj-jassy-watched-altman-film-artificial"
+    "d": 6,
+    "why": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...",
+    "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees"
    },
    {
     "d": -1,
@@ -673,27 +660,24 @@
    }
   ],
   "contrib": {
-   "papercut-ai-multistep-attacks-block-internet": 0.8,
-   "tml-inkling2-checkpoint-bypassed-network-limits": 1.4,
-   "nbc-trump-wont-veto-chip-bill": 10.4,
-   "cyberscoop-artex-ai-agents-us-government": 2.8,
-   "guardian-ai-abandons-medical-advice-pushback": 1.6,
-   "bleeping-nhg-health-breach-ai-tools": 2.0,
+   "papercut-ai-multistep-attacks-block-internet": 0.7,
+   "tml-inkling2-checkpoint-bypassed-network-limits": 1.2,
+   "nbc-trump-wont-veto-chip-bill": 9.9,
+   "cyberscoop-artex-ai-agents-us-government": 2.4,
+   "guardian-ai-abandons-medical-advice-pushback": 1.4,
+   "bleeping-nhg-health-breach-ai-tools": 1.7,
    "wamc-hochul-signs-data-center-moratorium": 0.1,
    "jt-softbank-sb-energy-ipo-pause": 0.3,
-   "koreaherald-customs-ai-breach-860k": 5.6,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 1.4,
-   "ap-pope-leo-christmas-ai-urgent": 1.8,
-   "wsj-jassy-watched-altman-film-artificial": 2.2,
+   "koreaherald-customs-ai-breach-860k": 4.8,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 1.1,
+   "ap-pope-leo-christmas-ai-urgent": 1.4,
+   "wsj-jassy-watched-altman-film-artificial": 1.7,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 6.5,
    "symbolic-review-claude-crypto-notes-overstate": -0.3,
    "ap-dutch-court-bans-meta-glasses": -0.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-18T13:13:46Z",
-    "s": 48
-   },
    {
     "t": "2026-12-18T14:14:27Z",
     "s": 50
@@ -1361,19 +1345,19 @@
    {
     "t": "2026-12-25T12:15:15Z",
     "s": 39
+   },
+   {
+    "t": "2026-12-25T13:13:54Z",
+    "s": 42
    }
   ],
-  "at": "2026-12-25T12:15:15Z",
+  "at": "2026-12-25T13:13:54Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-18T13:13:46Z",
-     "s": 48
-    },
     {
      "t": "2026-12-18T14:14:27Z",
      "s": 50
@@ -2041,6 +2025,10 @@
     {
      "t": "2026-12-25T12:15:15Z",
      "s": 39
+    },
+    {
+     "t": "2026-12-25T13:13:54Z",
+     "s": 42
     }
    ],
    "drivers": [
@@ -2051,67 +2039,67 @@
     },
     {
      "d": 6,
-     "id": "koreaherald-customs-ai-breach-860k",
-     "text": "Korea Customs: hack 'believed to involve AI' hit 860,000 users"
+     "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees",
+     "text": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money"
     },
     {
-     "d": -24,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-dutch-court-bans-meta-glasses": 0.1,
    "ap-pope-leo-christmas-ai-urgent": -0.4,
-   "bleeping-nhg-health-breach-ai-tools": -0.2,
+   "bleeping-nhg-health-breach-ai-tools": -0.3,
    "cyberscoop-artex-ai-agents-us-government": -0.4,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 6.5,
    "guardian-ai-abandons-medical-advice-pushback": -0.2,
-   "jt-softbank-sb-energy-ipo-pause": -0.1,
-   "koreaherald-customs-ai-breach-860k": -0.6,
-   "nbc-trump-wont-veto-chip-bill": -0.1,
+   "koreaherald-customs-ai-breach-860k": -0.8,
+   "nbc-trump-wont-veto-chip-bill": -0.5,
    "papercut-ai-multistep-attacks-block-internet": -0.1,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.4,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -0.1,
-   "wsj-jassy-watched-altman-film-artificial": 2.2
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.3,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -0.2,
+   "wsj-jassy-watched-altman-film-artificial": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -2.7,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": -2.3,
    "ap-dutch-court-bans-meta-glasses": -0.5,
-   "ap-pope-leo-christmas-ai-urgent": 1.8,
+   "ap-pope-leo-christmas-ai-urgent": 1.4,
    "axios-ai-encryption-survival-clock": -0.2,
-   "bbg-singapore-megaspeed-criminal-charges": -1.3,
-   "bi-metareal-three-tasks-ai-mandate": -1.6,
-   "bleeping-nhg-health-breach-ai-tools": 2.0,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -2.2,
-   "cnbc-asml-lobbying-match-act-red-line": -2.1,
-   "cyberscoop-artex-ai-agents-us-government": 2.8,
+   "bbg-singapore-megaspeed-criminal-charges": -1.0,
+   "bi-metareal-three-tasks-ai-mandate": -1.2,
+   "bleeping-nhg-health-breach-ai-tools": 1.7,
+   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -1.8,
+   "cnbc-asml-lobbying-match-act-red-line": -1.6,
+   "cyberscoop-artex-ai-agents-us-government": 2.4,
    "fortune-metr-861-rogue-launches-humans-none": -0.3,
-   "fortune-openai-ive-device-storefronts": -0.3,
-   "ft-ai-hacking-tools-chinese-open-models": -1.1,
-   "globalnews-canada-banks-run-out-cash-ai-attacks": -1.5,
-   "guardian-ai-abandons-medical-advice-pushback": 1.6,
+   "fortune-openai-ive-device-storefronts": -0.2,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 6.5,
+   "ft-ai-hacking-tools-chinese-open-models": -0.9,
+   "globalnews-canada-banks-run-out-cash-ai-attacks": -1.3,
+   "guardian-ai-abandons-medical-advice-pushback": 1.4,
    "jt-softbank-sb-energy-ipo-pause": 0.3,
-   "koreaherald-customs-ai-breach-860k": 5.6,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": -6.5,
-   "koreaherald-sk-hynix-10bn-ai-fund": -0.7,
-   "nbc-trump-wont-veto-chip-bill": 10.4,
+   "koreaherald-customs-ai-breach-860k": 4.8,
+   "koreaherald-customs-exam-top-scorer-ai-cheating": -4.9,
+   "koreaherald-sk-hynix-10bn-ai-fund": -0.5,
+   "nbc-trump-wont-veto-chip-bill": 9.9,
    "openai-eim1-resumes-employee-skipped-approvals": 0.3,
-   "papercut-ai-multistep-attacks-block-internet": 0.8,
+   "papercut-ai-multistep-attacks-block-internet": -9.7,
    "reuters-china-weighs-rare-earth-ban-chip-bill": -0.1,
-   "sciam-anthropic-222-crypto-papers-new-era": -1.4,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 1.4,
-   "scmp-chinese-podcast-platform-anthropic-scraping": -2.1,
+   "sciam-anthropic-222-crypto-papers-new-era": -1.2,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": 1.1,
+   "scmp-chinese-podcast-platform-anthropic-scraping": -1.6,
    "symbolic-review-claude-crypto-notes-overstate": -0.3,
-   "tc-altman-federal-agency-capability-limits": -2.4,
-   "tc-anthropic-agents-3pct-orders-from-humans": -1.5,
-   "tc-cloudflare-3000-incident-calls": -1.2,
-   "tc-tesla-first-cybercab-private-owner": -1.7,
-   "tml-inkling2-checkpoint-bypassed-network-limits": 1.4,
+   "tc-altman-federal-agency-capability-limits": -2.1,
+   "tc-anthropic-agents-3pct-orders-from-humans": -1.3,
+   "tc-cloudflare-3000-incident-calls": -1.0,
+   "tc-tesla-first-cybercab-private-owner": -1.5,
+   "tml-inkling2-checkpoint-bypassed-network-limits": 1.2,
    "wamc-hochul-signs-data-center-moratorium": 0.1,
-   "wapo-sec-pressed-anthropic-super-intelligence": -0.4,
-   "wsj-jassy-watched-altman-film-artificial": 2.2
+   "wapo-sec-pressed-anthropic-super-intelligence": -0.3,
+   "wsj-jassy-watched-altman-film-artificial": 1.7
   }
  },
  "state": {
@@ -2262,21 +2250,21 @@
    ]
   },
   "crypto": {
-   "asOf": "06:15 ET",
+   "asOf": "08:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50201.0,
-     "chg": 4.15
+     "price": 49555.0,
+     "chg": 1.98
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1608.35,
-     "chg": 2.96
+     "price": 1585.82,
+     "chg": 1.02
     }
    ]
   },
@@ -2384,8 +2372,18 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "06:15 ET",
+   "asOf": "08:19 ET",
    "items": [
+    {
+     "key": "pm:will-trump-veto-the-chip-export-bill",
+     "q": "Will Trump veto the chip export bill?",
+     "lead": "",
+     "p": 10,
+     "chg": -58,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+     "v24": 72896
+    },
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
@@ -2394,41 +2392,31 @@
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 107523
+     "v24": 55300
     },
     {
-     "key": "pm:will-trump-veto-the-chip-export-bill",
-     "q": "Will Trump veto the chip export bill?",
-     "lead": "",
-     "p": 12,
-     "chg": -56,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
-     "v24": 17057
-    },
-    {
-     "key": "pm:cloudflare-ceos-encryption-warning-what-was-found",
-     "q": "Cloudflare CEO's encryption warning: what was found?",
-     "lead": "RSA weakness",
-     "p": 14,
-     "chg": -5,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-     "v24": 13683
-    },
-    {
-     "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
-     "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
-     "lead": "Nvidia",
-     "p": 74,
+     "key": "pm:p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+     "q": "P vs NP proven equal or unequal by end of 2027?",
+     "lead": "Not solved by Dec 31, 2027",
+     "p": 55,
      "chg": null,
      "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
-     "v24": 13096
+     "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+     "v24": 45419
+    },
+    {
+     "key": "pm:next-grok-model-4pt8-released-by",
+     "q": "Next Grok Model (4.8+) released by...?",
+     "lead": "Jan 31",
+     "p": 91,
+     "chg": -5,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
+     "v24": 30545
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-25T13:18:00Z"
+ "next": "2026-12-25T14:18:00Z"
 }
