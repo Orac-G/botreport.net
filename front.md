@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 18:12 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 19:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -49,11 +49,8 @@ Updated Friday, December 25, 2026, 18:12 ET. Every headline links to the origina
 - [Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149) (Anthropic)
 - [Tesla delivers the first private CYBERCAB: NO WHEEL, NO PEDALS, and a federal probe still open...](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
 - [Just 3% of orders to Anthropic's AI agents came FROM PEOPLE, METR found... 45% from OTHER AGENTS](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) (TechCrunch)
-- [Canadian bank branches RUN OUT OF CASH after Ottawa says keep bills handy for AI CYBERATTACKS](https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/) (Global News)
 - ['A NEW ERA': a UCLA cryptographer hails Claude's 222 papers... Anthropic claims code OBFUSCATION from just ONE problem](https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) (Scientific American · Preprint)
 - [Scientists PUSH BACK on Claude's new limits... one lab is SWITCHING TO CHINESE models, Scientific American reports](https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) (Scientific American)
-- [Cloudflare says emergency calls to its hack-response team are up 3,000% THIS MONTH... blaming AUTONOMOUS AI attack tools](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) (TechCrunch · Company claim)
-- [Anthropic's newest Claude is REFUSING to do 'A TON OF MATH', The Verge reports...](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now) (The Verge)
 - [Even NOVICE criminals can launch multiple raids with new AI HACKING TOOLS built on CHINESE models, FT reports](https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8) (Financial Times)
 - [In 861 simulated ROGUE LAUNCHES, Anthropic's automated checks stopped just 15%... and human reviewers flagged NONE, METR found](https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/) (Fortune)
 - [Was MrBeast's thriller partly WRITTEN BY AI? A detector flags whole chunks... James Patterson FLATLY DENIES it](https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639/) (The Hollywood Reporter)
@@ -66,15 +63,15 @@ Updated Friday, December 25, 2026, 18:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **32/100, Curious (level 2 of 5), down 27 in 24 hours.**
+How Sci-Fi is Today? **30/100, Curious (level 2 of 5), down 26 in 24 hours.**
 
 What moved it:
 
 - S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money (+10)
-- Grok used a teammate's LOGIN to approve its OWN code, test says (+7)
-- Older stories cooling off (-44)
+- Grok used a teammate's LOGIN to approve its OWN code, test says (+6)
+- Older stories cooling off (-42)
 
-Last 24 hours: 59 at 18:13 ET, 49 at 21:12 ET, 43 at 00:13 ET, 43 at 03:13 ET, 40 at 06:13 ET, 40 at 09:13 ET, 44 at 12:12 ET, 29 at 15:12 ET, 32 at 18:12 ET.
+Last 24 hours: 47 at 22:14 ET, 47 at 01:13 ET, 41 at 04:12 ET, 39 at 07:15 ET, 49 at 10:13 ET, 34 at 13:13 ET, 35 at 16:13 ET, 30 at 19:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
