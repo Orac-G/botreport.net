@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T03:15:15Z",
+ "updated": "2026-12-26T04:13:56Z",
  "stories": [
+  {
+   "id": "gizmodo-claude-apollo8-china-hbomb-flash",
+   "cat": "tech",
+   "h": "Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...",
+   "src": "Gizmodo",
+   "url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+   "t": "2026-12-26T04:11:00Z",
+   "tldr": "Anthropic researcher Nitarshan Rajkumar says Opus 5.6 pointed him to Apollo 8 photos that appear to show China's Dec. 27, 1968 thermonuclear test at Lop Nur from space, Gizmodo reports. Spaceflight historian Jonathan McDowell told Gizmodo the timing and location match and said he believes it; NASA has not commented.",
+   "col": 1,
+   "card": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says",
+   "added": "2026-12-26T04:14:13Z"
+  },
   {
    "id": "aljazeera-irgc-us-ai-sites-ashes",
    "cat": "military",
@@ -543,18 +555,6 @@
    "added": "2026-12-23T17:14:17Z"
   },
   {
-   "id": "ft-ai-hacking-tools-chinese-open-models",
-   "cat": "tech",
-   "h": "Even NOVICE criminals can launch multiple raids with new AI HACKING TOOLS built on CHINESE models, FT reports",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8",
-   "t": "2026-12-23T16:11:00Z",
-   "tldr": "AI hacking tools such as Artex and Hermes, powered mostly by Chinese open-weight models, are enabling even novice criminals to launch multiple attacks and accelerating cyber attacks, the Financial Times reports.",
-   "card": "Chinese open models power NOVICE hackers' new AI tools",
-   "col": 1,
-   "added": "2026-12-23T16:14:24Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-12251415",
    "cat": "tech",
    "h": "Zvi Mowshowitz: METR at Anthropic: The Control Report",
@@ -577,32 +577,33 @@
  "meter": {
   "level": 2,
   "score": 36,
-  "delta": 9,
+  "delta": 0,
   "moves": [
    {
-    "d": -8,
-    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
-    "id": "aljazeera-irgc-us-ai-sites-ashes"
+    "d": 12,
+    "why": "Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropi...",
+    "id": "gizmodo-claude-apollo8-china-hbomb-flash"
    },
    {
-    "d": 1,
+    "d": -10,
     "why": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...",
     "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees"
+   },
+   {
+    "d": -1,
+    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
+    "id": "aljazeera-irgc-us-ai-sites-ashes"
    }
   ],
   "contrib": {
-   "koreaherald-customs-ai-breach-860k": 1.0,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 9.6,
+   "koreaherald-customs-ai-breach-860k": 0.9,
    "guardian-king-christmas-ai-great-harm": 0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 4.0,
-   "aljazeera-irgc-us-ai-sites-ashes": 11.5
+   "langchain-grok-impersonated-teammate-agents-misbehave": 3.6,
+   "aljazeera-irgc-us-ai-sites-ashes": 10.3,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 11.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T04:13:36Z",
-    "s": 67
-   },
    {
     "t": "2026-12-19T05:13:28Z",
     "s": 62
@@ -1270,19 +1271,19 @@
    {
     "t": "2026-12-26T03:15:15Z",
     "s": 36
+   },
+   {
+    "t": "2026-12-26T04:13:56Z",
+    "s": 36
    }
   ],
-  "at": "2026-12-26T03:15:15Z",
+  "at": "2026-12-26T04:13:56Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -11,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T04:13:36Z",
-     "s": 67
-    },
     {
      "t": "2026-12-19T05:13:28Z",
      "s": 62
@@ -1950,56 +1951,61 @@
     {
      "t": "2026-12-26T03:15:15Z",
      "s": 36
+    },
+    {
+     "t": "2026-12-26T04:13:56Z",
+     "s": 36
     }
    ],
    "drivers": [
     {
      "d": 12,
+     "id": "gizmodo-claude-apollo8-china-hbomb-flash",
+     "text": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says"
+    },
+    {
+     "d": 10,
      "id": "aljazeera-irgc-us-ai-sites-ashes",
      "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
     },
     {
-     "d": 10,
-     "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees",
-     "text": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money"
-    },
-    {
-     "d": -33,
+     "d": -31,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -7.8,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 0.7,
-   "koreaherald-customs-ai-breach-860k": 0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 0.3
+   "aljazeera-irgc-us-ai-sites-ashes": -1.2,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -9.6,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 11.5,
+   "koreaherald-customs-ai-breach-860k": -0.1,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -0.5,
-   "aljazeera-irgc-us-ai-sites-ashes": 11.5,
-   "ap-dutch-court-bans-meta-glasses": 0.2,
-   "bleeping-nhg-health-breach-ai-tools": -5.5,
-   "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.4,
+   "abc-amazon-pulls-ai-toys-chemical-weapon": -0.4,
+   "aljazeera-irgc-us-ai-sites-ashes": 10.3,
+   "ap-dutch-court-bans-meta-glasses": 0.3,
+   "bleeping-nhg-health-breach-ai-tools": -5.0,
    "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.2,
-   "cyberscoop-artex-ai-agents-us-government": -7.9,
-   "defenseone-pentagon-cyber-effects-as-a-service": -0.4,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 9.6,
-   "guardian-ai-abandons-medical-advice-pushback": -4.4,
+   "cyberscoop-artex-ai-agents-us-government": -7.2,
+   "defenseone-pentagon-cyber-effects-as-a-service": -0.3,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 11.5,
+   "guardian-ai-abandons-medical-advice-pushback": -4.0,
    "guardian-king-christmas-ai-great-harm": 0.1,
-   "guardian-mind-public-warning-ai-chatbots": -0.7,
-   "koreaherald-customs-ai-breach-860k": 1.0,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 4.0,
-   "nbc-trump-wont-veto-chip-bill": -3.9,
+   "guardian-mind-public-warning-ai-chatbots": -0.5,
+   "jt-softbank-sb-energy-ipo-pause": -2.2,
+   "koreaherald-customs-ai-breach-860k": 0.9,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 3.6,
+   "nbc-trump-wont-veto-chip-bill": -3.5,
    "openai-eim1-resumes-employee-skipped-approvals": 0.2,
-   "papercut-ai-multistep-attacks-block-internet": -2.2,
-   "symbolic-review-claude-crypto-notes-overstate": 0.7,
+   "papercut-ai-multistep-attacks-block-internet": -2.0,
+   "symbolic-review-claude-crypto-notes-overstate": 0.6,
    "tc-altman-federal-agency-capability-limits": -0.4,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -3.9,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -3.5,
    "verge-meta-staff-ai-drive-traffic-away-publishers": -0.3,
-   "wamc-hochul-signs-data-center-moratorium": -0.9
+   "wamc-hochul-signs-data-center-moratorium": -0.7
   }
  },
  "state": {
@@ -2150,21 +2156,21 @@
    ]
   },
   "crypto": {
-   "asOf": "21:39 ET",
+   "asOf": "23:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50024.0,
-     "chg": 0.97
+     "price": 48887.0,
+     "chg": -0.82
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1588.56,
-     "chg": 1.33
+     "price": 1558.96,
+     "chg": -0.37
     }
    ]
   },
@@ -2272,13 +2278,13 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:39 ET",
+   "asOf": "23:14 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 10,
+     "p": 9,
      "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
@@ -2289,7 +2295,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 28,
-     "chg": null,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 55300
@@ -2299,7 +2305,7 @@
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 52,
-     "chg": -2,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 45419
@@ -2309,7 +2315,7 @@
      "q": "Next Grok Model (4.8+) released by...?",
      "lead": "Jan 31",
      "p": 93,
-     "chg": 6,
+     "chg": 5,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
      "v24": 30545
@@ -2318,5 +2324,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T04:18:00Z"
+ "next": "2026-12-26T05:18:00Z"
 }
