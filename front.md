@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -47,12 +47,8 @@ Updated Friday, December 25, 2026, 23:13 ET. Every headline links to the origina
 - [The SEC PRESSED Anthropic's CEO to adopt Trump's new name for AI: 'SUPER INTELLIGENCE'...](https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/) (Washington Post)
 - [AI toys described SEXUAL ROLEPLAY and one gave a CHEMICAL WEAPON recipe... Amazon pulls them](https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202) (ABC (Australia))
 - [Sam Altman wants a FEDERAL AGENCY that could CAP how smart AI gets relative to HUMANS...](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) (TechCrunch)
-- [AI adoption STALLS near 25%, Goldman finds... OpenAI-Anthropic growth sinks BELOW 30%, investor says](https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html) (CNBC)
 - [Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149) (Anthropic)
-- [Tesla delivers the first private CYBERCAB: NO WHEEL, NO PEDALS, and a federal probe still open...](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
-- [Just 3% of orders to Anthropic's AI agents came FROM PEOPLE, METR found... 45% from OTHER AGENTS](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) (TechCrunch)
 - ['A NEW ERA': a UCLA cryptographer hails Claude's 222 papers... Anthropic claims code OBFUSCATION from just ONE problem](https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) (Scientific American · Preprint)
-- [Scientists PUSH BACK on Claude's new limits... one lab is SWITCHING TO CHINESE models, Scientific American reports](https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) (Scientific American)
 
 ## Quote of the Day
 
@@ -61,15 +57,15 @@ Updated Friday, December 25, 2026, 23:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **36/100, Curious (level 2 of 5), down 9 in 24 hours.**
+How Sci-Fi is Today? **34/100, Curious (level 2 of 5), down 9 in 24 hours.**
 
 What moved it:
 
-- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+12)
-- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+10)
-- Older stories cooling off (-31)
+- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+10)
+- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+9)
+- Older stories cooling off (-28)
 
-Last 24 hours: 45 at 02:14 ET, 40 at 05:13 ET, 42 at 08:13 ET, 46 at 11:13 ET, 31 at 14:14 ET, 33 at 17:12 ET, 29 at 20:12 ET, 36 at 23:13 ET.
+Last 24 hours: 43 at 03:13 ET, 40 at 06:13 ET, 40 at 09:13 ET, 44 at 12:12 ET, 29 at 15:12 ET, 32 at 18:12 ET, 27 at 21:13 ET, 34 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
