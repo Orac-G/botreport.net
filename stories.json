@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:14:09Z",
+ "updated": "2026-12-26T23:14:34Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -315,7 +315,7 @@
    "col": 2,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51058031",
-    "comments": 179
+    "comments": 181
    }
   },
   {
@@ -353,42 +353,28 @@
  },
  "meter": {
   "level": 3,
-  "score": 50,
-  "delta": 15,
+  "score": 49,
+  "delta": -1,
   "moves": [
    {
-    "d": 21,
+    "d": -1,
     "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
     "id": "tc-wsj-north-korea-hackers-ai-every-stage"
-   },
-   {
-    "d": -2,
-    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
-    "id": "aljazeera-irgc-us-ai-sites-ashes"
-   },
-   {
-    "d": -2,
-    "why": "Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT...",
-    "id": "tnw-orlando-health-artex-ai-attack-contained"
    }
   ],
   "contrib": {
-   "aljazeera-irgc-us-ai-sites-ashes": 8.9,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 1.2,
-   "gizmodo-claude-biosafety-strips-protein-data": 2.4,
+   "aljazeera-irgc-us-ai-sites-ashes": 9.0,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 1.1,
+   "gizmodo-claude-biosafety-strips-protein-data": 2.2,
    "axios-congress-ai-bill-explosion": 0.2,
    "fortune-daniela-amodei-pledge-not-binding": 0.2,
    "futurism-harvard-claude-conjectures-errors": 0.2,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.3,
-   "tnw-orlando-health-artex-ai-attack-contained": 5.5,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 21.4
+   "wboc-delaware-bill-bars-minors-ai-companions": 0.2,
+   "tnw-orlando-health-artex-ai-attack-contained": 5.0,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 20.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T23:13:35Z",
-    "s": 46
-   },
    {
     "t": "2026-12-20T00:13:01Z",
     "s": 44
@@ -1056,19 +1042,19 @@
    {
     "t": "2026-12-26T22:14:09Z",
     "s": 50
+   },
+   {
+    "t": "2026-12-26T23:14:33Z",
+    "s": 49
    }
   ],
-  "at": "2026-12-26T22:14:09Z",
+  "at": "2026-12-26T23:14:33Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": 17,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T23:13:35Z",
-     "s": 46
-    },
     {
      "t": "2026-12-20T00:13:01Z",
      "s": 44
@@ -1736,11 +1722,15 @@
     {
      "t": "2026-12-26T22:14:09Z",
      "s": 50
+    },
+    {
+     "t": "2026-12-26T23:14:33Z",
+     "s": 49
     }
    ],
    "drivers": [
     {
-     "d": 21,
+     "d": 20,
      "id": "tc-wsj-north-korea-hackers-ai-every-stage",
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
@@ -1750,46 +1740,43 @@
      "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
     },
     {
-     "d": -13,
+     "d": -12,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -2.0,
-   "axios-congress-ai-bill-explosion": -0.1,
-   "fortune-daniela-amodei-pledge-not-binding": -0.1,
-   "futurism-harvard-claude-conjectures-errors": -0.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.5,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.9,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 21.4,
-   "tnw-orlando-health-artex-ai-attack-contained": -1.9,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.2
+   "aljazeera-irgc-us-ai-sites-ashes": 0.1,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.1,
+   "gizmodo-claude-biosafety-strips-protein-data": -0.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.9,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.5,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 8.9,
+   "aljazeera-irgc-us-ai-sites-ashes": 9.0,
    "ap-dutch-court-bans-meta-glasses": 0.2,
    "ap-pope-leo-christmas-ai-urgent": -0.2,
    "axios-congress-ai-bill-explosion": 0.2,
-   "bleeping-nhg-health-breach-ai-tools": -0.7,
-   "cyberscoop-artex-ai-agents-us-government": -1.0,
+   "bleeping-nhg-health-breach-ai-tools": -0.6,
+   "cyberscoop-artex-ai-agents-us-government": -0.9,
    "fortune-daniela-amodei-pledge-not-binding": 0.2,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -1.0,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.8,
    "futurism-harvard-claude-conjectures-errors": 0.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 1.2,
-   "gizmodo-claude-biosafety-strips-protein-data": 2.4,
-   "guardian-ai-abandons-medical-advice-pushback": -0.6,
-   "guardian-king-christmas-ai-great-harm": -0.5,
-   "koreaherald-customs-ai-breach-860k": -2.0,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -8.0,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 1.1,
+   "gizmodo-claude-biosafety-strips-protein-data": 2.2,
+   "guardian-ai-abandons-medical-advice-pushback": -0.5,
+   "guardian-king-christmas-ai-great-harm": -0.4,
+   "koreaherald-customs-ai-breach-860k": -1.8,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -7.3,
    "nbc-trump-wont-veto-chip-bill": -0.5,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 21.4,
-   "tnw-orlando-health-artex-ai-attack-contained": 5.5,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.3,
-   "wsj-jassy-watched-altman-film-artificial": -0.3
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.1,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 20.5,
+   "tnw-orlando-health-artex-ai-attack-contained": 5.0,
+   "wboc-delaware-bill-bars-minors-ai-companions": 0.2,
+   "wsj-jassy-watched-altman-film-artificial": -0.2
   }
  },
  "state": {
@@ -1940,21 +1927,21 @@
    ]
   },
   "crypto": {
-   "asOf": "17:16 ET",
+   "asOf": "17:17 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49245.0,
-     "chg": -1.66
+     "price": 49256.0,
+     "chg": -1.75
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1574.24,
-     "chg": -1.62
+     "price": 1574.83,
+     "chg": -1.55
     }
    ]
   },
@@ -2062,7 +2049,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "17:16 ET",
+   "asOf": "17:17 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2108,5 +2095,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T23:18:00Z"
+ "next": "2026-12-27T00:18:00Z"
 }
