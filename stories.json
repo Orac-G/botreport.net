@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:13:18Z",
+ "updated": "2026-12-26T11:15:11Z",
  "stories": [
   {
    "id": "gizmodo-claude-biosafety-strips-protein-data",
@@ -10,7 +10,7 @@
    "t": "2026-12-26T10:11:00Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51053188",
-    "comments": 241
+    "comments": 249
    },
    "tldr": "Stanford researcher Fang Wu says Claude Opus removed full protein sequences from fine-tuning data without notice, apparently over biosafety concerns, Gizmodo reports; restoring them improved the model. Anthropic's Sholto Douglas replied that the behaviour \"isn't intentional\" and said Opus 5.6 can be overly strict about rules.",
    "col": 1,
@@ -253,7 +253,7 @@
    "col": 2,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51058031",
-    "comments": 28
+    "comments": 56
    }
   },
   {
@@ -423,19 +423,6 @@
    "added": "2026-12-24T06:13:26Z"
   },
   {
-   "id": "bbg-singapore-megaspeed-criminal-charges",
-   "cat": "politics",
-   "h": "Singapore will bring CRIMINAL CHARGES against Megaspeed, the firm at the centre of the NVIDIA chip-smuggling scandal...",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
-   "t": "2026-12-24T05:11:00Z",
-   "group": "huang-hearing",
-   "tldr": "Singapore is bringing criminal charges against Megaspeed International, the company at the centre of a chip-smuggling scandal that has engulfed Nvidia and its chief executive, Jensen Huang, Bloomberg reports.",
-   "col": 0,
-   "card": "Singapore to bring CRIMINAL CHARGES against Megaspeed",
-   "added": "2026-12-24T05:13:54Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-12251415",
    "cat": "tech",
    "h": "Zvi Mowshowitz: METR at Anthropic: The Control Report",
@@ -457,44 +444,26 @@
  },
  "meter": {
   "level": 2,
-  "score": 38,
-  "delta": 7,
+  "score": 35,
+  "delta": -3,
   "moves": [
    {
-    "d": 11,
+    "d": -1,
     "why": "Claude quietly STRIPPED a Stanford scientist's protein data over 'B...",
     "id": "gizmodo-claude-biosafety-strips-protein-data"
-   },
-   {
-    "d": -1,
-    "why": "Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropi...",
-    "id": "gizmodo-claude-apollo8-china-hbomb-flash"
-   },
-   {
-    "d": -1,
-    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
-    "id": "aljazeera-irgc-us-ai-sites-ashes"
    }
   ],
   "contrib": {
    "koreaherald-customs-ai-breach-860k": 0.4,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 1.8,
-   "aljazeera-irgc-us-ai-sites-ashes": 5.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 5.7,
-   "tc-pace-quitting-16-researchers": 2.7,
-   "ap-ukraine-ground-robot-evacuates-civilians": 0.9,
-   "gizmodo-claude-biosafety-strips-protein-data": 11.4
+   "langchain-grok-impersonated-teammate-agents-misbehave": 1.6,
+   "aljazeera-irgc-us-ai-sites-ashes": 4.6,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 5.2,
+   "tc-pace-quitting-16-researchers": 2.2,
+   "ap-ukraine-ground-robot-evacuates-civilians": 0.7,
+   "gizmodo-claude-biosafety-strips-protein-data": 10.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T10:14:05Z",
-    "s": 49
-   },
-   {
-    "t": "2026-12-19T11:13:54Z",
-    "s": 50
-   },
    {
     "t": "2026-12-19T12:13:53Z",
     "s": 48
@@ -1162,23 +1131,19 @@
    {
     "t": "2026-12-26T10:13:18Z",
     "s": 38
+   },
+   {
+    "t": "2026-12-26T11:15:11Z",
+    "s": 35
    }
   ],
-  "at": "2026-12-26T10:13:18Z",
+  "at": "2026-12-26T11:15:11Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -2,
+   "delta": -5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T10:14:05Z",
-     "s": 49
-    },
-    {
-     "t": "2026-12-19T11:13:54Z",
-     "s": 50
-    },
     {
      "t": "2026-12-19T12:13:53Z",
      "s": 48
@@ -1846,55 +1811,59 @@
     {
      "t": "2026-12-26T10:13:18Z",
      "s": 38
+    },
+    {
+     "t": "2026-12-26T11:15:11Z",
+     "s": 35
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 10,
      "id": "gizmodo-claude-biosafety-strips-protein-data",
      "text": "Claude cut protein data over biosafety, Stanford scientist says"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "gizmodo-claude-apollo8-china-hbomb-flash",
      "text": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says"
     },
     {
-     "d": -19,
+     "d": -20,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -1.0,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.3,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -1.2,
-   "gizmodo-claude-biosafety-strips-protein-data": 11.4,
-   "koreaherald-customs-ai-breach-860k": -0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.3,
-   "tc-pace-quitting-16-researchers": -1.0
+   "aljazeera-irgc-us-ai-sites-ashes": -0.5,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.2,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.5,
+   "gizmodo-claude-biosafety-strips-protein-data": -1.0,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.2,
+   "tc-pace-quitting-16-researchers": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 5.1,
-   "ap-dutch-court-bans-meta-glasses": 0.4,
-   "ap-ukraine-ground-robot-evacuates-civilians": 0.9,
-   "bleeping-nhg-health-breach-ai-tools": -2.7,
-   "cyberscoop-artex-ai-agents-us-government": -3.8,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 5.7,
-   "gizmodo-claude-biosafety-strips-protein-data": 11.4,
-   "guardian-ai-abandons-medical-advice-pushback": -2.1,
-   "jt-softbank-sb-energy-ipo-pause": -0.6,
-   "koreaherald-customs-ai-breach-860k": -7.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 1.8,
-   "nbc-trump-wont-veto-chip-bill": -1.9,
-   "papercut-ai-multistep-attacks-block-internet": -1.1,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -2.4,
+   "aljazeera-irgc-us-ai-sites-ashes": 4.6,
+   "ap-dutch-court-bans-meta-glasses": 0.6,
+   "ap-pope-leo-christmas-ai-urgent": -2.4,
+   "ap-ukraine-ground-robot-evacuates-civilians": 0.7,
+   "bleeping-nhg-health-breach-ai-tools": -2.4,
+   "cyberscoop-artex-ai-agents-us-government": -3.4,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 5.2,
+   "gizmodo-claude-biosafety-strips-protein-data": 10.4,
+   "guardian-ai-abandons-medical-advice-pushback": -1.9,
+   "jt-softbank-sb-energy-ipo-pause": -0.5,
+   "koreaherald-customs-ai-breach-860k": -6.3,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 1.6,
+   "nbc-trump-wont-veto-chip-bill": -1.7,
+   "papercut-ai-multistep-attacks-block-internet": -0.9,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -1.9,
    "symbolic-review-claude-crypto-notes-overstate": 0.4,
-   "tc-pace-quitting-16-researchers": 2.7,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -1.9,
-   "wamc-hochul-signs-data-center-moratorium": -0.2
+   "tc-pace-quitting-16-researchers": 2.2,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -1.7,
+   "wamc-hochul-signs-data-center-moratorium": -0.1
   }
  },
  "state": {
@@ -2045,21 +2014,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:07 ET",
+   "asOf": "06:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49098.0,
-     "chg": -1.75
+     "price": 49372.0,
+     "chg": -1.49
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1566.73,
-     "chg": -1.66
+     "price": 1575.93,
+     "chg": -1.87
     }
    ]
   },
@@ -2167,18 +2136,8 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:07 ET",
+   "asOf": "06:15 ET",
    "items": [
-    {
-     "key": "pm:will-trump-veto-the-chip-export-bill",
-     "q": "Will Trump veto the chip export bill?",
-     "lead": "",
-     "p": 9,
-     "chg": -1,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
-     "v24": 72896
-    },
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
@@ -2187,7 +2146,27 @@
      "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 55300
+     "v24": 66821
+    },
+    {
+     "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+     "q": "Which AI labs will be acquired or acquihired before 2028?",
+     "lead": "Inception Labs",
+     "p": 72,
+     "chg": 0,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+     "v24": 42195
+    },
+    {
+     "key": "pm:will-trump-veto-the-chip-export-bill",
+     "q": "Will Trump veto the chip export bill?",
+     "lead": "",
+     "p": 8,
+     "chg": -4,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+     "v24": 27868
     },
     {
      "key": "pm:p-vs-np-proven-equal-or-unequal-by-end-of-2027",
@@ -2197,21 +2176,11 @@
      "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
-     "v24": 45419
-    },
-    {
-     "key": "pm:next-grok-model-4pt8-released-by",
-     "q": "Next Grok Model (4.8+) released by...?",
-     "lead": "Jan 31",
-     "p": 92,
-     "chg": 2,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
-     "v24": 30545
+     "v24": 21376
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T11:18:00Z"
+ "next": "2026-12-26T12:18:00Z"
 }
