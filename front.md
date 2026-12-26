@@ -2,28 +2,31 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 06:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 07:17 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...: S&P cuts Nvidia to AA- with a negative outlook over weak internal controls, executive oversight and export-compliance probes, Fortune reports; the biggest of its guarantees, capped at $105 billion, backs the Ohio data-centre campus OpenAI will lease](https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/) (Fortune)
+- [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...: Revolutionary Guards spokesman Gen. Hossein Mohebbi says Iran would turn US-linked AI assets in the Gulf into "ashes" if US strikes resume, Al Jazeera reports; he named no sites, and Iranian drones already hit two AWS data centres in the UAE on March 1](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
 
 ## Top stories
 
+- ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 - [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
-- [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
 - [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
-- [ByteDance's former AI chief Wu Yonghui has LEFT... and is NOW IN THE US, SCMP's source says](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) (SCMP)
 
 ## All stories (newest first)
 
+- [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
+- [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
+- ['They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) (Futurism)
 - [Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745) (Gizmodo)
-- ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 - [A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...](https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village) (AP via The Korea Times)
 - [The KING'S Christmas message: new technologies could do 'TREMENDOUS GOOD and also GREAT HARM'...](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (The Guardian · Corrected: Our headline said the King described AI as able to do 'tremendous good and also great harm'; he said it of new technologies and did not name AI in the speech.)
 - [Zvi Mowshowitz: METR at Anthropic: The Control Report](https://thezvi.substack.com/p/metr-at-anthropic-the-control-report) (Zvi Mowshowitz · Opinion)
+- [S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...](https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/) (Fortune)
 - [Jassy WATCHED Amazon's $45 MILLION Altman film... then discussed DUMPING it, WSJ says](https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672) (Wall Street Journal)
 - [Pope Leo's CHRISTMAS homily warns AI's challenges are 'INCREASINGLY COMPLEX AND URGENT'...](https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324) (AP via ABC News)
+- [ByteDance's former AI chief Wu Yonghui has LEFT... and is NOW IN THE US, SCMP's source says](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) (SCMP)
 - [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
 - [SoftBank PAUSES the SB Energy IPO behind Son's $500 BILLION data-centre bet, Japan Times reports](https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/) (The Japan Times)
 - [Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill) (WAMC via WRVO)
@@ -40,10 +43,7 @@ Updated Saturday, December 26, 2026, 06:15 ET. Every headline links to the origi
 - [Meta staff KNEW its AI might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS', a court filing quotes them](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge)
 - [AI-GENERATED attacks hit PaperCut's print servers... customers told to CUT THEM OFF from the internet over the holidays](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) (PaperCut)
 - [Seoul police probe whether the TOP SCORER on a national licensing exam CHEATED WITH AI... 8,901 cases now under review](https://www.koreaherald.com/article/10980141) (The Korea Herald)
-- [A Chinese podcast platform accuses Anthropic of AGGRESSIVE SCRAPING... and BLOCKS Claude's crawlers, SCMP reports](https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping) (SCMP)
-- [ASML plots a LOBBYING PUSH against the US chip bill... a top EU lawmaker says America crossed a 'RED LINE'](https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html) (CNBC)
 - [SK hynix will pour $10 BILLION of its AI memory windfall into a fund betting on AI and chip companies](https://www.koreaherald.com/article/10979378) (The Korea Herald)
-- [A Japanese firm tells staff they may now do only THREE THINGS at work... EVERYTHING ELSE goes to AI](https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12) (Business Insider)
 
 ## Quote of the Day
 
@@ -52,15 +52,15 @@ Updated Saturday, December 26, 2026, 06:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **35/100, Curious (level 2 of 5), down 5 in 24 hours.**
+How Sci-Fi is Today? **44/100, Uncanny (level 3 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- Claude cut protein data over biosafety, Stanford scientist says (+10)
-- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+5)
-- Older stories cooling off (-20)
+- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+12)
+- Claude cut protein data over biosafety, Stanford scientist says (+8)
+- Older stories cooling off (-15)
 
-Last 24 hours: 40 at 09:13 ET, 44 at 12:12 ET, 29 at 15:12 ET, 32 at 18:12 ET, 27 at 21:13 ET, 34 at 00:13 ET, 33 at 03:13 ET, 35 at 06:15 ET.
+Last 24 hours: 49 at 10:13 ET, 34 at 13:13 ET, 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET, 44 at 07:17 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

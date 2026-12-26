@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-26T11:15:11Z",
+ "updated": "2026-12-26T12:17:39Z",
  "stories": [
+  {
+   "id": "axios-congress-ai-bill-explosion",
+   "cat": "politics",
+   "h": "AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns",
+   "src": "Axios",
+   "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+   "t": "2026-12-26T12:17:00Z",
+   "tldr": "AI has generated such an \"explosion\" of bills on Capitol Hill that Congress will need to drastically ramp up its hiring just to keep pace, Axios has learned. Axios reports that widespread AI use is forcing changes to the way Congress does its work.",
+   "col": 0,
+   "card": "AI floods Congress with bills; it must hire to keep up",
+   "added": "2026-12-26T12:19:12Z"
+  },
+  {
+   "id": "fortune-daniela-amodei-pledge-not-binding",
+   "cat": "business",
+   "h": "Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/",
+   "t": "2026-12-26T12:17:00Z",
+   "label": "Analysis",
+   "tldr": "Anthropic president Daniela Amodei and six co-founders pledged 80% of their equity to philanthropy, about $112 billion at the IPO price, but Anthropic's S-1 calls the pledges \"voluntary, revocable expressions\" of intent, Fortune reports. She has announced no personal gifts; Bloomberg values her fortune at over $33 billion.",
+   "col": 0,
+   "card": "Daniela Amodei's 80% giving pledge is 'revocable', filing says",
+   "added": "2026-12-26T12:19:12Z"
+  },
+  {
+   "id": "futurism-harvard-claude-conjectures-errors",
+   "cat": "tech",
+   "h": "'They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures",
+   "src": "Futurism",
+   "url": "https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings",
+   "t": "2026-12-26T12:17:00Z",
+   "tldr": "Harvard PhD candidate Haoxuan Tang and colleagues from Harvard and Stanford say they found \"critical biological errors\" in Anthropic's catalog of about 270 AI-generated \"Claude Conjectures\", Futurism reports. Their write-up argues Conjecture #163 ignores basic enzymatic and spatial constraints and is \"more speculative than grounded\".",
+   "col": 2,
+   "card": "Scientists find 'critical' errors in Claude's biology ideas",
+   "added": "2026-12-26T12:19:12Z"
+  },
   {
    "id": "gizmodo-claude-biosafety-strips-protein-data",
    "cat": "tech",
@@ -27,8 +64,8 @@
    "label": "Analysis",
    "tldr": "TechCrunch counts at least 16 researchers and engineers who have quit or been pushed out of OpenAI, Anthropic and Google DeepMind since February, many saying AI is advancing faster than humans can control it. Several joined the safety auditor METR or work on legislation; TechCrunch expects more in 2027.",
    "card": "'Pace-quitting': 16 AI researchers out, fearing it's too fast",
-   "col": 1,
-   "added": "2026-12-26T06:13:54Z"
+   "added": "2026-12-26T06:13:54Z",
+   "top": true
   },
   {
    "id": "ap-ukraine-ground-robot-evacuates-civilians",
@@ -61,10 +98,11 @@
    "src": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
    "t": "2026-12-26T03:11:00Z",
-   "top": true,
    "tldr": "Revolutionary Guards spokesman Gen. Hossein Mohebbi said Iran would turn US-linked AI assets in the Gulf into \"ashes\" if US strikes resume, Al Jazeera reports, naming no specific sites. Iranian drones struck two AWS data centres in the UAE on March 1.",
    "card": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'",
-   "added": "2026-12-26T03:15:25Z"
+   "added": "2026-12-26T03:15:25Z",
+   "lead": true,
+   "sub": "Revolutionary Guards spokesman Gen. Hossein Mohebbi says Iran would turn US-linked AI assets in the Gulf into \"ashes\" if US strikes resume, Al Jazeera reports; he named no sites, and Iranian drones already hit two AWS data centres in the UAE on March 1"
   },
   {
    "id": "guardian-king-christmas-ai-great-harm",
@@ -107,8 +145,7 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
    },
    "added": "2026-12-25T13:19:08Z",
-   "lead": true,
-   "sub": "S&P cuts Nvidia to AA- with a negative outlook over weak internal controls, executive oversight and export-compliance probes, Fortune reports; the biggest of its guarantees, capped at $105 billion, backs the Ohio data-centre campus OpenAI will lease"
+   "col": 1
   },
   {
    "id": "wsj-jassy-watched-altman-film-artificial",
@@ -150,7 +187,7 @@
    "tldr": "Former ByteDance AI chief Wu Yonghui has left the company and is now in the United States, a person familiar with the matter told the South China Morning Post.",
    "card": "ByteDance's ex-AI chief Wu Yonghui is out, and in the US",
    "added": "2026-12-25T10:14:06Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "koreaherald-customs-ai-breach-860k",
@@ -374,31 +411,6 @@
    "added": "2026-12-24T12:15:51Z"
   },
   {
-   "id": "scmp-chinese-podcast-platform-anthropic-scraping",
-   "cat": "tech",
-   "h": "A Chinese podcast platform accuses Anthropic of AGGRESSIVE SCRAPING... and BLOCKS Claude's crawlers, SCMP reports",
-   "src": "SCMP",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-   "t": "2026-12-24T07:11:00Z",
-   "tldr": "A Chinese audio platform has accused Anthropic of aggressively scraping its podcast content and blocked its web crawlers, the South China Morning Post reports. SCMP says it adds to a growing backlash against the company.",
-   "col": 1,
-   "card": "Chinese podcast site BLOCKS Anthropic over 'aggressive' scraping",
-   "added": "2026-12-24T07:14:04Z"
-  },
-  {
-   "id": "cnbc-asml-lobbying-match-act-red-line",
-   "cat": "business",
-   "h": "ASML plots a LOBBYING PUSH against the US chip bill... a top EU lawmaker says America crossed a 'RED LINE'",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "t": "2026-12-24T07:11:00Z",
-   "group": "huang-hearing",
-   "tldr": "ASML plans to use the MATCH Act's 150-day window for allies to push for changes letting it keep servicing chipmaking machines in China, CNBC reports. Bernd Lange, chair of the European Parliament's trade committee, called the bill an unacceptable 'extraterritorial measure' and said the US crossed a 'red line'.",
-   "col": 0,
-   "card": "ASML fights the US chip bill; EU lawmaker sees a 'RED LINE'",
-   "added": "2026-12-24T07:14:04Z"
-  },
-  {
    "id": "koreaherald-sk-hynix-10bn-ai-fund",
    "cat": "business",
    "h": "SK hynix will pour $10 BILLION of its AI memory windfall into a fund betting on AI and chip companies",
@@ -409,18 +421,6 @@
    "col": 2,
    "card": "SK hynix puts $10 BILLION into an AI and chip fund",
    "added": "2026-12-24T07:14:04Z"
-  },
-  {
-   "id": "bi-metareal-three-tasks-ai-mandate",
-   "cat": "quirky",
-   "h": "A Japanese firm tells staff they may now do only THREE THINGS at work... EVERYTHING ELSE goes to AI",
-   "src": "Business Insider",
-   "url": "https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12",
-   "t": "2026-12-24T06:11:00Z",
-   "tldr": "A Japanese firm, MetaReal, told employees they can now only do three things at work, with everything else going to AI, Business Insider reports. MetaReal said a worker who wants to do a task themselves has to apply for an exception or get marked down at performance reviews.",
-   "col": 1,
-   "card": "Japanese firm: staff may do THREE THINGS, AI does the rest",
-   "added": "2026-12-24T06:13:26Z"
   },
   {
    "id": "op-zvi-mowshowitz-12251415",
@@ -443,31 +443,39 @@
   "day": "2026-12-25"
  },
  "meter": {
-  "level": 2,
-  "score": 35,
-  "delta": -3,
+  "level": 3,
+  "score": 44,
+  "delta": 9,
   "moves": [
    {
-    "d": -1,
-    "why": "Claude quietly STRIPPED a Stanford scientist's protein data over 'B...",
-    "id": "gizmodo-claude-biosafety-strips-protein-data"
+    "d": 8,
+    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
+    "id": "aljazeera-irgc-us-ai-sites-ashes"
+   },
+   {
+    "d": 2,
+    "why": "AI has set off an 'EXPLOSION' of bills... and Congress must HIRE ju...",
+    "id": "axios-congress-ai-bill-explosion"
+   },
+   {
+    "d": 2,
+    "why": "Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune......",
+    "id": "fortune-daniela-amodei-pledge-not-binding"
    }
   ],
   "contrib": {
-   "koreaherald-customs-ai-breach-860k": 0.4,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 1.6,
-   "aljazeera-irgc-us-ai-sites-ashes": 4.6,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 5.2,
-   "tc-pace-quitting-16-researchers": 2.2,
-   "ap-ukraine-ground-robot-evacuates-civilians": 0.7,
-   "gizmodo-claude-biosafety-strips-protein-data": 10.4
+   "langchain-grok-impersonated-teammate-agents-misbehave": 1.3,
+   "aljazeera-irgc-us-ai-sites-ashes": 12.2,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 4.2,
+   "tc-pace-quitting-16-researchers": 1.6,
+   "ap-ukraine-ground-robot-evacuates-civilians": 0.5,
+   "gizmodo-claude-biosafety-strips-protein-data": 8.3,
+   "axios-congress-ai-bill-explosion": 2.1,
+   "fortune-daniela-amodei-pledge-not-binding": 2.1,
+   "futurism-harvard-claude-conjectures-errors": 2.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T12:13:53Z",
-    "s": 48
-   },
    {
     "t": "2026-12-19T13:13:20Z",
     "s": 45
@@ -1135,19 +1143,19 @@
    {
     "t": "2026-12-26T11:15:11Z",
     "s": 35
+   },
+   {
+    "t": "2026-12-26T12:17:39Z",
+    "s": 44
    }
   ],
-  "at": "2026-12-26T11:15:11Z",
+  "at": "2026-12-26T12:17:39Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -5,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T12:13:53Z",
-     "s": 48
-    },
     {
      "t": "2026-12-19T13:13:20Z",
      "s": 45
@@ -1815,55 +1823,67 @@
     {
      "t": "2026-12-26T11:15:11Z",
      "s": 35
+    },
+    {
+     "t": "2026-12-26T12:17:39Z",
+     "s": 44
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 12,
+     "id": "aljazeera-irgc-us-ai-sites-ashes",
+     "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
+    },
+    {
+     "d": 8,
      "id": "gizmodo-claude-biosafety-strips-protein-data",
      "text": "Claude cut protein data over biosafety, Stanford scientist says"
     },
     {
-     "d": 5,
-     "id": "gizmodo-claude-apollo8-china-hbomb-flash",
-     "text": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says"
-    },
-    {
-     "d": -20,
+     "d": -15,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -0.5,
+   "aljazeera-irgc-us-ai-sites-ashes": 7.6,
    "ap-ukraine-ground-robot-evacuates-civilians": -0.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.5,
-   "gizmodo-claude-biosafety-strips-protein-data": -1.0,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.2,
-   "tc-pace-quitting-16-researchers": -0.5
+   "axios-congress-ai-bill-explosion": 2.1,
+   "fortune-daniela-amodei-pledge-not-binding": 2.1,
+   "futurism-harvard-claude-conjectures-errors": 2.1,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -1.0,
+   "gizmodo-claude-biosafety-strips-protein-data": -2.1,
+   "koreaherald-customs-ai-breach-860k": -0.4,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.3,
+   "tc-pace-quitting-16-researchers": -0.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 4.6,
+   "aljazeera-irgc-us-ai-sites-ashes": 12.2,
    "ap-dutch-court-bans-meta-glasses": 0.6,
-   "ap-pope-leo-christmas-ai-urgent": -2.4,
-   "ap-ukraine-ground-robot-evacuates-civilians": 0.7,
-   "bleeping-nhg-health-breach-ai-tools": -2.4,
-   "cyberscoop-artex-ai-agents-us-government": -3.4,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 5.2,
-   "gizmodo-claude-biosafety-strips-protein-data": 10.4,
-   "guardian-ai-abandons-medical-advice-pushback": -1.9,
-   "jt-softbank-sb-energy-ipo-pause": -0.5,
-   "koreaherald-customs-ai-breach-860k": -6.3,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 1.6,
-   "nbc-trump-wont-veto-chip-bill": -1.7,
-   "papercut-ai-multistep-attacks-block-internet": -0.9,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -1.9,
-   "symbolic-review-claude-crypto-notes-overstate": 0.4,
-   "tc-pace-quitting-16-researchers": 2.2,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -1.7,
-   "wamc-hochul-signs-data-center-moratorium": -0.1
+   "ap-pope-leo-christmas-ai-urgent": -1.9,
+   "ap-ukraine-ground-robot-evacuates-civilians": 0.5,
+   "axios-congress-ai-bill-explosion": 2.1,
+   "bleeping-nhg-health-breach-ai-tools": -2.1,
+   "cyberscoop-artex-ai-agents-us-government": -3.0,
+   "fortune-daniela-amodei-pledge-not-binding": 2.1,
+   "futurism-harvard-claude-conjectures-errors": 2.1,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 4.2,
+   "gizmodo-claude-biosafety-strips-protein-data": 8.3,
+   "guardian-ai-abandons-medical-advice-pushback": -1.7,
+   "jt-softbank-sb-energy-ipo-pause": -0.4,
+   "koreaherald-customs-ai-breach-860k": -6.0,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 1.3,
+   "nbc-trump-wont-veto-chip-bill": -1.5,
+   "papercut-ai-multistep-attacks-block-internet": -0.8,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -1.5,
+   "symbolic-review-claude-crypto-notes-overstate": 0.3,
+   "tc-pace-quitting-16-researchers": 1.6,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -1.5,
+   "wamc-hochul-signs-data-center-moratorium": -0.1,
+   "wsj-jassy-watched-altman-film-artificial": -2.4
   }
  },
  "state": {
@@ -2014,21 +2034,21 @@
    ]
   },
   "crypto": {
-   "asOf": "06:15 ET",
+   "asOf": "06:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49372.0,
-     "chg": -1.49
+     "price": 49342.0,
+     "chg": -1.63
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1575.93,
-     "chg": -1.87
+     "price": 1575.2,
+     "chg": -1.9
     }
    ]
   },
@@ -2136,7 +2156,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "06:15 ET",
+   "asOf": "06:16 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2182,5 +2202,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T12:18:00Z"
+ "next": "2026-12-26T13:18:00Z"
 }
