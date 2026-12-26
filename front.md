@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -45,7 +45,6 @@ Updated Saturday, December 26, 2026, 03:13 ET. Every headline links to the origi
 - [A Japanese firm tells staff they may now do only THREE THINGS at work... EVERYTHING ELSE goes to AI](https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12) (Business Insider)
 - [Singapore will bring CRIMINAL CHARGES against Megaspeed, the firm at the centre of the NVIDIA chip-smuggling scandal...](https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe) (Bloomberg)
 - [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
-- [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
 
 ## Quote of the Day
 
@@ -54,15 +53,15 @@ Updated Saturday, December 26, 2026, 03:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **33/100, Curious (level 2 of 5), down 10 in 24 hours.**
+How Sci-Fi is Today? **31/100, Curious (level 2 of 5), down 10 in 24 hours.**
 
 What moved it:
 
-- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+8)
-- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+7)
-- Older stories cooling off (-25)
+- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+7)
+- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+6)
+- Older stories cooling off (-23)
 
-Last 24 hours: 43 at 03:13 ET, 40 at 06:13 ET, 40 at 09:13 ET, 44 at 12:12 ET, 29 at 15:12 ET, 32 at 18:12 ET, 27 at 21:13 ET, 34 at 00:13 ET, 33 at 03:13 ET.
+Last 24 hours: 39 at 07:15 ET, 49 at 10:13 ET, 34 at 13:13 ET, 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
