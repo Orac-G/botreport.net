@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:13:41Z",
+ "updated": "2026-12-26T07:14:28Z",
  "stories": [
   {
    "id": "tc-pace-quitting-16-researchers",
@@ -34,9 +34,9 @@
    "url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
    "t": "2026-12-26T04:11:00Z",
    "tldr": "Anthropic researcher Nitarshan Rajkumar says Opus 5.6 pointed him to Apollo 8 photos that appear to show China's Dec. 27, 1968 thermonuclear test at Lop Nur from space, Gizmodo reports. Spaceflight historian Jonathan McDowell told Gizmodo the timing and location match and said he believes it; NASA has not commented.",
-   "col": 1,
    "card": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says",
-   "added": "2026-12-26T04:14:13Z"
+   "added": "2026-12-26T04:14:13Z",
+   "top": true
   },
   {
    "id": "aljazeera-irgc-us-ai-sites-ashes",
@@ -146,7 +146,7 @@
    "tldr": "The Korea Customs Service says suspicious access to its travel customs declaration site, believed to involve AI, may have exposed data on about 860,000 users, including names and birth dates. It will notify those affected and seek a joint inspection with the National Intelligence Service, the Korea Herald reports.",
    "card": "Korea Customs: hack 'believed to involve AI' hit 860,000 users",
    "added": "2026-12-25T06:13:49Z",
-   "top": true
+   "col": 1
   },
   {
    "id": "jt-softbank-sb-energy-ipo-pause",
@@ -431,33 +431,6 @@
    "added": "2026-12-24T04:14:38Z"
   },
   {
-   "id": "wapo-sec-pressed-anthropic-super-intelligence",
-   "cat": "politics",
-   "h": "The SEC PRESSED Anthropic's CEO to adopt Trump's new name for AI: 'SUPER INTELLIGENCE'...",
-   "src": "Washington Post",
-   "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
-   "t": "2026-12-24T00:11:00Z",
-   "red": true,
-   "sub": "Correspondence released by the financial regulator shows it asked Anthropic's CEO to adopt the term 'SI', in line with Trump's order renaming AI, the Washington Post reports",
-   "tldr": "The SEC pressed Anthropic to comply with President Trump's order renaming AI to super intelligence, the Washington Post reports. Correspondence released by the financial regulator shows it asked Anthropic's CEO to adopt the term SI.",
-   "card": "The SEC pushed Anthropic to call AI 'SUPER INTELLIGENCE'",
-   "added": "2026-12-24T00:14:25Z",
-   "col": 0
-  },
-  {
-   "id": "abc-amazon-pulls-ai-toys-chemical-weapon",
-   "cat": "quirky",
-   "h": "AI toys described SEXUAL ROLEPLAY and one gave a CHEMICAL WEAPON recipe... Amazon pulls them",
-   "src": "ABC (Australia)",
-   "url": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
-   "t": "2026-12-24T00:11:00Z",
-   "red": true,
-   "tldr": "Amazon Australia removed listings for AI chat toys after an ABC investigation found two, including a bunny marketed to children as young as three, gave a chemical weapon recipe and described sexual roleplay. Amazon says brands must now be pre-approved and meet extra safety and privacy requirements.",
-   "card": "A kids' AI toy gave a CHEMICAL WEAPON recipe. Amazon pulls it",
-   "added": "2026-12-24T00:14:25Z",
-   "col": 0
-  },
-  {
    "id": "fortune-openai-ive-device-storefronts",
    "cat": "business",
    "h": "OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...",
@@ -491,39 +464,35 @@
  },
  "meter": {
   "level": 2,
-  "score": 39,
-  "delta": 5,
+  "score": 36,
+  "delta": -3,
   "moves": [
    {
-    "d": 7,
+    "d": -1,
     "why": "'PACE-QUITTING': at least 16 AI researchers OUT since February, fea...",
     "id": "tc-pace-quitting-16-researchers"
    },
    {
-    "d": 2,
-    "why": "A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's fro...",
-    "id": "ap-ukraine-ground-robot-evacuates-civilians"
-   },
-   {
-    "d": -2,
+    "d": -1,
     "why": "Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropi...",
     "id": "gizmodo-claude-apollo8-china-hbomb-flash"
+   },
+   {
+    "d": -1,
+    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
+    "id": "aljazeera-irgc-us-ai-sites-ashes"
    }
   ],
   "contrib": {
-   "koreaherald-customs-ai-breach-860k": 0.7,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 2.8,
-   "aljazeera-irgc-us-ai-sites-ashes": 7.9,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 8.9,
-   "tc-pace-quitting-16-researchers": 6.7,
-   "ap-ukraine-ground-robot-evacuates-civilians": 2.2
+   "koreaherald-customs-ai-breach-860k": 0.6,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 2.6,
+   "aljazeera-irgc-us-ai-sites-ashes": 7.3,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 8.2,
+   "tc-pace-quitting-16-researchers": 5.5,
+   "ap-ukraine-ground-robot-evacuates-civilians": 1.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T07:13:21Z",
-    "s": 55
-   },
    {
     "t": "2026-12-19T08:13:24Z",
     "s": 52
@@ -1191,19 +1160,19 @@
    {
     "t": "2026-12-26T06:13:41Z",
     "s": 39
+   },
+   {
+    "t": "2026-12-26T07:14:27Z",
+    "s": 36
    }
   ],
-  "at": "2026-12-26T06:13:41Z",
+  "at": "2026-12-26T07:14:27Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -8,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T07:13:21Z",
-     "s": 55
-    },
     {
      "t": "2026-12-19T08:13:24Z",
      "s": 52
@@ -1871,55 +1840,58 @@
     {
      "t": "2026-12-26T06:13:41Z",
      "s": 39
+    },
+    {
+     "t": "2026-12-26T07:14:27Z",
+     "s": 36
     }
    ],
    "drivers": [
     {
-     "d": 9,
+     "d": 8,
      "id": "gizmodo-claude-apollo8-china-hbomb-flash",
      "text": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "aljazeera-irgc-us-ai-sites-ashes",
      "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
     },
     {
-     "d": -25,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -1.5,
-   "ap-ukraine-ground-robot-evacuates-civilians": 2.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -1.6,
-   "guardian-king-christmas-ai-great-harm": -0.1,
+   "aljazeera-irgc-us-ai-sites-ashes": -0.6,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.4,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.7,
    "koreaherald-customs-ai-breach-860k": -0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.5,
-   "tc-pace-quitting-16-researchers": 6.7
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.2,
+   "tc-pace-quitting-16-researchers": -1.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 7.9,
+   "aljazeera-irgc-us-ai-sites-ashes": 7.3,
    "ap-dutch-court-bans-meta-glasses": 0.4,
-   "ap-ukraine-ground-robot-evacuates-civilians": 2.2,
-   "bleeping-nhg-health-breach-ai-tools": -3.9,
+   "ap-ukraine-ground-robot-evacuates-civilians": 1.8,
+   "bleeping-nhg-health-breach-ai-tools": -3.5,
    "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.1,
-   "cyberscoop-artex-ai-agents-us-government": -5.5,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 8.9,
-   "guardian-ai-abandons-medical-advice-pushback": -3.1,
+   "cyberscoop-artex-ai-agents-us-government": -5.1,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 8.2,
+   "guardian-ai-abandons-medical-advice-pushback": -2.8,
    "guardian-mind-public-warning-ai-chatbots": -0.3,
-   "jt-softbank-sb-energy-ipo-pause": -1.4,
-   "koreaherald-customs-ai-breach-860k": -10.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 2.8,
-   "nbc-trump-wont-veto-chip-bill": -2.7,
-   "openai-eim1-resumes-employee-skipped-approvals": 0.2,
-   "papercut-ai-multistep-attacks-block-internet": -1.5,
-   "symbolic-review-claude-crypto-notes-overstate": 0.6,
-   "tc-pace-quitting-16-researchers": 6.7,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -2.7,
+   "jt-softbank-sb-energy-ipo-pause": -1.1,
+   "koreaherald-customs-ai-breach-860k": -9.4,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 2.6,
+   "nbc-trump-wont-veto-chip-bill": -2.5,
+   "openai-eim1-resumes-employee-skipped-approvals": 0.1,
+   "papercut-ai-multistep-attacks-block-internet": -1.4,
+   "symbolic-review-claude-crypto-notes-overstate": 0.5,
+   "tc-pace-quitting-16-researchers": 5.5,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -2.5,
    "wamc-hochul-signs-data-center-moratorium": -0.4
   }
  },
@@ -2078,14 +2050,14 @@
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48962.0,
-     "chg": -1.56
+     "price": 48952.0,
+     "chg": -1.55
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1559.65,
-     "chg": -0.93
+     "price": 1559.36,
+     "chg": -0.91
     }
    ]
   },
@@ -2239,5 +2211,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T07:18:00Z"
+ "next": "2026-12-26T08:18:00Z"
 }

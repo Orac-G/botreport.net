@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,20 +10,20 @@ Updated Saturday, December 26, 2026, 01:13 ET. Every headline links to the origi
 
 ## Top stories
 
+- [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
 - [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
 - [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
 - [ByteDance's former AI chief Wu Yonghui has LEFT... and is NOW IN THE US, SCMP's source says](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) (SCMP)
-- [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
 
 ## All stories (newest first)
 
 - ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 - [A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...](https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village) (AP via The Korea Times)
-- [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
 - [The KING'S Christmas message: new technologies could do 'TREMENDOUS GOOD and also GREAT HARM'...](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (The Guardian · Corrected: Our headline said the King described AI as able to do 'tremendous good and also great harm'; he said it of new technologies and did not name AI in the speech.)
 - [Zvi Mowshowitz: METR at Anthropic: The Control Report](https://thezvi.substack.com/p/metr-at-anthropic-the-control-report) (Zvi Mowshowitz · Opinion)
 - [Jassy WATCHED Amazon's $45 MILLION Altman film... then discussed DUMPING it, WSJ says](https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672) (Wall Street Journal)
 - [Pope Leo's CHRISTMAS homily warns AI's challenges are 'INCREASINGLY COMPLEX AND URGENT'...](https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324) (AP via ABC News)
+- [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
 - [SoftBank PAUSES the SB Energy IPO behind Son's $500 BILLION data-centre bet, Japan Times reports](https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/) (The Japan Times)
 - [Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill) (WAMC via WRVO)
 - [Hackers may have used AI TOOLS on Singapore's NHG Health, minister indicates... 1.1 MILLION people hit](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) (BleepingComputer)
@@ -46,8 +46,6 @@ Updated Saturday, December 26, 2026, 01:13 ET. Every headline links to the origi
 - [Singapore will bring CRIMINAL CHARGES against Megaspeed, the firm at the centre of the NVIDIA chip-smuggling scandal...](https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe) (Bloomberg)
 - [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
 - [OpenAI job ads describe 'STOREFRONTS' to demo and sell its secret Jony Ive gadget...](https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/) (Fortune)
-- [The SEC PRESSED Anthropic's CEO to adopt Trump's new name for AI: 'SUPER INTELLIGENCE'...](https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/) (Washington Post)
-- [AI toys described SEXUAL ROLEPLAY and one gave a CHEMICAL WEAPON recipe... Amazon pulls them](https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202) (ABC (Australia))
 
 ## Quote of the Day
 
@@ -56,15 +54,15 @@ Updated Saturday, December 26, 2026, 01:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **39/100, Curious (level 2 of 5), down 8 in 24 hours.**
+How Sci-Fi is Today? **36/100, Curious (level 2 of 5), down 9 in 24 hours.**
 
 What moved it:
 
-- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+9)
-- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+8)
-- Older stories cooling off (-25)
+- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+8)
+- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+7)
+- Older stories cooling off (-24)
 
-Last 24 hours: 41 at 04:12 ET, 39 at 07:15 ET, 49 at 10:13 ET, 34 at 13:13 ET, 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET, 39 at 01:13 ET.
+Last 24 hours: 40 at 05:13 ET, 42 at 08:13 ET, 46 at 11:13 ET, 31 at 14:14 ET, 33 at 17:12 ET, 29 at 20:12 ET, 36 at 23:13 ET, 36 at 02:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
