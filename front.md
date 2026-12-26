@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Saturday, December 26, 2026, 04:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745) (Gizmodo)
 - ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 - [A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...](https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village) (AP via The Korea Times)
 - [The KING'S Christmas message: new technologies could do 'TREMENDOUS GOOD and also GREAT HARM'...](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (The Guardian · Corrected: Our headline said the King described AI as able to do 'tremendous good and also great harm'; he said it of new technologies and did not name AI in the speech.)
@@ -44,7 +45,6 @@ Updated Saturday, December 26, 2026, 04:13 ET. Every headline links to the origi
 - [SK hynix will pour $10 BILLION of its AI memory windfall into a fund betting on AI and chip companies](https://www.koreaherald.com/article/10979378) (The Korea Herald)
 - [A Japanese firm tells staff they may now do only THREE THINGS at work... EVERYTHING ELSE goes to AI](https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12) (Business Insider)
 - [Singapore will bring CRIMINAL CHARGES against Megaspeed, the firm at the centre of the NVIDIA chip-smuggling scandal...](https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe) (Bloomberg)
-- [OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
 
 ## Quote of the Day
 
@@ -53,15 +53,15 @@ Updated Saturday, December 26, 2026, 04:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **31/100, Curious (level 2 of 5), down 10 in 24 hours.**
+How Sci-Fi is Today? **38/100, Curious (level 2 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+7)
-- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+6)
-- Older stories cooling off (-23)
+- Claude cut protein data over biosafety, Stanford scientist says (+11)
+- Claude spots an H-bomb flash in Apollo 8 photos, researcher says (+6)
+- Older stories cooling off (-19)
 
-Last 24 hours: 39 at 07:15 ET, 49 at 10:13 ET, 34 at 13:13 ET, 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET.
+Last 24 hours: 40 at 05:13 ET, 42 at 08:13 ET, 46 at 11:13 ET, 31 at 14:14 ET, 33 at 17:12 ET, 29 at 20:12 ET, 36 at 23:13 ET, 36 at 02:14 ET, 38 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

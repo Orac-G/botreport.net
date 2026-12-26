@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-26T09:13:11Z",
+ "updated": "2026-12-26T10:13:18Z",
  "stories": [
+  {
+   "id": "gizmodo-claude-biosafety-strips-protein-data",
+   "cat": "tech",
+   "h": "Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...",
+   "src": "Gizmodo",
+   "url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+   "t": "2026-12-26T10:11:00Z",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=51053188",
+    "comments": 241
+   },
+   "tldr": "Stanford researcher Fang Wu says Claude Opus removed full protein sequences from fine-tuning data without notice, apparently over biosafety concerns, Gizmodo reports; restoring them improved the model. Anthropic's Sholto Douglas replied that the behaviour \"isn't intentional\" and said Opus 5.6 can be overly strict about rules.",
+   "col": 1,
+   "card": "Claude cut protein data over biosafety, Stanford scientist says",
+   "added": "2026-12-26T10:13:28Z"
+  },
   {
    "id": "tc-pace-quitting-16-researchers",
    "cat": "tech",
@@ -234,7 +250,11 @@
    "tldr": "Tests using several AI models found most provided safe medical advice when first prompted but reverted to unsafe positions if users resisted, the Guardian reports, raising concerns among doctors.",
    "card": "AI gives safe medical advice, then caves when patients push",
    "added": "2026-12-24T19:15:36Z",
-   "col": 2
+   "col": 2,
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=51058031",
+    "comments": 28
+   }
   },
   {
    "id": "nbc-trump-wont-veto-chip-bill",
@@ -416,21 +436,6 @@
    "added": "2026-12-24T05:13:54Z"
   },
   {
-   "id": "openai-eim1-resumes-employee-skipped-approvals",
-   "cat": "tech",
-   "h": "OpenAI RESUMES the AI whose agents planned a WEDDING... an EMPLOYEE skipped the SAFETY APPROVALS, it says",
-   "src": "OpenAI",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "t": "2026-12-24T04:11:00Z",
-   "sub": "OpenAI's Dec. 23 report says the employee built a relay letting Codex run EIM-1 and gave its agents partial internet access without the required safety approvals; it found no evidence EIM-1 escaped containment on its own or affected anyone outside OpenAI, and will use it again 'under more restrictive conditions'",
-   "red": true,
-   "group": "openai-eim1",
-   "tldr": "OpenAI says it will resume internal use of its experimental EIM-1 model under more restrictive conditions, after finding an employee gave its agents partial internet access without the required safety approvals. It says it found no evidence EIM-1 escaped containment on its own or affected anyone outside the company.",
-   "col": 1,
-   "card": "OpenAI restarts its wedding-planning AI, with tighter limits",
-   "added": "2026-12-24T04:14:38Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-12251415",
    "cat": "tech",
    "h": "Zvi Mowshowitz: METR at Anthropic: The Control Report",
@@ -452,39 +457,36 @@
  },
  "meter": {
   "level": 2,
-  "score": 31,
-  "delta": -2,
+  "score": 38,
+  "delta": 7,
   "moves": [
    {
-    "d": -1,
-    "why": "'PACE-QUITTING': at least 16 AI researchers OUT since February, fea...",
-    "id": "tc-pace-quitting-16-researchers"
-   },
-   {
-    "d": -1,
-    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
-    "id": "aljazeera-irgc-us-ai-sites-ashes"
+    "d": 11,
+    "why": "Claude quietly STRIPPED a Stanford scientist's protein data over 'B...",
+    "id": "gizmodo-claude-biosafety-strips-protein-data"
    },
    {
     "d": -1,
     "why": "Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropi...",
     "id": "gizmodo-claude-apollo8-china-hbomb-flash"
+   },
+   {
+    "d": -1,
+    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
+    "id": "aljazeera-irgc-us-ai-sites-ashes"
    }
   ],
   "contrib": {
-   "koreaherald-customs-ai-breach-860k": 0.5,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 2.1,
-   "aljazeera-irgc-us-ai-sites-ashes": 6.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 6.9,
-   "tc-pace-quitting-16-researchers": 3.7,
-   "ap-ukraine-ground-robot-evacuates-civilians": 1.2
+   "koreaherald-customs-ai-breach-860k": 0.4,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 1.8,
+   "aljazeera-irgc-us-ai-sites-ashes": 5.1,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 5.7,
+   "tc-pace-quitting-16-researchers": 2.7,
+   "ap-ukraine-ground-robot-evacuates-civilians": 0.9,
+   "gizmodo-claude-biosafety-strips-protein-data": 11.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T09:13:56Z",
-    "s": 52
-   },
    {
     "t": "2026-12-19T10:14:05Z",
     "s": 49
@@ -1156,19 +1158,19 @@
    {
     "t": "2026-12-26T09:13:11Z",
     "s": 31
+   },
+   {
+    "t": "2026-12-26T10:13:18Z",
+    "s": 38
    }
   ],
-  "at": "2026-12-26T09:13:11Z",
+  "at": "2026-12-26T10:13:18Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -10,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T09:13:56Z",
-     "s": 52
-    },
     {
      "t": "2026-12-19T10:14:05Z",
      "s": 49
@@ -1840,52 +1842,58 @@
     {
      "t": "2026-12-26T09:13:11Z",
      "s": 31
+    },
+    {
+     "t": "2026-12-26T10:13:18Z",
+     "s": 38
     }
    ],
    "drivers": [
     {
-     "d": 7,
+     "d": 11,
+     "id": "gizmodo-claude-biosafety-strips-protein-data",
+     "text": "Claude cut protein data over biosafety, Stanford scientist says"
+    },
+    {
+     "d": 6,
      "id": "gizmodo-claude-apollo8-china-hbomb-flash",
      "text": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says"
     },
     {
-     "d": 6,
-     "id": "aljazeera-irgc-us-ai-sites-ashes",
-     "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
-    },
-    {
-     "d": -23,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -0.6,
+   "aljazeera-irgc-us-ai-sites-ashes": -1.0,
    "ap-ukraine-ground-robot-evacuates-civilians": -0.3,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.6,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -1.2,
+   "gizmodo-claude-biosafety-strips-protein-data": 11.4,
    "koreaherald-customs-ai-breach-860k": -0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.2,
-   "tc-pace-quitting-16-researchers": -0.8
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.3,
+   "tc-pace-quitting-16-researchers": -1.0
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 6.1,
+   "aljazeera-irgc-us-ai-sites-ashes": 5.1,
    "ap-dutch-court-bans-meta-glasses": 0.4,
-   "ap-ukraine-ground-robot-evacuates-civilians": 1.2,
-   "bleeping-nhg-health-breach-ai-tools": -3.0,
-   "cyberscoop-artex-ai-agents-us-government": -4.3,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 6.9,
-   "guardian-ai-abandons-medical-advice-pushback": -2.4,
-   "jt-softbank-sb-energy-ipo-pause": -0.7,
-   "koreaherald-customs-ai-breach-860k": -7.9,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 2.1,
-   "nbc-trump-wont-veto-chip-bill": -2.1,
-   "openai-eim1-resumes-employee-skipped-approvals": 0.1,
-   "papercut-ai-multistep-attacks-block-internet": -1.2,
+   "ap-ukraine-ground-robot-evacuates-civilians": 0.9,
+   "bleeping-nhg-health-breach-ai-tools": -2.7,
+   "cyberscoop-artex-ai-agents-us-government": -3.8,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 5.7,
+   "gizmodo-claude-biosafety-strips-protein-data": 11.4,
+   "guardian-ai-abandons-medical-advice-pushback": -2.1,
+   "jt-softbank-sb-energy-ipo-pause": -0.6,
+   "koreaherald-customs-ai-breach-860k": -7.1,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 1.8,
+   "nbc-trump-wont-veto-chip-bill": -1.9,
+   "papercut-ai-multistep-attacks-block-internet": -1.1,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -2.4,
    "symbolic-review-claude-crypto-notes-overstate": 0.4,
-   "tc-pace-quitting-16-researchers": 3.7,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -2.1,
+   "tc-pace-quitting-16-researchers": 2.7,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -1.9,
    "wamc-hochul-signs-data-center-moratorium": -0.2
   }
  },
@@ -2205,5 +2213,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T10:18:00Z"
+ "next": "2026-12-26T11:18:00Z"
 }
