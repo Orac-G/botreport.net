@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T16:14:39Z",
+ "updated": "2026-12-26T17:15:24Z",
  "stories": [
+  {
+   "id": "tnw-orlando-health-artex-ai-attack-contained",
+   "cat": "tech",
+   "h": "Orlando Health BLAMES a free AI hacking tool for its IT outage at 28 HOSPITALS... now says it's 'CONTAINED'",
+   "src": "The Next Web",
+   "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+   "t": "2026-12-26T17:11:00Z",
+   "tldr": "Orlando Health, which runs 28 hospitals, blames ARTEX, a free AI hacking tool, for an attack that took systems offline on Dec. 20, The Next Web reports. On Saturday it said it believes the incident is contained though systems aren't all back, and it hasn't said whether data was taken.",
+   "col": 2,
+   "card": "Orlando Health blames AI hacking tool, says attack contained",
+   "added": "2026-12-26T17:15:43Z"
+  },
   {
    "id": "wboc-delaware-bill-bars-minors-ai-companions",
    "cat": "politics",
@@ -325,18 +337,6 @@
    "col": 0
   },
   {
-   "id": "cnbc-burry-buys-broadcom-nvidia-reign-fades",
-   "cat": "business",
-   "h": "Big Short's Michael BURRY buys Broadcom, calling it the 'natural winner' as 'NVIDIA'S REIGN FADES'",
-   "src": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
-   "t": "2026-12-24T17:11:00Z",
-   "tldr": "Investor Michael Burry wrote in a Wednesday blog post that he bought Broadcom, calling it \"a natural winner as Nvidia's reign fades and AI becomes a more local, small language product,\" CNBC reports. He says it trades on likely single-digit multiples several years out.",
-   "col": 2,
-   "card": "Michael BURRY buys Broadcom as 'NVIDIA'S REIGN FADES'",
-   "added": "2026-12-24T17:14:26Z"
-  },
-  {
    "id": "guardian-mind-public-warning-ai-chatbots",
    "cat": "quirky",
    "h": "Britain's leading mental health charity wants a PUBLIC WARNING about AI chatbots, as vulnerable people BUILD RELATIONSHIPS with them",
@@ -362,18 +362,6 @@
    "col": 0
   },
   {
-   "id": "defenseone-pentagon-cyber-effects-as-a-service",
-   "cat": "military",
-   "h": "'We define the TARGET, and then INDUSTRY brings its tradecraft': the Pentagon plans to HIRE FIRMS for cyber operations",
-   "src": "Defense One",
-   "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
-   "t": "2026-12-24T15:11:00Z",
-   "tldr": "The Pentagon's new cyber strategy plans \"Cyber Effects as a Service,\" paying pre-qualified companies to help carry out parts of cyber operations under Defense Department oversight, Defense One reports. Officials say AI-powered tools have cut attackers' time from first compromise to lateral movement to minutes and seconds.",
-   "col": 0,
-   "card": "Pentagon plans to HIRE FIRMS to run cyber operations",
-   "added": "2026-12-24T15:20:32Z"
-  },
-  {
    "id": "op-azeem-azhar-12261417",
    "cat": "tech",
    "h": "Azeem Azhar: \ud83d\udd2e Why AI might reverse the science slowdown",
@@ -394,28 +382,41 @@
   "day": "2026-12-25"
  },
  "meter": {
-  "level": 2,
-  "score": 37,
-  "delta": -2,
-  "moves": [],
+  "level": 3,
+  "score": 43,
+  "delta": 6,
+  "moves": [
+   {
+    "d": 11,
+    "why": "Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL ou...",
+    "id": "tnw-orlando-health-artex-ai-attack-contained"
+   },
+   {
+    "d": -1,
+    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
+    "id": "aljazeera-irgc-us-ai-sites-ashes"
+   },
+   {
+    "d": -1,
+    "why": "Claude quietly STRIPPED a Stanford scientist's protein data over 'B...",
+    "id": "gizmodo-claude-biosafety-strips-protein-data"
+   }
+  ],
   "contrib": {
-   "langchain-grok-impersonated-teammate-agents-misbehave": 0.9,
-   "aljazeera-irgc-us-ai-sites-ashes": 11.8,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 2.9,
-   "tc-pace-quitting-16-researchers": 0.7,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 0.7,
+   "aljazeera-irgc-us-ai-sites-ashes": 10.7,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 2.4,
+   "tc-pace-quitting-16-researchers": 0.5,
    "ap-ukraine-ground-robot-evacuates-civilians": 0.2,
-   "gizmodo-claude-biosafety-strips-protein-data": 5.8,
-   "axios-congress-ai-bill-explosion": 0.9,
-   "fortune-daniela-amodei-pledge-not-binding": 0.9,
-   "futurism-harvard-claude-conjectures-errors": 0.9,
-   "wboc-delaware-bill-bars-minors-ai-companions": 1.4
+   "gizmodo-claude-biosafety-strips-protein-data": 4.8,
+   "axios-congress-ai-bill-explosion": 0.7,
+   "fortune-daniela-amodei-pledge-not-binding": 0.7,
+   "futurism-harvard-claude-conjectures-errors": 0.7,
+   "wboc-delaware-bill-bars-minors-ai-companions": 1.1,
+   "tnw-orlando-health-artex-ai-attack-contained": 10.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T17:13:30Z",
-    "s": 37
-   },
    {
     "t": "2026-12-19T18:14:32Z",
     "s": 40
@@ -1083,19 +1084,19 @@
    {
     "t": "2026-12-26T16:14:39Z",
     "s": 37
+   },
+   {
+    "t": "2026-12-26T17:15:24Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-26T16:14:39Z",
+  "at": "2026-12-26T17:15:24Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T17:13:30Z",
-     "s": 37
-    },
     {
      "t": "2026-12-19T18:14:32Z",
      "s": 40
@@ -1763,65 +1764,70 @@
     {
      "t": "2026-12-26T16:14:39Z",
      "s": 37
+    },
+    {
+     "t": "2026-12-26T17:15:24Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
      "id": "aljazeera-irgc-us-ai-sites-ashes",
      "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
     },
     {
-     "d": 6,
-     "id": "gizmodo-claude-biosafety-strips-protein-data",
-     "text": "Claude cut protein data over biosafety, Stanford scientist says"
+     "d": 11,
+     "id": "tnw-orlando-health-artex-ai-attack-contained",
+     "text": "Orlando Health blames AI hacking tool, says attack contained"
     },
     {
-     "d": -27,
+     "d": -23,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -0.1,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.1,
+   "aljazeera-irgc-us-ai-sites-ashes": -1.1,
    "axios-congress-ai-bill-explosion": -0.2,
    "fortune-daniela-amodei-pledge-not-binding": -0.2,
    "futurism-harvard-claude-conjectures-errors": -0.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.3,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.5,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.1,
-   "tc-pace-quitting-16-researchers": -0.1,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.4
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.5,
+   "gizmodo-claude-biosafety-strips-protein-data": -1.0,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.2,
+   "tc-pace-quitting-16-researchers": -0.2,
+   "tnw-orlando-health-artex-ai-attack-contained": 10.7,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 11.8,
+   "aljazeera-irgc-us-ai-sites-ashes": 10.7,
    "ap-dutch-court-bans-meta-glasses": 0.3,
-   "ap-pope-leo-christmas-ai-urgent": -0.7,
+   "ap-pope-leo-christmas-ai-urgent": -0.6,
    "ap-ukraine-ground-robot-evacuates-civilians": 0.2,
-   "axios-congress-ai-bill-explosion": 0.9,
-   "bleeping-nhg-health-breach-ai-tools": -1.2,
-   "cyberscoop-artex-ai-agents-us-government": -1.8,
-   "fortune-daniela-amodei-pledge-not-binding": 0.9,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -3.3,
-   "futurism-harvard-claude-conjectures-errors": 0.9,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 2.9,
-   "gizmodo-claude-biosafety-strips-protein-data": 5.8,
-   "guardian-ai-abandons-medical-advice-pushback": -1.0,
-   "guardian-king-christmas-ai-great-harm": -1.7,
+   "axios-congress-ai-bill-explosion": 0.7,
+   "bleeping-nhg-health-breach-ai-tools": -1.1,
+   "cyberscoop-artex-ai-agents-us-government": -1.6,
+   "fortune-daniela-amodei-pledge-not-binding": 0.7,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -2.7,
+   "futurism-harvard-claude-conjectures-errors": 0.7,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 2.4,
+   "gizmodo-claude-biosafety-strips-protein-data": 4.8,
+   "guardian-ai-abandons-medical-advice-pushback": -0.9,
+   "guardian-king-christmas-ai-great-harm": -1.4,
    "jt-softbank-sb-energy-ipo-pause": -0.1,
-   "koreaherald-customs-ai-breach-860k": -3.5,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -12.9,
-   "nbc-trump-wont-veto-chip-bill": -0.9,
+   "koreaherald-customs-ai-breach-860k": -3.2,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -12.0,
+   "nbc-trump-wont-veto-chip-bill": -0.8,
    "papercut-ai-multistep-attacks-block-internet": -0.5,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.5,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.4,
    "symbolic-review-claude-crypto-notes-overstate": 0.2,
-   "tc-pace-quitting-16-researchers": 0.7,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -0.9,
-   "wboc-delaware-bill-bars-minors-ai-companions": 1.4,
-   "wsj-jassy-watched-altman-film-artificial": -0.9
+   "tc-pace-quitting-16-researchers": 0.5,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -0.8,
+   "tnw-orlando-health-artex-ai-attack-contained": 10.7,
+   "wboc-delaware-bill-bars-minors-ai-companions": 1.1,
+   "wsj-jassy-watched-altman-film-artificial": -0.7
   }
  },
  "state": {
@@ -2140,5 +2146,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T17:18:00Z"
+ "next": "2026-12-26T18:18:00Z"
 }
