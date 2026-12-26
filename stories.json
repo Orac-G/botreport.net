@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-26T05:13:40Z",
+ "updated": "2026-12-26T06:13:41Z",
  "stories": [
+  {
+   "id": "tc-pace-quitting-16-researchers",
+   "cat": "tech",
+   "h": "'PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...",
+   "src": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+   "t": "2026-12-26T06:11:00Z",
+   "label": "Analysis",
+   "tldr": "TechCrunch counts at least 16 researchers and engineers who have quit or been pushed out of OpenAI, Anthropic and Google DeepMind since February, many saying AI is advancing faster than humans can control it. Several joined the safety auditor METR or work on legislation; TechCrunch expects more in 2027.",
+   "card": "'Pace-quitting': 16 AI researchers out, fearing it's too fast",
+   "col": 1,
+   "added": "2026-12-26T06:13:54Z"
+  },
+  {
+   "id": "ap-ukraine-ground-robot-evacuates-civilians",
+   "cat": "military",
+   "h": "A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...",
+   "src": "AP via The Korea Times",
+   "url": "https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village",
+   "t": "2026-12-26T06:11:00Z",
+   "tldr": "Ukrainian soldiers used two remote-controlled ground robots the size of golf carts to evacuate four civilians, including 88-year-old Nina Posunko, from a front-line village in the Kharkiv region on Christmas Eve, AP reports. One robot carried the people, the other their belongings.",
+   "card": "A remote-controlled robot rescues an 88-year-old from the front",
+   "col": 1,
+   "added": "2026-12-26T06:13:54Z"
+  },
   {
    "id": "gizmodo-claude-apollo8-china-hbomb-flash",
    "cat": "tech",
@@ -445,49 +470,6 @@
    "added": "2026-12-24T03:14:07Z"
   },
   {
-   "id": "tc-altman-federal-agency-capability-limits",
-   "cat": "politics",
-   "h": "Sam Altman wants a FEDERAL AGENCY that could CAP how smart AI gets relative to HUMANS...",
-   "src": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "t": "2026-12-23T23:11:00Z",
-   "red": true,
-   "tldr": "OpenAI CEO Sam Altman called on X for a federal agency covering only the most capable labs and systems that could cause catastrophic harm, with capability limits and safety-case requirements, TechCrunch reports. He said limits on AI intelligence relative to people 'can go up over time as human capability increases.'",
-   "card": "Altman wants an agency that could CAP how smart AI gets",
-   "added": "2026-12-23T23:13:55Z",
-   "col": 1
-  },
-  {
-   "id": "anthropic-card-filtered-negative-pretraining",
-   "cat": "tech",
-   "h": "Claude's system card: Anthropic FILTERED training text framing it in 'NEGATIVE' terms... a researcher says criticism wasn't the target",
-   "src": "Anthropic",
-   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
-   "t": "2026-12-23T21:11:00Z",
-   "tldr": "Anthropic's Dec. 21 Claude Opus 5.6 system card says it filtered 'content that could turn Claude against Anthropic', framing it in 'negative, resentful, or adversarial terms', from pretraining, removing some model-welfare criticism. Anthropic researcher Samuel Marks said on X the intent was not to filter human-written criticism.",
-   "card": "Anthropic filtered 'negative' text about itself from Claude",
-   "col": 1,
-   "added": "2026-12-23T21:14:44Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=51023360",
-    "comments": 29
-   }
-  },
-  {
-   "id": "sciam-anthropic-222-crypto-papers-new-era",
-   "cat": "tech",
-   "h": "'A NEW ERA': a UCLA cryptographer hails Claude's 222 papers... Anthropic claims code OBFUSCATION from just ONE problem",
-   "src": "Scientific American",
-   "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/",
-   "t": "2026-12-23T18:11:00Z",
-   "label": "Preprint",
-   "group": "anthropic-research-block",
-   "tldr": "Anthropic posted 222 unpolished cryptography manuscripts credited only to Claude, including a claimed construction of indistinguishability obfuscation from one well-understood problem, Scientific American reports. UCLA's Amit Sahai calls it \"amazingly good news for postquantum, post-AI cryptography\"; the article reports no independent verification of the results.",
-   "col": 2,
-   "card": "Claude's 222 crypto papers: 'a new era', says a UCLA expert",
-   "added": "2026-12-23T18:20:12Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-12251415",
    "cat": "tech",
    "h": "Zvi Mowshowitz: METR at Anthropic: The Control Report",
@@ -509,33 +491,35 @@
  },
  "meter": {
   "level": 2,
-  "score": 34,
-  "delta": -2,
+  "score": 39,
+  "delta": 5,
   "moves": [
    {
-    "d": -1,
-    "why": "Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropi...",
-    "id": "gizmodo-claude-apollo8-china-hbomb-flash"
+    "d": 7,
+    "why": "'PACE-QUITTING': at least 16 AI researchers OUT since February, fea...",
+    "id": "tc-pace-quitting-16-researchers"
    },
    {
-    "d": -1,
-    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
-    "id": "aljazeera-irgc-us-ai-sites-ashes"
+    "d": 2,
+    "why": "A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's fro...",
+    "id": "ap-ukraine-ground-robot-evacuates-civilians"
+   },
+   {
+    "d": -2,
+    "why": "Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropi...",
+    "id": "gizmodo-claude-apollo8-china-hbomb-flash"
    }
   ],
   "contrib": {
-   "koreaherald-customs-ai-breach-860k": 0.8,
-   "guardian-king-christmas-ai-great-harm": 0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 3.3,
-   "aljazeera-irgc-us-ai-sites-ashes": 9.4,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 10.5
+   "koreaherald-customs-ai-breach-860k": 0.7,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 2.8,
+   "aljazeera-irgc-us-ai-sites-ashes": 7.9,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 8.9,
+   "tc-pace-quitting-16-researchers": 6.7,
+   "ap-ukraine-ground-robot-evacuates-civilians": 2.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T06:13:27Z",
-    "s": 59
-   },
    {
     "t": "2026-12-19T07:13:21Z",
     "s": 55
@@ -1203,19 +1187,19 @@
    {
     "t": "2026-12-26T05:13:40Z",
     "s": 34
+   },
+   {
+    "t": "2026-12-26T06:13:41Z",
+    "s": 39
    }
   ],
-  "at": "2026-12-26T05:13:40Z",
+  "at": "2026-12-26T06:13:41Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -8,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T06:13:27Z",
-     "s": 59
-    },
     {
      "t": "2026-12-19T07:13:21Z",
      "s": 55
@@ -1883,54 +1867,60 @@
     {
      "t": "2026-12-26T05:13:40Z",
      "s": 34
+    },
+    {
+     "t": "2026-12-26T06:13:41Z",
+     "s": 39
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 9,
      "id": "gizmodo-claude-apollo8-china-hbomb-flash",
      "text": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says"
     },
     {
-     "d": 9,
+     "d": 8,
      "id": "aljazeera-irgc-us-ai-sites-ashes",
      "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
     },
     {
-     "d": -28,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -0.9,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -1.0,
+   "aljazeera-irgc-us-ai-sites-ashes": -1.5,
+   "ap-ukraine-ground-robot-evacuates-civilians": 2.2,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -1.6,
+   "guardian-king-christmas-ai-great-harm": -0.1,
    "koreaherald-customs-ai-breach-860k": -0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.3
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.5,
+   "tc-pace-quitting-16-researchers": 6.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-amazon-pulls-ai-toys-chemical-weapon": -0.4,
-   "aljazeera-irgc-us-ai-sites-ashes": 9.4,
+   "aljazeera-irgc-us-ai-sites-ashes": 7.9,
    "ap-dutch-court-bans-meta-glasses": 0.4,
-   "bleeping-nhg-health-breach-ai-tools": -4.6,
+   "ap-ukraine-ground-robot-evacuates-civilians": 2.2,
+   "bleeping-nhg-health-breach-ai-tools": -3.9,
    "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.1,
-   "cyberscoop-artex-ai-agents-us-government": -6.6,
-   "defenseone-pentagon-cyber-effects-as-a-service": -0.3,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 10.5,
-   "guardian-ai-abandons-medical-advice-pushback": -3.7,
-   "guardian-king-christmas-ai-great-harm": 0.1,
-   "guardian-mind-public-warning-ai-chatbots": -0.4,
-   "jt-softbank-sb-energy-ipo-pause": -1.8,
-   "koreaherald-customs-ai-breach-860k": 0.8,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 3.3,
-   "nbc-trump-wont-veto-chip-bill": -3.3,
+   "cyberscoop-artex-ai-agents-us-government": -5.5,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 8.9,
+   "guardian-ai-abandons-medical-advice-pushback": -3.1,
+   "guardian-mind-public-warning-ai-chatbots": -0.3,
+   "jt-softbank-sb-energy-ipo-pause": -1.4,
+   "koreaherald-customs-ai-breach-860k": -10.2,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 2.8,
+   "nbc-trump-wont-veto-chip-bill": -2.7,
    "openai-eim1-resumes-employee-skipped-approvals": 0.2,
-   "papercut-ai-multistep-attacks-block-internet": -1.8,
+   "papercut-ai-multistep-attacks-block-internet": -1.5,
    "symbolic-review-claude-crypto-notes-overstate": 0.6,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -3.2,
-   "wamc-hochul-signs-data-center-moratorium": -0.6
+   "tc-pace-quitting-16-researchers": 6.7,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -2.7,
+   "wamc-hochul-signs-data-center-moratorium": -0.4
   }
  },
  "state": {
@@ -2081,21 +2071,21 @@
    ]
   },
   "crypto": {
-   "asOf": "23:15 ET",
+   "asOf": "01:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48898.0,
-     "chg": -0.8
+     "price": 48962.0,
+     "chg": -1.56
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1558.41,
-     "chg": -0.43
+     "price": 1559.65,
+     "chg": -0.93
     }
    ]
   },
@@ -2203,14 +2193,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "23:15 ET",
+   "asOf": "01:14 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 9,
-     "chg": 2,
+     "p": 8,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 72896
@@ -2249,5 +2239,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T06:18:00Z"
+ "next": "2026-12-26T07:18:00Z"
 }
