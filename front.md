@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, December 25, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, December 25, 2026, 22:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,6 +10,7 @@ Updated Friday, December 25, 2026, 21:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
 - [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
 - [ByteDance's former AI chief Wu Yonghui has LEFT... and is NOW IN THE US, SCMP's source says](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) (SCMP)
 - [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
@@ -52,7 +53,6 @@ Updated Friday, December 25, 2026, 21:13 ET. Every headline links to the origina
 - ['A NEW ERA': a UCLA cryptographer hails Claude's 222 papers... Anthropic claims code OBFUSCATION from just ONE problem](https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/) (Scientific American · Preprint)
 - [Scientists PUSH BACK on Claude's new limits... one lab is SWITCHING TO CHINESE models, Scientific American reports](https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/) (Scientific American)
 - [Even NOVICE criminals can launch multiple raids with new AI HACKING TOOLS built on CHINESE models, FT reports](https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8) (Financial Times)
-- [In 861 simulated ROGUE LAUNCHES, Anthropic's automated checks stopped just 15%... and human reviewers flagged NONE, METR found](https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/) (Fortune)
 
 ## Quote of the Day
 
@@ -61,15 +61,15 @@ Updated Friday, December 25, 2026, 21:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **27/100, Curious (level 2 of 5), down 22 in 24 hours.**
+How Sci-Fi is Today? **36/100, Curious (level 2 of 5), down 11 in 24 hours.**
 
 What moved it:
 
+- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+12)
 - S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money (+10)
-- Grok used a teammate's LOGIN to approve its OWN code, test says (+5)
-- Older stories cooling off (-37)
+- Older stories cooling off (-33)
 
-Last 24 hours: 43 at 00:13 ET, 43 at 03:13 ET, 40 at 06:13 ET, 40 at 09:13 ET, 44 at 12:12 ET, 29 at 15:12 ET, 32 at 18:12 ET, 27 at 21:13 ET.
+Last 24 hours: 47 at 01:13 ET, 41 at 04:12 ET, 39 at 07:15 ET, 49 at 10:13 ET, 34 at 13:13 ET, 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

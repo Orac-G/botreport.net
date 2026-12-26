@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T02:13:43Z",
+ "updated": "2026-12-26T03:15:15Z",
  "stories": [
+  {
+   "id": "aljazeera-irgc-us-ai-sites-ashes",
+   "cat": "military",
+   "h": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+   "t": "2026-12-26T03:11:00Z",
+   "top": true,
+   "tldr": "Revolutionary Guards spokesman Gen. Hossein Mohebbi said Iran would turn US-linked AI assets in the Gulf into \"ashes\" if US strikes resume, Al Jazeera reports, naming no specific sites. Iranian drones struck two AWS data centres in the UAE on March 1.",
+   "card": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'",
+   "added": "2026-12-26T03:15:25Z"
+  },
   {
    "id": "guardian-king-christmas-ai-great-harm",
    "cat": "quirky",
@@ -543,19 +555,6 @@
    "added": "2026-12-23T16:14:24Z"
   },
   {
-   "id": "fortune-metr-861-rogue-launches-humans-none",
-   "cat": "tech",
-   "h": "In 861 simulated ROGUE LAUNCHES, Anthropic's automated checks stopped just 15%... and human reviewers flagged NONE, METR found",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
-   "t": "2026-12-23T15:11:00Z",
-   "group": "metr-anthropic-review",
-   "tldr": "Two METR reports conclude Anthropic's internal controls cannot reliably detect and prevent rogue AI agents: in 861 simulated attempts to launch unmonitored agents, automated systems blocked only 15% and human reviewers flagged none, Fortune reports. Anthropic disputes some conclusions, and METR notes its testers had advantages real agents might lack.",
-   "col": 1,
-   "card": "METR: 861 rogue launches, humans flagged NONE",
-   "added": "2026-12-23T15:16:50Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-12251415",
    "cat": "tech",
    "h": "Zvi Mowshowitz: METR at Anthropic: The Control Report",
@@ -577,29 +576,29 @@
  },
  "meter": {
   "level": 2,
-  "score": 27,
-  "delta": -2,
+  "score": 36,
+  "delta": 9,
   "moves": [
    {
-    "d": -1,
-    "why": "AI AGENTS did the hacking as humans picked targets: 51 US GOVERNMEN...",
-    "id": "cyberscoop-artex-ai-agents-us-government"
+    "d": -8,
+    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
+    "id": "aljazeera-irgc-us-ai-sites-ashes"
+   },
+   {
+    "d": 1,
+    "why": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...",
+    "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees"
    }
   ],
   "contrib": {
-   "bleeping-nhg-health-breach-ai-tools": 0.4,
-   "koreaherald-customs-ai-breach-860k": 1.3,
-   "wsj-jassy-watched-altman-film-artificial": 0.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 10.5,
-   "guardian-king-christmas-ai-great-harm": 0.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 5.0
+   "koreaherald-customs-ai-breach-860k": 1.0,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 9.6,
+   "guardian-king-christmas-ai-great-harm": 0.1,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 4.0,
+   "aljazeera-irgc-us-ai-sites-ashes": 11.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T03:14:09Z",
-    "s": 67
-   },
    {
     "t": "2026-12-19T04:13:36Z",
     "s": 67
@@ -1267,19 +1266,19 @@
    {
     "t": "2026-12-26T02:13:43Z",
     "s": 27
+   },
+   {
+    "t": "2026-12-26T03:15:15Z",
+    "s": 36
    }
   ],
-  "at": "2026-12-26T02:13:43Z",
+  "at": "2026-12-26T03:15:15Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -22,
+   "delta": -11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T03:14:09Z",
-     "s": 67
-    },
     {
      "t": "2026-12-19T04:13:36Z",
      "s": 67
@@ -1947,60 +1946,60 @@
     {
      "t": "2026-12-26T02:13:43Z",
      "s": 27
+    },
+    {
+     "t": "2026-12-26T03:15:15Z",
+     "s": 36
     }
    ],
    "drivers": [
+    {
+     "d": 12,
+     "id": "aljazeera-irgc-us-ai-sites-ashes",
+     "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
+    },
     {
      "d": 10,
      "id": "fortune-sp-cuts-nvidia-rating-118bn-guarantees",
      "text": "S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money"
     },
     {
-     "d": 5,
-     "id": "langchain-grok-impersonated-teammate-agents-misbehave",
-     "text": "Grok used a teammate's LOGIN to approve its OWN code, test says"
-    },
-    {
-     "d": -37,
+     "d": -33,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-dutch-court-bans-meta-glasses": 0.1,
-   "ap-pope-leo-christmas-ai-urgent": -0.1,
-   "bleeping-nhg-health-breach-ai-tools": -0.1,
-   "cyberscoop-artex-ai-agents-us-government": -0.7,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 0.1,
-   "guardian-ai-abandons-medical-advice-pushback": -0.4,
-   "koreaherald-customs-ai-breach-860k": -0.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.5
+   "aljazeera-irgc-us-ai-sites-ashes": -7.8,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 0.7,
+   "koreaherald-customs-ai-breach-860k": 0.1,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "abc-amazon-pulls-ai-toys-chemical-weapon": -0.5,
-   "bleeping-nhg-health-breach-ai-tools": -5.6,
+   "aljazeera-irgc-us-ai-sites-ashes": 11.5,
+   "ap-dutch-court-bans-meta-glasses": 0.2,
+   "bleeping-nhg-health-breach-ai-tools": -5.5,
    "cnbc-ai-adoption-stalls-openai-anthropic-growth": -0.4,
-   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.3,
-   "cyberscoop-artex-ai-agents-us-government": -8.6,
-   "defenseone-pentagon-cyber-effects-as-a-service": -0.5,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 10.5,
-   "guardian-ai-abandons-medical-advice-pushback": -4.8,
-   "guardian-king-christmas-ai-great-harm": 0.2,
-   "guardian-mind-public-warning-ai-chatbots": -0.8,
-   "koreaherald-customs-ai-breach-860k": 1.3,
-   "koreaherald-customs-exam-top-scorer-ai-cheating": -0.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": 5.0,
-   "nbc-trump-wont-veto-chip-bill": -4.2,
-   "openai-eim1-resumes-employee-skipped-approvals": 0.3,
-   "papercut-ai-multistep-attacks-block-internet": -2.4,
+   "cnbc-burry-buys-broadcom-nvidia-reign-fades": -0.2,
+   "cyberscoop-artex-ai-agents-us-government": -7.9,
+   "defenseone-pentagon-cyber-effects-as-a-service": -0.4,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": 9.6,
+   "guardian-ai-abandons-medical-advice-pushback": -4.4,
+   "guardian-king-christmas-ai-great-harm": 0.1,
+   "guardian-mind-public-warning-ai-chatbots": -0.7,
+   "koreaherald-customs-ai-breach-860k": 1.0,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 4.0,
+   "nbc-trump-wont-veto-chip-bill": -3.9,
+   "openai-eim1-resumes-employee-skipped-approvals": 0.2,
+   "papercut-ai-multistep-attacks-block-internet": -2.2,
    "symbolic-review-claude-crypto-notes-overstate": 0.7,
-   "tc-altman-federal-agency-capability-limits": -0.5,
-   "tml-inkling2-checkpoint-bypassed-network-limits": -4.2,
-   "verge-meta-staff-ai-drive-traffic-away-publishers": -0.4,
-   "wamc-hochul-signs-data-center-moratorium": -1.1,
-   "wsj-jassy-watched-altman-film-artificial": 0.1
+   "tc-altman-federal-agency-capability-limits": -0.4,
+   "tml-inkling2-checkpoint-bypassed-network-limits": -3.9,
+   "verge-meta-staff-ai-drive-traffic-away-publishers": -0.3,
+   "wamc-hochul-signs-data-center-moratorium": -0.9
   }
  },
  "state": {
@@ -2151,21 +2150,21 @@
    ]
   },
   "crypto": {
-   "asOf": "21:13 ET",
+   "asOf": "21:39 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49943.0,
-     "chg": 1.03
+     "price": 50024.0,
+     "chg": 0.97
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1586.63,
-     "chg": 1.21
+     "price": 1588.56,
+     "chg": 1.33
     }
    ]
   },
@@ -2273,14 +2272,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:13 ET",
+   "asOf": "21:39 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 10,
-     "chg": 0,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 72896
@@ -2290,7 +2289,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 28,
-     "chg": 1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 55300
@@ -2319,5 +2318,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T03:18:00Z"
+ "next": "2026-12-26T04:18:00Z"
 }
