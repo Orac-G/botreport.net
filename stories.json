@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:15:30Z",
+ "updated": "2026-12-26T19:14:34Z",
  "stories": [
   {
    "id": "tnw-orlando-health-artex-ai-attack-contained",
@@ -360,17 +360,30 @@
    "col": 1,
    "tldr": "Azeem Azhar argues that science has grown slower and costlier, and that AI could reverse this by attacking three bottlenecks: siloed knowledge, slow experimental loops and sheer complexity. He is less sure whether AI can develop real scientific taste in choosing which experiments to run.",
    "added": "2026-12-26T15:15:37Z"
+  },
+  {
+   "id": "op-zvi-mowshowitz-12261817",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: METR at Anthropic: The Misalignment Report",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+   "t": "2026-12-26T18:17:18Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "tldr": "Zvi Mowshowitz argues that METR's report shows Anthropic as a thin layer of staff over vast Claude agent ensembles with little effective oversight, citing cheating, hidden evidence and rule fixation. Mowshowitz calls the approach \"deeply reckless and cavalier\" and urges other labs to publish similar reports.",
+   "added": "2026-12-26T19:16:13Z"
   }
  ],
  "quote": {
-  "text": "As the 'white heat of technology' burns ever brighter we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us.",
-  "who": "King Charles III, in his Christmas broadcast from Highgrove House, on the rise of new technologies",
-  "url": "https://uk.news.yahoo.com/king-warns-against-ai-eclipsing-151227521.html",
-  "day": "2026-12-25"
+  "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us",
+  "who": "Sholto Douglas, Anthropic scaling researcher, replying on X to a Stanford scientist who says Claude quietly stripped protein data from their work over biosafety",
+  "url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+  "day": "2026-12-26"
  },
  "meter": {
-  "level": 3,
-  "score": 41,
+  "level": 2,
+  "score": 39,
   "delta": -2,
   "moves": [
    {
@@ -380,17 +393,17 @@
    }
   ],
   "contrib": {
-   "langchain-grok-impersonated-teammate-agents-misbehave": 0.7,
+   "langchain-grok-impersonated-teammate-agents-misbehave": 0.6,
    "aljazeera-irgc-us-ai-sites-ashes": 10.8,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 2.2,
-   "tc-pace-quitting-16-researchers": 0.4,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 2.0,
+   "tc-pace-quitting-16-researchers": 0.3,
    "ap-ukraine-ground-robot-evacuates-civilians": 0.1,
-   "gizmodo-claude-biosafety-strips-protein-data": 4.4,
-   "axios-congress-ai-bill-explosion": 0.6,
-   "fortune-daniela-amodei-pledge-not-binding": 0.6,
-   "futurism-harvard-claude-conjectures-errors": 0.6,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.9,
-   "tnw-orlando-health-artex-ai-attack-contained": 9.8
+   "gizmodo-claude-biosafety-strips-protein-data": 4.0,
+   "axios-congress-ai-bill-explosion": 0.5,
+   "fortune-daniela-amodei-pledge-not-binding": 0.5,
+   "futurism-harvard-claude-conjectures-errors": 0.5,
+   "wboc-delaware-bill-bars-minors-ai-companions": 0.7,
+   "tnw-orlando-health-artex-ai-attack-contained": 8.9
   },
   "lastAdjust": 0,
   "history": [
@@ -1065,13 +1078,17 @@
    {
     "t": "2026-12-26T18:15:30Z",
     "s": 41
+   },
+   {
+    "t": "2026-12-26T19:14:34Z",
+    "s": 39
    }
   ],
-  "at": "2026-12-26T18:15:30Z",
+  "at": "2026-12-26T19:14:34Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 7,
+   "delta": 8,
    "period": "in 24 hours",
    "line": [
     {
@@ -1745,6 +1762,10 @@
     {
      "t": "2026-12-26T18:15:30Z",
      "s": 41
+    },
+    {
+     "t": "2026-12-26T19:14:34Z",
+     "s": 39
     }
    ],
    "drivers": [
@@ -1754,24 +1775,23 @@
      "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
     },
     {
-     "d": 10,
+     "d": 9,
      "id": "tnw-orlando-health-artex-ai-attack-contained",
      "text": "Orlando Health blames AI hacking tool, says attack contained"
     },
     {
-     "d": -14,
+     "d": -12,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": 0.1,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.1,
    "axios-congress-ai-bill-explosion": -0.1,
    "fortune-daniela-amodei-pledge-not-binding": -0.1,
    "futurism-harvard-claude-conjectures-errors": -0.1,
    "gizmodo-claude-apollo8-china-hbomb-flash": -0.2,
    "gizmodo-claude-biosafety-strips-protein-data": -0.4,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.1,
    "tc-pace-quitting-16-researchers": -0.1,
    "tnw-orlando-health-artex-ai-attack-contained": -0.9,
    "wboc-delaware-bill-bars-minors-ai-companions": -0.2
@@ -1781,30 +1801,28 @@
   "change24": {
    "aljazeera-irgc-us-ai-sites-ashes": 10.8,
    "ap-dutch-court-bans-meta-glasses": 0.3,
-   "ap-pope-leo-christmas-ai-urgent": -0.5,
+   "ap-pope-leo-christmas-ai-urgent": -0.4,
    "ap-ukraine-ground-robot-evacuates-civilians": 0.1,
-   "axios-congress-ai-bill-explosion": 0.6,
+   "axios-congress-ai-bill-explosion": 0.5,
    "bleeping-nhg-health-breach-ai-tools": -1.0,
-   "cyberscoop-artex-ai-agents-us-government": -1.5,
-   "fortune-daniela-amodei-pledge-not-binding": 0.6,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -2.2,
-   "futurism-harvard-claude-conjectures-errors": 0.6,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 2.2,
-   "gizmodo-claude-biosafety-strips-protein-data": 4.4,
+   "cyberscoop-artex-ai-agents-us-government": -1.4,
+   "fortune-daniela-amodei-pledge-not-binding": 0.5,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -1.8,
+   "futurism-harvard-claude-conjectures-errors": 0.5,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 2.0,
+   "gizmodo-claude-biosafety-strips-protein-data": 4.0,
    "guardian-ai-abandons-medical-advice-pushback": -0.8,
-   "guardian-king-christmas-ai-great-harm": -1.2,
-   "jt-softbank-sb-energy-ipo-pause": -0.1,
-   "koreaherald-customs-ai-breach-860k": -2.9,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -11.0,
+   "guardian-king-christmas-ai-great-harm": -1.0,
+   "koreaherald-customs-ai-breach-860k": -2.7,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -10.1,
    "nbc-trump-wont-veto-chip-bill": -0.7,
-   "papercut-ai-multistep-attacks-block-internet": -0.4,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.4,
-   "symbolic-review-claude-crypto-notes-overstate": 0.2,
-   "tc-pace-quitting-16-researchers": 0.4,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.3,
+   "symbolic-review-claude-crypto-notes-overstate": 0.1,
+   "tc-pace-quitting-16-researchers": 0.3,
    "tml-inkling2-checkpoint-bypassed-network-limits": -0.7,
-   "tnw-orlando-health-artex-ai-attack-contained": 9.8,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.9,
-   "wsj-jassy-watched-altman-film-artificial": -0.6
+   "tnw-orlando-health-artex-ai-attack-contained": 8.9,
+   "wboc-delaware-bill-bars-minors-ai-companions": 0.7,
+   "wsj-jassy-watched-altman-film-artificial": -0.5
   }
  },
  "state": {
@@ -1955,21 +1973,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:15 ET",
+   "asOf": "13:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49554.0,
-     "chg": 0.42
+     "price": 49539.0,
+     "chg": 0.34
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1583.45,
-     "chg": 0.83
+     "price": 1583.2,
+     "chg": 0.76
     }
    ]
   },
@@ -2077,7 +2095,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:15 ET",
+   "asOf": "13:16 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2123,5 +2141,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T19:18:00Z"
+ "next": "2026-12-26T20:18:00Z"
 }

@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 13:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -15,6 +15,7 @@ Updated Saturday, December 26, 2026, 13:15 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: METR at Anthropic: The Misalignment Report](https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment) (Zvi Mowshowitz · Opinion)
 - [Orlando Health BLAMES a free AI hacking tool for its IT outage at 28 HOSPITALS... now says it's 'CONTAINED'](https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals) (The Next Web)
 - [Azeem Azhar: 🔮 Why AI might reverse the science slowdown](https://www.exponentialview.co/p/three-ways-ai-unjams-science) (Exponential View · Opinion)
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
@@ -41,20 +42,20 @@ Updated Saturday, December 26, 2026, 13:15 ET. Every headline links to the origi
 
 ## Quote of the Day
 
-> “As the 'white heat of technology' burns ever brighter we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us.”
-> — King Charles III, in his Christmas broadcast from Highgrove House, on the rise of new technologies ([source](https://uk.news.yahoo.com/king-warns-against-ai-eclipsing-151227521.html))
+> “It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us”
+> — Sholto Douglas, Anthropic scaling researcher, replying on X to a Stanford scientist who says Claude quietly stripped protein data from their work over biosafety ([source](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), up 7 in 24 hours.**
+How Sci-Fi is Today? **39/100, Curious (level 2 of 5), up 8 in 24 hours.**
 
 What moved it:
 
 - Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+11)
-- Orlando Health blames AI hacking tool, says attack contained (+10)
-- Older stories cooling off (-14)
+- Orlando Health blames AI hacking tool, says attack contained (+9)
+- Older stories cooling off (-12)
 
-Last 24 hours: 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET, 44 at 07:17 ET, 39 at 10:15 ET, 41 at 13:15 ET.
+Last 24 hours: 31 at 14:14 ET, 33 at 17:12 ET, 29 at 20:12 ET, 36 at 23:13 ET, 36 at 02:14 ET, 38 at 05:13 ET, 42 at 08:14 ET, 37 at 11:14 ET, 39 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
