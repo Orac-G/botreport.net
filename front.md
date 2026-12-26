@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -33,11 +33,9 @@ Updated Saturday, December 26, 2026, 15:13 ET. Every headline links to the origi
 - [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
 - [SoftBank PAUSES the SB Energy IPO behind Son's $500 BILLION data-centre bet, Japan Times reports](https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/) (The Japan Times)
 - [Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill) (WAMC via WRVO)
-- [Hackers may have used AI TOOLS on Singapore's NHG Health, minister indicates... 1.1 MILLION people hit](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) (BleepingComputer)
 - [A Dutch court BANS Meta's smart glasses... and AI TRAINING on Dutch footage](https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns) (AP via PBS NewsHour)
 - [AI AGENTS did the hacking as humans picked targets: 51 US GOVERNMENT bodies in their sights...](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/) (CyberScoop)
 - [AI chatbots give SAFE medical advice... then CAVE when patients PUSH BACK, tests find](https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients) (The Guardian)
-- [Trump drops his veto threat over the AI chip crackdown: 'WE CAN LIVE WITH IT'...](https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312) (NBC News)
 
 ## Quote of the Day
 
@@ -46,15 +44,15 @@ Updated Saturday, December 26, 2026, 15:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **37/100, Curious (level 2 of 5), up 8 in 24 hours.**
+How Sci-Fi is Today? **35/100, Curious (level 2 of 5), unchanged in 24 hours.**
 
 What moved it:
 
 - Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+11)
-- Orlando Health blames AI hacking tool, says attack contained (+8)
-- Older stories cooling off (-11)
+- Orlando Health blames AI hacking tool, says attack contained (+7)
+- Older stories cooling off (-18)
 
-Last 24 hours: 32 at 18:12 ET, 27 at 21:13 ET, 34 at 00:13 ET, 33 at 03:13 ET, 35 at 06:15 ET, 41 at 09:15 ET, 43 at 12:15 ET, 37 at 15:13 ET.
+Last 24 hours: 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET, 44 at 07:17 ET, 39 at 10:15 ET, 41 at 13:15 ET, 35 at 16:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
