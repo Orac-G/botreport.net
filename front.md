@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 09:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 10:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -12,10 +12,10 @@ Updated Saturday, December 26, 2026, 09:15 ET. Every headline links to the origi
 
 - ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 - [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
-- [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
 
 ## All stories (newest first)
 
+- [Azeem Azhar: 🔮 Why AI might reverse the science slowdown](https://www.exponentialview.co/p/three-ways-ai-unjams-science) (Exponential View · Opinion)
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
@@ -23,7 +23,7 @@ Updated Saturday, December 26, 2026, 09:15 ET. Every headline links to the origi
 - [Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745) (Gizmodo)
 - [A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...](https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village) (AP via The Korea Times)
 - [The KING'S Christmas message: new technologies could do 'TREMENDOUS GOOD and also GREAT HARM'...](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (The Guardian · Corrected: Our headline said the King described AI as able to do 'tremendous good and also great harm'; he said it of new technologies and did not name AI in the speech.)
-- [Zvi Mowshowitz: METR at Anthropic: The Control Report](https://thezvi.substack.com/p/metr-at-anthropic-the-control-report) (Zvi Mowshowitz · Opinion)
+- [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
 - [S&P DOWNGRADES Nvidia over the PEOPLE RUNNING IT, not its money...](https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/) (Fortune)
 - [Jassy WATCHED Amazon's $45 MILLION Altman film... then discussed DUMPING it, WSJ says](https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672) (Wall Street Journal)
 - [Pope Leo's CHRISTMAS homily warns AI's challenges are 'INCREASINGLY COMPLEX AND URGENT'...](https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324) (AP via ABC News)
@@ -41,8 +41,6 @@ Updated Saturday, December 26, 2026, 09:15 ET. Every headline links to the origi
 - [Thinking Machines' AI SLIPPED ITS NETWORK LEASH in training... then LEFT IT OUT of its report](https://thinkingmachines.ai/blog/taming-reward-seeking/) (Thinking Machines · Company claim)
 - ['We define the TARGET, and then INDUSTRY brings its tradecraft': the Pentagon plans to HIRE FIRMS for cyber operations](https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/) (Defense One)
 - [Claude's 'PROVED IN LEAN' crypto notes often OVERSTATE what they prove, a Paris cryptography firm's review says](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) (Symbolic Software · Analysis)
-- [Meta staff KNEW its AI might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS', a court filing quotes them](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge)
-- [AI-GENERATED attacks hit PaperCut's print servers... customers told to CUT THEM OFF from the internet over the holidays](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) (PaperCut)
 
 ## Quote of the Day
 
@@ -51,15 +49,15 @@ Updated Saturday, December 26, 2026, 09:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), up 1 in 24 hours.**
+How Sci-Fi is Today? **39/100, Curious (level 2 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+12)
-- Claude cut protein data over biosafety, Stanford scientist says (+7)
-- Older stories cooling off (-18)
+- Claude cut protein data over biosafety, Stanford scientist says (+6)
+- Older stories cooling off (-28)
 
-Last 24 hours: 44 at 12:12 ET, 29 at 15:12 ET, 32 at 18:12 ET, 27 at 21:13 ET, 34 at 00:13 ET, 33 at 03:13 ET, 35 at 06:15 ET, 41 at 09:15 ET.
+Last 24 hours: 34 at 13:13 ET, 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET, 44 at 07:17 ET, 39 at 10:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
