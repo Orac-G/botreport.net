@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 09:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,7 @@ Updated Saturday, December 26, 2026, 08:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
 - ['They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) (Futurism)
@@ -42,8 +43,6 @@ Updated Saturday, December 26, 2026, 08:14 ET. Every headline links to the origi
 - [Claude's 'PROVED IN LEAN' crypto notes often OVERSTATE what they prove, a Paris cryptography firm's review says](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) (Symbolic Software · Analysis)
 - [Meta staff KNEW its AI might 'DRIVE TRAFFIC AWAY FROM PUBLISHERS', a court filing quotes them](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (The Verge)
 - [AI-GENERATED attacks hit PaperCut's print servers... customers told to CUT THEM OFF from the internet over the holidays](https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/) (PaperCut)
-- [Seoul police probe whether the TOP SCORER on a national licensing exam CHEATED WITH AI... 8,901 cases now under review](https://www.koreaherald.com/article/10980141) (The Korea Herald)
-- [SK hynix will pour $10 BILLION of its AI memory windfall into a fund betting on AI and chip companies](https://www.koreaherald.com/article/10979378) (The Korea Herald)
 
 ## Quote of the Day
 
@@ -52,15 +51,15 @@ Updated Saturday, December 26, 2026, 08:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), unchanged in 24 hours.**
+How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), up 1 in 24 hours.**
 
 What moved it:
 
 - Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+12)
-- Claude cut protein data over biosafety, Stanford scientist says (+8)
-- Older stories cooling off (-20)
+- Claude cut protein data over biosafety, Stanford scientist says (+7)
+- Older stories cooling off (-18)
 
-Last 24 hours: 46 at 11:13 ET, 31 at 14:14 ET, 33 at 17:12 ET, 29 at 20:12 ET, 36 at 23:13 ET, 36 at 02:14 ET, 38 at 05:13 ET, 42 at 08:14 ET.
+Last 24 hours: 44 at 12:12 ET, 29 at 15:12 ET, 32 at 18:12 ET, 27 at 21:13 ET, 34 at 00:13 ET, 33 at 03:13 ET, 35 at 06:15 ET, 41 at 09:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
