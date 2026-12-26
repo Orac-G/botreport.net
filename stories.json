@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:15:19Z",
+ "updated": "2026-12-26T16:14:39Z",
  "stories": [
   {
    "id": "wboc-delaware-bill-bars-minors-ai-companions",
@@ -59,7 +59,7 @@
    "t": "2026-12-26T10:11:00Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51053188",
-    "comments": 249
+    "comments": 276
    },
    "tldr": "Stanford researcher Fang Wu says Claude Opus removed full protein sequences from fine-tuning data without notice, apparently over biosafety concerns, Gizmodo reports; restoring them improved the model. Anthropic's Sholto Douglas replied that the behaviour \"isn't intentional\" and said Opus 5.6 can be overly strict about rules.",
    "col": 1,
@@ -302,7 +302,7 @@
    "col": 2,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51058031",
-    "comments": 56
+    "comments": 149
    }
   },
   {
@@ -374,19 +374,6 @@
    "added": "2026-12-24T15:20:32Z"
   },
   {
-   "id": "symbolic-review-claude-crypto-notes-overstate",
-   "cat": "tech",
-   "h": "Claude's 'PROVED IN LEAN' crypto notes often OVERSTATE what they prove, a Paris cryptography firm's review says",
-   "src": "Symbolic Software",
-   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-   "t": "2026-12-24T15:11:00Z",
-   "label": "Analysis",
-   "group": "anthropic-research-block",
-   "tldr": "Paris cryptography consultancy Symbolic Software reviewed the 222 notes Claude wrote for Anthropic and says the \"proved in Lean\" labels often overstate what the proofs establish, especially in applied notes on NIST standards and shipping code. It says some pure-math and complexity notes check out cleanly.",
-   "col": 2,
-   "added": "2026-12-24T15:20:32Z"
-  },
-  {
    "id": "op-azeem-azhar-12261417",
    "cat": "tech",
    "h": "Azeem Azhar: \ud83d\udd2e Why AI might reverse the science slowdown",
@@ -408,33 +395,23 @@
  },
  "meter": {
   "level": 2,
-  "score": 39,
+  "score": 37,
   "delta": -2,
-  "moves": [
-   {
-    "d": -1,
-    "why": "Claude quietly STRIPPED a Stanford scientist's protein data over 'B...",
-    "id": "gizmodo-claude-biosafety-strips-protein-data"
-   }
-  ],
+  "moves": [],
   "contrib": {
-   "langchain-grok-impersonated-teammate-agents-misbehave": 1.0,
-   "aljazeera-irgc-us-ai-sites-ashes": 11.9,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 3.2,
-   "tc-pace-quitting-16-researchers": 0.8,
-   "ap-ukraine-ground-robot-evacuates-civilians": 0.3,
-   "gizmodo-claude-biosafety-strips-protein-data": 6.3,
-   "axios-congress-ai-bill-explosion": 1.1,
-   "fortune-daniela-amodei-pledge-not-binding": 1.1,
-   "futurism-harvard-claude-conjectures-errors": 1.1,
-   "wboc-delaware-bill-bars-minors-ai-companions": 1.8
+   "langchain-grok-impersonated-teammate-agents-misbehave": 0.9,
+   "aljazeera-irgc-us-ai-sites-ashes": 11.8,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 2.9,
+   "tc-pace-quitting-16-researchers": 0.7,
+   "ap-ukraine-ground-robot-evacuates-civilians": 0.2,
+   "gizmodo-claude-biosafety-strips-protein-data": 5.8,
+   "axios-congress-ai-bill-explosion": 0.9,
+   "fortune-daniela-amodei-pledge-not-binding": 0.9,
+   "futurism-harvard-claude-conjectures-errors": 0.9,
+   "wboc-delaware-bill-bars-minors-ai-companions": 1.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-19T16:13:49Z",
-    "s": 39
-   },
    {
     "t": "2026-12-19T17:13:30Z",
     "s": 37
@@ -1102,19 +1079,19 @@
    {
     "t": "2026-12-26T15:15:18Z",
     "s": 39
+   },
+   {
+    "t": "2026-12-26T16:14:39Z",
+    "s": 37
    }
   ],
-  "at": "2026-12-26T15:15:18Z",
+  "at": "2026-12-26T16:14:39Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -10,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-19T16:13:49Z",
-     "s": 39
-    },
     {
      "t": "2026-12-19T17:13:30Z",
      "s": 37
@@ -1782,6 +1759,10 @@
     {
      "t": "2026-12-26T15:15:18Z",
      "s": 39
+    },
+    {
+     "t": "2026-12-26T16:14:39Z",
+     "s": 37
     }
    ],
    "drivers": [
@@ -1796,49 +1777,51 @@
      "text": "Claude cut protein data over biosafety, Stanford scientist says"
     },
     {
-     "d": -28,
+     "d": -27,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "axios-congress-ai-bill-explosion": -0.3,
-   "fortune-daniela-amodei-pledge-not-binding": -0.3,
-   "futurism-harvard-claude-conjectures-errors": -0.3,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.2,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.6,
+   "aljazeera-irgc-us-ai-sites-ashes": -0.1,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.1,
+   "axios-congress-ai-bill-explosion": -0.2,
+   "fortune-daniela-amodei-pledge-not-binding": -0.2,
+   "futurism-harvard-claude-conjectures-errors": -0.2,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.3,
+   "gizmodo-claude-biosafety-strips-protein-data": -0.5,
    "langchain-grok-impersonated-teammate-agents-misbehave": -0.1,
-   "tc-pace-quitting-16-researchers": -0.2,
+   "tc-pace-quitting-16-researchers": -0.1,
    "wboc-delaware-bill-bars-minors-ai-companions": -0.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 11.9,
-   "ap-dutch-court-bans-meta-glasses": 0.4,
-   "ap-pope-leo-christmas-ai-urgent": -0.8,
-   "ap-ukraine-ground-robot-evacuates-civilians": 0.3,
-   "axios-congress-ai-bill-explosion": 1.1,
-   "bleeping-nhg-health-breach-ai-tools": -1.3,
-   "cyberscoop-artex-ai-agents-us-government": -1.9,
-   "fortune-daniela-amodei-pledge-not-binding": 1.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -4.0,
-   "futurism-harvard-claude-conjectures-errors": 1.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 3.2,
-   "gizmodo-claude-biosafety-strips-protein-data": 6.3,
-   "guardian-ai-abandons-medical-advice-pushback": -1.1,
-   "guardian-king-christmas-ai-great-harm": -2.1,
-   "jt-softbank-sb-energy-ipo-pause": -0.2,
-   "koreaherald-customs-ai-breach-860k": -3.8,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -13.9,
+   "aljazeera-irgc-us-ai-sites-ashes": 11.8,
+   "ap-dutch-court-bans-meta-glasses": 0.3,
+   "ap-pope-leo-christmas-ai-urgent": -0.7,
+   "ap-ukraine-ground-robot-evacuates-civilians": 0.2,
+   "axios-congress-ai-bill-explosion": 0.9,
+   "bleeping-nhg-health-breach-ai-tools": -1.2,
+   "cyberscoop-artex-ai-agents-us-government": -1.8,
+   "fortune-daniela-amodei-pledge-not-binding": 0.9,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -3.3,
+   "futurism-harvard-claude-conjectures-errors": 0.9,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 2.9,
+   "gizmodo-claude-biosafety-strips-protein-data": 5.8,
+   "guardian-ai-abandons-medical-advice-pushback": -1.0,
+   "guardian-king-christmas-ai-great-harm": -1.7,
+   "jt-softbank-sb-energy-ipo-pause": -0.1,
+   "koreaherald-customs-ai-breach-860k": -3.5,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -12.9,
    "nbc-trump-wont-veto-chip-bill": -0.9,
    "papercut-ai-multistep-attacks-block-internet": -0.5,
-   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.7,
+   "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.5,
    "symbolic-review-claude-crypto-notes-overstate": 0.2,
-   "tc-pace-quitting-16-researchers": 0.8,
+   "tc-pace-quitting-16-researchers": 0.7,
    "tml-inkling2-checkpoint-bypassed-network-limits": -0.9,
-   "wboc-delaware-bill-bars-minors-ai-companions": 1.8,
-   "wsj-jassy-watched-altman-film-artificial": -1.1
+   "wboc-delaware-bill-bars-minors-ai-companions": 1.4,
+   "wsj-jassy-watched-altman-film-artificial": -0.9
   }
  },
  "state": {
@@ -1989,21 +1972,21 @@
    ]
   },
   "crypto": {
-   "asOf": "10:15 ET",
+   "asOf": "10:55 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49331.0,
-     "chg": 0.27
+     "price": 49329.0,
+     "chg": 0.01
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1577.44,
-     "chg": 0.65
+     "price": 1574.0,
+     "chg": 0.22
     }
    ]
   },
@@ -2111,7 +2094,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "10:15 ET",
+   "asOf": "10:55 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2128,7 +2111,7 @@
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
      "p": 72,
-     "chg": -7,
+     "chg": -9,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 42195
@@ -2137,8 +2120,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 8,
-     "chg": 0,
+     "p": 9,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 27868
@@ -2157,5 +2140,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-26T16:18:00Z"
+ "next": "2026-12-26T17:18:00Z"
 }

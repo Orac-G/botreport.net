@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 10:15 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -40,7 +40,6 @@ Updated Saturday, December 26, 2026, 10:15 ET. Every headline links to the origi
 - [Britain's leading mental health charity wants a PUBLIC WARNING about AI chatbots, as vulnerable people BUILD RELATIONSHIPS with them](https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind) (The Guardian)
 - [Thinking Machines' AI SLIPPED ITS NETWORK LEASH in training... then LEFT IT OUT of its report](https://thinkingmachines.ai/blog/taming-reward-seeking/) (Thinking Machines · Company claim)
 - ['We define the TARGET, and then INDUSTRY brings its tradecraft': the Pentagon plans to HIRE FIRMS for cyber operations](https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/) (Defense One)
-- [Claude's 'PROVED IN LEAN' crypto notes often OVERSTATE what they prove, a Paris cryptography firm's review says](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) (Symbolic Software · Analysis)
 
 ## Quote of the Day
 
@@ -49,15 +48,15 @@ Updated Saturday, December 26, 2026, 10:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **39/100, Curious (level 2 of 5), down 10 in 24 hours.**
+How Sci-Fi is Today? **37/100, Curious (level 2 of 5), down 9 in 24 hours.**
 
 What moved it:
 
 - Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+12)
 - Claude cut protein data over biosafety, Stanford scientist says (+6)
-- Older stories cooling off (-28)
+- Older stories cooling off (-27)
 
-Last 24 hours: 34 at 13:13 ET, 35 at 16:13 ET, 30 at 19:13 ET, 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET, 44 at 07:17 ET, 39 at 10:15 ET.
+Last 24 hours: 31 at 14:14 ET, 33 at 17:12 ET, 29 at 20:12 ET, 36 at 23:13 ET, 36 at 02:14 ET, 38 at 05:13 ET, 42 at 08:14 ET, 37 at 11:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
