@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:13:39Z",
+ "updated": "2026-12-27T12:14:12Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -20,6 +20,19 @@
     "credit": "\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0421\u043c\u0438\u0440\u043d\u043e\u0432 / \u0422\u0410\u0421\u0421 / CC BY 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg"
    }
+  },
+  {
+   "id": "foxla-priest-ai-homily-jedi-elf",
+   "cat": "quirky",
+   "h": "A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI",
+   "src": "FOX 11 Los Angeles",
+   "url": "https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny",
+   "t": "2026-12-27T12:11:00Z",
+   "label": "Not yet verified",
+   "tldr": "A roughly seven-minute video, which critics say was AI-generated, took up most of Monsignor John Barry's Christmas Eve homily at American Martyrs Catholic Church in Manhattan Beach, FOX 11 reports. The church has not confirmed AI was used; the Archdiocese of Los Angeles says it is communicating with the pastor.",
+   "col": 1,
+   "card": "Priest's Christmas homily: a video of him as a Jedi, critics say AI",
+   "added": "2026-12-27T12:15:50Z"
   },
   {
    "id": "scmp-no-claude-licence-ant-group",
@@ -48,14 +61,14 @@
   {
    "id": "koreaherald-sk-hynix-hbm4e-mass-production",
    "cat": "business",
-   "h": "SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEAD OF SCHEDULE... and ahead of Samsung",
+   "h": "SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEAD OF SCHEDULE and of Samsung...",
    "src": "Korea Herald",
    "url": "https://www.koreaherald.com/article/10980844",
    "t": "2026-12-27T03:11:00Z",
    "tldr": "SK hynix said Sunday it has begun mass-producing HBM4E, a next-generation AI memory chip, ahead of schedule: eight layers, 32 GB, at least 20% more power-efficient than HBM4, the Korea Herald reports. Rival Samsung plans to start HBM4E mass production in the first half of 2027.",
    "card": "SK hynix beats Samsung to mass-producing next AI memory chip",
-   "col": 0,
-   "added": "2026-12-27T03:13:56Z"
+   "added": "2026-12-27T03:13:56Z",
+   "top": true
   },
   {
    "id": "tnw-orlando-health-artex-ai-attack-contained",
@@ -104,7 +117,7 @@
    "tldr": "Anthropic president Daniela Amodei and six co-founders pledged 80% of their equity to philanthropy, about $112 billion at the IPO price, but Anthropic's S-1 calls the pledges \"voluntary, revocable expressions\" of intent, Fortune reports. She has announced no personal gifts; Bloomberg values her fortune at over $33 billion.",
    "card": "Daniela Amodei's 80% giving pledge is 'revocable', filing says",
    "added": "2026-12-26T12:19:12Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "futurism-harvard-claude-conjectures-errors",
@@ -395,23 +408,31 @@
  },
  "meter": {
   "level": 2,
-  "score": 30,
-  "delta": -2,
-  "moves": [],
+  "score": 35,
+  "delta": 5,
+  "moves": [
+   {
+    "d": 7,
+    "why": "A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him...",
+    "id": "foxla-priest-ai-homily-jedi-elf"
+   },
+   {
+    "d": -1,
+    "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
+    "id": "tc-wsj-north-korea-hackers-ai-every-stage"
+   }
+  ],
   "contrib": {
-   "gizmodo-claude-biosafety-strips-protein-data": 0.7,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.5,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 13.7,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 1.2,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.5,
-   "scmp-no-claude-licence-ant-group": 1.5
+   "gizmodo-claude-biosafety-strips-protein-data": 0.6,
+   "tnw-orlando-health-artex-ai-attack-contained": 1.3,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 12.7,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.9,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.1,
+   "scmp-no-claude-licence-ant-group": 1.2,
+   "foxla-priest-ai-homily-jedi-elf": 7.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T11:13:44Z",
-    "s": 39
-   },
    {
     "t": "2026-12-20T12:14:24Z",
     "s": 39
@@ -1083,19 +1104,19 @@
    {
     "t": "2026-12-27T11:13:39Z",
     "s": 30
+   },
+   {
+    "t": "2026-12-27T12:14:12Z",
+    "s": 35
    }
   ],
-  "at": "2026-12-27T11:13:39Z",
+  "at": "2026-12-27T12:14:12Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -5,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T11:13:44Z",
-     "s": 39
-    },
     {
      "t": "2026-12-20T12:14:24Z",
      "s": 39
@@ -1767,48 +1788,53 @@
     {
      "t": "2026-12-27T11:13:39Z",
      "s": 30
+    },
+    {
+     "t": "2026-12-27T12:14:12Z",
+     "s": 35
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 13,
      "id": "tc-wsj-north-korea-hackers-ai-every-stage",
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
     {
-     "d": 2,
-     "id": "bloomberg-caixin-china-payment-accounts-ai-hack",
-     "text": "AI-armed hackers hit 50+ Chinese payment firms, Caixin says"
+     "d": 7,
+     "id": "foxla-priest-ai-homily-jedi-elf",
+     "text": "A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO..."
     },
     {
-     "d": -21,
+     "d": -29,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.3,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.4,
+   "foxla-priest-ai-homily-jedi-elf": 7.0,
    "gizmodo-claude-biosafety-strips-protein-data": -0.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.2,
-   "scmp-no-claude-licence-ant-group": -0.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.3,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.3,
+   "scmp-no-claude-licence-ant-group": -0.3,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -1.0,
    "tnw-orlando-health-artex-ai-attack-contained": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -4.6,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.7,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.5,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -5.2,
-   "gizmodo-claude-biosafety-strips-protein-data": -9.7,
-   "koreaherald-customs-ai-breach-860k": -0.4,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 1.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -1.6,
-   "scmp-no-claude-licence-ant-group": 1.5,
-   "tc-pace-quitting-16-researchers": -2.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 13.7,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.5
+   "aljazeera-irgc-us-ai-sites-ashes": -4.3,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.6,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.1,
+   "foxla-priest-ai-homily-jedi-elf": 7.0,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -4.8,
+   "gizmodo-claude-biosafety-strips-protein-data": -8.9,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.9,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -1.5,
+   "scmp-no-claude-licence-ant-group": 1.2,
+   "tc-pace-quitting-16-researchers": -1.8,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 12.7,
+   "tnw-orlando-health-artex-ai-attack-contained": 1.3
   }
  },
  "state": {
@@ -1959,21 +1985,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:13 ET",
+   "asOf": "07:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49617.0,
-     "chg": 1.7
+     "price": 49893.0,
+     "chg": 1.43
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1590.41,
-     "chg": 1.94
+     "price": 1596.98,
+     "chg": 1.55
     }
    ]
   },
@@ -2081,7 +2107,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:13 ET",
+   "asOf": "07:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2098,7 +2124,7 @@
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
      "p": 72,
-     "chg": null,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 110463
@@ -2107,8 +2133,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 6,
-     "chg": -2,
+     "p": 9,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 35196
@@ -2118,7 +2144,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 74,
-     "chg": 0,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 22786
@@ -2127,5 +2153,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T12:18:00Z"
+ "next": "2026-12-27T13:18:00Z"
 }
