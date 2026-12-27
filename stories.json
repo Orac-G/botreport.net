@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:12:49Z",
+ "updated": "2026-12-27T14:13:47Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -408,7 +408,7 @@
  },
  "meter": {
   "level": 2,
-  "score": 33,
+  "score": 31,
   "delta": -2,
   "moves": [
    {
@@ -419,23 +419,15 @@
   ],
   "contrib": {
    "gizmodo-claude-biosafety-strips-protein-data": 0.5,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 12.6,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.7,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.9,
-   "scmp-no-claude-licence-ant-group": 1.0,
-   "foxla-priest-ai-homily-jedi-elf": 5.7
+   "tnw-orlando-health-artex-ai-attack-contained": 1.1,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 12.5,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.6,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.7,
+   "scmp-no-claude-licence-ant-group": 0.8,
+   "foxla-priest-ai-homily-jedi-elf": 4.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T13:13:59Z",
-    "s": 41
-   },
-   {
-    "t": "2026-12-20T14:13:47Z",
-    "s": 46
-   },
    {
     "t": "2026-12-20T15:14:28Z",
     "s": 44
@@ -1103,23 +1095,19 @@
    {
     "t": "2026-12-27T13:12:49Z",
     "s": 33
+   },
+   {
+    "t": "2026-12-27T14:13:47Z",
+    "s": 31
    }
   ],
-  "at": "2026-12-27T13:12:49Z",
+  "at": "2026-12-27T14:13:47Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -10,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T13:13:59Z",
-     "s": 41
-    },
-    {
-     "t": "2026-12-20T14:13:47Z",
-     "s": 46
-    },
     {
      "t": "2026-12-20T15:14:28Z",
      "s": 44
@@ -1787,30 +1775,33 @@
     {
      "t": "2026-12-27T13:12:49Z",
      "s": 33
+    },
+    {
+     "t": "2026-12-27T14:13:47Z",
+     "s": 31
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 12,
      "id": "tc-wsj-north-korea-hackers-ai-every-stage",
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "foxla-priest-ai-homily-jedi-elf",
      "text": "A priest's Christmas homily cast him as a Jedi. AI, critics say"
     },
     {
-     "d": -28,
+     "d": -27,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "bloomberg-caixin-china-payment-accounts-ai-hack": -0.2,
-   "foxla-priest-ai-homily-jedi-elf": -1.3,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.2,
+   "foxla-priest-ai-homily-jedi-elf": -1.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.1,
    "scmp-no-claude-licence-ant-group": -0.2,
    "tc-wsj-north-korea-hackers-ai-every-stage": -0.1,
    "tnw-orlando-health-artex-ai-attack-contained": -0.1
@@ -1818,26 +1809,27 @@
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -3.7,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.5,
-   "axios-congress-ai-bill-explosion": -1.9,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.9,
-   "fortune-daniela-amodei-pledge-not-binding": -1.9,
-   "foxla-priest-ai-homily-jedi-elf": 5.7,
-   "futurism-harvard-claude-conjectures-errors": -1.9,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -4.2,
-   "gizmodo-claude-biosafety-strips-protein-data": -7.8,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.7,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -1.3,
-   "scmp-no-claude-licence-ant-group": 1.0,
-   "tc-pace-quitting-16-researchers": -1.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 12.6,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.2
+   "aljazeera-irgc-us-ai-sites-ashes": -3.3,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.4,
+   "axios-congress-ai-bill-explosion": -1.5,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.7,
+   "fortune-daniela-amodei-pledge-not-binding": -1.5,
+   "foxla-priest-ai-homily-jedi-elf": 4.6,
+   "futurism-harvard-claude-conjectures-errors": -1.5,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -3.7,
+   "gizmodo-claude-biosafety-strips-protein-data": -7.0,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.6,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -1.2,
+   "scmp-no-claude-licence-ant-group": 0.8,
+   "tc-pace-quitting-16-researchers": -1.1,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 12.5,
+   "tnw-orlando-health-artex-ai-attack-contained": 1.1,
+   "wboc-delaware-bill-bars-minors-ai-companions": -2.4
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 26",
+   "asOf": "Dec 27",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -1983,21 +1975,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:16 ET",
+   "asOf": "09:01 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49903.0,
-     "chg": 1.45
+     "price": 49555.0,
+     "chg": 0.29
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1597.07,
-     "chg": 1.59
+     "price": 1585.09,
+     "chg": 0.49
     }
    ]
   },
@@ -2105,14 +2097,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:16 ET",
+   "asOf": "09:01 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 28,
-     "chg": -1,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 208394
@@ -2121,8 +2113,8 @@
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 72,
-     "chg": 0,
+     "p": 73,
+     "chg": -4,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 110463
@@ -2142,7 +2134,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 74,
-     "chg": null,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 22786
@@ -2151,5 +2143,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T14:18:00Z"
+ "next": "2026-12-27T15:18:00Z"
 }
