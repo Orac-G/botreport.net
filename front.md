@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 09:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 10:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports: Servers tied to the operation the FBI calls "FaceStealer" show hackers leaned on Gemini, Claude, ChatGPT and Grok as they hit at least five Binance workers before a $6.3 billion hack, the Wall Street Journal reports; the FBI says FaceStealer has stolen more than $400 million](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
+- [Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... so Gemini will now REFUSE to help: DeepMind says it is adding safeguards to its newest Gemini models against breaking widely used cryptography or weakening its hardness assumptions, and is banning such use in its policy, citing recent cryptanalysis progress and a Dec. 2 NSA-CISA push to move to post-quantum encryption; defenders keep access](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Google DeepMind · Company claim)
 
 ## Top stories
 
@@ -16,11 +16,12 @@ Updated Sunday, December 27, 2026, 09:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Gary Marcus: Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting](https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen) (Marcus on AI · Opinion)
 - [A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI](https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny) (FOX 11 Los Angeles · Not yet verified)
 - [Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin) (Bloomberg)
+- [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
 - [Zvi Mowshowitz: METR at Anthropic: The Misalignment Report](https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment) (Zvi Mowshowitz · Opinion)
 - [Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'](https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals) (The Next Web)
-- [Azeem Azhar: 🔮 Why AI might reverse the science slowdown](https://www.exponentialview.co/p/three-ways-ai-unjams-science) (Exponential View · Opinion)
 - [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
 - ['They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) (Futurism)
@@ -49,15 +50,15 @@ Updated Sunday, December 27, 2026, 09:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **31/100, Curious (level 2 of 5), down 10 in 24 hours.**
+How Sci-Fi is Today? **48/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- North Korea's crypto thieves used AI at 'nearly every stage' (+12)
-- A priest's Christmas homily cast him as a Jedi. AI, critics say (+5)
-- Older stories cooling off (-27)
+- Google: AI is speeding up the risk of breaking encryption (+30)
+- A priest's Christmas homily cast him as a Jedi. AI, critics say (+3)
+- Older stories cooling off (-24)
 
-Last 24 hours: 41 at 09:15 ET, 43 at 12:15 ET, 37 at 15:13 ET, 49 at 18:14 ET, 37 at 21:12 ET, 40 at 00:13 ET, 34 at 03:13 ET, 30 at 06:13 ET, 31 at 09:13 ET.
+Last 24 hours: 39 at 10:15 ET, 41 at 13:15 ET, 35 at 16:13 ET, 47 at 19:15 ET, 41 at 22:13 ET, 38 at 01:13 ET, 34 at 04:13 ET, 35 at 07:14 ET, 48 at 10:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

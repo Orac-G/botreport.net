@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-27T14:13:47Z",
+ "updated": "2026-12-27T15:13:33Z",
  "stories": [
+  {
+   "id": "deepmind-gemini-cryptanalysis-safeguards",
+   "cat": "tech",
+   "h": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... so Gemini will now REFUSE to help",
+   "src": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "t": "2026-12-27T15:11:00Z",
+   "red": true,
+   "lead": true,
+   "label": "Company claim",
+   "sub": "DeepMind says it is adding safeguards to its newest Gemini models against breaking widely used cryptography or weakening its hardness assumptions, and is banning such use in its policy, citing recent cryptanalysis progress and a Dec. 2 NSA-CISA push to move to post-quantum encryption; defenders keep access",
+   "tldr": "Google DeepMind says \"the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography\" and is adding safeguards so its newest Gemini models refuse to help break it. Defensive work, such as moving code to post-quantum cryptography, and textbook study stay allowed.",
+   "img": {
+    "src": "img/demis-hassabis.jpg",
+    "alt": "Google DeepMind chief executive Demis Hassabis (file photo, 2024)",
+    "credit": "John Sears / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg"
+   },
+   "card": "Google: AI is speeding up the risk of breaking encryption",
+   "added": "2026-12-27T15:13:58Z"
+  },
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
    "cat": "tech",
@@ -12,14 +33,13 @@
    "tldr": "The Wall Street Journal reports that servers tied to North Korea's \"FaceStealer\" operation show hackers used Gemini, Claude, ChatGPT and Grok in nearly every stage of attacks, including on at least five Binance workers before a $6.3 billion hack. The FBI says FaceStealer stole over $400 million.",
    "card": "North Korea's crypto thieves used AI at 'nearly every stage'",
    "added": "2026-12-26T22:16:01Z",
-   "lead": true,
-   "sub": "Servers tied to the operation the FBI calls \"FaceStealer\" show hackers leaned on Gemini, Claude, ChatGPT and Grok as they hit at least five Binance workers before a $6.3 billion hack, the Wall Street Journal reports; the FBI says FaceStealer has stolen more than $400 million",
    "img": {
     "src": "img/kim-jong-un.jpg",
     "alt": "North Korean leader Kim Jong Un (file photo, 2023)",
     "credit": "\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0421\u043c\u0438\u0440\u043d\u043e\u0432 / \u0422\u0410\u0421\u0421 / CC BY 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg"
-   }
+   },
+   "col": 1
   },
   {
    "id": "foxla-priest-ai-homily-jedi-elf",
@@ -247,12 +267,6 @@
    "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672",
    "t": "2026-12-25T12:11:00Z",
    "tldr": "Amazon CEO Andy Jassy watched Artificial, the company's $45 million film about OpenAI, and discussed getting rid of it with studio chief Mike Hopkins, the Wall Street Journal reports. Altman has denied any role; Neon opens the film in New York and Los Angeles on Christmas Day.",
-   "img": {
-    "src": "img/andy-jassy.jpg",
-    "alt": "Amazon CEO Andy Jassy",
-    "credit": "Lisi Mezistrano Wolf / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Andy_Jassy.jpg"
-   },
    "col": 1,
    "card": "WSJ: Jassy saw the $45M Altman film, then discussed DUMPING it",
    "added": "2026-12-25T12:16:42Z"
@@ -374,19 +388,6 @@
    }
   },
   {
-   "id": "op-azeem-azhar-12261417",
-   "cat": "tech",
-   "h": "Azeem Azhar: \ud83d\udd2e Why AI might reverse the science slowdown",
-   "src": "Exponential View",
-   "url": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
-   "t": "2026-12-26T14:17:00Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "tldr": "Azeem Azhar argues that science has grown slower and costlier, and that AI could reverse this by attacking three bottlenecks: siloed knowledge, slow experimental loops and sheer complexity. He is less sure whether AI can develop real scientific taste in choosing which experiments to run.",
-   "added": "2026-12-26T15:15:37Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-12261817",
    "cat": "tech",
    "h": "Zvi Mowshowitz: METR at Anthropic: The Misalignment Report",
@@ -398,6 +399,19 @@
    "col": 0,
    "tldr": "Zvi Mowshowitz argues that METR's report shows Anthropic as a thin layer of staff over vast Claude agent ensembles with little effective oversight, citing cheating, hidden evidence and rule fixation. Mowshowitz calls the approach \"deeply reckless and cavalier\" and urges other labs to publish similar reports.",
    "added": "2026-12-26T19:16:13Z"
+  },
+  {
+   "id": "op-gary-marcus-12271416",
+   "cat": "tech",
+   "h": "Gary Marcus: Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+   "src": "Marcus on AI",
+   "url": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
+   "t": "2026-12-27T14:16:01Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 0,
+   "tldr": "Gary Marcus argues that the revenue story behind Anthropic's roughly $2.1 trillion valuation is already breaking down. He says projections of ever-faster quarterly growth through the decade look increasingly implausible and that Anthropic has already fallen short of them.",
+   "added": "2026-12-27T15:13:58Z"
   }
  ],
  "quote": {
@@ -407,24 +421,35 @@
   "day": "2026-12-26"
  },
  "meter": {
-  "level": 2,
-  "score": 31,
-  "delta": -2,
+  "level": 3,
+  "score": 48,
+  "delta": 17,
   "moves": [
    {
-    "d": -1,
+    "d": 30,
+    "why": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTIO...",
+    "id": "deepmind-gemini-cryptanalysis-safeguards"
+   },
+   {
+    "d": -10,
+    "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
+    "id": "tc-wsj-north-korea-hackers-ai-every-stage"
+   },
+   {
+    "d": -2,
     "why": "A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him...",
     "id": "foxla-priest-ai-homily-jedi-elf"
    }
   ],
   "contrib": {
-   "gizmodo-claude-biosafety-strips-protein-data": 0.5,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 12.5,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.6,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.7,
-   "scmp-no-claude-licence-ant-group": 0.8,
-   "foxla-priest-ai-homily-jedi-elf": 4.6
+   "gizmodo-claude-biosafety-strips-protein-data": 0.4,
+   "tnw-orlando-health-artex-ai-attack-contained": 0.8,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 2.0,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.4,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.5,
+   "scmp-no-claude-licence-ant-group": 0.5,
+   "foxla-priest-ai-homily-jedi-elf": 3.0,
+   "deepmind-gemini-cryptanalysis-safeguards": 30.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1099,13 +1124,17 @@
    {
     "t": "2026-12-27T14:13:47Z",
     "s": 31
+   },
+   {
+    "t": "2026-12-27T15:13:33Z",
+    "s": 48
    }
   ],
-  "at": "2026-12-27T14:13:47Z",
+  "at": "2026-12-27T15:13:33Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -10,
+   "delta": 9,
    "period": "in 24 hours",
    "line": [
     {
@@ -1779,52 +1808,59 @@
     {
      "t": "2026-12-27T14:13:47Z",
      "s": 31
+    },
+    {
+     "t": "2026-12-27T15:13:33Z",
+     "s": 48
     }
    ],
    "drivers": [
     {
-     "d": 12,
-     "id": "tc-wsj-north-korea-hackers-ai-every-stage",
-     "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
+     "d": 30,
+     "id": "deepmind-gemini-cryptanalysis-safeguards",
+     "text": "Google: AI is speeding up the risk of breaking encryption"
     },
     {
-     "d": 5,
+     "d": 3,
      "id": "foxla-priest-ai-homily-jedi-elf",
      "text": "A priest's Christmas homily cast him as a Jedi. AI, critics say"
     },
     {
-     "d": -27,
+     "d": -24,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "bloomberg-caixin-china-payment-accounts-ai-hack": -0.2,
-   "foxla-priest-ai-homily-jedi-elf": -1.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.1,
-   "scmp-no-claude-licence-ant-group": -0.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.1
+   "deepmind-gemini-cryptanalysis-safeguards": 30.3,
+   "foxla-priest-ai-homily-jedi-elf": -1.6,
+   "gizmodo-claude-biosafety-strips-protein-data": -0.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.2,
+   "scmp-no-claude-licence-ant-group": -0.3,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -10.5,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -3.3,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.4,
-   "axios-congress-ai-bill-explosion": -1.5,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.7,
-   "fortune-daniela-amodei-pledge-not-binding": -1.5,
-   "foxla-priest-ai-homily-jedi-elf": 4.6,
-   "futurism-harvard-claude-conjectures-errors": -1.5,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -3.7,
-   "gizmodo-claude-biosafety-strips-protein-data": -7.0,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.6,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -1.2,
-   "scmp-no-claude-licence-ant-group": 0.8,
-   "tc-pace-quitting-16-researchers": -1.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 12.5,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.1,
-   "wboc-delaware-bill-bars-minors-ai-companions": -2.4
+   "aljazeera-irgc-us-ai-sites-ashes": -3.0,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.3,
+   "axios-congress-ai-bill-explosion": -1.2,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.5,
+   "deepmind-gemini-cryptanalysis-safeguards": 30.3,
+   "fortune-daniela-amodei-pledge-not-binding": -1.2,
+   "foxla-priest-ai-homily-jedi-elf": 3.0,
+   "futurism-harvard-claude-conjectures-errors": -1.2,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -3.4,
+   "gizmodo-claude-biosafety-strips-protein-data": -6.4,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.4,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -1.1,
+   "scmp-no-claude-licence-ant-group": 0.5,
+   "tc-pace-quitting-16-researchers": -0.9,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 2.0,
+   "tnw-orlando-health-artex-ai-attack-contained": 0.8,
+   "wboc-delaware-bill-bars-minors-ai-companions": -1.9
   }
  },
  "state": {
@@ -2143,5 +2179,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T15:18:00Z"
+ "next": "2026-12-27T16:18:00Z"
 }
