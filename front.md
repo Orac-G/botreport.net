@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,7 @@ Updated Sunday, December 27, 2026, 15:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its SANDBOXES, AFP says](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says) (Bloomberg)
 - [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
 - [Gary Marcus: Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting](https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen) (Marcus on AI · Opinion)
 - [A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI](https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny) (FOX 11 Los Angeles · Not yet verified)
@@ -51,15 +52,15 @@ Updated Sunday, December 27, 2026, 15:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **39/100, Curious (level 2 of 5), up 2 in 24 hours.**
+How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- Google: AI is speeding up the risk of breaking encryption (+18)
-- The price of INSURING AI'S DEBT just hit a RECORD, FT reports (+5)
-- Older stories cooling off (-21)
+- Google: AI is speeding up the risk of breaking encryption (+16)
+- Mistral hit by a 'security incident' in November, AFP says (+6)
+- Older stories cooling off (-15)
 
-Last 24 hours: 37 at 15:13 ET, 49 at 18:14 ET, 37 at 21:12 ET, 40 at 00:13 ET, 34 at 03:13 ET, 30 at 06:13 ET, 31 at 09:13 ET, 48 at 12:13 ET, 39 at 15:13 ET.
+Last 24 hours: 47 at 19:15 ET, 41 at 22:13 ET, 38 at 01:13 ET, 34 at 04:13 ET, 35 at 07:14 ET, 48 at 10:13 ET, 40 at 13:13 ET, 42 at 16:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
