@@ -53,7 +53,7 @@ How Sci-Fi is Today? **34/100, Curious (level 2 of 5), up 3 in 24 hours.**
 What moved it:
 
 - North Korea's crypto thieves used AI at 'nearly every stage' (+14)
-- 'NO CLAUDE': Chinese developers, an ANT GROUP team among... (+2)
+- 'No Claude': Chinese developers, Ant team too, bar Anthropic (+2)
 - Older stories cooling off (-13)
 
 Last 24 hours: 44 at 07:17 ET, 39 at 10:15 ET, 41 at 13:15 ET, 35 at 16:13 ET, 47 at 19:15 ET, 41 at 22:13 ET, 38 at 01:13 ET, 34 at 04:13 ET.
