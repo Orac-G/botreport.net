@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:13:53Z",
+ "updated": "2026-12-27T05:13:23Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -383,41 +383,31 @@
  },
  "meter": {
   "level": 3,
-  "score": 43,
-  "delta": 2,
+  "score": 40,
+  "delta": -3,
   "moves": [
    {
-    "d": 6,
+    "d": -1,
     "why": "Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment...",
     "id": "bloomberg-caixin-china-payment-accounts-ai-hack"
    },
    {
-    "d": -2,
+    "d": -1,
     "why": "SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEA...",
     "id": "koreaherald-sk-hynix-hbm4e-mass-production"
-   },
-   {
-    "d": -1,
-    "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
-    "id": "tc-wsj-north-korea-hackers-ai-every-stage"
    }
   ],
   "contrib": {
-   "aljazeera-irgc-us-ai-sites-ashes": 0.6,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 0.7,
-   "gizmodo-claude-biosafety-strips-protein-data": 1.3,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.1,
-   "tnw-orlando-health-artex-ai-attack-contained": 3.0,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 16.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 5.1,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 6.4
+   "aljazeera-irgc-us-ai-sites-ashes": 0.5,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 0.6,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.2,
+   "tnw-orlando-health-artex-ai-attack-contained": 2.8,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 15.8,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 4.2,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 5.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T04:14:28Z",
-    "s": 55
-   },
    {
     "t": "2026-12-20T05:13:34Z",
     "s": 48
@@ -1089,19 +1079,19 @@
    {
     "t": "2026-12-27T04:13:53Z",
     "s": 43
+   },
+   {
+    "t": "2026-12-27T05:13:23Z",
+    "s": 40
    }
   ],
-  "at": "2026-12-27T04:13:53Z",
+  "at": "2026-12-27T05:13:23Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 7,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T04:14:28Z",
-     "s": 55
-    },
     {
      "t": "2026-12-20T05:13:34Z",
      "s": 48
@@ -1773,6 +1763,10 @@
     {
      "t": "2026-12-27T04:13:53Z",
      "s": 43
+    },
+    {
+     "t": "2026-12-27T05:13:23Z",
+     "s": 40
     }
    ],
    "drivers": [
@@ -1782,7 +1776,7 @@
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "bloomberg-caixin-china-payment-accounts-ai-hack",
      "text": "AI-armed hackers hit 50+ Chinese payment firms, Caixin says"
     },
@@ -1794,30 +1788,27 @@
   },
   "change": {
    "aljazeera-irgc-us-ai-sites-ashes": -0.1,
-   "axios-congress-ai-bill-explosion": -0.1,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 6.4,
-   "fortune-daniela-amodei-pledge-not-binding": -0.1,
-   "futurism-harvard-claude-conjectures-errors": -0.1,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -1.2,
    "gizmodo-claude-apollo8-china-hbomb-flash": -0.1,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.2,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -1.5,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -1.4,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.5
+   "gizmodo-claude-biosafety-strips-protein-data": -0.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.9,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.3,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.2,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -9.7,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 6.4,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -10.8,
-   "gizmodo-claude-biosafety-strips-protein-data": 1.3,
+   "aljazeera-irgc-us-ai-sites-ashes": -8.9,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 5.2,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -9.9,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.2,
    "guardian-king-christmas-ai-great-harm": -0.1,
-   "koreaherald-customs-ai-breach-860k": -0.9,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 5.1,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -3.6,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 16.1,
-   "tnw-orlando-health-artex-ai-attack-contained": 3.0,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.1
+   "koreaherald-customs-ai-breach-860k": -0.8,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 4.2,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -3.3,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 15.8,
+   "tnw-orlando-health-artex-ai-attack-contained": 2.8
   }
  },
  "state": {
@@ -1975,19 +1966,19 @@
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49345.0,
-     "chg": 0.94
+     "price": 49324.0,
+     "chg": 0.84
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1580.6,
-     "chg": 1.44
+     "price": 1580.01,
+     "chg": 1.32
     }
    ]
   },
   "deals": {
-   "asOf": "Dec 26",
+   "asOf": "Dec 27",
    "total": "$1.48 trillion",
    "count": 31,
    "since": "Jan 6",
@@ -2045,7 +2036,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Dec 26",
+   "asOf": "Dec 27",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -2136,5 +2127,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T05:18:00Z"
+ "next": "2026-12-27T06:18:00Z"
 }
