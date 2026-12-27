@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-27T21:13:42Z",
+ "updated": "2026-12-27T22:13:51Z",
  "stories": [
+  {
+   "id": "nbc-trump-wont-sign-chip-export-bill",
+   "cat": "politics",
+   "h": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW anyway, and says China's farm deal is 'DEAD'",
+   "src": "NBC News",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142",
+   "t": "2026-12-27T22:11:00Z",
+   "red": true,
+   "lead": true,
+   "sub": "Days after telling NBC he would sign it, Trump says the unanimously passed Export Controls Modernization Act, which bans Nvidia's Blackwell chips for China, is 'not necessary' and will move forward without his signature; the White House reportedly warned lawmakers it could trigger 'World War III'",
+   "tldr": "Trump said Sunday he will not sign the unanimously passed Export Controls Modernization Act but will let it become law, days after telling NBC News he would sign it. He called it \"not necessary\" and said China's pledged farm purchases are \"DEAD\"; it would become law Jan. 1.",
+   "img": {
+    "src": "img/donald-trump.jpg",
+    "alt": "President Donald Trump (official portrait, 2025)",
+    "credit": "Daniel Torok / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   },
+   "card": "Trump won't sign the AI chip curbs, but lets them become law",
+   "added": "2026-12-27T22:14:05Z"
+  },
   {
    "id": "deepmind-gemini-cryptanalysis-safeguards",
    "cat": "tech",
@@ -9,7 +29,6 @@
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "t": "2026-12-27T15:11:00Z",
    "red": true,
-   "lead": true,
    "label": "Company claim",
    "sub": "DeepMind says it is adding safeguards to its newest Gemini models against breaking widely used cryptography or weakening its hardness assumptions, and is banning such use in its policy, citing recent cryptanalysis progress and a Dec. 2 NSA-CISA push to move to post-quantum encryption; defenders keep access",
    "tldr": "Google DeepMind says \"the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography\" and is adding safeguards so its newest Gemini models refuse to help break it. Defensive work, such as moving code to post-quantum cryptography, and textbook study stay allowed.",
@@ -24,7 +43,8 @@
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51074534",
     "comments": 181
-   }
+   },
+   "col": 0
   },
   {
    "id": "bloomberg-mistral-november-security-incident",
@@ -404,7 +424,7 @@
    "tldr": "An Amsterdam court ordered an immediate ban on sales of Meta's smart glasses in the Netherlands and barred Meta from using recordings of Dutch residents to train AI models, AP reports. Meta faces fines of \u20ac100,000 a day from Jan. 18, up to \u20ac10 million, and says it will appeal.",
    "card": "Dutch court bans Meta's AI glasses, and AI training on the Dutch",
    "added": "2026-12-24T20:14:50Z",
-   "col": 0
+   "col": 2
   },
   {
    "id": "cyberscoop-artex-ai-agents-us-government",
@@ -458,45 +478,38 @@
  },
  "meter": {
   "level": 3,
-  "score": 42,
-  "delta": 3,
+  "score": 50,
+  "delta": 8,
   "moves": [
    {
-    "d": 6,
-    "why": "France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its...",
-    "id": "bloomberg-mistral-november-security-incident"
+    "d": 23,
+    "why": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW any...",
+    "id": "nbc-trump-wont-sign-chip-export-bill"
    },
    {
-    "d": -2,
+    "d": -10,
     "why": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTIO...",
     "id": "deepmind-gemini-cryptanalysis-safeguards"
    },
    {
-    "d": -1,
-    "why": "The price of INSURING AI'S DEBT just hit a RECORD, FT reports...",
-    "id": "ft-ai-debt-insurance-cost-record"
+    "d": -2,
+    "why": "France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its...",
+    "id": "bloomberg-mistral-november-security-incident"
    }
   ],
   "contrib": {
-   "tnw-orlando-health-artex-ai-attack-contained": 0.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.1,
+   "tnw-orlando-health-artex-ai-attack-contained": 0.3,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 0.9,
    "scmp-no-claude-licence-ant-group": 0.1,
-   "foxla-priest-ai-homily-jedi-elf": 0.8,
-   "deepmind-gemini-cryptanalysis-safeguards": 16.3,
-   "abc-hinton-bleak-future-keep-us-around": 2.6,
-   "ft-ai-debt-insurance-cost-record": 4.1,
-   "bloomberg-mistral-november-security-incident": 6.5
+   "foxla-priest-ai-homily-jedi-elf": 0.6,
+   "deepmind-gemini-cryptanalysis-safeguards": 6.1,
+   "abc-hinton-bleak-future-keep-us-around": 1.8,
+   "ft-ai-debt-insurance-cost-record": 2.9,
+   "bloomberg-mistral-november-security-incident": 4.6,
+   "nbc-trump-wont-sign-chip-export-bill": 22.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T21:13:56Z",
-    "s": 40
-   },
-   {
-    "t": "2026-12-20T22:12:56Z",
-    "s": 38
-   },
    {
     "t": "2026-12-20T23:13:22Z",
     "s": 36
@@ -1164,23 +1177,19 @@
    {
     "t": "2026-12-27T21:13:42Z",
     "s": 42
+   },
+   {
+    "t": "2026-12-27T22:13:51Z",
+    "s": 50
    }
   ],
-  "at": "2026-12-27T21:13:42Z",
+  "at": "2026-12-27T22:13:51Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 7,
+   "delta": 0,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T21:13:56Z",
-     "s": 40
-    },
-    {
-     "t": "2026-12-20T22:12:56Z",
-     "s": 38
-    },
     {
      "t": "2026-12-20T23:13:22Z",
      "s": 36
@@ -1848,53 +1857,58 @@
     {
      "t": "2026-12-27T21:13:42Z",
      "s": 42
+    },
+    {
+     "t": "2026-12-27T22:13:51Z",
+     "s": 50
     }
    ],
    "drivers": [
     {
-     "d": 16,
+     "d": 23,
+     "id": "nbc-trump-wont-sign-chip-export-bill",
+     "text": "Trump won't sign the AI chip curbs, but lets them become law"
+    },
+    {
+     "d": 6,
      "id": "deepmind-gemini-cryptanalysis-safeguards",
      "text": "Google: AI is speeding up the risk of breaking encryption"
     },
     {
-     "d": 6,
-     "id": "bloomberg-mistral-november-security-incident",
-     "text": "Mistral hit by a 'security incident' in November, AFP says"
-    },
-    {
-     "d": -15,
+     "d": -29,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-hinton-bleak-future-keep-us-around": -0.7,
-   "bloomberg-mistral-november-security-incident": 6.5,
-   "deepmind-gemini-cryptanalysis-safeguards": -1.5,
-   "foxla-priest-ai-homily-jedi-elf": -0.3,
+   "abc-hinton-bleak-future-keep-us-around": -0.8,
+   "bloomberg-mistral-november-security-incident": -1.9,
+   "deepmind-gemini-cryptanalysis-safeguards": -10.2,
+   "foxla-priest-ai-homily-jedi-elf": -0.2,
    "ft-ai-debt-insurance-cost-record": -1.2,
-   "scmp-no-claude-licence-ant-group": -0.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1,
+   "nbc-trump-wont-sign-chip-export-bill": 22.6,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.2,
    "tnw-orlando-health-artex-ai-attack-contained": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 2.6,
-   "aljazeera-irgc-us-ai-sites-ashes": -1.6,
-   "axios-congress-ai-bill-explosion": -0.3,
-   "bloomberg-mistral-november-security-incident": 6.5,
-   "deepmind-gemini-cryptanalysis-safeguards": 16.3,
-   "fortune-daniela-amodei-pledge-not-binding": -0.3,
-   "foxla-priest-ai-homily-jedi-elf": 0.8,
-   "ft-ai-debt-insurance-cost-record": 4.1,
-   "futurism-harvard-claude-conjectures-errors": -0.3,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -1.8,
-   "gizmodo-claude-biosafety-strips-protein-data": -3.6,
+   "abc-hinton-bleak-future-keep-us-around": 1.8,
+   "aljazeera-irgc-us-ai-sites-ashes": -1.3,
+   "axios-congress-ai-bill-explosion": -0.2,
+   "bloomberg-mistral-november-security-incident": 4.6,
+   "deepmind-gemini-cryptanalysis-safeguards": 6.1,
+   "fortune-daniela-amodei-pledge-not-binding": -0.2,
+   "foxla-priest-ai-homily-jedi-elf": 0.6,
+   "ft-ai-debt-insurance-cost-record": 2.9,
+   "futurism-harvard-claude-conjectures-errors": -0.2,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -1.4,
+   "gizmodo-claude-biosafety-strips-protein-data": -2.8,
+   "nbc-trump-wont-sign-chip-export-bill": 22.6,
    "scmp-no-claude-licence-ant-group": 0.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.1,
-   "tnw-orlando-health-artex-ai-attack-contained": -7.6,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.5
+   "tc-wsj-north-korea-hackers-ai-every-stage": -14.9,
+   "tnw-orlando-health-artex-ai-attack-contained": -6.0,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.4
   }
  },
  "state": {
@@ -2045,21 +2059,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:13 ET",
+   "asOf": "16:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49784.0,
-     "chg": 0.85
+     "price": 49777.0,
+     "chg": 0.83
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1589.82,
-     "chg": 0.9
+     "price": 1589.48,
+     "chg": 0.86
     }
    ]
   },
@@ -2167,7 +2181,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:13 ET",
+   "asOf": "16:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2213,5 +2227,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T22:18:00Z"
+ "next": "2026-12-27T23:18:00Z"
 }

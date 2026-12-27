@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 16:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... so Gemini will now REFUSE to help: DeepMind says it is adding safeguards to its newest Gemini models against breaking widely used cryptography or weakening its hardness assumptions, and is banning such use in its policy, citing recent cryptanalysis progress and a Dec. 2 NSA-CISA push to move to post-quantum encryption; defenders keep access](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Google DeepMind · Company claim)
+- [Trump REFUSES to sign the AI CHIP curbs... lets them become LAW anyway, and says China's farm deal is 'DEAD': Days after telling NBC he would sign it, Trump says the unanimously passed Export Controls Modernization Act, which bans Nvidia's Blackwell chips for China, is 'not necessary' and will move forward without his signature; the White House reportedly warned lawmakers it could trigger 'World War III'](https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142) (NBC News)
 
 ## Top stories
 
@@ -18,6 +18,7 @@ Updated Sunday, December 27, 2026, 16:13 ET. Every headline links to the origina
 
 - [France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its SANDBOXES, AFP says](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says) (Bloomberg)
 - [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
+- [Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... so Gemini will now REFUSE to help](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Google DeepMind · Company claim)
 - [Gary Marcus: Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting](https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen) (Marcus on AI · Opinion)
 - [A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI](https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny) (FOX 11 Los Angeles · Not yet verified)
 - [Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin) (Bloomberg)
@@ -52,15 +53,15 @@ Updated Sunday, December 27, 2026, 16:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 7 in 24 hours.**
+How Sci-Fi is Today? **50/100, Uncanny (level 3 of 5), unchanged in 24 hours.**
 
 What moved it:
 
-- Google: AI is speeding up the risk of breaking encryption (+16)
-- Mistral hit by a 'security incident' in November, AFP says (+6)
-- Older stories cooling off (-15)
+- Trump won't sign the AI chip curbs, but lets them become law (+23)
+- Google: AI is speeding up the risk of breaking encryption (+6)
+- Older stories cooling off (-29)
 
-Last 24 hours: 47 at 19:15 ET, 41 at 22:13 ET, 38 at 01:13 ET, 34 at 04:13 ET, 35 at 07:14 ET, 48 at 10:13 ET, 40 at 13:13 ET, 42 at 16:13 ET.
+Last 24 hours: 50 at 17:14 ET, 39 at 20:13 ET, 43 at 23:13 ET, 36 at 02:13 ET, 32 at 05:12 ET, 33 at 08:12 ET, 46 at 11:13 ET, 42 at 14:14 ET, 50 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
