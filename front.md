@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 22:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -13,10 +13,10 @@ Updated Saturday, December 26, 2026, 22:13 ET. Every headline links to the origi
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
 - ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
-- [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
 
 ## All stories (newest first)
 
+- [Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin) (Bloomberg)
 - [SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEAD OF SCHEDULE... and ahead of Samsung](https://www.koreaherald.com/article/10980844) (Korea Herald)
 - [Zvi Mowshowitz: METR at Anthropic: The Misalignment Report](https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment) (Zvi Mowshowitz · Opinion)
 - [Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'](https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals) (The Next Web)
@@ -25,6 +25,7 @@ Updated Saturday, December 26, 2026, 22:13 ET. Every headline links to the origi
 - ['They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) (Futurism)
 - [Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745) (Gizmodo)
 - [A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...](https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village) (AP via The Korea Times)
+- [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
 - [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
 - [The KING'S Christmas message: new technologies could do 'TREMENDOUS GOOD and also GREAT HARM'...](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) (The Guardian · Corrected: Our headline said the King described AI as able to do 'tremendous good and also great harm'; he said it of new technologies and did not name AI in the speech.)
 - [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
@@ -46,15 +47,15 @@ Updated Saturday, December 26, 2026, 22:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), up 5 in 24 hours.**
+How Sci-Fi is Today? **43/100, Uncanny (level 3 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- North Korea's crypto thieves used AI at 'nearly every stage' (+18)
-- SK hynix beats Samsung to mass-producing next AI memory chip (+7)
-- Older stories cooling off (-20)
+- North Korea's crypto thieves used AI at 'nearly every stage' (+16)
+- AI-armed hackers hit 50+ Chinese payment firms, Caixin says (+6)
+- Older stories cooling off (-15)
 
-Last 24 hours: 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET, 44 at 07:17 ET, 39 at 10:15 ET, 41 at 13:15 ET, 35 at 16:13 ET, 47 at 19:15 ET, 41 at 22:13 ET.
+Last 24 hours: 36 at 23:13 ET, 36 at 02:14 ET, 38 at 05:13 ET, 42 at 08:14 ET, 37 at 11:14 ET, 39 at 14:14 ET, 50 at 17:14 ET, 39 at 20:13 ET, 43 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

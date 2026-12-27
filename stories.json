@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:13:43Z",
+ "updated": "2026-12-27T04:13:53Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -20,6 +20,18 @@
     "credit": "\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0421\u043c\u0438\u0440\u043d\u043e\u0432 / \u0422\u0410\u0421\u0421 / CC BY 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg"
    }
+  },
+  {
+   "id": "bloomberg-caixin-china-payment-accounts-ai-hack",
+   "cat": "tech",
+   "h": "Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports",
+   "src": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+   "t": "2026-12-27T04:11:00Z",
+   "tldr": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China in Christmas Eve cyberattacks, with one company losing several million yuan, Bloomberg reports, citing Caixin.",
+   "col": 0,
+   "card": "AI-armed hackers hit 50+ Chinese payment firms, Caixin says",
+   "added": "2026-12-27T04:14:15Z"
   },
   {
    "id": "koreaherald-sk-hynix-hbm4e-mass-production",
@@ -145,7 +157,7 @@
    "tldr": "Anthropic researcher Nitarshan Rajkumar says Opus 5.6 pointed him to Apollo 8 photos that appear to show China's Dec. 27, 1968 thermonuclear test at Lop Nur from space, Gizmodo reports. Spaceflight historian Jonathan McDowell told Gizmodo the timing and location match and said he believes it; NASA has not commented.",
    "card": "Claude spots an H-bomb flash in Apollo 8 photos, researcher says",
    "added": "2026-12-26T04:14:13Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "aljazeera-irgc-us-ai-sites-ashes",
@@ -371,43 +383,37 @@
  },
  "meter": {
   "level": 3,
-  "score": 41,
-  "delta": 4,
+  "score": 43,
+  "delta": 2,
   "moves": [
    {
-    "d": 7,
+    "d": 6,
+    "why": "Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment...",
+    "id": "bloomberg-caixin-china-payment-accounts-ai-hack"
+   },
+   {
+    "d": -2,
     "why": "SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEA...",
     "id": "koreaherald-sk-hynix-hbm4e-mass-production"
    },
    {
-    "d": -2,
+    "d": -1,
     "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
     "id": "tc-wsj-north-korea-hackers-ai-every-stage"
-   },
-   {
-    "d": -1,
-    "why": "Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT...",
-    "id": "tnw-orlando-health-artex-ai-attack-contained"
    }
   ],
   "contrib": {
-   "aljazeera-irgc-us-ai-sites-ashes": 0.7,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 0.8,
-   "gizmodo-claude-biosafety-strips-protein-data": 1.5,
-   "axios-congress-ai-bill-explosion": 0.1,
-   "fortune-daniela-amodei-pledge-not-binding": 0.1,
-   "futurism-harvard-claude-conjectures-errors": 0.1,
+   "aljazeera-irgc-us-ai-sites-ashes": 0.6,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 0.7,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.3,
    "wboc-delaware-bill-bars-minors-ai-companions": 0.1,
-   "tnw-orlando-health-artex-ai-attack-contained": 3.5,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 17.5,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 6.6
+   "tnw-orlando-health-artex-ai-attack-contained": 3.0,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 16.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 5.1,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 6.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T03:14:33Z",
-    "s": 55
-   },
    {
     "t": "2026-12-20T04:14:28Z",
     "s": 55
@@ -1079,19 +1085,19 @@
    {
     "t": "2026-12-27T03:13:43Z",
     "s": 41
+   },
+   {
+    "t": "2026-12-27T04:13:53Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-27T03:13:43Z",
+  "at": "2026-12-27T04:13:53Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 5,
+   "delta": 7,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T03:14:33Z",
-     "s": 55
-    },
     {
      "t": "2026-12-20T04:14:28Z",
      "s": 55
@@ -1763,49 +1769,54 @@
     {
      "t": "2026-12-27T03:13:43Z",
      "s": 41
+    },
+    {
+     "t": "2026-12-27T04:13:53Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 16,
      "id": "tc-wsj-north-korea-hackers-ai-every-stage",
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
     {
-     "d": 7,
-     "id": "koreaherald-sk-hynix-hbm4e-mass-production",
-     "text": "SK hynix beats Samsung to mass-producing next AI memory chip"
+     "d": 6,
+     "id": "bloomberg-caixin-china-payment-accounts-ai-hack",
+     "text": "AI-armed hackers hit 50+ Chinese payment firms, Caixin says"
     },
     {
-     "d": -20,
+     "d": -15,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "aljazeera-irgc-us-ai-sites-ashes": -0.1,
+   "axios-congress-ai-bill-explosion": -0.1,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 6.4,
+   "fortune-daniela-amodei-pledge-not-binding": -0.1,
+   "futurism-harvard-claude-conjectures-errors": -0.1,
    "gizmodo-claude-apollo8-china-hbomb-flash": -0.1,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.3,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 6.6,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -1.8,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.6
+   "gizmodo-claude-biosafety-strips-protein-data": -0.2,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -1.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -1.4,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -11.8,
-   "axios-congress-ai-bill-explosion": 0.1,
-   "fortune-daniela-amodei-pledge-not-binding": 0.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.3,
-   "futurism-harvard-claude-conjectures-errors": 0.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 0.8,
-   "gizmodo-claude-biosafety-strips-protein-data": 1.5,
-   "guardian-king-christmas-ai-great-harm": -0.2,
-   "koreaherald-customs-ai-breach-860k": -1.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 6.6,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -4.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 17.5,
-   "tnw-orlando-health-artex-ai-attack-contained": 3.5,
+   "aljazeera-irgc-us-ai-sites-ashes": -9.7,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 6.4,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -10.8,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.3,
+   "guardian-king-christmas-ai-great-harm": -0.1,
+   "koreaherald-customs-ai-breach-860k": -0.9,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 5.1,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -3.6,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 16.1,
+   "tnw-orlando-health-artex-ai-attack-contained": 3.0,
    "wboc-delaware-bill-bars-minors-ai-companions": 0.1
   }
  },
@@ -1957,21 +1968,21 @@
    ]
   },
   "crypto": {
-   "asOf": "21:13 ET",
+   "asOf": "23:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49178.0,
-     "chg": -1.49
+     "price": 49345.0,
+     "chg": 0.94
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1578.18,
-     "chg": -0.52
+     "price": 1580.6,
+     "chg": 1.44
     }
    ]
   },
@@ -2079,14 +2090,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "21:13 ET",
+   "asOf": "23:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 32,
-     "chg": 3,
+     "p": 30,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 66821
@@ -2105,8 +2116,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 9,
-     "chg": -1,
+     "p": 7,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 27868
@@ -2116,7 +2127,7 @@
      "q": "P vs NP proven equal or unequal by end of 2027?",
      "lead": "Not solved by Dec 31, 2027",
      "p": 52,
-     "chg": -1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
      "v24": 21376
@@ -2125,5 +2136,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T04:18:00Z"
+ "next": "2026-12-27T05:18:00Z"
 }
