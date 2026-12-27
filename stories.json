@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:14:21Z",
+ "updated": "2026-12-27T20:13:14Z",
  "stories": [
   {
    "id": "deepmind-gemini-cryptanalysis-safeguards",
@@ -20,7 +20,11 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg"
    },
    "card": "Google: AI is speeding up the risk of breaking encryption",
-   "added": "2026-12-27T15:13:58Z"
+   "added": "2026-12-27T15:13:58Z",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=51074534",
+    "comments": 163
+   }
   },
   {
    "id": "abc-hinton-bleak-future-keep-us-around",
@@ -437,19 +441,14 @@
   "day": "2026-12-27"
  },
  "meter": {
-  "level": 3,
-  "score": 42,
-  "delta": 2,
+  "level": 2,
+  "score": 39,
+  "delta": -3,
   "moves": [
    {
-    "d": 6,
+    "d": -1,
     "why": "The price of INSURING AI'S DEBT just hit a RECORD, FT reports...",
     "id": "ft-ai-debt-insurance-cost-record"
-   },
-   {
-    "d": -2,
-    "why": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTIO...",
-    "id": "deepmind-gemini-cryptanalysis-safeguards"
    },
    {
     "d": -1,
@@ -459,23 +458,15 @@
   ],
   "contrib": {
    "tnw-orlando-health-artex-ai-attack-contained": 0.5,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.3,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 1.2,
    "scmp-no-claude-licence-ant-group": 0.2,
-   "foxla-priest-ai-homily-jedi-elf": 1.3,
-   "deepmind-gemini-cryptanalysis-safeguards": 18.3,
-   "abc-hinton-bleak-future-keep-us-around": 4.1,
-   "ft-ai-debt-insurance-cost-record": 6.5
+   "foxla-priest-ai-homily-jedi-elf": 1.1,
+   "deepmind-gemini-cryptanalysis-safeguards": 17.8,
+   "abc-hinton-bleak-future-keep-us-around": 3.3,
+   "ft-ai-debt-insurance-cost-record": 5.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T19:15:14Z",
-    "s": 36
-   },
-   {
-    "t": "2026-12-20T20:13:03Z",
-    "s": 33
-   },
    {
     "t": "2026-12-20T21:13:56Z",
     "s": 40
@@ -1143,23 +1134,19 @@
    {
     "t": "2026-12-27T19:14:21Z",
     "s": 42
+   },
+   {
+    "t": "2026-12-27T20:13:14Z",
+    "s": 39
    }
   ],
-  "at": "2026-12-27T19:14:21Z",
+  "at": "2026-12-27T20:13:14Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 3,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T19:15:14Z",
-     "s": 36
-    },
-    {
-     "t": "2026-12-20T20:13:03Z",
-     "s": 33
-    },
     {
      "t": "2026-12-20T21:13:56Z",
      "s": 40
@@ -1827,6 +1814,10 @@
     {
      "t": "2026-12-27T19:14:21Z",
      "s": 42
+    },
+    {
+     "t": "2026-12-27T20:13:14Z",
+     "s": 39
     }
    ],
    "drivers": [
@@ -1836,7 +1827,7 @@
      "text": "Google: AI is speeding up the risk of breaking encryption"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "ft-ai-debt-insurance-cost-record",
      "text": "The price of INSURING AI'S DEBT just hit a RECORD, FT reports"
     },
@@ -1847,35 +1838,32 @@
    ]
   },
   "change": {
-   "abc-hinton-bleak-future-keep-us-around": -1.2,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.3,
-   "deepmind-gemini-cryptanalysis-safeguards": -1.7,
-   "foxla-priest-ai-homily-jedi-elf": -0.4,
-   "ft-ai-debt-insurance-cost-record": 6.5,
-   "scmp-no-claude-licence-ant-group": -0.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.2,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.1
+   "abc-hinton-bleak-future-keep-us-around": -0.8,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.5,
+   "foxla-priest-ai-homily-jedi-elf": -0.2,
+   "ft-ai-debt-insurance-cost-record": -1.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 4.1,
-   "aljazeera-irgc-us-ai-sites-ashes": -1.9,
+   "abc-hinton-bleak-future-keep-us-around": 3.3,
+   "aljazeera-irgc-us-ai-sites-ashes": -1.7,
    "ap-ukraine-ground-robot-evacuates-civilians": -0.1,
-   "axios-congress-ai-bill-explosion": -0.5,
-   "deepmind-gemini-cryptanalysis-safeguards": 18.3,
-   "fortune-daniela-amodei-pledge-not-binding": -0.5,
-   "foxla-priest-ai-homily-jedi-elf": 1.3,
-   "ft-ai-debt-insurance-cost-record": 6.5,
-   "futurism-harvard-claude-conjectures-errors": -0.5,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -2.1,
-   "gizmodo-claude-biosafety-strips-protein-data": -4.3,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.7,
+   "axios-congress-ai-bill-explosion": -0.4,
+   "deepmind-gemini-cryptanalysis-safeguards": 17.8,
+   "fortune-daniela-amodei-pledge-not-binding": -0.4,
+   "foxla-priest-ai-homily-jedi-elf": 1.1,
+   "ft-ai-debt-insurance-cost-record": 5.3,
+   "futurism-harvard-claude-conjectures-errors": -0.4,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -2.0,
+   "gizmodo-claude-biosafety-strips-protein-data": -3.9,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.6,
    "scmp-no-claude-licence-ant-group": 0.2,
-   "tc-pace-quitting-16-researchers": -0.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.3,
-   "tnw-orlando-health-artex-ai-attack-contained": -9.1,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.8
+   "tc-pace-quitting-16-researchers": -0.3,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 1.2,
+   "tnw-orlando-health-artex-ai-attack-contained": -8.3,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.6
   }
  },
  "state": {
@@ -2026,21 +2014,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:14 ET",
+   "asOf": "14:12 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50163.0,
-     "chg": 1.23
+     "price": 50161.0,
+     "chg": 1.6
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1607.68,
-     "chg": 1.53
+     "price": 1608.9,
+     "chg": 2.12
     }
    ]
   },
@@ -2148,7 +2136,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:14 ET",
+   "asOf": "14:12 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2174,8 +2162,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 7,
-     "chg": -1,
+     "p": 22,
+     "chg": 13,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 35196
@@ -2194,5 +2182,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T20:18:00Z"
+ "next": "2026-12-27T21:18:00Z"
 }
