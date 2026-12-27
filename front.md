@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,9 +10,9 @@ Updated Sunday, December 27, 2026, 11:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built to 'KEEP US AROUND'](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111) (ABC News)
 - ['NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models) (SCMP)
 - [SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEAD OF SCHEDULE and of Samsung...](https://www.koreaherald.com/article/10980844) (Korea Herald)
-- [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 
 ## All stories (newest first)
 
@@ -22,6 +22,7 @@ Updated Sunday, December 27, 2026, 11:13 ET. Every headline links to the origina
 - [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
 - [Zvi Mowshowitz: METR at Anthropic: The Misalignment Report](https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment) (Zvi Mowshowitz · Opinion)
 - [Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'](https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals) (The Next Web)
+- [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
 - ['They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) (Futurism)
@@ -50,15 +51,15 @@ Updated Sunday, December 27, 2026, 11:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **46/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
+How Sci-Fi is Today? **48/100, Uncanny (level 3 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- Google: AI is speeding up the risk of breaking encryption (+30)
-- A priest's Christmas homily cast him as a Jedi. AI, critics say (+2)
-- Older stories cooling off (-23)
+- Google: AI is speeding up the risk of breaking encryption (+27)
+- Hinton: AI isn't being built to 'keep us around' (+6)
+- Older stories cooling off (-28)
 
-Last 24 hours: 37 at 11:14 ET, 39 at 14:14 ET, 50 at 17:14 ET, 39 at 20:13 ET, 43 at 23:13 ET, 36 at 02:13 ET, 32 at 05:12 ET, 33 at 08:12 ET, 46 at 11:13 ET.
+Last 24 hours: 43 at 12:15 ET, 37 at 15:13 ET, 49 at 18:14 ET, 37 at 21:12 ET, 40 at 00:13 ET, 34 at 03:13 ET, 30 at 06:13 ET, 31 at 09:13 ET, 48 at 12:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

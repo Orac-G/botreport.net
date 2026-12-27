@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:13:14Z",
+ "updated": "2026-12-27T17:13:46Z",
  "stories": [
   {
    "id": "deepmind-gemini-cryptanalysis-safeguards",
@@ -21,6 +21,24 @@
    },
    "card": "Google: AI is speeding up the risk of breaking encryption",
    "added": "2026-12-27T15:13:58Z"
+  },
+  {
+   "id": "abc-hinton-bleak-future-keep-us-around",
+   "cat": "tech",
+   "h": "Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built to 'KEEP US AROUND'",
+   "src": "ABC News",
+   "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+   "t": "2026-12-27T17:11:00Z",
+   "img": {
+    "src": "img/geoffrey-hinton.jpg",
+    "alt": "Geoffrey Hinton",
+    "credit": "Cmichel67 / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg"
+   },
+   "tldr": "Geoffrey Hinton told ABC's \"This Week\" that if AI's risks aren't controlled properly, \"it's a very bleak future,\" and that AI isn't being developed in a way that gives it reason to \"keep us around,\" ABC reports. He wants drug-style approval before AI is released.",
+   "top": true,
+   "card": "Hinton: AI isn't being built to 'keep us around'",
+   "added": "2026-12-27T17:13:54Z"
   },
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -112,7 +130,7 @@
    "tldr": "A bill proposed for Delaware's 2027 session would bar minors from AI chatbots designed to form emotional bonds, require age verification and stop chatbots available to minors from producing sexual content or imitating romantic relationships, WBOC reports. Users or parents could sue for $100 to $750 per incident.",
    "card": "Delaware bill would bar kids from AI companions that bond",
    "added": "2026-12-26T14:15:33Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "axios-congress-ai-bill-explosion",
@@ -422,34 +440,21 @@
  },
  "meter": {
   "level": 3,
-  "score": 46,
-  "delta": -2,
-  "moves": [
-   {
-    "d": -1,
-    "why": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTIO...",
-    "id": "deepmind-gemini-cryptanalysis-safeguards"
-   }
-  ],
+  "score": 48,
+  "delta": 2,
+  "moves": [],
   "contrib": {
-   "tnw-orlando-health-artex-ai-attack-contained": 0.7,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.8,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.3,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.4,
-   "scmp-no-claude-licence-ant-group": 0.4,
-   "foxla-priest-ai-homily-jedi-elf": 2.5,
-   "deepmind-gemini-cryptanalysis-safeguards": 29.6
+   "tnw-orlando-health-artex-ai-attack-contained": 0.6,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 1.6,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.2,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.3,
+   "scmp-no-claude-licence-ant-group": 0.3,
+   "foxla-priest-ai-homily-jedi-elf": 1.9,
+   "deepmind-gemini-cryptanalysis-safeguards": 27.3,
+   "abc-hinton-bleak-future-keep-us-around": 6.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T16:14:01Z",
-    "s": 48
-   },
-   {
-    "t": "2026-12-20T17:13:23Z",
-    "s": 39
-   },
    {
     "t": "2026-12-20T18:15:39Z",
     "s": 37
@@ -1117,23 +1122,19 @@
    {
     "t": "2026-12-27T16:13:13Z",
     "s": 46
+   },
+   {
+    "t": "2026-12-27T17:13:46Z",
+    "s": 48
    }
   ],
-  "at": "2026-12-27T16:13:13Z",
+  "at": "2026-12-27T17:13:46Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 9,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T16:14:01Z",
-     "s": 48
-    },
-    {
-     "t": "2026-12-20T17:13:23Z",
-     "s": 39
-    },
     {
      "t": "2026-12-20T18:15:39Z",
      "s": 37
@@ -1801,55 +1802,51 @@
     {
      "t": "2026-12-27T16:13:13Z",
      "s": 46
+    },
+    {
+     "t": "2026-12-27T17:13:46Z",
+     "s": 48
     }
    ],
    "drivers": [
     {
-     "d": 30,
+     "d": 27,
      "id": "deepmind-gemini-cryptanalysis-safeguards",
      "text": "Google: AI is speeding up the risk of breaking encryption"
     },
     {
-     "d": 2,
-     "id": "foxla-priest-ai-homily-jedi-elf",
-     "text": "A priest's Christmas homily cast him as a Jedi. AI, critics say"
+     "d": 6,
+     "id": "abc-hinton-bleak-future-keep-us-around",
+     "text": "Hinton: AI isn't being built to 'keep us around'"
     },
     {
-     "d": -23,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
-  "change": {
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.1,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.7,
-   "foxla-priest-ai-homily-jedi-elf": -0.5,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.4,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.1,
-   "scmp-no-claude-licence-ant-group": -0.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.2,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.1
-  },
+  "change": {},
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -2.8,
+   "abc-hinton-bleak-future-keep-us-around": 6.0,
+   "aljazeera-irgc-us-ai-sites-ashes": -2.3,
    "ap-ukraine-ground-robot-evacuates-civilians": -0.2,
-   "axios-congress-ai-bill-explosion": -1.0,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.4,
-   "deepmind-gemini-cryptanalysis-safeguards": 29.6,
-   "fortune-daniela-amodei-pledge-not-binding": -1.0,
-   "foxla-priest-ai-homily-jedi-elf": 2.5,
-   "futurism-harvard-claude-conjectures-errors": -1.0,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -3.1,
-   "gizmodo-claude-biosafety-strips-protein-data": -6.2,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.3,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -1.0,
-   "scmp-no-claude-licence-ant-group": 0.4,
-   "tc-pace-quitting-16-researchers": -0.7,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.8,
-   "tnw-orlando-health-artex-ai-attack-contained": 0.7,
-   "wboc-delaware-bill-bars-minors-ai-companions": -1.6
+   "axios-congress-ai-bill-explosion": -0.7,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.3,
+   "deepmind-gemini-cryptanalysis-safeguards": 27.3,
+   "fortune-daniela-amodei-pledge-not-binding": -0.7,
+   "foxla-priest-ai-homily-jedi-elf": 1.9,
+   "futurism-harvard-claude-conjectures-errors": -0.7,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -2.6,
+   "gizmodo-claude-biosafety-strips-protein-data": -5.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.2,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.8,
+   "scmp-no-claude-licence-ant-group": 0.3,
+   "tc-pace-quitting-16-researchers": -0.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 1.6,
+   "tnw-orlando-health-artex-ai-attack-contained": -10.9,
+   "wboc-delaware-bill-bars-minors-ai-companions": -1.1
   }
  },
  "state": {
@@ -2000,21 +1997,21 @@
    ]
   },
   "crypto": {
-   "asOf": "11:13 ET",
+   "asOf": "11:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49954.0,
-     "chg": 1.23
+     "price": 49963.0,
+     "chg": 1.26
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1598.06,
-     "chg": 1.45
+     "price": 1599.06,
+     "chg": 1.59
     }
    ]
   },
@@ -2122,7 +2119,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "11:13 ET",
+   "asOf": "11:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2168,5 +2165,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T17:18:00Z"
+ "next": "2026-12-27T18:18:00Z"
 }
