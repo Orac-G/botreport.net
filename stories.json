@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:13:13Z",
+ "updated": "2026-12-27T10:12:40Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -395,33 +395,16 @@
  },
  "meter": {
   "level": 2,
-  "score": 34,
-  "delta": 0,
-  "moves": [
-   {
-    "d": 2,
-    "why": "'NO CLAUDE': Chinese developers, an ANT GROUP team among them, move...",
-    "id": "scmp-no-claude-licence-ant-group"
-   },
-   {
-    "d": -1,
-    "why": "Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment...",
-    "id": "bloomberg-caixin-china-payment-accounts-ai-hack"
-   },
-   {
-    "d": -1,
-    "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
-    "id": "tc-wsj-north-korea-hackers-ai-every-stage"
-   }
-  ],
+  "score": 32,
+  "delta": -2,
+  "moves": [],
   "contrib": {
-   "gizmodo-claude-apollo8-china-hbomb-flash": 0.4,
    "gizmodo-claude-biosafety-strips-protein-data": 0.8,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.9,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 14.2,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 1.8,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 2.2,
-   "scmp-no-claude-licence-ant-group": 2.4
+   "tnw-orlando-health-artex-ai-attack-contained": 1.7,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 14.0,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 1.4,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.8,
+   "scmp-no-claude-licence-ant-group": 1.9
   },
   "lastAdjust": 0,
   "history": [
@@ -1096,13 +1079,17 @@
    {
     "t": "2026-12-27T09:13:13Z",
     "s": 34
+   },
+   {
+    "t": "2026-12-27T10:12:40Z",
+    "s": 32
    }
   ],
-  "at": "2026-12-27T09:13:13Z",
+  "at": "2026-12-27T10:12:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 3,
+   "delta": -6,
    "period": "in 24 hours",
    "line": [
     {
@@ -1776,6 +1763,10 @@
     {
      "t": "2026-12-27T09:13:13Z",
      "s": 34
+    },
+    {
+     "t": "2026-12-27T10:12:40Z",
+     "s": 32
     }
    ],
    "drivers": [
@@ -1790,36 +1781,34 @@
      "text": "'No Claude': Chinese developers, Ant team too, bar Anthropic"
     },
     {
-     "d": -13,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -0.4,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.6,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.1,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.1,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.4,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.4,
    "koreaherald-sk-hynix-hbm4e-mass-production": -0.4,
-   "scmp-no-claude-licence-ant-group": 2.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.6,
+   "scmp-no-claude-licence-ant-group": -0.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.2,
    "tnw-orlando-health-artex-ai-attack-contained": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -6.1,
-   "ap-ukraine-ground-robot-evacuates-civilians": -1.2,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 2.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -6.5,
-   "gizmodo-claude-biosafety-strips-protein-data": 0.8,
-   "koreaherald-customs-ai-breach-860k": -0.5,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 1.8,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -2.1,
-   "scmp-no-claude-licence-ant-group": 2.4,
-   "tc-pace-quitting-16-researchers": -3.7,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 14.2,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.9
+   "aljazeera-irgc-us-ai-sites-ashes": -5.1,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.9,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.8,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -5.7,
+   "gizmodo-claude-biosafety-strips-protein-data": -10.6,
+   "koreaherald-customs-ai-breach-860k": -0.4,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 1.4,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -1.8,
+   "scmp-no-claude-licence-ant-group": 1.9,
+   "tc-pace-quitting-16-researchers": -2.7,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 14.0,
+   "tnw-orlando-health-artex-ai-attack-contained": 1.7
   }
  },
  "state": {
@@ -1970,21 +1959,21 @@
    ]
   },
   "crypto": {
-   "asOf": "03:14 ET",
+   "asOf": "05:12 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49594.0,
-     "chg": 0.76
+     "price": 49620.0,
+     "chg": 1.7
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1590.94,
-     "chg": 1.42
+     "price": 1590.51,
+     "chg": 1.96
     }
    ]
   },
@@ -2092,14 +2081,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "03:14 ET",
+   "asOf": "05:12 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 30,
-     "chg": 2,
+     "p": 28,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 208394
@@ -2119,7 +2108,7 @@
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 6,
-     "chg": -1,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 35196
@@ -2138,5 +2127,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T10:18:00Z"
+ "next": "2026-12-27T11:18:00Z"
 }
