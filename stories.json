@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:13:51Z",
+ "updated": "2026-12-27T23:13:07Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -42,7 +42,7 @@
    "added": "2026-12-27T15:13:58Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51074534",
-    "comments": 181
+    "comments": 186
    },
    "col": 0
   },
@@ -107,7 +107,7 @@
    "added": "2026-12-27T19:14:35Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51077249",
-    "comments": 19
+    "comments": 69
    }
   },
   {
@@ -478,34 +478,23 @@
  },
  "meter": {
   "level": 3,
-  "score": 50,
-  "delta": 8,
+  "score": 47,
+  "delta": -3,
   "moves": [
    {
-    "d": 23,
-    "why": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW any...",
-    "id": "nbc-trump-wont-sign-chip-export-bill"
-   },
-   {
-    "d": -10,
-    "why": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTIO...",
-    "id": "deepmind-gemini-cryptanalysis-safeguards"
-   },
-   {
-    "d": -2,
+    "d": -1,
     "why": "France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its...",
     "id": "bloomberg-mistral-november-security-incident"
    }
   ],
   "contrib": {
-   "tnw-orlando-health-artex-ai-attack-contained": 0.3,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 0.9,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 0.8,
    "scmp-no-claude-licence-ant-group": 0.1,
-   "foxla-priest-ai-homily-jedi-elf": 0.6,
-   "deepmind-gemini-cryptanalysis-safeguards": 6.1,
-   "abc-hinton-bleak-future-keep-us-around": 1.8,
-   "ft-ai-debt-insurance-cost-record": 2.9,
-   "bloomberg-mistral-november-security-incident": 4.6,
+   "foxla-priest-ai-homily-jedi-elf": 0.5,
+   "deepmind-gemini-cryptanalysis-safeguards": 5.6,
+   "abc-hinton-bleak-future-keep-us-around": 1.5,
+   "ft-ai-debt-insurance-cost-record": 2.4,
+   "bloomberg-mistral-november-security-incident": 3.8,
    "nbc-trump-wont-sign-chip-export-bill": 22.6
   },
   "lastAdjust": 0,
@@ -1181,13 +1170,17 @@
    {
     "t": "2026-12-27T22:13:51Z",
     "s": 50
+   },
+   {
+    "t": "2026-12-27T23:13:07Z",
+    "s": 47
    }
   ],
-  "at": "2026-12-27T22:13:51Z",
+  "at": "2026-12-27T23:13:07Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 0,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
     {
@@ -1861,6 +1854,10 @@
     {
      "t": "2026-12-27T22:13:51Z",
      "s": 50
+    },
+    {
+     "t": "2026-12-27T23:13:07Z",
+     "s": 47
     }
    ],
    "drivers": [
@@ -1875,40 +1872,39 @@
      "text": "Google: AI is speeding up the risk of breaking encryption"
     },
     {
-     "d": -29,
+     "d": -31,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-hinton-bleak-future-keep-us-around": -0.8,
-   "bloomberg-mistral-november-security-incident": -1.9,
-   "deepmind-gemini-cryptanalysis-safeguards": -10.2,
-   "foxla-priest-ai-homily-jedi-elf": -0.2,
-   "ft-ai-debt-insurance-cost-record": -1.2,
-   "nbc-trump-wont-sign-chip-export-bill": 22.6,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.2,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.1
+   "abc-hinton-bleak-future-keep-us-around": -0.3,
+   "bloomberg-mistral-november-security-incident": -0.8,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.5,
+   "foxla-priest-ai-homily-jedi-elf": -0.1,
+   "ft-ai-debt-insurance-cost-record": -0.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 1.8,
-   "aljazeera-irgc-us-ai-sites-ashes": -1.3,
+   "abc-hinton-bleak-future-keep-us-around": 1.5,
+   "aljazeera-irgc-us-ai-sites-ashes": -1.2,
    "axios-congress-ai-bill-explosion": -0.2,
-   "bloomberg-mistral-november-security-incident": 4.6,
-   "deepmind-gemini-cryptanalysis-safeguards": 6.1,
+   "bloomberg-mistral-november-security-incident": 3.8,
+   "deepmind-gemini-cryptanalysis-safeguards": 5.6,
    "fortune-daniela-amodei-pledge-not-binding": -0.2,
-   "foxla-priest-ai-homily-jedi-elf": 0.6,
-   "ft-ai-debt-insurance-cost-record": 2.9,
+   "foxla-priest-ai-homily-jedi-elf": 0.5,
+   "ft-ai-debt-insurance-cost-record": 2.4,
    "futurism-harvard-claude-conjectures-errors": -0.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -1.4,
-   "gizmodo-claude-biosafety-strips-protein-data": -2.8,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -1.3,
+   "gizmodo-claude-biosafety-strips-protein-data": -2.6,
    "nbc-trump-wont-sign-chip-export-bill": 22.6,
    "scmp-no-claude-licence-ant-group": 0.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -14.9,
-   "tnw-orlando-health-artex-ai-attack-contained": -6.0,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.4
+   "tc-wsj-north-korea-hackers-ai-every-stage": -13.7,
+   "tnw-orlando-health-artex-ai-attack-contained": -5.8,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.3
   }
  },
  "state": {
@@ -2059,21 +2055,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:14 ET",
+   "asOf": "18:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49777.0,
-     "chg": 0.83
+     "price": 49222.0,
+     "chg": -0.11
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1589.48,
-     "chg": 0.86
+     "price": 1577.2,
+     "chg": 0.12
     }
    ]
   },
@@ -2181,14 +2177,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:14 ET",
+   "asOf": "18:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 28,
-     "chg": 3,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 208394
@@ -2207,8 +2203,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 31,
-     "chg": 21,
+     "p": 8,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 35196
@@ -2218,7 +2214,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 74,
-     "chg": -1,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 22786
@@ -2227,5 +2223,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T23:18:00Z"
+ "next": "2026-12-28T00:18:00Z"
 }
