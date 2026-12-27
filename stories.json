@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:13:46Z",
+ "updated": "2026-12-27T18:13:27Z",
  "stories": [
   {
    "id": "deepmind-gemini-cryptanalysis-safeguards",
@@ -440,18 +440,28 @@
  },
  "meter": {
   "level": 3,
-  "score": 48,
-  "delta": 2,
-  "moves": [],
+  "score": 40,
+  "delta": -8,
+  "moves": [
+   {
+    "d": -7,
+    "why": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTIO...",
+    "id": "deepmind-gemini-cryptanalysis-safeguards"
+   },
+   {
+    "d": -1,
+    "why": "Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built...",
+    "id": "abc-hinton-bleak-future-keep-us-around"
+   }
+  ],
   "contrib": {
    "tnw-orlando-health-artex-ai-attack-contained": 0.6,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.6,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 1.5,
    "bloomberg-caixin-china-payment-accounts-ai-hack": 0.3,
    "scmp-no-claude-licence-ant-group": 0.3,
-   "foxla-priest-ai-homily-jedi-elf": 1.9,
-   "deepmind-gemini-cryptanalysis-safeguards": 27.3,
-   "abc-hinton-bleak-future-keep-us-around": 6.0
+   "foxla-priest-ai-homily-jedi-elf": 1.7,
+   "deepmind-gemini-cryptanalysis-safeguards": 20.0,
+   "abc-hinton-bleak-future-keep-us-around": 5.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1126,13 +1136,17 @@
    {
     "t": "2026-12-27T17:13:46Z",
     "s": 48
+   },
+   {
+    "t": "2026-12-27T18:13:27Z",
+    "s": 40
    }
   ],
-  "at": "2026-12-27T17:13:46Z",
+  "at": "2026-12-27T18:13:27Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 5,
+   "delta": -1,
    "period": "in 24 hours",
    "line": [
     {
@@ -1806,47 +1820,56 @@
     {
      "t": "2026-12-27T17:13:46Z",
      "s": 48
+    },
+    {
+     "t": "2026-12-27T18:13:27Z",
+     "s": 40
     }
    ],
    "drivers": [
     {
-     "d": 27,
+     "d": 20,
      "id": "deepmind-gemini-cryptanalysis-safeguards",
      "text": "Google: AI is speeding up the risk of breaking encryption"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "abc-hinton-bleak-future-keep-us-around",
      "text": "Hinton: AI isn't being built to 'keep us around'"
     },
     {
-     "d": -28,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
-  "change": {},
+  "change": {
+   "abc-hinton-bleak-future-keep-us-around": -0.7,
+   "deepmind-gemini-cryptanalysis-safeguards": -7.3,
+   "foxla-priest-ai-homily-jedi-elf": -0.2,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1
+  },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 6.0,
-   "aljazeera-irgc-us-ai-sites-ashes": -2.3,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.2,
-   "axios-congress-ai-bill-explosion": -0.7,
+   "abc-hinton-bleak-future-keep-us-around": 5.3,
+   "aljazeera-irgc-us-ai-sites-ashes": -2.1,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.1,
+   "axios-congress-ai-bill-explosion": -0.6,
    "bloomberg-caixin-china-payment-accounts-ai-hack": 0.3,
-   "deepmind-gemini-cryptanalysis-safeguards": 27.3,
-   "fortune-daniela-amodei-pledge-not-binding": -0.7,
-   "foxla-priest-ai-homily-jedi-elf": 1.9,
-   "futurism-harvard-claude-conjectures-errors": -0.7,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -2.6,
-   "gizmodo-claude-biosafety-strips-protein-data": -5.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -0.8,
+   "deepmind-gemini-cryptanalysis-safeguards": 20.0,
+   "fortune-daniela-amodei-pledge-not-binding": -0.6,
+   "foxla-priest-ai-homily-jedi-elf": 1.7,
+   "futurism-harvard-claude-conjectures-errors": -0.6,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -2.4,
+   "gizmodo-claude-biosafety-strips-protein-data": -4.7,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -0.7,
    "scmp-no-claude-licence-ant-group": 0.3,
-   "tc-pace-quitting-16-researchers": -0.5,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.6,
-   "tnw-orlando-health-artex-ai-attack-contained": -10.9,
-   "wboc-delaware-bill-bars-minors-ai-companions": -1.1
+   "tc-pace-quitting-16-researchers": -0.4,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 1.5,
+   "tnw-orlando-health-artex-ai-attack-contained": -10.0,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.9
   }
  },
  "state": {
@@ -1997,21 +2020,21 @@
    ]
   },
   "crypto": {
-   "asOf": "11:14 ET",
+   "asOf": "13:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49963.0,
-     "chg": 1.26
+     "price": 50171.0,
+     "chg": 1.27
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1599.06,
-     "chg": 1.59
+     "price": 1608.04,
+     "chg": 1.55
     }
    ]
   },
@@ -2119,7 +2142,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "11:14 ET",
+   "asOf": "13:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2136,7 +2159,7 @@
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
      "p": 74,
-     "chg": 1,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 110463
@@ -2145,8 +2168,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 8,
-     "chg": 1,
+     "p": 7,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 35196
@@ -2156,7 +2179,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 74,
-     "chg": 4,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 22786
@@ -2165,5 +2188,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T18:18:00Z"
+ "next": "2026-12-27T19:18:00Z"
 }
