@@ -2,22 +2,22 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, December 26, 2026, 18:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, December 26, 2026, 19:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...: Revolutionary Guards spokesman Gen. Hossein Mohebbi says Iran would turn US-linked AI assets in the Gulf into "ashes" if US strikes resume, Al Jazeera reports; he named no sites, and Iranian drones already hit two AWS data centres in the UAE on March 1](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
+- [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports: Servers tied to the operation the FBI calls "FaceStealer" show hackers leaned on Gemini, Claude, ChatGPT and Grok as they hit at least five Binance workers before a $6.3 billion hack, the Wall Street Journal reports; the FBI says FaceStealer has stolen more than $400 million](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
 
 ## Top stories
 
-- [Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'](https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals) (The Next Web)
 - ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 - [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
+- [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
 
 ## All stories (newest first)
 
-- [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
 - [Zvi Mowshowitz: METR at Anthropic: The Misalignment Report](https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment) (Zvi Mowshowitz · Opinion)
+- [Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'](https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals) (The Next Web)
 - [Azeem Azhar: 🔮 Why AI might reverse the science slowdown](https://www.exponentialview.co/p/three-ways-ai-unjams-science) (Exponential View · Opinion)
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
@@ -45,15 +45,15 @@ Updated Saturday, December 26, 2026, 18:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **49/100, Uncanny (level 3 of 5), up 17 in 24 hours.**
+How Sci-Fi is Today? **47/100, Uncanny (level 3 of 5), up 17 in 24 hours.**
 
 What moved it:
 
-- North Korea's crypto thieves used AI at 'nearly every stage' (+20)
-- Iran's Guards threaten US AI sites in the Gulf with 'ashes' (+9)
-- Older stories cooling off (-12)
+- North Korea's crypto thieves used AI at 'nearly every stage' (+28)
+- Orlando Health blames AI hacking tool, says attack contained (+4)
+- Older stories cooling off (-15)
 
-Last 24 hours: 27 at 21:13 ET, 34 at 00:13 ET, 33 at 03:13 ET, 35 at 06:15 ET, 41 at 09:15 ET, 43 at 12:15 ET, 37 at 15:13 ET, 49 at 18:14 ET.
+Last 24 hours: 36 at 22:15 ET, 39 at 01:13 ET, 31 at 04:13 ET, 44 at 07:17 ET, 39 at 10:15 ET, 41 at 13:15 ET, 35 at 16:13 ET, 47 at 19:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:14:34Z",
+ "updated": "2026-12-27T00:15:14Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -10,9 +10,16 @@
    "t": "2026-12-26T22:11:00Z",
    "red": true,
    "tldr": "The Wall Street Journal reports that servers tied to North Korea's \"FaceStealer\" operation show hackers used Gemini, Claude, ChatGPT and Grok in nearly every stage of attacks, including on at least five Binance workers before a $6.3 billion hack. The FBI says FaceStealer stole over $400 million.",
-   "col": 0,
    "card": "North Korea's crypto thieves used AI at 'nearly every stage'",
-   "added": "2026-12-26T22:16:01Z"
+   "added": "2026-12-26T22:16:01Z",
+   "lead": true,
+   "sub": "Servers tied to the operation the FBI calls \"FaceStealer\" show hackers leaned on Gemini, Claude, ChatGPT and Grok as they hit at least five Binance workers before a $6.3 billion hack, the Wall Street Journal reports; the FBI says FaceStealer has stolen more than $400 million",
+   "img": {
+    "src": "img/kim-jong-un.jpg",
+    "alt": "North Korean leader Kim Jong Un (file photo, 2023)",
+    "credit": "\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0421\u043c\u0438\u0440\u043d\u043e\u0432 / \u0422\u0410\u0421\u0421 / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg"
+   }
   },
   {
    "id": "tnw-orlando-health-artex-ai-attack-contained",
@@ -24,7 +31,7 @@
    "tldr": "Orlando Health, which runs 28 hospitals, blames ARTEX, a free AI hacking tool, for an attack that took systems offline on Dec. 20, The Next Web reports. On Saturday it said it believes the incident is contained though systems aren't all back, and it hasn't said whether data was taken.",
    "card": "Orlando Health blames AI hacking tool, says attack contained",
    "added": "2026-12-26T17:15:43Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "wboc-delaware-bill-bars-minors-ai-companions",
@@ -138,8 +145,7 @@
    "tldr": "Revolutionary Guards spokesman Gen. Hossein Mohebbi said Iran would turn US-linked AI assets in the Gulf into \"ashes\" if US strikes resume, Al Jazeera reports, naming no specific sites. Iranian drones struck two AWS data centres in the UAE on March 1.",
    "card": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'",
    "added": "2026-12-26T03:15:25Z",
-   "lead": true,
-   "sub": "Revolutionary Guards spokesman Gen. Hossein Mohebbi says Iran would turn US-linked AI assets in the Gulf into \"ashes\" if US strikes resume, Al Jazeera reports; he named no sites, and Iranian drones already hit two AWS data centres in the UAE on March 1"
+   "top": true
   },
   {
    "id": "guardian-king-christmas-ai-great-harm",
@@ -353,32 +359,33 @@
  },
  "meter": {
   "level": 3,
-  "score": 49,
-  "delta": -1,
+  "score": 47,
+  "delta": -2,
   "moves": [
    {
-    "d": -1,
+    "d": -8,
+    "why": "Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the...",
+    "id": "aljazeera-irgc-us-ai-sites-ashes"
+   },
+   {
+    "d": 7,
     "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
     "id": "tc-wsj-north-korea-hackers-ai-every-stage"
    }
   ],
   "contrib": {
-   "aljazeera-irgc-us-ai-sites-ashes": 9.0,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 1.1,
-   "gizmodo-claude-biosafety-strips-protein-data": 2.2,
-   "axios-congress-ai-bill-explosion": 0.2,
-   "fortune-daniela-amodei-pledge-not-binding": 0.2,
-   "futurism-harvard-claude-conjectures-errors": 0.2,
+   "aljazeera-irgc-us-ai-sites-ashes": 0.9,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 1.0,
+   "gizmodo-claude-biosafety-strips-protein-data": 2.0,
+   "axios-congress-ai-bill-explosion": 0.1,
+   "fortune-daniela-amodei-pledge-not-binding": 0.1,
+   "futurism-harvard-claude-conjectures-errors": 0.1,
    "wboc-delaware-bill-bars-minors-ai-companions": 0.2,
-   "tnw-orlando-health-artex-ai-attack-contained": 5.0,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 20.5
+   "tnw-orlando-health-artex-ai-attack-contained": 4.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 27.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T00:13:01Z",
-    "s": 44
-   },
    {
     "t": "2026-12-20T01:13:49Z",
     "s": 46
@@ -1046,19 +1053,19 @@
    {
     "t": "2026-12-26T23:14:33Z",
     "s": 49
+   },
+   {
+    "t": "2026-12-27T00:15:14Z",
+    "s": 47
    }
   ],
-  "at": "2026-12-26T23:14:33Z",
+  "at": "2026-12-27T00:15:14Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": 17,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T00:13:01Z",
-     "s": 44
-    },
     {
      "t": "2026-12-20T01:13:49Z",
      "s": 46
@@ -1726,55 +1733,60 @@
     {
      "t": "2026-12-26T23:14:33Z",
      "s": 49
+    },
+    {
+     "t": "2026-12-27T00:15:14Z",
+     "s": 47
     }
    ],
    "drivers": [
     {
-     "d": 20,
+     "d": 28,
      "id": "tc-wsj-north-korea-hackers-ai-every-stage",
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
     {
-     "d": 9,
-     "id": "aljazeera-irgc-us-ai-sites-ashes",
-     "text": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'"
+     "d": 4,
+     "id": "tnw-orlando-health-artex-ai-attack-contained",
+     "text": "Orlando Health blames AI hacking tool, says attack contained"
     },
     {
-     "d": -12,
+     "d": -15,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": 0.1,
+   "aljazeera-irgc-us-ai-sites-ashes": -8.1,
+   "axios-congress-ai-bill-explosion": -0.1,
+   "fortune-daniela-amodei-pledge-not-binding": -0.1,
+   "futurism-harvard-claude-conjectures-errors": -0.1,
    "gizmodo-claude-apollo8-china-hbomb-flash": -0.1,
    "gizmodo-claude-biosafety-strips-protein-data": -0.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.9,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.5,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.1
+   "tc-wsj-north-korea-hackers-ai-every-stage": 7.3,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 9.0,
+   "aljazeera-irgc-us-ai-sites-ashes": 0.9,
    "ap-dutch-court-bans-meta-glasses": 0.2,
-   "ap-pope-leo-christmas-ai-urgent": -0.2,
-   "axios-congress-ai-bill-explosion": 0.2,
+   "ap-pope-leo-christmas-ai-urgent": -0.1,
+   "axios-congress-ai-bill-explosion": 0.1,
    "bleeping-nhg-health-breach-ai-tools": -0.6,
-   "cyberscoop-artex-ai-agents-us-government": -0.9,
-   "fortune-daniela-amodei-pledge-not-binding": 0.2,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.8,
-   "futurism-harvard-claude-conjectures-errors": 0.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 1.1,
-   "gizmodo-claude-biosafety-strips-protein-data": 2.2,
+   "cyberscoop-artex-ai-agents-us-government": -0.8,
+   "fortune-daniela-amodei-pledge-not-binding": 0.1,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.6,
+   "futurism-harvard-claude-conjectures-errors": 0.1,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 1.0,
+   "gizmodo-claude-biosafety-strips-protein-data": 2.0,
    "guardian-ai-abandons-medical-advice-pushback": -0.5,
-   "guardian-king-christmas-ai-great-harm": -0.4,
-   "koreaherald-customs-ai-breach-860k": -1.8,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -7.3,
-   "nbc-trump-wont-veto-chip-bill": -0.5,
+   "guardian-king-christmas-ai-great-harm": -0.3,
+   "koreaherald-customs-ai-breach-860k": -1.7,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -6.6,
    "scmp-bytedance-ai-chief-wu-yonghui-left-us": -0.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 20.5,
-   "tnw-orlando-health-artex-ai-attack-contained": 5.0,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 27.8,
+   "tnw-orlando-health-artex-ai-attack-contained": 4.5,
    "wboc-delaware-bill-bars-minors-ai-companions": 0.2,
    "wsj-jassy-watched-altman-film-artificial": -0.2
   }
@@ -1927,21 +1939,21 @@
    ]
   },
   "crypto": {
-   "asOf": "17:17 ET",
+   "asOf": "19:08 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49256.0,
-     "chg": -1.75
+     "price": 49286.0,
+     "chg": -1.12
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1574.83,
-     "chg": -1.55
+     "price": 1577.69,
+     "chg": -0.58
     }
    ]
   },
@@ -2049,14 +2061,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "17:17 ET",
+   "asOf": "19:08 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 36,
-     "chg": 7,
+     "p": 32,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 66821
@@ -2066,7 +2078,7 @@
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
      "p": 72,
-     "chg": -2,
+     "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 42195
@@ -2075,8 +2087,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 10,
-     "chg": 2,
+     "p": 9,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 27868
@@ -2095,5 +2107,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T00:18:00Z"
+ "next": "2026-12-27T01:18:00Z"
 }
