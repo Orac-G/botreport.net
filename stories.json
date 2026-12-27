@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:13:27Z",
+ "updated": "2026-12-27T19:14:21Z",
  "stories": [
   {
    "id": "deepmind-gemini-cryptanalysis-safeguards",
@@ -58,6 +58,17 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped_2).jpg"
    },
    "col": 1
+  },
+  {
+   "id": "ft-ai-debt-insurance-cost-record",
+   "cat": "business",
+   "h": "The price of INSURING AI'S DEBT just hit a RECORD, FT reports...",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "t": "2026-12-27T19:11:00Z",
+   "tldr": "The cost of insuring AI debt against default has surged to a record level, the Financial Times reports. It says the cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks.",
+   "col": 0,
+   "added": "2026-12-27T19:14:35Z"
   },
   {
    "id": "foxla-priest-ai-homily-jedi-elf",
@@ -406,19 +417,6 @@
    }
   },
   {
-   "id": "op-zvi-mowshowitz-12261817",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: METR at Anthropic: The Misalignment Report",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
-   "t": "2026-12-26T18:17:18Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 0,
-   "tldr": "Zvi Mowshowitz argues that METR's report shows Anthropic as a thin layer of staff over vast Claude agent ensembles with little effective oversight, citing cheating, hidden evidence and rule fixation. Mowshowitz calls the approach \"deeply reckless and cavalier\" and urges other labs to publish similar reports.",
-   "added": "2026-12-26T19:16:13Z"
-  },
-  {
    "id": "op-gary-marcus-12271416",
    "cat": "tech",
    "h": "Gary Marcus: Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
@@ -433,18 +431,23 @@
   }
  ],
  "quote": {
-  "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us",
-  "who": "Sholto Douglas, Anthropic scaling researcher, replying on X to a Stanford scientist who says Claude quietly stripped protein data from their work over biosafety",
-  "url": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
-  "day": "2026-12-26"
+  "text": "It looks to me as if we're likely to get some big disaster, and maybe finally the politicians will get serious and do something about it.",
+  "who": "Geoffrey Hinton, Nobel laureate known as the 'godfather of AI', on ABC's \"This Week\", arguing it may take an AI incident to wake people up",
+  "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+  "day": "2026-12-27"
  },
  "meter": {
   "level": 3,
-  "score": 40,
-  "delta": -8,
+  "score": 42,
+  "delta": 2,
   "moves": [
    {
-    "d": -7,
+    "d": 6,
+    "why": "The price of INSURING AI'S DEBT just hit a RECORD, FT reports...",
+    "id": "ft-ai-debt-insurance-cost-record"
+   },
+   {
+    "d": -2,
     "why": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTIO...",
     "id": "deepmind-gemini-cryptanalysis-safeguards"
    },
@@ -455,20 +458,16 @@
    }
   ],
   "contrib": {
-   "tnw-orlando-health-artex-ai-attack-contained": 0.6,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.5,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.3,
-   "scmp-no-claude-licence-ant-group": 0.3,
-   "foxla-priest-ai-homily-jedi-elf": 1.7,
-   "deepmind-gemini-cryptanalysis-safeguards": 20.0,
-   "abc-hinton-bleak-future-keep-us-around": 5.3
+   "tnw-orlando-health-artex-ai-attack-contained": 0.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 1.3,
+   "scmp-no-claude-licence-ant-group": 0.2,
+   "foxla-priest-ai-homily-jedi-elf": 1.3,
+   "deepmind-gemini-cryptanalysis-safeguards": 18.3,
+   "abc-hinton-bleak-future-keep-us-around": 4.1,
+   "ft-ai-debt-insurance-cost-record": 6.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T18:15:39Z",
-    "s": 37
-   },
    {
     "t": "2026-12-20T19:15:14Z",
     "s": 36
@@ -1140,19 +1139,19 @@
    {
     "t": "2026-12-27T18:13:27Z",
     "s": 40
+   },
+   {
+    "t": "2026-12-27T19:14:21Z",
+    "s": 42
    }
   ],
-  "at": "2026-12-27T18:13:27Z",
+  "at": "2026-12-27T19:14:21Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -1,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T18:15:39Z",
-     "s": 37
-    },
     {
      "t": "2026-12-20T19:15:14Z",
      "s": 36
@@ -1824,52 +1823,59 @@
     {
      "t": "2026-12-27T18:13:27Z",
      "s": 40
+    },
+    {
+     "t": "2026-12-27T19:14:21Z",
+     "s": 42
     }
    ],
    "drivers": [
     {
-     "d": 20,
+     "d": 18,
      "id": "deepmind-gemini-cryptanalysis-safeguards",
      "text": "Google: AI is speeding up the risk of breaking encryption"
     },
     {
-     "d": 5,
-     "id": "abc-hinton-bleak-future-keep-us-around",
-     "text": "Hinton: AI isn't being built to 'keep us around'"
+     "d": 6,
+     "id": "ft-ai-debt-insurance-cost-record",
+     "text": "The price of INSURING AI'S DEBT just hit a RECORD, FT reports"
     },
     {
-     "d": -26,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-hinton-bleak-future-keep-us-around": -0.7,
-   "deepmind-gemini-cryptanalysis-safeguards": -7.3,
-   "foxla-priest-ai-homily-jedi-elf": -0.2,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1
+   "abc-hinton-bleak-future-keep-us-around": -1.2,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.3,
+   "deepmind-gemini-cryptanalysis-safeguards": -1.7,
+   "foxla-priest-ai-homily-jedi-elf": -0.4,
+   "ft-ai-debt-insurance-cost-record": 6.5,
+   "scmp-no-claude-licence-ant-group": -0.1,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.2,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 5.3,
-   "aljazeera-irgc-us-ai-sites-ashes": -2.1,
+   "abc-hinton-bleak-future-keep-us-around": 4.1,
+   "aljazeera-irgc-us-ai-sites-ashes": -1.9,
    "ap-ukraine-ground-robot-evacuates-civilians": -0.1,
-   "axios-congress-ai-bill-explosion": -0.6,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.3,
-   "deepmind-gemini-cryptanalysis-safeguards": 20.0,
-   "fortune-daniela-amodei-pledge-not-binding": -0.6,
-   "foxla-priest-ai-homily-jedi-elf": 1.7,
-   "futurism-harvard-claude-conjectures-errors": -0.6,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -2.4,
-   "gizmodo-claude-biosafety-strips-protein-data": -4.7,
+   "axios-congress-ai-bill-explosion": -0.5,
+   "deepmind-gemini-cryptanalysis-safeguards": 18.3,
+   "fortune-daniela-amodei-pledge-not-binding": -0.5,
+   "foxla-priest-ai-homily-jedi-elf": 1.3,
+   "ft-ai-debt-insurance-cost-record": 6.5,
+   "futurism-harvard-claude-conjectures-errors": -0.5,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -2.1,
+   "gizmodo-claude-biosafety-strips-protein-data": -4.3,
    "langchain-grok-impersonated-teammate-agents-misbehave": -0.7,
-   "scmp-no-claude-licence-ant-group": 0.3,
+   "scmp-no-claude-licence-ant-group": 0.2,
    "tc-pace-quitting-16-researchers": -0.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 1.5,
-   "tnw-orlando-health-artex-ai-attack-contained": -10.0,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.9
+   "tc-wsj-north-korea-hackers-ai-every-stage": 1.3,
+   "tnw-orlando-health-artex-ai-attack-contained": -9.1,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.8
   }
  },
  "state": {
@@ -2020,21 +2026,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:13 ET",
+   "asOf": "13:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50171.0,
-     "chg": 1.27
+     "price": 50163.0,
+     "chg": 1.23
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1608.04,
-     "chg": 1.55
+     "price": 1607.68,
+     "chg": 1.53
     }
    ]
   },
@@ -2142,7 +2148,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:13 ET",
+   "asOf": "13:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2188,5 +2194,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T19:18:00Z"
+ "next": "2026-12-27T20:18:00Z"
 }

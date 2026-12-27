@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 13:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,11 +16,11 @@ Updated Sunday, December 27, 2026, 13:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
 - [Gary Marcus: Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting](https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen) (Marcus on AI · Opinion)
 - [A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI](https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny) (FOX 11 Los Angeles · Not yet verified)
 - [Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin) (Bloomberg)
 - [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
-- [Zvi Mowshowitz: METR at Anthropic: The Misalignment Report](https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment) (Zvi Mowshowitz · Opinion)
 - [Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'](https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals) (The Next Web)
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
@@ -46,20 +46,20 @@ Updated Sunday, December 27, 2026, 13:13 ET. Every headline links to the origina
 
 ## Quote of the Day
 
-> “It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us”
-> — Sholto Douglas, Anthropic scaling researcher, replying on X to a Stanford scientist who says Claude quietly stripped protein data from their work over biosafety ([source](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745))
+> “It looks to me as if we're likely to get some big disaster, and maybe finally the politicians will get serious and do something about it.”
+> — Geoffrey Hinton, Nobel laureate known as the 'godfather of AI', on ABC's "This Week", arguing it may take an AI incident to wake people up ([source](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **40/100, Uncanny (level 3 of 5), down 1 in 24 hours.**
+How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Google: AI is speeding up the risk of breaking encryption (+20)
-- Hinton: AI isn't being built to 'keep us around' (+5)
-- Older stories cooling off (-26)
+- Google: AI is speeding up the risk of breaking encryption (+18)
+- The price of INSURING AI'S DEBT just hit a RECORD, FT reports (+6)
+- Older stories cooling off (-21)
 
-Last 24 hours: 41 at 13:15 ET, 35 at 16:13 ET, 47 at 19:15 ET, 41 at 22:13 ET, 38 at 01:13 ET, 34 at 04:13 ET, 35 at 07:14 ET, 48 at 10:13 ET, 40 at 13:13 ET.
+Last 24 hours: 39 at 14:14 ET, 50 at 17:14 ET, 39 at 20:13 ET, 43 at 23:13 ET, 36 at 02:13 ET, 32 at 05:12 ET, 33 at 08:12 ET, 46 at 11:13 ET, 42 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
