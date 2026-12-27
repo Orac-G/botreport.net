@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 10:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -50,15 +50,15 @@ Updated Sunday, December 27, 2026, 10:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **48/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
+How Sci-Fi is Today? **46/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
 
 What moved it:
 
 - Google: AI is speeding up the risk of breaking encryption (+30)
-- A priest's Christmas homily cast him as a Jedi. AI, critics say (+3)
-- Older stories cooling off (-24)
+- A priest's Christmas homily cast him as a Jedi. AI, critics say (+2)
+- Older stories cooling off (-23)
 
-Last 24 hours: 39 at 10:15 ET, 41 at 13:15 ET, 35 at 16:13 ET, 47 at 19:15 ET, 41 at 22:13 ET, 38 at 01:13 ET, 34 at 04:13 ET, 35 at 07:14 ET, 48 at 10:13 ET.
+Last 24 hours: 37 at 11:14 ET, 39 at 14:14 ET, 50 at 17:14 ET, 39 at 20:13 ET, 43 at 23:13 ET, 36 at 02:13 ET, 32 at 05:12 ET, 33 at 08:12 ET, 46 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
