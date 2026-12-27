@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:13:30Z",
+ "updated": "2026-12-27T02:12:52Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -359,32 +359,28 @@
  },
  "meter": {
   "level": 2,
-  "score": 39,
-  "delta": -8,
+  "score": 37,
+  "delta": -2,
   "moves": [
    {
-    "d": -8,
+    "d": -1,
     "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
     "id": "tc-wsj-north-korea-hackers-ai-every-stage"
    }
   ],
   "contrib": {
-   "aljazeera-irgc-us-ai-sites-ashes": 0.9,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 1.0,
-   "gizmodo-claude-biosafety-strips-protein-data": 2.0,
+   "aljazeera-irgc-us-ai-sites-ashes": 0.8,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 0.9,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.8,
    "axios-congress-ai-bill-explosion": 0.1,
    "fortune-daniela-amodei-pledge-not-binding": 0.1,
    "futurism-harvard-claude-conjectures-errors": 0.1,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.2,
-   "tnw-orlando-health-artex-ai-attack-contained": 4.5,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 20.2
+   "wboc-delaware-bill-bars-minors-ai-companions": 0.1,
+   "tnw-orlando-health-artex-ai-attack-contained": 4.1,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 19.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T01:13:49Z",
-    "s": 46
-   },
    {
     "t": "2026-12-20T02:17:00Z",
     "s": 56
@@ -1056,19 +1052,19 @@
    {
     "t": "2026-12-27T01:13:29Z",
     "s": 39
+   },
+   {
+    "t": "2026-12-27T02:12:51Z",
+    "s": 37
    }
   ],
-  "at": "2026-12-27T01:13:29Z",
+  "at": "2026-12-27T02:12:51Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": 10,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T01:13:49Z",
-     "s": 46
-    },
     {
      "t": "2026-12-20T02:17:00Z",
      "s": 56
@@ -1740,11 +1736,15 @@
     {
      "t": "2026-12-27T01:13:29Z",
      "s": 39
+    },
+    {
+     "t": "2026-12-27T02:12:51Z",
+     "s": 37
     }
    ],
    "drivers": [
     {
-     "d": 20,
+     "d": 19,
      "id": "tc-wsj-north-korea-hackers-ai-every-stage",
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
@@ -1754,35 +1754,36 @@
      "text": "Orlando Health blames AI hacking tool, says attack contained"
     },
     {
-     "d": -14,
+     "d": -13,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "tc-wsj-north-korea-hackers-ai-every-stage": -7.6
+   "aljazeera-irgc-us-ai-sites-ashes": -0.1,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.1,
+   "gizmodo-claude-biosafety-strips-protein-data": -0.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.9,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.4,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 0.9,
-   "ap-dutch-court-bans-meta-glasses": 0.1,
-   "ap-pope-leo-christmas-ai-urgent": -0.1,
+   "aljazeera-irgc-us-ai-sites-ashes": 0.8,
    "axios-congress-ai-bill-explosion": 0.1,
    "bleeping-nhg-health-breach-ai-tools": -0.5,
-   "cyberscoop-artex-ai-agents-us-government": -0.8,
    "fortune-daniela-amodei-pledge-not-binding": 0.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.5,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.4,
    "futurism-harvard-claude-conjectures-errors": 0.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 1.0,
-   "gizmodo-claude-biosafety-strips-protein-data": 2.0,
-   "guardian-ai-abandons-medical-advice-pushback": -0.4,
-   "guardian-king-christmas-ai-great-harm": -0.3,
-   "koreaherald-customs-ai-breach-860k": -1.5,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -5.9,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 20.2,
-   "tnw-orlando-health-artex-ai-attack-contained": 4.5,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.2,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 0.9,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.8,
+   "guardian-king-christmas-ai-great-harm": -0.2,
+   "koreaherald-customs-ai-breach-860k": -1.4,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -5.4,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 19.3,
+   "tnw-orlando-health-artex-ai-attack-contained": 4.1,
+   "wboc-delaware-bill-bars-minors-ai-companions": 0.1,
    "wsj-jassy-watched-altman-film-artificial": -0.1
   }
  },
@@ -1934,21 +1935,21 @@
    ]
   },
   "crypto": {
-   "asOf": "19:08 ET",
+   "asOf": "21:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49286.0,
-     "chg": -1.12
+     "price": 49210.0,
+     "chg": -1.48
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1577.69,
-     "chg": -0.58
+     "price": 1579.33,
+     "chg": -0.48
     }
    ]
   },
@@ -2056,7 +2057,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "19:08 ET",
+   "asOf": "21:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2083,7 +2084,7 @@
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 9,
-     "chg": 1,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 27868
@@ -2102,5 +2103,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T02:18:00Z"
+ "next": "2026-12-27T03:18:00Z"
 }
