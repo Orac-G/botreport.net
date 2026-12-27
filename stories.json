@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:14:12Z",
+ "updated": "2026-12-27T13:12:49Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -31,7 +31,7 @@
    "label": "Not yet verified",
    "tldr": "A roughly seven-minute video, which critics say was AI-generated, took up most of Monsignor John Barry's Christmas Eve homily at American Martyrs Catholic Church in Manhattan Beach, FOX 11 reports. The church has not confirmed AI was used; the Archdiocese of Los Angeles says it is communicating with the pastor.",
    "col": 1,
-   "card": "Priest's Christmas homily: a video of him as a Jedi, critics say AI",
+   "card": "A priest's Christmas homily cast him as a Jedi. AI, critics say",
    "added": "2026-12-27T12:15:50Z"
   },
   {
@@ -408,35 +408,26 @@
  },
  "meter": {
   "level": 2,
-  "score": 35,
-  "delta": 5,
+  "score": 33,
+  "delta": -2,
   "moves": [
    {
-    "d": 7,
+    "d": -1,
     "why": "A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him...",
     "id": "foxla-priest-ai-homily-jedi-elf"
-   },
-   {
-    "d": -1,
-    "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
-    "id": "tc-wsj-north-korea-hackers-ai-every-stage"
    }
   ],
   "contrib": {
-   "gizmodo-claude-biosafety-strips-protein-data": 0.6,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.3,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 12.7,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.9,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.1,
-   "scmp-no-claude-licence-ant-group": 1.2,
-   "foxla-priest-ai-homily-jedi-elf": 7.0
+   "gizmodo-claude-biosafety-strips-protein-data": 0.5,
+   "tnw-orlando-health-artex-ai-attack-contained": 1.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 12.6,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.7,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.9,
+   "scmp-no-claude-licence-ant-group": 1.0,
+   "foxla-priest-ai-homily-jedi-elf": 5.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T12:14:24Z",
-    "s": 39
-   },
    {
     "t": "2026-12-20T13:13:59Z",
     "s": 41
@@ -1108,19 +1099,19 @@
    {
     "t": "2026-12-27T12:14:12Z",
     "s": 35
+   },
+   {
+    "t": "2026-12-27T13:12:49Z",
+    "s": 33
    }
   ],
-  "at": "2026-12-27T12:14:12Z",
+  "at": "2026-12-27T13:12:49Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T12:14:24Z",
-     "s": 39
-    },
     {
      "t": "2026-12-20T13:13:59Z",
      "s": 41
@@ -1792,6 +1783,10 @@
     {
      "t": "2026-12-27T12:14:12Z",
      "s": 35
+    },
+    {
+     "t": "2026-12-27T13:12:49Z",
+     "s": 33
     }
    ],
    "drivers": [
@@ -1801,40 +1796,43 @@
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "foxla-priest-ai-homily-jedi-elf",
-     "text": "A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO..."
+     "text": "A priest's Christmas homily cast him as a Jedi. AI, critics say"
     },
     {
-     "d": -29,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.4,
-   "foxla-priest-ai-homily-jedi-elf": 7.0,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.2,
+   "foxla-priest-ai-homily-jedi-elf": -1.3,
    "gizmodo-claude-biosafety-strips-protein-data": -0.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.3,
-   "scmp-no-claude-licence-ant-group": -0.3,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -1.0,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.2
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.2,
+   "scmp-no-claude-licence-ant-group": -0.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -4.3,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.6,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.1,
-   "foxla-priest-ai-homily-jedi-elf": 7.0,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -4.8,
-   "gizmodo-claude-biosafety-strips-protein-data": -8.9,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 0.9,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -1.5,
-   "scmp-no-claude-licence-ant-group": 1.2,
-   "tc-pace-quitting-16-researchers": -1.8,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 12.7,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.3
+   "aljazeera-irgc-us-ai-sites-ashes": -3.7,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.5,
+   "axios-congress-ai-bill-explosion": -1.9,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 0.9,
+   "fortune-daniela-amodei-pledge-not-binding": -1.9,
+   "foxla-priest-ai-homily-jedi-elf": 5.7,
+   "futurism-harvard-claude-conjectures-errors": -1.9,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -4.2,
+   "gizmodo-claude-biosafety-strips-protein-data": -7.8,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 0.7,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -1.3,
+   "scmp-no-claude-licence-ant-group": 1.0,
+   "tc-pace-quitting-16-researchers": -1.4,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 12.6,
+   "tnw-orlando-health-artex-ai-attack-contained": 1.2
   }
  },
  "state": {
@@ -1985,21 +1983,21 @@
    ]
   },
   "crypto": {
-   "asOf": "07:15 ET",
+   "asOf": "07:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49893.0,
-     "chg": 1.43
+     "price": 49903.0,
+     "chg": 1.45
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1596.98,
-     "chg": 1.55
+     "price": 1597.07,
+     "chg": 1.59
     }
    ]
   },
@@ -2107,7 +2105,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "07:15 ET",
+   "asOf": "07:16 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2153,5 +2151,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T13:18:00Z"
+ "next": "2026-12-27T14:18:00Z"
 }
