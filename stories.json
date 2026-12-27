@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:12:52Z",
+ "updated": "2026-12-27T03:13:43Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -22,6 +22,18 @@
    }
   },
   {
+   "id": "koreaherald-sk-hynix-hbm4e-mass-production",
+   "cat": "business",
+   "h": "SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEAD OF SCHEDULE... and ahead of Samsung",
+   "src": "Korea Herald",
+   "url": "https://www.koreaherald.com/article/10980844",
+   "t": "2026-12-27T03:11:00Z",
+   "tldr": "SK hynix said Sunday it has begun mass-producing HBM4E, a next-generation AI memory chip, ahead of schedule: eight layers, 32 GB, at least 20% more power-efficient than HBM4, the Korea Herald reports. Rival Samsung plans to start HBM4E mass production in the first half of 2027.",
+   "card": "SK hynix beats Samsung to mass-producing next AI memory chip",
+   "col": 0,
+   "added": "2026-12-27T03:13:56Z"
+  },
+  {
    "id": "tnw-orlando-health-artex-ai-attack-contained",
    "cat": "tech",
    "h": "Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'",
@@ -41,9 +53,9 @@
    "url": "https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html",
    "t": "2026-12-26T14:11:00Z",
    "tldr": "A bill proposed for Delaware's 2027 session would bar minors from AI chatbots designed to form emotional bonds, require age verification and stop chatbots available to minors from producing sexual content or imitating romantic relationships, WBOC reports. Users or parents could sue for $100 to $750 per incident.",
-   "col": 2,
    "card": "Delaware bill would bar kids from AI companions that bond",
-   "added": "2026-12-26T14:15:33Z"
+   "added": "2026-12-26T14:15:33Z",
+   "top": true
   },
   {
    "id": "axios-congress-ai-bill-explosion",
@@ -66,9 +78,9 @@
    "t": "2026-12-26T12:17:00Z",
    "label": "Analysis",
    "tldr": "Anthropic president Daniela Amodei and six co-founders pledged 80% of their equity to philanthropy, about $112 billion at the IPO price, but Anthropic's S-1 calls the pledges \"voluntary, revocable expressions\" of intent, Fortune reports. She has announced no personal gifts; Bloomberg values her fortune at over $33 billion.",
-   "col": 0,
    "card": "Daniela Amodei's 80% giving pledge is 'revocable', filing says",
-   "added": "2026-12-26T12:19:12Z"
+   "added": "2026-12-26T12:19:12Z",
+   "top": true
   },
   {
    "id": "futurism-harvard-claude-conjectures-errors",
@@ -145,7 +157,7 @@
    "tldr": "Revolutionary Guards spokesman Gen. Hossein Mohebbi said Iran would turn US-linked AI assets in the Gulf into \"ashes\" if US strikes resume, Al Jazeera reports, naming no specific sites. Iranian drones struck two AWS data centres in the UAE on March 1.",
    "card": "Iran's Guards threaten US AI sites in the Gulf with 'ashes'",
    "added": "2026-12-26T03:15:25Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "guardian-king-christmas-ai-great-harm",
@@ -321,7 +333,7 @@
    "col": 2,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51058031",
-    "comments": 181
+    "comments": 202
    }
   },
   {
@@ -358,33 +370,40 @@
   "day": "2026-12-26"
  },
  "meter": {
-  "level": 2,
-  "score": 37,
-  "delta": -2,
+  "level": 3,
+  "score": 41,
+  "delta": 4,
   "moves": [
    {
-    "d": -1,
+    "d": 7,
+    "why": "SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEA...",
+    "id": "koreaherald-sk-hynix-hbm4e-mass-production"
+   },
+   {
+    "d": -2,
     "why": "North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok...",
     "id": "tc-wsj-north-korea-hackers-ai-every-stage"
+   },
+   {
+    "d": -1,
+    "why": "Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT...",
+    "id": "tnw-orlando-health-artex-ai-attack-contained"
    }
   ],
   "contrib": {
-   "aljazeera-irgc-us-ai-sites-ashes": 0.8,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 0.9,
-   "gizmodo-claude-biosafety-strips-protein-data": 1.8,
+   "aljazeera-irgc-us-ai-sites-ashes": 0.7,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 0.8,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.5,
    "axios-congress-ai-bill-explosion": 0.1,
    "fortune-daniela-amodei-pledge-not-binding": 0.1,
    "futurism-harvard-claude-conjectures-errors": 0.1,
    "wboc-delaware-bill-bars-minors-ai-companions": 0.1,
-   "tnw-orlando-health-artex-ai-attack-contained": 4.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 19.3
+   "tnw-orlando-health-artex-ai-attack-contained": 3.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 17.5,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 6.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T02:17:00Z",
-    "s": 56
-   },
    {
     "t": "2026-12-20T03:14:33Z",
     "s": 55
@@ -1056,19 +1075,19 @@
    {
     "t": "2026-12-27T02:12:51Z",
     "s": 37
+   },
+   {
+    "t": "2026-12-27T03:13:43Z",
+    "s": 41
    }
   ],
-  "at": "2026-12-27T02:12:51Z",
+  "at": "2026-12-27T03:13:43Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 10,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T02:17:00Z",
-     "s": 56
-    },
     {
      "t": "2026-12-20T03:14:33Z",
      "s": 55
@@ -1740,21 +1759,25 @@
     {
      "t": "2026-12-27T02:12:51Z",
      "s": 37
+    },
+    {
+     "t": "2026-12-27T03:13:43Z",
+     "s": 41
     }
    ],
    "drivers": [
     {
-     "d": 19,
+     "d": 18,
      "id": "tc-wsj-north-korea-hackers-ai-every-stage",
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
     {
-     "d": 4,
-     "id": "tnw-orlando-health-artex-ai-attack-contained",
-     "text": "Orlando Health blames AI hacking tool, says attack contained"
+     "d": 7,
+     "id": "koreaherald-sk-hynix-hbm4e-mass-production",
+     "text": "SK hynix beats Samsung to mass-producing next AI memory chip"
     },
     {
-     "d": -13,
+     "d": -20,
      "text": "Older stories cooling off"
     }
    ]
@@ -1762,29 +1785,28 @@
   "change": {
    "aljazeera-irgc-us-ai-sites-ashes": -0.1,
    "gizmodo-claude-apollo8-china-hbomb-flash": -0.1,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.9,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.4,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.1
+   "gizmodo-claude-biosafety-strips-protein-data": -0.3,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 6.6,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -1.8,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": 0.8,
+   "aljazeera-irgc-us-ai-sites-ashes": -11.8,
    "axios-congress-ai-bill-explosion": 0.1,
-   "bleeping-nhg-health-breach-ai-tools": -0.5,
    "fortune-daniela-amodei-pledge-not-binding": 0.1,
-   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.4,
+   "fortune-sp-cuts-nvidia-rating-118bn-guarantees": -0.3,
    "futurism-harvard-claude-conjectures-errors": 0.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": 0.9,
-   "gizmodo-claude-biosafety-strips-protein-data": 1.8,
+   "gizmodo-claude-apollo8-china-hbomb-flash": 0.8,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.5,
    "guardian-king-christmas-ai-great-harm": -0.2,
-   "koreaherald-customs-ai-breach-860k": -1.4,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -5.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 19.3,
-   "tnw-orlando-health-artex-ai-attack-contained": 4.1,
-   "wboc-delaware-bill-bars-minors-ai-companions": 0.1,
-   "wsj-jassy-watched-altman-film-artificial": -0.1
+   "koreaherald-customs-ai-breach-860k": -1.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 6.6,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -4.4,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 17.5,
+   "tnw-orlando-health-artex-ai-attack-contained": 3.5,
+   "wboc-delaware-bill-bars-minors-ai-companions": 0.1
   }
  },
  "state": {
@@ -1942,14 +1964,14 @@
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49210.0,
-     "chg": -1.48
+     "price": 49178.0,
+     "chg": -1.49
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1579.33,
-     "chg": -0.48
+     "price": 1578.18,
+     "chg": -0.52
     }
    ]
   },
@@ -2103,5 +2125,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T03:18:00Z"
+ "next": "2026-12-27T04:18:00Z"
 }
