@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -12,7 +12,6 @@ Updated Sunday, December 27, 2026, 00:13 ET. Every headline links to the origina
 
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
-- ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 
 ## All stories (newest first)
 
@@ -24,6 +23,7 @@ Updated Sunday, December 27, 2026, 00:13 ET. Every headline links to the origina
 - [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
 - ['They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) (Futurism)
 - [Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745) (Gizmodo)
+- ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 - [A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...](https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village) (AP via The Korea Times)
 - [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
 - [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
@@ -47,15 +47,15 @@ Updated Sunday, December 27, 2026, 00:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **40/100, Uncanny (level 3 of 5), up 6 in 24 hours.**
+How Sci-Fi is Today? **38/100, Curious (level 2 of 5), down 1 in 24 hours.**
 
 What moved it:
 
 - North Korea's crypto thieves used AI at 'nearly every stage' (+16)
-- AI-armed hackers hit 50+ Chinese payment firms, Caixin says (+5)
-- Older stories cooling off (-15)
+- AI-armed hackers hit 50+ Chinese payment firms, Caixin says (+4)
+- Older stories cooling off (-21)
 
-Last 24 hours: 34 at 00:13 ET, 33 at 03:13 ET, 35 at 06:15 ET, 41 at 09:15 ET, 43 at 12:15 ET, 37 at 15:13 ET, 49 at 18:14 ET, 37 at 21:12 ET, 40 at 00:13 ET.
+Last 24 hours: 39 at 01:13 ET, 31 at 04:13 ET, 44 at 07:17 ET, 39 at 10:15 ET, 41 at 13:15 ET, 35 at 16:13 ET, 47 at 19:15 ET, 41 at 22:13 ET, 38 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

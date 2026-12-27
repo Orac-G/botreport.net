@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:13:23Z",
+ "updated": "2026-12-27T06:13:06Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -133,7 +133,7 @@
    "tldr": "TechCrunch counts at least 16 researchers and engineers who have quit or been pushed out of OpenAI, Anthropic and Google DeepMind since February, many saying AI is advancing faster than humans can control it. Several joined the safety auditor METR or work on legislation; TechCrunch expects more in 2027.",
    "card": "'Pace-quitting': 16 AI researchers out, fearing it's too fast",
    "added": "2026-12-26T06:13:54Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "ap-ukraine-ground-robot-evacuates-civilians",
@@ -382,9 +382,9 @@
   "day": "2026-12-26"
  },
  "meter": {
-  "level": 3,
-  "score": 40,
-  "delta": -3,
+  "level": 2,
+  "score": 38,
+  "delta": -2,
   "moves": [
    {
     "d": -1,
@@ -400,18 +400,14 @@
   "contrib": {
    "aljazeera-irgc-us-ai-sites-ashes": 0.5,
    "gizmodo-claude-apollo8-china-hbomb-flash": 0.6,
-   "gizmodo-claude-biosafety-strips-protein-data": 1.2,
-   "tnw-orlando-health-artex-ai-attack-contained": 2.8,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 15.8,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 4.2,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 5.2
+   "gizmodo-claude-biosafety-strips-protein-data": 1.1,
+   "tnw-orlando-health-artex-ai-attack-contained": 2.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 15.5,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 3.4,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 4.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T05:13:34Z",
-    "s": 48
-   },
    {
     "t": "2026-12-20T06:13:55Z",
     "s": 46
@@ -1083,19 +1079,19 @@
    {
     "t": "2026-12-27T05:13:23Z",
     "s": 40
+   },
+   {
+    "t": "2026-12-27T06:13:06Z",
+    "s": 38
    }
   ],
-  "at": "2026-12-27T05:13:23Z",
+  "at": "2026-12-27T06:13:06Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 6,
+   "delta": -1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T05:13:34Z",
-     "s": 48
-    },
     {
      "t": "2026-12-20T06:13:55Z",
      "s": 46
@@ -1767,6 +1763,10 @@
     {
      "t": "2026-12-27T05:13:23Z",
      "s": 40
+    },
+    {
+     "t": "2026-12-27T06:13:06Z",
+     "s": 38
     }
    ],
    "drivers": [
@@ -1776,39 +1776,37 @@
      "text": "North Korea's crypto thieves used AI at 'nearly every stage'"
     },
     {
-     "d": 5,
+     "d": 4,
      "id": "bloomberg-caixin-china-payment-accounts-ai-hack",
      "text": "AI-armed hackers hit 50+ Chinese payment firms, Caixin says"
     },
     {
-     "d": -15,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "aljazeera-irgc-us-ai-sites-ashes": -0.1,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -1.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.1,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.9,
    "gizmodo-claude-biosafety-strips-protein-data": -0.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.9,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.8,
    "tc-wsj-north-korea-hackers-ai-every-stage": -0.3,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.2,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.1
+   "tnw-orlando-health-artex-ai-attack-contained": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -8.9,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 5.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -9.9,
-   "gizmodo-claude-biosafety-strips-protein-data": 1.2,
-   "guardian-king-christmas-ai-great-harm": -0.1,
-   "koreaherald-customs-ai-breach-860k": -0.8,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 4.2,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -3.3,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 15.8,
-   "tnw-orlando-health-artex-ai-attack-contained": 2.8
+   "aljazeera-irgc-us-ai-sites-ashes": -7.4,
+   "ap-ukraine-ground-robot-evacuates-civilians": -2.2,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 4.3,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -8.3,
+   "gizmodo-claude-biosafety-strips-protein-data": 1.1,
+   "koreaherald-customs-ai-breach-860k": -0.7,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 3.4,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -2.8,
+   "tc-pace-quitting-16-researchers": -6.7,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 15.5,
+   "tnw-orlando-health-artex-ai-attack-contained": 2.5
   }
  },
  "state": {
@@ -1959,21 +1957,21 @@
    ]
   },
   "crypto": {
-   "asOf": "23:14 ET",
+   "asOf": "01:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49324.0,
-     "chg": 0.84
+     "price": 49205.0,
+     "chg": 0.47
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1580.01,
-     "chg": 1.32
+     "price": 1576.89,
+     "chg": 1.09
     }
    ]
   },
@@ -2081,7 +2079,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "23:14 ET",
+   "asOf": "01:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2107,8 +2105,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 7,
-     "chg": -2,
+     "p": 5,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 27868
@@ -2127,5 +2125,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T06:18:00Z"
+ "next": "2026-12-27T07:18:00Z"
 }
