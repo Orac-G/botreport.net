@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 05:12 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,12 +10,12 @@ Updated Sunday, December 27, 2026, 05:12 ET. Every headline links to the origina
 
 ## Top stories
 
+- ['NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models) (SCMP)
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
 
 ## All stories (newest first)
 
-- ['NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK ANTHROPIC OUT of their AI models...](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models) (SCMP)
 - [Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin) (Bloomberg)
 - [SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEAD OF SCHEDULE... and ahead of Samsung](https://www.koreaherald.com/article/10980844) (Korea Herald)
 - [Zvi Mowshowitz: METR at Anthropic: The Misalignment Report](https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment) (Zvi Mowshowitz · Opinion)
@@ -48,15 +48,15 @@ Updated Sunday, December 27, 2026, 05:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **32/100, Curious (level 2 of 5), down 6 in 24 hours.**
+How Sci-Fi is Today? **30/100, Curious (level 2 of 5), down 5 in 24 hours.**
 
 What moved it:
 
 - North Korea's crypto thieves used AI at 'nearly every stage' (+14)
-- 'No Claude': Chinese developers, Ant team too, bar Anthropic (+2)
-- Older stories cooling off (-22)
+- AI-armed hackers hit 50+ Chinese payment firms, Caixin says (+2)
+- Older stories cooling off (-21)
 
-Last 24 hours: 38 at 05:13 ET, 42 at 08:14 ET, 37 at 11:14 ET, 39 at 14:14 ET, 50 at 17:14 ET, 39 at 20:13 ET, 43 at 23:13 ET, 36 at 02:13 ET, 32 at 05:12 ET.
+Last 24 hours: 35 at 06:15 ET, 41 at 09:15 ET, 43 at 12:15 ET, 37 at 15:13 ET, 49 at 18:14 ET, 37 at 21:12 ET, 40 at 00:13 ET, 34 at 03:13 ET, 30 at 06:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

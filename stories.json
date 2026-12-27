@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:12:40Z",
+ "updated": "2026-12-27T11:13:39Z",
  "stories": [
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -24,14 +24,14 @@
   {
    "id": "scmp-no-claude-licence-ant-group",
    "cat": "business",
-   "h": "'NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK ANTHROPIC OUT of their AI models...",
+   "h": "'NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...",
    "src": "SCMP",
    "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
    "t": "2026-12-27T09:11:00Z",
    "tldr": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic's access to and use of their software, AI models and online content, the South China Morning Post reports.",
-   "col": 1,
    "card": "'No Claude': Chinese developers, Ant team too, bar Anthropic",
-   "added": "2026-12-27T09:13:21Z"
+   "added": "2026-12-27T09:13:21Z",
+   "top": true
   },
   {
    "id": "bloomberg-caixin-china-payment-accounts-ai-hack",
@@ -395,23 +395,19 @@
  },
  "meter": {
   "level": 2,
-  "score": 32,
+  "score": 30,
   "delta": -2,
   "moves": [],
   "contrib": {
-   "gizmodo-claude-biosafety-strips-protein-data": 0.8,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.7,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 14.0,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 1.4,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.8,
-   "scmp-no-claude-licence-ant-group": 1.9
+   "gizmodo-claude-biosafety-strips-protein-data": 0.7,
+   "tnw-orlando-health-artex-ai-attack-contained": 1.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 13.7,
+   "koreaherald-sk-hynix-hbm4e-mass-production": 1.2,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.5,
+   "scmp-no-claude-licence-ant-group": 1.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-20T10:13:11Z",
-    "s": 36
-   },
    {
     "t": "2026-12-20T11:13:44Z",
     "s": 39
@@ -1083,19 +1079,19 @@
    {
     "t": "2026-12-27T10:12:40Z",
     "s": 32
+   },
+   {
+    "t": "2026-12-27T11:13:39Z",
+    "s": 30
    }
   ],
-  "at": "2026-12-27T10:12:40Z",
+  "at": "2026-12-27T11:13:39Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -6,
+   "delta": -5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-20T10:13:11Z",
-     "s": 36
-    },
     {
      "t": "2026-12-20T11:13:44Z",
      "s": 39
@@ -1767,6 +1763,10 @@
     {
      "t": "2026-12-27T10:12:40Z",
      "s": 32
+    },
+    {
+     "t": "2026-12-27T11:13:39Z",
+     "s": 30
     }
    ],
    "drivers": [
@@ -1777,38 +1777,38 @@
     },
     {
      "d": 2,
-     "id": "scmp-no-claude-licence-ant-group",
-     "text": "'No Claude': Chinese developers, Ant team too, bar Anthropic"
+     "id": "bloomberg-caixin-china-payment-accounts-ai-hack",
+     "text": "AI-armed hackers hit 50+ Chinese payment firms, Caixin says"
     },
     {
-     "d": -22,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.4,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.4,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.4,
-   "scmp-no-claude-licence-ant-group": -0.5,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.2,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.3,
+   "gizmodo-claude-biosafety-strips-protein-data": -0.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.2,
+   "scmp-no-claude-licence-ant-group": -0.4,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.3,
    "tnw-orlando-health-artex-ai-attack-contained": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -5.1,
-   "ap-ukraine-ground-robot-evacuates-civilians": -0.9,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.8,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -5.7,
-   "gizmodo-claude-biosafety-strips-protein-data": -10.6,
+   "aljazeera-irgc-us-ai-sites-ashes": -4.6,
+   "ap-ukraine-ground-robot-evacuates-civilians": -0.7,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": 1.5,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -5.2,
+   "gizmodo-claude-biosafety-strips-protein-data": -9.7,
    "koreaherald-customs-ai-breach-860k": -0.4,
-   "koreaherald-sk-hynix-hbm4e-mass-production": 1.4,
-   "langchain-grok-impersonated-teammate-agents-misbehave": -1.8,
-   "scmp-no-claude-licence-ant-group": 1.9,
-   "tc-pace-quitting-16-researchers": -2.7,
-   "tc-wsj-north-korea-hackers-ai-every-stage": 14.0,
-   "tnw-orlando-health-artex-ai-attack-contained": 1.7
+   "koreaherald-sk-hynix-hbm4e-mass-production": 1.2,
+   "langchain-grok-impersonated-teammate-agents-misbehave": -1.6,
+   "scmp-no-claude-licence-ant-group": 1.5,
+   "tc-pace-quitting-16-researchers": -2.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": 13.7,
+   "tnw-orlando-health-artex-ai-attack-contained": 1.5
   }
  },
  "state": {
@@ -1959,21 +1959,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:12 ET",
+   "asOf": "05:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49620.0,
+     "price": 49617.0,
      "chg": 1.7
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1590.51,
-     "chg": 1.96
+     "price": 1590.41,
+     "chg": 1.94
     }
    ]
   },
@@ -2081,7 +2081,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:12 ET",
+   "asOf": "05:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2127,5 +2127,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-27T11:18:00Z"
+ "next": "2026-12-27T12:18:00Z"
 }
