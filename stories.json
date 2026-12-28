@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:18:45Z",
+ "updated": "2026-12-28T15:16:46Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -23,6 +23,24 @@
    "group": "us-chip-export-curbs"
   },
   {
+   "id": "ft-openai-rocky-road-ipo-revenue",
+   "cat": "business",
+   "h": "Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
+   "t": "2026-12-28T15:11:00Z",
+   "tldr": "OpenAI must increase revenue substantially to justify what could be a trillion-dollar-plus valuation at its IPO, its investors say, according to the Financial Times.",
+   "col": 2,
+   "img": {
+    "src": "img/sam-altman.jpg",
+    "alt": "OpenAI CEO Sam Altman",
+    "credit": "\u9996\u76f8\u5b98\u90b8\u30db\u30fc\u30e0\u30da\u30fc\u30b8 / Office of the Prime Minister of Japan Official Website / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   },
+   "card": "OpenAI's investors: revenue must grow a lot to justify $1T-plus",
+   "added": "2026-12-28T15:18:06Z"
+  },
+  {
    "id": "tnw-claude-desktop-hidden-device-check",
    "cat": "tech",
    "h": "A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT FARMS'... now SWITCHED OFF",
@@ -33,7 +51,7 @@
    "top": true,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51080837",
-    "comments": 540
+    "comments": 572
    },
    "tldr": "Developers found a hidden module, Umber Finch, in Claude Desktop that ran 153 system queries and built a 136-field report on a PC, TNW reports. Anthropic's Addy Osmani said it was a test on some accounts to catch account farms and resellers, did not read chats, and is off.",
    "card": "Claude Desktop's hidden PC scan hunted 'account farms'; now off",
@@ -42,14 +60,14 @@
   {
    "id": "row-china-toymakers-debt-ai-compute",
    "cat": "business",
-   "h": "TOYMAKERS, MSG makers and a SANITATION firm load up on DEBT to rent out AI chips in China's boom... while only 36.8% of capacity got used",
+   "h": "TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... yet only 36.8% of capacity got used",
    "src": "Rest of World",
    "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/",
    "t": "2026-12-28T11:11:00Z",
    "tldr": "Dozens of Chinese non-tech firms, from toymaker Goldlok to drugmaker Kanghui, are borrowing heavily to buy AI chips and rent out computing power, Rest of World reports; some deals were cancelled. Only 36.8% of China's AI computing capacity was used in 2025, a state research body says.",
-   "col": 1,
    "card": "China's toymakers borrow big to rent out AI chips",
-   "added": "2026-12-28T11:14:53Z"
+   "added": "2026-12-28T11:14:53Z",
+   "top": true
   },
   {
    "id": "cnbc-nasdaq-futures-chip-curbs-cuba-strike",
@@ -121,8 +139,8 @@
    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
    "t": "2026-12-28T01:11:00Z",
    "hn": {
-    "url": "https://news.ycombinator.com/item?id=51080089",
-    "comments": 2
+    "url": "https://news.ycombinator.com/item?id=51079241",
+    "comments": 362
    },
    "card": "Anthropic engineer: Claude should sometimes be allowed to kill",
    "tldr": "Anthropic engineer Michael Graczyk posted on X that Claude \"should be allowed to kill in some circumstances,\" comparing it to armed police and the military, Kotaku reports. He was replying to mathematician Daniel Litt's concerns about Claude's constitution; the post is now deleted, and no Anthropic statement is reported.",
@@ -152,7 +170,7 @@
     "url": "https://news.ycombinator.com/item?id=51074534",
     "comments": 194
    },
-   "top": true
+   "col": 0
   },
   {
    "id": "bloomberg-mistral-november-security-incident",
@@ -408,7 +426,7 @@
    "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
    "t": "2026-12-25T15:11:00Z",
    "tldr": "King Charles said in his Christmas broadcast that new technologies have potential \"both for tremendous good and also for great harm\", warning that the \"white heat of technology\" must never eclipse \"that light of humanity within us\". He did not name AI, though coverage read it as an AI warning.",
-   "col": 0,
+   "col": 1,
    "card": "The King's Christmas warning: new tech could do 'GREAT HARM'",
    "added": "2026-12-25T15:14:28Z",
    "correction": "Our headline said the King described AI as able to do 'tremendous good and also great harm'; he said it of new technologies and did not name AI in the speech."
@@ -434,12 +452,6 @@
    "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/",
    "t": "2026-12-25T13:11:00Z",
    "tldr": "S&P cut Nvidia's credit rating to AA- with a negative outlook, citing weak internal controls, executive oversight and export-compliance probes rather than its finances, Fortune reports. Nvidia's filings show guarantees of up to $118 billion of others' obligations, the largest for an Ohio data centre OpenAI will lease.",
-   "img": {
-    "src": "img/jensen-huang.jpg",
-    "alt": "Nvidia CEO Jensen Huang",
-    "credit": "Anders Eidesvik / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
-   },
    "added": "2026-12-25T13:19:08Z",
    "col": 1
   },
@@ -489,7 +501,7 @@
    "tldr": "The Korea Customs Service says suspicious access to its travel customs declaration site, believed to involve AI, may have exposed data on about 860,000 users, including names and birth dates. It will notify those affected and seek a joint inspection with the National Intelligence Service, the Korea Herald reports.",
    "card": "Korea Customs: hack 'believed to involve AI' hit 860,000 users",
    "added": "2026-12-25T06:13:49Z",
-   "col": 0
+   "col": 2
   },
   {
    "id": "jt-softbank-sb-energy-ipo-pause",
@@ -500,40 +512,8 @@
    "t": "2026-12-25T04:11:00Z",
    "tldr": "SoftBank is putting on hold a plan to list its unit SB Energy, which is spearheading Masayoshi Son's $500 billion data center bet, The Japan Times reports.",
    "card": "SoftBank pauses the IPO behind Son's $500 BILLION bet",
-   "img": {
-    "src": "img/masayoshi-son.jpg",
-    "alt": "SoftBank founder Masayoshi Son (file photo, 2025)",
-    "credit": "European Communities, 2025 / EC - Audiovisual Service / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Masayoshi_Son_(P066533-522034,_cropped).jpg"
-   },
    "added": "2026-12-25T04:13:53Z",
-   "col": 2
-  },
-  {
-   "id": "wamc-hochul-signs-data-center-moratorium",
-   "cat": "politics",
-   "h": "Hochul FREEZES New York's big data centres, AI's included, until the END OF 2027...",
-   "src": "WAMC via WRVO",
-   "url": "https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
-   "t": "2026-12-24T23:11:00Z",
-   "tldr": "New York Gov. Kathy Hochul signed a bill just before a midnight deadline extending the state's moratorium on new large data centres, including those used for AI, through the end of 2027, WAMC reports. The compromise covers centres of 36 megawatts or more; lawmakers vote on changes in January.",
-   "card": "Hochul freezes New York's big data centres until 2027",
-   "added": "2026-12-24T23:13:57Z",
-   "col": 0
-  },
-  {
-   "id": "ap-dutch-court-bans-meta-glasses",
-   "cat": "politics",
-   "h": "A Dutch court BANS Meta's smart glasses... and AI TRAINING on Dutch footage",
-   "src": "AP via PBS NewsHour",
-   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
-   "t": "2026-12-24T20:11:00Z",
-   "red": true,
-   "sub": "The Amsterdam court says camera glasses enable 'large-scale and structural' privacy violations; Meta faces fines of \u20ac100,000 a day from Jan. 18, up to \u20ac10 million, and says it will appeal",
-   "tldr": "An Amsterdam court ordered an immediate ban on sales of Meta's smart glasses in the Netherlands and barred Meta from using recordings of Dutch residents to train AI models, AP reports. Meta faces fines of \u20ac100,000 a day from Jan. 18, up to \u20ac10 million, and says it will appeal.",
-   "card": "Dutch court bans Meta's AI glasses, and AI training on the Dutch",
-   "added": "2026-12-24T20:14:50Z",
-   "col": 2
+   "col": 1
   },
   {
    "id": "op-noah-smith-12280115",
@@ -582,43 +562,40 @@
  },
  "meter": {
   "level": 3,
-  "score": 50,
-  "delta": 11,
+  "score": 49,
+  "delta": -1,
   "moves": [
    {
-    "d": 18,
+    "d": 2,
+    "why": "Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS O...",
+    "id": "ft-openai-rocky-road-ipo-revenue"
+   },
+   {
+    "d": -1,
     "why": "A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT...",
     "id": "tnw-claude-desktop-hidden-device-check"
    },
    {
-    "d": -2,
-    "why": "TOYMAKERS, MSG makers and a SANITATION firm load up on DEBT to rent...",
+    "d": -1,
+    "why": "TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... ye...",
     "id": "row-china-toymakers-debt-ai-compute"
-   },
-   {
-    "d": -2,
-    "why": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW any...",
-    "id": "nbc-trump-wont-sign-chip-export-bill"
    }
   ],
   "contrib": {
-   "deepmind-gemini-cryptanalysis-safeguards": 1.0,
+   "deepmind-gemini-cryptanalysis-safeguards": 0.9,
    "nbc-trump-wont-sign-chip-export-bill": 8.9,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 0.3,
-   "bbc-singapore-charges-megaspeed-first-country": 0.5,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.2,
-   "ft-amazon-health-ai-duped-own-bugs": 1.1,
-   "scmp-china-firms-unplug-internet-ai-hacks": 1.8,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 2.3,
-   "row-china-toymakers-debt-ai-compute": 6.9,
-   "tnw-claude-desktop-hidden-device-check": 17.5
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 0.2,
+   "bbc-singapore-charges-megaspeed-first-country": 0.4,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.1,
+   "ft-amazon-health-ai-duped-own-bugs": 0.9,
+   "scmp-china-firms-unplug-internet-ai-hacks": 1.5,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 1.8,
+   "row-china-toymakers-debt-ai-compute": 6.2,
+   "tnw-claude-desktop-hidden-device-check": 16.7,
+   "ft-openai-rocky-road-ipo-revenue": 1.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T15:14:21Z",
-    "s": 66
-   },
    {
     "t": "2026-12-21T16:14:11Z",
     "s": 71
@@ -1286,19 +1263,19 @@
    {
     "t": "2026-12-28T14:16:10Z",
     "s": 50
+   },
+   {
+    "t": "2026-12-28T15:16:31Z",
+    "s": 49
    }
   ],
-  "at": "2026-12-28T14:16:10Z",
+  "at": "2026-12-28T15:16:31Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 19,
+   "delta": 1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T15:14:21Z",
-     "s": 66
-    },
     {
      "t": "2026-12-21T16:14:11Z",
      "s": 71
@@ -1966,11 +1943,15 @@
     {
      "t": "2026-12-28T14:16:10Z",
      "s": 50
+    },
+    {
+     "t": "2026-12-28T15:16:31Z",
+     "s": 49
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 17,
      "id": "tnw-claude-desktop-hidden-device-check",
      "text": "Claude Desktop's hidden PC scan hunted 'account farms'; now off"
     },
@@ -1980,42 +1961,44 @@
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": -8,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbc-singapore-charges-megaspeed-first-country": -0.2,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -1.0,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.2,
-   "ft-amazon-health-ai-duped-own-bugs": -0.6,
+   "bbc-singapore-charges-megaspeed-first-country": -0.1,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -0.5,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.1,
+   "ft-amazon-health-ai-duped-own-bugs": -0.2,
+   "ft-openai-rocky-road-ipo-revenue": 1.9,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.1,
    "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.1,
-   "nbc-trump-wont-sign-chip-export-bill": -1.5,
-   "row-china-toymakers-debt-ai-compute": -2.0,
-   "scmp-china-firms-unplug-internet-ai-hacks": -0.9,
-   "tnw-claude-desktop-hidden-device-check": 17.5
+   "row-china-toymakers-debt-ai-compute": -0.7,
+   "scmp-china-firms-unplug-internet-ai-hacks": -0.3,
+   "tnw-claude-desktop-hidden-device-check": -0.8
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "bbc-singapore-charges-megaspeed-first-country": 0.5,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.8,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 2.3,
-   "deepmind-gemini-cryptanalysis-safeguards": 1.0,
-   "foxla-priest-ai-homily-jedi-elf": -4.9,
-   "ft-amazon-health-ai-duped-own-bugs": 1.1,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.5,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.2,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.6,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 0.3,
+   "bbc-singapore-charges-megaspeed-first-country": 0.4,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.5,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 1.8,
+   "deepmind-gemini-cryptanalysis-safeguards": -15.4,
+   "foxla-priest-ai-homily-jedi-elf": -3.5,
+   "ft-amazon-health-ai-duped-own-bugs": 0.9,
+   "ft-openai-rocky-road-ipo-revenue": 1.9,
+   "gizmodo-claude-biosafety-strips-protein-data": -0.4,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -0.4,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 0.2,
    "nbc-trump-wont-sign-chip-export-bill": 8.9,
-   "row-china-toymakers-debt-ai-compute": 6.9,
-   "scmp-china-firms-unplug-internet-ai-hacks": 1.8,
-   "scmp-no-claude-licence-ant-group": -0.8,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -2.9,
-   "tnw-claude-desktop-hidden-device-check": 17.5,
-   "tnw-orlando-health-artex-ai-attack-contained": -1.2
+   "row-china-toymakers-debt-ai-compute": 6.2,
+   "scmp-china-firms-unplug-internet-ai-hacks": 1.5,
+   "scmp-no-claude-licence-ant-group": -0.6,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -2.3,
+   "tnw-claude-desktop-hidden-device-check": 16.7,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.9
   }
  },
  "state": {
@@ -2052,51 +2035,51 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 24",
-   "src": "Yahoo Finance \u00b7 change vs. prior close",
+   "asOf": "16:00 ET",
+   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 141.83,
-     "chg": 0.72
+     "price": 140.18,
+     "chg": -1.16
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 157.05,
-     "chg": 2.71
+     "price": 156.2,
+     "chg": -0.54
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 131.31,
-     "chg": 0.78
+     "price": 121.84,
+     "chg": -7.21
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 57.05,
-     "chg": 2.35
+     "price": 56.98,
+     "chg": -0.12
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 95.17,
-     "chg": -0.15
+     "price": 92.33,
+     "chg": -2.98
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 208.16,
-     "chg": 0.16
+     "price": 206.78,
+     "chg": -0.66
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 25187.15,
-     "chg": 0.63
+     "price": 25026.64,
+     "chg": -0.64
     }
    ]
   },
@@ -2166,21 +2149,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:14 ET",
+   "asOf": "10:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48299.0,
-     "chg": -3.03
+     "price": 48507.0,
+     "chg": -2.61
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1536.03,
-     "chg": -3.6
+     "price": 1539.01,
+     "chg": -3.39
     }
    ]
   },
@@ -2288,14 +2271,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:14 ET",
+   "asOf": "10:19 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 6,
-     "chg": -2,
+     "p": 8,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 229696
@@ -2315,7 +2298,7 @@
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 26,
-     "chg": -2,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 75149
@@ -2324,8 +2307,8 @@
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 74,
-     "chg": 2,
+     "p": 72,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 27371
@@ -2334,5 +2317,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T15:18:00Z"
+ "next": "2026-12-28T16:18:00Z"
 }
