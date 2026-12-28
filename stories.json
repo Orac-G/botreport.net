@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:14:31Z",
+ "updated": "2026-12-28T20:13:53Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -21,6 +21,18 @@
    "card": "Trump won't sign the AI chip curbs, but lets them become law",
    "added": "2026-12-27T22:14:05Z",
    "group": "us-chip-export-curbs"
+  },
+  {
+   "id": "variety-sony-pulls-ai-demon-slayer-movie",
+   "cat": "quirky",
+   "h": "Sony PULLS a fan's 103-MINUTE AI 'Demon Slayer' movie... made in FIVE DAYS for about $2,000, its maker says",
+   "src": "Variety",
+   "url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+   "t": "2026-12-28T20:11:00Z",
+   "tldr": "Sony Music Entertainment Japan pulled down a viral 103-minute AI-generated \"Demon Slayer\" fan movie over copyright infringement, Variety reports. The creator said the film took five days and roughly $2,000 worth of credits to make.",
+   "col": 2,
+   "card": "Sony pulls a 103-minute AI 'Demon Slayer' film made in 5 days",
+   "added": "2026-12-28T20:14:03Z"
   },
   {
    "id": "ap-states-ai-catastrophe-laws-jan1",
@@ -591,44 +603,42 @@
   "day": "2026-12-28"
  },
  "meter": {
-  "level": 2,
-  "score": 39,
-  "delta": -3,
+  "level": 3,
+  "score": 44,
+  "delta": 5,
   "moves": [
    {
-    "d": -1,
-    "why": "From JAN. 1, AI giants in two states must have plans to stop a BIOW...",
-    "id": "ap-states-ai-catastrophe-laws-jan1"
+    "d": 11,
+    "why": "Sony PULLS a fan's 103-MINUTE AI 'Demon Slayer' movie... made in FI...",
+    "id": "variety-sony-pulls-ai-demon-slayer-movie"
    },
    {
     "d": -1,
     "why": "Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLA...",
     "id": "fortune-nadella-renaissance-plagues-wars"
+   },
+   {
+    "d": -1,
+    "why": "A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT...",
+    "id": "tnw-claude-desktop-hidden-device-check"
    }
   ],
   "contrib": {
-   "deepmind-gemini-cryptanalysis-safeguards": 0.6,
-   "nbc-trump-wont-sign-chip-export-bill": 9.8,
-   "ft-amazon-health-ai-duped-own-bugs": 0.4,
-   "scmp-china-firms-unplug-internet-ai-hacks": 0.7,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.8,
-   "row-china-toymakers-debt-ai-compute": 4.5,
-   "tnw-claude-desktop-hidden-device-check": 6.3,
-   "ft-openai-rocky-road-ipo-revenue": 0.9,
-   "fortune-sanders-altman-doomsday-prep": 1.4,
-   "fortune-nadella-renaissance-plagues-wars": 4.2,
-   "ap-states-ai-catastrophe-laws-jan1": -1.1
+   "deepmind-gemini-cryptanalysis-safeguards": 0.5,
+   "nbc-trump-wont-sign-chip-export-bill": 9.1,
+   "ft-amazon-health-ai-duped-own-bugs": 0.3,
+   "scmp-china-firms-unplug-internet-ai-hacks": 0.5,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.6,
+   "row-china-toymakers-debt-ai-compute": 3.7,
+   "tnw-claude-desktop-hidden-device-check": 5.3,
+   "ft-openai-rocky-road-ipo-revenue": 0.7,
+   "fortune-sanders-altman-doomsday-prep": 1.0,
+   "fortune-nadella-renaissance-plagues-wars": 3.1,
+   "ap-states-ai-catastrophe-laws-jan1": -1.2,
+   "variety-sony-pulls-ai-demon-slayer-movie": 10.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T19:16:05Z",
-    "s": 71
-   },
-   {
-    "t": "2026-12-21T20:13:11Z",
-    "s": 72
-   },
    {
     "t": "2026-12-21T21:14:40Z",
     "s": 73
@@ -1296,23 +1306,19 @@
    {
     "t": "2026-12-28T19:14:31Z",
     "s": 39
+   },
+   {
+    "t": "2026-12-28T20:13:53Z",
+    "s": 44
    }
   ],
-  "at": "2026-12-28T19:14:31Z",
+  "at": "2026-12-28T20:13:53Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": 5,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T19:16:05Z",
-     "s": 71
-    },
-    {
-     "t": "2026-12-21T20:13:11Z",
-     "s": 72
-    },
     {
      "t": "2026-12-21T21:14:40Z",
      "s": 73
@@ -1980,58 +1986,64 @@
     {
      "t": "2026-12-28T19:14:31Z",
      "s": 39
+    },
+    {
+     "t": "2026-12-28T20:13:53Z",
+     "s": 44
     }
    ],
    "drivers": [
     {
-     "d": 10,
+     "d": 11,
+     "id": "variety-sony-pulls-ai-demon-slayer-movie",
+     "text": "Sony pulls a 103-minute AI 'Demon Slayer' film made in 5 days"
+    },
+    {
+     "d": 9,
      "id": "nbc-trump-wont-sign-chip-export-bill",
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": 6,
-     "id": "tnw-claude-desktop-hidden-device-check",
-     "text": "Claude Desktop's hidden PC scan hunted 'account farms'; now off"
-    },
-    {
-     "d": -19,
+     "d": -15,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-states-ai-catastrophe-laws-jan1": -1.1,
+   "ap-states-ai-catastrophe-laws-jan1": -0.1,
    "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -0.2,
    "deepmind-gemini-cryptanalysis-safeguards": -0.1,
-   "fortune-nadella-renaissance-plagues-wars": -0.9,
-   "fortune-sanders-altman-doomsday-prep": -0.3,
+   "fortune-nadella-renaissance-plagues-wars": -1.1,
+   "fortune-sanders-altman-doomsday-prep": -0.4,
    "ft-amazon-health-ai-duped-own-bugs": -0.1,
    "ft-openai-rocky-road-ipo-revenue": -0.2,
-   "nbc-trump-wont-sign-chip-export-bill": 0.3,
-   "row-china-toymakers-debt-ai-compute": -0.3,
-   "scmp-china-firms-unplug-internet-ai-hacks": -0.1,
-   "tnw-claude-desktop-hidden-device-check": -0.5
+   "nbc-trump-wont-sign-chip-export-bill": -0.7,
+   "row-china-toymakers-debt-ai-compute": -0.8,
+   "scmp-china-firms-unplug-internet-ai-hacks": -0.2,
+   "tnw-claude-desktop-hidden-device-check": -1.0,
+   "variety-sony-pulls-ai-demon-slayer-movie": 10.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": -4.4,
-   "ap-states-ai-catastrophe-laws-jan1": -1.1,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.8,
-   "deepmind-gemini-cryptanalysis-safeguards": -9.7,
-   "fortune-nadella-renaissance-plagues-wars": 4.2,
-   "fortune-sanders-altman-doomsday-prep": 1.4,
-   "foxla-priest-ai-homily-jedi-elf": -1.4,
-   "ft-ai-debt-insurance-cost-record": -7.0,
-   "ft-amazon-health-ai-duped-own-bugs": 0.4,
-   "ft-openai-rocky-road-ipo-revenue": 0.9,
-   "nbc-trump-wont-sign-chip-export-bill": 9.8,
-   "row-china-toymakers-debt-ai-compute": 4.5,
-   "scmp-china-firms-unplug-internet-ai-hacks": 0.7,
+   "abc-hinton-bleak-future-keep-us-around": -3.6,
+   "ap-states-ai-catastrophe-laws-jan1": -1.2,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.6,
+   "deepmind-gemini-cryptanalysis-safeguards": -9.0,
+   "fortune-nadella-renaissance-plagues-wars": 3.1,
+   "fortune-sanders-altman-doomsday-prep": 1.0,
+   "foxla-priest-ai-homily-jedi-elf": -1.1,
+   "ft-ai-debt-insurance-cost-record": -5.7,
+   "ft-amazon-health-ai-duped-own-bugs": 0.3,
+   "ft-openai-rocky-road-ipo-revenue": 0.7,
+   "nbc-trump-wont-sign-chip-export-bill": 9.1,
+   "row-china-toymakers-debt-ai-compute": 3.7,
+   "scmp-china-firms-unplug-internet-ai-hacks": 0.5,
    "scmp-no-claude-licence-ant-group": -0.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -1.4,
-   "tnw-claude-desktop-hidden-device-check": 6.3,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.6
+   "tc-wsj-north-korea-hackers-ai-every-stage": -1.3,
+   "tnw-claude-desktop-hidden-device-check": 5.3,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.5,
+   "variety-sony-pulls-ai-demon-slayer-movie": 10.6
   }
  },
  "state": {
@@ -2068,50 +2080,50 @@
    ]
   },
   "stocks": {
-   "asOf": "14:14 ET",
+   "asOf": "14:15 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 140.78,
-     "chg": -0.74
+     "price": 140.85,
+     "chg": -0.69
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 154.42,
+     "price": 154.41,
      "chg": -1.68
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 122.14,
+     "price": 122.15,
      "chg": -6.98
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 57.14,
-     "chg": 0.15
+     "price": 57.09,
+     "chg": 0.07
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 92.04,
-     "chg": -3.29
+     "price": 92.01,
+     "chg": -3.32
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 207.16,
-     "chg": -0.48
+     "price": 207.1,
+     "chg": -0.51
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 25050.65,
+     "price": 25051.46,
      "chg": -0.54
     }
    ]
@@ -2182,21 +2194,21 @@
    ]
   },
   "crypto": {
-   "asOf": "14:14 ET",
+   "asOf": "14:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48400.0,
-     "chg": -3.42
+     "price": 48399.0,
+     "chg": -3.46
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1539.52,
-     "chg": -4.22
+     "price": 1539.76,
+     "chg": -4.23
     }
    ]
   },
@@ -2304,7 +2316,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "14:14 ET",
+   "asOf": "14:15 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2350,5 +2362,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T20:18:00Z"
+ "next": "2026-12-28T21:18:00Z"
 }
