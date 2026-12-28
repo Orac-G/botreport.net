@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 16:15 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -64,15 +64,15 @@ Updated Monday, December 28, 2026, 16:15 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **49/100, Uncanny (level 3 of 5), up 7 in 24 hours.**
+How Sci-Fi is Today? **46/100, Uncanny (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
 - China's first sweeping AI law goes to lawmakers (+18)
-- Sony pulls a 103-minute AI 'Demon Slayer' film made in 5 days (+9)
-- Older stories cooling off (-20)
+- Sony pulls a 103-minute AI 'Demon Slayer' film made in 5 days (+8)
+- Older stories cooling off (-30)
 
-Last 24 hours: 45 at 19:13 ET, 43 at 22:14 ET, 34 at 01:13 ET, 38 at 04:14 ET, 42 at 07:14 ET, 49 at 10:16 ET, 42 at 13:15 ET, 49 at 16:15 ET.
+Last 24 hours: 50 at 17:13 ET, 42 at 20:13 ET, 39 at 23:14 ET, 38 at 02:13 ET, 41 at 05:13 ET, 39 at 08:13 ET, 47 at 11:13 ET, 39 at 14:14 ET, 46 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
