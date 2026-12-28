@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:13:25Z",
+ "updated": "2026-12-28T07:13:28Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -20,6 +20,18 @@
    },
    "card": "Trump won't sign the AI chip curbs, but lets them become law",
    "added": "2026-12-27T22:14:05Z"
+  },
+  {
+   "id": "ft-amazon-health-ai-duped-own-bugs",
+   "cat": "tech",
+   "h": "Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b",
+   "t": "2026-12-28T07:11:00Z",
+   "tldr": "Amazon's AI health assistant was duped into helping list its own bugs and errors, the Financial Times reports. Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers, according to the FT.",
+   "col": 1,
+   "card": "Amazon's health AI tricked into listing its own bugs, FT says",
+   "added": "2026-12-28T07:19:34Z"
   },
   {
    "id": "bbc-singapore-charges-megaspeed-first-country",
@@ -543,24 +555,35 @@
  },
  "meter": {
   "level": 2,
-  "score": 34,
-  "delta": -3,
+  "score": 38,
+  "delta": 4,
   "moves": [
+   {
+    "d": 7,
+    "why": "Amazon's AI health assistant DUPED into listing its OWN BUGS, FT sa...",
+    "id": "ft-amazon-health-ai-duped-own-bugs"
+   },
    {
     "d": -1,
     "why": "Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm i...",
     "id": "bbc-singapore-charges-megaspeed-first-country"
+   },
+   {
+    "d": -1,
+    "why": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW any...",
+    "id": "nbc-trump-wont-sign-chip-export-bill"
    }
   ],
   "contrib": {
-   "deepmind-gemini-cryptanalysis-safeguards": 2.9,
+   "deepmind-gemini-cryptanalysis-safeguards": 2.5,
    "abc-hinton-bleak-future-keep-us-around": 0.3,
-   "ft-ai-debt-insurance-cost-record": 0.6,
-   "bloomberg-mistral-november-security-incident": 0.9,
-   "nbc-trump-wont-sign-chip-export-bill": 12.8,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 2.2,
-   "bbc-singapore-charges-megaspeed-first-country": 3.5,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 1.2
+   "ft-ai-debt-insurance-cost-record": 0.4,
+   "bloomberg-mistral-november-security-incident": 0.7,
+   "nbc-trump-wont-sign-chip-export-bill": 12.0,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.7,
+   "bbc-singapore-charges-megaspeed-first-country": 2.7,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.9,
+   "ft-amazon-health-ai-duped-own-bugs": 6.8
   },
   "lastAdjust": 0,
   "history": [
@@ -1235,13 +1258,17 @@
    {
     "t": "2026-12-28T06:13:25Z",
     "s": 34
+   },
+   {
+    "t": "2026-12-28T07:13:28Z",
+    "s": 38
    }
   ],
-  "at": "2026-12-28T06:13:25Z",
+  "at": "2026-12-28T07:13:28Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
     {
@@ -1915,53 +1942,58 @@
     {
      "t": "2026-12-28T06:13:25Z",
      "s": 34
+    },
+    {
+     "t": "2026-12-28T07:13:28Z",
+     "s": 38
     }
    ],
    "drivers": [
     {
-     "d": 13,
+     "d": 12,
      "id": "nbc-trump-wont-sign-chip-export-bill",
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": 4,
-     "id": "bbc-singapore-charges-megaspeed-first-country",
-     "text": "Singapore is first to charge Megaspeed in Nvidia chip scandal"
+     "d": 7,
+     "id": "ft-amazon-health-ai-duped-own-bugs",
+     "text": "Amazon's health AI tricked into listing its own bugs, FT says"
     },
     {
-     "d": -21,
+     "d": -17,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-hinton-bleak-future-keep-us-around": -0.1,
    "bbc-singapore-charges-megaspeed-first-country": -0.8,
    "bloomberg-mistral-november-security-incident": -0.2,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.3,
-   "ft-ai-debt-insurance-cost-record": -0.1,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.2,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.4,
+   "ft-ai-debt-insurance-cost-record": -0.2,
+   "ft-amazon-health-ai-duped-own-bugs": 6.8,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.3,
    "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.5,
-   "nbc-trump-wont-sign-chip-export-bill": -0.1
+   "nbc-trump-wont-sign-chip-export-bill": -0.8
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "abc-hinton-bleak-future-keep-us-around": 0.3,
    "aljazeera-irgc-us-ai-sites-ashes": -0.5,
-   "bbc-singapore-charges-megaspeed-first-country": 3.5,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -4.6,
-   "bloomberg-mistral-november-security-incident": 0.9,
-   "deepmind-gemini-cryptanalysis-safeguards": 2.9,
-   "ft-ai-debt-insurance-cost-record": 0.6,
+   "bbc-singapore-charges-megaspeed-first-country": 2.7,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -3.8,
+   "bloomberg-mistral-november-security-incident": 0.7,
+   "deepmind-gemini-cryptanalysis-safeguards": 2.5,
+   "ft-ai-debt-insurance-cost-record": 0.4,
+   "ft-amazon-health-ai-duped-own-bugs": 6.8,
    "gizmodo-claude-apollo8-china-hbomb-flash": -0.6,
-   "gizmodo-claude-biosafety-strips-protein-data": -1.2,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 1.2,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -3.7,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 2.2,
-   "nbc-trump-wont-sign-chip-export-bill": 12.8,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -6.8,
-   "tnw-orlando-health-artex-ai-attack-contained": -2.7
+   "gizmodo-claude-biosafety-strips-protein-data": -1.1,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.9,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -3.0,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.7,
+   "nbc-trump-wont-sign-chip-export-bill": 12.0,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -6.2,
+   "tnw-orlando-health-artex-ai-attack-contained": -2.5
   }
  },
  "state": {
@@ -2112,21 +2144,21 @@
    ]
   },
   "crypto": {
-   "asOf": "00:24 ET",
+   "asOf": "02:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48320.0,
-     "chg": -1.75
+     "price": 47826.0,
+     "chg": -3.34
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1556.03,
-     "chg": -1.32
+     "price": 1531.28,
+     "chg": -3.38
     }
    ]
   },
@@ -2280,5 +2312,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T07:18:00Z"
+ "next": "2026-12-28T08:18:00Z"
 }
