@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 16:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Trump REFUSES to sign the AI CHIP curbs... lets them become LAW anyway, and says China's farm deal is 'DEAD': Days after telling NBC he would sign it, Trump says the unanimously passed Export Controls Modernization Act, which bans Nvidia's Blackwell chips for China, is 'not necessary' and will move forward without his signature; the White House reportedly warned lawmakers it could trigger 'World War III'](https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142) (NBC News)
+- [CHINA'S first SWEEPING AI LAW goes to lawmakers... 81 ARTICLES, and LIABILITY for firms that fail their safety duties: The draft Artificial Intelligence Law, six chapters and 81 articles, went to the NPC Standing Committee for a first reading on Monday, Xinhua reports: 'a tiered and category-based approach', special rules for key AI technologies and a safety-risk system 'throughout the entire life cycle of AI'. A first reading is not a vote.](https://english.news.cn/20261228/29c00ff8e5164db5a8206b3dddacbcd9/c.html) (Xinhua)
 
 ## Top stories
 
@@ -30,6 +30,7 @@ Updated Monday, December 28, 2026, 15:13 ET. Every headline links to the origina
 - [Koreans talking about AI: mentions of 'FEAR' up 230%, 'ETHICS' down 38%, a culture ministry count finds](https://www.koreaherald.com/article/10981633) (Korea Herald)
 - [Noah Smith: Japan, Inc. can thrive in the age of AI](https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of) (Noahpinion · Opinion)
 - [Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circumstances'... post now DELETED](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934) (Kotaku)
+- [Trump REFUSES to sign the AI CHIP curbs... lets them become LAW anyway, and says China's farm deal is 'DEAD'](https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142) (NBC News)
 - [France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its SANDBOXES, AFP says](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says) (Bloomberg)
 - [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
 - [Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built to 'KEEP US AROUND'](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111) (ABC News)
@@ -63,15 +64,15 @@ Updated Monday, December 28, 2026, 15:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **44/100, Uncanny (level 3 of 5), up 5 in 24 hours.**
+How Sci-Fi is Today? **49/100, Uncanny (level 3 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- Sony pulls a 103-minute AI 'Demon Slayer' film made in 5 days (+11)
-- Trump won't sign the AI chip curbs, but lets them become law (+9)
-- Older stories cooling off (-15)
+- China's first sweeping AI law goes to lawmakers (+18)
+- Sony pulls a 103-minute AI 'Demon Slayer' film made in 5 days (+9)
+- Older stories cooling off (-20)
 
-Last 24 hours: 47 at 18:13 ET, 39 at 21:13 ET, 37 at 00:13 ET, 35 at 03:13 ET, 45 at 06:14 ET, 50 at 09:16 ET, 45 at 12:13 ET, 44 at 15:13 ET.
+Last 24 hours: 45 at 19:13 ET, 43 at 22:14 ET, 34 at 01:13 ET, 38 at 04:14 ET, 42 at 07:14 ET, 49 at 10:16 ET, 42 at 13:15 ET, 49 at 16:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
