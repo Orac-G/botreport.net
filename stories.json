@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:13:34Z",
+ "updated": "2026-12-28T06:13:25Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -147,7 +147,7 @@
    "added": "2026-12-27T19:14:35Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51077249",
-    "comments": 141
+    "comments": 150
    }
   },
   {
@@ -521,6 +521,18 @@
    "col": 1,
    "tldr": "Noah Smith argues that Japan, lacking leading AI models and much of the compute, can still profit by being a strong adopter of AI, as most gains in past tech eras went to users, not builders. He says Japan's corporate culture suits adoption and AI eases its talent shortages.",
    "added": "2026-12-28T02:13:45Z"
+  },
+  {
+   "id": "op-zvi-mowshowitz-12280530",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: Ode to a Wedding",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+   "t": "2026-12-28T05:30:51Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-28T06:13:35Z"
   }
  ],
  "quote": {
@@ -531,36 +543,27 @@
  },
  "meter": {
   "level": 2,
-  "score": 37,
-  "delta": -2,
+  "score": 34,
+  "delta": -3,
   "moves": [
    {
     "d": -1,
     "why": "Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm i...",
     "id": "bbc-singapore-charges-megaspeed-first-country"
-   },
-   {
-    "d": -1,
-    "why": "Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circu...",
-    "id": "kotaku-anthropic-engineer-claude-allowed-to-kill"
    }
   ],
   "contrib": {
-   "deepmind-gemini-cryptanalysis-safeguards": 3.2,
-   "abc-hinton-bleak-future-keep-us-around": 0.4,
-   "ft-ai-debt-insurance-cost-record": 0.7,
-   "bloomberg-mistral-november-security-incident": 1.1,
-   "nbc-trump-wont-sign-chip-export-bill": 12.9,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 2.7,
-   "bbc-singapore-charges-megaspeed-first-country": 4.3,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 1.4
+   "deepmind-gemini-cryptanalysis-safeguards": 2.9,
+   "abc-hinton-bleak-future-keep-us-around": 0.3,
+   "ft-ai-debt-insurance-cost-record": 0.6,
+   "bloomberg-mistral-november-security-incident": 0.9,
+   "nbc-trump-wont-sign-chip-export-bill": 12.8,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 2.2,
+   "bbc-singapore-charges-megaspeed-first-country": 3.5,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 1.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T06:13:12Z",
-    "s": 43
-   },
    {
     "t": "2026-12-21T07:13:35Z",
     "s": 46
@@ -1228,19 +1231,19 @@
    {
     "t": "2026-12-28T05:13:34Z",
     "s": 37
+   },
+   {
+    "t": "2026-12-28T06:13:25Z",
+    "s": 34
    }
   ],
-  "at": "2026-12-28T05:13:34Z",
+  "at": "2026-12-28T06:13:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": -4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T06:13:12Z",
-     "s": 43
-    },
     {
      "t": "2026-12-21T07:13:35Z",
      "s": 46
@@ -1908,6 +1911,10 @@
     {
      "t": "2026-12-28T05:13:34Z",
      "s": 37
+    },
+    {
+     "t": "2026-12-28T06:13:25Z",
+     "s": 34
     }
    ],
    "drivers": [
@@ -1922,38 +1929,39 @@
      "text": "Singapore is first to charge Megaspeed in Nvidia chip scandal"
     },
     {
-     "d": -20,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-hinton-bleak-future-keep-us-around": -0.1,
-   "bbc-singapore-charges-megaspeed-first-country": -1.0,
+   "bbc-singapore-charges-megaspeed-first-country": -0.8,
    "bloomberg-mistral-november-security-incident": -0.2,
    "deepmind-gemini-cryptanalysis-safeguards": -0.3,
    "ft-ai-debt-insurance-cost-record": -0.1,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.4,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.6
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.2,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.5,
+   "nbc-trump-wont-sign-chip-export-bill": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 0.4,
-   "aljazeera-irgc-us-ai-sites-ashes": -0.6,
-   "bbc-singapore-charges-megaspeed-first-country": 4.3,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -5.7,
-   "bloomberg-mistral-november-security-incident": 1.1,
-   "deepmind-gemini-cryptanalysis-safeguards": 3.2,
-   "ft-ai-debt-insurance-cost-record": 0.7,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.7,
-   "gizmodo-claude-biosafety-strips-protein-data": -1.3,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 1.4,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -4.5,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 2.7,
-   "nbc-trump-wont-sign-chip-export-bill": 12.9,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -7.5,
-   "tnw-orlando-health-artex-ai-attack-contained": -3.0
+   "abc-hinton-bleak-future-keep-us-around": 0.3,
+   "aljazeera-irgc-us-ai-sites-ashes": -0.5,
+   "bbc-singapore-charges-megaspeed-first-country": 3.5,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -4.6,
+   "bloomberg-mistral-november-security-incident": 0.9,
+   "deepmind-gemini-cryptanalysis-safeguards": 2.9,
+   "ft-ai-debt-insurance-cost-record": 0.6,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.6,
+   "gizmodo-claude-biosafety-strips-protein-data": -1.2,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 1.2,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -3.7,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 2.2,
+   "nbc-trump-wont-sign-chip-export-bill": 12.8,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -6.8,
+   "tnw-orlando-health-artex-ai-attack-contained": -2.7
   }
  },
  "state": {
@@ -2104,21 +2112,21 @@
    ]
   },
   "crypto": {
-   "asOf": "00:18 ET",
+   "asOf": "00:24 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48279.0,
-     "chg": -1.82
+     "price": 48320.0,
+     "chg": -1.75
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1554.67,
-     "chg": -1.37
+     "price": 1556.03,
+     "chg": -1.32
     }
    ]
   },
@@ -2272,5 +2280,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T06:18:00Z"
+ "next": "2026-12-28T07:18:00Z"
 }
