@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:14:05Z",
+ "updated": "2026-12-28T10:13:34Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -19,7 +19,21 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
    },
    "card": "Trump won't sign the AI chip curbs, but lets them become law",
-   "added": "2026-12-27T22:14:05Z"
+   "added": "2026-12-27T22:14:05Z",
+   "group": "us-chip-export-curbs"
+  },
+  {
+   "id": "cnbc-nasdaq-futures-chip-curbs-cuba-strike",
+   "cat": "business",
+   "h": "Early Monday: NASDAQ FUTURES down 1.2% as the CHIP CURBS head into law... and Trump announces a STRIKE on Cuba",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "t": "2026-12-28T10:11:00Z",
+   "group": "us-chip-export-curbs",
+   "tldr": "Nasdaq-100 futures fell 1.18% early Monday, CNBC reports, after Trump said he would let the bill tightening AI chip exports to China become law without his signature. Trump also said the US had launched a \"precision strike\" on Cuba's drone and missile program; bitcoin fell 3.9%.",
+   "col": 2,
+   "card": "Nasdaq futures slide as chip curbs near law and the US hits Cuba",
+   "added": "2026-12-28T10:13:50Z"
   },
   {
    "id": "scmp-china-firms-unplug-internet-ai-hacks",
@@ -568,12 +582,17 @@
   "day": "2026-12-27"
  },
  "meter": {
-  "level": 2,
-  "score": 38,
+  "level": 3,
+  "score": 41,
   "delta": 3,
   "moves": [
    {
     "d": 7,
+    "why": "Early Monday: NASDAQ FUTURES down 1.2% as the CHIP CURBS head into...",
+    "id": "cnbc-nasdaq-futures-chip-curbs-cuba-strike"
+   },
+   {
+    "d": -2,
     "why": "'UNPLUG THE INTERNET': accountants across China called in to DISCON...",
     "id": "scmp-china-firms-unplug-internet-ai-hacks"
    },
@@ -581,30 +600,21 @@
     "d": -1,
     "why": "Amazon's AI health assistant DUPED into listing its OWN BUGS, FT sa...",
     "id": "ft-amazon-health-ai-duped-own-bugs"
-   },
-   {
-    "d": -1,
-    "why": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW any...",
-    "id": "nbc-trump-wont-sign-chip-export-bill"
    }
   ],
   "contrib": {
-   "deepmind-gemini-cryptanalysis-safeguards": 2.0,
-   "ft-ai-debt-insurance-cost-record": 0.3,
-   "bloomberg-mistral-november-security-incident": 0.4,
-   "nbc-trump-wont-sign-chip-export-bill": 11.3,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.1,
-   "bbc-singapore-charges-megaspeed-first-country": 1.7,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.6,
-   "ft-amazon-health-ai-duped-own-bugs": 4.3,
-   "scmp-china-firms-unplug-internet-ai-hacks": 6.7
+   "deepmind-gemini-cryptanalysis-safeguards": 1.7,
+   "bloomberg-mistral-november-security-incident": 0.3,
+   "nbc-trump-wont-sign-chip-export-bill": 10.8,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 0.8,
+   "bbc-singapore-charges-megaspeed-first-country": 1.3,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.4,
+   "ft-amazon-health-ai-duped-own-bugs": 3.3,
+   "scmp-china-firms-unplug-internet-ai-hacks": 5.2,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 6.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T10:13:23Z",
-    "s": 58
-   },
    {
     "t": "2026-12-21T11:13:34Z",
     "s": 58
@@ -1272,19 +1282,19 @@
    {
     "t": "2026-12-28T09:14:05Z",
     "s": 38
+   },
+   {
+    "t": "2026-12-28T10:13:34Z",
+    "s": 41
    }
   ],
-  "at": "2026-12-28T09:14:05Z",
+  "at": "2026-12-28T10:13:34Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 4,
+   "delta": 9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T10:13:23Z",
-     "s": 58
-    },
     {
      "t": "2026-12-21T11:13:34Z",
      "s": 58
@@ -1952,6 +1962,10 @@
     {
      "t": "2026-12-28T09:14:05Z",
      "s": 38
+    },
+    {
+     "t": "2026-12-28T10:13:34Z",
+     "s": 41
     }
    ],
    "drivers": [
@@ -1962,44 +1976,45 @@
     },
     {
      "d": 7,
-     "id": "scmp-china-firms-unplug-internet-ai-hacks",
-     "text": "China's accountants told to unplug as AI-enabled hackers strike"
+     "id": "cnbc-nasdaq-futures-chip-curbs-cuba-strike",
+     "text": "Nasdaq futures slide as chip curbs near law and the US hits Cuba"
     },
     {
-     "d": -14,
+     "d": -9,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbc-singapore-charges-megaspeed-first-country": -0.5,
-   "bloomberg-mistral-november-security-incident": -0.2,
+   "bbc-singapore-charges-megaspeed-first-country": -0.4,
+   "bloomberg-mistral-november-security-incident": -0.1,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 6.6,
    "deepmind-gemini-cryptanalysis-safeguards": -0.3,
-   "ft-amazon-health-ai-duped-own-bugs": -1.3,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.1,
+   "ft-ai-debt-insurance-cost-record": -0.3,
+   "ft-amazon-health-ai-duped-own-bugs": -1.0,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.2,
    "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.3,
-   "nbc-trump-wont-sign-chip-export-bill": -0.7,
-   "scmp-china-firms-unplug-internet-ai-hacks": 6.7
+   "nbc-trump-wont-sign-chip-export-bill": -0.5,
+   "scmp-china-firms-unplug-internet-ai-hacks": -1.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "bbc-singapore-charges-megaspeed-first-country": 1.7,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -2.4,
-   "bloomberg-mistral-november-security-incident": 0.4,
-   "deepmind-gemini-cryptanalysis-safeguards": 2.0,
-   "ft-ai-debt-insurance-cost-record": 0.3,
-   "ft-amazon-health-ai-duped-own-bugs": 4.3,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.5,
-   "gizmodo-claude-biosafety-strips-protein-data": -0.9,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.6,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -1.9,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.1,
-   "nbc-trump-wont-sign-chip-export-bill": 11.3,
-   "scmp-china-firms-unplug-internet-ai-hacks": 6.7,
-   "scmp-no-claude-licence-ant-group": -2.6,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -5.0,
-   "tnw-orlando-health-artex-ai-attack-contained": -2.0
+   "bbc-singapore-charges-megaspeed-first-country": 1.3,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -2.0,
+   "bloomberg-mistral-november-security-incident": 0.3,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 6.6,
+   "deepmind-gemini-cryptanalysis-safeguards": 1.7,
+   "ft-amazon-health-ai-duped-own-bugs": 3.3,
+   "gizmodo-claude-biosafety-strips-protein-data": -0.8,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.4,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -1.6,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 0.8,
+   "nbc-trump-wont-sign-chip-export-bill": 10.8,
+   "scmp-china-firms-unplug-internet-ai-hacks": 5.2,
+   "scmp-no-claude-licence-ant-group": -2.1,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -4.6,
+   "tnw-orlando-health-artex-ai-attack-contained": -1.8
   }
  },
  "state": {
@@ -2150,21 +2165,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:19 ET",
+   "asOf": "04:23 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48201.0,
-     "chg": -3.19
+     "price": 48252.0,
+     "chg": -3.18
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1533.67,
-     "chg": -3.97
+     "price": 1535.65,
+     "chg": -3.93
     }
    ]
   },
@@ -2272,7 +2287,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:19 ET",
+   "asOf": "04:23 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2318,5 +2333,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T10:18:00Z"
+ "next": "2026-12-28T11:18:00Z"
 }

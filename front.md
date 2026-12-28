@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 04:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 28, 2026, 04:14 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Early Monday: NASDAQ FUTURES down 1.2% as the CHIP CURBS head into law... and Trump announces a STRIKE on Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
 - ['UNPLUG THE INTERNET': accountants across China called in to DISCONNECT their computers as AI-enabled hackers hit bank payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
 - [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
 - [Zvi Mowshowitz: Ode to a Wedding](https://thezvi.substack.com/p/ode-to-a-wedding) (Zvi Mowshowitz · Opinion)
@@ -60,15 +61,15 @@ Updated Monday, December 28, 2026, 04:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **38/100, Curious (level 2 of 5), up 4 in 24 hours.**
+How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
 
 What moved it:
 
 - Trump won't sign the AI chip curbs, but lets them become law (+11)
-- China's accountants told to unplug as AI-enabled hackers strike (+7)
-- Older stories cooling off (-14)
+- Nasdaq futures slide as chip curbs near law and the US hits Cuba (+7)
+- Older stories cooling off (-9)
 
-Last 24 hours: 35 at 07:14 ET, 48 at 10:13 ET, 40 at 13:13 ET, 42 at 16:13 ET, 45 at 19:13 ET, 43 at 22:14 ET, 34 at 01:13 ET, 38 at 04:14 ET.
+Last 24 hours: 33 at 08:12 ET, 46 at 11:13 ET, 42 at 14:14 ET, 50 at 17:13 ET, 42 at 20:13 ET, 39 at 23:14 ET, 38 at 02:13 ET, 41 at 05:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
