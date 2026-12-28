@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 09:16 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 09:18 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Monday, December 28, 2026, 09:16 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Gary Marcus: Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) (Marcus on AI · Opinion)
 - [TOYMAKERS, MSG makers and a SANITATION firm load up on DEBT to rent out AI chips in China's boom... while only 36.8% of capacity got used](https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/) (Rest of World)
 - [Premarket Monday: NVIDIA falls nearly 3% and COREWEAVE 5% as the CHIP CURBS near law... and the US STRIKES Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
 - [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
