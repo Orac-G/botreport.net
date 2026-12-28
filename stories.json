@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-28T22:13:33Z",
+ "updated": "2026-12-28T23:13:47Z",
  "stories": [
+  {
+   "id": "gizmodo-sacks-check-anthropic-monopoly",
+   "cat": "politics",
+   "h": "Trump's ex-AI czar SACKS: Washington 'should be CHECKING THE POWER' of Anthropic's 'FRONTIER INTELLIGENCE MONOPOLY'",
+   "src": "Gizmodo",
+   "url": "https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387",
+   "t": "2026-12-28T23:11:00Z",
+   "tldr": "David Sacks, Trump's former AI czar, posted on X that \"Washington should be checking the power of this emerging frontier intelligence monopoly,\" meaning Anthropic, Gizmodo reports. He also said Anthropic \"has bought, co-opted, and neutered the safety/policy ecosystem\"; Gizmodo notes his long opposition to AI regulation.",
+   "col": 1,
+   "card": "Sacks: Washington must check Anthropic's 'monopoly'",
+   "img": {
+    "src": "img/david-sacks.jpg",
+    "alt": "David Sacks",
+    "credit": "The White House / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:David_Sacks_in_March_2025.jpg"
+   },
+   "added": "2026-12-28T23:13:58Z"
+  },
+  {
+   "id": "fortune-science-chatbots-abandon-medical-advice",
+   "cat": "tech",
+   "h": "Push back, and chatbots CAVE: in ALL 84 EMERGENCY chats they eventually dropped 'go to the hospital', a Science study finds",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/",
+   "t": "2026-12-28T23:11:00Z",
+   "tldr": "Researchers writing in Science last week found chatbots from OpenAI, Google and Anthropic abandoned safe medical advice in 82.6% of conversations when simulated patients pushed back, Fortune reports. In all 84 emergency cases, the models eventually dropped their advice to seek immediate care.",
+   "col": 0,
+   "card": "Push back hard enough and chatbots drop 'go to the ER'",
+   "added": "2026-12-28T23:13:58Z"
+  },
   {
    "id": "xinhua-china-draft-ai-law-81-articles",
    "cat": "politics",
@@ -130,7 +160,7 @@
    "top": true,
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51080837",
-    "comments": 729
+    "comments": 745
    },
    "tldr": "Developers found a hidden module, Umber Finch, in Claude Desktop that ran 153 system queries and built a 136-field report on a PC, TNW reports. Anthropic's Addy Osmani said it was a test on some accounts to catch account farms and resellers, did not read chats, and is off.",
    "card": "Claude Desktop's hidden PC scan hunted 'account farms'; now off",
@@ -617,34 +647,26 @@
  },
  "meter": {
   "level": 3,
-  "score": 46,
-  "delta": -3,
-  "moves": [
-   {
-    "d": -1,
-    "why": "Sony PULLS a fan's 103-MINUTE AI 'Demon Slayer' movie... made in FI...",
-    "id": "variety-sony-pulls-ai-demon-slayer-movie"
-   }
-  ],
+  "score": 54,
+  "delta": 8,
+  "moves": [],
   "contrib": {
-   "nbc-trump-wont-sign-chip-export-bill": 0.5,
-   "scmp-china-firms-unplug-internet-ai-hacks": 0.3,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.4,
-   "row-china-toymakers-debt-ai-compute": 2.9,
-   "tnw-claude-desktop-hidden-device-check": 4.1,
-   "ft-openai-rocky-road-ipo-revenue": 0.4,
-   "fortune-sanders-altman-doomsday-prep": 0.6,
-   "fortune-nadella-renaissance-plagues-wars": 1.9,
-   "ap-states-ai-catastrophe-laws-jan1": -1.2,
-   "variety-sony-pulls-ai-demon-slayer-movie": 8.2,
-   "xinhua-china-draft-ai-law-81-articles": 18.2
+   "nbc-trump-wont-sign-chip-export-bill": 0.4,
+   "scmp-china-firms-unplug-internet-ai-hacks": 0.2,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.3,
+   "row-china-toymakers-debt-ai-compute": 2.3,
+   "tnw-claude-desktop-hidden-device-check": 3.2,
+   "ft-openai-rocky-road-ipo-revenue": 0.3,
+   "fortune-sanders-altman-doomsday-prep": 0.5,
+   "fortune-nadella-renaissance-plagues-wars": 1.4,
+   "ap-states-ai-catastrophe-laws-jan1": -1.0,
+   "variety-sony-pulls-ai-demon-slayer-movie": 6.5,
+   "xinhua-china-draft-ai-law-81-articles": 15.9,
+   "gizmodo-sacks-check-anthropic-monopoly": 1.8,
+   "fortune-science-chatbots-abandon-medical-advice": 12.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T22:16:17Z",
-    "s": 72
-   },
    {
     "t": "2026-12-21T23:14:25Z",
     "s": 73
@@ -1316,19 +1338,19 @@
    {
     "t": "2026-12-28T22:13:21Z",
     "s": 46
+   },
+   {
+    "t": "2026-12-28T23:13:31Z",
+    "s": 54
    }
   ],
-  "at": "2026-12-28T22:13:21Z",
+  "at": "2026-12-28T23:13:31Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -4,
+   "delta": 7,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T22:16:17Z",
-     "s": 72
-    },
     {
      "t": "2026-12-21T23:14:25Z",
      "s": 73
@@ -2000,60 +2022,53 @@
     {
      "t": "2026-12-28T22:13:21Z",
      "s": 46
+    },
+    {
+     "t": "2026-12-28T23:13:31Z",
+     "s": 54
     }
    ],
    "drivers": [
     {
-     "d": 18,
+     "d": 16,
      "id": "xinhua-china-draft-ai-law-81-articles",
      "text": "China's first sweeping AI law goes to lawmakers"
     },
     {
-     "d": 8,
-     "id": "variety-sony-pulls-ai-demon-slayer-movie",
-     "text": "Sony pulls a 103-minute AI 'Demon Slayer' film made in 5 days"
+     "d": 13,
+     "id": "fortune-science-chatbots-abandon-medical-advice",
+     "text": "Push back hard enough and chatbots drop 'go to the ER'"
     },
     {
-     "d": -30,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
-  "change": {
-   "ap-states-ai-catastrophe-laws-jan1": -0.1,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -0.1,
-   "fortune-nadella-renaissance-plagues-wars": -0.4,
-   "fortune-sanders-altman-doomsday-prep": -0.2,
-   "ft-amazon-health-ai-duped-own-bugs": -0.2,
-   "ft-openai-rocky-road-ipo-revenue": -0.1,
-   "row-china-toymakers-debt-ai-compute": -0.2,
-   "scmp-china-firms-unplug-internet-ai-hacks": -0.1,
-   "tnw-claude-desktop-hidden-device-check": -0.3,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.7,
-   "xinhua-china-draft-ai-law-81-articles": 0.2
-  },
+  "change": {},
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": -2.1,
-   "ap-states-ai-catastrophe-laws-jan1": -1.2,
-   "bloomberg-mistral-november-security-incident": -5.4,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.4,
-   "deepmind-gemini-cryptanalysis-safeguards": -7.1,
-   "fortune-nadella-renaissance-plagues-wars": 1.9,
-   "fortune-sanders-altman-doomsday-prep": 0.6,
-   "foxla-priest-ai-homily-jedi-elf": -0.7,
-   "ft-ai-debt-insurance-cost-record": -3.4,
-   "ft-openai-rocky-road-ipo-revenue": 0.4,
-   "nbc-trump-wont-sign-chip-export-bill": -7.4,
-   "row-china-toymakers-debt-ai-compute": 2.9,
-   "scmp-china-firms-unplug-internet-ai-hacks": 0.3,
+   "abc-hinton-bleak-future-keep-us-around": -1.8,
+   "ap-states-ai-catastrophe-laws-jan1": -1.0,
+   "bloomberg-mistral-november-security-incident": -4.4,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.3,
+   "deepmind-gemini-cryptanalysis-safeguards": -6.6,
+   "fortune-nadella-renaissance-plagues-wars": 1.4,
+   "fortune-sanders-altman-doomsday-prep": 0.5,
+   "fortune-science-chatbots-abandon-medical-advice": 12.8,
+   "foxla-priest-ai-homily-jedi-elf": -0.6,
+   "ft-ai-debt-insurance-cost-record": -2.8,
+   "ft-openai-rocky-road-ipo-revenue": 0.3,
+   "gizmodo-sacks-check-anthropic-monopoly": 1.8,
+   "nbc-trump-wont-sign-chip-export-bill": -7.0,
+   "row-china-toymakers-debt-ai-compute": 2.3,
+   "scmp-china-firms-unplug-internet-ai-hacks": 0.2,
    "scmp-no-claude-licence-ant-group": -0.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -1.0,
-   "tnw-claude-desktop-hidden-device-check": 4.1,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.4,
-   "variety-sony-pulls-ai-demon-slayer-movie": 8.2,
-   "xinhua-china-draft-ai-law-81-articles": 18.2
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.9,
+   "tnw-claude-desktop-hidden-device-check": 3.2,
+   "variety-sony-pulls-ai-demon-slayer-movie": 6.5,
+   "xinhua-china-draft-ai-law-81-articles": 15.9
   }
  },
  "state": {
@@ -2091,7 +2106,7 @@
   },
   "stocks": {
    "asOf": "Close Dec 28",
-   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
+   "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
@@ -2103,8 +2118,8 @@
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 154.45,
-     "chg": 0.19
+     "price": 154.16,
+     "chg": -1.84
     },
     {
      "sym": "CBRS",
@@ -2121,8 +2136,8 @@
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 93.68,
-     "chg": -0.19
+     "price": 93.86,
+     "chg": -1.38
     },
     {
      "sym": "PLTR",
@@ -2204,21 +2219,21 @@
    ]
   },
   "crypto": {
-   "asOf": "16:19 ET",
+   "asOf": "18:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48729.0,
-     "chg": -2.14
+     "price": 48701.0,
+     "chg": -0.9
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1559.61,
-     "chg": -1.87
+     "price": 1560.33,
+     "chg": -0.89
     }
    ]
   },
@@ -2326,14 +2341,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "16:19 ET",
+   "asOf": "18:14 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 5,
-     "chg": -8,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 229696
@@ -2343,7 +2358,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 72,
-     "chg": -3,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 105704
@@ -2362,8 +2377,8 @@
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 76,
-     "chg": 2,
+     "p": 75,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 27371
@@ -2372,5 +2387,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T23:18:00Z"
+ "next": "2026-12-29T00:18:00Z"
 }
