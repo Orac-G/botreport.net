@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:13:40Z",
+ "updated": "2026-12-28T01:13:33Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -22,6 +22,22 @@
    "added": "2026-12-27T22:14:05Z"
   },
   {
+   "id": "kotaku-anthropic-engineer-claude-allowed-to-kill",
+   "cat": "tech",
+   "h": "Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circumstances'... post now DELETED",
+   "src": "Kotaku",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "t": "2026-12-28T01:11:00Z",
+   "top": true,
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=51080089",
+    "comments": 2
+   },
+   "card": "Anthropic engineer: Claude should sometimes be allowed to kill",
+   "tldr": "Anthropic engineer Michael Graczyk posted on X that Claude \"should be allowed to kill in some circumstances,\" comparing it to armed police and the military, Kotaku reports. He was replying to mathematician Daniel Litt's concerns about Claude's constitution; the post is now deleted, and no Anthropic statement is reported.",
+   "added": "2026-12-28T01:13:48Z"
+  },
+  {
    "id": "deepmind-gemini-cryptanalysis-safeguards",
    "cat": "tech",
    "h": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... so Gemini will now REFUSE to help",
@@ -42,7 +58,7 @@
    "added": "2026-12-27T15:13:58Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51074534",
-    "comments": 186
+    "comments": 194
    },
    "col": 0
   },
@@ -107,7 +123,7 @@
    "added": "2026-12-27T19:14:35Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51077249",
-    "comments": 69
+    "comments": 101
    }
   },
   {
@@ -478,30 +494,32 @@
  },
  "meter": {
   "level": 3,
-  "score": 45,
-  "delta": -2,
+  "score": 42,
+  "delta": -3,
   "moves": [
    {
-    "d": -1,
-    "why": "France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its...",
-    "id": "bloomberg-mistral-november-security-incident"
+    "d": -8,
+    "why": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW any...",
+    "id": "nbc-trump-wont-sign-chip-export-bill"
+   },
+   {
+    "d": 6,
+    "why": "Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circu...",
+    "id": "kotaku-anthropic-engineer-claude-allowed-to-kill"
    }
   ],
   "contrib": {
    "tc-wsj-north-korea-hackers-ai-every-stage": 0.7,
-   "foxla-priest-ai-homily-jedi-elf": 0.4,
-   "deepmind-gemini-cryptanalysis-safeguards": 5.2,
-   "abc-hinton-bleak-future-keep-us-around": 1.2,
-   "ft-ai-debt-insurance-cost-record": 2.0,
-   "bloomberg-mistral-november-security-incident": 3.1,
-   "nbc-trump-wont-sign-chip-export-bill": 22.6
+   "foxla-priest-ai-homily-jedi-elf": 0.3,
+   "deepmind-gemini-cryptanalysis-safeguards": 4.8,
+   "abc-hinton-bleak-future-keep-us-around": 1.0,
+   "ft-ai-debt-insurance-cost-record": 1.6,
+   "bloomberg-mistral-november-security-incident": 2.6,
+   "nbc-trump-wont-sign-chip-export-bill": 14.2,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 6.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T00:14:57Z",
-    "s": 53
-   },
    {
     "t": "2026-12-21T01:13:46Z",
     "s": 52
@@ -1173,19 +1191,19 @@
    {
     "t": "2026-12-28T00:13:40Z",
     "s": 45
+   },
+   {
+    "t": "2026-12-28T01:13:32Z",
+    "s": 42
    }
   ],
-  "at": "2026-12-28T00:13:40Z",
+  "at": "2026-12-28T01:13:32Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -2,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T00:14:57Z",
-     "s": 53
-    },
     {
      "t": "2026-12-21T01:13:46Z",
      "s": 52
@@ -1857,51 +1875,56 @@
     {
      "t": "2026-12-28T00:13:40Z",
      "s": 45
+    },
+    {
+     "t": "2026-12-28T01:13:32Z",
+     "s": 42
     }
    ],
    "drivers": [
     {
-     "d": 23,
+     "d": 14,
      "id": "nbc-trump-wont-sign-chip-export-bill",
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": 5,
-     "id": "deepmind-gemini-cryptanalysis-safeguards",
-     "text": "Google: AI is speeding up the risk of breaking encryption"
+     "d": 6,
+     "id": "kotaku-anthropic-engineer-claude-allowed-to-kill",
+     "text": "Anthropic engineer: Claude should sometimes be allowed to kill"
     },
     {
-     "d": -30,
+     "d": -17,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-hinton-bleak-future-keep-us-around": -0.3,
-   "bloomberg-mistral-november-security-incident": -0.7,
+   "abc-hinton-bleak-future-keep-us-around": -0.2,
+   "bloomberg-mistral-november-security-incident": -0.5,
    "deepmind-gemini-cryptanalysis-safeguards": -0.4,
    "foxla-priest-ai-homily-jedi-elf": -0.1,
    "ft-ai-debt-insurance-cost-record": -0.4,
-   "scmp-no-claude-licence-ant-group": -0.1,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 6.5,
+   "nbc-trump-wont-sign-chip-export-bill": -8.4
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 1.2,
+   "abc-hinton-bleak-future-keep-us-around": 1.0,
    "aljazeera-irgc-us-ai-sites-ashes": -1.0,
-   "axios-congress-ai-bill-explosion": -0.2,
-   "bloomberg-mistral-november-security-incident": 3.1,
-   "deepmind-gemini-cryptanalysis-safeguards": 5.2,
-   "fortune-daniela-amodei-pledge-not-binding": -0.2,
-   "foxla-priest-ai-homily-jedi-elf": 0.4,
-   "ft-ai-debt-insurance-cost-record": 2.0,
-   "futurism-harvard-claude-conjectures-errors": -0.2,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -1.2,
-   "gizmodo-claude-biosafety-strips-protein-data": -2.4,
-   "nbc-trump-wont-sign-chip-export-bill": 22.6,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -12.5,
-   "tnw-orlando-health-artex-ai-attack-contained": -5.3,
+   "axios-congress-ai-bill-explosion": -0.1,
+   "bloomberg-mistral-november-security-incident": 2.6,
+   "deepmind-gemini-cryptanalysis-safeguards": 4.8,
+   "fortune-daniela-amodei-pledge-not-binding": -0.1,
+   "foxla-priest-ai-homily-jedi-elf": 0.3,
+   "ft-ai-debt-insurance-cost-record": 1.6,
+   "futurism-harvard-claude-conjectures-errors": -0.1,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -1.1,
+   "gizmodo-claude-biosafety-strips-protein-data": -2.1,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 6.5,
+   "nbc-trump-wont-sign-chip-export-bill": 14.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -11.3,
+   "tnw-orlando-health-artex-ai-attack-contained": -4.8,
    "wboc-delaware-bill-bars-minors-ai-companions": -0.2
   }
  },
@@ -2053,21 +2076,21 @@
    ]
   },
   "crypto": {
-   "asOf": "18:14 ET",
+   "asOf": "20:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49222.0,
-     "chg": -0.11
+     "price": 49325.0,
+     "chg": 0.27
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1577.2,
-     "chg": 0.12
+     "price": 1580.02,
+     "chg": 0.24
     }
    ]
   },
@@ -2175,7 +2198,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "18:14 ET",
+   "asOf": "20:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2201,8 +2224,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 8,
-     "chg": -1,
+     "p": 9,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 35196
@@ -2221,5 +2244,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T01:18:00Z"
+ "next": "2026-12-28T02:18:00Z"
 }
