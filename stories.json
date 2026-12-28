@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:13:28Z",
+ "updated": "2026-12-28T08:13:26Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -555,42 +555,27 @@
  },
  "meter": {
   "level": 2,
-  "score": 38,
-  "delta": 4,
+  "score": 35,
+  "delta": -3,
   "moves": [
    {
-    "d": 7,
+    "d": -1,
     "why": "Amazon's AI health assistant DUPED into listing its OWN BUGS, FT sa...",
     "id": "ft-amazon-health-ai-duped-own-bugs"
-   },
-   {
-    "d": -1,
-    "why": "Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm i...",
-    "id": "bbc-singapore-charges-megaspeed-first-country"
-   },
-   {
-    "d": -1,
-    "why": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW any...",
-    "id": "nbc-trump-wont-sign-chip-export-bill"
    }
   ],
   "contrib": {
-   "deepmind-gemini-cryptanalysis-safeguards": 2.5,
-   "abc-hinton-bleak-future-keep-us-around": 0.3,
-   "ft-ai-debt-insurance-cost-record": 0.4,
-   "bloomberg-mistral-november-security-incident": 0.7,
+   "deepmind-gemini-cryptanalysis-safeguards": 2.3,
+   "ft-ai-debt-insurance-cost-record": 0.3,
+   "bloomberg-mistral-november-security-incident": 0.6,
    "nbc-trump-wont-sign-chip-export-bill": 12.0,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.7,
-   "bbc-singapore-charges-megaspeed-first-country": 2.7,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.9,
-   "ft-amazon-health-ai-duped-own-bugs": 6.8
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.4,
+   "bbc-singapore-charges-megaspeed-first-country": 2.2,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.7,
+   "ft-amazon-health-ai-duped-own-bugs": 5.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T07:13:35Z",
-    "s": 46
-   },
    {
     "t": "2026-12-21T08:14:04Z",
     "s": 53
@@ -1262,19 +1247,19 @@
    {
     "t": "2026-12-28T07:13:28Z",
     "s": 38
+   },
+   {
+    "t": "2026-12-28T08:13:26Z",
+    "s": 35
    }
   ],
-  "at": "2026-12-28T07:13:28Z",
+  "at": "2026-12-28T08:13:26Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": 1,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T07:13:35Z",
-     "s": 46
-    },
     {
      "t": "2026-12-21T08:14:04Z",
      "s": 53
@@ -1946,6 +1931,10 @@
     {
      "t": "2026-12-28T07:13:28Z",
      "s": 38
+    },
+    {
+     "t": "2026-12-28T08:13:26Z",
+     "s": 35
     }
    ],
    "drivers": [
@@ -1955,7 +1944,7 @@
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "ft-amazon-health-ai-duped-own-bugs",
      "text": "Amazon's health AI tricked into listing its own bugs, FT says"
     },
@@ -1966,34 +1955,33 @@
    ]
   },
   "change": {
-   "bbc-singapore-charges-megaspeed-first-country": -0.8,
-   "bloomberg-mistral-november-security-incident": -0.2,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.4,
-   "ft-ai-debt-insurance-cost-record": -0.2,
-   "ft-amazon-health-ai-duped-own-bugs": 6.8,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.3,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.5,
-   "nbc-trump-wont-sign-chip-export-bill": -0.8
+   "abc-hinton-bleak-future-keep-us-around": -0.3,
+   "bbc-singapore-charges-megaspeed-first-country": -0.5,
+   "bloomberg-mistral-november-security-incident": -0.1,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.2,
+   "ft-ai-debt-insurance-cost-record": -0.1,
+   "ft-amazon-health-ai-duped-own-bugs": -1.2,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.2,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 0.3,
    "aljazeera-irgc-us-ai-sites-ashes": -0.5,
-   "bbc-singapore-charges-megaspeed-first-country": 2.7,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -3.8,
-   "bloomberg-mistral-november-security-incident": 0.7,
-   "deepmind-gemini-cryptanalysis-safeguards": 2.5,
-   "ft-ai-debt-insurance-cost-record": 0.4,
-   "ft-amazon-health-ai-duped-own-bugs": 6.8,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.6,
-   "gizmodo-claude-biosafety-strips-protein-data": -1.1,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.9,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -3.0,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.7,
+   "bbc-singapore-charges-megaspeed-first-country": 2.2,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -3.0,
+   "bloomberg-mistral-november-security-incident": 0.6,
+   "deepmind-gemini-cryptanalysis-safeguards": 2.3,
+   "ft-ai-debt-insurance-cost-record": 0.3,
+   "ft-amazon-health-ai-duped-own-bugs": 5.6,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.5,
+   "gizmodo-claude-biosafety-strips-protein-data": -1.0,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.7,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -2.4,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.4,
    "nbc-trump-wont-sign-chip-export-bill": 12.0,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -6.2,
-   "tnw-orlando-health-artex-ai-attack-contained": -2.5
+   "tc-wsj-north-korea-hackers-ai-every-stage": -5.7,
+   "tnw-orlando-health-artex-ai-attack-contained": -2.3
   }
  },
  "state": {
@@ -2144,21 +2132,21 @@
    ]
   },
   "crypto": {
-   "asOf": "02:19 ET",
+   "asOf": "02:26 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47826.0,
-     "chg": -3.34
+     "price": 47899.0,
+     "chg": -3.21
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1531.28,
-     "chg": -3.38
+     "price": 1531.76,
+     "chg": -3.39
     }
    ]
   },
@@ -2312,5 +2300,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T08:18:00Z"
+ "next": "2026-12-28T09:18:00Z"
 }
