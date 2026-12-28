@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 05:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,15 +10,15 @@ Updated Monday, December 28, 2026, 05:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- ['UNPLUG THE INTERNET': accountants across China DISCONNECT as AI-enabled hackers hit payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
 - [Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circumstances'... post now DELETED](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934) (Kotaku)
 - [Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built to 'KEEP US AROUND'](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111) (ABC News)
 - [Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... Gemini will REFUSE to help](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Google DeepMind · Company claim)
-- ['NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models) (SCMP)
 
 ## All stories (newest first)
 
+- [TOYMAKERS, MSG makers and a SANITATION firm load up on DEBT to rent out AI chips in China's boom... while only 36.8% of capacity got used](https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/) (Rest of World)
 - [Early Monday: NASDAQ FUTURES down 1.2% as the CHIP CURBS head into law... and Trump announces a STRIKE on Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
-- ['UNPLUG THE INTERNET': accountants across China called in to DISCONNECT their computers as AI-enabled hackers hit bank payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
 - [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
 - [Zvi Mowshowitz: Ode to a Wedding](https://thezvi.substack.com/p/ode-to-a-wedding) (Zvi Mowshowitz · Opinion)
 - [Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm in NVIDIA's chip scandal, BBC says...](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo) (BBC)
@@ -28,6 +28,7 @@ Updated Monday, December 28, 2026, 05:13 ET. Every headline links to the origina
 - [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
 - [Gary Marcus: Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting](https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen) (Marcus on AI · Opinion)
 - [A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI](https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny) (FOX 11 Los Angeles · Not yet verified)
+- ['NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models) (SCMP)
 - [Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin) (Bloomberg)
 - [SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEAD OF SCHEDULE and of Samsung...](https://www.koreaherald.com/article/10980844) (Korea Herald)
 - [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
@@ -61,15 +62,15 @@ Updated Monday, December 28, 2026, 05:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
+How Sci-Fi is Today? **45/100, Uncanny (level 3 of 5), up 15 in 24 hours.**
 
 What moved it:
 
-- Trump won't sign the AI chip curbs, but lets them become law (+11)
-- Nasdaq futures slide as chip curbs near law and the US hits Cuba (+7)
-- Older stories cooling off (-9)
+- China's toymakers borrow big to rent out AI chips (+10)
+- Trump won't sign the AI chip curbs, but lets them become law (+10)
+- Older stories cooling off (-5)
 
-Last 24 hours: 33 at 08:12 ET, 46 at 11:13 ET, 42 at 14:14 ET, 50 at 17:13 ET, 42 at 20:13 ET, 39 at 23:14 ET, 38 at 02:13 ET, 41 at 05:13 ET.
+Last 24 hours: 31 at 09:13 ET, 48 at 12:13 ET, 39 at 15:13 ET, 47 at 18:13 ET, 39 at 21:13 ET, 37 at 00:13 ET, 35 at 03:13 ET, 45 at 06:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
