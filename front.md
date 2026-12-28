@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Sunday, December 27, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Sunday, December 27, 2026, 21:13 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm in NVIDIA's chip scandal, BBC says...](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo) (BBC)
+- [Koreans talking about AI: mentions of 'FEAR' up 230%, 'ETHICS' down 38%, a culture ministry count finds](https://www.koreaherald.com/article/10981633) (Korea Herald)
 - [Noah Smith: Japan, Inc. can thrive in the age of AI](https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of) (Noahpinion · Opinion)
 - [France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its SANDBOXES, AFP says](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says) (Bloomberg)
 - [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
@@ -55,15 +57,15 @@ Updated Sunday, December 27, 2026, 21:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **39/100, Curious (level 2 of 5), up 2 in 24 hours.**
+How Sci-Fi is Today? **43/100, Uncanny (level 3 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- Trump won't sign the AI chip curbs, but lets them become law (+14)
-- Anthropic engineer: Claude should sometimes be allowed to kill (+5)
+- Trump won't sign the AI chip curbs, but lets them become law (+13)
+- Singapore is first to charge Megaspeed in Nvidia chip scandal (+6)
 - Older stories cooling off (-17)
 
-Last 24 hours: 40 at 00:13 ET, 34 at 03:13 ET, 30 at 06:13 ET, 31 at 09:13 ET, 48 at 12:13 ET, 39 at 15:13 ET, 47 at 18:13 ET, 39 at 21:13 ET.
+Last 24 hours: 38 at 01:13 ET, 34 at 04:13 ET, 35 at 07:14 ET, 48 at 10:13 ET, 40 at 13:13 ET, 42 at 16:13 ET, 45 at 19:13 ET, 43 at 22:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

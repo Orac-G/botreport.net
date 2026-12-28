@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:13:29Z",
+ "updated": "2026-12-28T03:14:32Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -20,6 +20,30 @@
    },
    "card": "Trump won't sign the AI chip curbs, but lets them become law",
    "added": "2026-12-27T22:14:05Z"
+  },
+  {
+   "id": "bbc-singapore-charges-megaspeed-first-country",
+   "cat": "politics",
+   "h": "Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm in NVIDIA's chip scandal, BBC says...",
+   "src": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+   "t": "2026-12-28T03:11:00Z",
+   "card": "Singapore is first to charge Megaspeed in Nvidia chip scandal",
+   "tldr": "Singapore has become the first country to charge Megaspeed in the Nvidia chip scandal, the BBC reports. The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "col": 0,
+   "added": "2026-12-28T03:14:48Z"
+  },
+  {
+   "id": "koreaherald-korea-ai-fear-mentions-ethics-drops",
+   "cat": "quirky",
+   "h": "Koreans talking about AI: mentions of 'FEAR' up 230%, 'ETHICS' down 38%, a culture ministry count finds",
+   "src": "Korea Herald",
+   "url": "https://www.koreaherald.com/article/10981633",
+   "t": "2026-12-28T03:11:00Z",
+   "card": "Korea's AI talk: 'fear' up 230%, 'ethics' down 38%",
+   "tldr": "A Korean Culture Ministry analysis of about 501 million posts and articles found AI mentions up 57.8%, with \"fear\" up 229.9%, \"verification\" up 166.3% and \"ethics\" down 38.1%, the Korea Herald reports. The ministry notes the figures count words, not whether posts were positive or negative.",
+   "col": 0,
+   "added": "2026-12-28T03:14:48Z"
   },
   {
    "id": "kotaku-anthropic-engineer-claude-allowed-to-kill",
@@ -419,12 +443,6 @@
    "t": "2026-12-24T23:11:00Z",
    "tldr": "New York Gov. Kathy Hochul signed a bill just before a midnight deadline extending the state's moratorium on new large data centres, including those used for AI, through the end of 2027, WAMC reports. The compromise covers centres of 36 megawatts or more; lawmakers vote on changes in January.",
    "card": "Hochul freezes New York's big data centres until 2027",
-   "img": {
-    "src": "img/kathy-hochul.jpg",
-    "alt": "New York Gov. Kathy Hochul speaking at a microphone in June 2026",
-    "credit": "Metropolitan Transportation Authority / CC BY 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:World_Cup_Transportation_and_Safety_(cropped).jpg"
-   },
    "added": "2026-12-24T23:13:57Z",
    "col": 0
   },
@@ -506,10 +524,20 @@
   "day": "2026-12-27"
  },
  "meter": {
-  "level": 2,
-  "score": 39,
-  "delta": -3,
+  "level": 3,
+  "score": 43,
+  "delta": 4,
   "moves": [
+   {
+    "d": 6,
+    "why": "Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm i...",
+    "id": "bbc-singapore-charges-megaspeed-first-country"
+   },
+   {
+    "d": 2,
+    "why": "Koreans talking about AI: mentions of 'FEAR' up 230%, 'ETHICS' down...",
+    "id": "koreaherald-korea-ai-fear-mentions-ethics-drops"
+   },
    {
     "d": -1,
     "why": "Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circu...",
@@ -517,25 +545,18 @@
    }
   ],
   "contrib": {
-   "tc-wsj-north-korea-hackers-ai-every-stage": 0.6,
-   "foxla-priest-ai-homily-jedi-elf": 0.3,
-   "deepmind-gemini-cryptanalysis-safeguards": 4.4,
-   "abc-hinton-bleak-future-keep-us-around": 0.8,
-   "ft-ai-debt-insurance-cost-record": 1.3,
-   "bloomberg-mistral-november-security-incident": 2.1,
-   "nbc-trump-wont-sign-chip-export-bill": 14.0,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 5.3
+   "tc-wsj-north-korea-hackers-ai-every-stage": 0.5,
+   "deepmind-gemini-cryptanalysis-safeguards": 3.8,
+   "abc-hinton-bleak-future-keep-us-around": 0.6,
+   "ft-ai-debt-insurance-cost-record": 1.0,
+   "bloomberg-mistral-november-security-incident": 1.6,
+   "nbc-trump-wont-sign-chip-export-bill": 12.8,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 4.0,
+   "bbc-singapore-charges-megaspeed-first-country": 6.4,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 2.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T02:13:34Z",
-    "s": 50
-   },
-   {
-    "t": "2026-12-21T03:14:28Z",
-    "s": 45
-   },
    {
     "t": "2026-12-21T04:13:36Z",
     "s": 42
@@ -1203,23 +1224,19 @@
    {
     "t": "2026-12-28T02:13:29Z",
     "s": 39
+   },
+   {
+    "t": "2026-12-28T03:14:32Z",
+    "s": 43
    }
   ],
-  "at": "2026-12-28T02:13:29Z",
+  "at": "2026-12-28T03:14:32Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
    "delta": 2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T02:13:34Z",
-     "s": 50
-    },
-    {
-     "t": "2026-12-21T03:14:28Z",
-     "s": 45
-    },
     {
      "t": "2026-12-21T04:13:36Z",
      "s": 42
@@ -1887,18 +1904,22 @@
     {
      "t": "2026-12-28T02:13:29Z",
      "s": 39
+    },
+    {
+     "t": "2026-12-28T03:14:32Z",
+     "s": 43
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 13,
      "id": "nbc-trump-wont-sign-chip-export-bill",
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": 5,
-     "id": "kotaku-anthropic-engineer-claude-allowed-to-kill",
-     "text": "Anthropic engineer: Claude should sometimes be allowed to kill"
+     "d": 6,
+     "id": "bbc-singapore-charges-megaspeed-first-country",
+     "text": "Singapore is first to charge Megaspeed in Nvidia chip scandal"
     },
     {
      "d": -17,
@@ -1908,32 +1929,37 @@
   },
   "change": {
    "abc-hinton-bleak-future-keep-us-around": -0.2,
+   "bbc-singapore-charges-megaspeed-first-country": 6.4,
    "bloomberg-mistral-november-security-incident": -0.5,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.4,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.6,
+   "foxla-priest-ai-homily-jedi-elf": -0.3,
    "ft-ai-debt-insurance-cost-record": -0.3,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -1.2,
-   "nbc-trump-wont-sign-chip-export-bill": -0.2,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 2.1,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": -1.3,
+   "nbc-trump-wont-sign-chip-export-bill": -1.2,
    "tc-wsj-north-korea-hackers-ai-every-stage": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 0.8,
-   "aljazeera-irgc-us-ai-sites-ashes": -0.9,
+   "abc-hinton-bleak-future-keep-us-around": 0.6,
+   "aljazeera-irgc-us-ai-sites-ashes": -0.7,
    "axios-congress-ai-bill-explosion": -0.1,
-   "bloomberg-mistral-november-security-incident": 2.1,
-   "deepmind-gemini-cryptanalysis-safeguards": 4.4,
+   "bbc-singapore-charges-megaspeed-first-country": 6.4,
+   "bloomberg-mistral-november-security-incident": 1.6,
+   "deepmind-gemini-cryptanalysis-safeguards": 3.8,
    "fortune-daniela-amodei-pledge-not-binding": -0.1,
-   "foxla-priest-ai-homily-jedi-elf": 0.3,
-   "ft-ai-debt-insurance-cost-record": 1.3,
+   "ft-ai-debt-insurance-cost-record": 1.0,
    "futurism-harvard-claude-conjectures-errors": -0.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -1.0,
-   "gizmodo-claude-biosafety-strips-protein-data": -1.9,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 5.3,
-   "nbc-trump-wont-sign-chip-export-bill": 14.0,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -10.3,
-   "tnw-orlando-health-artex-ai-attack-contained": -4.4,
-   "wboc-delaware-bill-bars-minors-ai-companions": -0.2
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.8,
+   "gizmodo-claude-biosafety-strips-protein-data": -1.7,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 2.1,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -7.1,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 4.0,
+   "nbc-trump-wont-sign-chip-export-bill": 12.8,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -8.8,
+   "tnw-orlando-health-artex-ai-attack-contained": -3.7,
+   "wboc-delaware-bill-bars-minors-ai-companions": -0.1
   }
  },
  "state": {
@@ -2084,21 +2110,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:14 ET",
+   "asOf": "22:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49325.0,
-     "chg": 0.27
+     "price": 48502.0,
+     "chg": -1.47
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1580.02,
-     "chg": 0.24
+     "price": 1559.01,
+     "chg": -1.1
     }
    ]
   },
@@ -2206,14 +2232,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:14 ET",
+   "asOf": "22:14 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
      "p": 28,
-     "chg": -3,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 208394
@@ -2232,7 +2258,7 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 9,
+     "p": 7,
      "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
@@ -2252,5 +2278,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T03:18:00Z"
+ "next": "2026-12-28T04:18:00Z"
 }
