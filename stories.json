@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:14:32Z",
+ "updated": "2026-12-28T04:14:57Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -64,7 +64,7 @@
   {
    "id": "deepmind-gemini-cryptanalysis-safeguards",
    "cat": "tech",
-   "h": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... so Gemini will now REFUSE to help",
+   "h": "Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... Gemini will REFUSE to help",
    "src": "Google DeepMind",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
    "t": "2026-12-27T15:11:00Z",
@@ -84,7 +84,7 @@
     "url": "https://news.ycombinator.com/item?id=51074534",
     "comments": 194
    },
-   "col": 0
+   "top": true
   },
   {
    "id": "bloomberg-mistral-november-security-incident",
@@ -147,7 +147,7 @@
    "added": "2026-12-27T19:14:35Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51077249",
-    "comments": 118
+    "comments": 141
    }
   },
   {
@@ -197,7 +197,7 @@
    "tldr": "SK hynix said Sunday it has begun mass-producing HBM4E, a next-generation AI memory chip, ahead of schedule: eight layers, 32 GB, at least 20% more power-efficient than HBM4, the Korea Herald reports. Rival Samsung plans to start HBM4E mass production in the first half of 2027.",
    "card": "SK hynix beats Samsung to mass-producing next AI memory chip",
    "added": "2026-12-27T03:13:56Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "tnw-orlando-health-artex-ai-attack-contained",
@@ -233,7 +233,13 @@
    "tldr": "AI has generated such an \"explosion\" of bills on Capitol Hill that Congress will need to drastically ramp up its hiring just to keep pace, Axios has learned. Axios reports that widespread AI use is forcing changes to the way Congress does its work.",
    "col": 0,
    "card": "AI floods Congress with bills; it must hire to keep up",
-   "added": "2026-12-26T12:19:12Z"
+   "added": "2026-12-26T12:19:12Z",
+   "img": {
+    "src": "img/united-states-capitol.jpg",
+    "alt": "The U.S. Capitol in Washington (file photo)",
+    "credit": "Martin Falbisoner / CC BY-SA 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
+   }
   },
   {
    "id": "fortune-daniela-amodei-pledge-not-binding",
@@ -524,43 +530,22 @@
   "day": "2026-12-27"
  },
  "meter": {
-  "level": 3,
-  "score": 43,
-  "delta": 4,
-  "moves": [
-   {
-    "d": 6,
-    "why": "Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm i...",
-    "id": "bbc-singapore-charges-megaspeed-first-country"
-   },
-   {
-    "d": 2,
-    "why": "Koreans talking about AI: mentions of 'FEAR' up 230%, 'ETHICS' down...",
-    "id": "koreaherald-korea-ai-fear-mentions-ethics-drops"
-   },
-   {
-    "d": -1,
-    "why": "Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circu...",
-    "id": "kotaku-anthropic-engineer-claude-allowed-to-kill"
-   }
-  ],
+  "level": 2,
+  "score": 39,
+  "delta": -4,
+  "moves": [],
   "contrib": {
-   "tc-wsj-north-korea-hackers-ai-every-stage": 0.5,
-   "deepmind-gemini-cryptanalysis-safeguards": 3.8,
-   "abc-hinton-bleak-future-keep-us-around": 0.6,
-   "ft-ai-debt-insurance-cost-record": 1.0,
-   "bloomberg-mistral-november-security-incident": 1.6,
-   "nbc-trump-wont-sign-chip-export-bill": 12.8,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 4.0,
-   "bbc-singapore-charges-megaspeed-first-country": 6.4,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 2.1
+   "deepmind-gemini-cryptanalysis-safeguards": 3.5,
+   "abc-hinton-bleak-future-keep-us-around": 0.5,
+   "ft-ai-debt-insurance-cost-record": 0.8,
+   "bloomberg-mistral-november-security-incident": 1.3,
+   "nbc-trump-wont-sign-chip-export-bill": 12.9,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 3.3,
+   "bbc-singapore-charges-megaspeed-first-country": 5.3,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 1.8
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T04:13:36Z",
-    "s": 42
-   },
    {
     "t": "2026-12-21T05:13:07Z",
     "s": 44
@@ -1228,19 +1213,19 @@
    {
     "t": "2026-12-28T03:14:32Z",
     "s": 43
+   },
+   {
+    "t": "2026-12-28T04:14:57Z",
+    "s": 39
    }
   ],
-  "at": "2026-12-28T03:14:32Z",
+  "at": "2026-12-28T04:14:57Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": -4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T04:13:36Z",
-     "s": 42
-    },
     {
      "t": "2026-12-21T05:13:07Z",
      "s": 44
@@ -1908,6 +1893,10 @@
     {
      "t": "2026-12-28T03:14:32Z",
      "s": 43
+    },
+    {
+     "t": "2026-12-28T04:14:57Z",
+     "s": 39
     }
    ],
    "drivers": [
@@ -1917,48 +1906,35 @@
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": 6,
+     "d": 5,
      "id": "bbc-singapore-charges-megaspeed-first-country",
      "text": "Singapore is first to charge Megaspeed in Nvidia chip scandal"
     },
     {
-     "d": -17,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
-  "change": {
-   "abc-hinton-bleak-future-keep-us-around": -0.2,
-   "bbc-singapore-charges-megaspeed-first-country": 6.4,
-   "bloomberg-mistral-november-security-incident": -0.5,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.6,
-   "foxla-priest-ai-homily-jedi-elf": -0.3,
-   "ft-ai-debt-insurance-cost-record": -0.3,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 2.1,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -1.3,
-   "nbc-trump-wont-sign-chip-export-bill": -1.2,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.1
-  },
+  "change": {},
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": 0.6,
-   "aljazeera-irgc-us-ai-sites-ashes": -0.7,
-   "axios-congress-ai-bill-explosion": -0.1,
-   "bbc-singapore-charges-megaspeed-first-country": 6.4,
-   "bloomberg-mistral-november-security-incident": 1.6,
-   "deepmind-gemini-cryptanalysis-safeguards": 3.8,
-   "fortune-daniela-amodei-pledge-not-binding": -0.1,
-   "ft-ai-debt-insurance-cost-record": 1.0,
-   "futurism-harvard-claude-conjectures-errors": -0.1,
-   "gizmodo-claude-apollo8-china-hbomb-flash": -0.8,
-   "gizmodo-claude-biosafety-strips-protein-data": -1.7,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 2.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -7.1,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 4.0,
-   "nbc-trump-wont-sign-chip-export-bill": 12.8,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -8.8,
-   "tnw-orlando-health-artex-ai-attack-contained": -3.7,
+   "abc-hinton-bleak-future-keep-us-around": 0.5,
+   "aljazeera-irgc-us-ai-sites-ashes": -0.6,
+   "bbc-singapore-charges-megaspeed-first-country": 5.3,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -6.9,
+   "bloomberg-mistral-november-security-incident": 1.3,
+   "deepmind-gemini-cryptanalysis-safeguards": 3.5,
+   "ft-ai-debt-insurance-cost-record": 0.8,
+   "gizmodo-claude-apollo8-china-hbomb-flash": -0.7,
+   "gizmodo-claude-biosafety-strips-protein-data": -1.4,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 1.8,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -5.4,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 3.3,
+   "nbc-trump-wont-sign-chip-export-bill": 12.9,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -8.1,
+   "tnw-orlando-health-artex-ai-attack-contained": -3.2,
    "wboc-delaware-bill-bars-minors-ai-companions": -0.1
   }
  },
@@ -2110,21 +2086,21 @@
    ]
   },
   "crypto": {
-   "asOf": "22:14 ET",
+   "asOf": "22:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48502.0,
-     "chg": -1.47
+     "price": 48524.0,
+     "chg": -1.43
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1559.01,
-     "chg": -1.1
+     "price": 1559.66,
+     "chg": -1.07
     }
    ]
   },
@@ -2232,7 +2208,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "22:14 ET",
+   "asOf": "22:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2278,5 +2254,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T04:18:00Z"
+ "next": "2026-12-28T05:18:00Z"
 }
