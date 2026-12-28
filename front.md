@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 13:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,14 +10,13 @@ Updated Monday, December 28, 2026, 12:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Sanders asks why ALTMAN and fellow billionaires are 'PREPARING FOR DOOMSDAY'...](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/) (Fortune)
 - [A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT FARMS'... now SWITCHED OFF](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) (The Next Web)
 - [TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... yet only 36.8% of capacity got used](https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/) (Rest of World)
 - ['UNPLUG THE INTERNET': accountants across China DISCONNECT as AI-enabled hackers hit payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
-- [Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built to 'KEEP US AROUND'](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111) (ABC News)
 
 ## All stories (newest first)
 
-- [Sanders asks why ALTMAN and other billionaires are 'PREPARING FOR DOOMSDAY'... 'What do they know that we don't know?'](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/) (Fortune)
 - [Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLAGUES and BLOODY WARS](https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/) (Fortune)
 - [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
 - [Gary Marcus: Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) (Marcus on AI · Opinion)
@@ -30,6 +29,7 @@ Updated Monday, December 28, 2026, 12:13 ET. Every headline links to the origina
 - [Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circumstances'... post now DELETED](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934) (Kotaku)
 - [France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its SANDBOXES, AFP says](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says) (Bloomberg)
 - [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
+- [Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built to 'KEEP US AROUND'](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111) (ABC News)
 - [Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... Gemini will REFUSE to help](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Google DeepMind · Company claim)
 - [A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI](https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny) (FOX 11 Los Angeles · Not yet verified)
 - ['NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models) (SCMP)
@@ -53,7 +53,6 @@ Updated Monday, December 28, 2026, 12:13 ET. Every headline links to the origina
 - [Pope Leo's CHRISTMAS homily warns AI's challenges are 'INCREASINGLY COMPLEX AND URGENT'...](https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324) (AP via ABC News)
 - [ByteDance's former AI chief Wu Yonghui has LEFT... and is NOW IN THE US, SCMP's source says](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) (SCMP)
 - [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
-- [SoftBank PAUSES the SB Energy IPO behind Son's $500 BILLION data-centre bet, Japan Times reports](https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/) (The Japan Times)
 
 ## Quote of the Day
 
@@ -62,15 +61,15 @@ Updated Monday, December 28, 2026, 12:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **45/100, Uncanny (level 3 of 5), down 3 in 24 hours.**
+How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- Trump won't sign the AI chip curbs, but lets them become law (+9)
+- Trump won't sign the AI chip curbs, but lets them become law (+10)
 - Claude Desktop's hidden PC scan hunted 'account farms'; now off (+7)
-- Older stories cooling off (-19)
+- Older stories cooling off (-15)
 
-Last 24 hours: 48 at 12:13 ET, 39 at 15:13 ET, 47 at 18:13 ET, 39 at 21:13 ET, 37 at 00:13 ET, 35 at 03:13 ET, 45 at 06:14 ET, 50 at 09:16 ET, 45 at 12:13 ET.
+Last 24 hours: 42 at 16:13 ET, 45 at 19:13 ET, 43 at 22:14 ET, 34 at 01:13 ET, 38 at 04:14 ET, 42 at 07:14 ET, 49 at 10:16 ET, 42 at 13:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

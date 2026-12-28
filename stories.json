@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:13:30Z",
+ "updated": "2026-12-28T18:15:10Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -25,12 +25,11 @@
   {
    "id": "fortune-sanders-altman-doomsday-prep",
    "cat": "politics",
-   "h": "Sanders asks why ALTMAN and other billionaires are 'PREPARING FOR DOOMSDAY'... 'What do they know that we don't know?'",
+   "h": "Sanders asks why ALTMAN and fellow billionaires are 'PREPARING FOR DOOMSDAY'...",
    "src": "Fortune",
    "url": "https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/",
    "t": "2026-12-28T17:11:00Z",
    "tldr": "Senator Bernie Sanders asked on X why Sam Altman and other billionaires are preparing for doomsday, citing the guns, gold and gas masks Altman described in 2016, and said AI is in many ways more dangerous than nuclear weapons, Fortune reports. OpenAI calls the doomsday link speculation.",
-   "col": 1,
    "card": "Sanders: why are Altman and billionaires prepping for doomsday?",
    "img": {
     "src": "img/bernie-sanders.jpg",
@@ -38,7 +37,8 @@
     "credit": "Anders Eidesvik / CC BY-SA 4.0",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Bernie_Sanders_February_2026_(cropped).jpg"
    },
-   "added": "2026-12-28T17:14:44Z"
+   "added": "2026-12-28T17:14:44Z",
+   "top": true
   },
   {
    "id": "fortune-nadella-renaissance-plagues-wars",
@@ -234,9 +234,9 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg"
    },
    "tldr": "Geoffrey Hinton told ABC's \"This Week\" that if AI's risks aren't controlled properly, \"it's a very bleak future,\" and that AI isn't being developed in a way that gives it reason to \"keep us around,\" ABC reports. He wants drug-style approval before AI is released.",
-   "top": true,
    "card": "Hinton: AI isn't being built to 'keep us around'",
-   "added": "2026-12-27T17:13:54Z"
+   "added": "2026-12-27T17:13:54Z",
+   "col": 1
   },
   {
    "id": "tc-wsj-north-korea-hackers-ai-every-stage",
@@ -534,18 +534,6 @@
    "col": 2
   },
   {
-   "id": "jt-softbank-sb-energy-ipo-pause",
-   "cat": "business",
-   "h": "SoftBank PAUSES the SB Energy IPO behind Son's $500 BILLION data-centre bet, Japan Times reports",
-   "src": "The Japan Times",
-   "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/softbank-data-center-cracks/",
-   "t": "2026-12-25T04:11:00Z",
-   "tldr": "SoftBank is putting on hold a plan to list its unit SB Energy, which is spearheading Masayoshi Son's $500 billion data center bet, The Japan Times reports.",
-   "card": "SoftBank pauses the IPO behind Son's $500 BILLION bet",
-   "added": "2026-12-25T04:13:53Z",
-   "col": 1
-  },
-  {
    "id": "op-noah-smith-12280115",
    "cat": "tech",
    "h": "Noah Smith: Japan, Inc. can thrive in the age of AI",
@@ -592,49 +580,34 @@
  },
  "meter": {
   "level": 3,
-  "score": 45,
-  "delta": -2,
+  "score": 42,
+  "delta": -3,
   "moves": [
    {
-    "d": -9,
-    "why": "A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT...",
-    "id": "tnw-claude-desktop-hidden-device-check"
-   },
-   {
-    "d": 6,
+    "d": -1,
     "why": "Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLA...",
     "id": "fortune-nadella-renaissance-plagues-wars"
    },
    {
-    "d": 2,
-    "why": "Sanders asks why ALTMAN and other billionaires are 'PREPARING FOR D...",
-    "id": "fortune-sanders-altman-doomsday-prep"
+    "d": -1,
+    "why": "A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT...",
+    "id": "tnw-claude-desktop-hidden-device-check"
    }
   ],
   "contrib": {
    "deepmind-gemini-cryptanalysis-safeguards": 0.7,
-   "nbc-trump-wont-sign-chip-export-bill": 9.2,
-   "bbc-singapore-charges-megaspeed-first-country": 0.2,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.1,
-   "ft-amazon-health-ai-duped-own-bugs": 0.6,
-   "scmp-china-firms-unplug-internet-ai-hacks": 1.0,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 1.2,
-   "row-china-toymakers-debt-ai-compute": 5.2,
-   "tnw-claude-desktop-hidden-device-check": 7.4,
-   "ft-openai-rocky-road-ipo-revenue": 1.3,
-   "fortune-sanders-altman-doomsday-prep": 2.1,
-   "fortune-nadella-renaissance-plagues-wars": 6.2
+   "nbc-trump-wont-sign-chip-export-bill": 9.5,
+   "ft-amazon-health-ai-duped-own-bugs": 0.5,
+   "scmp-china-firms-unplug-internet-ai-hacks": 0.8,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 1.0,
+   "row-china-toymakers-debt-ai-compute": 4.8,
+   "tnw-claude-desktop-hidden-device-check": 6.8,
+   "ft-openai-rocky-road-ipo-revenue": 1.1,
+   "fortune-sanders-altman-doomsday-prep": 1.7,
+   "fortune-nadella-renaissance-plagues-wars": 5.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T17:13:49Z",
-    "s": 67
-   },
-   {
-    "t": "2026-12-21T18:14:40Z",
-    "s": 67
-   },
    {
     "t": "2026-12-21T19:16:05Z",
     "s": 71
@@ -1302,23 +1275,19 @@
    {
     "t": "2026-12-28T17:13:08Z",
     "s": 45
+   },
+   {
+    "t": "2026-12-28T18:15:10Z",
+    "s": 42
    }
   ],
-  "at": "2026-12-28T17:13:08Z",
+  "at": "2026-12-28T18:15:10Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T17:13:49Z",
-     "s": 67
-    },
-    {
-     "t": "2026-12-21T18:14:40Z",
-     "s": 67
-    },
     {
      "t": "2026-12-21T19:16:05Z",
      "s": 71
@@ -1986,11 +1955,15 @@
     {
      "t": "2026-12-28T17:13:08Z",
      "s": 45
+    },
+    {
+     "t": "2026-12-28T18:15:10Z",
+     "s": 42
     }
    ],
    "drivers": [
     {
-     "d": 9,
+     "d": 10,
      "id": "nbc-trump-wont-sign-chip-export-bill",
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
@@ -2000,45 +1973,42 @@
      "text": "Claude Desktop's hidden PC scan hunted 'account farms'; now off"
     },
     {
-     "d": -19,
+     "d": -15,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbc-singapore-charges-megaspeed-first-country": -0.1,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -0.3,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.1,
-   "fortune-nadella-renaissance-plagues-wars": 6.2,
-   "fortune-sanders-altman-doomsday-prep": 2.1,
-   "ft-amazon-health-ai-duped-own-bugs": -0.2,
-   "ft-openai-rocky-road-ipo-revenue": -0.3,
-   "nbc-trump-wont-sign-chip-export-bill": 0.1,
-   "row-china-toymakers-debt-ai-compute": -0.5,
+   "bbc-singapore-charges-megaspeed-first-country": -0.2,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -0.2,
+   "fortune-nadella-renaissance-plagues-wars": -1.1,
+   "fortune-sanders-altman-doomsday-prep": -0.4,
+   "ft-amazon-health-ai-duped-own-bugs": -0.1,
+   "ft-openai-rocky-road-ipo-revenue": -0.2,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.1,
+   "nbc-trump-wont-sign-chip-export-bill": 0.3,
+   "row-china-toymakers-debt-ai-compute": -0.4,
    "scmp-china-firms-unplug-internet-ai-hacks": -0.2,
-   "tnw-claude-desktop-hidden-device-check": -8.8
+   "tnw-claude-desktop-hidden-device-check": -0.6
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": -7.0,
-   "bbc-singapore-charges-megaspeed-first-country": 0.2,
+   "abc-hinton-bleak-future-keep-us-around": -5.7,
    "bloomberg-caixin-china-payment-accounts-ai-hack": -0.3,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 1.2,
-   "deepmind-gemini-cryptanalysis-safeguards": -12.3,
-   "fortune-nadella-renaissance-plagues-wars": 6.2,
-   "fortune-sanders-altman-doomsday-prep": 2.1,
-   "foxla-priest-ai-homily-jedi-elf": -2.2,
-   "ft-amazon-health-ai-duped-own-bugs": 0.6,
-   "ft-openai-rocky-road-ipo-revenue": 1.3,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.1,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -0.3,
-   "nbc-trump-wont-sign-chip-export-bill": 9.2,
-   "row-china-toymakers-debt-ai-compute": 5.2,
-   "scmp-china-firms-unplug-internet-ai-hacks": 1.0,
-   "scmp-no-claude-licence-ant-group": -0.4,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -1.8,
-   "tnw-claude-desktop-hidden-device-check": 7.4,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 1.0,
+   "deepmind-gemini-cryptanalysis-safeguards": -11.2,
+   "fortune-nadella-renaissance-plagues-wars": 5.1,
+   "fortune-sanders-altman-doomsday-prep": 1.7,
+   "foxla-priest-ai-homily-jedi-elf": -1.8,
+   "ft-amazon-health-ai-duped-own-bugs": 0.5,
+   "ft-openai-rocky-road-ipo-revenue": 1.1,
+   "nbc-trump-wont-sign-chip-export-bill": 9.5,
+   "row-china-toymakers-debt-ai-compute": 4.8,
+   "scmp-china-firms-unplug-internet-ai-hacks": 0.8,
+   "scmp-no-claude-licence-ant-group": -0.3,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -1.7,
+   "tnw-claude-desktop-hidden-device-check": 6.8,
    "tnw-orlando-health-artex-ai-attack-contained": -0.7
   }
  },
@@ -2076,51 +2046,51 @@
    ]
   },
   "stocks": {
-   "asOf": "12:14 ET",
-   "src": "Yahoo Finance \u00b7 change vs. prior close",
+   "asOf": "16:00 ET",
+   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 140.35,
+     "price": 140.36,
      "chg": -1.04
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 155.32,
-     "chg": -1.1
+     "price": 155.37,
+     "chg": -1.07
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 121.56,
-     "chg": -7.42
+     "price": 121.54,
+     "chg": -7.44
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 56.43,
-     "chg": -1.09
+     "price": 56.48,
+     "chg": -1.01
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 91.52,
-     "chg": -3.84
+     "price": 91.54,
+     "chg": -3.81
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 206.38,
-     "chg": -0.86
+     "price": 206.41,
+     "chg": -0.84
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 25019.01,
-     "chg": -0.67
+     "price": 25023.42,
+     "chg": -0.65
     }
    ]
   },
@@ -2190,21 +2160,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:14 ET",
+   "asOf": "12:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48569.0,
-     "chg": -2.63
+     "price": 48583.0,
+     "chg": -2.62
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1544.36,
-     "chg": -3.17
+     "price": 1544.67,
+     "chg": -3.15
     }
    ]
   },
@@ -2312,13 +2282,13 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:14 ET",
+   "asOf": "12:16 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 7,
+     "p": 6,
      "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
@@ -2358,5 +2328,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T18:18:00Z"
+ "next": "2026-12-28T19:18:00Z"
 }
