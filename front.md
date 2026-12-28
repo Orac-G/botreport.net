@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 13:15 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, December 28, 2026, 13:15 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS](https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states) (AP via PBS NewsHour)
+- [Azeem Azhar: 🔮 Solar after sunset](https://www.exponentialview.co/p/solar-after-sunset) (Exponential View · Opinion)
 - [Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLAGUES and BLOODY WARS](https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/) (Fortune)
 - [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
 - [Gary Marcus: Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) (Marcus on AI · Opinion)
@@ -52,24 +54,23 @@ Updated Monday, December 28, 2026, 13:15 ET. Every headline links to the origina
 - [Jassy WATCHED Amazon's $45 MILLION Altman film... then discussed DUMPING it, WSJ says](https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672) (Wall Street Journal)
 - [Pope Leo's CHRISTMAS homily warns AI's challenges are 'INCREASINGLY COMPLEX AND URGENT'...](https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324) (AP via ABC News)
 - [ByteDance's former AI chief Wu Yonghui has LEFT... and is NOW IN THE US, SCMP's source says](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) (SCMP)
-- [Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...](https://www.koreaherald.com/article/10980360) (Korea Herald)
 
 ## Quote of the Day
 
-> “It looks to me as if we're likely to get some big disaster, and maybe finally the politicians will get serious and do something about it.”
-> — Geoffrey Hinton, Nobel laureate known as the 'godfather of AI', on ABC's "This Week", arguing it may take an AI incident to wake people up ([source](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111))
+> “Why are Altman and other billionaires preparing for doomsday? What do they know that we don't know?”
+> — Sen. Bernie Sanders, on X, citing the guns, gold and gas masks OpenAI's Sam Altman once described keeping for disaster ([source](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 2 in 24 hours.**
+How Sci-Fi is Today? **39/100, Curious (level 2 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - Trump won't sign the AI chip curbs, but lets them become law (+10)
-- Claude Desktop's hidden PC scan hunted 'account farms'; now off (+7)
-- Older stories cooling off (-15)
+- Claude Desktop's hidden PC scan hunted 'account farms'; now off (+6)
+- Older stories cooling off (-19)
 
-Last 24 hours: 42 at 16:13 ET, 45 at 19:13 ET, 43 at 22:14 ET, 34 at 01:13 ET, 38 at 04:14 ET, 42 at 07:14 ET, 49 at 10:16 ET, 42 at 13:15 ET.
+Last 24 hours: 50 at 17:13 ET, 42 at 20:13 ET, 39 at 23:14 ET, 38 at 02:13 ET, 41 at 05:13 ET, 39 at 08:13 ET, 47 at 11:13 ET, 39 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

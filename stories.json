@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:15:10Z",
+ "updated": "2026-12-28T19:14:31Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -21,6 +21,18 @@
    "card": "Trump won't sign the AI chip curbs, but lets them become law",
    "added": "2026-12-27T22:14:05Z",
    "group": "us-chip-export-curbs"
+  },
+  {
+   "id": "ap-states-ai-catastrophe-laws-jan1",
+   "cat": "politics",
+   "h": "From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS",
+   "src": "AP via PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states",
+   "t": "2026-12-28T19:11:00Z",
+   "tldr": "New laws taking effect Jan. 1 will require developers of large advanced AI models in Illinois and New York to have safety protocols against catastrophes such as a biological weapons attack, power outage or large-scale hack, AP reports. California's four-year ban on selling toys with chatbots also starts.",
+   "card": "New Year's laws: two states make AI labs plan for catastrophe",
+   "col": 2,
+   "added": "2026-12-28T19:14:46Z"
   },
   {
    "id": "fortune-sanders-altman-doomsday-prep",
@@ -522,18 +534,6 @@
    "col": 1
   },
   {
-   "id": "koreaherald-customs-ai-breach-860k",
-   "cat": "tech",
-   "h": "Korea Customs says a hack 'BELIEVED TO INVOLVE AI' may have exposed 860,000 TRAVELLERS' data...",
-   "src": "Korea Herald",
-   "url": "https://www.koreaherald.com/article/10980360",
-   "t": "2026-12-25T06:11:00Z",
-   "tldr": "The Korea Customs Service says suspicious access to its travel customs declaration site, believed to involve AI, may have exposed data on about 860,000 users, including names and birth dates. It will notify those affected and seek a joint inspection with the National Intelligence Service, the Korea Herald reports.",
-   "card": "Korea Customs: hack 'believed to involve AI' hit 860,000 users",
-   "added": "2026-12-25T06:13:49Z",
-   "col": 2
-  },
-  {
    "id": "op-noah-smith-12280115",
    "cat": "tech",
    "h": "Noah Smith: Japan, Inc. can thrive in the age of AI",
@@ -570,41 +570,54 @@
    "opinion": true,
    "col": 2,
    "added": "2026-12-28T14:18:47Z"
+  },
+  {
+   "id": "op-azeem-azhar-12281816",
+   "cat": "tech",
+   "h": "Azeem Azhar: \ud83d\udd2e Solar after sunset",
+   "src": "Exponential View",
+   "url": "https://www.exponentialview.co/p/solar-after-sunset",
+   "t": "2026-12-28T18:16:57Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2026-12-28T19:14:46Z"
   }
  ],
  "quote": {
-  "text": "It looks to me as if we're likely to get some big disaster, and maybe finally the politicians will get serious and do something about it.",
-  "who": "Geoffrey Hinton, Nobel laureate known as the 'godfather of AI', on ABC's \"This Week\", arguing it may take an AI incident to wake people up",
-  "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-  "day": "2026-12-27"
+  "text": "Why are Altman and other billionaires preparing for doomsday? What do they know that we don't know?",
+  "who": "Sen. Bernie Sanders, on X, citing the guns, gold and gas masks OpenAI's Sam Altman once described keeping for disaster",
+  "url": "https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/",
+  "day": "2026-12-28"
  },
  "meter": {
-  "level": 3,
-  "score": 42,
+  "level": 2,
+  "score": 39,
   "delta": -3,
   "moves": [
    {
     "d": -1,
-    "why": "Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLA...",
-    "id": "fortune-nadella-renaissance-plagues-wars"
+    "why": "From JAN. 1, AI giants in two states must have plans to stop a BIOW...",
+    "id": "ap-states-ai-catastrophe-laws-jan1"
    },
    {
     "d": -1,
-    "why": "A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT...",
-    "id": "tnw-claude-desktop-hidden-device-check"
+    "why": "Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLA...",
+    "id": "fortune-nadella-renaissance-plagues-wars"
    }
   ],
   "contrib": {
-   "deepmind-gemini-cryptanalysis-safeguards": 0.7,
-   "nbc-trump-wont-sign-chip-export-bill": 9.5,
-   "ft-amazon-health-ai-duped-own-bugs": 0.5,
-   "scmp-china-firms-unplug-internet-ai-hacks": 0.8,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 1.0,
-   "row-china-toymakers-debt-ai-compute": 4.8,
-   "tnw-claude-desktop-hidden-device-check": 6.8,
-   "ft-openai-rocky-road-ipo-revenue": 1.1,
-   "fortune-sanders-altman-doomsday-prep": 1.7,
-   "fortune-nadella-renaissance-plagues-wars": 5.1
+   "deepmind-gemini-cryptanalysis-safeguards": 0.6,
+   "nbc-trump-wont-sign-chip-export-bill": 9.8,
+   "ft-amazon-health-ai-duped-own-bugs": 0.4,
+   "scmp-china-firms-unplug-internet-ai-hacks": 0.7,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.8,
+   "row-china-toymakers-debt-ai-compute": 4.5,
+   "tnw-claude-desktop-hidden-device-check": 6.3,
+   "ft-openai-rocky-road-ipo-revenue": 0.9,
+   "fortune-sanders-altman-doomsday-prep": 1.4,
+   "fortune-nadella-renaissance-plagues-wars": 4.2,
+   "ap-states-ai-catastrophe-laws-jan1": -1.1
   },
   "lastAdjust": 0,
   "history": [
@@ -1279,13 +1292,17 @@
    {
     "t": "2026-12-28T18:15:10Z",
     "s": 42
+   },
+   {
+    "t": "2026-12-28T19:14:31Z",
+    "s": 39
    }
   ],
-  "at": "2026-12-28T18:15:10Z",
+  "at": "2026-12-28T19:14:31Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -1959,6 +1976,10 @@
     {
      "t": "2026-12-28T18:15:10Z",
      "s": 42
+    },
+    {
+     "t": "2026-12-28T19:14:31Z",
+     "s": 39
     }
    ],
    "drivers": [
@@ -1968,48 +1989,49 @@
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "tnw-claude-desktop-hidden-device-check",
      "text": "Claude Desktop's hidden PC scan hunted 'account farms'; now off"
     },
     {
-     "d": -15,
+     "d": -19,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bbc-singapore-charges-megaspeed-first-country": -0.2,
+   "ap-states-ai-catastrophe-laws-jan1": -1.1,
    "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -0.2,
-   "fortune-nadella-renaissance-plagues-wars": -1.1,
-   "fortune-sanders-altman-doomsday-prep": -0.4,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.1,
+   "fortune-nadella-renaissance-plagues-wars": -0.9,
+   "fortune-sanders-altman-doomsday-prep": -0.3,
    "ft-amazon-health-ai-duped-own-bugs": -0.1,
    "ft-openai-rocky-road-ipo-revenue": -0.2,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.1,
    "nbc-trump-wont-sign-chip-export-bill": 0.3,
-   "row-china-toymakers-debt-ai-compute": -0.4,
-   "scmp-china-firms-unplug-internet-ai-hacks": -0.2,
-   "tnw-claude-desktop-hidden-device-check": -0.6
+   "row-china-toymakers-debt-ai-compute": -0.3,
+   "scmp-china-firms-unplug-internet-ai-hacks": -0.1,
+   "tnw-claude-desktop-hidden-device-check": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": -5.7,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -0.3,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 1.0,
-   "deepmind-gemini-cryptanalysis-safeguards": -11.2,
-   "fortune-nadella-renaissance-plagues-wars": 5.1,
-   "fortune-sanders-altman-doomsday-prep": 1.7,
-   "foxla-priest-ai-homily-jedi-elf": -1.8,
-   "ft-amazon-health-ai-duped-own-bugs": 0.5,
-   "ft-openai-rocky-road-ipo-revenue": 1.1,
-   "nbc-trump-wont-sign-chip-export-bill": 9.5,
-   "row-china-toymakers-debt-ai-compute": 4.8,
-   "scmp-china-firms-unplug-internet-ai-hacks": 0.8,
-   "scmp-no-claude-licence-ant-group": -0.3,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -1.7,
-   "tnw-claude-desktop-hidden-device-check": 6.8,
-   "tnw-orlando-health-artex-ai-attack-contained": -0.7
+   "abc-hinton-bleak-future-keep-us-around": -4.4,
+   "ap-states-ai-catastrophe-laws-jan1": -1.1,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": 0.8,
+   "deepmind-gemini-cryptanalysis-safeguards": -9.7,
+   "fortune-nadella-renaissance-plagues-wars": 4.2,
+   "fortune-sanders-altman-doomsday-prep": 1.4,
+   "foxla-priest-ai-homily-jedi-elf": -1.4,
+   "ft-ai-debt-insurance-cost-record": -7.0,
+   "ft-amazon-health-ai-duped-own-bugs": 0.4,
+   "ft-openai-rocky-road-ipo-revenue": 0.9,
+   "nbc-trump-wont-sign-chip-export-bill": 9.8,
+   "row-china-toymakers-debt-ai-compute": 4.5,
+   "scmp-china-firms-unplug-internet-ai-hacks": 0.7,
+   "scmp-no-claude-licence-ant-group": -0.2,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -1.4,
+   "tnw-claude-desktop-hidden-device-check": 6.3,
+   "tnw-orlando-health-artex-ai-attack-contained": -0.6
   }
  },
  "state": {
@@ -2046,51 +2068,51 @@
    ]
   },
   "stocks": {
-   "asOf": "16:00 ET",
-   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
+   "asOf": "14:14 ET",
+   "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 140.36,
-     "chg": -1.04
+     "price": 140.78,
+     "chg": -0.74
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 155.37,
-     "chg": -1.07
+     "price": 154.42,
+     "chg": -1.68
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 121.54,
-     "chg": -7.44
+     "price": 122.14,
+     "chg": -6.98
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 56.48,
-     "chg": -1.01
+     "price": 57.14,
+     "chg": 0.15
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 91.54,
-     "chg": -3.81
+     "price": 92.04,
+     "chg": -3.29
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 206.41,
-     "chg": -0.84
+     "price": 207.16,
+     "chg": -0.48
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 25023.42,
-     "chg": -0.65
+     "price": 25050.65,
+     "chg": -0.54
     }
    ]
   },
@@ -2160,21 +2182,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:16 ET",
+   "asOf": "14:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48583.0,
-     "chg": -2.62
+     "price": 48400.0,
+     "chg": -3.42
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1544.67,
-     "chg": -3.15
+     "price": 1539.52,
+     "chg": -4.22
     }
    ]
   },
@@ -2282,14 +2304,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:16 ET",
+   "asOf": "14:14 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 6,
-     "chg": -2,
+     "p": 4,
+     "chg": -29,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 229696
@@ -2299,7 +2321,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 72,
-     "chg": -3,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 105704
@@ -2308,8 +2330,8 @@
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 26,
-     "chg": -3,
+     "p": 30,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 75149
@@ -2318,8 +2340,8 @@
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 74,
-     "chg": 1,
+     "p": 76,
+     "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 27371
@@ -2328,5 +2350,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T19:18:00Z"
+ "next": "2026-12-28T20:18:00Z"
 }
