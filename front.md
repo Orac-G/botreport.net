@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Sunday, December 27, 2026, 23:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -57,15 +57,15 @@ Updated Sunday, December 27, 2026, 23:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **39/100, Curious (level 2 of 5), down 4 in 24 hours.**
+How Sci-Fi is Today? **37/100, Curious (level 2 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - Trump won't sign the AI chip curbs, but lets them become law (+13)
-- Singapore is first to charge Megaspeed in Nvidia chip scandal (+5)
-- Older stories cooling off (-22)
+- Singapore is first to charge Megaspeed in Nvidia chip scandal (+4)
+- Older stories cooling off (-20)
 
-Last 24 hours: 36 at 02:13 ET, 32 at 05:12 ET, 33 at 08:12 ET, 46 at 11:13 ET, 42 at 14:14 ET, 50 at 17:13 ET, 42 at 20:13 ET, 39 at 23:14 ET.
+Last 24 hours: 34 at 03:13 ET, 30 at 06:13 ET, 31 at 09:13 ET, 48 at 12:13 ET, 39 at 15:13 ET, 47 at 18:13 ET, 39 at 21:13 ET, 37 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
