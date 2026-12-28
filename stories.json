@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:13:26Z",
+ "updated": "2026-12-28T09:14:05Z",
  "stories": [
   {
    "id": "nbc-trump-wont-sign-chip-export-bill",
@@ -20,6 +20,19 @@
    },
    "card": "Trump won't sign the AI chip curbs, but lets them become law",
    "added": "2026-12-27T22:14:05Z"
+  },
+  {
+   "id": "scmp-china-firms-unplug-internet-ai-hacks",
+   "cat": "tech",
+   "h": "'UNPLUG THE INTERNET': accountants across China called in to DISCONNECT their computers as AI-enabled hackers hit bank payment links",
+   "src": "SCMP",
+   "url": "https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links",
+   "t": "2026-12-28T09:11:00Z",
+   "group": "china-payment-ai-hacks",
+   "tldr": "Numerous corporate accountants across mainland China were called back to their offices over the weekend to disconnect their computers from the internet, SCMP reports. The precaution came amid a fresh wave of AI-enabled cyberattacks exploiting direct payment links between banks and companies to compromise corporate accounts and steal funds.",
+   "col": 0,
+   "card": "China's accountants told to unplug as AI-enabled hackers strike",
+   "added": "2026-12-28T09:19:25Z"
   },
   {
    "id": "ft-amazon-health-ai-duped-own-bugs",
@@ -197,7 +210,8 @@
    "tldr": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China in Christmas Eve cyberattacks, with one company losing several million yuan, Bloomberg reports, citing Caixin.",
    "col": 0,
    "card": "AI-armed hackers hit 50+ Chinese payment firms, Caixin says",
-   "added": "2026-12-27T04:14:15Z"
+   "added": "2026-12-27T04:14:15Z",
+   "group": "china-payment-ai-hacks"
   },
   {
    "id": "koreaherald-sk-hynix-hbm4e-mass-production",
@@ -555,35 +569,38 @@
  },
  "meter": {
   "level": 2,
-  "score": 35,
-  "delta": -3,
+  "score": 38,
+  "delta": 3,
   "moves": [
+   {
+    "d": 7,
+    "why": "'UNPLUG THE INTERNET': accountants across China called in to DISCON...",
+    "id": "scmp-china-firms-unplug-internet-ai-hacks"
+   },
    {
     "d": -1,
     "why": "Amazon's AI health assistant DUPED into listing its OWN BUGS, FT sa...",
     "id": "ft-amazon-health-ai-duped-own-bugs"
+   },
+   {
+    "d": -1,
+    "why": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW any...",
+    "id": "nbc-trump-wont-sign-chip-export-bill"
    }
   ],
   "contrib": {
-   "deepmind-gemini-cryptanalysis-safeguards": 2.3,
+   "deepmind-gemini-cryptanalysis-safeguards": 2.0,
    "ft-ai-debt-insurance-cost-record": 0.3,
-   "bloomberg-mistral-november-security-incident": 0.6,
-   "nbc-trump-wont-sign-chip-export-bill": 12.0,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.4,
-   "bbc-singapore-charges-megaspeed-first-country": 2.2,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.7,
-   "ft-amazon-health-ai-duped-own-bugs": 5.6
+   "bloomberg-mistral-november-security-incident": 0.4,
+   "nbc-trump-wont-sign-chip-export-bill": 11.3,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.1,
+   "bbc-singapore-charges-megaspeed-first-country": 1.7,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.6,
+   "ft-amazon-health-ai-duped-own-bugs": 4.3,
+   "scmp-china-firms-unplug-internet-ai-hacks": 6.7
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-21T08:14:04Z",
-    "s": 53
-   },
-   {
-    "t": "2026-12-21T09:13:23Z",
-    "s": 51
-   },
    {
     "t": "2026-12-21T10:13:23Z",
     "s": 58
@@ -1251,23 +1268,19 @@
    {
     "t": "2026-12-28T08:13:26Z",
     "s": 35
+   },
+   {
+    "t": "2026-12-28T09:14:05Z",
+    "s": 38
    }
   ],
-  "at": "2026-12-28T08:13:26Z",
+  "at": "2026-12-28T09:14:05Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 1,
+   "delta": 4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-21T08:14:04Z",
-     "s": 53
-    },
-    {
-     "t": "2026-12-21T09:13:23Z",
-     "s": 51
-    },
     {
      "t": "2026-12-21T10:13:23Z",
      "s": 58
@@ -1935,53 +1948,58 @@
     {
      "t": "2026-12-28T08:13:26Z",
      "s": 35
+    },
+    {
+     "t": "2026-12-28T09:14:05Z",
+     "s": 38
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
      "id": "nbc-trump-wont-sign-chip-export-bill",
      "text": "Trump won't sign the AI chip curbs, but lets them become law"
     },
     {
-     "d": 6,
-     "id": "ft-amazon-health-ai-duped-own-bugs",
-     "text": "Amazon's health AI tricked into listing its own bugs, FT says"
+     "d": 7,
+     "id": "scmp-china-firms-unplug-internet-ai-hacks",
+     "text": "China's accountants told to unplug as AI-enabled hackers strike"
     },
     {
-     "d": -17,
+     "d": -14,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-hinton-bleak-future-keep-us-around": -0.3,
    "bbc-singapore-charges-megaspeed-first-country": -0.5,
-   "bloomberg-mistral-november-security-incident": -0.1,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.2,
-   "ft-ai-debt-insurance-cost-record": -0.1,
-   "ft-amazon-health-ai-duped-own-bugs": -1.2,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.2,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.3
+   "bloomberg-mistral-november-security-incident": -0.2,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.3,
+   "ft-amazon-health-ai-duped-own-bugs": -1.3,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.1,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.3,
+   "nbc-trump-wont-sign-chip-export-bill": -0.7,
+   "scmp-china-firms-unplug-internet-ai-hacks": 6.7
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "aljazeera-irgc-us-ai-sites-ashes": -0.5,
-   "bbc-singapore-charges-megaspeed-first-country": 2.2,
-   "bloomberg-caixin-china-payment-accounts-ai-hack": -3.0,
-   "bloomberg-mistral-november-security-incident": 0.6,
-   "deepmind-gemini-cryptanalysis-safeguards": 2.3,
+   "bbc-singapore-charges-megaspeed-first-country": 1.7,
+   "bloomberg-caixin-china-payment-accounts-ai-hack": -2.4,
+   "bloomberg-mistral-november-security-incident": 0.4,
+   "deepmind-gemini-cryptanalysis-safeguards": 2.0,
    "ft-ai-debt-insurance-cost-record": 0.3,
-   "ft-amazon-health-ai-duped-own-bugs": 5.6,
+   "ft-amazon-health-ai-duped-own-bugs": 4.3,
    "gizmodo-claude-apollo8-china-hbomb-flash": -0.5,
-   "gizmodo-claude-biosafety-strips-protein-data": -1.0,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.7,
-   "koreaherald-sk-hynix-hbm4e-mass-production": -2.4,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.4,
-   "nbc-trump-wont-sign-chip-export-bill": 12.0,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -5.7,
-   "tnw-orlando-health-artex-ai-attack-contained": -2.3
+   "gizmodo-claude-biosafety-strips-protein-data": -0.9,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": 0.6,
+   "koreaherald-sk-hynix-hbm4e-mass-production": -1.9,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": 1.1,
+   "nbc-trump-wont-sign-chip-export-bill": 11.3,
+   "scmp-china-firms-unplug-internet-ai-hacks": 6.7,
+   "scmp-no-claude-licence-ant-group": -2.6,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -5.0,
+   "tnw-orlando-health-artex-ai-attack-contained": -2.0
   }
  },
  "state": {
@@ -2132,21 +2150,21 @@
    ]
   },
   "crypto": {
-   "asOf": "02:26 ET",
+   "asOf": "04:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47899.0,
-     "chg": -3.21
+     "price": 48201.0,
+     "chg": -3.19
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1531.76,
-     "chg": -3.39
+     "price": 1533.67,
+     "chg": -3.97
     }
    ]
   },
@@ -2254,37 +2272,17 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "22:15 ET",
+   "asOf": "04:19 ET",
    "items": [
-    {
-     "key": "pm:which-ai-companies-default-before-2028",
-     "q": "Which AI companies default before 2028?",
-     "lead": "Nscale",
-     "p": 28,
-     "chg": -2,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 208394
-    },
-    {
-     "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-     "q": "Which AI labs will be acquired or acquihired before 2028?",
-     "lead": "Inception Labs",
-     "p": 74,
-     "chg": 2,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-     "v24": 110463
-    },
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 7,
-     "chg": 0,
+     "p": 5,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
-     "v24": 35196
+     "v24": 229696
     },
     {
      "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
@@ -2294,11 +2292,31 @@
      "chg": null,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
-     "v24": 22786
+     "v24": 105704
+    },
+    {
+     "key": "pm:which-ai-companies-default-before-2028",
+     "q": "Which AI companies default before 2028?",
+     "lead": "Nscale",
+     "p": 28,
+     "chg": 1,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+     "v24": 75149
+    },
+    {
+     "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+     "q": "Which AI labs will be acquired or acquihired before 2028?",
+     "lead": "Inception Labs",
+     "p": 74,
+     "chg": 2,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+     "v24": 27371
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-28T09:18:00Z"
+ "next": "2026-12-28T10:18:00Z"
 }
