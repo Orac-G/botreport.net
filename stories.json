@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-29T15:14:00Z",
+ "updated": "2026-12-29T16:15:13Z",
  "stories": [
+  {
+   "id": "sciam-langlands-anonymous-18m-lines",
+   "cat": "tech",
+   "src": "Scientific American",
+   "h": "ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code",
+   "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+   "t": "2026-12-29T16:11:00Z",
+   "top": true,
+   "red": true,
+   "label": "Not yet verified",
+   "tldr": "An anonymous GitHub user has posted about 18 million lines of code purporting to prove the Langlands connection for all general linear groups, a large part of the program, Scientific American reports. An AI-assisted audit by MIT's Andrew Sutherland had found no errors so far, but checking is ongoing.",
+   "card": "18 million lines of code claim a piece of math's grand theory",
+   "added": "2026-12-29T16:15:28Z"
+  },
+  {
+   "id": "bloomberg-italy-drops-eu-ai-gigafactory-bid",
+   "cat": "business",
+   "src": "Bloomberg",
+   "h": "Italy PULLS OUT of the race for an EU AI GIGAFACTORY... not sure there's the DEMAND, Bloomberg says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+   "t": "2026-12-29T16:11:00Z",
+   "tldr": "Italy is dropping a bid for European Union funding to build a major artificial intelligence data center over concerns about whether there is enough demand to justify the investment, Bloomberg reports.",
+   "col": 2,
+   "card": "Italy quits EU AI gigafactory race, citing demand: Bloomberg",
+   "added": "2026-12-29T16:15:28Z"
+  },
   {
    "id": "google-gemini4-code-stolen",
    "cat": "tech",
@@ -13,7 +39,7 @@
    "sub": "Google says an attacker broke into a standalone cloud testing environment on Dec. 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, two widely available models. It reports no sign of tampering, insider involvement or access to customer, user or training data, and is working with law enforcement to identify the attacker. Alphabet filed it with the SEC as a cybersecurity incident.",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51104011",
-    "comments": 143
+    "comments": 291
    },
    "tldr": "Google says an attacker used a vulnerability involving an employee credential to copy code from two Gemini 4 models, Hydrogen and Carbon, from a cloud testing environment on Dec. 24 and 25. It says it saw no access to customer, user or training data and is working with law enforcement.",
    "img": {
@@ -28,13 +54,13 @@
   {
    "id": "nyt-musk-altman-zuckerberg-testify-congress",
    "cat": "politics",
-   "src": "New York Times",
-   "h": "MUSK, ALTMAN and ZUCKERBERG to face a GRILLING in Congress on AI SAFETY in February, NYT reports",
-   "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+   "src": "Axios",
+   "h": "AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports",
+   "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
    "t": "2026-12-29T15:11:00Z",
-   "tldr": "The New York Times reports that Elon Musk, Sam Altman, Mark Zuckerberg and other tech executives are to testify in Congress on AI safety, in the first major hearing before the new Democratic-led House. Lawmakers are set to question them in February as anxiety about the technology mounts.",
+   "tldr": "Axios reports that Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI at a Feb. 9 hearing, announced by incoming chair Frank Pallone.",
    "col": 0,
-   "card": "Musk, Altman and Zuckerberg to face Congress on AI safety",
+   "card": "Five AI bosses, one House hearing: Feb. 9, Axios says",
    "added": "2026-12-29T15:14:16Z"
   },
   {
@@ -171,7 +197,6 @@
    "src": "Federal Register",
    "url": "https://www.federalregister.gov/d/2026-26493",
    "t": "2026-12-29T01:11:00Z",
-   "top": true,
    "red": true,
    "tldr": "The Defense Department has removed ChangXin Memory Technologies (CXMT) from its list of Chinese military companies, in a Federal Register notice published Dec. 29. It cites an August appeals-court ruling in a case brought by Hesai, and reserves the right to relist CXMT.",
    "img": {
@@ -181,7 +206,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:The_Pentagon,_Headquarters_of_the_US_Department_of_Defense_(cropped2).jpg"
    },
    "card": "Pentagon drops China's CXMT from its military blacklist",
-   "added": "2026-12-29T01:18:35Z"
+   "added": "2026-12-29T01:18:35Z",
+   "col": 0
   },
   {
    "id": "htg-declaude-researchers-accuse-anthropic",
@@ -549,18 +575,6 @@
    "col": 0
   },
   {
-   "id": "tnw-orlando-health-artex-ai-attack-contained",
-   "cat": "tech",
-   "h": "Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'",
-   "src": "The Next Web",
-   "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
-   "t": "2026-12-26T17:11:00Z",
-   "tldr": "Orlando Health, which runs 28 hospitals, blames ARTEX, a free AI hacking tool, for an attack that took systems offline on Dec. 20, The Next Web reports. On Saturday it said it believes the incident is contained though systems aren't all back, and it hasn't said whether data was taken.",
-   "card": "Orlando Health blames AI hacking tool, says attack contained",
-   "added": "2026-12-26T17:15:43Z",
-   "col": 0
-  },
-  {
    "id": "op-azeem-azhar-12281816",
    "cat": "tech",
    "h": "Azeem Azhar: \ud83d\udd2e Solar after sunset",
@@ -607,56 +621,46 @@
  },
  "meter": {
   "level": 4,
-  "score": 66,
-  "delta": 10,
+  "score": 70,
+  "delta": 4,
   "moves": [
    {
-    "d": 22,
+    "d": 16,
+    "why": "ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY...",
+    "id": "sciam-langlands-anonymous-18m-lines"
+   },
+   {
+    "d": -4,
     "why": "HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google...",
     "id": "google-gemini4-code-stolen"
    },
    {
-    "d": -3,
+    "d": -2,
     "why": "Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HIS...",
     "id": "i24-idf-robotics-force-launch"
-   },
-   {
-    "d": -2,
-    "why": "China's MiniMax REBUILDS its cyber defences after its own tests sho...",
-    "id": "scmp-minimax-ai-breach-own-defences"
    }
   ],
   "contrib": {
-   "row-china-toymakers-debt-ai-compute": 0.3,
-   "tnw-claude-desktop-hidden-device-check": 0.4,
-   "variety-sony-pulls-ai-demon-slayer-movie": 0.8,
-   "fortune-science-chatbots-abandon-medical-advice": 1.6,
-   "fedreg-pentagon-delists-cxmt": 0.2,
-   "htg-declaude-researchers-accuse-anthropic": 0.1,
-   "bloomberg-tipsy-chat-companion-1b": 0.1,
-   "axios-claude-users-cancel-tracking-tool": 0.6,
-   "anthropic-device-test-disclosure": 0.1,
-   "unit42-digger-steals-claude-code-cursor-logins": 0.7,
-   "guardian-reed-uk-jobs-devoured-by-ai": 1.4,
-   "i24-idf-robotics-force-launch": 7.2,
-   "guardian-cuba-attack-ai-fake-videos": 2.7,
-   "wpm-wyoming-emergency-ai-cyberattacks": 6.5,
-   "notebookcheck-playstation-ai-training-no-opt-out": 3.4,
-   "scmp-minimax-ai-breach-own-defences": 6.5,
-   "google-gemini4-code-stolen": 21.9,
-   "nyt-musk-altman-zuckerberg-testify-congress": 1.4,
+   "row-china-toymakers-debt-ai-compute": 0.2,
+   "tnw-claude-desktop-hidden-device-check": 0.3,
+   "variety-sony-pulls-ai-demon-slayer-movie": 0.6,
+   "fortune-science-chatbots-abandon-medical-advice": 1.2,
+   "axios-claude-users-cancel-tracking-tool": 0.4,
+   "unit42-digger-steals-claude-code-cursor-logins": 0.5,
+   "guardian-reed-uk-jobs-devoured-by-ai": 0.9,
+   "i24-idf-robotics-force-launch": 5.5,
+   "guardian-cuba-attack-ai-fake-videos": 1.9,
+   "wpm-wyoming-emergency-ai-cyberattacks": 5.0,
+   "notebookcheck-playstation-ai-training-no-opt-out": 2.4,
+   "scmp-minimax-ai-breach-own-defences": 5.0,
+   "google-gemini4-code-stolen": 18.0,
+   "nyt-musk-altman-zuckerberg-testify-congress": 1.0,
+   "sciam-langlands-anonymous-18m-lines": 16.4,
+   "bloomberg-italy-drops-eu-ai-gigafactory-bid": 1.2,
    "ap-states-ai-catastrophe-laws-jan1": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-22T15:14:37Z",
-    "s": 72
-   },
-   {
-    "t": "2026-12-22T16:13:53Z",
-    "s": 67
-   },
    {
     "t": "2026-12-22T17:15:03Z",
     "s": 71
@@ -1324,23 +1328,19 @@
    {
     "t": "2026-12-29T15:14:00Z",
     "s": 66
+   },
+   {
+    "t": "2026-12-29T16:15:13Z",
+    "s": 70
    }
   ],
-  "at": "2026-12-29T15:14:00Z",
+  "at": "2026-12-29T16:15:13Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 17,
+   "delta": 23,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-22T15:14:37Z",
-     "s": 72
-    },
-    {
-     "t": "2026-12-22T16:13:53Z",
-     "s": 67
-    },
     {
      "t": "2026-12-22T17:15:03Z",
      "s": 71
@@ -2008,74 +2008,79 @@
     {
      "t": "2026-12-29T15:14:00Z",
      "s": 66
+    },
+    {
+     "t": "2026-12-29T16:15:13Z",
+     "s": 70
     }
    ],
    "drivers": [
     {
-     "d": 22,
+     "d": 18,
      "id": "google-gemini4-code-stolen",
      "text": "Hackers stole Gemini 4 code over Christmas, Google says"
     },
     {
-     "d": 7,
-     "id": "i24-idf-robotics-force-launch",
-     "text": "Israel's army gets a fourth branch: robots and AI"
+     "d": 16,
+     "id": "sciam-langlands-anonymous-18m-lines",
+     "text": "18 million lines of code claim a piece of math's grand theory"
     },
     {
-     "d": -12,
+     "d": -11,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-states-ai-catastrophe-laws-jan1": 0.1,
-   "axios-claude-users-cancel-tracking-tool": -0.3,
-   "fedreg-pentagon-delists-cxmt": -0.1,
-   "fortune-science-chatbots-abandon-medical-advice": -0.6,
-   "google-gemini4-code-stolen": 21.9,
-   "guardian-cuba-attack-ai-fake-videos": -1.5,
-   "guardian-reed-uk-jobs-devoured-by-ai": -0.7,
-   "i24-idf-robotics-force-launch": -2.7,
-   "notebookcheck-playstation-ai-training-no-opt-out": -1.9,
-   "nyt-musk-altman-zuckerberg-testify-congress": 1.4,
+   "anthropic-device-test-disclosure": -0.1,
+   "axios-claude-users-cancel-tracking-tool": -0.2,
+   "bloomberg-italy-drops-eu-ai-gigafactory-bid": 1.2,
+   "bloomberg-tipsy-chat-companion-1b": -0.1,
+   "fedreg-pentagon-delists-cxmt": -0.2,
+   "fortune-science-chatbots-abandon-medical-advice": -0.4,
+   "google-gemini4-code-stolen": -3.9,
+   "guardian-cuba-attack-ai-fake-videos": -0.8,
+   "guardian-reed-uk-jobs-devoured-by-ai": -0.5,
+   "htg-declaude-researchers-accuse-anthropic": -0.1,
+   "i24-idf-robotics-force-launch": -1.7,
+   "notebookcheck-playstation-ai-training-no-opt-out": -1.0,
+   "nyt-musk-altman-zuckerberg-testify-congress": -0.4,
    "row-china-toymakers-debt-ai-compute": -0.1,
-   "scmp-minimax-ai-breach-own-defences": -2.4,
-   "tnw-claude-desktop-hidden-device-check": -0.2,
-   "unit42-digger-steals-claude-code-cursor-logins": -0.3,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.3,
-   "wpm-wyoming-emergency-ai-cyberattacks": -2.4
+   "sciam-langlands-anonymous-18m-lines": 16.4,
+   "scmp-minimax-ai-breach-own-defences": -1.5,
+   "tnw-claude-desktop-hidden-device-check": -0.1,
+   "unit42-digger-steals-claude-code-cursor-logins": -0.2,
+   "variety-sony-pulls-ai-demon-slayer-movie": -0.2,
+   "wpm-wyoming-emergency-ai-cyberattacks": -1.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-device-test-disclosure": 0.1,
    "ap-states-ai-catastrophe-laws-jan1": -0.2,
-   "axios-claude-users-cancel-tracking-tool": 0.6,
-   "bbc-singapore-charges-megaspeed-first-country": -0.4,
-   "bloomberg-tipsy-chat-companion-1b": 0.1,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -2.1,
-   "deepmind-gemini-cryptanalysis-safeguards": -1.0,
-   "fedreg-pentagon-delists-cxmt": 0.2,
-   "fortune-science-chatbots-abandon-medical-advice": 1.6,
-   "ft-amazon-health-ai-duped-own-bugs": -1.1,
-   "ft-openai-rocky-road-ipo-revenue": -2.3,
-   "google-gemini4-code-stolen": 21.9,
-   "guardian-cuba-attack-ai-fake-videos": 2.7,
-   "guardian-reed-uk-jobs-devoured-by-ai": 1.4,
-   "htg-declaude-researchers-accuse-anthropic": 0.1,
-   "i24-idf-robotics-force-launch": 7.2,
+   "axios-claude-users-cancel-tracking-tool": 0.4,
+   "bbc-singapore-charges-megaspeed-first-country": -0.3,
+   "bloomberg-italy-drops-eu-ai-gigafactory-bid": 1.2,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -1.8,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.9,
+   "fortune-science-chatbots-abandon-medical-advice": 1.2,
+   "ft-amazon-health-ai-duped-own-bugs": -0.9,
+   "ft-openai-rocky-road-ipo-revenue": -1.9,
+   "google-gemini4-code-stolen": 18.0,
+   "guardian-cuba-attack-ai-fake-videos": 1.9,
+   "guardian-reed-uk-jobs-devoured-by-ai": 0.9,
+   "i24-idf-robotics-force-launch": 5.5,
    "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.1,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.3,
-   "nbc-trump-wont-sign-chip-export-bill": -1.1,
-   "notebookcheck-playstation-ai-training-no-opt-out": 3.4,
-   "nyt-musk-altman-zuckerberg-testify-congress": 1.4,
-   "row-china-toymakers-debt-ai-compute": -6.9,
-   "scmp-china-firms-unplug-internet-ai-hacks": -1.7,
-   "scmp-minimax-ai-breach-own-defences": 6.5,
-   "tnw-claude-desktop-hidden-device-check": -9.8,
-   "unit42-digger-steals-claude-code-cursor-logins": 0.7,
-   "variety-sony-pulls-ai-demon-slayer-movie": 0.8,
-   "wpm-wyoming-emergency-ai-cyberattacks": 6.5
+   "nbc-trump-wont-sign-chip-export-bill": -1.0,
+   "notebookcheck-playstation-ai-training-no-opt-out": 2.4,
+   "nyt-musk-altman-zuckerberg-testify-congress": 1.0,
+   "row-china-toymakers-debt-ai-compute": -6.4,
+   "sciam-langlands-anonymous-18m-lines": 16.4,
+   "scmp-china-firms-unplug-internet-ai-hacks": -1.4,
+   "scmp-minimax-ai-breach-own-defences": 5.0,
+   "tnw-claude-desktop-hidden-device-check": -9.1,
+   "unit42-digger-steals-claude-code-cursor-logins": 0.5,
+   "variety-sony-pulls-ai-demon-slayer-movie": 0.6,
+   "wpm-wyoming-emergency-ai-cyberattacks": 5.0
   }
  },
  "state": {
@@ -2112,51 +2117,51 @@
    ]
   },
   "stocks": {
-   "asOf": "16:00 ET",
-   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
+   "asOf": "10:16 ET",
+   "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 141.57,
-     "chg": -0.2
+     "price": 142.04,
+     "chg": 0.13
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 157.15,
-     "chg": 1.94
+     "price": 157.27,
+     "chg": 2.02
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 122.38,
-     "chg": -1.74
+     "price": 123.11,
+     "chg": -1.16
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 58.24,
-     "chg": 0.78
+     "price": 58.55,
+     "chg": 1.31
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 93.19,
-     "chg": -0.71
+     "price": 93.61,
+     "chg": -0.27
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 208.43,
-     "chg": 0.78
+     "price": 208.37,
+     "chg": 0.75
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 25043.1,
-     "chg": -0.19
+     "price": 25073.07,
+     "chg": -0.07
     }
    ]
   },
@@ -2226,21 +2231,21 @@
    ]
   },
   "crypto": {
-   "asOf": "10:15 ET",
+   "asOf": "10:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48190.0,
-     "chg": -0.77
+     "price": 48200.0,
+     "chg": -0.66
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1544.2,
-     "chg": 0.27
+     "price": 1544.51,
+     "chg": 0.33
     }
    ]
   },
@@ -2348,7 +2353,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "10:15 ET",
+   "asOf": "10:16 ET",
    "items": [
     {
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
@@ -2394,5 +2399,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-29T16:18:00Z"
+ "next": "2026-12-29T17:18:00Z"
 }
