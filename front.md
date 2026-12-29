@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 22:14 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -52,8 +52,6 @@ Updated Monday, December 28, 2026, 22:14 ET. Every headline links to the origina
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
 - ['They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) (Futurism)
 - [Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745) (Gizmodo)
-- ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
-- [A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...](https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village) (AP via The Korea Times)
 
 ## Quote of the Day
 
@@ -62,15 +60,15 @@ Updated Monday, December 28, 2026, 22:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **54/100, Uncanny (level 3 of 5), up 11 in 24 hours.**
+How Sci-Fi is Today? **46/100, Uncanny (level 3 of 5), up 7 in 24 hours.**
 
 What moved it:
 
-- Pentagon drops China's CXMT from its military blacklist (+11)
+- China's first sweeping AI law goes to lawmakers (+9)
 - Push back hard enough and chatbots drop 'go to the ER' (+8)
-- Older stories cooling off (-8)
+- Older stories cooling off (-10)
 
-Last 24 hours: 43 at 22:14 ET, 34 at 01:13 ET, 38 at 04:14 ET, 42 at 07:14 ET, 49 at 10:16 ET, 42 at 13:15 ET, 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET.
+Last 24 hours: 39 at 23:14 ET, 38 at 02:13 ET, 41 at 05:13 ET, 39 at 08:13 ET, 47 at 11:13 ET, 39 at 14:14 ET, 46 at 17:13 ET, 54 at 20:17 ET, 46 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
