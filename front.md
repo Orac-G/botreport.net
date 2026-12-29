@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 29, 2026, 12:13 ET. Every headline links to the origin
 
 ## Top stories
 
+- ['WE'RE SORRY,' says an Anthropic staffer as it SCRAPS Claude's hidden DEVICE CHECK...](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/) (CyberScoop)
 - [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
 - [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
 - [Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says](https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea) (i24NEWS)
-- [Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOYER-MANAGED PCs, it now DISCLOSES](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Anthropic)
 
 ## All stories (newest first)
 
+- [Hegseth's $11.7 BILLION drone 'ELITE EIGHT' has one problem: Congress HASN'T APPROVED THE MONEY](https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/) (Fortune)
 - [One of Ukraine's DRONE PIONEERS warns AI could make weapons UNCONTROLLABLE in war, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war) (Bloomberg)
 - [A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says](https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack) (The Guardian)
 - [Italy PULLS OUT of the race for an EU AI GIGAFACTORY... not sure there's the DEMAND, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns) (Bloomberg)
@@ -54,8 +55,6 @@ Updated Tuesday, December 29, 2026, 12:13 ET. Every headline links to the origin
 - [Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built to 'KEEP US AROUND'](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111) (ABC News)
 - [Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... Gemini will REFUSE to help](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Google DeepMind · Company claim)
 - [A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI](https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny) (FOX 11 Los Angeles · Not yet verified)
-- ['NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models) (SCMP)
-- [Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin) (Bloomberg)
 
 ## Quote of the Day
 
@@ -64,15 +63,15 @@ Updated Tuesday, December 29, 2026, 12:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **72/100, Surreal (level 4 of 5), up 27 in 24 hours.**
+How Sci-Fi is Today? **68/100, Surreal (level 4 of 5), up 26 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+16)
-- 18 million lines of code claim a piece of math's grand theory (+14)
-- Older stories cooling off (-3)
+- 18 million lines of code claim a piece of math's grand theory (+15)
+- Hackers stole Gemini 4 code over Christmas, Google says (+12)
+- Older stories cooling off (-1)
 
-Last 24 hours: 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET, 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET, 72 at 12:13 ET.
+Last 24 hours: 42 at 13:15 ET, 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET, 40 at 01:13 ET, 37 at 04:13 ET, 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

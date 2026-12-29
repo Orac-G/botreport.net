@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:13:56Z",
+ "updated": "2026-12-29T18:14:10Z",
  "stories": [
   {
    "id": "bloomberg-ukraine-drone-commander-ai-uncontrollable",
@@ -12,6 +12,40 @@
    "col": 0,
    "card": "Ukraine drone pioneer: AI could make weapons uncontrollable",
    "added": "2026-12-29T17:15:20Z"
+  },
+  {
+   "id": "cyberscoop-anthropic-sorry-scraps-device-check",
+   "cat": "tech",
+   "h": "'WE'RE SORRY,' says an Anthropic staffer as it SCRAPS Claude's hidden DEVICE CHECK...",
+   "src": "CyberScoop",
+   "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+   "t": "2026-12-29T18:11:00Z",
+   "group": "claude-device-check",
+   "top": true,
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=51097445",
+    "comments": 722
+   },
+   "tldr": "Anthropic has ended a 'system fingerprinting' anti-fraud test in its Claude apps and is deleting the data, CyberScoop reports; Anthropic's Addy Osmani said on X: \"we're sorry.\" Anthropic says the test ran on fewer than 10% of consumer accounts and that its phone apps had similar code, now turned off.",
+   "added": "2026-12-29T18:14:25Z"
+  },
+  {
+   "id": "fortune-hegseth-elite-eight-drones-unfunded",
+   "cat": "military",
+   "h": "Hegseth's $11.7 BILLION drone 'ELITE EIGHT' has one problem: Congress HASN'T APPROVED THE MONEY",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/",
+   "t": "2026-12-29T18:11:00Z",
+   "img": {
+    "src": "img/pete-hegseth.jpg",
+    "alt": "Pete Hegseth's official portrait as Defense Secretary (2025)",
+    "credit": "U.S. Department of Defense / Public domain",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait.jpg"
+   },
+   "tldr": "Fortune reports that Defense Secretary Pete Hegseth's $11.7 billion expansion of the Drone Dominance program into eight product lines lacks congressional funding, with a stopgap measure blocking new programs until March 19. Nearly all of a $54.6 billion fiscal 2027 request for autonomous warfare depends on a reconciliation bill.",
+   "col": 0,
+   "card": "Hegseth's $11.7B drone plan has no money from Congress yet",
+   "added": "2026-12-29T18:14:25Z"
   },
   {
    "id": "guardian-ai-heart-inflammation-ct-scan",
@@ -63,7 +97,7 @@
    "sub": "Google says an attacker broke into a standalone cloud testing environment on Dec. 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, two widely available models. It reports no sign of tampering, insider involvement or access to customer, user or training data, and is working with law enforcement to identify the attacker. Alphabet filed it with the SEC as a cybersecurity incident.",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51104011",
-    "comments": 408
+    "comments": 513
    },
    "tldr": "Google says an attacker used a vulnerability involving an employee credential to copy code from two Gemini 4 models, Hydrogen and Carbon, from a cloud testing environment on Dec. 24 and 25. It says it saw no access to customer, user or training data and is working with law enforcement.",
    "img": {
@@ -188,23 +222,6 @@
    "col": 2,
    "card": "Fake download sites steal Claude Code logins, Unit 42 says",
    "added": "2026-12-29T07:18:55Z"
-  },
-  {
-   "id": "anthropic-device-test-disclosure",
-   "cat": "tech",
-   "h": "Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOYER-MANAGED PCs, it now DISCLOSES",
-   "src": "Anthropic",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "t": "2026-12-29T03:11:00Z",
-   "group": "claude-device-check",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=51097445",
-    "comments": 704
-   },
-   "tldr": "Anthropic says its Claude Desktop fraud test ran December 15 to 27 on fewer than 10% of consumer accounts, collecting hardware details, VPN use, antivirus status and whether a PC was employer- or school-managed. It says it read no chats and is deleting the data.",
-   "card": "Anthropic: its hidden Claude test logged VPNs and antivirus",
-   "added": "2026-12-29T03:14:46Z",
-   "top": true
   },
   {
    "id": "bloomberg-tipsy-chat-companion-1b",
@@ -365,12 +382,6 @@
    "tldr": "Microsoft CEO Satya Nadella wrote in an online essay that the AI era could resemble the Renaissance, great achievements amid plagues and wars, and wondered whether AI will leave people better off, Fortune reports. He said models and agents should be treated as insider risks.",
    "col": 0,
    "card": "Nadella: the AI age may be a Renaissance, plagues and wars too",
-   "img": {
-    "src": "img/satya-nadella.jpg",
-    "alt": "Microsoft CEO Satya Nadella",
-    "credit": "Brian Smale and Microsoft / CC BY-SA 4.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:MS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg"
-   },
    "added": "2026-12-28T17:14:44Z"
   },
   {
@@ -553,31 +564,6 @@
    "added": "2026-12-27T12:15:50Z"
   },
   {
-   "id": "scmp-no-claude-licence-ant-group",
-   "cat": "business",
-   "h": "'NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...",
-   "src": "SCMP",
-   "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-   "t": "2026-12-27T09:11:00Z",
-   "tldr": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic's access to and use of their software, AI models and online content, the South China Morning Post reports.",
-   "card": "'No Claude': Chinese developers, Ant team too, bar Anthropic",
-   "added": "2026-12-27T09:13:21Z",
-   "col": 0
-  },
-  {
-   "id": "bloomberg-caixin-china-payment-accounts-ai-hack",
-   "cat": "tech",
-   "h": "Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
-   "t": "2026-12-27T04:11:00Z",
-   "tldr": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China in Christmas Eve cyberattacks, with one company losing several million yuan, Bloomberg reports, citing Caixin.",
-   "col": 0,
-   "card": "AI-armed hackers hit 50+ Chinese payment firms, Caixin says",
-   "added": "2026-12-27T04:14:15Z",
-   "group": "china-payment-ai-hacks"
-  },
-  {
    "id": "op-azeem-azhar-12281816",
    "cat": "tech",
    "h": "Azeem Azhar: \ud83d\udd2e Solar after sunset",
@@ -624,55 +610,49 @@
  },
  "meter": {
   "level": 4,
-  "score": 72,
-  "delta": 2,
+  "score": 68,
+  "delta": -4,
   "moves": [
    {
-    "d": 6,
-    "why": "One of Ukraine's DRONE PIONEERS warns AI could make weapons UNCONTR...",
-    "id": "bloomberg-ukraine-drone-commander-ai-uncontrollable"
+    "d": -4,
+    "why": "HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google...",
+    "id": "google-gemini4-code-stolen"
    },
    {
-    "d": 4,
-    "why": "A simple AI tool spots HIDDEN HEART INFLAMMATION years before it ca...",
-    "id": "guardian-ai-heart-inflammation-ct-scan"
+    "d": 1,
+    "why": "Hegseth's $11.7 BILLION drone 'ELITE EIGHT' has one problem: Congre...",
+    "id": "fortune-hegseth-elite-eight-drones-unfunded"
    },
    {
-    "d": -2,
-    "why": "ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY...",
-    "id": "sciam-langlands-anonymous-18m-lines"
+    "d": -1,
+    "why": "'WE'RE SORRY,' says an Anthropic staffer as it SCRAPS Claude's hidd...",
+    "id": "cyberscoop-anthropic-sorry-scraps-device-check"
    }
   ],
   "contrib": {
    "tnw-claude-desktop-hidden-device-check": 0.3,
    "variety-sony-pulls-ai-demon-slayer-movie": 0.5,
    "fortune-science-chatbots-abandon-medical-advice": 1.1,
-   "axios-claude-users-cancel-tracking-tool": 0.3,
-   "unit42-digger-steals-claude-code-cursor-logins": 0.4,
-   "guardian-reed-uk-jobs-devoured-by-ai": 0.7,
-   "i24-idf-robotics-force-launch": 4.7,
-   "guardian-cuba-attack-ai-fake-videos": 1.4,
-   "wpm-wyoming-emergency-ai-cyberattacks": 4.2,
-   "notebookcheck-playstation-ai-training-no-opt-out": 1.8,
-   "scmp-minimax-ai-breach-own-defences": 4.2,
-   "google-gemini4-code-stolen": 16.3,
-   "nyt-musk-altman-zuckerberg-testify-congress": 0.8,
-   "sciam-langlands-anonymous-18m-lines": 14.5,
+   "unit42-digger-steals-claude-code-cursor-logins": 0.3,
+   "guardian-reed-uk-jobs-devoured-by-ai": 0.6,
+   "cyberscoop-anthropic-sorry-scraps-device-check": -0.7,
+   "axios-claude-users-cancel-tracking-tool": 0.1,
+   "i24-idf-robotics-force-launch": 4.8,
+   "guardian-cuba-attack-ai-fake-videos": 1.3,
+   "wpm-wyoming-emergency-ai-cyberattacks": 4.3,
+   "notebookcheck-playstation-ai-training-no-opt-out": 1.6,
+   "scmp-minimax-ai-breach-own-defences": 4.3,
+   "google-gemini4-code-stolen": 12.2,
+   "nyt-musk-altman-zuckerberg-testify-congress": 0.7,
+   "sciam-langlands-anonymous-18m-lines": 15.2,
    "bloomberg-italy-drops-eu-ai-gigafactory-bid": 0.9,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 6.0,
-   "guardian-ai-heart-inflammation-ct-scan": 3.6,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 6.1,
+   "guardian-ai-heart-inflammation-ct-scan": 3.2,
+   "fortune-hegseth-elite-eight-drones-unfunded": 1.4,
    "ap-states-ai-catastrophe-laws-jan1": -0.1
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-22T17:15:03Z",
-    "s": 71
-   },
-   {
-    "t": "2026-12-22T18:14:10Z",
-    "s": 71
-   },
    {
     "t": "2026-12-22T19:16:48Z",
     "s": 74
@@ -1340,23 +1320,19 @@
    {
     "t": "2026-12-29T17:13:56Z",
     "s": 72
+   },
+   {
+    "t": "2026-12-29T18:14:10Z",
+    "s": 68
    }
   ],
-  "at": "2026-12-29T17:13:56Z",
+  "at": "2026-12-29T18:14:10Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 27,
+   "delta": 26,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-22T17:15:03Z",
-     "s": 71
-    },
-    {
-     "t": "2026-12-22T18:14:10Z",
-     "s": 71
-    },
     {
      "t": "2026-12-22T19:16:48Z",
      "s": 74
@@ -2024,77 +2000,78 @@
     {
      "t": "2026-12-29T17:13:56Z",
      "s": 72
+    },
+    {
+     "t": "2026-12-29T18:14:10Z",
+     "s": 68
     }
    ],
    "drivers": [
     {
-     "d": 16,
-     "id": "google-gemini4-code-stolen",
-     "text": "Hackers stole Gemini 4 code over Christmas, Google says"
-    },
-    {
-     "d": 14,
+     "d": 15,
      "id": "sciam-langlands-anonymous-18m-lines",
      "text": "18 million lines of code claim a piece of math's grand theory"
     },
     {
-     "d": -3,
+     "d": 12,
+     "id": "google-gemini4-code-stolen",
+     "text": "Hackers stole Gemini 4 code over Christmas, Google says"
+    },
+    {
+     "d": -1,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-states-ai-catastrophe-laws-jan1": 0.1,
-   "axios-claude-users-cancel-tracking-tool": -0.1,
-   "bloomberg-italy-drops-eu-ai-gigafactory-bid": -0.3,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 6.0,
-   "fortune-science-chatbots-abandon-medical-advice": -0.1,
-   "google-gemini4-code-stolen": -1.7,
-   "guardian-ai-heart-inflammation-ct-scan": 3.6,
-   "guardian-cuba-attack-ai-fake-videos": -0.5,
-   "guardian-reed-uk-jobs-devoured-by-ai": -0.2,
-   "i24-idf-robotics-force-launch": -0.8,
-   "notebookcheck-playstation-ai-training-no-opt-out": -0.6,
-   "nyt-musk-altman-zuckerberg-testify-congress": -0.2,
-   "row-china-toymakers-debt-ai-compute": -0.2,
-   "sciam-langlands-anonymous-18m-lines": -1.9,
-   "scmp-minimax-ai-breach-own-defences": -0.8,
+   "axios-claude-users-cancel-tracking-tool": -0.2,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 0.1,
+   "cyberscoop-anthropic-sorry-scraps-device-check": -0.7,
+   "fortune-hegseth-elite-eight-drones-unfunded": 1.4,
+   "google-gemini4-code-stolen": -4.1,
+   "guardian-ai-heart-inflammation-ct-scan": -0.4,
+   "guardian-cuba-attack-ai-fake-videos": -0.1,
+   "guardian-reed-uk-jobs-devoured-by-ai": -0.1,
+   "i24-idf-robotics-force-launch": 0.1,
+   "notebookcheck-playstation-ai-training-no-opt-out": -0.2,
+   "nyt-musk-altman-zuckerberg-testify-congress": -0.1,
+   "sciam-langlands-anonymous-18m-lines": 0.7,
+   "scmp-minimax-ai-breach-own-defences": 0.1,
    "unit42-digger-steals-claude-code-cursor-logins": -0.1,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.1,
-   "wpm-wyoming-emergency-ai-cyberattacks": -0.8
+   "wpm-wyoming-emergency-ai-cyberattacks": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
    "ap-states-ai-catastrophe-laws-jan1": -0.1,
-   "axios-claude-users-cancel-tracking-tool": 0.3,
-   "bbc-singapore-charges-megaspeed-first-country": -0.3,
+   "axios-claude-users-cancel-tracking-tool": 0.1,
    "bloomberg-italy-drops-eu-ai-gigafactory-bid": 0.9,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 6.0,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -1.3,
-   "deepmind-gemini-cryptanalysis-safeguards": -0.8,
-   "fortune-nadella-renaissance-plagues-wars": -6.7,
-   "fortune-sanders-altman-doomsday-prep": -2.2,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 6.1,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -1.1,
+   "cyberscoop-anthropic-sorry-scraps-device-check": -0.7,
+   "deepmind-gemini-cryptanalysis-safeguards": -0.7,
+   "fortune-hegseth-elite-eight-drones-unfunded": 1.4,
+   "fortune-nadella-renaissance-plagues-wars": -5.5,
+   "fortune-sanders-altman-doomsday-prep": -1.8,
    "fortune-science-chatbots-abandon-medical-advice": 1.1,
-   "ft-amazon-health-ai-duped-own-bugs": -0.7,
-   "ft-openai-rocky-road-ipo-revenue": -1.4,
-   "google-gemini4-code-stolen": 16.3,
-   "guardian-ai-heart-inflammation-ct-scan": 3.6,
-   "guardian-cuba-attack-ai-fake-videos": 1.4,
-   "guardian-reed-uk-jobs-devoured-by-ai": 0.7,
-   "i24-idf-robotics-force-launch": 4.7,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.1,
-   "nbc-trump-wont-sign-chip-export-bill": -0.9,
-   "notebookcheck-playstation-ai-training-no-opt-out": 1.8,
-   "nyt-musk-altman-zuckerberg-testify-congress": 0.8,
-   "row-china-toymakers-debt-ai-compute": -5.6,
-   "sciam-langlands-anonymous-18m-lines": 14.5,
-   "scmp-china-firms-unplug-internet-ai-hacks": -1.1,
-   "scmp-minimax-ai-breach-own-defences": 4.2,
-   "tnw-claude-desktop-hidden-device-check": -7.6,
-   "unit42-digger-steals-claude-code-cursor-logins": 0.4,
+   "ft-amazon-health-ai-duped-own-bugs": -0.5,
+   "ft-openai-rocky-road-ipo-revenue": -1.2,
+   "google-gemini4-code-stolen": 12.2,
+   "guardian-ai-heart-inflammation-ct-scan": 3.2,
+   "guardian-cuba-attack-ai-fake-videos": 1.3,
+   "guardian-reed-uk-jobs-devoured-by-ai": 0.6,
+   "i24-idf-robotics-force-launch": 4.8,
+   "nbc-trump-wont-sign-chip-export-bill": -0.8,
+   "notebookcheck-playstation-ai-training-no-opt-out": 1.6,
+   "nyt-musk-altman-zuckerberg-testify-congress": 0.7,
+   "row-china-toymakers-debt-ai-compute": -5.2,
+   "sciam-langlands-anonymous-18m-lines": 15.2,
+   "scmp-china-firms-unplug-internet-ai-hacks": -0.9,
+   "scmp-minimax-ai-breach-own-defences": 4.3,
+   "tnw-claude-desktop-hidden-device-check": -7.1,
+   "unit42-digger-steals-claude-code-cursor-logins": 0.3,
    "variety-sony-pulls-ai-demon-slayer-movie": 0.5,
-   "wpm-wyoming-emergency-ai-cyberattacks": 4.2
+   "wpm-wyoming-emergency-ai-cyberattacks": 4.3
   }
  },
  "state": {
@@ -2131,50 +2108,50 @@
    ]
   },
   "stocks": {
-   "asOf": "12:15 ET",
+   "asOf": "12:16 ET",
    "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 140.1,
-     "chg": -1.24
+     "price": 140.12,
+     "chg": -1.22
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 155.49,
-     "chg": 0.86
+     "price": 155.52,
+     "chg": 0.88
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 120.47,
-     "chg": -3.28
+     "price": 120.5,
+     "chg": -3.25
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 56.95,
-     "chg": -1.45
+     "price": 57.0,
+     "chg": -1.37
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 91.92,
-     "chg": -2.07
+     "price": 91.95,
+     "chg": -2.03
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 208.04,
-     "chg": 0.59
+     "price": 208.06,
+     "chg": 0.6
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24984.15,
+     "price": 24985.72,
      "chg": -0.42
     }
    ]
@@ -2367,7 +2344,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:15 ET",
+   "asOf": "12:16 ET",
    "items": [
     {
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
@@ -2413,5 +2390,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-29T18:18:00Z"
+ "next": "2026-12-29T19:18:00Z"
 }
