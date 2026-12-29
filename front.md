@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 07:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Tuesday, December 29, 2026, 06:13 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says](https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea) (i24NEWS)
 - [Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOYER-MANAGED PCs, it now DISCLOSES](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Anthropic)
 - [Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST](https://www.federalregister.gov/d/2026-26493) (Federal Register)
 - [Push back, and chatbots CAVE: in ALL 84 EMERGENCIES they dropped 'go to the hospital', a study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
-- [Sanders asks why ALTMAN and fellow billionaires are 'PREPARING FOR DOOMSDAY'...](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/) (Fortune)
 
 ## All stories (newest first)
 
@@ -28,6 +28,7 @@ Updated Tuesday, December 29, 2026, 06:13 ET. Every headline links to the origin
 - [Sony PULLS a fan's 103-MINUTE AI 'Demon Slayer' movie... made in FIVE DAYS for about $2,000, its maker says](https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/) (Variety)
 - [From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS](https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states) (AP via PBS NewsHour)
 - [Azeem Azhar: 🔮 Solar after sunset](https://www.exponentialview.co/p/solar-after-sunset) (Exponential View · Opinion)
+- [Sanders asks why ALTMAN and fellow billionaires are 'PREPARING FOR DOOMSDAY'...](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/) (Fortune)
 - [Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLAGUES and BLOODY WARS](https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/) (Fortune)
 - [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
 - [Gary Marcus: Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) (Marcus on AI · Opinion)
@@ -52,8 +53,6 @@ Updated Tuesday, December 29, 2026, 06:13 ET. Every headline links to the origin
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
 - [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
-- ['They are WASTING EVERYONE'S TIME': Harvard and Stanford scientists find 'critical' errors in Claude's biology conjectures](https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings) (Futurism)
-- [Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745) (Gizmodo)
 
 ## Quote of the Day
 
@@ -62,15 +61,15 @@ Updated Tuesday, December 29, 2026, 06:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **38/100, Curious (level 2 of 5), down 7 in 24 hours.**
+How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- China's first sweeping AI law goes to lawmakers (+9)
-- Reed's boss: AI is 'devouring' UK jobs, graduate ads down ~80% (+5)
-- Older stories cooling off (-21)
+- Israel's army gets a fourth branch: robots and AI (+15)
+- Reed's boss: AI is 'devouring' UK jobs, graduate ads down ~80% (+4)
+- Older stories cooling off (-20)
 
-Last 24 hours: 45 at 06:14 ET, 50 at 09:16 ET, 45 at 12:13 ET, 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET, 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET.
+Last 24 hours: 49 at 10:16 ET, 42 at 13:15 ET, 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET, 40 at 01:13 ET, 37 at 04:13 ET, 41 at 07:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
