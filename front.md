@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 07:16 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 29, 2026, 07:16 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [A BARRAGE of AI VIDEOS falsely shows Cubans CELEBRATING the US attack, experts say...](https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba) (The Guardian)
 - [Claude users are CANCELING IN FURY over Anthropic's HIDDEN TRACKING TOOL, Axios reports](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
 - [UK jobs being 'DEVOURED' by AI, says the boss of recruiter Reed... graduate ads down nearly 80%](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) (The Guardian)
 - [FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code and Cursor logins, Unit 42 says](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) (Unit 42 (Palo Alto Networks))
@@ -61,15 +62,15 @@ Updated Tuesday, December 29, 2026, 07:16 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), down 1 in 24 hours.**
+How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Israel's army gets a fourth branch: robots and AI (+15)
-- Reed's boss: AI is 'devouring' UK jobs, graduate ads down ~80% (+4)
-- Older stories cooling off (-20)
+- Israel's army gets a fourth branch: robots and AI (+14)
+- AI videos falsely show Cubans celebrating the US attack (+6)
+- Older stories cooling off (-17)
 
-Last 24 hours: 49 at 10:16 ET, 42 at 13:15 ET, 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET, 40 at 01:13 ET, 37 at 04:13 ET, 41 at 07:16 ET.
+Last 24 hours: 47 at 11:13 ET, 39 at 14:14 ET, 46 at 17:13 ET, 54 at 20:17 ET, 46 at 23:13 ET, 42 at 02:13 ET, 40 at 05:13 ET, 42 at 08:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
