@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 29, 2026, 13:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Gary Marcus: Is Scott Aaronson a “raging doofus”?](https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus) (Marcus on AI · Opinion)
 - [Hegseth's $11.7 BILLION drone 'ELITE EIGHT' has one problem: Congress HASN'T APPROVED THE MONEY](https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/) (Fortune)
 - [One of Ukraine's DRONE PIONEERS warns AI could make weapons UNCONTROLLABLE in war, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war) (Bloomberg)
 - [A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says](https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack) (The Guardian)
@@ -38,7 +39,6 @@ Updated Tuesday, December 29, 2026, 13:14 ET. Every headline links to the origin
 - [CHINA'S first SWEEPING AI LAW goes to lawmakers... 81 ARTICLES, and LIABILITY for firms that fail their safety duties](https://english.news.cn/20261228/29c00ff8e5164db5a8206b3dddacbcd9/c.html) (Xinhua)
 - [Sony PULLS a fan's 103-MINUTE AI 'Demon Slayer' movie... made in FIVE DAYS for about $2,000, its maker says](https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/) (Variety)
 - [From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS](https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states) (AP via PBS NewsHour)
-- [Azeem Azhar: 🔮 Solar after sunset](https://www.exponentialview.co/p/solar-after-sunset) (Exponential View · Opinion)
 - [Sanders asks why ALTMAN and fellow billionaires are 'PREPARING FOR DOOMSDAY'...](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/) (Fortune)
 - [Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLAGUES and BLOODY WARS](https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/) (Fortune)
 - [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
@@ -58,20 +58,20 @@ Updated Tuesday, December 29, 2026, 13:14 ET. Every headline links to the origin
 
 ## Quote of the Day
 
-> “Why are Altman and other billionaires preparing for doomsday? What do they know that we don't know?”
-> — Sen. Bernie Sanders, on X, citing the guns, gold and gas masks OpenAI's Sam Altman once described keeping for disaster ([source](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/))
+> “This system fingerprinting check in the Claude apps is something we should have been way more transparent about”
+> — Addy Osmani, a member of Anthropic's technical staff, apologising on X as Anthropic scrapped Claude's hidden device check ([source](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **68/100, Surreal (level 4 of 5), up 26 in 24 hours.**
+How Sci-Fi is Today? **63/100, Surreal (level 4 of 5), up 24 in 24 hours.**
 
 What moved it:
 
-- 18 million lines of code claim a piece of math's grand theory (+15)
-- Hackers stole Gemini 4 code over Christmas, Google says (+12)
-- Older stories cooling off (-1)
+- Hackers stole Gemini 4 code over Christmas, Google says (+13)
+- 18 million lines of code claim a piece of math's grand theory (+10)
+- Everything else (+1)
 
-Last 24 hours: 42 at 13:15 ET, 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET, 40 at 01:13 ET, 37 at 04:13 ET, 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET.
+Last 24 hours: 46 at 17:13 ET, 54 at 20:17 ET, 46 at 23:13 ET, 42 at 02:13 ET, 40 at 05:13 ET, 42 at 08:13 ET, 70 at 11:15 ET, 63 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
