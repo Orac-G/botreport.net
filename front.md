@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google says... via an EMPLOYEE CREDENTIAL: Google says an attacker broke into a standalone cloud testing environment on Dec. 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, two widely available models. It reports no sign of tampering, insider involvement or access to customer, user or training data, and is working with law enforcement to identify the attacker. Alphabet filed it with the SEC as a cybersecurity incident.](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (Google)
+- [HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google says... via an EMPLOYEE CREDENTIAL: Google says an attacker broke into a standalone cloud testing environment on Dec. 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, two widely available models. It reports no sign of tampering, insider involvement or access to customer, user or training data, and is working with law enforcement to identify the attacker. Alphabet filed it with the SEC as a cybersecurity incident. Decrypt, citing the Financial Times, reports that the FBI is investigating; the FBI says it neither confirms nor denies investigations.](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (Google)
 
 ## Top stories
 
@@ -53,8 +53,6 @@ Updated Tuesday, December 29, 2026, 15:13 ET. Every headline links to the origin
 - [Trump REFUSES to sign the AI CHIP curbs... lets them become LAW anyway, and says China's farm deal is 'DEAD'](https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142) (NBC News)
 - [France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its SANDBOXES, AFP says](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says) (Bloomberg)
 - [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
-- [Hinton warns of a 'VERY BLEAK FUTURE'... says AI isn't being built to 'KEEP US AROUND'](https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111) (ABC News)
-- [Google: AI is 'RAPIDLY ACCELERATING' the risk of BREAKING ENCRYPTION... Gemini will REFUSE to help](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Google DeepMind · Company claim)
 
 ## Quote of the Day
 
@@ -63,15 +61,15 @@ Updated Tuesday, December 29, 2026, 15:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **62/100, Surreal (level 4 of 5), up 18 in 24 hours.**
+How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), up 10 in 24 hours.**
 
 What moved it:
 
 - Hackers stole Gemini 4 code over Christmas, Google says (+13)
-- 18 million lines of code claim a piece of math's grand theory (+9)
-- Older stories cooling off (-4)
+- 18 million lines of code claim a piece of math's grand theory (+8)
+- Older stories cooling off (-11)
 
-Last 24 hours: 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET, 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET, 72 at 12:13 ET, 62 at 15:13 ET.
+Last 24 hours: 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET, 40 at 01:13 ET, 37 at 04:13 ET, 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET, 59 at 16:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
