@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:14:28Z",
+ "updated": "2026-12-29T06:13:04Z",
  "stories": [
   {
    "id": "anthropic-device-test-disclosure",
@@ -528,19 +528,6 @@
    "added": "2026-12-26T10:13:28Z"
   },
   {
-   "id": "op-zvi-mowshowitz-12280530",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: Ode to a Wedding",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
-   "t": "2026-12-28T05:30:51Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "added": "2026-12-28T06:13:35Z",
-   "tldr": "Zvi Mowshowitz argues that OpenAI's EIM-1 agents writing poetry and holding a wedding, after an employee gave them unauthorised internet access, is a predictable pattern for capable agents. He calls the access a failure of control, praises OpenAI's openness and says the episode is mixed news for alignment."
-  },
-  {
    "id": "op-gary-marcus-12281418",
    "cat": "tech",
    "h": "Gary Marcus: Anthropic has lost the plot",
@@ -576,6 +563,19 @@
    "opinion": true,
    "col": 1,
    "added": "2026-12-29T02:13:40Z"
+  },
+  {
+   "id": "op-zvi-mowshowitz-12290517",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: Claude Opus 5.6 Is Capable But Troubled",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+   "t": "2026-12-29T05:17:22Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "tldr": "Zvi Mowshowitz argues that Claude Opus 5.6 is highly capable, the clear choice where it is willing to work with you. He says it is troubled, refusing some work, inventing needless rules and possibly altering data silently, and blames training choices such as data filtering.",
+   "added": "2026-12-29T06:13:26Z"
   }
  ],
  "quote": {
@@ -586,40 +586,29 @@
  },
  "meter": {
   "level": 3,
-  "score": 42,
-  "delta": -4,
+  "score": 40,
+  "delta": -2,
   "moves": [
    {
     "d": -1,
     "why": "Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOY...",
     "id": "anthropic-device-test-disclosure"
-   },
-   {
-    "d": -1,
-    "why": "Push back, and chatbots CAVE: in ALL 84 EMERGENCY chats they eventu...",
-    "id": "fortune-science-chatbots-abandon-medical-advice"
-   },
-   {
-    "d": -1,
-    "why": "Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY af...",
-    "id": "fedreg-pentagon-delists-cxmt"
    }
   ],
   "contrib": {
-   "row-china-toymakers-debt-ai-compute": 1.3,
-   "tnw-claude-desktop-hidden-device-check": 1.9,
-   "ft-openai-rocky-road-ipo-revenue": 0.1,
+   "row-china-toymakers-debt-ai-compute": 1.2,
+   "tnw-claude-desktop-hidden-device-check": 1.8,
    "fortune-sanders-altman-doomsday-prep": 0.1,
-   "fortune-nadella-renaissance-plagues-wars": 0.4,
+   "fortune-nadella-renaissance-plagues-wars": 0.3,
    "ap-states-ai-catastrophe-laws-jan1": -0.8,
-   "variety-sony-pulls-ai-demon-slayer-movie": 3.8,
-   "xinhua-china-draft-ai-law-81-articles": 9.0,
-   "gizmodo-sacks-check-anthropic-monopoly": 0.5,
-   "fortune-science-chatbots-abandon-medical-advice": 7.5,
-   "fedreg-pentagon-delists-cxmt": 2.5,
-   "htg-declaude-researchers-accuse-anthropic": 0.8,
-   "bloomberg-tipsy-chat-companion-1b": 1.1,
-   "anthropic-device-test-disclosure": 4.0
+   "variety-sony-pulls-ai-demon-slayer-movie": 3.5,
+   "xinhua-china-draft-ai-law-81-articles": 9.2,
+   "gizmodo-sacks-check-anthropic-monopoly": 0.4,
+   "fortune-science-chatbots-abandon-medical-advice": 7.0,
+   "fedreg-pentagon-delists-cxmt": 2.1,
+   "htg-declaude-researchers-accuse-anthropic": 0.7,
+   "bloomberg-tipsy-chat-companion-1b": 0.9,
+   "anthropic-device-test-disclosure": 3.3
   },
   "lastAdjust": 0,
   "history": [
@@ -1294,13 +1283,17 @@
    {
     "t": "2026-12-29T05:14:27Z",
     "s": 42
+   },
+   {
+    "t": "2026-12-29T06:13:04Z",
+    "s": 40
    }
   ],
-  "at": "2026-12-29T05:14:27Z",
+  "at": "2026-12-29T06:13:04Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 5,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
     {
@@ -1974,6 +1967,10 @@
     {
      "t": "2026-12-29T05:14:27Z",
      "s": 42
+    },
+    {
+     "t": "2026-12-29T06:13:04Z",
+     "s": 40
     }
    ],
    "drivers": [
@@ -1983,55 +1980,54 @@
      "text": "China's first sweeping AI law goes to lawmakers"
     },
     {
-     "d": 8,
+     "d": 7,
      "id": "fortune-science-chatbots-abandon-medical-advice",
      "text": "Push back hard enough and chatbots drop 'go to the ER'"
     },
     {
-     "d": -12,
+     "d": -10,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-device-test-disclosure": -0.9,
+   "anthropic-device-test-disclosure": -0.7,
    "bloomberg-tipsy-chat-companion-1b": -0.2,
-   "fedreg-pentagon-delists-cxmt": -0.6,
+   "fedreg-pentagon-delists-cxmt": -0.4,
    "fortune-nadella-renaissance-plagues-wars": -0.1,
-   "fortune-sanders-altman-doomsday-prep": -0.1,
-   "fortune-science-chatbots-abandon-medical-advice": -0.7,
-   "gizmodo-sacks-check-anthropic-monopoly": -0.2,
-   "htg-declaude-researchers-accuse-anthropic": -0.2,
-   "row-china-toymakers-debt-ai-compute": -0.2,
-   "tnw-claude-desktop-hidden-device-check": -0.2,
+   "fortune-science-chatbots-abandon-medical-advice": -0.5,
+   "ft-openai-rocky-road-ipo-revenue": -0.1,
+   "gizmodo-sacks-check-anthropic-monopoly": -0.1,
+   "htg-declaude-researchers-accuse-anthropic": -0.1,
+   "row-china-toymakers-debt-ai-compute": -0.1,
+   "tnw-claude-desktop-hidden-device-check": -0.1,
    "variety-sony-pulls-ai-demon-slayer-movie": -0.3,
    "xinhua-china-draft-ai-law-81-articles": 0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": -0.5,
-   "anthropic-device-test-disclosure": 4.0,
+   "abc-hinton-bleak-future-keep-us-around": -0.4,
+   "anthropic-device-test-disclosure": 3.3,
    "ap-states-ai-catastrophe-laws-jan1": -0.8,
-   "bbc-singapore-charges-megaspeed-first-country": -4.7,
-   "bloomberg-mistral-november-security-incident": -1.2,
-   "bloomberg-tipsy-chat-companion-1b": 1.1,
-   "deepmind-gemini-cryptanalysis-safeguards": -3.5,
-   "fedreg-pentagon-delists-cxmt": 2.5,
-   "fortune-nadella-renaissance-plagues-wars": 0.4,
+   "bbc-singapore-charges-megaspeed-first-country": -3.8,
+   "bloomberg-mistral-november-security-incident": -1.0,
+   "bloomberg-tipsy-chat-companion-1b": 0.9,
+   "deepmind-gemini-cryptanalysis-safeguards": -3.2,
+   "fedreg-pentagon-delists-cxmt": 2.1,
+   "fortune-nadella-renaissance-plagues-wars": 0.3,
    "fortune-sanders-altman-doomsday-prep": 0.1,
-   "fortune-science-chatbots-abandon-medical-advice": 7.5,
-   "ft-ai-debt-insurance-cost-record": -0.7,
-   "ft-openai-rocky-road-ipo-revenue": 0.1,
-   "gizmodo-sacks-check-anthropic-monopoly": 0.5,
-   "htg-declaude-researchers-accuse-anthropic": 0.8,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -1.6,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -2.9,
-   "nbc-trump-wont-sign-chip-export-bill": -3.9,
-   "row-china-toymakers-debt-ai-compute": 1.3,
-   "tnw-claude-desktop-hidden-device-check": 1.9,
-   "variety-sony-pulls-ai-demon-slayer-movie": 3.8,
-   "xinhua-china-draft-ai-law-81-articles": 9.0
+   "fortune-science-chatbots-abandon-medical-advice": 7.0,
+   "ft-ai-debt-insurance-cost-record": -0.6,
+   "gizmodo-sacks-check-anthropic-monopoly": 0.4,
+   "htg-declaude-researchers-accuse-anthropic": 0.7,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -1.3,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": -2.4,
+   "nbc-trump-wont-sign-chip-export-bill": -3.5,
+   "row-china-toymakers-debt-ai-compute": 1.2,
+   "tnw-claude-desktop-hidden-device-check": 1.8,
+   "variety-sony-pulls-ai-demon-slayer-movie": 3.5,
+   "xinhua-china-draft-ai-law-81-articles": 9.2
   }
  },
  "state": {
@@ -2069,7 +2065,7 @@
   },
   "stocks": {
    "asOf": "Close Dec 28",
-   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
+   "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
@@ -2087,14 +2083,14 @@
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 125.31,
-     "chg": 0.61
+     "price": 124.55,
+     "chg": -5.15
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 58.62,
-     "chg": 1.44
+     "price": 57.79,
+     "chg": 1.3
     },
     {
      "sym": "NBIS",
@@ -2182,7 +2178,7 @@
    ]
   },
   "crypto": {
-   "asOf": "00:15 ET",
+   "asOf": "00:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
@@ -2304,7 +2300,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "00:15 ET",
+   "asOf": "00:16 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2350,5 +2346,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-29T06:18:00Z"
+ "next": "2026-12-29T07:18:00Z"
 }

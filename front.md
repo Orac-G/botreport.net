@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 00:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 29, 2026, 00:14 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: Claude Opus 5.6 Is Capable But Troubled](https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled) (Zvi Mowshowitz · Opinion)
 - [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
 - [Brian Merchant: How the tech giants ate Hollywood, ft. Adam Conover](https://www.bloodinthemachine.com/p/how-the-tech-giants-ate-hollywood) (Blood in the Machine · Opinion)
 - [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
@@ -32,7 +33,6 @@ Updated Tuesday, December 29, 2026, 00:14 ET. Every headline links to the origin
 - [Premarket Monday: NVIDIA falls nearly 3% and COREWEAVE 5% as the CHIP CURBS near law... and the US STRIKES Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
 - ['UNPLUG THE INTERNET': accountants across China DISCONNECT as AI-enabled hackers hit payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
 - [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
-- [Zvi Mowshowitz: Ode to a Wedding](https://thezvi.substack.com/p/ode-to-a-wedding) (Zvi Mowshowitz · Opinion)
 - [Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm in NVIDIA's chip scandal, BBC says...](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo) (BBC)
 - [Koreans talking about AI: mentions of 'FEAR' up 230%, 'ETHICS' down 38%, a culture ministry count finds](https://www.koreaherald.com/article/10981633) (Korea Herald)
 - [Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circumstances'... post now DELETED](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934) (Kotaku)
@@ -60,15 +60,15 @@ Updated Tuesday, December 29, 2026, 00:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 5 in 24 hours.**
+How Sci-Fi is Today? **40/100, Uncanny (level 3 of 5), up 6 in 24 hours.**
 
 What moved it:
 
 - China's first sweeping AI law goes to lawmakers (+9)
-- Push back hard enough and chatbots drop 'go to the ER' (+8)
-- Older stories cooling off (-12)
+- Push back hard enough and chatbots drop 'go to the ER' (+7)
+- Older stories cooling off (-10)
 
-Last 24 hours: 35 at 03:13 ET, 45 at 06:14 ET, 50 at 09:16 ET, 45 at 12:13 ET, 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET, 42 at 00:14 ET.
+Last 24 hours: 34 at 01:13 ET, 38 at 04:14 ET, 42 at 07:14 ET, 49 at 10:16 ET, 42 at 13:15 ET, 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET, 40 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
