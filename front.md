@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 11:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 12:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Tuesday, December 29, 2026, 11:15 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [One of Ukraine's DRONE PIONEERS warns AI could make weapons UNCONTROLLABLE in war, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war) (Bloomberg)
+- [A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says](https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack) (The Guardian)
 - [Italy PULLS OUT of the race for an EU AI GIGAFACTORY... not sure there's the DEMAND, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns) (Bloomberg)
 - [AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing) (Axios)
 - [Sony's PlayStation policy now lets it TRAIN AI on players' personal data... and there's NO AI OPT-OUT](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (Notebookcheck)
@@ -54,8 +56,6 @@ Updated Tuesday, December 29, 2026, 11:15 ET. Every headline links to the origin
 - [A priest's Christmas Eve homily was mostly a 7-MINUTE VIDEO of him as a JEDI and an ELF... critics call it AI](https://www.foxla.com/news/manhattan-beach-catholic-priest-alleged-ai-christmas-homily-scrutiny) (FOX 11 Los Angeles · Not yet verified)
 - ['NO CLAUDE': Chinese developers, an ANT GROUP team among them, move to LOCK OUT Anthropic...](https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models) (SCMP)
 - [Hackers WIELDING AI TOOLS hit accounts tied to 50+ Chinese payment firms on CHRISTMAS EVE, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin) (Bloomberg)
-- [SK hynix starts MASS-PRODUCING HBM4E, the next AI memory chip, AHEAD OF SCHEDULE and of Samsung...](https://www.koreaherald.com/article/10980844) (Korea Herald)
-- [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
 
 ## Quote of the Day
 
@@ -64,15 +64,15 @@ Updated Tuesday, December 29, 2026, 11:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **70/100, Surreal (level 4 of 5), up 23 in 24 hours.**
+How Sci-Fi is Today? **72/100, Surreal (level 4 of 5), up 27 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+18)
-- 18 million lines of code claim a piece of math's grand theory (+16)
-- Older stories cooling off (-11)
+- Hackers stole Gemini 4 code over Christmas, Google says (+16)
+- 18 million lines of code claim a piece of math's grand theory (+14)
+- Older stories cooling off (-3)
 
-Last 24 hours: 39 at 14:14 ET, 46 at 17:13 ET, 54 at 20:17 ET, 46 at 23:13 ET, 42 at 02:13 ET, 40 at 05:13 ET, 42 at 08:13 ET, 70 at 11:15 ET.
+Last 24 hours: 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET, 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET, 72 at 12:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
