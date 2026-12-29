@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-29T02:13:27Z",
+ "updated": "2026-12-29T03:14:24Z",
  "stories": [
+  {
+   "id": "anthropic-device-test-disclosure",
+   "cat": "tech",
+   "h": "Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOYER-MANAGED PCs, it now DISCLOSES...",
+   "src": "Anthropic",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "t": "2026-12-29T03:11:00Z",
+   "group": "claude-device-check",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=51097445",
+    "comments": 83
+   },
+   "tldr": "Anthropic says its Claude Desktop fraud test ran December 15 to 27 on fewer than 10% of consumer accounts, collecting hardware details, VPN use, antivirus status and whether a PC was employer- or school-managed. It says it read no chats and is deleting the data.",
+   "col": 1,
+   "card": "Anthropic: its hidden Claude test logged VPNs and antivirus",
+   "added": "2026-12-29T03:14:46Z"
+  },
   {
    "id": "bloomberg-tipsy-chat-companion-1b",
    "cat": "business",
@@ -208,7 +225,8 @@
    },
    "tldr": "Developers found a hidden module, Umber Finch, in Claude Desktop that ran 153 system queries and built a 136-field report on a PC, TNW reports. Anthropic's Addy Osmani said it was a test on some accounts to catch account farms and resellers, did not read chats, and is off.",
    "card": "Claude Desktop's hidden PC scan hunted 'account farms'; now off",
-   "added": "2026-12-28T14:16:51Z"
+   "added": "2026-12-28T14:16:51Z",
+   "group": "claude-device-check"
   },
   {
    "id": "row-china-toymakers-debt-ai-compute",
@@ -594,47 +612,44 @@
  },
  "meter": {
   "level": 3,
-  "score": 53,
-  "delta": -1,
+  "score": 54,
+  "delta": 1,
   "moves": [
    {
-    "d": 2,
-    "why": "Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its va...",
-    "id": "bloomberg-tipsy-chat-companion-1b"
-   },
-   {
-    "d": -1,
-    "why": "Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY af...",
-    "id": "fedreg-pentagon-delists-cxmt"
+    "d": 6,
+    "why": "Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOY...",
+    "id": "anthropic-device-test-disclosure"
    },
    {
     "d": -1,
     "why": "Push back, and chatbots CAVE: in ALL 84 EMERGENCY chats they eventu...",
     "id": "fortune-science-chatbots-abandon-medical-advice"
+   },
+   {
+    "d": -1,
+    "why": "Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY af...",
+    "id": "fedreg-pentagon-delists-cxmt"
    }
   ],
   "contrib": {
-   "nbc-trump-wont-sign-chip-export-bill": 0.3,
-   "row-china-toymakers-debt-ai-compute": 1.7,
-   "tnw-claude-desktop-hidden-device-check": 2.3,
+   "nbc-trump-wont-sign-chip-export-bill": 0.2,
+   "row-china-toymakers-debt-ai-compute": 1.5,
+   "tnw-claude-desktop-hidden-device-check": 2.1,
    "ft-openai-rocky-road-ipo-revenue": 0.1,
    "fortune-sanders-altman-doomsday-prep": 0.2,
-   "fortune-nadella-renaissance-plagues-wars": 0.7,
-   "ap-states-ai-catastrophe-laws-jan1": -0.9,
-   "variety-sony-pulls-ai-demon-slayer-movie": 4.7,
-   "xinhua-china-draft-ai-law-81-articles": 8.1,
-   "gizmodo-sacks-check-anthropic-monopoly": 0.9,
-   "fortune-science-chatbots-abandon-medical-advice": 9.3,
-   "fedreg-pentagon-delists-cxmt": 12.0,
-   "htg-declaude-researchers-accuse-anthropic": 1.5,
-   "bloomberg-tipsy-chat-companion-1b": 1.9
+   "fortune-nadella-renaissance-plagues-wars": 0.5,
+   "ap-states-ai-catastrophe-laws-jan1": -0.8,
+   "variety-sony-pulls-ai-demon-slayer-movie": 4.1,
+   "xinhua-china-draft-ai-law-81-articles": 7.9,
+   "gizmodo-sacks-check-anthropic-monopoly": 0.7,
+   "fortune-science-chatbots-abandon-medical-advice": 8.1,
+   "fedreg-pentagon-delists-cxmt": 10.9,
+   "htg-declaude-researchers-accuse-anthropic": 1.2,
+   "bloomberg-tipsy-chat-companion-1b": 1.5,
+   "anthropic-device-test-disclosure": 5.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-22T02:13:38Z",
-    "s": 64
-   },
    {
     "t": "2026-12-22T03:14:42Z",
     "s": 62
@@ -1306,19 +1321,19 @@
    {
     "t": "2026-12-29T02:13:27Z",
     "s": 53
+   },
+   {
+    "t": "2026-12-29T03:14:24Z",
+    "s": 54
    }
   ],
-  "at": "2026-12-29T02:13:27Z",
+  "at": "2026-12-29T03:14:24Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 14,
+   "delta": 11,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-22T02:13:38Z",
-     "s": 64
-    },
     {
      "t": "2026-12-22T03:14:42Z",
      "s": 62
@@ -1990,62 +2005,70 @@
     {
      "t": "2026-12-29T02:13:27Z",
      "s": 53
+    },
+    {
+     "t": "2026-12-29T03:14:24Z",
+     "s": 54
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 11,
      "id": "fedreg-pentagon-delists-cxmt",
      "text": "Pentagon drops China's CXMT from its military blacklist"
     },
     {
-     "d": 9,
+     "d": 8,
      "id": "fortune-science-chatbots-abandon-medical-advice",
      "text": "Push back hard enough and chatbots drop 'go to the ER'"
     },
     {
-     "d": -7,
+     "d": -8,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bloomberg-tipsy-chat-companion-1b": 1.9,
-   "fedreg-pentagon-delists-cxmt": -0.8,
-   "fortune-nadella-renaissance-plagues-wars": -0.1,
-   "fortune-sanders-altman-doomsday-prep": -0.1,
-   "fortune-science-chatbots-abandon-medical-advice": -0.8,
-   "ft-openai-rocky-road-ipo-revenue": -0.1,
+   "anthropic-device-test-disclosure": 5.5,
+   "ap-states-ai-catastrophe-laws-jan1": 0.1,
+   "bloomberg-tipsy-chat-companion-1b": -0.4,
+   "fedreg-pentagon-delists-cxmt": -1.1,
+   "fortune-nadella-renaissance-plagues-wars": -0.2,
+   "fortune-science-chatbots-abandon-medical-advice": -1.2,
    "gizmodo-sacks-check-anthropic-monopoly": -0.2,
    "htg-declaude-researchers-accuse-anthropic": -0.3,
-   "row-china-toymakers-debt-ai-compute": -0.1,
-   "tnw-claude-desktop-hidden-device-check": -0.3,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.4
+   "nbc-trump-wont-sign-chip-export-bill": -0.1,
+   "row-china-toymakers-debt-ai-compute": -0.2,
+   "tnw-claude-desktop-hidden-device-check": -0.2,
+   "variety-sony-pulls-ai-demon-slayer-movie": -0.6,
+   "xinhua-china-draft-ai-law-81-articles": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": -0.9,
-   "ap-states-ai-catastrophe-laws-jan1": -0.9,
-   "bloomberg-mistral-november-security-incident": -2.3,
-   "bloomberg-tipsy-chat-companion-1b": 1.9,
-   "deepmind-gemini-cryptanalysis-safeguards": -4.8,
-   "fedreg-pentagon-delists-cxmt": 12.0,
-   "fortune-nadella-renaissance-plagues-wars": 0.7,
+   "abc-hinton-bleak-future-keep-us-around": -0.7,
+   "anthropic-device-test-disclosure": 5.5,
+   "ap-states-ai-catastrophe-laws-jan1": -0.8,
+   "bbc-singapore-charges-megaspeed-first-country": -6.9,
+   "bloomberg-mistral-november-security-incident": -1.7,
+   "bloomberg-tipsy-chat-companion-1b": 1.5,
+   "deepmind-gemini-cryptanalysis-safeguards": -4.0,
+   "fedreg-pentagon-delists-cxmt": 10.9,
+   "fortune-nadella-renaissance-plagues-wars": 0.5,
    "fortune-sanders-altman-doomsday-prep": 0.2,
-   "fortune-science-chatbots-abandon-medical-advice": 9.3,
-   "foxla-priest-ai-homily-jedi-elf": -0.3,
-   "ft-ai-debt-insurance-cost-record": -1.4,
+   "fortune-science-chatbots-abandon-medical-advice": 8.1,
+   "ft-ai-debt-insurance-cost-record": -1.1,
    "ft-openai-rocky-road-ipo-revenue": 0.1,
-   "gizmodo-sacks-check-anthropic-monopoly": 0.9,
-   "htg-declaude-researchers-accuse-anthropic": 1.5,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -5.8,
-   "nbc-trump-wont-sign-chip-export-bill": -5.1,
-   "row-china-toymakers-debt-ai-compute": 1.7,
-   "tc-wsj-north-korea-hackers-ai-every-stage": -0.7,
-   "tnw-claude-desktop-hidden-device-check": 2.3,
-   "variety-sony-pulls-ai-demon-slayer-movie": 4.7,
-   "xinhua-china-draft-ai-law-81-articles": 8.1
+   "gizmodo-sacks-check-anthropic-monopoly": 0.7,
+   "htg-declaude-researchers-accuse-anthropic": 1.2,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -2.3,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": -4.3,
+   "nbc-trump-wont-sign-chip-export-bill": -4.3,
+   "row-china-toymakers-debt-ai-compute": 1.5,
+   "tc-wsj-north-korea-hackers-ai-every-stage": -0.6,
+   "tnw-claude-desktop-hidden-device-check": 2.1,
+   "variety-sony-pulls-ai-demon-slayer-movie": 4.1,
+   "xinhua-china-draft-ai-law-81-articles": 7.9
   }
  },
  "state": {
@@ -2196,21 +2219,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:19 ET",
+   "asOf": "22:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49108.0,
-     "chg": -0.1
+     "price": 48831.0,
+     "chg": 0.63
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1577.8,
-     "chg": 0.19
+     "price": 1574.45,
+     "chg": 0.95
     }
    ]
   },
@@ -2318,14 +2341,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:19 ET",
+   "asOf": "22:14 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 5,
-     "chg": -4,
+     "p": 4,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 229696
@@ -2354,8 +2377,8 @@
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 76,
-     "chg": 1,
+     "p": 72,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 27371
@@ -2364,5 +2387,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-29T03:18:00Z"
+ "next": "2026-12-29T04:18:00Z"
 }
