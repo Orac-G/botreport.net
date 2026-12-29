@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 03:14 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -12,8 +12,8 @@ Updated Tuesday, December 29, 2026, 03:14 ET. Every headline links to the origin
 
 - [Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOYER-MANAGED PCs, it now DISCLOSES](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Anthropic)
 - [Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST](https://www.federalregister.gov/d/2026-26493) (Federal Register)
+- [Push back, and chatbots CAVE: in ALL 84 EMERGENCIES they dropped 'go to the hospital', a study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
 - [Sanders asks why ALTMAN and fellow billionaires are 'PREPARING FOR DOOMSDAY'...](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/) (Fortune)
-- [TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... yet only 36.8% of capacity got used](https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/) (Rest of World)
 
 ## All stories (newest first)
 
@@ -23,7 +23,6 @@ Updated Tuesday, December 29, 2026, 03:14 ET. Every headline links to the origin
 - [Brian Merchant: How the tech giants ate Hollywood, ft. Adam Conover](https://www.bloodinthemachine.com/p/how-the-tech-giants-ate-hollywood) (Blood in the Machine · Opinion)
 - [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
 - [Trump's ex-AI czar SACKS: Washington 'should be CHECKING THE POWER' of Anthropic's 'FRONTIER INTELLIGENCE MONOPOLY'](https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387) (Gizmodo)
-- [Push back, and chatbots CAVE: in ALL 84 EMERGENCY chats they eventually dropped 'go to the hospital', a Science study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
 - [Sony PULLS a fan's 103-MINUTE AI 'Demon Slayer' movie... made in FIVE DAYS for about $2,000, its maker says](https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/) (Variety)
 - [From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS](https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states) (AP via PBS NewsHour)
 - [Azeem Azhar: 🔮 Solar after sunset](https://www.exponentialview.co/p/solar-after-sunset) (Exponential View · Opinion)
@@ -31,6 +30,7 @@ Updated Tuesday, December 29, 2026, 03:14 ET. Every headline links to the origin
 - [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
 - [Gary Marcus: Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) (Marcus on AI · Opinion)
 - [A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT FARMS'... now SWITCHED OFF](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) (The Next Web)
+- [TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... yet only 36.8% of capacity got used](https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/) (Rest of World)
 - [Premarket Monday: NVIDIA falls nearly 3% and COREWEAVE 5% as the CHIP CURBS near law... and the US STRIKES Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
 - ['UNPLUG THE INTERNET': accountants across China DISCONNECT as AI-enabled hackers hit payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
 - [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
@@ -61,15 +61,15 @@ Updated Tuesday, December 29, 2026, 03:14 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **39/100, Curious (level 2 of 5), up 4 in 24 hours.**
+How Sci-Fi is Today? **37/100, Curious (level 2 of 5), down 1 in 24 hours.**
 
 What moved it:
 
 - China's first sweeping AI law goes to lawmakers (+9)
-- Push back hard enough and chatbots drop 'go to the ER' (+6)
-- Older stories cooling off (-11)
+- Push back hard enough and chatbots drop 'go to the ER' (+5)
+- Older stories cooling off (-15)
 
-Last 24 hours: 45 at 06:14 ET, 50 at 09:16 ET, 45 at 12:13 ET, 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET, 42 at 00:14 ET, 39 at 03:14 ET.
+Last 24 hours: 38 at 04:14 ET, 42 at 07:14 ET, 49 at 10:16 ET, 42 at 13:15 ET, 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET, 40 at 01:13 ET, 37 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
