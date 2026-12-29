@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 09:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Tuesday, December 29, 2026, 08:13 ET. Every headline links to the origin
 
 ## Top stories
 
+- [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
 - [Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says](https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea) (i24NEWS)
 - [Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOYER-MANAGED PCs, it now DISCLOSES](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Anthropic)
 - [Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST](https://www.federalregister.gov/d/2026-26493) (Federal Register)
-- [Push back, and chatbots CAVE: in ALL 84 EMERGENCIES they dropped 'go to the hospital', a study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
 
 ## All stories (newest first)
 
+- [Sony's PlayStation policy now lets it TRAIN AI on players' personal data... and there's NO AI OPT-OUT](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (Notebookcheck)
+- [China's MiniMax REBUILDS its cyber defences after its own tests showed AI systems could REPEATEDLY BREAK IN, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences) (SCMP · Company claim)
 - [A BARRAGE of AI VIDEOS falsely shows Cubans CELEBRATING the US attack, experts say...](https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba) (The Guardian)
 - [Claude users are CANCELING IN FURY over Anthropic's HIDDEN TRACKING TOOL, Axios reports](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
 - [UK jobs being 'DEVOURED' by AI, says the boss of recruiter Reed... graduate ads down nearly 80%](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) (The Guardian)
@@ -26,6 +28,7 @@ Updated Tuesday, December 29, 2026, 08:13 ET. Every headline links to the origin
 - [Brian Merchant: How the tech giants ate Hollywood, ft. Adam Conover](https://www.bloodinthemachine.com/p/how-the-tech-giants-ate-hollywood) (Blood in the Machine · Opinion)
 - [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
 - [Trump's ex-AI czar SACKS: Washington 'should be CHECKING THE POWER' of Anthropic's 'FRONTIER INTELLIGENCE MONOPOLY'](https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387) (Gizmodo)
+- [Push back, and chatbots CAVE: in ALL 84 EMERGENCIES they dropped 'go to the hospital', a study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
 - [Sony PULLS a fan's 103-MINUTE AI 'Demon Slayer' movie... made in FIVE DAYS for about $2,000, its maker says](https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/) (Variety)
 - [From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS](https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states) (AP via PBS NewsHour)
 - [Azeem Azhar: 🔮 Solar after sunset](https://www.exponentialview.co/p/solar-after-sunset) (Exponential View · Opinion)
@@ -52,7 +55,6 @@ Updated Tuesday, December 29, 2026, 08:13 ET. Every headline links to the origin
 - [North Korea's crypto thieves used CLAUDE, ChatGPT, Gemini and Grok at 'NEARLY EVERY STAGE', WSJ reports](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/) (TechCrunch)
 - [Orlando Health BLAMES a free AI hacking tool for its 28-HOSPITAL IT outage... says it's 'CONTAINED'](https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals) (The Next Web)
 - [Delaware bill would BAR KIDS from AI companions designed to 'FORM EMOTIONAL BONDS'...](https://wboc.com/news/delaware-bill-would-bar-minors-from-using-ai-companion-chatbots/article_b9c57a8d-16b6-44d8-8dfa-2970ff8a7a9d.html) (WBOC)
-- [AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt) (Axios)
 - [Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'](https://fortune.com/2026/12/26/daniela-amodei-anthropic-philanthropy-pledge-donor-advised-funds/) (Fortune · Analysis)
 
 ## Quote of the Day
@@ -62,15 +64,15 @@ Updated Tuesday, December 29, 2026, 08:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
+How Sci-Fi is Today? **56/100, Uncanny (level 3 of 5), up 6 in 24 hours.**
 
 What moved it:
 
-- Israel's army gets a fourth branch: robots and AI (+14)
-- AI videos falsely show Cubans celebrating the US attack (+6)
-- Older stories cooling off (-17)
+- Israel's army gets a fourth branch: robots and AI (+10)
+- MiniMax: AI systems kept breaking into our defences (+9)
+- Older stories cooling off (-13)
 
-Last 24 hours: 47 at 11:13 ET, 39 at 14:14 ET, 46 at 17:13 ET, 54 at 20:17 ET, 46 at 23:13 ET, 42 at 02:13 ET, 40 at 05:13 ET, 42 at 08:13 ET.
+Last 24 hours: 45 at 12:13 ET, 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET, 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

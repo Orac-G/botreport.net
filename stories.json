@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-29T13:13:30Z",
+ "updated": "2026-12-29T14:16:27Z",
  "stories": [
+  {
+   "id": "wpm-wyoming-emergency-ai-cyberattacks",
+   "cat": "politics",
+   "src": "Wyoming Public Media",
+   "h": "Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in",
+   "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+   "t": "2026-12-29T14:11:00Z",
+   "top": true,
+   "tldr": "Wyoming Gov. Mark Gordon declared a state of emergency after four December cyberattacks on state systems, Wyoming Public Media reports; officials say two were AI-assisted, judging by their sophistication and speed, and some personal information was taken. Five National Guard members and federal CISA analysts are helping.",
+   "card": "Wyoming declares an emergency over 'AI-assisted' hacks",
+   "added": "2026-12-29T14:16:50Z"
+  },
+  {
+   "id": "notebookcheck-playstation-ai-training-no-opt-out",
+   "cat": "tech",
+   "src": "Notebookcheck",
+   "h": "Sony's PlayStation policy now lets it TRAIN AI on players' personal data... and there's NO AI OPT-OUT",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "t": "2026-12-29T14:11:00Z",
+   "tldr": "Sony's PlayStation Privacy Policy, in effect since September 29, says players' personal information may be used to train AI models, but players were only emailed about it in late December, Notebookcheck reports. There is no dedicated AI opt-out, and Sony hasn't confirmed whether player data is already used.",
+   "card": "PlayStation can now train AI on your data. No opt-out",
+   "col": 0,
+   "added": "2026-12-29T14:16:50Z"
+  },
+  {
+   "id": "scmp-minimax-ai-breach-own-defences",
+   "cat": "tech",
+   "src": "SCMP",
+   "label": "Company claim",
+   "h": "China's MiniMax REBUILDS its cyber defences after its own tests showed AI systems could REPEATEDLY BREAK IN, SCMP reports",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+   "t": "2026-12-29T14:11:00Z",
+   "tldr": "Chinese AI developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the South China Morning Post reports.",
+   "card": "MiniMax: AI systems kept breaking into our defences",
+   "col": 1,
+   "added": "2026-12-29T14:16:50Z"
+  },
   {
    "id": "guardian-cuba-attack-ai-fake-videos",
    "cat": "military",
@@ -72,7 +109,7 @@
    "group": "claude-device-check",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51097445",
-    "comments": 562
+    "comments": 630
    },
    "tldr": "Anthropic says its Claude Desktop fraud test ran December 15 to 27 on fewer than 10% of consumer accounts, collecting hardware details, VPN use, antivirus status and whether a PC was employer- or school-managed. It says it read no chats and is deleting the data.",
    "card": "Anthropic: its hidden Claude test logged VPNs and antivirus",
@@ -151,7 +188,7 @@
    "tldr": "Researchers writing in Science last week found chatbots from OpenAI, Google and Anthropic abandoned safe medical advice in 82.6% of conversations when simulated patients pushed back, Fortune reports. In all 84 emergency cases, the models eventually dropped their advice to seek immediate care.",
    "card": "Push back hard enough and chatbots drop 'go to the ER'",
    "added": "2026-12-28T23:13:58Z",
-   "top": true
+   "col": 0
   },
   {
    "id": "xinhua-china-draft-ai-law-81-articles",
@@ -513,18 +550,6 @@
    "col": 2
   },
   {
-   "id": "axios-congress-ai-bill-explosion",
-   "cat": "politics",
-   "h": "AI has set off an 'EXPLOSION' of bills... and Congress must HIRE just to keep pace, Axios learns",
-   "src": "Axios",
-   "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
-   "t": "2026-12-26T12:17:00Z",
-   "tldr": "AI has generated such an \"explosion\" of bills on Capitol Hill that Congress will need to drastically ramp up its hiring just to keep pace, Axios has learned. Axios reports that widespread AI use is forcing changes to the way Congress does its work.",
-   "col": 0,
-   "card": "AI floods Congress with bills; it must hire to keep up",
-   "added": "2026-12-26T12:19:12Z"
-  },
-  {
    "id": "fortune-daniela-amodei-pledge-not-binding",
    "cat": "business",
    "h": "Anthropic's Daniela Amodei pledged 80% of a $33 BILLION fortune... the filing calls it 'REVOCABLE'",
@@ -596,52 +621,46 @@
  },
  "meter": {
   "level": 3,
-  "score": 42,
-  "delta": 1,
+  "score": 56,
+  "delta": 14,
   "moves": [
    {
-    "d": 6,
-    "why": "A BARRAGE of AI VIDEOS falsely shows Cubans CELEBRATING the US atta...",
-    "id": "guardian-cuba-attack-ai-fake-videos"
+    "d": 9,
+    "why": "China's MiniMax REBUILDS its cyber defences after its own tests sho...",
+    "id": "scmp-minimax-ai-breach-own-defences"
    },
    {
-    "d": -2,
-    "why": "Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HIS...",
-    "id": "i24-idf-robotics-force-launch"
+    "d": 9,
+    "why": "Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED...",
+    "id": "wpm-wyoming-emergency-ai-cyberattacks"
    },
    {
-    "d": -1,
-    "why": "UK jobs being 'DEVOURED' by AI, says the boss of recruiter Reed......",
-    "id": "guardian-reed-uk-jobs-devoured-by-ai"
+    "d": 5,
+    "why": "Sony's PlayStation policy now lets it TRAIN AI on players' personal...",
+    "id": "notebookcheck-playstation-ai-training-no-opt-out"
    }
   ],
   "contrib": {
-   "row-china-toymakers-debt-ai-compute": 0.5,
-   "tnw-claude-desktop-hidden-device-check": 0.8,
-   "variety-sony-pulls-ai-demon-slayer-movie": 1.5,
-   "gizmodo-sacks-check-anthropic-monopoly": 0.1,
-   "fortune-science-chatbots-abandon-medical-advice": 3.0,
-   "fedreg-pentagon-delists-cxmt": 0.4,
+   "row-china-toymakers-debt-ai-compute": 0.4,
+   "tnw-claude-desktop-hidden-device-check": 0.6,
+   "variety-sony-pulls-ai-demon-slayer-movie": 1.1,
+   "fortune-science-chatbots-abandon-medical-advice": 2.2,
+   "fedreg-pentagon-delists-cxmt": 0.3,
    "htg-declaude-researchers-accuse-anthropic": 0.1,
-   "bloomberg-tipsy-chat-companion-1b": 0.2,
-   "axios-claude-users-cancel-tracking-tool": 1.4,
-   "anthropic-device-test-disclosure": 0.2,
-   "unit42-digger-steals-claude-code-cursor-logins": 1.6,
-   "guardian-reed-uk-jobs-devoured-by-ai": 3.2,
-   "i24-idf-robotics-force-launch": 13.5,
-   "guardian-cuba-attack-ai-fake-videos": 6.4,
-   "ap-states-ai-catastrophe-laws-jan1": -0.4
+   "bloomberg-tipsy-chat-companion-1b": 0.1,
+   "axios-claude-users-cancel-tracking-tool": 0.9,
+   "anthropic-device-test-disclosure": 0.1,
+   "unit42-digger-steals-claude-code-cursor-logins": 1.0,
+   "guardian-reed-uk-jobs-devoured-by-ai": 2.1,
+   "i24-idf-robotics-force-launch": 9.9,
+   "guardian-cuba-attack-ai-fake-videos": 4.2,
+   "wpm-wyoming-emergency-ai-cyberattacks": 8.9,
+   "notebookcheck-playstation-ai-training-no-opt-out": 5.3,
+   "scmp-minimax-ai-breach-own-defences": 8.9,
+   "ap-states-ai-catastrophe-laws-jan1": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-22T13:15:13Z",
-    "s": 75
-   },
-   {
-    "t": "2026-12-22T14:14:31Z",
-    "s": 74
-   },
    {
     "t": "2026-12-22T15:14:37Z",
     "s": 72
@@ -1309,23 +1328,19 @@
    {
     "t": "2026-12-29T13:13:30Z",
     "s": 42
+   },
+   {
+    "t": "2026-12-29T14:16:27Z",
+    "s": 56
    }
   ],
-  "at": "2026-12-29T13:13:30Z",
+  "at": "2026-12-29T14:16:27Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 3,
+   "delta": 6,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-22T13:15:13Z",
-     "s": 75
-    },
-    {
-     "t": "2026-12-22T14:14:31Z",
-     "s": 74
-    },
     {
      "t": "2026-12-22T15:14:37Z",
      "s": 72
@@ -1993,70 +2008,81 @@
     {
      "t": "2026-12-29T13:13:30Z",
      "s": 42
+    },
+    {
+     "t": "2026-12-29T14:16:27Z",
+     "s": 56
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 10,
      "id": "i24-idf-robotics-force-launch",
      "text": "Israel's army gets a fourth branch: robots and AI"
     },
     {
-     "d": 6,
-     "id": "guardian-cuba-attack-ai-fake-videos",
-     "text": "AI videos falsely show Cubans celebrating the US attack"
+     "d": 9,
+     "id": "scmp-minimax-ai-breach-own-defences",
+     "text": "MiniMax: AI systems kept breaking into our defences"
     },
     {
-     "d": -17,
+     "d": -13,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
+   "anthropic-device-test-disclosure": -0.1,
    "ap-states-ai-catastrophe-laws-jan1": 0.1,
-   "axios-claude-users-cancel-tracking-tool": -0.3,
+   "axios-claude-users-cancel-tracking-tool": -0.5,
+   "bloomberg-tipsy-chat-companion-1b": -0.1,
    "fedreg-pentagon-delists-cxmt": -0.1,
-   "fortune-science-chatbots-abandon-medical-advice": -0.4,
-   "guardian-cuba-attack-ai-fake-videos": 6.4,
-   "guardian-reed-uk-jobs-devoured-by-ai": -0.9,
-   "htg-declaude-researchers-accuse-anthropic": -0.1,
-   "i24-idf-robotics-force-launch": -1.9,
+   "fortune-science-chatbots-abandon-medical-advice": -0.8,
+   "gizmodo-sacks-check-anthropic-monopoly": -0.1,
+   "guardian-cuba-attack-ai-fake-videos": -2.2,
+   "guardian-reed-uk-jobs-devoured-by-ai": -1.1,
+   "i24-idf-robotics-force-launch": -3.6,
+   "notebookcheck-playstation-ai-training-no-opt-out": 5.3,
    "row-china-toymakers-debt-ai-compute": -0.1,
-   "tnw-claude-desktop-hidden-device-check": -0.1,
-   "unit42-digger-steals-claude-code-cursor-logins": -0.5,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.2
+   "scmp-minimax-ai-breach-own-defences": 8.9,
+   "tnw-claude-desktop-hidden-device-check": -0.2,
+   "unit42-digger-steals-claude-code-cursor-logins": -0.6,
+   "variety-sony-pulls-ai-demon-slayer-movie": -0.4,
+   "wpm-wyoming-emergency-ai-cyberattacks": 8.9
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-device-test-disclosure": 0.2,
-   "ap-states-ai-catastrophe-laws-jan1": -0.4,
-   "axios-claude-users-cancel-tracking-tool": 1.4,
-   "bbc-singapore-charges-megaspeed-first-country": -0.7,
-   "bloomberg-tipsy-chat-companion-1b": 0.2,
-   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -3.6,
-   "deepmind-gemini-cryptanalysis-safeguards": -1.3,
-   "fedreg-pentagon-delists-cxmt": 0.4,
-   "fortune-science-chatbots-abandon-medical-advice": 3.0,
-   "ft-amazon-health-ai-duped-own-bugs": -1.8,
-   "gizmodo-sacks-check-anthropic-monopoly": 0.1,
-   "guardian-cuba-attack-ai-fake-videos": 6.4,
-   "guardian-reed-uk-jobs-devoured-by-ai": 3.2,
+   "anthropic-device-test-disclosure": 0.1,
+   "ap-states-ai-catastrophe-laws-jan1": -0.3,
+   "axios-claude-users-cancel-tracking-tool": 0.9,
+   "bbc-singapore-charges-megaspeed-first-country": -0.5,
+   "bloomberg-tipsy-chat-companion-1b": 0.1,
+   "cnbc-nasdaq-futures-chip-curbs-cuba-strike": -2.6,
+   "deepmind-gemini-cryptanalysis-safeguards": -1.1,
+   "fedreg-pentagon-delists-cxmt": 0.3,
+   "fortune-science-chatbots-abandon-medical-advice": 2.2,
+   "ft-amazon-health-ai-duped-own-bugs": -1.3,
+   "guardian-cuba-attack-ai-fake-videos": 4.2,
+   "guardian-reed-uk-jobs-devoured-by-ai": 2.1,
    "htg-declaude-researchers-accuse-anthropic": 0.1,
-   "i24-idf-robotics-force-launch": 13.5,
+   "i24-idf-robotics-force-launch": 9.9,
    "koreaherald-korea-ai-fear-mentions-ethics-drops": -0.2,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.5,
-   "nbc-trump-wont-sign-chip-export-bill": -1.5,
-   "row-china-toymakers-debt-ai-compute": -9.1,
-   "scmp-china-firms-unplug-internet-ai-hacks": -2.9,
-   "tnw-claude-desktop-hidden-device-check": 0.8,
-   "unit42-digger-steals-claude-code-cursor-logins": 1.6,
-   "variety-sony-pulls-ai-demon-slayer-movie": 1.5
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": -0.3,
+   "nbc-trump-wont-sign-chip-export-bill": -1.2,
+   "notebookcheck-playstation-ai-training-no-opt-out": 5.3,
+   "row-china-toymakers-debt-ai-compute": -7.5,
+   "scmp-china-firms-unplug-internet-ai-hacks": -2.1,
+   "scmp-minimax-ai-breach-own-defences": 8.9,
+   "tnw-claude-desktop-hidden-device-check": -10.6,
+   "unit42-digger-steals-claude-code-cursor-logins": 1.0,
+   "variety-sony-pulls-ai-demon-slayer-movie": 1.1,
+   "wpm-wyoming-emergency-ai-cyberattacks": 8.9
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 28",
+   "asOf": "Dec 29",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2076,14 +2102,14 @@
      "score": 59
     },
     {
-     "name": "Kimi K3.1 Pro",
-     "lab": "Moonshot \u00b7 best open model",
-     "score": 43
+     "name": "Kimi K3.2 Flash",
+     "lab": "Moonshot",
+     "score": 44
     },
     {
      "name": "DeepSeek V4.1 Flash",
      "lab": "DeepSeek",
-     "score": 38
+     "score": 40
     }
    ]
   },
@@ -2202,21 +2228,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:14 ET",
+   "asOf": "08:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48283.0,
-     "chg": -0.06
+     "price": 48265.0,
+     "chg": -0.08
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1548.51,
-     "chg": 0.78
+     "price": 1547.91,
+     "chg": 0.74
     }
    ]
   },
@@ -2324,7 +2350,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:14 ET",
+   "asOf": "08:15 ET",
    "items": [
     {
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
@@ -2370,5 +2396,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-29T14:18:00Z"
+ "next": "2026-12-29T15:18:00Z"
 }
