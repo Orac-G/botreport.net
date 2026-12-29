@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 00:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,14 +10,13 @@ Updated Monday, December 28, 2026, 23:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOYER-MANAGED PCs, it now DISCLOSES](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Anthropic)
 - [Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST](https://www.federalregister.gov/d/2026-26493) (Federal Register)
 - [Sanders asks why ALTMAN and fellow billionaires are 'PREPARING FOR DOOMSDAY'...](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/) (Fortune)
-- [A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT FARMS'... now SWITCHED OFF](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) (The Next Web)
 - [TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... yet only 36.8% of capacity got used](https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/) (Rest of World)
 
 ## All stories (newest first)
 
-- [Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOYER-MANAGED PCs, it now DISCLOSES...](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (Anthropic)
 - [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
 - [Brian Merchant: How the tech giants ate Hollywood, ft. Adam Conover](https://www.bloodinthemachine.com/p/how-the-tech-giants-ate-hollywood) (Blood in the Machine · Opinion)
 - [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
@@ -29,6 +28,7 @@ Updated Monday, December 28, 2026, 23:13 ET. Every headline links to the origina
 - [Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLAGUES and BLOODY WARS](https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/) (Fortune)
 - [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
 - [Gary Marcus: Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) (Marcus on AI · Opinion)
+- [A HIDDEN check in Claude Desktop SCANNED some PCs to catch 'ACCOUNT FARMS'... now SWITCHED OFF](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic) (The Next Web)
 - [Premarket Monday: NVIDIA falls nearly 3% and COREWEAVE 5% as the CHIP CURBS near law... and the US STRIKES Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
 - ['UNPLUG THE INTERNET': accountants across China DISCONNECT as AI-enabled hackers hit payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
 - [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
@@ -60,15 +60,15 @@ Updated Monday, December 28, 2026, 23:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **46/100, Uncanny (level 3 of 5), up 7 in 24 hours.**
+How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 5 in 24 hours.**
 
 What moved it:
 
 - China's first sweeping AI law goes to lawmakers (+9)
 - Push back hard enough and chatbots drop 'go to the ER' (+8)
-- Older stories cooling off (-10)
+- Older stories cooling off (-12)
 
-Last 24 hours: 39 at 23:14 ET, 38 at 02:13 ET, 41 at 05:13 ET, 39 at 08:13 ET, 47 at 11:13 ET, 39 at 14:14 ET, 46 at 17:13 ET, 54 at 20:17 ET, 46 at 23:13 ET.
+Last 24 hours: 35 at 03:13 ET, 45 at 06:14 ET, 50 at 09:16 ET, 45 at 12:13 ET, 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET, 42 at 00:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
