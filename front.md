@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Tuesday, December 29, 2026, 17:13 ET. Every headline links to the origin
 
 ## Top stories
 
+- ['HUMANS ARE SO STUPID,' Meta's AI chief says on audio the NYT obtained... he calls it 'TOTALLY DUMB'](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/) (Engadget)
 - ['WE'RE SORRY,' says an Anthropic staffer as it SCRAPS Claude's hidden DEVICE CHECK...](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/) (CyberScoop)
 - [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
 - [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
-- [Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says](https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea) (i24NEWS)
 
 ## All stories (newest first)
 
+- [The first NEO home humanoids have SHIPPED, 1X says... and NO HUMAN is steering them from afar](https://www.1x.tech/discover/1x-2026-update) (1X · Company claim)
 - [EIGHT PRIZES in his debut year... now an Australian writer is ACCUSED of WHOLESALE AI use. He DENIES it, the Guardian reports](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai) (The Guardian)
 - [Billionaire Ray Dalio says man has INVENTED A NEW SPECIES... 'AI has a MIND OF ITS OWN'](https://fortune.com/article/ray-dalio-ai-predictions-2027-human-extinction-ai-new-species-agents-openai-anthropic-cybersecurity/) (Fortune)
 - [Gary Marcus: Is Scott Aaronson a “raging doofus”?](https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus) (Marcus on AI · Opinion)
@@ -28,6 +29,7 @@ Updated Tuesday, December 29, 2026, 17:13 ET. Every headline links to the origin
 - [Sony's PlayStation policy now lets it TRAIN AI on players' personal data... and there's NO AI OPT-OUT](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (Notebookcheck)
 - [China's MiniMax REBUILDS its cyber defences after its own tests showed AI systems could REPEATEDLY BREAK IN, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences) (SCMP · Company claim)
 - [A BARRAGE of AI VIDEOS falsely shows Cubans CELEBRATING the US attack, experts say...](https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba) (The Guardian)
+- [Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says](https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea) (i24NEWS)
 - [Claude users are CANCELING IN FURY over Anthropic's HIDDEN TRACKING TOOL, Axios reports](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
 - [UK jobs being 'DEVOURED' by AI, says the boss of recruiter Reed... graduate ads down nearly 80%](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) (The Guardian)
 - [FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code and Cursor logins, Unit 42 says](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) (Unit 42 (Palo Alto Networks))
@@ -62,15 +64,15 @@ Updated Tuesday, December 29, 2026, 17:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **58/100, Uncanny (level 3 of 5), up 12 in 24 hours.**
+How Sci-Fi is Today? **64/100, Surreal (level 4 of 5), up 10 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+12)
-- 18 million lines of code claim a piece of math's grand theory (+8)
-- Older stories cooling off (-8)
+- Meta's AI chief, on tape: 'Humans are so stupid' (+11)
+- Hackers stole Gemini 4 code over Christmas, Google says (+10)
+- Older stories cooling off (-11)
 
-Last 24 hours: 54 at 20:17 ET, 46 at 23:13 ET, 42 at 02:13 ET, 40 at 05:13 ET, 42 at 08:13 ET, 70 at 11:15 ET, 63 at 14:15 ET, 58 at 17:13 ET.
+Last 24 hours: 53 at 21:13 ET, 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET, 72 at 12:13 ET, 62 at 15:13 ET, 64 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
