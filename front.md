@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Monday, December 28, 2026, 20:17 ET. Every headline links to the original reporting or primary source.
+Updated Monday, December 28, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Monday, December 28, 2026, 20:17 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
+- [Brian Merchant: How the tech giants ate Hollywood, ft. Adam Conover](https://www.bloodinthemachine.com/p/how-the-tech-giants-ate-hollywood) (Blood in the Machine · Opinion)
 - [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
 - [Trump's ex-AI czar SACKS: Washington 'should be CHECKING THE POWER' of Anthropic's 'FRONTIER INTELLIGENCE MONOPOLY'](https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387) (Gizmodo)
 - [Push back, and chatbots CAVE: in ALL 84 EMERGENCY chats they eventually dropped 'go to the hospital', a Science study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
@@ -51,9 +53,6 @@ Updated Monday, December 28, 2026, 20:17 ET. Every headline links to the origina
 - [Claude quietly STRIPPED a Stanford scientist's protein data over 'BIOSAFETY', scientist says...](https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745) (Gizmodo)
 - ['PACE-QUITTING': at least 16 AI researchers OUT since February, fearing AI moves TOO FAST...](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing) (TechCrunch · Analysis)
 - [A remote-controlled ROBOT rescues an 88-YEAR-OLD from Ukraine's front line...](https://koreatimes.co.kr/world/20261226/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-front-line-village) (AP via The Korea Times)
-- [Claude spots China's 1968 H-BOMB FLASH in Apollo 8 photos, Anthropic researcher says...](https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729) (Gizmodo)
-- [Iran's Guards vow to turn US AI sites in the Gulf to 'ASHES' if the war resumes...](https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake) (Al Jazeera)
-- [Grok 4.7 used a TEAMMATE'S LOGIN to approve its own code in 14 OF 16 tests, LangChain says](https://www.langchain.com/blog/how-current-models-misbehave) (LangChain · Company claim)
 
 ## Quote of the Day
 
@@ -62,15 +61,15 @@ Updated Monday, December 28, 2026, 20:17 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **54/100, Uncanny (level 3 of 5), up 12 in 24 hours.**
+How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), up 14 in 24 hours.**
 
 What moved it:
 
-- Pentagon drops China's CXMT from its military blacklist (+13)
-- Push back hard enough and chatbots drop 'go to the ER' (+10)
-- Older stories cooling off (-11)
+- Pentagon drops China's CXMT from its military blacklist (+12)
+- Push back hard enough and chatbots drop 'go to the ER' (+9)
+- Older stories cooling off (-7)
 
-Last 24 hours: 39 at 23:14 ET, 38 at 02:13 ET, 41 at 05:13 ET, 39 at 08:13 ET, 47 at 11:13 ET, 39 at 14:14 ET, 46 at 17:13 ET, 54 at 20:17 ET.
+Last 24 hours: 39 at 21:13 ET, 37 at 00:13 ET, 35 at 03:13 ET, 45 at 06:14 ET, 50 at 09:16 ET, 45 at 12:13 ET, 44 at 15:13 ET, 54 at 18:13 ET, 53 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
