@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Tuesday, December 29, 2026, 01:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code and Cursor logins, Unit 42 says](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) (Unit 42 (Palo Alto Networks))
 - [Zvi Mowshowitz: Claude Opus 5.6 Is Capable But Troubled](https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled) (Zvi Mowshowitz · Opinion)
 - [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
 - [Brian Merchant: How the tech giants ate Hollywood, ft. Adam Conover](https://www.bloodinthemachine.com/p/how-the-tech-giants-ate-hollywood) (Blood in the Machine · Opinion)
@@ -60,15 +61,15 @@ Updated Tuesday, December 29, 2026, 01:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **40/100, Uncanny (level 3 of 5), up 6 in 24 hours.**
+How Sci-Fi is Today? **42/100, Uncanny (level 3 of 5), up 4 in 24 hours.**
 
 What moved it:
 
 - China's first sweeping AI law goes to lawmakers (+9)
-- Push back hard enough and chatbots drop 'go to the ER' (+7)
-- Older stories cooling off (-10)
+- Fake download sites steal Claude Code logins, Unit 42 says (+6)
+- Older stories cooling off (-11)
 
-Last 24 hours: 34 at 01:13 ET, 38 at 04:14 ET, 42 at 07:14 ET, 49 at 10:16 ET, 42 at 13:15 ET, 49 at 16:15 ET, 47 at 19:13 ET, 54 at 22:14 ET, 40 at 01:13 ET.
+Last 24 hours: 41 at 05:13 ET, 39 at 08:13 ET, 47 at 11:13 ET, 39 at 14:14 ET, 46 at 17:13 ET, 54 at 20:17 ET, 46 at 23:13 ET, 42 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

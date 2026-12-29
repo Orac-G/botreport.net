@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-29T06:13:04Z",
+ "updated": "2026-12-29T07:13:41Z",
  "stories": [
+  {
+   "id": "unit42-digger-steals-claude-code-cursor-logins",
+   "cat": "tech",
+   "h": "FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code and Cursor logins, Unit 42 says",
+   "src": "Unit 42 (Palo Alto Networks)",
+   "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "t": "2026-12-29T07:11:00Z",
+   "tldr": "Palo Alto Networks' Unit 42 says a campaign running since January uses more than 100 look-alike sites impersonating about 40 utilities to install Digger, malware that mines cryptocurrency and steals Claude Code and Cursor credentials. It says hundreds of victims have been infected worldwide.",
+   "col": 2,
+   "card": "Fake download sites steal Claude Code logins, Unit 42 says",
+   "added": "2026-12-29T07:18:55Z"
+  },
   {
    "id": "anthropic-device-test-disclosure",
    "cat": "tech",
@@ -11,7 +23,7 @@
    "group": "claude-device-check",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51097445",
-    "comments": 165
+    "comments": 273
    },
    "tldr": "Anthropic says its Claude Desktop fraud test ran December 15 to 27 on fewer than 10% of consumer accounts, collecting hardware details, VPN use, antivirus status and whether a PC was employer- or school-managed. It says it read no chats and is deleting the data.",
    "card": "Anthropic: its hidden Claude test logged VPNs and antivirus",
@@ -586,9 +598,19 @@
  },
  "meter": {
   "level": 3,
-  "score": 40,
-  "delta": -2,
+  "score": 42,
+  "delta": 2,
   "moves": [
+   {
+    "d": 6,
+    "why": "FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code...",
+    "id": "unit42-digger-steals-claude-code-cursor-logins"
+   },
+   {
+    "d": -1,
+    "why": "Push back, and chatbots CAVE: in ALL 84 EMERGENCY chats they eventu...",
+    "id": "fortune-science-chatbots-abandon-medical-advice"
+   },
    {
     "d": -1,
     "why": "Anthropic's hidden Claude test logged VPN use, ANTIVIRUS and EMPLOY...",
@@ -596,30 +618,23 @@
    }
   ],
   "contrib": {
-   "row-china-toymakers-debt-ai-compute": 1.2,
-   "tnw-claude-desktop-hidden-device-check": 1.8,
+   "row-china-toymakers-debt-ai-compute": 1.1,
+   "tnw-claude-desktop-hidden-device-check": 1.5,
    "fortune-sanders-altman-doomsday-prep": 0.1,
    "fortune-nadella-renaissance-plagues-wars": 0.3,
-   "ap-states-ai-catastrophe-laws-jan1": -0.8,
-   "variety-sony-pulls-ai-demon-slayer-movie": 3.5,
-   "xinhua-china-draft-ai-law-81-articles": 9.2,
-   "gizmodo-sacks-check-anthropic-monopoly": 0.4,
-   "fortune-science-chatbots-abandon-medical-advice": 7.0,
-   "fedreg-pentagon-delists-cxmt": 2.1,
-   "htg-declaude-researchers-accuse-anthropic": 0.7,
-   "bloomberg-tipsy-chat-companion-1b": 0.9,
-   "anthropic-device-test-disclosure": 3.3
+   "ap-states-ai-catastrophe-laws-jan1": -0.7,
+   "variety-sony-pulls-ai-demon-slayer-movie": 3.0,
+   "xinhua-china-draft-ai-law-81-articles": 8.9,
+   "gizmodo-sacks-check-anthropic-monopoly": 0.3,
+   "fortune-science-chatbots-abandon-medical-advice": 6.0,
+   "fedreg-pentagon-delists-cxmt": 1.6,
+   "htg-declaude-researchers-accuse-anthropic": 0.5,
+   "bloomberg-tipsy-chat-companion-1b": 0.7,
+   "anthropic-device-test-disclosure": 2.6,
+   "unit42-digger-steals-claude-code-cursor-logins": 6.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-22T06:13:23Z",
-    "s": 65
-   },
-   {
-    "t": "2026-12-22T07:13:24Z",
-    "s": 62
-   },
    {
     "t": "2026-12-22T08:13:55Z",
     "s": 67
@@ -1287,23 +1302,19 @@
    {
     "t": "2026-12-29T06:13:04Z",
     "s": 40
+   },
+   {
+    "t": "2026-12-29T07:13:40Z",
+    "s": 42
    }
   ],
-  "at": "2026-12-29T06:13:04Z",
+  "at": "2026-12-29T07:13:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 6,
+   "delta": 4,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-22T06:13:23Z",
-     "s": 65
-    },
-    {
-     "t": "2026-12-22T07:13:24Z",
-     "s": 62
-    },
     {
      "t": "2026-12-22T08:13:55Z",
      "s": 67
@@ -1971,6 +1982,10 @@
     {
      "t": "2026-12-29T06:13:04Z",
      "s": 40
+    },
+    {
+     "t": "2026-12-29T07:13:40Z",
+     "s": 42
     }
    ],
    "drivers": [
@@ -1980,54 +1995,56 @@
      "text": "China's first sweeping AI law goes to lawmakers"
     },
     {
-     "d": 7,
-     "id": "fortune-science-chatbots-abandon-medical-advice",
-     "text": "Push back hard enough and chatbots drop 'go to the ER'"
+     "d": 6,
+     "id": "unit42-digger-steals-claude-code-cursor-logins",
+     "text": "Fake download sites steal Claude Code logins, Unit 42 says"
     },
     {
-     "d": -10,
+     "d": -11,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "anthropic-device-test-disclosure": -0.7,
+   "ap-states-ai-catastrophe-laws-jan1": 0.1,
    "bloomberg-tipsy-chat-companion-1b": -0.2,
-   "fedreg-pentagon-delists-cxmt": -0.4,
-   "fortune-nadella-renaissance-plagues-wars": -0.1,
-   "fortune-science-chatbots-abandon-medical-advice": -0.5,
-   "ft-openai-rocky-road-ipo-revenue": -0.1,
+   "fedreg-pentagon-delists-cxmt": -0.5,
+   "fortune-science-chatbots-abandon-medical-advice": -1.0,
    "gizmodo-sacks-check-anthropic-monopoly": -0.1,
-   "htg-declaude-researchers-accuse-anthropic": -0.1,
+   "htg-declaude-researchers-accuse-anthropic": -0.2,
    "row-china-toymakers-debt-ai-compute": -0.1,
-   "tnw-claude-desktop-hidden-device-check": -0.1,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.3,
-   "xinhua-china-draft-ai-law-81-articles": 0.2
+   "tnw-claude-desktop-hidden-device-check": -0.3,
+   "unit42-digger-steals-claude-code-cursor-logins": 6.5,
+   "variety-sony-pulls-ai-demon-slayer-movie": -0.5,
+   "xinhua-china-draft-ai-law-81-articles": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-hinton-bleak-future-keep-us-around": -0.4,
-   "anthropic-device-test-disclosure": 3.3,
-   "ap-states-ai-catastrophe-laws-jan1": -0.8,
-   "bbc-singapore-charges-megaspeed-first-country": -3.8,
-   "bloomberg-mistral-november-security-incident": -1.0,
-   "bloomberg-tipsy-chat-companion-1b": 0.9,
-   "deepmind-gemini-cryptanalysis-safeguards": -3.2,
-   "fedreg-pentagon-delists-cxmt": 2.1,
+   "abc-hinton-bleak-future-keep-us-around": -0.3,
+   "anthropic-device-test-disclosure": 2.6,
+   "ap-states-ai-catastrophe-laws-jan1": -0.7,
+   "bbc-singapore-charges-megaspeed-first-country": -2.9,
+   "bloomberg-mistral-november-security-incident": -0.7,
+   "bloomberg-tipsy-chat-companion-1b": 0.7,
+   "deepmind-gemini-cryptanalysis-safeguards": -2.7,
+   "fedreg-pentagon-delists-cxmt": 1.6,
    "fortune-nadella-renaissance-plagues-wars": 0.3,
    "fortune-sanders-altman-doomsday-prep": 0.1,
-   "fortune-science-chatbots-abandon-medical-advice": 7.0,
-   "ft-ai-debt-insurance-cost-record": -0.6,
-   "gizmodo-sacks-check-anthropic-monopoly": 0.4,
-   "htg-declaude-researchers-accuse-anthropic": 0.7,
-   "koreaherald-korea-ai-fear-mentions-ethics-drops": -1.3,
-   "kotaku-anthropic-engineer-claude-allowed-to-kill": -2.4,
-   "nbc-trump-wont-sign-chip-export-bill": -3.5,
-   "row-china-toymakers-debt-ai-compute": 1.2,
-   "tnw-claude-desktop-hidden-device-check": 1.8,
-   "variety-sony-pulls-ai-demon-slayer-movie": 3.5,
-   "xinhua-china-draft-ai-law-81-articles": 9.2
+   "fortune-science-chatbots-abandon-medical-advice": 6.0,
+   "ft-ai-debt-insurance-cost-record": -0.5,
+   "ft-amazon-health-ai-duped-own-bugs": -7.3,
+   "gizmodo-sacks-check-anthropic-monopoly": 0.3,
+   "htg-declaude-researchers-accuse-anthropic": 0.5,
+   "koreaherald-korea-ai-fear-mentions-ethics-drops": -1.0,
+   "kotaku-anthropic-engineer-claude-allowed-to-kill": -1.8,
+   "nbc-trump-wont-sign-chip-export-bill": -3.0,
+   "row-china-toymakers-debt-ai-compute": 1.1,
+   "tnw-claude-desktop-hidden-device-check": 1.5,
+   "unit42-digger-steals-claude-code-cursor-logins": 6.5,
+   "variety-sony-pulls-ai-demon-slayer-movie": 3.0,
+   "xinhua-china-draft-ai-law-81-articles": 8.9
   }
  },
  "state": {
@@ -2064,8 +2081,8 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 28",
-   "src": "Yahoo Finance \u00b7 change vs. prior close",
+   "asOf": "Close Dec 29",
+   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
@@ -2083,14 +2100,14 @@
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 124.55,
-     "chg": -5.15
+     "price": 125.54,
+     "chg": 0.79
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 57.79,
-     "chg": 1.3
+     "price": 58.93,
+     "chg": 1.97
     },
     {
      "sym": "NBIS",
@@ -2178,21 +2195,21 @@
    ]
   },
   "crypto": {
-   "asOf": "00:16 ET",
+   "asOf": "02:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49144.0,
-     "chg": 1.77
+     "price": 48850.0,
+     "chg": 2.25
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1580.97,
-     "chg": 1.68
+     "price": 1568.59,
+     "chg": 2.59
     }
    ]
   },
@@ -2346,5 +2363,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-29T07:18:00Z"
+ "next": "2026-12-29T08:18:00Z"
 }
