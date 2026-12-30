@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 15:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,6 +10,7 @@ Updated Wednesday, December 30, 2026, 14:14 ET. Every headline links to the orig
 
 ## Top stories
 
+- [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 - [Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047) (NBC News)
 - [AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN](https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html) (Reuters via Yahoo News)
 - [BROADCOM is the secret lender behind Oracle's $15.7 BILLION loan for OPENAI chips, report says](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (CNBC)
@@ -19,7 +20,7 @@ Updated Wednesday, December 30, 2026, 14:14 ET. Every headline links to the orig
 - [NRG to build a $3.2 BILLION Texas gas plant for a MYSTERY AI giant... 15-YEAR deal](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) (CNBC)
 - [Zvi Mowshowitz: Anthropic and Alignment](https://thezvi.substack.com/p/anthropic-and-alignment) (Zvi Mowshowitz · Opinion)
 - [Hack fears PAY: Okta JUMPS 8% to a 52-WEEK HIGH as worries over AI-assisted attacks lift cyber stocks](https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html) (CNBC)
-- [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... now SpaceX and TESLA are CUT OFF](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
+- [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... MUSK says HE cut off Claude, and it's RESOLVED](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
 - [Spain ARRESTS a 21-year-old SUSPECTED of the AI-POWERED hack on its TRAFFIC AUTHORITY](https://www.yahoo.com/news/articles/spain-arrests-man-suspected-ai-112211493.html) (Reuters via Yahoo News)
 - [Ethereum researcher claims an AI-aided attack BEATS the standard way to crack P-521... method kept SECRET](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) (The Block · Not yet verified)
 - [AI agents REFUSED stolen bank logins... so their hacker aimed them at EMAIL SERVERS instead, Group-IB says](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) (The Record)
@@ -56,9 +57,7 @@ Updated Wednesday, December 30, 2026, 14:14 ET. Every headline links to the orig
 - [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
 - [Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST](https://www.federalregister.gov/d/2026-26493) (Federal Register)
 - [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
-- [Trump's ex-AI czar SACKS: Washington 'should be CHECKING THE POWER' of Anthropic's 'FRONTIER INTELLIGENCE MONOPOLY'](https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387) (Gizmodo)
 - [Push back, and chatbots CAVE: in ALL 84 EMERGENCIES they dropped 'go to the hospital', a study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
-- [CHINA'S first SWEEPING AI LAW goes to lawmakers... 81 ARTICLES, and LIABILITY for firms that fail their safety duties](https://english.news.cn/20261228/29c00ff8e5164db5a8206b3dddacbcd9/c.html) (Xinhua)
 
 ## Quote of the Day
 
@@ -67,15 +66,15 @@ Updated Wednesday, December 30, 2026, 14:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **55/100, Uncanny (level 3 of 5), down 8 in 24 hours.**
+How Sci-Fi is Today? **55/100, Uncanny (level 3 of 5), down 7 in 24 hours.**
 
 What moved it:
 
 - Microsoft AI chief predicts a 'loss of control' incident in 2027 (+8)
-- AI agents refused bank logins, so their hacker redirected them (+7)
-- Older stories cooling off (-23)
+- AI agents refused bank logins, so their hacker redirected them (+6)
+- Older stories cooling off (-21)
 
-Last 24 hours: 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET, 55 at 14:14 ET.
+Last 24 hours: 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET, 63 at 12:14 ET, 55 at 15:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
