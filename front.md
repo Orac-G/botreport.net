@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 09:17 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Wednesday, December 30, 2026, 08:13 ET. Every headline links to the orig
 
 ## Top stories
 
+- [AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN](https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html) (Reuters via Yahoo News)
 - [Microsoft's AI chief predicts a major 'LOSS OF CONTROL' incident... and agents on LAPTOPS by July](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian)
 - [BROADCOM is the secret lender behind Oracle's $15.7 BILLION loan for OPENAI chips, report says](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (CNBC)
 - ['HUMANS ARE SO STUPID,' Meta's AI chief says on audio the NYT obtained... he calls it 'TOTALLY DUMB'](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/) (Engadget)
-- [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
 
 ## All stories (newest first)
 
+- [AI agents REFUSED stolen bank logins... so their hacker aimed them at EMAIL SERVERS instead, Group-IB says](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) (The Record)
 - [China's Moore Threads unveils a HOMEGROWN AI training chip with 'THREE TIMES' the power... DAYS before tough new US curbs become law](https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/) (Fortune · Company claim)
 - [Korea lets call-centre staff HANG UP on AI callers that keep SIGHING...](https://www.koreaherald.com/article/10984488) (Korea Herald)
 - [Stolen Gemini model could aid a BIOWEAPON without safeguards, Google's OWN report warned...](https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856) (ABC (Australia))
@@ -36,6 +37,7 @@ Updated Wednesday, December 30, 2026, 08:13 ET. Every headline links to the orig
 - [Hegseth's $11.7 BILLION drone 'ELITE EIGHT' has one problem: Congress HASN'T APPROVED THE MONEY](https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/) (Fortune)
 - [One of Ukraine's DRONE PIONEERS warns AI could make weapons UNCONTROLLABLE in war, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war) (Bloomberg)
 - [A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says](https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack) (The Guardian)
+- [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
 - [Italy PULLS OUT of the race for an EU AI GIGAFACTORY... not sure there's the DEMAND, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns) (Bloomberg)
 - [AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing) (Axios)
 - [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
@@ -56,7 +58,6 @@ Updated Wednesday, December 30, 2026, 08:13 ET. Every headline links to the orig
 - [From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS](https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states) (AP via PBS NewsHour)
 - [Sanders asks why ALTMAN and fellow billionaires are 'PREPARING FOR DOOMSDAY'...](https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/) (Fortune)
 - [Nadella: the AI age could mirror the RENAISSANCE... GENIUS amid PLAGUES and BLOODY WARS](https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/) (Fortune)
-- [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
 
 ## Quote of the Day
 
@@ -65,15 +66,15 @@ Updated Wednesday, December 30, 2026, 08:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **44/100, Uncanny (level 3 of 5), up 2 in 24 hours.**
+How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+10)
-- Microsoft's AI chief predicts a 'loss of control' incident (+5)
-- Older stories cooling off (-13)
+- AI lets hackers attack at 'industrial scale,' France's PM warns (+15)
+- AI agents refused bank logins, so their hacker redirected them (+12)
+- Older stories cooling off (-24)
 
-Last 24 hours: 70 at 11:15 ET, 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET.
+Last 24 hours: 72 at 12:13 ET, 62 at 15:13 ET, 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
