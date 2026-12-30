@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Wednesday, December 30, 2026, 06:13 ET. Every headline links to the orig
 
 ## Top stories
 
+- [Microsoft's AI chief predicts a major 'LOSS OF CONTROL' incident... and agents on LAPTOPS by July](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian)
 - [BROADCOM is the secret lender behind Oracle's $15.7 BILLION loan for OPENAI chips, report says](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (CNBC)
 - ['HUMANS ARE SO STUPID,' Meta's AI chief says on audio the NYT obtained... he calls it 'TOTALLY DUMB'](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/) (Engadget)
 - [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
-- [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
 
 ## All stories (newest first)
 
@@ -38,6 +38,7 @@ Updated Wednesday, December 30, 2026, 06:13 ET. Every headline links to the orig
 - [A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says](https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack) (The Guardian)
 - [Italy PULLS OUT of the race for an EU AI GIGAFACTORY... not sure there's the DEMAND, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns) (Bloomberg)
 - [AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing) (Axios)
+- [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
 - [Sony's PlayStation policy now lets it TRAIN AI on players' personal data... and there's NO AI OPT-OUT](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (Notebookcheck)
 - [China's MiniMax REBUILDS its cyber defences after its own tests showed AI systems could REPEATEDLY BREAK IN, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences) (SCMP · Company claim)
 - [A BARRAGE of AI VIDEOS falsely shows Cubans CELEBRATING the US attack, experts say...](https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba) (The Guardian)
@@ -64,15 +65,15 @@ Updated Wednesday, December 30, 2026, 06:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **47/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
+How Sci-Fi is Today? **47/100, Uncanny (level 3 of 5), up 6 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+10)
-- China's Moore Threads unveils a HOMEGROWN AI training chip... (+6)
-- Older stories cooling off (-7)
+- Hackers stole Gemini 4 code over Christmas, Google says (+9)
+- Microsoft's AI chief predicts a 'loss of control' incident (+6)
+- Older stories cooling off (-9)
 
-Last 24 hours: 56 at 09:16 ET, 72 at 12:13 ET, 62 at 15:13 ET, 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET.
+Last 24 hours: 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET, 56 at 22:14 ET, 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
