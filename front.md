@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 14:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,8 @@ Updated Wednesday, December 30, 2026, 13:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [NRG to build a $3.2 BILLION Texas gas plant for a MYSTERY AI giant... 15-YEAR deal](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) (CNBC)
+- [Zvi Mowshowitz: Anthropic and Alignment](https://thezvi.substack.com/p/anthropic-and-alignment) (Zvi Mowshowitz · Opinion)
 - [Hack fears PAY: Okta JUMPS 8% to a 52-WEEK HIGH as worries over AI-assisted attacks lift cyber stocks](https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... now SpaceX and TESLA are CUT OFF](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
 - [Spain ARRESTS a 21-year-old SUSPECTED of the AI-POWERED hack on its TRAFFIC AUTHORITY](https://www.yahoo.com/news/articles/spain-arrests-man-suspected-ai-112211493.html) (Reuters via Yahoo News)
@@ -35,7 +37,6 @@ Updated Wednesday, December 30, 2026, 13:14 ET. Every headline links to the orig
 - [The first NEO home humanoids have SHIPPED, 1X says... and NO HUMAN is steering them from afar](https://www.1x.tech/discover/1x-2026-update) (1X · Company claim)
 - [EIGHT PRIZES in his debut year... now an Australian writer is ACCUSED of WHOLESALE AI use. He DENIES it, the Guardian reports](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai) (The Guardian)
 - [Billionaire Ray Dalio says man has INVENTED A NEW SPECIES... 'AI has a MIND OF ITS OWN'](https://fortune.com/article/ray-dalio-ai-predictions-2027-human-extinction-ai-new-species-agents-openai-anthropic-cybersecurity/) (Fortune)
-- [Gary Marcus: Is Scott Aaronson a “raging doofus”?](https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus) (Marcus on AI · Opinion)
 - ['WE'RE SORRY,' says an Anthropic staffer as it SCRAPS Claude's hidden DEVICE CHECK...](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/) (CyberScoop)
 - [Hegseth's $11.7 BILLION drone 'ELITE EIGHT' has one problem: Congress HASN'T APPROVED THE MONEY](https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/) (Fortune)
 - [One of Ukraine's DRONE PIONEERS warns AI could make weapons UNCONTROLLABLE in war, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war) (Bloomberg)
@@ -61,20 +62,20 @@ Updated Wednesday, December 30, 2026, 13:14 ET. Every headline links to the orig
 
 ## Quote of the Day
 
-> “This system fingerprinting check in the Claude apps is something we should have been way more transparent about”
-> — Addy Osmani, a member of Anthropic's technical staff, apologising on X as Anthropic scrapped Claude's hidden device check ([source](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/))
+> “I also understand people might see these statements as confirming all of their worst opinions of me and AI.”
+> — Alexandr Wang, Meta's chief AI officer, apologising on X after a report that he used a slur and called humans 'stupid' at a private retreat ([source](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **61/100, Surreal (level 4 of 5), down 7 in 24 hours.**
+How Sci-Fi is Today? **55/100, Uncanny (level 3 of 5), down 8 in 24 hours.**
 
 What moved it:
 
-- SpaceX covertly trained Grok on Claude, NYT says; now cut off (+13)
 - Microsoft AI chief predicts a 'loss of control' incident in 2027 (+8)
-- Older stories cooling off (-28)
+- AI agents refused bank logins, so their hacker redirected them (+7)
+- Older stories cooling off (-23)
 
-Last 24 hours: 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET, 56 at 22:14 ET, 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET, 56 at 10:16 ET, 61 at 13:14 ET.
+Last 24 hours: 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET, 55 at 14:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
