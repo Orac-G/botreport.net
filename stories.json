@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T02:13:08Z",
+ "updated": "2026-12-30T03:14:04Z",
  "stories": [
+  {
+   "id": "nikkei-north-korea-it-workers-ai-japan",
+   "cat": "politics",
+   "h": "North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs in JAPAN... one at a HOKKAIDO firm, Nikkei probe finds",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe",
+   "t": "2026-12-30T03:11:00Z",
+   "tldr": "A Nikkei investigation found North Korean engineers using AI to expand remote work for foreign companies, including an operation at a company on Hokkaido, Japan's northern island. The suspected operative and associates used AI-generated photos to back false identities; Nikkei says the earnings fund the regime's nuclear ambitions.",
+   "col": 2,
+   "card": "North Korean operatives use AI-faked photos to get jobs in Japan",
+   "added": "2026-12-30T03:14:18Z"
+  },
   {
    "id": "abc-murujuga-ai-drones-rock-art",
    "cat": "quirky",
@@ -397,20 +409,6 @@
    "col": 2
   },
   {
-   "id": "nbc-trump-wont-sign-chip-export-bill",
-   "cat": "politics",
-   "h": "Trump REFUSES to sign the AI CHIP curbs... lets them become LAW anyway, and says China's farm deal is 'DEAD'",
-   "src": "NBC News",
-   "url": "https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142",
-   "t": "2026-12-27T22:11:00Z",
-   "sub": "Days after telling NBC he would sign it, Trump says the unanimously passed Export Controls Modernization Act, which bans Nvidia's Blackwell chips for China, is 'not necessary' and will move forward without his signature; the White House reportedly warned lawmakers it could trigger 'World War III'",
-   "tldr": "Trump said Sunday he will not sign the unanimously passed Export Controls Modernization Act but will let it become law, days after telling NBC News he would sign it. He called it \"not necessary\" and said China's pledged farm purchases are \"DEAD\"; it would become law Jan. 1.",
-   "card": "Trump won't sign the AI chip curbs, but lets them become law",
-   "added": "2026-12-27T22:14:05Z",
-   "group": "us-chip-export-curbs",
-   "col": 2
-  },
-  {
    "id": "variety-sony-pulls-ai-demon-slayer-movie",
    "cat": "quirky",
    "h": "Sony PULLS a fan's 103-MINUTE AI 'Demon Slayer' movie... made in FIVE DAYS for about $2,000, its maker says",
@@ -607,48 +605,50 @@
  },
  "meter": {
   "level": 3,
-  "score": 54,
-  "delta": -8,
+  "score": 56,
+  "delta": 2,
   "moves": [
    {
-    "d": -7,
-    "why": "'HUMANS ARE SO STUPID,' Meta's AI chief says on audio the NYT obtai...",
-    "id": "engadget-meta-wang-humans-stupid-leaked-audio"
+    "d": 9,
+    "why": "North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs...",
+    "id": "nikkei-north-korea-it-workers-ai-japan"
    },
    {
-    "d": 1,
-    "why": "HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google...",
-    "id": "google-gemini4-code-stolen"
+    "d": -1,
+    "why": "AI drones find more than 2,500 UNKNOWN rock engravings in five days...",
+    "id": "abc-murujuga-ai-drones-rock-art"
+   },
+   {
+    "d": -1,
+    "why": "The Pentagon wants SWARMS of X-ray drones to look inside suspected...",
+    "id": "defensenews-dtra-xray-drone-swarms-nukes"
    }
   ],
   "contrib": {
-   "fortune-science-chatbots-abandon-medical-advice": 0.6,
-   "i24-idf-robotics-force-launch": 2.6,
-   "guardian-cuba-attack-ai-fake-videos": 0.3,
-   "wpm-wyoming-emergency-ai-cyberattacks": 2.3,
+   "fortune-science-chatbots-abandon-medical-advice": 0.5,
+   "i24-idf-robotics-force-launch": 2.2,
+   "guardian-cuba-attack-ai-fake-videos": 0.2,
+   "wpm-wyoming-emergency-ai-cyberattacks": 2.0,
    "notebookcheck-playstation-ai-training-no-opt-out": 0.3,
-   "scmp-minimax-ai-breach-own-defences": 2.3,
-   "google-gemini4-code-stolen": 11.0,
+   "scmp-minimax-ai-breach-own-defences": 2.0,
+   "google-gemini4-code-stolen": 10.3,
    "nyt-musk-altman-zuckerberg-testify-congress": 0.1,
-   "sciam-langlands-anonymous-18m-lines": 5.2,
-   "bloomberg-italy-drops-eu-ai-gigafactory-bid": 0.2,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 3.2,
-   "guardian-ai-heart-inflammation-ct-scan": 0.7,
-   "cyberscoop-anthropic-sorry-scraps-device-check": -0.8,
-   "fortune-hegseth-elite-eight-drones-unfunded": 0.3,
-   "fortune-dalio-ai-new-species": 1.4,
-   "guardian-australian-writer-eight-prizes-ai-accused": 2.2,
-   "engadget-meta-wang-humans-stupid-leaked-audio": 2.7,
-   "1x-neo-first-deliveries-no-teleoperation": 2.7,
-   "abc-murujuga-ai-drones-rock-art": 3.5,
-   "defensenews-dtra-xray-drone-swarms-nukes": 3.5
+   "sciam-langlands-anonymous-18m-lines": 4.5,
+   "bloomberg-italy-drops-eu-ai-gigafactory-bid": 0.1,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 2.8,
+   "guardian-ai-heart-inflammation-ct-scan": 0.5,
+   "cyberscoop-anthropic-sorry-scraps-device-check": -0.7,
+   "fortune-hegseth-elite-eight-drones-unfunded": 0.2,
+   "fortune-dalio-ai-new-species": 1.1,
+   "guardian-australian-writer-eight-prizes-ai-accused": 1.7,
+   "engadget-meta-wang-humans-stupid-leaked-audio": 2.1,
+   "1x-neo-first-deliveries-no-teleoperation": 2.1,
+   "abc-murujuga-ai-drones-rock-art": 2.7,
+   "defensenews-dtra-xray-drone-swarms-nukes": 2.7,
+   "nikkei-north-korea-it-workers-ai-japan": 8.9
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-23T02:13:55Z",
-    "s": 71
-   },
    {
     "t": "2026-12-23T03:15:07Z",
     "s": 68
@@ -1320,19 +1320,19 @@
    {
     "t": "2026-12-30T02:13:08Z",
     "s": 54
+   },
+   {
+    "t": "2026-12-30T03:14:04Z",
+    "s": 56
    }
   ],
-  "at": "2026-12-30T02:13:08Z",
+  "at": "2026-12-30T03:14:04Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 1,
+   "delta": 2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-23T02:13:55Z",
-     "s": 71
-    },
     {
      "t": "2026-12-23T03:15:07Z",
      "s": 68
@@ -2004,76 +2004,88 @@
     {
      "t": "2026-12-30T02:13:08Z",
      "s": 54
+    },
+    {
+     "t": "2026-12-30T03:14:04Z",
+     "s": 56
     }
    ],
    "drivers": [
     {
-     "d": 11,
+     "d": 10,
      "id": "google-gemini4-code-stolen",
      "text": "Hackers stole Gemini 4 code over Christmas, Google says"
     },
     {
-     "d": 5,
-     "id": "sciam-langlands-anonymous-18m-lines",
-     "text": "18 million lines of code claim a piece of math's grand theory"
+     "d": 9,
+     "id": "nikkei-north-korea-it-workers-ai-japan",
+     "text": "North Korean operatives use AI-faked photos to get jobs in Japan"
     },
     {
-     "d": -15,
+     "d": -17,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "1x-neo-first-deliveries-no-teleoperation": -0.3,
-   "abc-murujuga-ai-drones-rock-art": -0.3,
-   "defensenews-dtra-xray-drone-swarms-nukes": -0.3,
-   "engadget-meta-wang-humans-stupid-leaked-audio": -6.8,
-   "fortune-dalio-ai-new-species": -0.1,
-   "google-gemini4-code-stolen": 1.0,
-   "guardian-ai-heart-inflammation-ct-scan": -0.1,
-   "guardian-australian-writer-eight-prizes-ai-accused": -0.2,
-   "i24-idf-robotics-force-launch": 0.1,
-   "notebookcheck-playstation-ai-training-no-opt-out": -0.1,
-   "nyt-musk-altman-zuckerberg-testify-congress": -0.1,
-   "sciam-langlands-anonymous-18m-lines": 0.1,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.3
+   "1x-neo-first-deliveries-no-teleoperation": -0.6,
+   "abc-murujuga-ai-drones-rock-art": -0.8,
+   "bloomberg-italy-drops-eu-ai-gigafactory-bid": -0.1,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.4,
+   "cyberscoop-anthropic-sorry-scraps-device-check": 0.1,
+   "defensenews-dtra-xray-drone-swarms-nukes": -0.8,
+   "engadget-meta-wang-humans-stupid-leaked-audio": -0.6,
+   "fortune-dalio-ai-new-species": -0.3,
+   "fortune-hegseth-elite-eight-drones-unfunded": -0.1,
+   "fortune-science-chatbots-abandon-medical-advice": -0.1,
+   "google-gemini4-code-stolen": -0.7,
+   "guardian-ai-heart-inflammation-ct-scan": -0.2,
+   "guardian-australian-writer-eight-prizes-ai-accused": -0.5,
+   "guardian-cuba-attack-ai-fake-videos": -0.1,
+   "i24-idf-robotics-force-launch": -0.4,
+   "nikkei-north-korea-it-workers-ai-japan": 8.9,
+   "sciam-langlands-anonymous-18m-lines": -0.7,
+   "scmp-minimax-ai-breach-own-defences": -0.3,
+   "wpm-wyoming-emergency-ai-cyberattacks": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "1x-neo-first-deliveries-no-teleoperation": 2.7,
-   "abc-murujuga-ai-drones-rock-art": 3.5,
-   "ap-states-ai-catastrophe-laws-jan1": 1.0,
-   "bloomberg-italy-drops-eu-ai-gigafactory-bid": 0.2,
-   "bloomberg-tipsy-chat-companion-1b": -2.2,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 3.2,
-   "cyberscoop-anthropic-sorry-scraps-device-check": -0.8,
-   "defensenews-dtra-xray-drone-swarms-nukes": 3.5,
-   "engadget-meta-wang-humans-stupid-leaked-audio": 2.7,
-   "fedreg-pentagon-delists-cxmt": -5.1,
-   "fortune-dalio-ai-new-species": 1.4,
-   "fortune-hegseth-elite-eight-drones-unfunded": 0.3,
-   "fortune-nadella-renaissance-plagues-wars": -0.8,
-   "fortune-sanders-altman-doomsday-prep": -0.3,
-   "fortune-science-chatbots-abandon-medical-advice": -10.1,
-   "ft-openai-rocky-road-ipo-revenue": -0.2,
-   "gizmodo-sacks-check-anthropic-monopoly": -1.1,
-   "google-gemini4-code-stolen": 11.0,
-   "guardian-ai-heart-inflammation-ct-scan": 0.7,
-   "guardian-australian-writer-eight-prizes-ai-accused": 2.2,
-   "guardian-cuba-attack-ai-fake-videos": 0.3,
-   "htg-declaude-researchers-accuse-anthropic": -1.7,
-   "i24-idf-robotics-force-launch": 2.6,
+   "1x-neo-first-deliveries-no-teleoperation": 2.1,
+   "abc-murujuga-ai-drones-rock-art": 2.7,
+   "anthropic-device-test-disclosure": -6.4,
+   "ap-states-ai-catastrophe-laws-jan1": 0.9,
+   "bloomberg-italy-drops-eu-ai-gigafactory-bid": 0.1,
+   "bloomberg-tipsy-chat-companion-1b": -1.7,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 2.8,
+   "cyberscoop-anthropic-sorry-scraps-device-check": -0.7,
+   "defensenews-dtra-xray-drone-swarms-nukes": 2.7,
+   "engadget-meta-wang-humans-stupid-leaked-audio": 2.1,
+   "fedreg-pentagon-delists-cxmt": -4.0,
+   "fortune-dalio-ai-new-species": 1.1,
+   "fortune-hegseth-elite-eight-drones-unfunded": 0.2,
+   "fortune-nadella-renaissance-plagues-wars": -0.6,
+   "fortune-sanders-altman-doomsday-prep": -0.2,
+   "fortune-science-chatbots-abandon-medical-advice": -8.9,
+   "ft-openai-rocky-road-ipo-revenue": -0.1,
+   "gizmodo-sacks-check-anthropic-monopoly": -0.8,
+   "google-gemini4-code-stolen": 10.3,
+   "guardian-ai-heart-inflammation-ct-scan": 0.5,
+   "guardian-australian-writer-eight-prizes-ai-accused": 1.7,
+   "guardian-cuba-attack-ai-fake-videos": 0.2,
+   "htg-declaude-researchers-accuse-anthropic": -1.3,
+   "i24-idf-robotics-force-launch": 2.2,
    "nbc-trump-wont-sign-chip-export-bill": -0.3,
+   "nikkei-north-korea-it-workers-ai-japan": 8.9,
    "notebookcheck-playstation-ai-training-no-opt-out": 0.3,
    "nyt-musk-altman-zuckerberg-testify-congress": 0.1,
-   "row-china-toymakers-debt-ai-compute": -1.9,
-   "sciam-langlands-anonymous-18m-lines": 5.2,
-   "scmp-minimax-ai-breach-own-defences": 2.3,
-   "tnw-claude-desktop-hidden-device-check": -2.7,
-   "variety-sony-pulls-ai-demon-slayer-movie": -5.4,
-   "wpm-wyoming-emergency-ai-cyberattacks": 2.3,
-   "xinhua-china-draft-ai-law-81-articles": -0.7
+   "row-china-toymakers-debt-ai-compute": -1.7,
+   "sciam-langlands-anonymous-18m-lines": 4.5,
+   "scmp-minimax-ai-breach-own-defences": 2.0,
+   "tnw-claude-desktop-hidden-device-check": -2.4,
+   "variety-sony-pulls-ai-demon-slayer-movie": -4.8,
+   "wpm-wyoming-emergency-ai-cyberattacks": 2.0,
+   "xinhua-china-draft-ai-law-81-articles": -0.5
   }
  },
  "state": {
@@ -2224,21 +2236,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:14 ET",
+   "asOf": "22:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48028.0,
-     "chg": -2.24
+     "price": 48240.0,
+     "chg": -1.22
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1535.33,
-     "chg": -2.72
+     "price": 1546.26,
+     "chg": -1.81
     }
    ]
   },
@@ -2346,14 +2358,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:14 ET",
+   "asOf": "22:14 ET",
    "items": [
     {
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
      "p": 72,
-     "chg": -3,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 121640
@@ -2362,8 +2374,8 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 3,
-     "chg": 1,
+     "p": 4,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 120549
@@ -2382,8 +2394,8 @@
      "key": "pm:next-grok-model-4pt8-released-by",
      "q": "Next Grok Model (4.8+) released by...?",
      "lead": "Jan 31",
-     "p": 97,
-     "chg": 0,
+     "p": 98,
+     "chg": 1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
      "v24": 76323
@@ -2392,5 +2404,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-30T03:18:00Z"
+ "next": "2026-12-30T04:18:00Z"
 }
