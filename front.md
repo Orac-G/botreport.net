@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 08:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -65,15 +65,15 @@ Updated Wednesday, December 30, 2026, 07:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **47/100, Uncanny (level 3 of 5), up 6 in 24 hours.**
+How Sci-Fi is Today? **44/100, Uncanny (level 3 of 5), up 2 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+9)
-- Microsoft's AI chief predicts a 'loss of control' incident (+6)
-- Older stories cooling off (-9)
+- Hackers stole Gemini 4 code over Christmas, Google says (+10)
+- Microsoft's AI chief predicts a 'loss of control' incident (+5)
+- Older stories cooling off (-13)
 
-Last 24 hours: 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET, 56 at 22:14 ET, 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET.
+Last 24 hours: 70 at 11:15 ET, 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
