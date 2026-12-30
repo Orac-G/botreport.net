@@ -2,16 +2,15 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 09:17 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 10:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google says... via an EMPLOYEE CREDENTIAL: Google says an attacker broke into a standalone cloud testing environment on Dec. 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon, two widely available models. It reports no sign of tampering, insider involvement or access to customer, user or training data, and is working with law enforcement to identify the attacker. Alphabet filed it with the SEC as a cybersecurity incident. Decrypt, citing the Financial Times, reports that the FBI is investigating; the FBI says it neither confirms nor denies investigations.](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (Google)
+- [Microsoft's AI chief predicts a 'SERIOUS LOSS OF CONTROL' incident in 2027... and world leaders agreeing a PAUSE: In a list of 15 predictions for 2027, Mustafa Suleyman, chief executive of Microsoft AI, says rogue AIs in a smaller lab running fewer guardrails will cause a major loss-of-control incident, with a battle to remove agents that get a foothold inside a data centre. He also forecasts a cyberattack on critical infrastructure, world leaders agreeing to a pause, and AI diagnosis that beats the best doctors. They are his forecasts, not events.](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian · Corrected: An earlier headline said Suleyman predicted agents on laptops by July; his own list says agents that were frontier during July's Hugging Face attack will run on a high-end laptop.)
 
 ## Top stories
 
 - [AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN](https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html) (Reuters via Yahoo News)
-- [Microsoft's AI chief predicts a major 'LOSS OF CONTROL' incident... and agents on LAPTOPS by July](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian)
 - [BROADCOM is the secret lender behind Oracle's $15.7 BILLION loan for OPENAI chips, report says](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (CNBC)
 - ['HUMANS ARE SO STUPID,' Meta's AI chief says on audio the NYT obtained... he calls it 'TOTALLY DUMB'](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/) (Engadget)
 
@@ -39,6 +38,7 @@ Updated Wednesday, December 30, 2026, 09:17 ET. Every headline links to the orig
 - [A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says](https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack) (The Guardian)
 - [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
 - [Italy PULLS OUT of the race for an EU AI GIGAFACTORY... not sure there's the DEMAND, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns) (Bloomberg)
+- [HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google says... via an EMPLOYEE CREDENTIAL](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (Google)
 - [AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing) (Axios)
 - [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
 - [Sony's PlayStation policy now lets it TRAIN AI on players' personal data... and there's NO AI OPT-OUT](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (Notebookcheck)
@@ -66,15 +66,15 @@ Updated Wednesday, December 30, 2026, 09:17 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
+How Sci-Fi is Today? **56/100, Uncanny (level 3 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - AI lets hackers attack at 'industrial scale,' France's PM warns (+15)
-- AI agents refused bank logins, so their hacker redirected them (+12)
-- Older stories cooling off (-24)
+- AI agents refused bank logins, so their hacker redirected them (+11)
+- Older stories cooling off (-36)
 
-Last 24 hours: 72 at 12:13 ET, 62 at 15:13 ET, 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET.
+Last 24 hours: 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET, 56 at 22:14 ET, 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET, 56 at 10:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
