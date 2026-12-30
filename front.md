@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 11:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,9 +10,9 @@ Updated Wednesday, December 30, 2026, 11:14 ET. Every headline links to the orig
 
 ## Top stories
 
+- [Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047) (NBC News)
 - [AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN](https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html) (Reuters via Yahoo News)
 - [BROADCOM is the secret lender behind Oracle's $15.7 BILLION loan for OPENAI chips, report says](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (CNBC)
-- ['HUMANS ARE SO STUPID,' Meta's AI chief says on audio the NYT obtained... he calls it 'TOTALLY DUMB'](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/) (Engadget)
 
 ## All stories (newest first)
 
@@ -66,15 +66,15 @@ Updated Wednesday, December 30, 2026, 11:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **66/100, Surreal (level 4 of 5), down 4 in 24 hours.**
+How Sci-Fi is Today? **63/100, Surreal (level 4 of 5), down 9 in 24 hours.**
 
 What moved it:
 
 - SpaceX covertly trained Grok on Claude, NYT says; now cut off (+13)
-- AI lets hackers attack at 'industrial scale,' France's PM warns (+11)
-- Older stories cooling off (-28)
+- Microsoft AI chief predicts a 'loss of control' incident in 2027 (+8)
+- Older stories cooling off (-30)
 
-Last 24 hours: 70 at 11:15 ET, 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET.
+Last 24 hours: 62 at 15:13 ET, 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET, 63 at 12:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
