@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 30, 2026, 02:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Korea lets call-centre staff HANG UP on AI callers that keep SIGHING...](https://www.koreaherald.com/article/10984488) (Korea Herald)
+- [Stolen Gemini model could aid a BIOWEAPON without safeguards, Google's OWN report warned...](https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856) (ABC (Australia))
 - [China RACES to contain a WIDENING wave of AI-assisted hacks... Beijing urges firms to PULL THE PLUG on breached networks, SCMP says](https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace) (SCMP)
 - [Huawei hits a RECORD 1 TRILLION YUAN in sales... and touts MASSIVE demand for its AI chips, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand) (Bloomberg)
 - [FIVE tech giants on track to OUTSPEND the rest of the S&P 500 COMBINED... $1.2 TRILLION in capex expected in 2027, FT says](https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55) (Financial Times)
@@ -55,7 +57,6 @@ Updated Wednesday, December 30, 2026, 02:14 ET. Every headline links to the orig
 - [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
 - [TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... yet only 36.8% of capacity got used](https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/) (Rest of World)
 - [Premarket Monday: NVIDIA falls nearly 3% and COREWEAVE 5% as the CHIP CURBS near law... and the US STRIKES Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
-- [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
 
 ## Quote of the Day
 
@@ -64,15 +65,15 @@ Updated Wednesday, December 30, 2026, 02:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **54/100, Uncanny (level 3 of 5), up 12 in 24 hours.**
+How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), up 14 in 24 hours.**
 
 What moved it:
 
 - Hackers stole Gemini 4 code over Christmas, Google says (+9)
-- North Korean operatives use AI-faked photos to get jobs in Japan (+6)
-- Older stories cooling off (-3)
+- Google's own report: stolen Gemini model could aid a bioweapon (+6)
+- Older stories cooling off (-1)
 
-Last 24 hours: 40 at 05:13 ET, 42 at 08:13 ET, 70 at 11:15 ET, 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET.
+Last 24 hours: 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET, 72 at 12:13 ET, 62 at 15:13 ET, 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET, 53 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

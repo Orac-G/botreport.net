@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T07:14:22Z",
+ "updated": "2026-12-30T08:13:35Z",
  "stories": [
+  {
+   "id": "koreaherald-korea-workers-hang-up-on-ai",
+   "cat": "quirky",
+   "h": "Korea lets call-centre staff HANG UP on AI callers that keep SIGHING...",
+   "src": "Korea Herald",
+   "url": "https://www.koreaherald.com/article/10984488",
+   "t": "2026-12-30T08:11:00Z",
+   "tldr": "South Korea unveiled emergency guidelines on Wednesday letting public call-centre workers end calls from AI agents that won't identify themselves, call three or more times about one issue, or keep up abuse, even sighing, after warnings, the Korea Herald reports. They take effect by early January.",
+   "col": 2,
+   "added": "2026-12-30T08:13:43Z"
+  },
+  {
+   "id": "abc-google-warned-gemini-carbon-severe-harm",
+   "cat": "tech",
+   "h": "Stolen Gemini model could aid a BIOWEAPON without safeguards, Google's OWN report warned...",
+   "src": "ABC (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856",
+   "t": "2026-12-30T08:11:00Z",
+   "group": "google-gemini-breach",
+   "tldr": "Google's November safety report for Gemini 4 Carbon, one of the two models whose code was stolen, warned that without safeguards it could help low to medium-resourced actors develop a biological weapon, the ABC reports. Google has not said whether the model weights were also taken.",
+   "col": 0,
+   "card": "Google's own report: stolen Gemini model could aid a bioweapon",
+   "added": "2026-12-30T08:13:43Z"
+  },
   {
    "id": "cnbc-oracle-broadcom-157b-loan-openai-chips",
    "cat": "business",
@@ -272,7 +296,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
    },
    "card": "Hackers stole Gemini 4 code over Christmas, Google says",
-   "added": "2026-12-29T15:14:16Z"
+   "added": "2026-12-29T15:14:16Z",
+   "group": "google-gemini-breach"
   },
   {
    "id": "nyt-musk-altman-zuckerberg-testify-congress",
@@ -579,18 +604,6 @@
    "added": "2026-12-28T10:13:50Z"
   },
   {
-   "id": "ft-amazon-health-ai-duped-own-bugs",
-   "cat": "tech",
-   "h": "Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b",
-   "t": "2026-12-28T07:11:00Z",
-   "tldr": "Amazon's AI health assistant was duped into helping list its own bugs and errors, the Financial Times reports. Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers, according to the FT.",
-   "col": 1,
-   "card": "Amazon's health AI tricked into listing its own bugs, FT says",
-   "added": "2026-12-28T07:19:34Z"
-  },
-  {
    "id": "op-gary-marcus-12291816",
    "cat": "tech",
    "h": "Gary Marcus: Is Scott Aaronson a \u201craging doofus\u201d?",
@@ -612,48 +625,49 @@
  },
  "meter": {
   "level": 3,
-  "score": 54,
-  "delta": 1,
+  "score": 53,
+  "delta": -1,
   "moves": [
    {
     "d": 6,
+    "why": "Stolen Gemini model could aid a BIOWEAPON without safeguards, Googl...",
+    "id": "abc-google-warned-gemini-carbon-severe-harm"
+   },
+   {
+    "d": -1,
     "why": "China RACES to contain a WIDENING wave of AI-assisted hacks... Beij...",
     "id": "scmp-china-races-contain-widening-ai-cyberattacks"
    },
    {
-    "d": 2,
-    "why": "BROADCOM is the secret lender behind Oracle's $15.7 BILLION loan fo...",
-    "id": "cnbc-oracle-broadcom-157b-loan-openai-chips"
-   },
-   {
     "d": -1,
-    "why": "Sellers of SMUGGLED Nvidia chips are building LEGITIMATE AI busines...",
-    "id": "ft-china-smuggled-nvidia-chip-sellers-legit-ai"
+    "why": "Korea lets call-centre staff HANG UP on AI callers that keep SIGHIN...",
+    "id": "koreaherald-korea-workers-hang-up-on-ai"
    }
   ],
   "contrib": {
-   "i24-idf-robotics-force-launch": 1.4,
-   "wpm-wyoming-emergency-ai-cyberattacks": 1.3,
-   "scmp-minimax-ai-breach-own-defences": 1.3,
-   "google-gemini4-code-stolen": 9.4,
-   "sciam-langlands-anonymous-18m-lines": 2.9,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 1.8,
-   "guardian-ai-heart-inflammation-ct-scan": 0.2,
+   "i24-idf-robotics-force-launch": 1.3,
+   "wpm-wyoming-emergency-ai-cyberattacks": 1.2,
+   "scmp-minimax-ai-breach-own-defences": 1.2,
+   "google-gemini4-code-stolen": 9.3,
+   "sciam-langlands-anonymous-18m-lines": 2.6,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 1.6,
    "cyberscoop-anthropic-sorry-scraps-device-check": -0.5,
    "fortune-hegseth-elite-eight-drones-unfunded": 0.1,
-   "fortune-dalio-ai-new-species": 0.4,
-   "guardian-australian-writer-eight-prizes-ai-accused": 0.7,
-   "engadget-meta-wang-humans-stupid-leaked-audio": 0.9,
-   "1x-neo-first-deliveries-no-teleoperation": 0.9,
-   "abc-murujuga-ai-drones-rock-art": 1.1,
-   "defensenews-dtra-xray-drone-swarms-nukes": 1.1,
-   "nikkei-north-korea-it-workers-ai-japan": 5.8,
-   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 2.7,
-   "bloomberg-huawei-trillion-yuan-ai-chip-demand": 1.1,
-   "ft-five-giants-outspend-sp500-capex": 1.1,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 3.4,
-   "cnbc-oracle-broadcom-157b-loan-openai-chips": 1.8,
-   "scmp-china-races-contain-widening-ai-cyberattacks": 5.5
+   "fortune-dalio-ai-new-species": 0.3,
+   "guardian-australian-writer-eight-prizes-ai-accused": 0.6,
+   "engadget-meta-wang-humans-stupid-leaked-audio": 0.7,
+   "1x-neo-first-deliveries-no-teleoperation": 0.7,
+   "abc-murujuga-ai-drones-rock-art": 0.9,
+   "defensenews-dtra-xray-drone-swarms-nukes": 0.9,
+   "nikkei-north-korea-it-workers-ai-japan": 5.2,
+   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 2.2,
+   "bloomberg-huawei-trillion-yuan-ai-chip-demand": 0.9,
+   "ft-five-giants-outspend-sp500-capex": 0.9,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 2.8,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": 1.5,
+   "scmp-china-races-contain-widening-ai-cyberattacks": 4.4,
+   "koreaherald-korea-workers-hang-up-on-ai": -0.9,
+   "abc-google-warned-gemini-carbon-severe-harm": 5.6
   },
   "lastAdjust": 0,
   "history": [
@@ -1328,13 +1342,17 @@
    {
     "t": "2026-12-30T07:14:22Z",
     "s": 54
+   },
+   {
+    "t": "2026-12-30T08:13:28Z",
+    "s": 53
    }
   ],
-  "at": "2026-12-30T07:14:22Z",
+  "at": "2026-12-30T08:13:28Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 12,
+   "delta": 14,
    "period": "in 24 hours",
    "line": [
     {
@@ -2008,6 +2026,10 @@
     {
      "t": "2026-12-30T07:14:22Z",
      "s": 54
+    },
+    {
+     "t": "2026-12-30T08:13:28Z",
+     "s": 53
     }
    ],
    "drivers": [
@@ -2018,77 +2040,76 @@
     },
     {
      "d": 6,
-     "id": "nikkei-north-korea-it-workers-ai-japan",
-     "text": "North Korean operatives use AI-faked photos to get jobs in Japan"
+     "id": "abc-google-warned-gemini-carbon-severe-harm",
+     "text": "Google's own report: stolen Gemini model could aid a bioweapon"
     },
     {
-     "d": -3,
+     "d": -1,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "1x-neo-first-deliveries-no-teleoperation": -0.2,
-   "abc-murujuga-ai-drones-rock-art": -0.3,
-   "bloomberg-huawei-trillion-yuan-ai-chip-demand": -0.4,
-   "bloomberg-italy-drops-eu-ai-gigafactory-bid": -0.1,
-   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -0.8,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.3,
-   "cnbc-oracle-broadcom-157b-loan-openai-chips": 1.8,
-   "cyberscoop-anthropic-sorry-scraps-device-check": 0.1,
-   "defensenews-dtra-xray-drone-swarms-nukes": -0.3,
+   "abc-google-warned-gemini-carbon-severe-harm": 5.6,
+   "abc-murujuga-ai-drones-rock-art": -0.2,
+   "bloomberg-huawei-trillion-yuan-ai-chip-demand": -0.2,
+   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -0.5,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.2,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": -0.3,
+   "defensenews-dtra-xray-drone-swarms-nukes": -0.2,
    "engadget-meta-wang-humans-stupid-leaked-audio": -0.2,
-   "fortune-dalio-ai-new-species": -0.2,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -1.0,
-   "ft-five-giants-outspend-sp500-capex": -0.4,
-   "google-gemini4-code-stolen": -0.4,
-   "guardian-ai-heart-inflammation-ct-scan": -0.1,
-   "guardian-australian-writer-eight-prizes-ai-accused": -0.2,
-   "i24-idf-robotics-force-launch": -0.2,
-   "nikkei-north-korea-it-workers-ai-japan": -0.8,
-   "sciam-langlands-anonymous-18m-lines": -0.4,
-   "scmp-china-races-contain-widening-ai-cyberattacks": 5.5,
-   "scmp-minimax-ai-breach-own-defences": -0.2,
-   "wpm-wyoming-emergency-ai-cyberattacks": -0.2
+   "fortune-dalio-ai-new-species": -0.1,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -0.6,
+   "ft-five-giants-outspend-sp500-capex": -0.2,
+   "google-gemini4-code-stolen": -0.1,
+   "guardian-ai-heart-inflammation-ct-scan": -0.2,
+   "guardian-australian-writer-eight-prizes-ai-accused": -0.1,
+   "i24-idf-robotics-force-launch": -0.1,
+   "koreaherald-korea-workers-hang-up-on-ai": -0.9,
+   "nikkei-north-korea-it-workers-ai-japan": -0.6,
+   "sciam-langlands-anonymous-18m-lines": -0.3,
+   "scmp-china-races-contain-widening-ai-cyberattacks": -1.1,
+   "scmp-minimax-ai-breach-own-defences": -0.1,
+   "wpm-wyoming-emergency-ai-cyberattacks": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "1x-neo-first-deliveries-no-teleoperation": 0.9,
-   "abc-murujuga-ai-drones-rock-art": 1.1,
-   "anthropic-device-test-disclosure": -2.8,
+   "1x-neo-first-deliveries-no-teleoperation": 0.7,
+   "abc-google-warned-gemini-carbon-severe-harm": 5.6,
+   "abc-murujuga-ai-drones-rock-art": 0.9,
+   "anthropic-device-test-disclosure": -2.3,
    "ap-states-ai-catastrophe-laws-jan1": 0.7,
-   "bloomberg-huawei-trillion-yuan-ai-chip-demand": 1.1,
-   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 2.7,
-   "bloomberg-tipsy-chat-companion-1b": -0.7,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 1.8,
-   "cnbc-oracle-broadcom-157b-loan-openai-chips": 1.8,
+   "bloomberg-huawei-trillion-yuan-ai-chip-demand": 0.9,
+   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 2.2,
+   "bloomberg-tipsy-chat-companion-1b": -0.6,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 1.6,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": 1.5,
    "cyberscoop-anthropic-sorry-scraps-device-check": -0.5,
-   "defensenews-dtra-xray-drone-swarms-nukes": 1.1,
-   "engadget-meta-wang-humans-stupid-leaked-audio": 0.9,
-   "fedreg-pentagon-delists-cxmt": -1.7,
-   "fortune-dalio-ai-new-species": 0.4,
+   "defensenews-dtra-xray-drone-swarms-nukes": 0.9,
+   "engadget-meta-wang-humans-stupid-leaked-audio": 0.7,
+   "fedreg-pentagon-delists-cxmt": -1.4,
+   "fortune-dalio-ai-new-species": 0.3,
    "fortune-hegseth-elite-eight-drones-unfunded": 0.1,
-   "fortune-nadella-renaissance-plagues-wars": -0.3,
-   "fortune-sanders-altman-doomsday-prep": -0.1,
-   "fortune-science-chatbots-abandon-medical-advice": -6.5,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 3.4,
-   "ft-five-giants-outspend-sp500-capex": 1.1,
-   "gizmodo-sacks-check-anthropic-monopoly": -0.4,
-   "google-gemini4-code-stolen": 9.4,
-   "guardian-ai-heart-inflammation-ct-scan": 0.2,
-   "guardian-australian-writer-eight-prizes-ai-accused": 0.7,
-   "htg-declaude-researchers-accuse-anthropic": -0.6,
-   "i24-idf-robotics-force-launch": 1.4,
-   "nikkei-north-korea-it-workers-ai-japan": 5.8,
-   "row-china-toymakers-debt-ai-compute": -1.2,
-   "sciam-langlands-anonymous-18m-lines": 2.9,
-   "scmp-china-races-contain-widening-ai-cyberattacks": 5.5,
-   "scmp-minimax-ai-breach-own-defences": 1.3,
-   "tnw-claude-desktop-hidden-device-check": -1.6,
-   "unit42-digger-steals-claude-code-cursor-logins": -6.9,
-   "variety-sony-pulls-ai-demon-slayer-movie": -3.3,
-   "wpm-wyoming-emergency-ai-cyberattacks": 1.3,
+   "fortune-science-chatbots-abandon-medical-advice": -6.0,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 2.8,
+   "ft-five-giants-outspend-sp500-capex": 0.9,
+   "gizmodo-sacks-check-anthropic-monopoly": -0.3,
+   "google-gemini4-code-stolen": 9.3,
+   "guardian-australian-writer-eight-prizes-ai-accused": 0.6,
+   "htg-declaude-researchers-accuse-anthropic": -0.5,
+   "i24-idf-robotics-force-launch": 1.3,
+   "koreaherald-korea-workers-hang-up-on-ai": -0.9,
+   "nikkei-north-korea-it-workers-ai-japan": 5.2,
+   "row-china-toymakers-debt-ai-compute": -1.1,
+   "sciam-langlands-anonymous-18m-lines": 2.6,
+   "scmp-china-races-contain-widening-ai-cyberattacks": 4.4,
+   "scmp-minimax-ai-breach-own-defences": 1.2,
+   "tnw-claude-desktop-hidden-device-check": -1.5,
+   "unit42-digger-steals-claude-code-cursor-logins": -5.7,
+   "variety-sony-pulls-ai-demon-slayer-movie": -3.0,
+   "wpm-wyoming-emergency-ai-cyberattacks": 1.2,
    "xinhua-china-draft-ai-law-81-articles": -0.2
   }
  },
@@ -2240,7 +2261,7 @@
    ]
   },
   "crypto": {
-   "asOf": "02:20 ET",
+   "asOf": "02:26 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
@@ -2253,8 +2274,8 @@
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1568.28,
-     "chg": -0.05
+     "price": 1568.21,
+     "chg": -0.04
     }
    ]
   },
@@ -2408,5 +2429,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-30T08:18:00Z"
+ "next": "2026-12-30T09:18:00Z"
 }
