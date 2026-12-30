@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-30T10:14:24Z",
+ "updated": "2026-12-30T11:13:34Z",
  "stories": [
+  {
+   "id": "fortune-moore-threads-s6000-export-law",
+   "cat": "business",
+   "h": "China's Moore Threads unveils a HOMEGROWN AI training chip with 'THREE TIMES' the power... DAYS before tough new US curbs become law",
+   "src": "Fortune",
+   "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+   "t": "2026-12-30T11:11:00Z",
+   "label": "Company claim",
+   "tldr": "Chinese chip designer Moore Threads unveiled its MTT S6000 GPU in Beijing, saying it offers three times its predecessor's AI computing power and will train large models, Fortune reports. It came days before the Export Controls Modernization Act, which Trump declined to sign, takes effect on Jan. 1.",
+   "col": 2,
+   "card": "China's Moore Threads unveils an AI training chip before US curbs",
+   "added": "2026-12-30T11:19:39Z"
+  },
   {
    "id": "koreaherald-korea-workers-hang-up-on-ai",
    "cat": "quirky",
@@ -579,18 +592,6 @@
    "added": "2026-12-28T15:18:06Z"
   },
   {
-   "id": "row-china-toymakers-debt-ai-compute",
-   "cat": "business",
-   "h": "TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... yet only 36.8% of capacity got used",
-   "src": "Rest of World",
-   "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/",
-   "t": "2026-12-28T11:11:00Z",
-   "tldr": "Dozens of Chinese non-tech firms, from toymaker Goldlok to drugmaker Kanghui, are borrowing heavily to buy AI chips and rent out computing power, Rest of World reports; some deals were cancelled. Only 36.8% of China's AI computing capacity was used in 2025, a state research body says.",
-   "card": "China's toymakers borrow big to rent out AI chips",
-   "added": "2026-12-28T11:14:53Z",
-   "col": 1
-  },
-  {
    "id": "op-gary-marcus-12291816",
    "cat": "tech",
    "h": "Gary Marcus: Is Scott Aaronson a \u201craging doofus\u201d?",
@@ -612,32 +613,48 @@
  },
  "meter": {
   "level": 3,
-  "score": 46,
-  "delta": -3,
-  "moves": [],
+  "score": 47,
+  "delta": 1,
+  "moves": [
+   {
+    "d": 6,
+    "why": "China's Moore Threads unveils a HOMEGROWN AI training chip with 'TH...",
+    "id": "fortune-moore-threads-s6000-export-law"
+   },
+   {
+    "d": -1,
+    "why": "Stolen Gemini model could aid a BIOWEAPON without safeguards, Googl...",
+    "id": "abc-google-warned-gemini-carbon-severe-harm"
+   },
+   {
+    "d": -1,
+    "why": "China RACES to contain a WIDENING wave of AI-assisted hacks... Beij...",
+    "id": "scmp-china-races-contain-widening-ai-cyberattacks"
+   }
+  ],
   "contrib": {
-   "i24-idf-robotics-force-launch": 1.1,
-   "wpm-wyoming-emergency-ai-cyberattacks": 1.0,
-   "scmp-minimax-ai-breach-own-defences": 1.0,
-   "google-gemini4-code-stolen": 10.0,
-   "sciam-langlands-anonymous-18m-lines": 2.3,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 1.5,
-   "fortune-dalio-ai-new-species": 0.2,
-   "guardian-australian-writer-eight-prizes-ai-accused": 0.4,
-   "engadget-meta-wang-humans-stupid-leaked-audio": 0.5,
-   "1x-neo-first-deliveries-no-teleoperation": 0.5,
-   "abc-murujuga-ai-drones-rock-art": 0.6,
-   "defensenews-dtra-xray-drone-swarms-nukes": 0.6,
-   "nikkei-north-korea-it-workers-ai-japan": 4.6,
-   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 1.5,
-   "bloomberg-huawei-trillion-yuan-ai-chip-demand": 0.6,
-   "ft-five-giants-outspend-sp500-capex": 0.6,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 1.9,
-   "cnbc-oracle-broadcom-157b-loan-openai-chips": 1.0,
-   "scmp-china-races-contain-widening-ai-cyberattacks": 3.1,
+   "i24-idf-robotics-force-launch": 1.0,
+   "wpm-wyoming-emergency-ai-cyberattacks": 0.9,
+   "scmp-minimax-ai-breach-own-defences": 0.9,
+   "google-gemini4-code-stolen": 9.7,
+   "sciam-langlands-anonymous-18m-lines": 2.1,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 1.3,
+   "guardian-australian-writer-eight-prizes-ai-accused": 0.3,
+   "engadget-meta-wang-humans-stupid-leaked-audio": 0.4,
+   "1x-neo-first-deliveries-no-teleoperation": 0.4,
+   "abc-murujuga-ai-drones-rock-art": 0.5,
+   "defensenews-dtra-xray-drone-swarms-nukes": 0.5,
+   "nikkei-north-korea-it-workers-ai-japan": 4.1,
+   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 1.2,
+   "bloomberg-huawei-trillion-yuan-ai-chip-demand": 0.5,
+   "ft-five-giants-outspend-sp500-capex": 0.5,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 1.5,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": 0.8,
+   "scmp-china-races-contain-widening-ai-cyberattacks": 2.4,
    "koreaherald-korea-workers-hang-up-on-ai": -1.2,
-   "abc-google-warned-gemini-carbon-severe-harm": 3.9,
-   "cyberscoop-anthropic-sorry-scraps-device-check": -0.5
+   "abc-google-warned-gemini-carbon-severe-harm": 3.1,
+   "fortune-moore-threads-s6000-export-law": 6.1,
+   "cyberscoop-anthropic-sorry-scraps-device-check": -0.4
   },
   "lastAdjust": 0,
   "history": [
@@ -1312,13 +1329,17 @@
    {
     "t": "2026-12-30T10:14:24Z",
     "s": 46
+   },
+   {
+    "t": "2026-12-30T11:13:34Z",
+    "s": 47
    }
   ],
-  "at": "2026-12-30T10:14:24Z",
+  "at": "2026-12-30T11:13:34Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 6,
+   "delta": 9,
    "period": "in 24 hours",
    "line": [
     {
@@ -1992,6 +2013,10 @@
     {
      "t": "2026-12-30T10:14:24Z",
      "s": 46
+    },
+    {
+     "t": "2026-12-30T11:13:34Z",
+     "s": 47
     }
    ],
    "drivers": [
@@ -2001,54 +2026,78 @@
      "text": "Hackers stole Gemini 4 code over Christmas, Google says"
     },
     {
-     "d": 5,
-     "id": "nikkei-north-korea-it-workers-ai-japan",
-     "text": "North Korean operatives use AI-faked photos to get jobs in Japan"
+     "d": 6,
+     "id": "fortune-moore-threads-s6000-export-law",
+     "text": "China's Moore Threads unveils a HOMEGROWN AI training chip..."
     },
     {
-     "d": -9,
+     "d": -7,
      "text": "Older stories cooling off"
     }
    ]
   },
-  "change": {},
+  "change": {
+   "1x-neo-first-deliveries-no-teleoperation": -0.1,
+   "abc-google-warned-gemini-carbon-severe-harm": -0.8,
+   "abc-murujuga-ai-drones-rock-art": -0.1,
+   "bloomberg-huawei-trillion-yuan-ai-chip-demand": -0.1,
+   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -0.3,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.2,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": -0.2,
+   "cyberscoop-anthropic-sorry-scraps-device-check": 0.1,
+   "defensenews-dtra-xray-drone-swarms-nukes": -0.1,
+   "engadget-meta-wang-humans-stupid-leaked-audio": -0.1,
+   "fortune-dalio-ai-new-species": -0.2,
+   "fortune-moore-threads-s6000-export-law": 6.1,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -0.4,
+   "ft-five-giants-outspend-sp500-capex": -0.1,
+   "google-gemini4-code-stolen": -0.3,
+   "guardian-australian-writer-eight-prizes-ai-accused": -0.1,
+   "i24-idf-robotics-force-launch": -0.1,
+   "nikkei-north-korea-it-workers-ai-japan": -0.5,
+   "sciam-langlands-anonymous-18m-lines": -0.2,
+   "scmp-china-races-contain-widening-ai-cyberattacks": -0.7,
+   "scmp-minimax-ai-breach-own-defences": -0.1,
+   "wpm-wyoming-emergency-ai-cyberattacks": -0.1
+  },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "1x-neo-first-deliveries-no-teleoperation": 0.5,
-   "abc-google-warned-gemini-carbon-severe-harm": 3.9,
-   "abc-murujuga-ai-drones-rock-art": 0.6,
-   "anthropic-device-test-disclosure": -1.4,
+   "1x-neo-first-deliveries-no-teleoperation": 0.4,
+   "abc-google-warned-gemini-carbon-severe-harm": 3.1,
+   "abc-murujuga-ai-drones-rock-art": 0.5,
+   "anthropic-device-test-disclosure": -0.3,
    "ap-states-ai-catastrophe-laws-jan1": 0.6,
-   "bloomberg-huawei-trillion-yuan-ai-chip-demand": 0.6,
-   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 1.5,
-   "bloomberg-tipsy-chat-companion-1b": -0.4,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 1.5,
-   "cnbc-oracle-broadcom-157b-loan-openai-chips": 1.0,
-   "cyberscoop-anthropic-sorry-scraps-device-check": -0.5,
-   "defensenews-dtra-xray-drone-swarms-nukes": 0.6,
-   "engadget-meta-wang-humans-stupid-leaked-audio": 0.5,
-   "fedreg-pentagon-delists-cxmt": -0.9,
-   "fortune-dalio-ai-new-species": 0.2,
-   "fortune-science-chatbots-abandon-medical-advice": -4.7,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 1.9,
-   "ft-five-giants-outspend-sp500-capex": 0.6,
+   "axios-claude-users-cancel-tracking-tool": -2.4,
+   "bloomberg-huawei-trillion-yuan-ai-chip-demand": 0.5,
+   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 1.2,
+   "bloomberg-tipsy-chat-companion-1b": -0.3,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 1.3,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": 0.8,
+   "cyberscoop-anthropic-sorry-scraps-device-check": -0.4,
+   "defensenews-dtra-xray-drone-swarms-nukes": 0.5,
+   "engadget-meta-wang-humans-stupid-leaked-audio": 0.4,
+   "fedreg-pentagon-delists-cxmt": -0.7,
+   "fortune-moore-threads-s6000-export-law": 6.1,
+   "fortune-science-chatbots-abandon-medical-advice": -4.3,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 1.5,
+   "ft-five-giants-outspend-sp500-capex": 0.5,
    "gizmodo-sacks-check-anthropic-monopoly": -0.2,
-   "google-gemini4-code-stolen": 10.0,
-   "guardian-australian-writer-eight-prizes-ai-accused": 0.4,
-   "guardian-reed-uk-jobs-devoured-by-ai": -7.2,
-   "htg-declaude-researchers-accuse-anthropic": -0.3,
-   "i24-idf-robotics-force-launch": 1.1,
+   "google-gemini4-code-stolen": 9.7,
+   "guardian-australian-writer-eight-prizes-ai-accused": 0.3,
+   "guardian-reed-uk-jobs-devoured-by-ai": -5.8,
+   "htg-declaude-researchers-accuse-anthropic": -0.2,
+   "i24-idf-robotics-force-launch": 1.0,
    "koreaherald-korea-workers-hang-up-on-ai": -1.2,
-   "nikkei-north-korea-it-workers-ai-japan": 4.6,
+   "nikkei-north-korea-it-workers-ai-japan": 4.1,
    "row-china-toymakers-debt-ai-compute": -0.8,
-   "sciam-langlands-anonymous-18m-lines": 2.3,
-   "scmp-china-races-contain-widening-ai-cyberattacks": 3.1,
-   "scmp-minimax-ai-breach-own-defences": 1.0,
-   "tnw-claude-desktop-hidden-device-check": -1.2,
-   "unit42-digger-steals-claude-code-cursor-logins": -3.6,
-   "variety-sony-pulls-ai-demon-slayer-movie": -2.4,
-   "wpm-wyoming-emergency-ai-cyberattacks": 1.0,
+   "sciam-langlands-anonymous-18m-lines": 2.1,
+   "scmp-china-races-contain-widening-ai-cyberattacks": 2.4,
+   "scmp-minimax-ai-breach-own-defences": 0.9,
+   "tnw-claude-desktop-hidden-device-check": -1.1,
+   "unit42-digger-steals-claude-code-cursor-logins": -2.9,
+   "variety-sony-pulls-ai-demon-slayer-movie": -2.2,
+   "wpm-wyoming-emergency-ai-cyberattacks": 0.9,
    "xinhua-china-draft-ai-law-81-articles": -0.1
   }
  },
@@ -2086,33 +2135,33 @@
    ]
   },
   "stocks": {
-   "asOf": "Close Dec 29",
-   "src": "Yahoo Finance \u00b7 change vs. prior close",
+   "asOf": "Close Dec 30",
+   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 140.11,
-     "chg": -1.23
+     "price": 140.54,
+     "chg": 0.31
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 150.34,
-     "chg": -2.48
+     "price": 153.01,
+     "chg": 1.78
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 118.96,
-     "chg": -4.49
+     "price": 119.6,
+     "chg": 0.54
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 56.46,
-     "chg": -2.3
+     "price": 56.93,
+     "chg": 0.83
     },
     {
      "sym": "NBIS",
@@ -2200,21 +2249,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:24 ET",
+   "asOf": "06:20 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48582.0,
-     "chg": -0.28
+     "price": 48729.0,
+     "chg": 1.12
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1570.12,
-     "chg": 0.66
+     "price": 1578.35,
+     "chg": 2.12
     }
    ]
   },
@@ -2322,8 +2371,38 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "00:15 ET",
+   "asOf": "06:20 ET",
    "items": [
+    {
+     "key": "pm:will-trump-veto-the-chip-export-bill",
+     "q": "Will Trump veto the chip export bill?",
+     "lead": "",
+     "p": 9,
+     "chg": 5,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+     "v24": 116890
+    },
+    {
+     "key": "pm:next-grok-model-4pt8-released-by",
+     "q": "Next Grok Model (4.8+) released by...?",
+     "lead": "Jan 31",
+     "p": 88,
+     "chg": -6,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
+     "v24": 44299
+    },
+    {
+     "key": "pm:which-ai-companies-default-before-2028",
+     "q": "Which AI companies default before 2028?",
+     "lead": "Nscale",
+     "p": 28,
+     "chg": -2,
+     "src": "Polymarket",
+     "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
+     "v24": 27725
+    },
     {
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
@@ -2332,41 +2411,11 @@
      "chg": 2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
-     "v24": 121640
-    },
-    {
-     "key": "pm:will-trump-veto-the-chip-export-bill",
-     "q": "Will Trump veto the chip export bill?",
-     "lead": "",
-     "p": 6,
-     "chg": 2,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
-     "v24": 120549
-    },
-    {
-     "key": "pm:which-ai-companies-default-before-2028",
-     "q": "Which AI companies default before 2028?",
-     "lead": "Nscale",
-     "p": 30,
-     "chg": null,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
-     "v24": 92121
-    },
-    {
-     "key": "pm:next-grok-model-4pt8-released-by",
-     "q": "Next Grok Model (4.8+) released by...?",
-     "lead": "Jan 31",
-     "p": 97,
-     "chg": 0,
-     "src": "Polymarket",
-     "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
-     "v24": 76323
+     "v24": 25421
     }
    ],
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-30T11:18:00Z"
+ "next": "2026-12-30T12:18:00Z"
 }
