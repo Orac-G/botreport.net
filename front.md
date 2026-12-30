@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 19:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Tuesday, December 29, 2026, 18:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [AI drones find more than 2,500 UNKNOWN rock engravings in five days... art up to 50,000 YEARS OLD, ABC reports](https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940) (ABC (Australia))
+- [The Pentagon wants SWARMS of X-ray drones to look inside suspected NUCLEAR BOMBS from 5 km away, Defense News reports](https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/) (Defense News)
 - [The first NEO home humanoids have SHIPPED, 1X says... and NO HUMAN is steering them from afar](https://www.1x.tech/discover/1x-2026-update) (1X · Company claim)
 - [EIGHT PRIZES in his debut year... now an Australian writer is ACCUSED of WHOLESALE AI use. He DENIES it, the Guardian reports](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai) (The Guardian)
 - [Billionaire Ray Dalio says man has INVENTED A NEW SPECIES... 'AI has a MIND OF ITS OWN'](https://fortune.com/article/ray-dalio-ai-predictions-2027-human-extinction-ai-new-species-agents-openai-anthropic-cybersecurity/) (Fortune)
@@ -54,8 +56,6 @@ Updated Tuesday, December 29, 2026, 18:13 ET. Every headline links to the origin
 - [Koreans talking about AI: mentions of 'FEAR' up 230%, 'ETHICS' down 38%, a culture ministry count finds](https://www.koreaherald.com/article/10981633) (Korea Herald)
 - [Anthropic engineer: Claude 'SHOULD BE ALLOWED TO KILL in some circumstances'... post now DELETED](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934) (Kotaku)
 - [Trump REFUSES to sign the AI CHIP curbs... lets them become LAW anyway, and says China's farm deal is 'DEAD'](https://www.nbcnews.com/politics/white-house/trump-vetoes-ai-chip-export-bill-unanimously-passed-congress-rcna616142) (NBC News)
-- [France's MISTRAL was hit by a 'SECURITY INCIDENT' that reached its SANDBOXES, AFP says](https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says) (Bloomberg)
-- [The price of INSURING AI'S DEBT just hit a RECORD, FT reports...](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (Financial Times)
 
 ## Quote of the Day
 
@@ -64,15 +64,15 @@ Updated Tuesday, December 29, 2026, 18:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **64/100, Surreal (level 4 of 5), up 10 in 24 hours.**
+How Sci-Fi is Today? **65/100, Surreal (level 4 of 5), up 18 in 24 hours.**
 
 What moved it:
 
-- Meta's AI chief, on tape: 'Humans are so stupid' (+11)
 - Hackers stole Gemini 4 code over Christmas, Google says (+10)
-- Older stories cooling off (-11)
+- Meta's AI chief, on tape: 'Humans are so stupid' (+10)
+- Older stories cooling off (-2)
 
-Last 24 hours: 53 at 21:13 ET, 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET, 72 at 12:13 ET, 62 at 15:13 ET, 64 at 18:13 ET.
+Last 24 hours: 54 at 22:14 ET, 40 at 01:13 ET, 37 at 04:13 ET, 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
