@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 12:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -16,6 +16,7 @@ Updated Wednesday, December 30, 2026, 12:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Hack fears PAY: Okta JUMPS 8% to a 52-WEEK HIGH as worries over AI-assisted attacks lift cyber stocks](https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... now SpaceX and TESLA are CUT OFF](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
 - [Spain ARRESTS a 21-year-old SUSPECTED of the AI-POWERED hack on its TRAFFIC AUTHORITY](https://www.yahoo.com/news/articles/spain-arrests-man-suspected-ai-112211493.html) (Reuters via Yahoo News)
 - [Ethereum researcher claims an AI-aided attack BEATS the standard way to crack P-521... method kept SECRET](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) (The Block · Not yet verified)
@@ -57,7 +58,6 @@ Updated Wednesday, December 30, 2026, 12:14 ET. Every headline links to the orig
 - [Trump's ex-AI czar SACKS: Washington 'should be CHECKING THE POWER' of Anthropic's 'FRONTIER INTELLIGENCE MONOPOLY'](https://gizmodo.com/even-david-sacks-is-now-calling-for-some-federal-guardrails-around-ai-2000857387) (Gizmodo)
 - [Push back, and chatbots CAVE: in ALL 84 EMERGENCIES they dropped 'go to the hospital', a study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
 - [CHINA'S first SWEEPING AI LAW goes to lawmakers... 81 ARTICLES, and LIABILITY for firms that fail their safety duties](https://english.news.cn/20261228/29c00ff8e5164db5a8206b3dddacbcd9/c.html) (Xinhua)
-- [From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS](https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states) (AP via PBS NewsHour)
 
 ## Quote of the Day
 
@@ -66,15 +66,15 @@ Updated Wednesday, December 30, 2026, 12:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **63/100, Surreal (level 4 of 5), down 9 in 24 hours.**
+How Sci-Fi is Today? **61/100, Surreal (level 4 of 5), down 7 in 24 hours.**
 
 What moved it:
 
 - SpaceX covertly trained Grok on Claude, NYT says; now cut off (+13)
 - Microsoft AI chief predicts a 'loss of control' incident in 2027 (+8)
-- Older stories cooling off (-30)
+- Older stories cooling off (-28)
 
-Last 24 hours: 62 at 15:13 ET, 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET, 63 at 12:14 ET.
+Last 24 hours: 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET, 56 at 22:14 ET, 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET, 56 at 10:16 ET, 61 at 13:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

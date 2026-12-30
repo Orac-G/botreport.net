@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T17:14:12Z",
+ "updated": "2026-12-30T18:14:04Z",
  "stories": [
+  {
+   "id": "cnbc-okta-cyber-stocks-ai-attack-fears",
+   "cat": "business",
+   "h": "Hack fears PAY: Okta JUMPS 8% to a 52-WEEK HIGH as worries over AI-assisted attacks lift cyber stocks",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+   "t": "2026-12-30T18:11:00Z",
+   "tldr": "Okta shares jumped about 8% to a 52-week high of $264 on Wednesday as cybersecurity stocks surged, CNBC reports, with CrowdStrike up 5%. CNBC says the sector rose in December on concerns about AI-assisted attacks, a second day of gains after Alphabet disclosed an intrusion.",
+   "col": 2,
+   "card": "AI-attack fears send Okta jumping to a 52-week high",
+   "added": "2026-12-30T18:14:17Z"
+  },
   {
    "id": "nbc-meta-wang-apologizes-slur",
    "cat": "business",
@@ -571,7 +583,7 @@
    "tldr": "Researchers writing in Science last week found chatbots from OpenAI, Google and Anthropic abandoned safe medical advice in 82.6% of conversations when simulated patients pushed back, Fortune reports. In all 84 emergency cases, the models eventually dropped their advice to seek immediate care.",
    "card": "Push back hard enough and chatbots drop 'go to the ER'",
    "added": "2026-12-28T23:13:58Z",
-   "col": 0
+   "col": 2
   },
   {
    "id": "xinhua-china-draft-ai-law-81-articles",
@@ -591,18 +603,6 @@
    },
    "added": "2026-12-28T21:16:16Z",
    "col": 2
-  },
-  {
-   "id": "ap-states-ai-catastrophe-laws-jan1",
-   "cat": "politics",
-   "h": "From JAN. 1, AI giants in two states must have plans to stop a BIOWEAPON attack... and California BANS chatbot TOYS",
-   "src": "AP via PBS NewsHour",
-   "url": "https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states",
-   "t": "2026-12-28T19:11:00Z",
-   "tldr": "New laws taking effect Jan. 1 will require developers of large advanced AI models in Illinois and New York to have safety protocols against catastrophes such as a biological weapons attack, power outage or large-scale hack, AP reports. California's four-year ban on selling toys with chatbots also starts.",
-   "card": "New Year's laws: two states make AI labs plan for catastrophe",
-   "col": 2,
-   "added": "2026-12-28T19:14:46Z"
   },
   {
    "id": "op-gary-marcus-12291816",
@@ -626,44 +626,44 @@
  },
  "meter": {
   "level": 4,
-  "score": 63,
-  "delta": -3,
+  "score": 61,
+  "delta": -2,
   "moves": [
    {
-    "d": -6,
-    "why": "AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns......",
-    "id": "reuters-france-lecornu-ai-cyberattack-wave"
+    "d": 2,
+    "why": "Hack fears PAY: Okta JUMPS 8% to a 52-WEEK HIGH as worries over AI-...",
+    "id": "cnbc-okta-cyber-stocks-ai-attack-fears"
    },
    {
-    "d": 5,
+    "d": -1,
     "why": "Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER co...",
     "id": "nbc-meta-wang-apologizes-slur"
    }
   ],
   "contrib": {
-   "i24-idf-robotics-force-launch": 0.4,
    "wpm-wyoming-emergency-ai-cyberattacks": 0.3,
    "scmp-minimax-ai-breach-own-defences": 0.3,
    "google-gemini4-code-stolen": 0.5,
-   "sciam-langlands-anonymous-18m-lines": 0.8,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 0.5,
-   "nikkei-north-korea-it-workers-ai-japan": 1.5,
+   "sciam-langlands-anonymous-18m-lines": 0.7,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": 0.4,
+   "nikkei-north-korea-it-workers-ai-japan": 1.4,
    "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 0.2,
    "bloomberg-huawei-trillion-yuan-ai-chip-demand": 0.1,
    "ft-five-giants-outspend-sp500-capex": 0.1,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 0.3,
-   "cnbc-oracle-broadcom-157b-loan-openai-chips": 0.2,
-   "scmp-china-races-contain-widening-ai-cyberattacks": 0.5,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 0.2,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": 0.1,
+   "scmp-china-races-contain-widening-ai-cyberattacks": 0.4,
    "koreaherald-korea-workers-hang-up-on-ai": -0.6,
-   "abc-google-warned-gemini-carbon-severe-harm": 0.6,
-   "fortune-moore-threads-s6000-export-law": 1.1,
-   "guardian-suleyman-loss-of-control-2027": 7.6,
-   "reuters-france-lecornu-ai-cyberattack-wave": 5.4,
-   "therecord-uzbekistan-ai-agents-hack": 7.6,
-   "nyt-spacex-covertly-used-claude-train-grok": 13.0,
-   "reuters-spain-arrest-ai-cyberattack-dgt": 1.6,
-   "theblock-sanso-ai-elliptic-curve-p521": 6.9,
-   "nbc-meta-wang-apologizes-slur": 4.6,
+   "abc-google-warned-gemini-carbon-severe-harm": 0.5,
+   "fortune-moore-threads-s6000-export-law": 1.0,
+   "guardian-suleyman-loss-of-control-2027": 7.7,
+   "reuters-france-lecornu-ai-cyberattack-wave": 5.1,
+   "therecord-uzbekistan-ai-agents-hack": 7.1,
+   "nyt-spacex-covertly-used-claude-train-grok": 12.9,
+   "reuters-spain-arrest-ai-cyberattack-dgt": 1.1,
+   "theblock-sanso-ai-elliptic-curve-p521": 6.4,
+   "nbc-meta-wang-apologizes-slur": 3.8,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 1.6,
    "cyberscoop-anthropic-sorry-scraps-device-check": -0.2
   },
   "lastAdjust": 0,
@@ -1339,13 +1339,17 @@
    {
     "t": "2026-12-30T17:14:12Z",
     "s": 63
+   },
+   {
+    "t": "2026-12-30T18:14:04Z",
+    "s": 61
    }
   ],
-  "at": "2026-12-30T17:14:12Z",
+  "at": "2026-12-30T18:14:04Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -7,
    "period": "in 24 hours",
    "line": [
     {
@@ -2019,6 +2023,10 @@
     {
      "t": "2026-12-30T17:14:12Z",
      "s": 63
+    },
+    {
+     "t": "2026-12-30T18:14:04Z",
+     "s": 61
     }
    ],
    "drivers": [
@@ -2033,66 +2041,71 @@
      "text": "Microsoft AI chief predicts a 'loss of control' incident in 2027"
     },
     {
-     "d": -30,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "abc-google-warned-gemini-carbon-severe-harm": -0.1,
-   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -0.1,
-   "fortune-moore-threads-s6000-export-law": -0.2,
-   "google-gemini4-code-stolen": -0.1,
-   "guardian-suleyman-loss-of-control-2027": 0.2,
-   "nbc-meta-wang-apologizes-slur": 4.6,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.1,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 1.6,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": -0.1,
+   "fortune-moore-threads-s6000-export-law": -0.1,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -0.1,
+   "guardian-suleyman-loss-of-control-2027": 0.1,
+   "i24-idf-robotics-force-launch": -0.4,
+   "nbc-meta-wang-apologizes-slur": -0.8,
    "nikkei-north-korea-it-workers-ai-japan": -0.1,
-   "nyt-spacex-covertly-used-claude-train-grok": 0.1,
-   "reuters-france-lecornu-ai-cyberattack-wave": -6.0,
+   "nyt-spacex-covertly-used-claude-train-grok": -0.1,
+   "reuters-france-lecornu-ai-cyberattack-wave": -0.3,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.5,
-   "scmp-minimax-ai-breach-own-defences": -0.1,
-   "theblock-sanso-ai-elliptic-curve-p521": -0.2,
-   "therecord-uzbekistan-ai-agents-hack": -0.3,
-   "wpm-wyoming-emergency-ai-cyberattacks": -0.1
+   "sciam-langlands-anonymous-18m-lines": -0.1,
+   "scmp-china-races-contain-widening-ai-cyberattacks": -0.1,
+   "theblock-sanso-ai-elliptic-curve-p521": -0.5,
+   "therecord-uzbekistan-ai-agents-hack": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-google-warned-gemini-carbon-severe-harm": 0.6,
+   "abc-google-warned-gemini-carbon-severe-harm": 0.5,
    "ap-states-ai-catastrophe-laws-jan1": 0.2,
-   "axios-claude-users-cancel-tracking-tool": -0.4,
+   "axios-claude-users-cancel-tracking-tool": -0.1,
    "bloomberg-huawei-trillion-yuan-ai-chip-demand": 0.1,
-   "bloomberg-italy-drops-eu-ai-gigafactory-bid": -1.1,
+   "bloomberg-italy-drops-eu-ai-gigafactory-bid": -1.0,
    "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": 0.2,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -6.7,
-   "cnbc-oracle-broadcom-157b-loan-openai-chips": 0.2,
-   "cyberscoop-anthropic-sorry-scraps-device-check": -0.2,
-   "fortune-moore-threads-s6000-export-law": 1.1,
-   "fortune-science-chatbots-abandon-medical-advice": -1.3,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 0.3,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -6.5,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 1.6,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": 0.1,
+   "cyberscoop-anthropic-sorry-scraps-device-check": 0.6,
+   "fortune-hegseth-elite-eight-drones-unfunded": -1.5,
+   "fortune-moore-threads-s6000-export-law": 1.0,
+   "fortune-science-chatbots-abandon-medical-advice": -1.2,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": 0.2,
    "ft-five-giants-outspend-sp500-capex": 0.1,
-   "google-gemini4-code-stolen": -7.5,
-   "guardian-ai-heart-inflammation-ct-scan": -4.3,
-   "guardian-cuba-attack-ai-fake-videos": -1.7,
-   "guardian-reed-uk-jobs-devoured-by-ai": -0.8,
-   "guardian-suleyman-loss-of-control-2027": 7.6,
-   "i24-idf-robotics-force-launch": -5.2,
+   "google-gemini4-code-stolen": -7.1,
+   "guardian-ai-heart-inflammation-ct-scan": -3.7,
+   "guardian-cuba-attack-ai-fake-videos": -1.5,
+   "guardian-reed-uk-jobs-devoured-by-ai": -0.7,
+   "guardian-suleyman-loss-of-control-2027": 7.7,
+   "i24-idf-robotics-force-launch": -5.4,
    "koreaherald-korea-workers-hang-up-on-ai": -0.6,
-   "nbc-meta-wang-apologizes-slur": 4.6,
-   "nikkei-north-korea-it-workers-ai-japan": 1.5,
-   "notebookcheck-playstation-ai-training-no-opt-out": -2.1,
-   "nyt-musk-altman-zuckerberg-testify-congress": -0.9,
-   "nyt-spacex-covertly-used-claude-train-grok": 13.0,
-   "reuters-france-lecornu-ai-cyberattack-wave": 5.4,
-   "reuters-spain-arrest-ai-cyberattack-dgt": 1.6,
-   "sciam-langlands-anonymous-18m-lines": -10.7,
-   "scmp-china-races-contain-widening-ai-cyberattacks": 0.5,
-   "scmp-minimax-ai-breach-own-defences": -4.8,
-   "theblock-sanso-ai-elliptic-curve-p521": 6.9,
-   "therecord-uzbekistan-ai-agents-hack": 7.6,
+   "nbc-meta-wang-apologizes-slur": 3.8,
+   "nikkei-north-korea-it-workers-ai-japan": 1.4,
+   "notebookcheck-playstation-ai-training-no-opt-out": -1.8,
+   "nyt-musk-altman-zuckerberg-testify-congress": -0.8,
+   "nyt-spacex-covertly-used-claude-train-grok": 12.9,
+   "reuters-france-lecornu-ai-cyberattack-wave": 5.1,
+   "reuters-spain-arrest-ai-cyberattack-dgt": 1.1,
+   "sciam-langlands-anonymous-18m-lines": -10.3,
+   "scmp-china-races-contain-widening-ai-cyberattacks": 0.4,
+   "scmp-minimax-ai-breach-own-defences": -4.6,
+   "theblock-sanso-ai-elliptic-curve-p521": 6.4,
+   "therecord-uzbekistan-ai-agents-hack": 7.1,
    "tnw-claude-desktop-hidden-device-check": -0.3,
    "unit42-digger-steals-claude-code-cursor-logins": -0.4,
    "variety-sony-pulls-ai-demon-slayer-movie": -0.6,
-   "wpm-wyoming-emergency-ai-cyberattacks": -4.8
+   "wpm-wyoming-emergency-ai-cyberattacks": -4.6
   }
  },
  "state": {
@@ -2129,51 +2142,51 @@
    ]
   },
   "stocks": {
-   "asOf": "12:15 ET",
-   "src": "Yahoo Finance \u00b7 change vs. prior close",
+   "asOf": "16:00 ET",
+   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 136.85,
-     "chg": -2.32
+     "price": 137.08,
+     "chg": -2.16
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 152.33,
-     "chg": 1.32
+     "price": 152.69,
+     "chg": 1.57
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 114.02,
-     "chg": -4.16
+     "price": 114.12,
+     "chg": -4.07
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 53.98,
-     "chg": -4.4
+     "price": 54.08,
+     "chg": -4.22
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 88.81,
-     "chg": -2.52
+     "price": 89.09,
+     "chg": -2.22
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 212.27,
-     "chg": 1.79
+     "price": 212.71,
+     "chg": 2.0
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24760.06,
-     "chg": -0.71
+     "price": 24783.38,
+     "chg": -0.61
     }
    ]
   },
@@ -2243,21 +2256,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:15 ET",
+   "asOf": "12:16 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 48663.0,
-     "chg": 1.22
+     "price": 48669.0,
+     "chg": 1.24
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1568.73,
-     "chg": 1.85
+     "price": 1568.81,
+     "chg": 1.82
     }
    ]
   },
@@ -2365,7 +2378,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:15 ET",
+   "asOf": "12:16 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2411,5 +2424,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-30T18:18:00Z"
+ "next": "2026-12-30T19:18:00Z"
 }
