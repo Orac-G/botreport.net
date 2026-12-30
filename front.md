@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 16:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 30, 2026, 16:14 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [NSA and CISA NAME FOUR kinds of encryption to REPLACE, after AI labs' code-breaking FINDINGS...](https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades) (The Record)
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
 - [NRG to build a $3.2 BILLION Texas gas plant for a MYSTERY AI giant... 15-YEAR deal](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) (CNBC)
 - [Zvi Mowshowitz: Anthropic and Alignment](https://thezvi.substack.com/p/anthropic-and-alignment) (Zvi Mowshowitz · Opinion)
@@ -58,7 +59,6 @@ Updated Wednesday, December 30, 2026, 16:14 ET. Every headline links to the orig
 - [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
 - [Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST](https://www.federalregister.gov/d/2026-26493) (Federal Register)
 - [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
-- [Push back, and chatbots CAVE: in ALL 84 EMERGENCIES they dropped 'go to the hospital', a study finds](https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/) (Fortune)
 
 ## Quote of the Day
 
@@ -67,15 +67,15 @@ Updated Wednesday, December 30, 2026, 16:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **55/100, Uncanny (level 3 of 5), down 4 in 24 hours.**
+How Sci-Fi is Today? **54/100, Uncanny (level 3 of 5), down 4 in 24 hours.**
 
 What moved it:
 
 - Microsoft AI chief predicts a 'loss of control' incident in 2027 (+8)
-- AI agents refused bank logins, so their hacker redirected them (+6)
+- NSA names four kinds of encryption to replace after AI findings (+6)
 - Older stories cooling off (-18)
 
-Last 24 hours: 65 at 19:15 ET, 56 at 22:14 ET, 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET, 56 at 10:16 ET, 61 at 13:14 ET, 55 at 16:14 ET.
+Last 24 hours: 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET, 55 at 14:14 ET, 54 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
