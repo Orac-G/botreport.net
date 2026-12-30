@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,9 @@ Updated Tuesday, December 29, 2026, 23:13 ET. Every headline links to the origin
 
 ## All stories (newest first)
 
+- [Huawei hits a RECORD 1 TRILLION YUAN in sales... and touts MASSIVE demand for its AI chips, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand) (Bloomberg)
+- [FIVE tech giants on track to OUTSPEND the rest of the S&P 500 COMBINED... $1.2 TRILLION in capex expected in 2027, FT says](https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55) (Financial Times)
+- [Sellers of SMUGGLED Nvidia chips are building LEGITIMATE AI businesses in China, an FT probe of corporate ties finds](https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31) (Financial Times)
 - [Samsung shares on course for their WORST QUARTER SINCE 2000 on AI DOUBTS, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts) (Bloomberg)
 - [North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs in JAPAN... one at a HOKKAIDO firm, Nikkei probe finds](https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe) (Nikkei Asia)
 - [AI drones find more than 2,500 UNKNOWN rock engravings in five days... art up to 50,000 YEARS OLD, ABC reports](https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940) (ABC (Australia))
@@ -53,8 +56,6 @@ Updated Tuesday, December 29, 2026, 23:13 ET. Every headline links to the origin
 - [Premarket Monday: NVIDIA falls nearly 3% and COREWEAVE 5% as the CHIP CURBS near law... and the US STRIKES Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
 - ['UNPLUG THE INTERNET': accountants across China DISCONNECT as AI-enabled hackers hit payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
 - [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
-- [Singapore becomes the FIRST COUNTRY to CHARGE Megaspeed, the firm in NVIDIA's chip scandal, BBC says...](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo) (BBC)
-- [Koreans talking about AI: mentions of 'FEAR' up 230%, 'ETHICS' down 38%, a culture ministry count finds](https://www.koreaherald.com/article/10981633) (Korea Herald)
 
 ## Quote of the Day
 
@@ -63,15 +64,15 @@ Updated Tuesday, December 29, 2026, 23:13 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **56/100, Uncanny (level 3 of 5), up 10 in 24 hours.**
+How Sci-Fi is Today? **57/100, Uncanny (level 3 of 5), up 15 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+10)
-- North Korean operatives use AI-faked photos to get jobs in Japan (+8)
-- Older stories cooling off (-8)
+- Hackers stole Gemini 4 code over Christmas, Google says (+9)
+- North Korean operatives use AI-faked photos to get jobs in Japan (+7)
+- Older stories cooling off (-1)
 
-Last 24 hours: 42 at 02:13 ET, 40 at 05:13 ET, 42 at 08:13 ET, 70 at 11:15 ET, 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET, 56 at 23:13 ET.
+Last 24 hours: 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET, 72 at 12:13 ET, 62 at 15:13 ET, 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
