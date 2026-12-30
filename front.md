@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -40,7 +40,6 @@ Updated Wednesday, December 30, 2026, 00:13 ET. Every headline links to the orig
 - [Claude users are CANCELING IN FURY over Anthropic's HIDDEN TRACKING TOOL, Axios reports](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
 - [UK jobs being 'DEVOURED' by AI, says the boss of recruiter Reed... graduate ads down nearly 80%](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) (The Guardian)
 - [FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code and Cursor logins, Unit 42 says](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) (Unit 42 (Palo Alto Networks))
-- [Zvi Mowshowitz: Claude Opus 5.6 Is Capable But Troubled](https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled) (Zvi Mowshowitz · Opinion)
 - [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
 - [Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST](https://www.federalregister.gov/d/2026-26493) (Federal Register)
 - [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
@@ -64,15 +63,15 @@ Updated Wednesday, December 30, 2026, 00:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **57/100, Uncanny (level 3 of 5), up 15 in 24 hours.**
+How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), up 13 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+9)
+- Hackers stole Gemini 4 code over Christmas, Google says (+10)
 - North Korean operatives use AI-faked photos to get jobs in Japan (+7)
-- Older stories cooling off (-1)
+- Older stories cooling off (-4)
 
-Last 24 hours: 42 at 00:14 ET, 39 at 03:14 ET, 38 at 06:13 ET, 56 at 09:16 ET, 72 at 12:13 ET, 62 at 15:13 ET, 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET.
+Last 24 hours: 37 at 04:13 ET, 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET, 56 at 22:14 ET, 53 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
