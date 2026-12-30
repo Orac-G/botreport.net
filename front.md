@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 17:14 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -58,7 +58,6 @@ Updated Wednesday, December 30, 2026, 17:14 ET. Every headline links to the orig
 - [FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code and Cursor logins, Unit 42 says](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) (Unit 42 (Palo Alto Networks))
 - [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
 - [Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST](https://www.federalregister.gov/d/2026-26493) (Federal Register)
-- [#DECLAUDE: scientists ACCUSE Claude of passing off their UNPUBLISHED IDEAS... Anthropic tells one it is 'CERTAIN' his chats weren't used](https://www.howtogeek.com/claude-is-accused-of-copying-research-and-banning-the-people-behind-it/) (How-To Geek · Not yet verified)
 
 ## Quote of the Day
 
@@ -67,15 +66,15 @@ Updated Wednesday, December 30, 2026, 17:14 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **54/100, Uncanny (level 3 of 5), down 4 in 24 hours.**
+How Sci-Fi is Today? **50/100, Uncanny (level 3 of 5), down 14 in 24 hours.**
 
 What moved it:
 
 - Microsoft AI chief predicts a 'loss of control' incident in 2027 (+8)
-- NSA names four kinds of encryption to replace after AI findings (+6)
-- Older stories cooling off (-18)
+- AI agents refused bank logins, so their hacker redirected them (+5)
+- Older stories cooling off (-27)
 
-Last 24 hours: 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET, 55 at 14:14 ET, 54 at 17:13 ET.
+Last 24 hours: 64 at 18:13 ET, 54 at 21:13 ET, 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET, 63 at 12:14 ET, 55 at 15:14 ET, 50 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
