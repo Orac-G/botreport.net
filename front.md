@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Tuesday, December 29, 2026, 19:15 ET. Every headline links to the original reporting or primary source.
+Updated Tuesday, December 29, 2026, 20:12 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -64,15 +64,15 @@ Updated Tuesday, December 29, 2026, 19:15 ET. Every headline links to the origin
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **65/100, Surreal (level 4 of 5), up 18 in 24 hours.**
+How Sci-Fi is Today? **62/100, Surreal (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
 - Hackers stole Gemini 4 code over Christmas, Google says (+10)
 - Meta's AI chief, on tape: 'Humans are so stupid' (+10)
-- Older stories cooling off (-2)
+- Older stories cooling off (-12)
 
-Last 24 hours: 54 at 22:14 ET, 40 at 01:13 ET, 37 at 04:13 ET, 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET.
+Last 24 hours: 54 at 20:17 ET, 46 at 23:13 ET, 42 at 02:13 ET, 40 at 05:13 ET, 42 at 08:13 ET, 70 at 11:15 ET, 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
