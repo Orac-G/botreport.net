@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 02:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,14 @@ Updated Wednesday, December 30, 2026, 01:13 ET. Every headline links to the orig
 
 ## Top stories
 
+- [BROADCOM is the secret lender behind Oracle's $15.7 BILLION loan for OPENAI chips, report says](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (CNBC)
 - ['HUMANS ARE SO STUPID,' Meta's AI chief says on audio the NYT obtained... he calls it 'TOTALLY DUMB'](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/) (Engadget)
-- ['WE'RE SORRY,' says an Anthropic staffer as it SCRAPS Claude's hidden DEVICE CHECK...](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/) (CyberScoop)
 - [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
 - [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
 
 ## All stories (newest first)
 
+- [China RACES to contain a WIDENING wave of AI-assisted hacks... Beijing urges firms to PULL THE PLUG on breached networks, SCMP says](https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace) (SCMP)
 - [Huawei hits a RECORD 1 TRILLION YUAN in sales... and touts MASSIVE demand for its AI chips, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand) (Bloomberg)
 - [FIVE tech giants on track to OUTSPEND the rest of the S&P 500 COMBINED... $1.2 TRILLION in capex expected in 2027, FT says](https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55) (Financial Times)
 - [Sellers of SMUGGLED Nvidia chips are building LEGITIMATE AI businesses in China, an FT probe of corporate ties finds](https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31) (Financial Times)
@@ -28,6 +29,7 @@ Updated Wednesday, December 30, 2026, 01:13 ET. Every headline links to the orig
 - [EIGHT PRIZES in his debut year... now an Australian writer is ACCUSED of WHOLESALE AI use. He DENIES it, the Guardian reports](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai) (The Guardian)
 - [Billionaire Ray Dalio says man has INVENTED A NEW SPECIES... 'AI has a MIND OF ITS OWN'](https://fortune.com/article/ray-dalio-ai-predictions-2027-human-extinction-ai-new-species-agents-openai-anthropic-cybersecurity/) (Fortune)
 - [Gary Marcus: Is Scott Aaronson a “raging doofus”?](https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus) (Marcus on AI · Opinion)
+- ['WE'RE SORRY,' says an Anthropic staffer as it SCRAPS Claude's hidden DEVICE CHECK...](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/) (CyberScoop)
 - [Hegseth's $11.7 BILLION drone 'ELITE EIGHT' has one problem: Congress HASN'T APPROVED THE MONEY](https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/) (Fortune)
 - [One of Ukraine's DRONE PIONEERS warns AI could make weapons UNCONTROLLABLE in war, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war) (Bloomberg)
 - [A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says](https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack) (The Guardian)
@@ -53,7 +55,6 @@ Updated Wednesday, December 30, 2026, 01:13 ET. Every headline links to the orig
 - [Revenue must grow SUBSTANTIALLY to justify a TRILLION-DOLLAR-PLUS OpenAI, its investors tell the FT...](https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a) (Financial Times)
 - [TOYMAKERS borrow heavily to rent out AI CHIPS in China's boom... yet only 36.8% of capacity got used](https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/) (Rest of World)
 - [Premarket Monday: NVIDIA falls nearly 3% and COREWEAVE 5% as the CHIP CURBS near law... and the US STRIKES Cuba](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html) (CNBC)
-- ['UNPLUG THE INTERNET': accountants across China DISCONNECT as AI-enabled hackers hit payment links](https://www.scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links) (SCMP)
 - [Amazon's AI health assistant DUPED into listing its OWN BUGS, FT says...](https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b) (Financial Times)
 
 ## Quote of the Day
@@ -63,15 +64,15 @@ Updated Wednesday, December 30, 2026, 01:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), up 13 in 24 hours.**
+How Sci-Fi is Today? **54/100, Uncanny (level 3 of 5), up 12 in 24 hours.**
 
 What moved it:
 
-- Hackers stole Gemini 4 code over Christmas, Google says (+10)
-- North Korean operatives use AI-faked photos to get jobs in Japan (+7)
-- Older stories cooling off (-4)
+- Hackers stole Gemini 4 code over Christmas, Google says (+9)
+- North Korean operatives use AI-faked photos to get jobs in Japan (+6)
+- Older stories cooling off (-3)
 
-Last 24 hours: 37 at 04:13 ET, 41 at 07:16 ET, 66 at 10:14 ET, 68 at 13:14 ET, 59 at 16:14 ET, 65 at 19:15 ET, 56 at 22:14 ET, 53 at 01:13 ET.
+Last 24 hours: 40 at 05:13 ET, 42 at 08:13 ET, 70 at 11:15 ET, 63 at 14:15 ET, 58 at 17:13 ET, 62 at 20:12 ET, 56 at 23:13 ET, 54 at 02:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
