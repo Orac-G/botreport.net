@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,16 +10,18 @@ Updated Thursday, December 31, 2026, 09:14 ET. Every headline links to the origi
 
 ## Top stories
 
+- [Up for SALE at $15,000 in a Cambodian scam compound... he asked CHATGPT how to get out, AP reports](https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299) (AP)
 - [18 European BANKS curb online services as hacks SURGE... Italy's came 'VIA AI,' its IT firm says](https://therecord.media/european-banks-shut-online-services-amid-ai-fears) (The Record)
-- ['A LOT OF LUCK': Amodei says Anthropic AVOIDED being compromised by this week's attacks...](https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft) (Euronews)
 - [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
 - [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 
 ## All stories (newest first)
 
+- [Dean Ball: The Time You Didn’t Hear](https://www.hyperdimensional.co/p/the-time-you-didnt-hear) (Hyperdimensional · Opinion)
 - [Xcel to power an UNNAMED hyperscaler for 20 YEARS... about $8 BILLION to build](https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [China issues a SECOND URGENT ALERT in three days... AI hackers are DRAINING corporate bank accounts, SCMP says](https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts) (SCMP)
 - [Claude's desktop app sent PRIVATE CHAT TITLES to fraud firm Sift, a researcher claims... one a HEALTH query](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (David Bellamy (GitHub) · Not yet verified)
+- ['A LOT OF LUCK': Amodei says Anthropic AVOIDED being compromised by this week's attacks...](https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft) (Euronews)
 - [Data centre builders now hand CHEQUES to households... and put residents on the PAYROLL as advocates, FT reports](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5) (Financial Times)
 - ['BEATEN AND EXHAUSTED': hedge funds suffer in the AI rout... on track for their WORST YEAR since 2022, FT says](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066) (Financial Times)
 - [Noah Smith: Let people write with AI](https://www.noahpinion.blog/p/let-people-write-with-ai) (Noahpinion · Opinion)
@@ -64,15 +66,15 @@ Updated Thursday, December 31, 2026, 09:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **56/100, Uncanny (level 3 of 5), down 3 in 24 hours.**
+How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- 18 European banks curb online services as hacks surge (+15)
-- NIST deprecates P-256 after frontier labs' code-breaking (+11)
-- Older stories cooling off (-29)
+- 18 European banks curb online services as hacks surge (+14)
+- NIST deprecates P-256 after frontier labs' code-breaking (+10)
+- Older stories cooling off (-21)
 
-Last 24 hours: 59 at 09:17 ET, 63 at 12:14 ET, 55 at 15:14 ET, 50 at 18:13 ET, 51 at 21:13 ET, 55 at 00:13 ET, 50 at 03:13 ET, 50 at 06:14 ET, 56 at 09:14 ET.
+Last 24 hours: 56 at 10:16 ET, 61 at 13:14 ET, 55 at 16:14 ET, 51 at 19:14 ET, 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
