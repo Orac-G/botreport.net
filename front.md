@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 16:15 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 17:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -69,15 +69,15 @@ Updated Thursday, December 31, 2026, 16:15 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **67/100, Surreal (level 4 of 5), up 12 in 24 hours.**
+How Sci-Fi is Today? **62/100, Surreal (level 4 of 5), up 8 in 24 hours.**
 
 What moved it:
 
-- Virginia: 5th state this month to declare a cyber emergency (+13)
 - Grok 5 arrives, topping rivals on SpaceX's own tests (+13)
-- Older stories cooling off (-14)
+- Virginia: 5th state this month to declare a cyber emergency (+8)
+- Older stories cooling off (-13)
 
-Last 24 hours: 51 at 19:14 ET, 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET, 62 at 13:14 ET, 67 at 16:15 ET.
+Last 24 hours: 54 at 17:13 ET, 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET, 52 at 05:13 ET, 58 at 08:14 ET, 64 at 11:13 ET, 67 at 14:16 ET, 62 at 17:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
