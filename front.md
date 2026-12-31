@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 06:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Thursday, December 31, 2026, 06:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [China issues a SECOND URGENT ALERT in three days... AI hackers are DRAINING corporate bank accounts, SCMP says](https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts) (SCMP)
+- [Claude's desktop app sent PRIVATE CHAT TITLES to fraud firm Sift, a researcher claims... one a HEALTH query](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (David Bellamy (GitHub) · Not yet verified)
 - [Data centre builders now hand CHEQUES to households... and put residents on the PAYROLL as advocates, FT reports](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5) (Financial Times)
 - ['BEATEN AND EXHAUSTED': hedge funds suffer in the AI rout... on track for their WORST YEAR since 2022, FT says](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066) (Financial Times)
 - [Noah Smith: Let people write with AI](https://www.noahpinion.blog/p/let-people-write-with-ai) (Noahpinion · Opinion)
@@ -59,7 +61,6 @@ Updated Thursday, December 31, 2026, 06:14 ET. Every headline links to the origi
 - [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
 - [China's MiniMax REBUILDS its cyber defences after its own tests showed AI systems could REPEATEDLY BREAK IN, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences) (SCMP · Company claim)
 - [A BARRAGE of AI VIDEOS falsely shows Cubans CELEBRATING the US attack, experts say...](https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba) (The Guardian)
-- [Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says](https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea) (i24NEWS)
 
 ## Quote of the Day
 
@@ -68,15 +69,15 @@ Updated Thursday, December 31, 2026, 06:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **50/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
+How Sci-Fi is Today? **56/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
 
 What moved it:
 
-- NIST deprecates P-256 after frontier labs' code-breaking (+13)
-- Amodei: Anthropic dodged this week's attacks, partly by luck (+13)
-- Older stories cooling off (-23)
+- NIST deprecates P-256 after frontier labs' code-breaking (+12)
+- Amodei: Anthropic dodged this week's attacks, partly by luck (+11)
+- Older stories cooling off (-14)
 
-Last 24 hours: 59 at 09:17 ET, 63 at 12:14 ET, 55 at 15:14 ET, 50 at 18:13 ET, 51 at 21:13 ET, 55 at 00:13 ET, 50 at 03:13 ET, 50 at 06:14 ET.
+Last 24 hours: 47 at 07:14 ET, 56 at 10:16 ET, 61 at 13:14 ET, 55 at 16:14 ET, 51 at 19:14 ET, 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

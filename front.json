@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-31T11:14:01Z",
- "nextUpdate": "2026-12-31T12:18:00Z",
+ "updated": "2026-12-31T12:14:30Z",
+ "nextUpdate": "2026-12-31T13:18:00Z",
  "lead": [
   {
    "headline": "NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027: Citing 'cryptanalytic advances recently disclosed by U.S. frontier SI labs', NIST says elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated now and disallowed after Dec. 31, 2027, as it accelerates the move to post-quantum encryption. The same day the NSA named the algorithms it sees as vulnerable to AI-assisted discoveries, P-256 among them, Reuters reports; a senior administration official said the threat is not 'immediate and widespread'.",
@@ -45,6 +45,25 @@
   }
  ],
  "stories": [
+  {
+   "headline": "China issues a SECOND URGENT ALERT in three days... AI hackers are DRAINING corporate bank accounts, SCMP says",
+   "source": "SCMP",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
+   "found": "2026-12-31T12:11:00Z",
+   "section": "tech"
+  },
+  {
+   "headline": "Claude's desktop app sent PRIVATE CHAT TITLES to fraud firm Sift, a researcher claims... one a HEALTH query",
+   "source": "David Bellamy (GitHub)",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "found": "2026-12-31T12:11:00Z",
+   "section": "tech",
+   "label": "Not yet verified",
+   "hackerNews": {
+    "url": "https://news.ycombinator.com/item?id=51130170",
+    "comments": 166
+   }
+  },
   {
    "headline": "Data centre builders now hand CHEQUES to households... and put residents on the PAYROLL as advocates, FT reports",
    "source": "Financial Times",
@@ -359,13 +378,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
    "found": "2026-12-29T13:11:00Z",
    "section": "military"
-  },
-  {
-   "headline": "Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says",
-   "source": "i24NEWS",
-   "url": "https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea",
-   "found": "2026-12-29T12:11:00Z",
-   "section": "military"
   }
  ],
  "quoteOfTheDay": {
@@ -374,58 +386,62 @@
   "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047"
  },
  "skynetOMeter": {
-  "score": 50,
+  "score": 56,
   "outOf": 100,
   "level": 3,
   "levelName": "Uncanny",
-  "change": 3,
+  "change": 9,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 13,
+    "points": 12,
     "story": "NIST deprecates P-256 after frontier labs' code-breaking"
    },
    {
-    "points": 13,
+    "points": 11,
     "story": "Amodei: Anthropic dodged this week's attacks, partly by luck"
    },
    {
-    "points": -23,
+    "points": -14,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-30T14:17:17Z",
-    "score": 59
+    "t": "2026-12-30T12:14:57Z",
+    "score": 47
    },
    {
-    "t": "2026-12-30T17:14:12Z",
-    "score": 63
+    "t": "2026-12-30T15:16:20Z",
+    "score": 56
    },
    {
-    "t": "2026-12-30T20:14:00Z",
+    "t": "2026-12-30T18:14:04Z",
+    "score": 61
+   },
+   {
+    "t": "2026-12-30T21:14:36Z",
     "score": 55
    },
    {
-    "t": "2026-12-30T23:13:29Z",
-    "score": 50
-   },
-   {
-    "t": "2026-12-31T02:13:56Z",
+    "t": "2026-12-31T00:14:05Z",
     "score": 51
    },
    {
-    "t": "2026-12-31T05:13:43Z",
-    "score": 55
+    "t": "2026-12-31T03:15:44Z",
+    "score": 59
    },
    {
-    "t": "2026-12-31T08:13:28Z",
-    "score": 50
+    "t": "2026-12-31T06:13:37Z",
+    "score": 51
    },
    {
-    "t": "2026-12-31T11:14:01Z",
-    "score": 50
+    "t": "2026-12-31T09:13:37Z",
+    "score": 46
+   },
+   {
+    "t": "2026-12-31T12:14:30Z",
+    "score": 56
    }
   ],
   "question": "How Sci-Fi is Today?",
