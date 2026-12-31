@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,14 +10,15 @@ Updated Thursday, December 31, 2026, 01:13 ET. Every headline links to the origi
 
 ## Top stories
 
+- [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
 - [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 - [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 - [Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047) (NBC News)
-- [AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN](https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html) (Reuters via Yahoo News)
 
 ## All stories (newest first)
 
-- [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'... it 'never asked the customer,' suit claims](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
+- [Data centre builders now hand CHEQUES to households... and put residents on the PAYROLL as advocates, FT reports](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5) (Financial Times)
+- ['BEATEN AND EXHAUSTED': hedge funds suffer in the AI rout... on track for their WORST YEAR since 2022, FT says](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066) (Financial Times)
 - [Noah Smith: Let people write with AI](https://www.noahpinion.blog/p/let-people-write-with-ai) (Noahpinion · Opinion)
 - [OpenAI's hardware chief WON'T RULE OUT building its OWN CHIP FAB... 'go full full full VERTICAL'](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical) (Semafor)
 - [Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED](https://therecord.media/singapore-cyberattacks-hiv-ai) (The Record)
@@ -30,6 +31,7 @@ Updated Thursday, December 31, 2026, 01:13 ET. Every headline links to the origi
 - [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... MUSK says HE cut off Claude, and it's RESOLVED](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
 - [Spain ARRESTS a 21-year-old SUSPECTED of the AI-POWERED hack on its TRAFFIC AUTHORITY](https://www.yahoo.com/news/articles/spain-arrests-man-suspected-ai-112211493.html) (Reuters via Yahoo News)
 - [Ethereum researcher claims an AI-aided attack BEATS the standard way to crack P-521... method kept SECRET](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) (The Block · Not yet verified)
+- [AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN](https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html) (Reuters via Yahoo News)
 - [AI agents REFUSED stolen bank logins... so their hacker aimed them at EMAIL SERVERS instead, Group-IB says](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) (The Record)
 - [Microsoft's AI chief predicts a 'SERIOUS LOSS OF CONTROL' incident in 2027... and world leaders agreeing a PAUSE](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian · Corrected: An earlier headline said Suleyman predicted agents on laptops by July; his own list says agents that were frontier during July's Hugging Face attack will run on a high-end laptop.)
 - [China's Moore Threads unveils a HOMEGROWN AI training chip with 'THREE TIMES' the power... DAYS before tough new US curbs become law](https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/) (Fortune · Company claim)
@@ -60,8 +62,6 @@ Updated Thursday, December 31, 2026, 01:13 ET. Every headline links to the origi
 - [Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says](https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea) (i24NEWS)
 - [Claude users are CANCELING IN FURY over Anthropic's HIDDEN TRACKING TOOL, Axios reports](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
 - [UK jobs being 'DEVOURED' by AI, says the boss of recruiter Reed... graduate ads down nearly 80%](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) (The Guardian)
-- [FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code and Cursor logins, Unit 42 says](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/) (Unit 42 (Palo Alto Networks))
-- [Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION](https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value) (Bloomberg)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Thursday, December 31, 2026, 01:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **51/100, Uncanny (level 3 of 5), down 2 in 24 hours.**
+How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), down 1 in 24 hours.**
 
 What moved it:
 
-- NIST deprecates P-256 after frontier labs' code-breaking (+17)
-- Singapore HIV charity gets a ransom note amid a wave of hacks (+6)
-- Older stories cooling off (-25)
+- NIST deprecates P-256 after frontier labs' code-breaking (+16)
+- Hedge funds 'beaten and exhausted' by the AI rout, FT says (+6)
+- Older stories cooling off (-23)
 
-Last 24 hours: 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET, 56 at 10:16 ET, 61 at 13:14 ET, 55 at 16:14 ET, 51 at 19:14 ET, 59 at 22:15 ET, 51 at 01:13 ET.
+Last 24 hours: 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET, 55 at 14:14 ET, 54 at 17:13 ET, 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

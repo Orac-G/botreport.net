@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-31T06:13:37Z",
- "nextUpdate": "2026-12-31T07:18:00Z",
+ "updated": "2026-12-31T07:13:37Z",
+ "nextUpdate": "2026-12-31T08:18:00Z",
  "lead": [
   {
    "headline": "NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027: Citing 'cryptanalytic advances recently disclosed by U.S. frontier SI labs', NIST says elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated now and disallowed after Dec. 31, 2027, as it accelerates the move to post-quantum encryption. The same day the NSA named the algorithms it sees as vulnerable to AI-assisted discoveries, P-256 among them, Reuters reports; a senior administration official said the threat is not 'immediate and widespread'.",
@@ -15,6 +15,13 @@
   }
  ],
  "topLinks": [
+  {
+   "headline": "Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...",
+   "source": "Boswell v. Anthropic (N.D. Cal.)",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "found": "2026-12-31T06:11:00Z",
+   "section": "tech"
+  },
   {
    "headline": "China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says",
    "source": "Japan Times",
@@ -35,22 +42,22 @@
    "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
    "found": "2026-12-30T17:11:00Z",
    "section": "business"
-  },
-  {
-   "headline": "AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN",
-   "source": "Reuters via Yahoo News",
-   "url": "https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html",
-   "found": "2026-12-30T14:11:00Z",
-   "section": "politics"
   }
  ],
  "stories": [
   {
-   "headline": "Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'... it 'never asked the customer,' suit claims",
-   "source": "Boswell v. Anthropic (N.D. Cal.)",
-   "url": "https://www.hallattorneys.com/dockets/anthropic",
-   "found": "2026-12-31T06:11:00Z",
-   "section": "tech"
+   "headline": "Data centre builders now hand CHEQUES to households... and put residents on the PAYROLL as advocates, FT reports",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
+   "found": "2026-12-31T07:11:00Z",
+   "section": "business"
+  },
+  {
+   "headline": "'BEATEN AND EXHAUSTED': hedge funds suffer in the AI rout... on track for their WORST YEAR since 2022, FT says",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066",
+   "found": "2026-12-31T07:11:00Z",
+   "section": "business"
   },
   {
    "headline": "Noah Smith: Let people write with AI",
@@ -143,6 +150,13 @@
    "found": "2026-12-30T16:11:00Z",
    "section": "tech",
    "label": "Not yet verified"
+  },
+  {
+   "headline": "AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN",
+   "source": "Reuters via Yahoo News",
+   "url": "https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html",
+   "found": "2026-12-30T14:11:00Z",
+   "section": "politics"
   },
   {
    "headline": "AI agents REFUSED stolen bank logins... so their hacker aimed them at EMAIL SERVERS instead, Group-IB says",
@@ -370,20 +384,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
    "found": "2026-12-29T10:11:00Z",
    "section": "business"
-  },
-  {
-   "headline": "FAKE DOWNLOAD sites plant 'DIGGER' malware that STEALS Claude Code and Cursor logins, Unit 42 says",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
-   "found": "2026-12-29T07:11:00Z",
-   "section": "tech"
-  },
-  {
-   "headline": "Barred by APPLE, China's AI COMPANION app Tipsy Chat DOUBLES its value to more than $1 BILLION",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
-   "found": "2026-12-29T02:11:00Z",
-   "section": "business"
   }
  ],
  "quoteOfTheDay": {
@@ -392,62 +392,62 @@
   "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047"
  },
  "skynetOMeter": {
-  "score": 51,
+  "score": 53,
   "outOf": 100,
   "level": 3,
   "levelName": "Uncanny",
-  "change": -2,
+  "change": -1,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 17,
+    "points": 16,
     "story": "NIST deprecates P-256 after frontier labs' code-breaking"
    },
    {
     "points": 6,
-    "story": "Singapore HIV charity gets a ransom note amid a wave of hacks"
+    "story": "Hedge funds 'beaten and exhausted' by the AI rout, FT says"
    },
    {
-    "points": -25,
+    "points": -23,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-30T06:13:43Z",
-    "score": 53
+    "t": "2026-12-30T07:14:22Z",
+    "score": 54
    },
    {
-    "t": "2026-12-30T09:13:17Z",
-    "score": 49
+    "t": "2026-12-30T10:14:24Z",
+    "score": 46
    },
    {
-    "t": "2026-12-30T12:14:57Z",
-    "score": 47
+    "t": "2026-12-30T13:13:31Z",
+    "score": 44
    },
    {
-    "t": "2026-12-30T15:16:20Z",
-    "score": 56
+    "t": "2026-12-30T16:14:12Z",
+    "score": 66
    },
    {
-    "t": "2026-12-30T18:14:04Z",
-    "score": 61
-   },
-   {
-    "t": "2026-12-30T21:14:36Z",
+    "t": "2026-12-30T19:14:05Z",
     "score": 55
    },
    {
-    "t": "2026-12-31T00:14:05Z",
-    "score": 51
+    "t": "2026-12-30T22:13:53Z",
+    "score": 54
    },
    {
-    "t": "2026-12-31T03:15:44Z",
-    "score": 59
+    "t": "2026-12-31T01:13:54Z",
+    "score": 48
    },
    {
-    "t": "2026-12-31T06:13:37Z",
-    "score": 51
+    "t": "2026-12-31T04:13:46Z",
+    "score": 58
+   },
+   {
+    "t": "2026-12-31T07:13:37Z",
+    "score": 53
    }
   ],
   "question": "How Sci-Fi is Today?",
