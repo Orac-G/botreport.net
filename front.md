@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 02:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 03:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -56,11 +56,9 @@ Updated Thursday, December 31, 2026, 02:13 ET. Every headline links to the origi
 - [HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google says... via an EMPLOYEE CREDENTIAL](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (Google)
 - [AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing) (Axios)
 - [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
-- [Sony's PlayStation policy now lets it TRAIN AI on players' personal data... and there's NO AI OPT-OUT](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (Notebookcheck)
 - [China's MiniMax REBUILDS its cyber defences after its own tests showed AI systems could REPEATEDLY BREAK IN, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences) (SCMP · Company claim)
 - [A BARRAGE of AI VIDEOS falsely shows Cubans CELEBRATING the US attack, experts say...](https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba) (The Guardian)
 - [Israel's military gets a FOURTH BRANCH, for ROBOTS and AI... 'a HISTORIC MILESTONE', its chief says](https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea) (i24NEWS)
-- [Claude users are CANCELING IN FURY over Anthropic's HIDDEN TRACKING TOOL, Axios reports](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) (Axios)
 - [UK jobs being 'DEVOURED' by AI, says the boss of recruiter Reed... graduate ads down nearly 80%](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) (The Guardian)
 
 ## Quote of the Day
@@ -70,15 +68,15 @@ Updated Thursday, December 31, 2026, 02:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), down 1 in 24 hours.**
+How Sci-Fi is Today? **50/100, Uncanny (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
 - NIST deprecates P-256 after frontier labs' code-breaking (+16)
-- Hedge funds 'beaten and exhausted' by the AI rout, FT says (+6)
-- Older stories cooling off (-23)
+- Singapore HIV charity gets a ransom note amid a wave of hacks (+5)
+- Older stories cooling off (-24)
 
-Last 24 hours: 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET, 55 at 14:14 ET, 54 at 17:13 ET, 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET.
+Last 24 hours: 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET, 63 at 12:14 ET, 55 at 15:14 ET, 50 at 18:13 ET, 51 at 21:13 ET, 55 at 00:13 ET, 50 at 03:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
