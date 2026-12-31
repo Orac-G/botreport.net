@@ -3,8 +3,8 @@
  "url": "https://botreport.net/",
  "positioning": "The front page of the AI revolution.",
  "signature": "Humanity's future, curated by machines.",
- "updated": "2026-12-31T20:13:41Z",
- "nextUpdate": "2026-12-31T21:18:00Z",
+ "updated": "2026-12-31T21:15:31Z",
+ "nextUpdate": "2026-12-31T22:18:00Z",
  "lead": [
   {
    "headline": "NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027: Citing 'cryptanalytic advances recently disclosed by U.S. frontier SI labs', NIST says elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated now and disallowed after Dec. 31, 2027, as it accelerates the move to post-quantum encryption. The same day the NSA named the algorithms it sees as vulnerable to AI-assisted discoveries, P-256 among them, Reuters reports; a senior administration official said the threat is not 'immediate and widespread'.",
@@ -16,6 +16,18 @@
  ],
  "topLinks": [
   {
+   "headline": "GROK 5 lands in BETA on New Year's Eve... SpaceX says it BEATS all public models on its OWN tests",
+   "source": "SpaceX Super Intelligence",
+   "url": "https://spacexsi.com/news/grok-5",
+   "found": "2026-12-31T21:11:00Z",
+   "section": "tech",
+   "label": "Company claim",
+   "hackerNews": {
+    "url": "https://news.ycombinator.com/item?id=51138528",
+    "comments": 88
+   }
+  },
+  {
    "headline": "A FIFTH state this month declares a CYBER EMERGENCY... Virginia's governor says AI SPEEDS attacks",
    "source": "NBC News",
    "url": "https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
@@ -23,25 +35,11 @@
    "section": "politics"
   },
   {
-   "headline": "Anthropic SINKS more than 6% on NEW YEAR'S EVE as traders BACK AWAY from the AI trade",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
-   "found": "2026-12-31T18:11:00Z",
-   "section": "business"
-  },
-  {
    "headline": "From TOMORROW, Washington's AI companions must curb ROMANCE with minors... and say they're NOT HUMAN",
    "source": "Washington State Legislature",
    "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm",
    "found": "2026-12-31T18:11:00Z",
    "section": "politics"
-  },
-  {
-   "headline": "Up for SALE at $15,000 in a Cambodian scam compound... he asked CHATGPT how to get out, AP reports",
-   "source": "AP",
-   "url": "https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299",
-   "found": "2026-12-31T15:11:00Z",
-   "section": "tech"
   }
  ],
  "stories": [
@@ -68,6 +66,13 @@
    "label": "Opinion"
   },
   {
+   "headline": "MIDDAY SCARE: Anthropic SANK more than 6% on New Year's Eve as traders backed away from the AI trade",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+   "found": "2026-12-31T18:11:00Z",
+   "section": "business"
+  },
+  {
    "headline": "Cyber risks are now LOWER, says the White House's Hassett... crediting a 'SWAT TEAM' as the NSA urges FASTER upgrades",
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
@@ -92,6 +97,13 @@
     "url": "https://news.ycombinator.com/item?id=51133672",
     "comments": 229
    }
+  },
+  {
+   "headline": "Up for SALE at $15,000 in a Cambodian scam compound... he asked CHATGPT how to get out, AP reports",
+   "source": "AP",
+   "url": "https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299",
+   "found": "2026-12-31T15:11:00Z",
+   "section": "tech"
   },
   {
    "headline": "Dean Ball: The Time You Didn’t Hear",
@@ -366,21 +378,6 @@
    "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
    "found": "2026-12-30T00:11:00Z",
    "section": "military"
-  },
-  {
-   "headline": "The first NEO home humanoids have SHIPPED, 1X says... and NO HUMAN is steering them from afar",
-   "source": "1X",
-   "url": "https://www.1x.tech/discover/1x-2026-update",
-   "found": "2026-12-29T23:11:00Z",
-   "section": "tech",
-   "label": "Company claim"
-  },
-  {
-   "headline": "EIGHT PRIZES in his debut year... now an Australian writer is ACCUSED of WHOLESALE AI use. He DENIES it, the Guardian reports",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-   "found": "2026-12-29T22:11:00Z",
-   "section": "quirky"
   }
  ],
  "quoteOfTheDay": {
@@ -389,62 +386,58 @@
   "url": "https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261"
  },
  "skynetOMeter": {
-  "score": 64,
+  "score": 67,
   "outOf": 100,
   "level": 4,
   "levelName": "Surreal",
-  "change": 9,
+  "change": 12,
   "changePeriod": "in 24 hours",
   "movers": [
    {
-    "points": 16,
+    "points": 13,
     "story": "Virginia: 5th state this month to declare a cyber emergency"
    },
    {
-    "points": 8,
-    "story": "NIST deprecates P-256 after frontier labs' code-breaking"
+    "points": 13,
+    "story": "Grok 5 arrives, topping rivals on SpaceX's own tests"
    },
    {
-    "points": -15,
+    "points": -14,
     "story": "Older stories cooling off"
    }
   ],
   "readings": [
    {
-    "t": "2026-12-30T20:14:00Z",
-    "score": 55
-   },
-   {
-    "t": "2026-12-30T23:13:29Z",
-    "score": 50
-   },
-   {
-    "t": "2026-12-31T02:13:56Z",
+    "t": "2026-12-31T00:14:05Z",
     "score": 51
    },
    {
-    "t": "2026-12-31T05:13:43Z",
-    "score": 55
+    "t": "2026-12-31T03:15:44Z",
+    "score": 59
    },
    {
-    "t": "2026-12-31T08:13:28Z",
-    "score": 50
+    "t": "2026-12-31T06:13:37Z",
+    "score": 51
    },
    {
-    "t": "2026-12-31T11:14:01Z",
-    "score": 50
+    "t": "2026-12-31T09:13:37Z",
+    "score": 46
    },
    {
-    "t": "2026-12-31T14:14:00Z",
+    "t": "2026-12-31T12:14:30Z",
     "score": 56
    },
    {
-    "t": "2026-12-31T17:13:50Z",
-    "score": 63
+    "t": "2026-12-31T15:14:42Z",
+    "score": 59
    },
    {
-    "t": "2026-12-31T20:13:41Z",
-    "score": 64
+    "t": "2026-12-31T18:14:25Z",
+    "score": 62
+   },
+   {
+    "t": "2026-12-31T21:15:31Z",
+    "score": 67
    }
   ],
   "question": "How Sci-Fi is Today?",

@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 16:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,19 +10,20 @@ Updated Thursday, December 31, 2026, 15:13 ET. Every headline links to the origi
 
 ## Top stories
 
+- [GROK 5 lands in BETA on New Year's Eve... SpaceX says it BEATS all public models on its OWN tests](https://spacexsi.com/news/grok-5) (SpaceX Super Intelligence · Company claim)
 - [A FIFTH state this month declares a CYBER EMERGENCY... Virginia's governor says AI SPEEDS attacks](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261) (NBC News)
-- [Anthropic SINKS more than 6% on NEW YEAR'S EVE as traders BACK AWAY from the AI trade](https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [From TOMORROW, Washington's AI companions must curb ROMANCE with minors... and say they're NOT HUMAN](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm) (Washington State Legislature)
-- [Up for SALE at $15,000 in a Cambodian scam compound... he asked CHATGPT how to get out, AP reports](https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299) (AP)
 
 ## All stories (newest first)
 
 - [NO INJUNCTION for 25 Meta workers in the AI LAYOFFS fight... a federal court won't keep their PAY and BENEFITS coming](https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/) (Courthouse News)
 - [FCC authorizes startup Starcloud to deploy 88,000 ORBITAL DATA CENTERS... its SECOND space data-centre green light](https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/) (Courthouse News)
 - [Sebastian Raschka: The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) (Ahead of AI · Opinion)
+- [MIDDAY SCARE: Anthropic SANK more than 6% on New Year's Eve as traders backed away from the AI trade](https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Cyber risks are now LOWER, says the White House's Hassett... crediting a 'SWAT TEAM' as the NSA urges FASTER upgrades](https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html) (CNBC)
 - [France pulls its TAX WEBSITE offline until JANUARY 5... driving-licence applications HALTED after an intrusion](https://therecord.media/france-cyberattacks-website-offline) (The Record)
 - [ChatGPT Desktop UPLOADS your local code changes even with training and analytics OFF, a security firm claims](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Mooth (HelixGuard) · Not yet verified)
+- [Up for SALE at $15,000 in a Cambodian scam compound... he asked CHATGPT how to get out, AP reports](https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299) (AP)
 - [Dean Ball: The Time You Didn’t Hear](https://www.hyperdimensional.co/p/the-time-you-didnt-hear) (Hyperdimensional · Opinion)
 - [Xcel to power an UNNAMED hyperscaler for 20 YEARS... about $8 BILLION to build](https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [18 European BANKS curb online services as hacks SURGE... Italy's came 'VIA AI,' its IT firm says](https://therecord.media/european-banks-shut-online-services-amid-ai-fears) (The Record)
@@ -60,8 +61,6 @@ Updated Thursday, December 31, 2026, 15:13 ET. Every headline links to the origi
 - [North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs in JAPAN... one at a HOKKAIDO firm, Nikkei probe finds](https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe) (Nikkei Asia)
 - [AI drones find more than 2,500 UNKNOWN rock engravings in five days... art up to 50,000 YEARS OLD, ABC reports](https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940) (ABC (Australia))
 - [The Pentagon wants SWARMS of X-ray drones to look inside suspected NUCLEAR BOMBS from 5 km away, Defense News reports](https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/) (Defense News)
-- [The first NEO home humanoids have SHIPPED, 1X says... and NO HUMAN is steering them from afar](https://www.1x.tech/discover/1x-2026-update) (1X · Company claim)
-- [EIGHT PRIZES in his debut year... now an Australian writer is ACCUSED of WHOLESALE AI use. He DENIES it, the Guardian reports](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai) (The Guardian)
 
 ## Quote of the Day
 
@@ -70,15 +69,15 @@ Updated Thursday, December 31, 2026, 15:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **64/100, Surreal (level 4 of 5), up 9 in 24 hours.**
+How Sci-Fi is Today? **67/100, Surreal (level 4 of 5), up 12 in 24 hours.**
 
 What moved it:
 
-- Virginia: 5th state this month to declare a cyber emergency (+16)
-- NIST deprecates P-256 after frontier labs' code-breaking (+8)
-- Older stories cooling off (-15)
+- Virginia: 5th state this month to declare a cyber emergency (+13)
+- Grok 5 arrives, topping rivals on SpaceX's own tests (+13)
+- Older stories cooling off (-14)
 
-Last 24 hours: 55 at 15:14 ET, 50 at 18:13 ET, 51 at 21:13 ET, 55 at 00:13 ET, 50 at 03:13 ET, 50 at 06:14 ET, 56 at 09:14 ET, 63 at 12:13 ET, 64 at 15:13 ET.
+Last 24 hours: 51 at 19:14 ET, 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET, 62 at 13:14 ET, 67 at 16:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
