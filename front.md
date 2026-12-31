@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Wednesday, December 30, 2026, 20:13 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED](https://therecord.media/singapore-cyberattacks-hiv-ai) (The Record)
+- [Gary Marcus: Power and (ir)responsibility, versus results](https://garymarcus.substack.com/p/power-and-irresponsibility-versus) (Marcus on AI · Opinion)
 - [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times reports](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 - [A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...](https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/) (Defense News)
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
@@ -35,7 +37,6 @@ Updated Wednesday, December 30, 2026, 20:13 ET. Every headline links to the orig
 - [Huawei hits a RECORD 1 TRILLION YUAN in sales... and touts MASSIVE demand for its AI chips, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand) (Bloomberg)
 - [FIVE tech giants on track to OUTSPEND the rest of the S&P 500 COMBINED... $1.2 TRILLION in capex expected in 2027, FT says](https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55) (Financial Times)
 - [Sellers of SMUGGLED Nvidia chips are building LEGITIMATE AI businesses in China, an FT probe of corporate ties finds](https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31) (Financial Times)
-- [As Korea's trading year ended, Samsung shares were heading for their WORST QUARTER SINCE 2000, Bloomberg said](https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts) (Bloomberg)
 - [North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs in JAPAN... one at a HOKKAIDO firm, Nikkei probe finds](https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe) (Nikkei Asia)
 - [AI drones find more than 2,500 UNKNOWN rock engravings in five days... art up to 50,000 YEARS OLD, ABC reports](https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940) (ABC (Australia))
 - [The Pentagon wants SWARMS of X-ray drones to look inside suspected NUCLEAR BOMBS from 5 km away, Defense News reports](https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/) (Defense News)
@@ -47,7 +48,6 @@ Updated Wednesday, December 30, 2026, 20:13 ET. Every headline links to the orig
 - [One of Ukraine's DRONE PIONEERS warns AI could make weapons UNCONTROLLABLE in war, Bloomberg reports](https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war) (Bloomberg)
 - [A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says](https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack) (The Guardian)
 - [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
-- [Italy PULLS OUT of the race for an EU AI GIGAFACTORY... not sure there's the DEMAND, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns) (Bloomberg)
 - [HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google says... via an EMPLOYEE CREDENTIAL](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (Google)
 - [AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing) (Axios)
 - [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
@@ -67,15 +67,15 @@ Updated Wednesday, December 30, 2026, 20:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **48/100, Uncanny (level 3 of 5), down 14 in 24 hours.**
+How Sci-Fi is Today? **51/100, Uncanny (level 3 of 5), down 3 in 24 hours.**
 
 What moved it:
 
+- Singapore HIV charity gets a ransom note amid a wave of hacks (+10)
 - Microsoft AI chief predicts a 'loss of control' incident in 2027 (+8)
-- A drone-hunting drone ships to SOCOM, Marines and Ukraine (+5)
-- Older stories cooling off (-27)
+- Older stories cooling off (-21)
 
-Last 24 hours: 56 at 23:13 ET, 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET, 55 at 14:14 ET, 54 at 17:13 ET, 48 at 20:13 ET.
+Last 24 hours: 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET, 63 at 12:14 ET, 55 at 15:14 ET, 50 at 18:13 ET, 51 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

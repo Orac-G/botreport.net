@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31T01:13:54Z",
+ "updated": "2026-12-31T02:13:56Z",
  "stories": [
+  {
+   "id": "therecord-singapore-hiv-clinic-ransom-ai-wave",
+   "cat": "tech",
+   "h": "Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED",
+   "src": "The Record",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "t": "2026-12-31T02:11:00Z",
+   "tldr": "Action for AIDS Singapore says an anonymous email claimed data was taken from its HIV testing systems and demanded payment, The Record reports. Since Dec. 22 the state lottery, banks, a hospital and a healthcare system have also been hit; officials say AI helps attackers find flaws cheaply.",
+   "col": 2,
+   "card": "Singapore HIV charity gets a ransom note amid a wave of hacks",
+   "added": "2026-12-31T02:14:29Z"
+  },
   {
    "id": "japantimes-china-measured-retaliation-chip-curbs",
    "cat": "politics",
@@ -302,18 +314,6 @@
    "added": "2026-12-30T05:14:08Z"
   },
   {
-   "id": "bloomberg-samsung-worst-quarter-since-2000-ai-doubts",
-   "cat": "business",
-   "h": "As Korea's trading year ended, Samsung shares were heading for their WORST QUARTER SINCE 2000, Bloomberg said",
-   "src": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
-   "t": "2026-12-30T04:11:00Z",
-   "tldr": "Samsung Electronics shares are on course for their worst quarter since 2000, Bloomberg reports, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
-   "col": 2,
-   "card": "Samsung stock was on course for its worst quarter since 2000",
-   "added": "2026-12-30T04:13:47Z"
-  },
-  {
    "id": "nikkei-north-korea-it-workers-ai-japan",
    "cat": "politics",
    "h": "North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs in JAPAN... one at a HOKKAIDO firm, Nikkei probe finds",
@@ -456,18 +456,6 @@
    "card": "18 million lines of code claim a piece of math's grand theory",
    "added": "2026-12-29T16:15:28Z",
    "col": 2
-  },
-  {
-   "id": "bloomberg-italy-drops-eu-ai-gigafactory-bid",
-   "cat": "business",
-   "src": "Bloomberg",
-   "h": "Italy PULLS OUT of the race for an EU AI GIGAFACTORY... not sure there's the DEMAND, Bloomberg says",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
-   "t": "2026-12-29T16:11:00Z",
-   "tldr": "Italy is dropping a bid for European Union funding to build a major artificial intelligence data center over concerns about whether there is enough demand to justify the investment, Bloomberg reports.",
-   "col": 2,
-   "card": "Italy quits EU AI gigafactory race, citing demand: Bloomberg",
-   "added": "2026-12-29T16:15:28Z"
   },
   {
    "id": "google-gemini4-code-stolen",
@@ -630,6 +618,19 @@
    "col": 1,
    "tldr": "Zvi Mowshowitz argues that Anthropic's alignment work amounts to standard techniques run with good discipline, and that patching specific observed failures won't scale as models grow more aware of being tested. He credits Anthropic's candour but says it still lacks a real alignment plan.",
    "added": "2026-12-30T19:14:35Z"
+  },
+  {
+   "id": "op-gary-marcus-12310116",
+   "cat": "tech",
+   "h": "Gary Marcus: Power and (ir)responsibility, versus results",
+   "src": "Marcus on AI",
+   "url": "https://garymarcus.substack.com/p/power-and-irresponsibility-versus",
+   "t": "2026-12-31T01:16:42Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "tldr": "Gary Marcus argues that AI leaders, including Meta's Alexandr Wang and some Anthropic staff, have been irresponsible in suggesting AI should decide who lives or dies. He says their products have delivered modest returns and real harms, so they have not earned their power, and hopes Congress acts soon.",
+   "added": "2026-12-31T02:14:29Z"
   }
  ],
  "quote": {
@@ -640,13 +641,13 @@
  },
  "meter": {
   "level": 3,
-  "score": 48,
-  "delta": -3,
+  "score": 51,
+  "delta": 3,
   "moves": [
    {
-    "d": 2,
-    "why": "China set to start with MEASURED retaliation as tough US AI-chip cu...",
-    "id": "japantimes-china-measured-retaliation-chip-curbs"
+    "d": 10,
+    "why": "Singapore's HIV testing charity gets a RANSOM note... the latest in...",
+    "id": "therecord-singapore-hiv-clinic-ransom-ai-wave"
    },
    {
     "d": -1,
@@ -660,30 +661,26 @@
    }
   ],
   "contrib": {
-   "nikkei-north-korea-it-workers-ai-japan": 0.8,
-   "fortune-moore-threads-s6000-export-law": 0.2,
-   "guardian-suleyman-loss-of-control-2027": 8.4,
-   "reuters-france-lecornu-ai-cyberattack-wave": 2.8,
-   "therecord-uzbekistan-ai-agents-hack": 3.9,
-   "nyt-spacex-covertly-used-claude-train-grok": 3.5,
+   "nikkei-north-korea-it-workers-ai-japan": 0.7,
+   "guardian-suleyman-loss-of-control-2027": 7.9,
+   "reuters-france-lecornu-ai-cyberattack-wave": 2.4,
+   "therecord-uzbekistan-ai-agents-hack": 3.4,
+   "nyt-spacex-covertly-used-claude-train-grok": 3.0,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.3,
-   "theblock-sanso-ai-elliptic-curve-p521": 3.5,
-   "nbc-meta-wang-apologizes-slur": 0.9,
-   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.4,
-   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.5,
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": 1.9,
-   "coindesk-bittensor-36m-tao-hack": 2.4,
-   "therecord-nsa-four-algorithms-ai-labs": 3.0,
-   "defensenews-neros-bandit-drone-killer": 4.7,
-   "japantimes-china-measured-retaliation-chip-curbs": 2.0,
+   "theblock-sanso-ai-elliptic-curve-p521": 3.0,
+   "nbc-meta-wang-apologizes-slur": 0.7,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.3,
+   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.4,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": 1.4,
+   "coindesk-bittensor-36m-tao-hack": 1.8,
+   "therecord-nsa-four-algorithms-ai-labs": 2.3,
+   "defensenews-neros-bandit-drone-killer": 3.6,
+   "japantimes-china-measured-retaliation-chip-curbs": 1.5,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 9.6,
    "koreaherald-korea-workers-hang-up-on-ai": -0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-24T02:13:20Z",
-    "s": 67
-   },
    {
     "t": "2026-12-24T03:13:54Z",
     "s": 60
@@ -1351,19 +1348,19 @@
    {
     "t": "2026-12-31T01:13:54Z",
     "s": 48
+   },
+   {
+    "t": "2026-12-31T02:13:56Z",
+    "s": 51
    }
   ],
-  "at": "2026-12-31T01:13:54Z",
+  "at": "2026-12-31T02:13:56Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -14,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-24T02:13:20Z",
-     "s": 67
-    },
     {
      "t": "2026-12-24T03:13:54Z",
      "s": 60
@@ -2031,85 +2028,87 @@
     {
      "t": "2026-12-31T01:13:54Z",
      "s": 48
+    },
+    {
+     "t": "2026-12-31T02:13:56Z",
+     "s": 51
     }
    ],
    "drivers": [
+    {
+     "d": 10,
+     "id": "therecord-singapore-hiv-clinic-ransom-ai-wave",
+     "text": "Singapore HIV charity gets a ransom note amid a wave of hacks"
+    },
     {
      "d": 8,
      "id": "guardian-suleyman-loss-of-control-2027",
      "text": "Microsoft AI chief predicts a 'loss of control' incident in 2027"
     },
     {
-     "d": 5,
-     "id": "defensenews-neros-bandit-drone-killer",
-     "text": "A drone-hunting drone ships to SOCOM, Marines and Ukraine"
-    },
-    {
-     "d": -27,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.4,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.5,
    "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": -0.1,
    "cnbc-okta-cyber-stocks-ai-attack-fears": -0.1,
-   "coindesk-bittensor-36m-tao-hack": -0.5,
+   "coindesk-bittensor-36m-tao-hack": -0.6,
    "defensenews-neros-bandit-drone-killer": -1.1,
-   "fortune-moore-threads-s6000-export-law": -0.1,
-   "guardian-suleyman-loss-of-control-2027": 0.2,
-   "japantimes-china-measured-retaliation-chip-curbs": 2.0,
-   "koreaherald-korea-workers-hang-up-on-ai": 0.1,
+   "fortune-moore-threads-s6000-export-law": -0.2,
+   "guardian-suleyman-loss-of-control-2027": -0.5,
+   "japantimes-china-measured-retaliation-chip-curbs": -0.5,
    "nbc-meta-wang-apologizes-slur": -0.2,
    "nikkei-north-korea-it-workers-ai-japan": -0.1,
-   "nyt-spacex-covertly-used-claude-train-grok": -0.4,
-   "reuters-france-lecornu-ai-cyberattack-wave": -0.3,
-   "reuters-spain-arrest-ai-cyberattack-dgt": -0.1,
-   "theblock-sanso-ai-elliptic-curve-p521": -0.4,
-   "therecord-nsa-four-algorithms-ai-labs": -0.6,
-   "therecord-uzbekistan-ai-agents-hack": -0.4
+   "nyt-spacex-covertly-used-claude-train-grok": -0.5,
+   "reuters-france-lecornu-ai-cyberattack-wave": -0.4,
+   "theblock-sanso-ai-elliptic-curve-p521": -0.5,
+   "therecord-nsa-four-algorithms-ai-labs": -0.7,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 9.6,
+   "therecord-uzbekistan-ai-agents-hack": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "1x-neo-first-deliveries-no-teleoperation": -3.5,
-   "abc-murujuga-ai-drones-rock-art": -4.3,
+   "1x-neo-first-deliveries-no-teleoperation": -2.9,
+   "abc-murujuga-ai-drones-rock-art": -3.7,
    "bloomberg-italy-drops-eu-ai-gigafactory-bid": -0.2,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -3.6,
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": 1.9,
-   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.5,
-   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.4,
-   "coindesk-bittensor-36m-tao-hack": 2.4,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -3.5,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": 1.4,
+   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.4,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.3,
+   "coindesk-bittensor-36m-tao-hack": 1.8,
    "cyberscoop-anthropic-sorry-scraps-device-check": 0.9,
-   "defensenews-dtra-xray-drone-swarms-nukes": -4.3,
-   "defensenews-neros-bandit-drone-killer": 4.7,
-   "engadget-meta-wang-humans-stupid-leaked-audio": -3.5,
-   "fortune-dalio-ai-new-species": -1.7,
-   "fortune-hegseth-elite-eight-drones-unfunded": -0.4,
-   "fortune-moore-threads-s6000-export-law": 0.2,
+   "defensenews-dtra-xray-drone-swarms-nukes": -3.7,
+   "defensenews-neros-bandit-drone-killer": 3.6,
+   "engadget-meta-wang-humans-stupid-leaked-audio": -2.9,
+   "fortune-dalio-ai-new-species": -1.5,
+   "fortune-hegseth-elite-eight-drones-unfunded": -0.3,
    "fortune-science-chatbots-abandon-medical-advice": -0.6,
-   "google-gemini4-code-stolen": -4.0,
-   "guardian-ai-heart-inflammation-ct-scan": -0.9,
-   "guardian-australian-writer-eight-prizes-ai-accused": -2.7,
+   "google-gemini4-code-stolen": -3.9,
+   "guardian-ai-heart-inflammation-ct-scan": -0.7,
+   "guardian-australian-writer-eight-prizes-ai-accused": -2.3,
    "guardian-cuba-attack-ai-fake-videos": -0.3,
-   "guardian-suleyman-loss-of-control-2027": 8.4,
-   "i24-idf-robotics-force-launch": -2.9,
-   "japantimes-china-measured-retaliation-chip-curbs": 2.0,
+   "guardian-suleyman-loss-of-control-2027": 7.9,
+   "i24-idf-robotics-force-launch": -2.7,
+   "japantimes-china-measured-retaliation-chip-curbs": 1.5,
    "koreaherald-korea-workers-hang-up-on-ai": -0.4,
-   "nbc-meta-wang-apologizes-slur": 0.9,
-   "nikkei-north-korea-it-workers-ai-japan": 0.8,
+   "nbc-meta-wang-apologizes-slur": 0.7,
+   "nikkei-north-korea-it-workers-ai-japan": 0.7,
    "notebookcheck-playstation-ai-training-no-opt-out": -0.4,
    "nyt-musk-altman-zuckerberg-testify-congress": -0.2,
-   "nyt-spacex-covertly-used-claude-train-grok": 3.5,
-   "reuters-france-lecornu-ai-cyberattack-wave": 2.8,
+   "nyt-spacex-covertly-used-claude-train-grok": 3.0,
+   "reuters-france-lecornu-ai-cyberattack-wave": 2.4,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.3,
-   "sciam-langlands-anonymous-18m-lines": -5.8,
-   "scmp-minimax-ai-breach-own-defences": -2.6,
-   "theblock-sanso-ai-elliptic-curve-p521": 3.5,
-   "therecord-nsa-four-algorithms-ai-labs": 3.0,
-   "therecord-uzbekistan-ai-agents-hack": 3.9,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.3,
-   "wpm-wyoming-emergency-ai-cyberattacks": -2.6
+   "sciam-langlands-anonymous-18m-lines": -5.6,
+   "scmp-minimax-ai-breach-own-defences": -2.5,
+   "theblock-sanso-ai-elliptic-curve-p521": 3.0,
+   "therecord-nsa-four-algorithms-ai-labs": 2.3,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 9.6,
+   "therecord-uzbekistan-ai-agents-hack": 3.4,
+   "wpm-wyoming-emergency-ai-cyberattacks": -2.5
   }
  },
  "state": {
@@ -2260,21 +2259,21 @@
    ]
   },
   "crypto": {
-   "asOf": "20:14 ET",
+   "asOf": "20:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 51449.0,
-     "chg": 7.16
+     "price": 51406.0,
+     "chg": 7.11
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1648.0,
-     "chg": 7.36
+     "price": 1645.79,
+     "chg": 7.2
     }
    ]
   },
@@ -2382,7 +2381,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "20:14 ET",
+   "asOf": "20:15 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2428,5 +2427,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-31T02:18:00Z"
+ "next": "2026-12-31T03:18:00Z"
 }
