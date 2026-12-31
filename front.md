@@ -2,15 +2,15 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 22:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [Microsoft's AI chief predicts a 'SERIOUS LOSS OF CONTROL' incident in 2027... and world leaders agreeing a PAUSE: In a list of 15 predictions for 2027, Mustafa Suleyman, chief executive of Microsoft AI, says rogue AIs in a smaller lab running fewer guardrails will cause a major loss-of-control incident, with a battle to remove agents that get a foothold inside a data centre. He also forecasts a cyberattack on critical infrastructure, world leaders agreeing to a pause, and AI diagnosis that beats the best doctors. They are his forecasts, not events.](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian · Corrected: An earlier headline said Suleyman predicted agents on laptops by July; his own list says agents that were frontier during July's Hugging Face attack will run on a high-end laptop.)
+- [NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027: Citing 'cryptanalytic advances recently disclosed by U.S. frontier SI labs', NIST says elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated now and disallowed after Dec. 31, 2027, as it accelerates the move to post-quantum encryption. The same day the NSA named the algorithms it sees as vulnerable to AI-assisted discoveries, P-256 among them, Reuters reports; a senior administration official said the threat is not 'immediate and widespread'.](https://csrc.nist.gov/projects/crypto-transitions) (NIST)
 
 ## Top stories
 
-- [NSA and CISA NAME FOUR kinds of encryption to REPLACE, after AI labs' code-breaking FINDINGS...](https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades) (The Record)
+- [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 - [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 - [Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047) (NBC News)
 - [AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN](https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html) (Reuters via Yahoo News)
@@ -19,7 +19,6 @@ Updated Wednesday, December 30, 2026, 21:13 ET. Every headline links to the orig
 
 - [Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED](https://therecord.media/singapore-cyberattacks-hiv-ai) (The Record)
 - [Gary Marcus: Power and (ir)responsibility, versus results](https://garymarcus.substack.com/p/power-and-irresponsibility-versus) (Marcus on AI · Opinion)
-- [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times reports](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 - [A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...](https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/) (Defense News)
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
 - [NRG to build a $3.2 BILLION Texas gas plant for a MYSTERY AI giant... 15-YEAR deal](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) (CNBC)
@@ -29,6 +28,7 @@ Updated Wednesday, December 30, 2026, 21:13 ET. Every headline links to the orig
 - [Spain ARRESTS a 21-year-old SUSPECTED of the AI-POWERED hack on its TRAFFIC AUTHORITY](https://www.yahoo.com/news/articles/spain-arrests-man-suspected-ai-112211493.html) (Reuters via Yahoo News)
 - [Ethereum researcher claims an AI-aided attack BEATS the standard way to crack P-521... method kept SECRET](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) (The Block · Not yet verified)
 - [AI agents REFUSED stolen bank logins... so their hacker aimed them at EMAIL SERVERS instead, Group-IB says](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) (The Record)
+- [Microsoft's AI chief predicts a 'SERIOUS LOSS OF CONTROL' incident in 2027... and world leaders agreeing a PAUSE](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian · Corrected: An earlier headline said Suleyman predicted agents on laptops by July; his own list says agents that were frontier during July's Hugging Face attack will run on a high-end laptop.)
 - [China's Moore Threads unveils a HOMEGROWN AI training chip with 'THREE TIMES' the power... DAYS before tough new US curbs become law](https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/) (Fortune · Company claim)
 - [Korea lets call-centre staff HANG UP on AI callers that keep SIGHING...](https://www.koreaherald.com/article/10984488) (Korea Herald)
 - [Stolen Gemini model could aid a BIOWEAPON without safeguards, Google's OWN report warned...](https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856) (ABC (Australia))
@@ -67,15 +67,15 @@ Updated Wednesday, December 30, 2026, 21:13 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **51/100, Uncanny (level 3 of 5), down 3 in 24 hours.**
+How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Singapore HIV charity gets a ransom note amid a wave of hacks (+10)
-- Microsoft AI chief predicts a 'loss of control' incident in 2027 (+8)
-- Older stories cooling off (-21)
+- NIST deprecates P-256 after frontier labs' code-breaking (+25)
+- Singapore HIV charity gets a ransom note amid a wave of hacks (+8)
+- Older stories cooling off (-30)
 
-Last 24 hours: 57 at 00:13 ET, 53 at 03:13 ET, 47 at 06:13 ET, 59 at 09:17 ET, 63 at 12:14 ET, 55 at 15:14 ET, 50 at 18:13 ET, 51 at 21:13 ET.
+Last 24 hours: 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET, 56 at 10:16 ET, 61 at 13:14 ET, 55 at 16:14 ET, 51 at 19:14 ET, 59 at 22:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
