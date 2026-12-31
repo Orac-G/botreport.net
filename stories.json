@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:14:45Z",
+ "updated": "2026-12-31T14:14:12Z",
  "stories": [
   {
    "id": "nist-deprecates-p256-frontier-labs-cryptanalysis",
@@ -20,6 +20,18 @@
    "tldr": "NIST says elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated now and disallowed after Dec. 31, 2027, citing cryptanalytic advances disclosed by US frontier labs. Larger curves are deprecated after 2028, and quantum-vulnerable public-key algorithms are planned to be generally disallowed after 2032.",
    "card": "NIST deprecates P-256 after frontier labs' code-breaking",
    "added": "2026-12-31T03:16:27Z"
+  },
+  {
+   "id": "cnbc-xcel-20-year-hyperscaler-8b",
+   "cat": "business",
+   "h": "Xcel to power an UNNAMED hyperscaler for 20 YEARS... about $8 BILLION to build",
+   "src": "CNBC",
+   "url": "https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+   "t": "2026-12-31T14:11:00Z",
+   "tldr": "Xcel Energy disclosed in an SEC filing a 20-year electric service agreement with an unnamed hyperscaler, tied to about $8 billion of added capital spending for AI data centers, CNBC reports. Xcel shares rose more than 2% in premarket trading.",
+   "col": 0,
+   "card": "Xcel signs a 20-year deal to power an unnamed hyperscaler",
+   "added": "2026-12-31T14:14:20Z"
   },
   {
    "id": "therecord-european-banks-shut-online-services",
@@ -58,7 +70,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51130170",
-    "comments": 166
+    "comments": 275
    },
    "tldr": "Researcher David Bellamy has published cache files he says show Claude Desktop on macOS loading Sift's fraud-detection tracker through an Anthropic subdomain, with page-view beacons carrying plaintext chat titles, account IDs and about 75 device fingerprint parameters. He says message text was not included; Anthropic has not publicly responded.",
    "col": 1,
@@ -251,7 +263,7 @@
    "added": "2026-12-30T16:14:18Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51121955",
-    "comments": 426
+    "comments": 431
    }
   },
   {
@@ -467,7 +479,7 @@
    "label": "Company claim",
    "tldr": "1X says the first deliveries of its NEO home humanoid went this month to friends and family of the company in the San Francisco Bay Area, with a wider rollout through 2027. It says it removed remote human operation from the product and NEO now runs entirely autonomously.",
    "card": "1X ships its first home humanoids, no remote pilot",
-   "col": 2,
+   "col": 0,
    "added": "2026-12-29T23:14:21Z"
   },
   {
@@ -541,66 +553,6 @@
    "added": "2026-12-29T18:14:25Z"
   },
   {
-   "id": "guardian-ai-heart-inflammation-ct-scan",
-   "cat": "tech",
-   "h": "A simple AI tool spots HIDDEN HEART INFLAMMATION years before it can cause a heart attack, the Guardian says",
-   "src": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-   "t": "2026-12-29T17:11:00Z",
-   "tldr": "The Guardian reports that scientists have developed a simple AI tool that spots hidden heart inflammation years before it can cause a heart attack, using the low-radiation CT heart scans already used to measure calcium score. The Guardian says the technology could be a 'game-changer'.",
-   "col": 1,
-   "card": "AI spots hidden heart inflammation years early, Guardian says",
-   "added": "2026-12-29T17:15:20Z"
-  },
-  {
-   "id": "sciam-langlands-anonymous-18m-lines",
-   "cat": "tech",
-   "src": "Scientific American",
-   "h": "ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code",
-   "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
-   "t": "2026-12-29T16:11:00Z",
-   "label": "Not yet verified",
-   "tldr": "An anonymous GitHub user has posted about 18 million lines of code purporting to prove the Langlands connection for all general linear groups, a large part of the program, Scientific American reports. An AI-assisted audit by MIT's Andrew Sutherland had found no errors so far, but checking is ongoing.",
-   "card": "18 million lines of code claim a piece of math's grand theory",
-   "added": "2026-12-29T16:15:28Z",
-   "col": 1
-  },
-  {
-   "id": "google-gemini4-code-stolen",
-   "cat": "tech",
-   "src": "Google",
-   "h": "HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google says... via an EMPLOYEE CREDENTIAL",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "t": "2026-12-29T15:11:00Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=51104011",
-    "comments": 572
-   },
-   "tldr": "Google says an attacker used a vulnerability involving an employee credential to copy code from two Gemini 4 models, Hydrogen and Carbon, from a cloud testing environment on Dec. 24 and 25. It says it saw no access to customer, user or training data and is working with law enforcement.",
-   "img": {
-    "src": "img/googleplex.jpg",
-    "alt": "Google's headquarters campus in Mountain View, California (photo from 2013)",
-    "credit": "Austin McKinley / CC BY 3.0",
-    "creditUrl": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg"
-   },
-   "card": "Hackers stole Gemini 4 code over Christmas, Google says",
-   "added": "2026-12-29T15:14:16Z",
-   "group": "google-gemini-breach",
-   "col": 0
-  },
-  {
-   "id": "nyt-musk-altman-zuckerberg-testify-congress",
-   "cat": "politics",
-   "src": "Axios",
-   "h": "AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports",
-   "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-   "t": "2026-12-29T15:11:00Z",
-   "tldr": "Axios reports that Dario Amodei, Sam Altman, Mark Zuckerberg, Elon Musk and Sundar Pichai will testify to the House Energy and Commerce Committee about AI at a Feb. 9 hearing, announced by incoming chair Frank Pallone.",
-   "col": 0,
-   "card": "Five AI bosses, one House hearing: Feb. 9, Axios says",
-   "added": "2026-12-29T15:14:16Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-12301815",
    "cat": "tech",
    "h": "Zvi Mowshowitz: Anthropic and Alignment",
@@ -647,18 +599,18 @@
  },
  "meter": {
   "level": 3,
-  "score": 58,
-  "delta": 2,
+  "score": 56,
+  "delta": -2,
   "moves": [
    {
-    "d": 16,
-    "why": "18 European BANKS curb online services as hacks SURGE... Italy's ca...",
-    "id": "therecord-european-banks-shut-online-services"
+    "d": 2,
+    "why": "Xcel to power an UNNAMED hyperscaler for 20 YEARS... about $8 BILLI...",
+    "id": "cnbc-xcel-20-year-hyperscaler-8b"
    },
    {
-    "d": -8,
-    "why": "'A LOT OF LUCK': Amodei says Anthropic AVOIDED being compromised by...",
-    "id": "euronews-amodei-anthropic-avoided-compromise"
+    "d": -1,
+    "why": "China issues a SECOND URGENT ALERT in three days... AI hackers are...",
+    "id": "scmp-china-second-alert-ai-hackers-drain-accounts"
    },
    {
     "d": -1,
@@ -669,29 +621,25 @@
   "contrib": {
    "reuters-france-lecornu-ai-cyberattack-wave": 0.6,
    "therecord-uzbekistan-ai-agents-hack": 0.8,
-   "nyt-spacex-covertly-used-claude-train-grok": 0.8,
-   "theblock-sanso-ai-elliptic-curve-p521": 0.8,
-   "defensenews-neros-bandit-drone-killer": 0.3,
+   "nyt-spacex-covertly-used-claude-train-grok": 0.7,
+   "theblock-sanso-ai-elliptic-curve-p521": 0.7,
+   "defensenews-neros-bandit-drone-killer": 0.2,
    "japantimes-china-measured-retaliation-chip-curbs": 0.1,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": 2.4,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": 10.7,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 2.2,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": 10.6,
    "semafor-openai-ho-own-chip-fab-full-vertical": 0.2,
-   "bellamy-claude-desktop-sift-chat-titles": 7.6,
-   "suit-boswell-anthropic-claude-desktop-spyware": 0.3,
-   "ft-data-centre-developers-pay-locals": 0.4,
-   "ft-hedge-funds-beaten-ai-rout": 1.3,
-   "euronews-amodei-anthropic-avoided-compromise": 2.6,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": 4.1,
-   "therecord-european-banks-shut-online-services": 15.5,
-   "koreaherald-korea-workers-hang-up-on-ai": -0.1,
+   "bellamy-claude-desktop-sift-chat-titles": 7.0,
+   "suit-boswell-anthropic-claude-desktop-spyware": 0.2,
+   "ft-data-centre-developers-pay-locals": 0.3,
+   "ft-hedge-funds-beaten-ai-rout": 1.0,
+   "euronews-amodei-anthropic-avoided-compromise": 2.1,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": 3.3,
+   "therecord-european-banks-shut-online-services": 15.0,
+   "cnbc-xcel-20-year-hyperscaler-8b": 1.8,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-24T14:13:51Z",
-    "s": 51
-   },
    {
     "t": "2026-12-24T15:13:52Z",
     "s": 54
@@ -1359,19 +1307,19 @@
    {
     "t": "2026-12-31T13:14:45Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-31T14:14:00Z",
+    "s": 56
    }
   ],
-  "at": "2026-12-31T13:14:45Z",
+  "at": "2026-12-31T14:14:00Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 14,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-24T14:13:51Z",
-     "s": 51
-    },
     {
      "t": "2026-12-24T15:13:52Z",
      "s": 54
@@ -2039,11 +1987,15 @@
     {
      "t": "2026-12-31T13:14:45Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-31T14:14:00Z",
+     "s": 56
     }
    ],
    "drivers": [
     {
-     "d": 16,
+     "d": 15,
      "id": "therecord-european-banks-shut-online-services",
      "text": "18 European banks curb online services as hacks surge"
     },
@@ -2053,75 +2005,73 @@
      "text": "NIST deprecates P-256 after frontier labs' code-breaking"
     },
     {
-     "d": -13,
+     "d": -29,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "bellamy-claude-desktop-sift-chat-titles": -1.3,
-   "euronews-amodei-anthropic-avoided-compromise": -8.0,
-   "ft-data-centre-developers-pay-locals": -0.2,
-   "ft-hedge-funds-beaten-ai-rout": -0.4,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.9,
+   "bellamy-claude-desktop-sift-chat-titles": -0.6,
+   "cnbc-xcel-20-year-hyperscaler-8b": 1.8,
+   "defensenews-neros-bandit-drone-killer": -0.1,
+   "euronews-amodei-anthropic-avoided-compromise": -0.5,
+   "ft-data-centre-developers-pay-locals": -0.1,
+   "ft-hedge-funds-beaten-ai-rout": -0.3,
+   "koreaherald-korea-workers-hang-up-on-ai": 0.1,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.1,
    "nyt-spacex-covertly-used-claude-train-grok": -0.1,
-   "reuters-france-lecornu-ai-cyberattack-wave": -0.1,
-   "reuters-spain-arrest-ai-cyberattack-dgt": 0.1,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": -1.2,
-   "semafor-openai-ho-own-chip-fab-full-vertical": -0.1,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": -0.8,
+   "suit-boswell-anthropic-claude-desktop-spyware": -0.1,
    "theblock-sanso-ai-elliptic-curve-p521": -0.1,
-   "therecord-european-banks-shut-online-services": 15.5,
-   "therecord-nsa-four-algorithms-ai-labs": -0.1,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.4,
-   "therecord-uzbekistan-ai-agents-hack": -0.2
+   "therecord-european-banks-shut-online-services": -0.5,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "1x-neo-first-deliveries-no-teleoperation": -0.3,
-   "abc-google-warned-gemini-carbon-severe-harm": -2.2,
-   "abc-murujuga-ai-drones-rock-art": -0.3,
-   "bellamy-claude-desktop-sift-chat-titles": 7.6,
-   "bloomberg-huawei-trillion-yuan-ai-chip-demand": -0.4,
-   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -0.9,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -1.1,
-   "cnbc-oracle-broadcom-157b-loan-openai-chips": -0.6,
-   "cyberscoop-anthropic-sorry-scraps-device-check": 0.4,
-   "defensenews-dtra-xray-drone-swarms-nukes": -0.3,
-   "defensenews-neros-bandit-drone-killer": 0.3,
-   "engadget-meta-wang-humans-stupid-leaked-audio": -0.3,
-   "euronews-amodei-anthropic-avoided-compromise": 2.6,
-   "fortune-moore-threads-s6000-export-law": -4.3,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -1.1,
-   "ft-data-centre-developers-pay-locals": 0.4,
-   "ft-five-giants-outspend-sp500-capex": -0.4,
-   "ft-hedge-funds-beaten-ai-rout": 1.3,
-   "google-gemini4-code-stolen": -1.3,
-   "guardian-suleyman-loss-of-control-2027": -5.4,
-   "i24-idf-robotics-force-launch": -0.9,
+   "abc-google-warned-gemini-carbon-severe-harm": -1.4,
+   "abc-murujuga-ai-drones-rock-art": -0.2,
+   "bellamy-claude-desktop-sift-chat-titles": 7.0,
+   "bloomberg-huawei-trillion-yuan-ai-chip-demand": -0.2,
+   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -0.6,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.8,
+   "cnbc-oracle-broadcom-157b-loan-openai-chips": -0.4,
+   "cnbc-xcel-20-year-hyperscaler-8b": 1.8,
+   "cyberscoop-anthropic-sorry-scraps-device-check": 0.3,
+   "defensenews-dtra-xray-drone-swarms-nukes": -0.2,
+   "defensenews-neros-bandit-drone-killer": 0.2,
+   "euronews-amodei-anthropic-avoided-compromise": 2.1,
+   "fortune-moore-threads-s6000-export-law": -2.9,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -0.7,
+   "ft-data-centre-developers-pay-locals": 0.3,
+   "ft-five-giants-outspend-sp500-capex": -0.2,
+   "ft-hedge-funds-beaten-ai-rout": 1.0,
+   "google-gemini4-code-stolen": -0.9,
+   "guardian-suleyman-loss-of-control-2027": -3.6,
+   "i24-idf-robotics-force-launch": -0.7,
    "japantimes-china-measured-retaliation-chip-curbs": 0.1,
-   "koreaherald-korea-workers-hang-up-on-ai": 1.1,
-   "nikkei-north-korea-it-workers-ai-japan": -3.6,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": 10.7,
-   "nyt-spacex-covertly-used-claude-train-grok": 0.8,
-   "reuters-france-lecornu-ai-cyberattack-wave": 0.6,
+   "koreaherald-korea-workers-hang-up-on-ai": 1.0,
+   "nikkei-north-korea-it-workers-ai-japan": -2.7,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": 10.6,
+   "nyt-spacex-covertly-used-claude-train-grok": 0.7,
+   "reuters-france-lecornu-ai-cyberattack-wave": -9.0,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.2,
-   "sciam-langlands-anonymous-18m-lines": -1.8,
-   "scmp-china-races-contain-widening-ai-cyberattacks": -1.7,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": 4.1,
-   "scmp-minimax-ai-breach-own-defences": -0.8,
+   "sciam-langlands-anonymous-18m-lines": -1.4,
+   "scmp-china-races-contain-widening-ai-cyberattacks": -1.1,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": 3.3,
+   "scmp-minimax-ai-breach-own-defences": -0.6,
    "semafor-openai-ho-own-chip-fab-full-vertical": 0.2,
-   "suit-boswell-anthropic-claude-desktop-spyware": 0.3,
-   "theblock-sanso-ai-elliptic-curve-p521": 0.8,
-   "therecord-european-banks-shut-online-services": 15.5,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": 2.4,
-   "therecord-uzbekistan-ai-agents-hack": 0.8,
-   "wpm-wyoming-emergency-ai-cyberattacks": -0.8
+   "suit-boswell-anthropic-claude-desktop-spyware": 0.2,
+   "theblock-sanso-ai-elliptic-curve-p521": 0.7,
+   "therecord-european-banks-shut-online-services": 15.0,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 2.2,
+   "therecord-uzbekistan-ai-agents-hack": -12.7,
+   "wpm-wyoming-emergency-ai-cyberattacks": -0.6
   }
  },
  "state": {
   "models": {
-   "asOf": "Dec 30",
+   "asOf": "Dec 31",
    "src": "Artificial Analysis Intelligence Index",
    "url": "https://artificialanalysis.ai/leaderboards/models",
    "items": [
@@ -2160,32 +2110,32 @@
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 134.95,
-     "chg": -1.26
+     "price": 134.81,
+     "chg": -1.36
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 151.8,
-     "chg": -1.02
+     "price": 151.59,
+     "chg": -1.16
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 114.18,
-     "chg": -4.02
+     "price": 112.0,
+     "chg": -1.91
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 52.9,
-     "chg": -1.71
+     "price": 52.77,
+     "chg": -1.95
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 86.95,
-     "chg": -1.42
+     "price": 86.71,
+     "chg": -1.69
     },
     {
      "sym": "PLTR",
@@ -2267,21 +2217,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:17 ET",
+   "asOf": "08:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50925.0,
-     "chg": 4.87
+     "price": 50930.0,
+     "chg": 4.88
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1635.99,
-     "chg": 3.92
+     "price": 1636.45,
+     "chg": 3.96
     }
    ]
   },
@@ -2389,7 +2339,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:17 ET",
+   "asOf": "08:19 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2435,5 +2385,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-31T14:18:00Z"
+ "next": "2026-12-31T15:18:00Z"
 }
