@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:13:46Z",
+ "updated": "2026-12-31T05:13:43Z",
  "stories": [
   {
    "id": "nist-deprecates-p256-frontier-labs-cryptanalysis",
@@ -156,7 +156,7 @@
    "added": "2026-12-30T16:14:18Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51121955",
-    "comments": 344
+    "comments": 405
    }
   },
   {
@@ -654,55 +654,31 @@
  },
  "meter": {
   "level": 3,
-  "score": 58,
-  "delta": -1,
-  "moves": [
-   {
-    "d": 2,
-    "why": "OpenAI's hardware chief WON'T RULE OUT building its OWN CHIP FAB......",
-    "id": "semafor-openai-ho-own-chip-fab-full-vertical"
-   },
-   {
-    "d": -1,
-    "why": "NIST DEPRECATES the widely used P-256 encryption NOW after frontier...",
-    "id": "nist-deprecates-p256-frontier-labs-cryptanalysis"
-   },
-   {
-    "d": -1,
-    "why": "Singapore's HIV testing charity gets a RANSOM note... the latest in...",
-    "id": "therecord-singapore-hiv-clinic-ransom-ai-wave"
-   }
-  ],
+  "score": 55,
+  "delta": -3,
+  "moves": [],
   "contrib": {
-   "nikkei-north-korea-it-workers-ai-japan": 0.5,
-   "reuters-france-lecornu-ai-cyberattack-wave": 1.7,
-   "therecord-uzbekistan-ai-agents-hack": 2.4,
-   "nyt-spacex-covertly-used-claude-train-grok": 2.2,
+   "nikkei-north-korea-it-workers-ai-japan": 0.4,
+   "reuters-france-lecornu-ai-cyberattack-wave": 1.6,
+   "therecord-uzbekistan-ai-agents-hack": 2.2,
+   "nyt-spacex-covertly-used-claude-train-grok": 2.0,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.3,
-   "theblock-sanso-ai-elliptic-curve-p521": 2.2,
-   "nbc-meta-wang-apologizes-slur": 0.4,
-   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.2,
+   "theblock-sanso-ai-elliptic-curve-p521": 2.0,
+   "nbc-meta-wang-apologizes-slur": 0.3,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.1,
    "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.2,
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": 0.8,
-   "coindesk-bittensor-36m-tao-hack": 1.0,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": 24.7,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": 0.7,
+   "coindesk-bittensor-36m-tao-hack": 0.9,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": 24.6,
    "therecord-nsa-four-algorithms-ai-labs": 0.3,
-   "defensenews-neros-bandit-drone-killer": 2.1,
-   "japantimes-china-measured-retaliation-chip-curbs": 0.9,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": 6.9,
-   "semafor-openai-ho-own-chip-fab-full-vertical": 1.7,
-   "koreaherald-korea-workers-hang-up-on-ai": -0.3
+   "defensenews-neros-bandit-drone-killer": 1.7,
+   "japantimes-china-measured-retaliation-chip-curbs": 0.7,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 6.4,
+   "semafor-openai-ho-own-chip-fab-full-vertical": 1.4,
+   "koreaherald-korea-workers-hang-up-on-ai": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-24T04:14:26Z",
-    "s": 62
-   },
-   {
-    "t": "2026-12-24T05:13:37Z",
-    "s": 61
-   },
    {
     "t": "2026-12-24T06:13:06Z",
     "s": 61
@@ -1370,23 +1346,19 @@
    {
     "t": "2026-12-31T04:13:46Z",
     "s": 58
+   },
+   {
+    "t": "2026-12-31T05:13:43Z",
+    "s": 55
    }
   ],
-  "at": "2026-12-31T04:13:46Z",
+  "at": "2026-12-31T05:13:43Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 2,
+   "delta": -2,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-24T04:14:26Z",
-     "s": 62
-    },
-    {
-     "t": "2026-12-24T05:13:37Z",
-     "s": 61
-    },
     {
      "t": "2026-12-24T06:13:06Z",
      "s": 61
@@ -2054,6 +2026,10 @@
     {
      "t": "2026-12-31T04:13:46Z",
      "s": 58
+    },
+    {
+     "t": "2026-12-31T05:13:43Z",
+     "s": 55
     }
    ],
    "drivers": [
@@ -2063,73 +2039,75 @@
      "text": "NIST deprecates P-256 after frontier labs' code-breaking"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "therecord-singapore-hiv-clinic-ransom-ai-wave",
      "text": "Singapore HIV charity gets a ransom note amid a wave of hacks"
     },
     {
-     "d": -30,
+     "d": -33,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.2,
-   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": -0.1,
-   "coindesk-bittensor-36m-tao-hack": -0.2,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.1,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": -0.1,
+   "coindesk-bittensor-36m-tao-hack": -0.1,
    "defensenews-neros-bandit-drone-killer": -0.4,
-   "japantimes-china-measured-retaliation-chip-curbs": -0.1,
+   "japantimes-china-measured-retaliation-chip-curbs": -0.2,
+   "koreaherald-korea-workers-hang-up-on-ai": 0.1,
    "nbc-meta-wang-apologizes-slur": -0.1,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.6,
+   "nikkei-north-korea-it-workers-ai-japan": -0.1,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.1,
    "nyt-spacex-covertly-used-claude-train-grok": -0.2,
-   "reuters-france-lecornu-ai-cyberattack-wave": -0.2,
-   "semafor-openai-ho-own-chip-fab-full-vertical": 1.7,
+   "reuters-france-lecornu-ai-cyberattack-wave": -0.1,
+   "semafor-openai-ho-own-chip-fab-full-vertical": -0.3,
    "theblock-sanso-ai-elliptic-curve-p521": -0.2,
-   "therecord-nsa-four-algorithms-ai-labs": -0.1,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.6,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.5,
    "therecord-uzbekistan-ai-agents-hack": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "1x-neo-first-deliveries-no-teleoperation": -1.8,
-   "abc-murujuga-ai-drones-rock-art": -2.3,
+   "1x-neo-first-deliveries-no-teleoperation": -1.4,
+   "abc-murujuga-ai-drones-rock-art": -1.8,
+   "bloomberg-huawei-trillion-yuan-ai-chip-demand": -1.9,
    "bloomberg-italy-drops-eu-ai-gigafactory-bid": -0.1,
-   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -5.7,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -2.7,
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": 0.8,
+   "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -4.4,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -2.3,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": 0.7,
    "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.2,
-   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.2,
-   "coindesk-bittensor-36m-tao-hack": 1.0,
-   "cyberscoop-anthropic-sorry-scraps-device-check": 0.7,
-   "defensenews-dtra-xray-drone-swarms-nukes": -2.3,
-   "defensenews-neros-bandit-drone-killer": 2.1,
-   "engadget-meta-wang-humans-stupid-leaked-audio": -1.8,
-   "fortune-dalio-ai-new-species": -0.9,
-   "fortune-hegseth-elite-eight-drones-unfunded": -0.2,
-   "fortune-science-chatbots-abandon-medical-advice": -0.5,
-   "google-gemini4-code-stolen": -3.0,
-   "guardian-ai-heart-inflammation-ct-scan": -0.5,
-   "guardian-australian-writer-eight-prizes-ai-accused": -1.4,
-   "i24-idf-robotics-force-launch": -2.1,
-   "japantimes-china-measured-retaliation-chip-curbs": 0.9,
-   "koreaherald-korea-workers-hang-up-on-ai": -0.3,
-   "nbc-meta-wang-apologizes-slur": 0.4,
-   "nikkei-north-korea-it-workers-ai-japan": -8.0,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": 24.7,
-   "notebookcheck-playstation-ai-training-no-opt-out": -0.2,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.1,
+   "coindesk-bittensor-36m-tao-hack": 0.9,
+   "cyberscoop-anthropic-sorry-scraps-device-check": 0.6,
+   "defensenews-dtra-xray-drone-swarms-nukes": -1.8,
+   "defensenews-neros-bandit-drone-killer": 1.7,
+   "engadget-meta-wang-humans-stupid-leaked-audio": -1.4,
+   "fortune-dalio-ai-new-species": -0.7,
+   "fortune-hegseth-elite-eight-drones-unfunded": -0.1,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -5.6,
+   "ft-five-giants-outspend-sp500-capex": -1.9,
+   "google-gemini4-code-stolen": -2.6,
+   "guardian-ai-heart-inflammation-ct-scan": -0.3,
+   "guardian-australian-writer-eight-prizes-ai-accused": -1.1,
+   "i24-idf-robotics-force-launch": -1.8,
+   "japantimes-china-measured-retaliation-chip-curbs": 0.7,
+   "koreaherald-korea-workers-hang-up-on-ai": -0.2,
+   "nbc-meta-wang-apologizes-slur": 0.3,
+   "nikkei-north-korea-it-workers-ai-japan": -7.0,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": 24.6,
    "nyt-musk-altman-zuckerberg-testify-congress": -0.1,
-   "nyt-spacex-covertly-used-claude-train-grok": 2.2,
-   "reuters-france-lecornu-ai-cyberattack-wave": 1.7,
+   "nyt-spacex-covertly-used-claude-train-grok": 2.0,
+   "reuters-france-lecornu-ai-cyberattack-wave": 1.6,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.3,
-   "sciam-langlands-anonymous-18m-lines": -4.3,
-   "scmp-minimax-ai-breach-own-defences": -1.9,
-   "semafor-openai-ho-own-chip-fab-full-vertical": 1.7,
-   "theblock-sanso-ai-elliptic-curve-p521": 2.2,
+   "sciam-langlands-anonymous-18m-lines": -3.7,
+   "scmp-minimax-ai-breach-own-defences": -1.7,
+   "semafor-openai-ho-own-chip-fab-full-vertical": 1.4,
+   "theblock-sanso-ai-elliptic-curve-p521": 2.0,
    "therecord-nsa-four-algorithms-ai-labs": 0.3,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": 6.9,
-   "therecord-uzbekistan-ai-agents-hack": 2.4,
-   "wpm-wyoming-emergency-ai-cyberattacks": -1.9
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 6.4,
+   "therecord-uzbekistan-ai-agents-hack": 2.2,
+   "wpm-wyoming-emergency-ai-cyberattacks": -1.7
   }
  },
  "state": {
@@ -2280,26 +2258,26 @@
    ]
   },
   "crypto": {
-   "asOf": "22:17 ET",
+   "asOf": "00:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50755.0,
-     "chg": 5.19
+     "price": 51292.0,
+     "chg": 6.08
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1639.43,
-     "chg": 6.0
+     "price": 1646.39,
+     "chg": 5.67
     }
    ]
   },
   "deals": {
-   "asOf": "Dec 30",
+   "asOf": "Dec 31",
    "total": "$1.48 trillion",
    "count": 31,
    "since": "Jan 6",
@@ -2357,7 +2335,7 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Dec 30",
+   "asOf": "Dec 31",
    "total": "45,700",
    "since": "Jan 22",
    "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
@@ -2402,14 +2380,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "22:17 ET",
+   "asOf": "00:14 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 6,
-     "chg": 2,
+     "p": 7,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 116890
@@ -2418,8 +2396,8 @@
      "key": "pm:next-grok-model-4pt8-released-by",
      "q": "Next Grok Model (4.8+) released by...?",
      "lead": "Jan 31",
-     "p": 81,
-     "chg": -16,
+     "p": 86,
+     "chg": -12,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/next-grok-model-4pt8-released-by",
      "v24": 44299
@@ -2448,5 +2426,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-31T05:18:00Z"
+ "next": "2026-12-31T06:18:00Z"
 }
