@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 15:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -70,15 +70,15 @@ Updated Thursday, December 31, 2026, 14:16 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **67/100, Surreal (level 4 of 5), up 12 in 24 hours.**
+How Sci-Fi is Today? **64/100, Surreal (level 4 of 5), up 9 in 24 hours.**
 
 What moved it:
 
 - Virginia: 5th state this month to declare a cyber emergency (+16)
-- NIST deprecates P-256 after frontier labs' code-breaking (+7)
-- Older stories cooling off (-11)
+- NIST deprecates P-256 after frontier labs' code-breaking (+8)
+- Older stories cooling off (-15)
 
-Last 24 hours: 54 at 17:13 ET, 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET, 52 at 05:13 ET, 58 at 08:14 ET, 64 at 11:13 ET, 67 at 14:16 ET.
+Last 24 hours: 55 at 15:14 ET, 50 at 18:13 ET, 51 at 21:13 ET, 55 at 00:13 ET, 50 at 03:13 ET, 50 at 06:14 ET, 56 at 09:14 ET, 63 at 12:13 ET, 64 at 15:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
