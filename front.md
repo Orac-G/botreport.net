@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Wednesday, December 30, 2026, 22:15 ET. Every headline links to the original reporting or primary source.
+Updated Wednesday, December 30, 2026, 23:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Wednesday, December 30, 2026, 22:15 ET. Every headline links to the orig
 
 ## All stories (newest first)
 
+- [OpenAI's hardware chief WON'T RULE OUT building its OWN CHIP FAB... 'go full full full VERTICAL'](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical) (Semafor)
 - [Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED](https://therecord.media/singapore-cyberattacks-hiv-ai) (The Record)
 - [Gary Marcus: Power and (ir)responsibility, versus results](https://garymarcus.substack.com/p/power-and-irresponsibility-versus) (Marcus on AI · Opinion)
 - [A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...](https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/) (Defense News)
@@ -67,15 +68,15 @@ Updated Wednesday, December 30, 2026, 22:15 ET. Every headline links to the orig
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
+How Sci-Fi is Today? **58/100, Uncanny (level 3 of 5), up 2 in 24 hours.**
 
 What moved it:
 
 - NIST deprecates P-256 after frontier labs' code-breaking (+25)
-- Singapore HIV charity gets a ransom note amid a wave of hacks (+8)
+- Singapore HIV charity gets a ransom note amid a wave of hacks (+7)
 - Older stories cooling off (-30)
 
-Last 24 hours: 53 at 01:13 ET, 49 at 04:13 ET, 47 at 07:14 ET, 56 at 10:16 ET, 61 at 13:14 ET, 55 at 16:14 ET, 51 at 19:14 ET, 59 at 22:15 ET.
+Last 24 hours: 54 at 02:14 ET, 46 at 05:14 ET, 44 at 08:13 ET, 66 at 11:14 ET, 55 at 14:14 ET, 54 at 17:13 ET, 48 at 20:13 ET, 58 at 23:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
