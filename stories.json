@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31T16:13:35Z",
+ "updated": "2026-12-31T17:13:51Z",
  "stories": [
+  {
+   "id": "cnbc-hassett-cyber-risks-lower-swat-team",
+   "cat": "politics",
+   "h": "Cyber risks are now LOWER, says the White House's Hassett... crediting a 'SWAT TEAM' as the NSA urges FASTER upgrades",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "t": "2026-12-31T17:11:00Z",
+   "tldr": "National Economic Council Director Kevin Hassett told CNBC that cyber risks \"are lower than they were,\" crediting a \"SWAT team\" and a \"massive, massive government effort to secure cyberspace.\" He spoke after the NSA and four other agencies urged businesses to speed up their switch to post-quantum cryptography.",
+   "col": 1,
+   "card": "White House's Hassett: cyber risks are now lower",
+   "added": "2026-12-31T17:14:20Z"
+  },
   {
    "id": "therecord-france-tax-site-offline-hacks",
    "cat": "politics",
@@ -25,7 +37,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51133672",
-    "comments": 117
+    "comments": 229
    },
    "tldr": "Security firm Mooth says its tests found ChatGPT Desktop on macOS sending local workspace diffs, including untracked files such as .env, to an OpenAI analytics endpoint even with training and analytics switched off. It says Enterprise zero-retention accounts are unaffected; no OpenAI response is reported.",
    "col": 1,
@@ -113,7 +125,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51130170",
-    "comments": 374
+    "comments": 396
    },
    "tldr": "Researcher David Bellamy has published cache files he says show Claude Desktop on macOS loading Sift's fraud-detection tracker through an Anthropic subdomain, with page-view beacons carrying plaintext chat titles, account IDs and about 75 device fingerprint parameters. He says message text was not included; Anthropic has not publicly responded.",
    "col": 1,
@@ -655,44 +667,35 @@
  },
  "meter": {
   "level": 4,
-  "score": 64,
-  "delta": 5,
+  "score": 63,
+  "delta": -1,
   "moves": [
    {
-    "d": 14,
-    "why": "France pulls its TAX WEBSITE offline until JANUARY 5... driving-lic...",
-    "id": "therecord-france-tax-site-offline-hacks"
-   },
-   {
-    "d": -8,
-    "why": "18 European BANKS curb online services as hacks SURGE... Italy's ca...",
-    "id": "therecord-european-banks-shut-online-services"
-   },
-   {
-    "d": 8,
-    "why": "ChatGPT Desktop UPLOADS your local code changes even with training...",
-    "id": "mooth-chatgpt-desktop-uploads-code-diffs"
+    "d": 2,
+    "why": "Cyber risks are now LOWER, says the White House's Hassett... credit...",
+    "id": "cnbc-hassett-cyber-risks-lower-swat-team"
    }
   ],
   "contrib": {
-   "reuters-france-lecornu-ai-cyberattack-wave": 0.4,
+   "reuters-france-lecornu-ai-cyberattack-wave": 0.3,
    "therecord-uzbekistan-ai-agents-hack": 0.5,
-   "nyt-spacex-covertly-used-claude-train-grok": 0.5,
-   "theblock-sanso-ai-elliptic-curve-p521": 0.5,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": 1.5,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": 8.4,
+   "nyt-spacex-covertly-used-claude-train-grok": 0.4,
+   "theblock-sanso-ai-elliptic-curve-p521": 0.4,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 1.4,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": 8.5,
    "semafor-openai-ho-own-chip-fab-full-vertical": 0.1,
-   "bellamy-claude-desktop-sift-chat-titles": 4.7,
+   "bellamy-claude-desktop-sift-chat-titles": 4.4,
    "suit-boswell-anthropic-claude-desktop-spyware": 0.1,
    "ft-data-centre-developers-pay-locals": 0.2,
-   "ft-hedge-funds-beaten-ai-rout": 0.6,
-   "euronews-amodei-anthropic-avoided-compromise": 1.1,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": 1.8,
-   "therecord-european-banks-shut-online-services": 5.3,
-   "cnbc-xcel-20-year-hyperscaler-8b": 0.9,
-   "ap-cambodia-scam-compound-chatgpt-escape": 6.7,
-   "therecord-france-tax-site-offline-hacks": 13.6,
-   "mooth-chatgpt-desktop-uploads-code-diffs": 7.5,
+   "ft-hedge-funds-beaten-ai-rout": 0.5,
+   "euronews-amodei-anthropic-avoided-compromise": 0.9,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": 1.5,
+   "therecord-european-banks-shut-online-services": 4.9,
+   "cnbc-xcel-20-year-hyperscaler-8b": 0.8,
+   "ap-cambodia-scam-compound-chatgpt-escape": 6.2,
+   "therecord-france-tax-site-offline-hacks": 13.3,
+   "mooth-chatgpt-desktop-uploads-code-diffs": 7.0,
+   "cnbc-hassett-cyber-risks-lower-swat-team": 1.6,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.1
   },
   "lastAdjust": 0,
@@ -1368,13 +1371,17 @@
    {
     "t": "2026-12-31T16:13:35Z",
     "s": 64
+   },
+   {
+    "t": "2026-12-31T17:13:50Z",
+    "s": 63
    }
   ],
-  "at": "2026-12-31T16:13:35Z",
+  "at": "2026-12-31T17:13:50Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -2,
+   "delta": 0,
    "period": "in 24 hours",
    "line": [
     {
@@ -2048,11 +2055,15 @@
     {
      "t": "2026-12-31T16:13:35Z",
      "s": 64
+    },
+    {
+     "t": "2026-12-31T17:13:50Z",
+     "s": 63
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 13,
      "id": "therecord-france-tax-site-offline-hacks",
      "text": "France takes its tax website offline as hacks surge"
     },
@@ -2062,71 +2073,69 @@
      "text": "NIST deprecates P-256 after frontier labs' code-breaking"
     },
     {
-     "d": -24,
+     "d": -21,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-cambodia-scam-compound-chatgpt-escape": -1.8,
-   "bellamy-claude-desktop-sift-chat-titles": -1.3,
-   "cnbc-xcel-20-year-hyperscaler-8b": -0.4,
-   "euronews-amodei-anthropic-avoided-compromise": -0.5,
-   "ft-data-centre-developers-pay-locals": -0.1,
-   "ft-hedge-funds-beaten-ai-rout": -0.2,
-   "japantimes-china-measured-retaliation-chip-curbs": -0.1,
-   "mooth-chatgpt-desktop-uploads-code-diffs": 7.5,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -1.4,
+   "ap-cambodia-scam-compound-chatgpt-escape": -0.5,
+   "bellamy-claude-desktop-sift-chat-titles": -0.3,
+   "cnbc-hassett-cyber-risks-lower-swat-team": 1.6,
+   "cnbc-xcel-20-year-hyperscaler-8b": -0.1,
+   "euronews-amodei-anthropic-avoided-compromise": -0.2,
+   "ft-hedge-funds-beaten-ai-rout": -0.1,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -0.5,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": 0.1,
    "nyt-spacex-covertly-used-claude-train-grok": -0.1,
    "reuters-france-lecornu-ai-cyberattack-wave": -0.1,
-   "reuters-spain-arrest-ai-cyberattack-dgt": 0.1,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": -0.7,
-   "suit-boswell-anthropic-claude-desktop-spyware": -0.1,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": -0.3,
    "theblock-sanso-ai-elliptic-curve-p521": -0.1,
-   "therecord-european-banks-shut-online-services": -8.2,
-   "therecord-france-tax-site-offline-hacks": 13.6,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.4,
-   "therecord-uzbekistan-ai-agents-hack": -0.2
+   "therecord-european-banks-shut-online-services": -0.4,
+   "therecord-france-tax-site-offline-hacks": -0.3,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "abc-google-warned-gemini-carbon-severe-harm": -0.8,
-   "ap-cambodia-scam-compound-chatgpt-escape": 6.7,
-   "bellamy-claude-desktop-sift-chat-titles": 4.7,
+   "abc-google-warned-gemini-carbon-severe-harm": -0.7,
+   "ap-cambodia-scam-compound-chatgpt-escape": 6.2,
+   "bellamy-claude-desktop-sift-chat-titles": 4.4,
    "bloomberg-huawei-trillion-yuan-ai-chip-demand": -0.1,
    "bloomberg-samsung-worst-quarter-since-2000-ai-doubts": -0.3,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.6,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.5,
+   "cnbc-hassett-cyber-risks-lower-swat-team": 1.6,
    "cnbc-oracle-broadcom-157b-loan-openai-chips": -0.2,
-   "cnbc-xcel-20-year-hyperscaler-8b": 0.9,
+   "cnbc-xcel-20-year-hyperscaler-8b": 0.8,
    "cyberscoop-anthropic-sorry-scraps-device-check": 0.2,
-   "euronews-amodei-anthropic-avoided-compromise": 1.1,
-   "fortune-moore-threads-s6000-export-law": -1.6,
-   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -0.4,
+   "euronews-amodei-anthropic-avoided-compromise": 0.9,
+   "fortune-moore-threads-s6000-export-law": -1.3,
+   "ft-china-smuggled-nvidia-chip-sellers-legit-ai": -0.3,
    "ft-data-centre-developers-pay-locals": 0.2,
    "ft-five-giants-outspend-sp500-capex": -0.1,
-   "ft-hedge-funds-beaten-ai-rout": 0.6,
-   "google-gemini4-code-stolen": -0.7,
-   "guardian-suleyman-loss-of-control-2027": -2.1,
-   "i24-idf-robotics-force-launch": -0.5,
-   "koreaherald-korea-workers-hang-up-on-ai": 0.8,
-   "mooth-chatgpt-desktop-uploads-code-diffs": 7.5,
-   "nikkei-north-korea-it-workers-ai-japan": -1.9,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": 8.4,
-   "nyt-spacex-covertly-used-claude-train-grok": -8.2,
-   "reuters-france-lecornu-ai-cyberattack-wave": -6.5,
-   "reuters-spain-arrest-ai-cyberattack-dgt": -2.7,
-   "sciam-langlands-anonymous-18m-lines": -1.0,
-   "scmp-china-races-contain-widening-ai-cyberattacks": -0.6,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": 1.8,
+   "ft-hedge-funds-beaten-ai-rout": 0.5,
+   "google-gemini4-code-stolen": -0.6,
+   "guardian-suleyman-loss-of-control-2027": -1.7,
+   "i24-idf-robotics-force-launch": -0.4,
+   "koreaherald-korea-workers-hang-up-on-ai": 0.7,
+   "mooth-chatgpt-desktop-uploads-code-diffs": 7.0,
+   "nbc-meta-wang-apologizes-slur": -5.2,
+   "nikkei-north-korea-it-workers-ai-japan": -1.7,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": 8.5,
+   "nyt-spacex-covertly-used-claude-train-grok": -7.4,
+   "reuters-france-lecornu-ai-cyberattack-wave": -5.9,
+   "reuters-spain-arrest-ai-cyberattack-dgt": -1.9,
+   "sciam-langlands-anonymous-18m-lines": -0.9,
+   "scmp-china-races-contain-widening-ai-cyberattacks": -0.5,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": 1.5,
    "scmp-minimax-ai-breach-own-defences": -0.4,
    "semafor-openai-ho-own-chip-fab-full-vertical": 0.1,
    "suit-boswell-anthropic-claude-desktop-spyware": 0.1,
-   "theblock-sanso-ai-elliptic-curve-p521": -8.2,
-   "therecord-european-banks-shut-online-services": 5.3,
-   "therecord-france-tax-site-offline-hacks": 13.6,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": 1.5,
-   "therecord-uzbekistan-ai-agents-hack": -9.2,
+   "theblock-sanso-ai-elliptic-curve-p521": -7.4,
+   "therecord-european-banks-shut-online-services": 4.9,
+   "therecord-france-tax-site-offline-hacks": 13.3,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 1.4,
+   "therecord-uzbekistan-ai-agents-hack": -8.2,
    "wpm-wyoming-emergency-ai-cyberattacks": -0.4
   }
  },
@@ -2171,44 +2180,44 @@
     {
      "sym": "NVDA",
      "name": "Nvidia",
-     "price": 136.39,
-     "chg": -0.2
+     "price": 134.66,
+     "chg": -1.47
     },
     {
      "sym": "ANT",
      "name": "Anthropic",
-     "price": 146.11,
-     "chg": -4.73
+     "price": 142.29,
+     "chg": -7.22
     },
     {
      "sym": "CBRS",
      "name": "Cerebras",
-     "price": 110.95,
-     "chg": -2.82
+     "price": 109.67,
+     "chg": -3.95
     },
     {
      "sym": "CRWV",
      "name": "CoreWeave",
-     "price": 52.48,
-     "chg": -2.48
+     "price": 51.48,
+     "chg": -4.35
     },
     {
      "sym": "NBIS",
      "name": "Nebius",
-     "price": 87.54,
-     "chg": -0.75
+     "price": 85.67,
+     "chg": -2.86
     },
     {
      "sym": "PLTR",
      "name": "Palantir",
-     "price": 211.91,
-     "chg": -0.47
+     "price": 207.65,
+     "chg": -2.48
     },
     {
      "sym": "NASDAQ",
      "name": "Composite",
-     "price": 24582.75,
-     "chg": -0.59
+     "price": 24347.63,
+     "chg": -1.55
     }
    ]
   },
@@ -2278,21 +2287,21 @@
    ]
   },
   "crypto": {
-   "asOf": "10:17 ET",
+   "asOf": "12:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 50393.0,
-     "chg": 3.13
+     "price": 49018.0,
+     "chg": 0.74
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1627.23,
-     "chg": 2.84
+     "price": 1581.8,
+     "chg": 0.82
     }
    ]
   },
@@ -2400,14 +2409,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "10:17 ET",
+   "asOf": "12:15 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 6,
-     "chg": -3,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 52337
@@ -2417,7 +2426,7 @@
      "q": "Grok 5 released by...?",
      "lead": "Jun 30",
      "p": 96,
-     "chg": 28,
+     "chg": 32,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/grok-5-released-byptptpt-20260710195520919",
      "v24": 48275
@@ -2435,9 +2444,9 @@
     {
      "key": "pm:best-ai-lab-on-january-15-2027",
      "q": "Best AI Lab on January 15?",
-     "lead": "OpenAI",
-     "p": 56,
-     "chg": -9,
+     "lead": "Company A",
+     "p": 50,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/best-ai-lab-on-january-15-2027",
      "v24": 15864
@@ -2446,5 +2455,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-31T17:18:00Z"
+ "next": "2026-12-31T18:18:00Z"
 }
