@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 14:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,34 +10,37 @@ Updated Thursday, December 31, 2026, 13:14 ET. Every headline links to the origi
 
 ## Top stories
 
+- [A FIFTH state this month declares a CYBER EMERGENCY... Virginia's governor says AI SPEEDS attacks](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261) (NBC News)
+- [Anthropic SINKS more than 6% on NEW YEAR'S EVE as traders BACK AWAY from the AI trade](https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
+- [From TOMORROW, Washington's AI companions must curb ROMANCE with minors... and say they're NOT HUMAN](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm) (Washington State Legislature)
 - [Up for SALE at $15,000 in a Cambodian scam compound... he asked CHATGPT how to get out, AP reports](https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299) (AP)
-- [18 European BANKS curb online services as hacks SURGE... Italy's came 'VIA AI,' its IT firm says](https://therecord.media/european-banks-shut-online-services-amid-ai-fears) (The Record)
-- [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
-- [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 
 ## All stories (newest first)
 
-- [Anthropic shares SINK more than 6% on NEW YEAR'S EVE... CoreWeave slides 4% as traders BACK AWAY from the AI trade](https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
-- [From TOMORROW, Washington's AI companions must curb ROMANCE with minors... and remind them EVERY HOUR they're NOT HUMAN](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm) (Washington State Legislature)
+- [NO INJUNCTION for 25 Meta workers in the AI LAYOFFS fight... a federal court won't keep their PAY and BENEFITS coming](https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/) (Courthouse News)
+- [FCC authorizes startup Starcloud to deploy 88,000 ORBITAL DATA CENTERS... its SECOND space data-centre green light](https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/) (Courthouse News)
+- [Sebastian Raschka: The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) (Ahead of AI · Opinion)
 - [Cyber risks are now LOWER, says the White House's Hassett... crediting a 'SWAT TEAM' as the NSA urges FASTER upgrades](https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html) (CNBC)
 - [France pulls its TAX WEBSITE offline until JANUARY 5... driving-licence applications HALTED after an intrusion](https://therecord.media/france-cyberattacks-website-offline) (The Record)
 - [ChatGPT Desktop UPLOADS your local code changes even with training and analytics OFF, a security firm claims](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Mooth (HelixGuard) · Not yet verified)
 - [Dean Ball: The Time You Didn’t Hear](https://www.hyperdimensional.co/p/the-time-you-didnt-hear) (Hyperdimensional · Opinion)
 - [Xcel to power an UNNAMED hyperscaler for 20 YEARS... about $8 BILLION to build](https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
+- [18 European BANKS curb online services as hacks SURGE... Italy's came 'VIA AI,' its IT firm says](https://therecord.media/european-banks-shut-online-services-amid-ai-fears) (The Record)
 - [China issues a SECOND URGENT ALERT in three days... AI hackers are DRAINING corporate bank accounts, SCMP says](https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts) (SCMP)
 - [Claude's desktop app sent PRIVATE CHAT TITLES to fraud firm Sift, a researcher claims... one a HEALTH query](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (David Bellamy (GitHub) · Not yet verified)
 - ['A LOT OF LUCK': Amodei says Anthropic AVOIDED being compromised by this week's attacks...](https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft) (Euronews)
 - [Data centre builders now hand CHEQUES to households... and put residents on the PAYROLL as advocates, FT reports](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5) (Financial Times)
 - ['BEATEN AND EXHAUSTED': hedge funds suffer in the AI rout... on track for their WORST YEAR since 2022, FT says](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066) (Financial Times)
+- [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
 - [Noah Smith: Let people write with AI](https://www.noahpinion.blog/p/let-people-write-with-ai) (Noahpinion · Opinion)
 - [OpenAI's hardware chief WON'T RULE OUT building its OWN CHIP FAB... 'go full full full VERTICAL'](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical) (Semafor)
 - [Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED](https://therecord.media/singapore-cyberattacks-hiv-ai) (The Record)
 - [Gary Marcus: Power and (ir)responsibility, versus results](https://garymarcus.substack.com/p/power-and-irresponsibility-versus) (Marcus on AI · Opinion)
+- [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 - [A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...](https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/) (Defense News)
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
 - [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 - [NRG to build a $3.2 BILLION Texas gas plant for a MYSTERY AI giant... 15-YEAR deal](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) (CNBC)
-- [Zvi Mowshowitz: Anthropic and Alignment](https://thezvi.substack.com/p/anthropic-and-alignment) (Zvi Mowshowitz · Opinion)
 - [Wednesday's hack-fear RALLY: Okta JUMPED 8% to a 52-WEEK HIGH as worries over AI-assisted attacks lifted cyber stocks](https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047) (NBC News)
 - [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... MUSK says HE cut off Claude, and it's RESOLVED](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
@@ -59,24 +62,23 @@ Updated Thursday, December 31, 2026, 13:14 ET. Every headline links to the origi
 - [The Pentagon wants SWARMS of X-ray drones to look inside suspected NUCLEAR BOMBS from 5 km away, Defense News reports](https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/) (Defense News)
 - [The first NEO home humanoids have SHIPPED, 1X says... and NO HUMAN is steering them from afar](https://www.1x.tech/discover/1x-2026-update) (1X · Company claim)
 - [EIGHT PRIZES in his debut year... now an Australian writer is ACCUSED of WHOLESALE AI use. He DENIES it, the Guardian reports](https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai) (The Guardian)
-- [Billionaire Ray Dalio says man has INVENTED A NEW SPECIES... 'AI has a MIND OF ITS OWN'](https://fortune.com/article/ray-dalio-ai-predictions-2027-human-extinction-ai-new-species-agents-openai-anthropic-cybersecurity/) (Fortune)
 
 ## Quote of the Day
 
-> “I also understand people might see these statements as confirming all of their worst opinions of me and AI.”
-> — Alexandr Wang, Meta's chief AI officer, apologising on X after a report that he used a slur and called humans 'stupid' at a private retreat ([source](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047))
+> “The development of artificial intelligence is materially increasing the speed, scale, and optimization of attacks.”
+> — Virginia Gov. Abigail Spanberger, declaring a state of emergency over a wave of cyberattacks on state agencies ([source](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **62/100, Surreal (level 4 of 5), up 1 in 24 hours.**
+How Sci-Fi is Today? **67/100, Surreal (level 4 of 5), up 12 in 24 hours.**
 
 What moved it:
 
-- France takes its tax website offline as hacks surge (+13)
-- NIST deprecates P-256 after frontier labs' code-breaking (+8)
-- Older stories cooling off (-20)
+- Virginia: 5th state this month to declare a cyber emergency (+16)
+- NIST deprecates P-256 after frontier labs' code-breaking (+7)
+- Older stories cooling off (-11)
 
-Last 24 hours: 55 at 16:14 ET, 51 at 19:14 ET, 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET, 62 at 13:14 ET.
+Last 24 hours: 54 at 17:13 ET, 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET, 52 at 05:13 ET, 58 at 08:14 ET, 64 at 11:13 ET, 67 at 14:16 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
