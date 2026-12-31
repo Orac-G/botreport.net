@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 10:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 11:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,8 @@ Updated Thursday, December 31, 2026, 10:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [France pulls its TAX WEBSITE offline until JANUARY 5... driving-licence applications HALTED after an intrusion](https://therecord.media/france-cyberattacks-website-offline) (The Record)
+- [ChatGPT Desktop UPLOADS your local code changes even with training and analytics OFF, a security firm claims](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Mooth (HelixGuard) · Not yet verified)
 - [Dean Ball: The Time You Didn’t Hear](https://www.hyperdimensional.co/p/the-time-you-didnt-hear) (Hyperdimensional · Opinion)
 - [Xcel to power an UNNAMED hyperscaler for 20 YEARS... about $8 BILLION to build](https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [China issues a SECOND URGENT ALERT in three days... AI hackers are DRAINING corporate bank accounts, SCMP says](https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts) (SCMP)
@@ -66,15 +68,15 @@ Updated Thursday, December 31, 2026, 10:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **59/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
+How Sci-Fi is Today? **64/100, Surreal (level 4 of 5), down 2 in 24 hours.**
 
 What moved it:
 
-- 18 European banks curb online services as hacks surge (+14)
-- NIST deprecates P-256 after frontier labs' code-breaking (+10)
-- Older stories cooling off (-21)
+- France takes its tax website offline as hacks surge (+14)
+- NIST deprecates P-256 after frontier labs' code-breaking (+8)
+- Older stories cooling off (-24)
 
-Last 24 hours: 56 at 10:16 ET, 61 at 13:14 ET, 55 at 16:14 ET, 51 at 19:14 ET, 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET.
+Last 24 hours: 66 at 11:14 ET, 55 at 14:14 ET, 54 at 17:13 ET, 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET, 52 at 05:13 ET, 58 at 08:14 ET, 64 at 11:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
