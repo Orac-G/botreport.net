@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 07:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 08:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,10 +10,10 @@ Updated Thursday, December 31, 2026, 07:14 ET. Every headline links to the origi
 
 ## Top stories
 
+- [18 European BANKS curb online services as hacks SURGE... Italy's came 'VIA AI,' its IT firm says](https://therecord.media/european-banks-shut-online-services-amid-ai-fears) (The Record)
 - ['A LOT OF LUCK': Amodei says Anthropic AVOIDED being compromised by this week's attacks...](https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft) (Euronews)
 - [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
 - [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
-- [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 
 ## All stories (newest first)
 
@@ -27,6 +27,7 @@ Updated Thursday, December 31, 2026, 07:14 ET. Every headline links to the origi
 - [Gary Marcus: Power and (ir)responsibility, versus results](https://garymarcus.substack.com/p/power-and-irresponsibility-versus) (Marcus on AI · Opinion)
 - [A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...](https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/) (Defense News)
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
+- [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 - [NRG to build a $3.2 BILLION Texas gas plant for a MYSTERY AI giant... 15-YEAR deal](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) (CNBC)
 - [Zvi Mowshowitz: Anthropic and Alignment](https://thezvi.substack.com/p/anthropic-and-alignment) (Zvi Mowshowitz · Opinion)
 - [Hack fears PAY: Okta JUMPS 8% to a 52-WEEK HIGH as worries over AI-assisted attacks lift cyber stocks](https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html) (CNBC)
@@ -58,9 +59,6 @@ Updated Thursday, December 31, 2026, 07:14 ET. Every headline links to the origi
 - [ANONYMOUS upload claims a big piece of math's 'GRAND UNIFIED THEORY'... 18 MILLION LINES of code](https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/) (Scientific American · Not yet verified)
 - [HACKERS STOLE code from two GEMINI 4 models over CHRISTMAS, Google says... via an EMPLOYEE CREDENTIAL](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (Google)
 - [AMODEI, ALTMAN, MUSK, ZUCKERBERG and PICHAI to testify to Congress on AI on FEB. 9, Axios reports](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing) (Axios)
-- [Wyoming declares an EMERGENCY over hacks officials call AI-ASSISTED... the NATIONAL GUARD joins in](https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks) (Wyoming Public Media)
-- [China's MiniMax REBUILDS its cyber defences after its own tests showed AI systems could REPEATEDLY BREAK IN, SCMP reports](https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences) (SCMP · Company claim)
-- [A BARRAGE of AI VIDEOS falsely shows Cubans CELEBRATING the US attack, experts say...](https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba) (The Guardian)
 
 ## Quote of the Day
 
@@ -69,15 +67,15 @@ Updated Thursday, December 31, 2026, 07:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **56/100, Uncanny (level 3 of 5), up 9 in 24 hours.**
+How Sci-Fi is Today? **58/100, Uncanny (level 3 of 5), up 14 in 24 hours.**
 
 What moved it:
 
-- NIST deprecates P-256 after frontier labs' code-breaking (+12)
-- Amodei: Anthropic dodged this week's attacks, partly by luck (+11)
-- Older stories cooling off (-14)
+- 18 European banks curb online services as hacks surge (+16)
+- NIST deprecates P-256 after frontier labs' code-breaking (+11)
+- Older stories cooling off (-13)
 
-Last 24 hours: 47 at 07:14 ET, 56 at 10:16 ET, 61 at 13:14 ET, 55 at 16:14 ET, 51 at 19:14 ET, 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET.
+Last 24 hours: 66 at 11:14 ET, 55 at 14:14 ET, 54 at 17:13 ET, 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET, 52 at 05:13 ET, 58 at 08:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
