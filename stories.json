@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-30T23:13:29Z",
+ "updated": "2026-12-31T00:14:05Z",
  "stories": [
+  {
+   "id": "defensenews-neros-bandit-drone-killer",
+   "cat": "military",
+   "h": "A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...",
+   "src": "Defense News",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+   "t": "2026-12-31T00:11:00Z",
+   "tldr": "Neros says it has shipped Bandit, an interceptor drone that rams hostile drones, to US Special Operations Command, the Marine Corps and Ukrainian forces, Defense News reports. Company leaders say it can reach about 300 km/h with a 15 km range, at a low price similar to its Archer drone.",
+   "col": 2,
+   "card": "A drone-hunting drone ships to SOCOM, Marines and Ukraine",
+   "added": "2026-12-31T00:14:37Z"
+  },
   {
    "id": "therecord-nsa-four-algorithms-ai-labs",
    "cat": "politics",
@@ -9,7 +21,6 @@
    "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
    "t": "2026-12-30T22:11:00Z",
    "tldr": "The NSA, CISA and other US agencies named four algorithms, including DSA, Diffie-Hellman groups and prime-field elliptic curves, that organisations should replace with post-quantum encryption, The Record reports. The warning follows findings that AI models' maths has 'real implications' for encryption; more guidance is expected in the coming days.",
-   "col": 2,
    "card": "NSA names four kinds of encryption to replace after AI findings",
    "img": {
     "src": "img/nsa-headquarters.jpg",
@@ -17,7 +28,8 @@
     "credit": "National Security Agency / Public domain",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
    },
-   "added": "2026-12-30T22:14:22Z"
+   "added": "2026-12-30T22:14:22Z",
+   "top": true
   },
   {
    "id": "coindesk-bittensor-36m-tao-hack",
@@ -223,10 +235,10 @@
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
    "t": "2026-12-30T07:11:00Z",
-   "top": true,
    "tldr": "Broadcom is the lender behind Oracle's loan of up to $15.7 billion, The Information reports, and the two firms disclosed matching terms in separate SEC filings. Oracle could use it to buy OpenAI's Jalape\u00f1o chips and lease them to OpenAI, the report says.",
    "card": "Broadcom is Oracle's secret $15.7B lender, report says",
-   "added": "2026-12-30T07:19:50Z"
+   "added": "2026-12-30T07:19:50Z",
+   "col": 2
   },
   {
    "id": "scmp-china-races-contain-widening-ai-cyberattacks",
@@ -595,18 +607,6 @@
    "added": "2026-12-29T02:13:40Z"
   },
   {
-   "id": "fedreg-pentagon-delists-cxmt",
-   "cat": "politics",
-   "h": "Pentagon DELISTS China's memory giant CXMT as a MILITARY COMPANY after a COURT RULING... may RELIST",
-   "src": "Federal Register",
-   "url": "https://www.federalregister.gov/d/2026-26493",
-   "t": "2026-12-29T01:11:00Z",
-   "tldr": "The Defense Department has removed ChangXin Memory Technologies (CXMT) from its list of Chinese military companies, in a Federal Register notice published Dec. 29. It cites an August appeals-court ruling in a case brought by Hesai, and reserves the right to relist CXMT.",
-   "card": "Pentagon drops China's CXMT from its military blacklist",
-   "added": "2026-12-29T01:18:35Z",
-   "col": 1
-  },
-  {
    "id": "op-zvi-mowshowitz-12301815",
    "cat": "tech",
    "h": "Zvi Mowshowitz: Anthropic and Alignment",
@@ -628,9 +628,14 @@
  },
  "meter": {
   "level": 3,
-  "score": 50,
-  "delta": -4,
+  "score": 51,
+  "delta": 1,
   "moves": [
+   {
+    "d": 6,
+    "why": "A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE.....",
+    "id": "defensenews-neros-bandit-drone-killer"
+   },
    {
     "d": -1,
     "why": "NSA and CISA NAME FOUR kinds of encryption to REPLACE, after AI lab...",
@@ -640,29 +645,24 @@
     "d": -1,
     "why": "Hackers DRAIN a reported $36 MILLION from AI network Bittensor... c...",
     "id": "coindesk-bittensor-36m-tao-hack"
-   },
-   {
-    "d": -1,
-    "why": "Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and s...",
-    "id": "cbs-supermicro-suit-nvidia-inspector-paid-off"
    }
   ],
   "contrib": {
-   "nikkei-north-korea-it-workers-ai-japan": 1.0,
-   "fortune-moore-threads-s6000-export-law": 0.4,
-   "guardian-suleyman-loss-of-control-2027": 8.3,
-   "reuters-france-lecornu-ai-cyberattack-wave": 3.5,
-   "therecord-uzbekistan-ai-agents-hack": 4.8,
-   "nyt-spacex-covertly-used-claude-train-grok": 4.4,
-   "reuters-spain-arrest-ai-cyberattack-dgt": -0.1,
-   "theblock-sanso-ai-elliptic-curve-p521": 4.4,
-   "nbc-meta-wang-apologizes-slur": 1.5,
-   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.6,
-   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.8,
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": 2.9,
-   "coindesk-bittensor-36m-tao-hack": 3.7,
-   "therecord-nsa-four-algorithms-ai-labs": 4.6,
-   "cyberscoop-anthropic-sorry-scraps-device-check": -0.1,
+   "nikkei-north-korea-it-workers-ai-japan": 0.9,
+   "fortune-moore-threads-s6000-export-law": 0.3,
+   "guardian-suleyman-loss-of-control-2027": 8.2,
+   "reuters-france-lecornu-ai-cyberattack-wave": 3.1,
+   "therecord-uzbekistan-ai-agents-hack": 4.3,
+   "nyt-spacex-covertly-used-claude-train-grok": 3.9,
+   "reuters-spain-arrest-ai-cyberattack-dgt": -0.2,
+   "theblock-sanso-ai-elliptic-curve-p521": 3.9,
+   "nbc-meta-wang-apologizes-slur": 1.1,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.5,
+   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.6,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": 2.3,
+   "coindesk-bittensor-36m-tao-hack": 2.9,
+   "therecord-nsa-four-algorithms-ai-labs": 3.6,
+   "defensenews-neros-bandit-drone-killer": 5.8,
    "koreaherald-korea-workers-hang-up-on-ai": -0.5
   },
   "lastAdjust": 0,
@@ -1338,9 +1338,13 @@
    {
     "t": "2026-12-30T23:13:29Z",
     "s": 50
+   },
+   {
+    "t": "2026-12-31T00:14:05Z",
+    "s": 51
    }
   ],
-  "at": "2026-12-30T23:13:29Z",
+  "at": "2026-12-31T00:14:05Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
@@ -2018,6 +2022,10 @@
     {
      "t": "2026-12-30T23:13:29Z",
      "s": 50
+    },
+    {
+     "t": "2026-12-31T00:14:05Z",
+     "s": 51
     }
    ],
    "drivers": [
@@ -2027,71 +2035,76 @@
      "text": "Microsoft AI chief predicts a 'loss of control' incident in 2027"
     },
     {
-     "d": 5,
-     "id": "therecord-uzbekistan-ai-agents-hack",
-     "text": "AI agents refused bank logins, so their hacker redirected them"
+     "d": 6,
+     "id": "defensenews-neros-bandit-drone-killer",
+     "text": "A drone-hunting drone ships to SOCOM, Marines and Ukraine"
     },
     {
-     "d": -27,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "abc-google-warned-gemini-carbon-severe-harm": -0.2,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -0.3,
    "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.6,
-   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": -0.1,
+   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": -0.2,
    "cnbc-okta-cyber-stocks-ai-attack-fears": -0.1,
-   "coindesk-bittensor-36m-tao-hack": -0.7,
-   "guardian-suleyman-loss-of-control-2027": 0.4,
-   "nbc-meta-wang-apologizes-slur": -0.2,
-   "nyt-spacex-covertly-used-claude-train-grok": -0.2,
-   "reuters-france-lecornu-ai-cyberattack-wave": -0.2,
+   "coindesk-bittensor-36m-tao-hack": -0.8,
+   "cyberscoop-anthropic-sorry-scraps-device-check": 0.1,
+   "defensenews-neros-bandit-drone-killer": 5.8,
+   "fortune-moore-threads-s6000-export-law": -0.1,
+   "guardian-suleyman-loss-of-control-2027": -0.1,
+   "nbc-meta-wang-apologizes-slur": -0.4,
+   "nikkei-north-korea-it-workers-ai-japan": -0.1,
+   "nyt-spacex-covertly-used-claude-train-grok": -0.5,
+   "reuters-france-lecornu-ai-cyberattack-wave": -0.4,
    "reuters-spain-arrest-ai-cyberattack-dgt": -0.1,
-   "theblock-sanso-ai-elliptic-curve-p521": -0.2,
-   "therecord-nsa-four-algorithms-ai-labs": -0.9,
-   "therecord-uzbekistan-ai-agents-hack": -0.3
+   "theblock-sanso-ai-elliptic-curve-p521": -0.5,
+   "therecord-nsa-four-algorithms-ai-labs": -1.0,
+   "therecord-uzbekistan-ai-agents-hack": -0.5
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "1x-neo-first-deliveries-no-teleoperation": -5.2,
+   "1x-neo-first-deliveries-no-teleoperation": -4.0,
+   "abc-murujuga-ai-drones-rock-art": -5.1,
    "ap-states-ai-catastrophe-laws-jan1": 0.1,
    "bloomberg-italy-drops-eu-ai-gigafactory-bid": -0.3,
-   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -4.4,
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": 2.9,
-   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.8,
-   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.6,
-   "coindesk-bittensor-36m-tao-hack": 3.7,
+   "bloomberg-ukraine-drone-commander-ai-uncontrollable": -3.8,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": 2.3,
+   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": 0.6,
+   "cnbc-okta-cyber-stocks-ai-attack-fears": 0.5,
+   "coindesk-bittensor-36m-tao-hack": 2.9,
    "cyberscoop-anthropic-sorry-scraps-device-check": 0.8,
-   "engadget-meta-wang-humans-stupid-leaked-audio": -5.2,
-   "fortune-dalio-ai-new-species": -2.6,
-   "fortune-hegseth-elite-eight-drones-unfunded": -0.5,
-   "fortune-moore-threads-s6000-export-law": 0.4,
-   "fortune-science-chatbots-abandon-medical-advice": -0.8,
-   "google-gemini4-code-stolen": -4.9,
-   "guardian-ai-heart-inflammation-ct-scan": -1.3,
-   "guardian-australian-writer-eight-prizes-ai-accused": -4.1,
-   "guardian-cuba-attack-ai-fake-videos": -0.5,
-   "guardian-reed-uk-jobs-devoured-by-ai": -0.3,
-   "guardian-suleyman-loss-of-control-2027": 8.3,
-   "i24-idf-robotics-force-launch": -3.4,
+   "defensenews-dtra-xray-drone-swarms-nukes": -5.1,
+   "defensenews-neros-bandit-drone-killer": 5.8,
+   "engadget-meta-wang-humans-stupid-leaked-audio": -4.0,
+   "fortune-dalio-ai-new-species": -2.0,
+   "fortune-hegseth-elite-eight-drones-unfunded": -0.4,
+   "fortune-moore-threads-s6000-export-law": 0.3,
+   "fortune-science-chatbots-abandon-medical-advice": -0.7,
+   "google-gemini4-code-stolen": -4.2,
+   "guardian-ai-heart-inflammation-ct-scan": -1.0,
+   "guardian-australian-writer-eight-prizes-ai-accused": -3.2,
+   "guardian-cuba-attack-ai-fake-videos": -0.4,
+   "guardian-reed-uk-jobs-devoured-by-ai": -0.2,
+   "guardian-suleyman-loss-of-control-2027": 8.2,
+   "i24-idf-robotics-force-launch": -3.0,
    "koreaherald-korea-workers-hang-up-on-ai": -0.5,
-   "nbc-meta-wang-apologizes-slur": 1.5,
-   "nikkei-north-korea-it-workers-ai-japan": 1.0,
-   "notebookcheck-playstation-ai-training-no-opt-out": -0.7,
-   "nyt-musk-altman-zuckerberg-testify-congress": -0.3,
-   "nyt-spacex-covertly-used-claude-train-grok": 4.4,
-   "reuters-france-lecornu-ai-cyberattack-wave": 3.5,
-   "reuters-spain-arrest-ai-cyberattack-dgt": -0.1,
-   "sciam-langlands-anonymous-18m-lines": -7.0,
-   "scmp-minimax-ai-breach-own-defences": -3.1,
-   "theblock-sanso-ai-elliptic-curve-p521": 4.4,
-   "therecord-nsa-four-algorithms-ai-labs": 4.6,
-   "therecord-uzbekistan-ai-agents-hack": 4.8,
-   "variety-sony-pulls-ai-demon-slayer-movie": -0.4,
-   "wpm-wyoming-emergency-ai-cyberattacks": -3.1
+   "nbc-meta-wang-apologizes-slur": 1.1,
+   "nikkei-north-korea-it-workers-ai-japan": 0.9,
+   "notebookcheck-playstation-ai-training-no-opt-out": -0.5,
+   "nyt-musk-altman-zuckerberg-testify-congress": -0.2,
+   "nyt-spacex-covertly-used-claude-train-grok": 3.9,
+   "reuters-france-lecornu-ai-cyberattack-wave": 3.1,
+   "reuters-spain-arrest-ai-cyberattack-dgt": -0.2,
+   "sciam-langlands-anonymous-18m-lines": -6.1,
+   "scmp-minimax-ai-breach-own-defences": -2.7,
+   "theblock-sanso-ai-elliptic-curve-p521": 3.9,
+   "therecord-nsa-four-algorithms-ai-labs": 3.6,
+   "therecord-uzbekistan-ai-agents-hack": 4.3,
+   "variety-sony-pulls-ai-demon-slayer-movie": -0.3,
+   "wpm-wyoming-emergency-ai-cyberattacks": -2.7
   }
  },
  "state": {
@@ -2410,5 +2423,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2026-12-31T00:18:00Z"
+ "next": "2026-12-31T01:18:00Z"
 }
