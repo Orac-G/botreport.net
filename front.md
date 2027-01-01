@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, January 1, 2027, 00:13 ET. Every headline links to the original 
 
 ## All stories (newest first)
 
+- [Zvi Mowshowitz: AI #201: DeepMind Testing Environment Hacked](https://thezvi.substack.com/p/ai-201-deepmind-hacked) (Zvi Mowshowitz · Opinion)
 - [MiniMax's latest model sets off ALARM BELLS in Beijing over AI's threat to ENCRYPTION, FT says](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e) (Financial Times · Analysis)
 - [At MIDNIGHT, New York and Illinois start making frontier AI developers report SAFETY INCIDENTS within 72 HOURS](https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html) (Newsweek)
 - [Simon Willison: Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) (Simon Willison · Opinion)
@@ -38,7 +39,6 @@ Updated Friday, January 1, 2027, 00:13 ET. Every headline links to the original 
 - [Data centre builders now hand CHEQUES to households... and put residents on the PAYROLL as advocates, FT reports](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5) (Financial Times)
 - ['BEATEN AND EXHAUSTED': hedge funds suffer in the AI rout... on track for their WORST YEAR since 2022, FT says](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066) (Financial Times)
 - [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
-- [Noah Smith: Let people write with AI](https://www.noahpinion.blog/p/let-people-write-with-ai) (Noahpinion · Opinion)
 - [OpenAI's hardware chief WON'T RULE OUT building its OWN CHIP FAB... 'go full full full VERTICAL'](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical) (Semafor)
 - [NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027](https://csrc.nist.gov/projects/crypto-transitions) (NIST)
 - [Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED](https://therecord.media/singapore-cyberattacks-hiv-ai) (The Record)
@@ -65,15 +65,15 @@ Updated Friday, January 1, 2027, 00:13 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **58/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
+How Sci-Fi is Today? **56/100, Uncanny (level 3 of 5), up 5 in 24 hours.**
 
 What moved it:
 
 - Anthropic says Claude wrongly sent chat titles to Sift (+15)
 - Grok 5: top on SpaceX's own tests, not on the independent one (+10)
-- Older stories cooling off (-22)
+- Older stories cooling off (-20)
 
-Last 24 hours: 50 at 03:13 ET, 50 at 06:14 ET, 56 at 09:14 ET, 63 at 12:13 ET, 64 at 15:13 ET, 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET.
+Last 24 hours: 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET, 62 at 13:14 ET, 67 at 16:15 ET, 64 at 19:14 ET, 55 at 22:13 ET, 56 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
