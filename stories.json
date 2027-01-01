@@ -1,6 +1,24 @@
 {
- "updated": "2027-01-01T04:13:02Z",
+ "updated": "2027-01-01T05:13:51Z",
  "stories": [
+  {
+   "id": "anthropic-sift-chat-titles-erroneously-shared",
+   "cat": "tech",
+   "h": "Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift since 2024... and some LOCATIONS",
+   "src": "Anthropic (Claude Help Center)",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "t": "2027-01-01T05:11:00Z",
+   "top": true,
+   "red": true,
+   "group": "claude-device-check",
+   "hn": {
+    "url": "https://news.ycombinator.com/item?id=51134890",
+    "comments": 596
+   },
+   "tldr": "Anthropic says Claude on the web and Claude Desktop erroneously sent chat, project and artifact titles, and sometimes mobile location data, to fraud-prevention vendor Sift from June 2024 to December 2026. It says full conversations were not shared, Sift is deleting the data and it is auditing other vendors.",
+   "card": "Anthropic says Claude wrongly sent chat titles to Sift",
+   "added": "2027-01-01T05:14:06Z"
+  },
   {
    "id": "ft-china-worried-ai-encryption-minimax",
    "cat": "tech",
@@ -81,7 +99,7 @@
    "label": "Company claim",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51138528",
-    "comments": 505
+    "comments": 602
    },
    "tldr": "SpaceX Super Intelligence launched Grok 5 in beta, by application, saying it beats all public models on its own SpaceX and Tesla engineering tests. Artificial Analysis's independent Intelligence Index scores it 60, behind only Anthropic and OpenAI models.",
    "card": "Grok 5: top on SpaceX's own tests, not on the independent one",
@@ -192,7 +210,7 @@
    "label": "Not yet verified",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51133672",
-    "comments": 469
+    "comments": 478
    },
    "tldr": "Security firm Mooth says its tests found ChatGPT Desktop on macOS sending local workspace diffs, including untracked files such as .env, to an OpenAI analytics endpoint even with training and analytics switched off. It says Enterprise zero-retention accounts are unaffected; no OpenAI response is reported.",
    "col": 1,
@@ -266,24 +284,6 @@
    "tldr": "China's technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corporate accounts through direct bank-payment links, SCMP reports, Beijing's second urgent alert in three days.",
    "col": 0,
    "card": "China's second alert in 3 days: AI hackers drain accounts",
-   "added": "2026-12-31T12:16:14Z"
-  },
-  {
-   "id": "bellamy-claude-desktop-sift-chat-titles",
-   "cat": "tech",
-   "h": "Claude's desktop app sent PRIVATE CHAT TITLES to fraud firm Sift, a researcher claims... one a HEALTH query",
-   "src": "David Bellamy (GitHub)",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "t": "2026-12-31T12:11:00Z",
-   "group": "claude-device-check",
-   "label": "Not yet verified",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=51134890",
-    "comments": 534
-   },
-   "tldr": "Researcher David Bellamy has published cache files he says show Claude Desktop on macOS loading Sift's fraud-detection tracker through an Anthropic subdomain, with page-view beacons carrying plaintext chat titles, account IDs and about 75 device fingerprint parameters. He says message text was not included; Anthropic has not publicly responded.",
-   "col": 1,
-   "card": "Researcher claims Claude app sent chat titles to Sift",
    "added": "2026-12-31T12:16:14Z"
   },
   {
@@ -622,47 +622,49 @@
  },
  "meter": {
   "level": 3,
-  "score": 52,
-  "delta": -3,
+  "score": 58,
+  "delta": 6,
   "moves": [
    {
-    "d": -1,
+    "d": 15,
+    "why": "Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift s...",
+    "id": "anthropic-sift-chat-titles-erroneously-shared"
+   },
+   {
+    "d": -2,
     "why": "MiniMax's latest model sets off ALARM BELLS in Beijing over AI's th...",
     "id": "ft-china-worried-ai-encryption-minimax"
+   },
+   {
+    "d": -2,
+    "why": "GROK 5 arrives... SpaceX says it BEATS all public models on its own...",
+    "id": "spacexsi-grok-5-beta-frontier"
    }
   ],
   "contrib": {
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": 0.5,
-   "ft-china-worried-ai-encryption-minimax": 8.5,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": 0.2,
-   "bellamy-claude-desktop-sift-chat-titles": 1.5,
-   "therecord-european-banks-shut-online-services": 1.7,
-   "cnbc-xcel-20-year-hyperscaler-8b": 0.1,
-   "ap-cambodia-scam-compound-chatgpt-escape": 2.1,
-   "therecord-france-tax-site-offline-hacks": 2.4,
-   "mooth-chatgpt-desktop-uploads-code-diffs": 2.4,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": 0.4,
+   "ft-china-worried-ai-encryption-minimax": 6.8,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": 0.1,
+   "anthropic-sift-chat-titles-erroneously-shared": 15.4,
+   "bellamy-claude-desktop-sift-chat-titles": 0.3,
+   "therecord-european-banks-shut-online-services": 1.3,
+   "ap-cambodia-scam-compound-chatgpt-escape": 1.7,
+   "therecord-france-tax-site-offline-hacks": 1.9,
+   "mooth-chatgpt-desktop-uploads-code-diffs": 1.9,
    "cnbc-hassett-cyber-risks-lower-swat-team": 0.1,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": 0.6,
-   "wa-companion-chatbot-law-takes-effect": -0.7,
-   "nbc-virginia-cyber-emergency-fifth-state": 4.7,
-   "courthouse-meta-ai-layoffs-no-injunction": 0.7,
+   "cnbc-anthropic-sinks-6-nye-ai-trade": 0.4,
+   "wa-companion-chatbot-law-takes-effect": -0.6,
+   "nbc-virginia-cyber-emergency-fifth-state": 3.8,
+   "courthouse-meta-ai-layoffs-no-injunction": 0.5,
    "courthouse-fcc-starcloud-88000-orbital-data-centers": 0.2,
-   "spacexsi-grok-5-beta-frontier": 11.9,
-   "semafor-ai-labs-outside-safety-auditors-accord": -1.0,
-   "river-1-base-open-2-66t-team-of-four": 6.0,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": 1.0,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": -1.1
+   "spacexsi-grok-5-beta-frontier": 10.3,
+   "semafor-ai-labs-outside-safety-auditors-accord": -0.9,
+   "river-1-base-open-2-66t-team-of-four": 4.8,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": 0.7,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": -1.0
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-25T04:13:49Z",
-    "s": 45
-   },
-   {
-    "t": "2026-12-25T05:13:20Z",
-    "s": 43
-   },
    {
     "t": "2026-12-25T06:13:33Z",
     "s": 47
@@ -1330,23 +1332,19 @@
    {
     "t": "2027-01-01T04:13:01Z",
     "s": 52
+   },
+   {
+    "t": "2027-01-01T05:13:51Z",
+    "s": 58
    }
   ],
-  "at": "2027-01-01T04:13:01Z",
+  "at": "2027-01-01T05:13:51Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -6,
+   "delta": 3,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-25T04:13:49Z",
-     "s": 45
-    },
-    {
-     "t": "2026-12-25T05:13:20Z",
-     "s": 43
-    },
     {
      "t": "2026-12-25T06:13:33Z",
      "s": 47
@@ -2014,80 +2012,89 @@
     {
      "t": "2027-01-01T04:13:01Z",
      "s": 52
+    },
+    {
+     "t": "2027-01-01T05:13:51Z",
+     "s": 58
     }
    ],
    "drivers": [
     {
-     "d": 12,
+     "d": 15,
+     "id": "anthropic-sift-chat-titles-erroneously-shared",
+     "text": "Anthropic says Claude wrongly sent chat titles to Sift"
+    },
+    {
+     "d": 10,
      "id": "spacexsi-grok-5-beta-frontier",
      "text": "Grok 5: top on SpaceX's own tests, not on the independent one"
     },
     {
-     "d": 8,
-     "id": "ft-china-worried-ai-encryption-minimax",
-     "text": "MiniMax's model rings encryption alarm bells in Beijing, FT says"
-    },
-    {
-     "d": -26,
+     "d": -22,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-cambodia-scam-compound-chatgpt-escape": -0.2,
-   "bellamy-claude-desktop-sift-chat-titles": -0.1,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": -0.1,
-   "cnbc-hassett-cyber-risks-lower-swat-team": -0.1,
-   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.1,
+   "anthropic-sift-chat-titles-erroneously-shared": 15.4,
+   "ap-cambodia-scam-compound-chatgpt-escape": -0.4,
+   "bellamy-claude-desktop-sift-chat-titles": -1.2,
+   "cnbc-anthropic-sinks-6-nye-ai-trade": -0.2,
+   "cnbc-xcel-20-year-hyperscaler-8b": -0.1,
    "courthouse-meta-ai-layoffs-no-injunction": -0.2,
-   "ft-china-worried-ai-encryption-minimax": -0.6,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -0.2,
-   "nbc-virginia-cyber-emergency-fifth-state": -0.4,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.1,
-   "river-1-base-open-2-66t-team-of-four": -0.4,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.1,
-   "therecord-european-banks-shut-online-services": -0.1,
-   "therecord-france-tax-site-offline-hacks": -0.2
+   "ft-china-worried-ai-encryption-minimax": -1.7,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -0.5,
+   "nbc-virginia-cyber-emergency-fifth-state": -0.9,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.1,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.1,
+   "river-1-base-open-2-66t-team-of-four": -1.2,
+   "semafor-ai-labs-outside-safety-auditors-accord": 0.1,
+   "spacexsi-grok-5-beta-frontier": -1.6,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.3,
+   "therecord-european-banks-shut-online-services": -0.4,
+   "therecord-france-tax-site-offline-hacks": -0.5,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.1,
+   "wa-companion-chatbot-law-takes-effect": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "ap-cambodia-scam-compound-chatgpt-escape": 2.1,
-   "bellamy-claude-desktop-sift-chat-titles": 1.5,
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.9,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": 0.6,
+   "anthropic-sift-chat-titles-erroneously-shared": 15.4,
+   "ap-cambodia-scam-compound-chatgpt-escape": 1.7,
+   "bellamy-claude-desktop-sift-chat-titles": 0.3,
+   "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.8,
+   "cnbc-anthropic-sinks-6-nye-ai-trade": 0.4,
    "cnbc-hassett-cyber-risks-lower-swat-team": 0.1,
    "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": -0.2,
    "cnbc-okta-cyber-stocks-ai-attack-fears": -0.2,
-   "cnbc-xcel-20-year-hyperscaler-8b": 0.1,
-   "coindesk-bittensor-36m-tao-hack": -1.2,
+   "coindesk-bittensor-36m-tao-hack": -1.0,
    "courthouse-fcc-starcloud-88000-orbital-data-centers": 0.2,
-   "courthouse-meta-ai-layoffs-no-injunction": 0.7,
-   "defensenews-neros-bandit-drone-killer": -2.4,
-   "ft-china-worried-ai-encryption-minimax": 8.5,
-   "japantimes-china-measured-retaliation-chip-curbs": -1.0,
+   "courthouse-meta-ai-layoffs-no-injunction": 0.5,
+   "defensenews-neros-bandit-drone-killer": -2.0,
+   "ft-china-worried-ai-encryption-minimax": 6.8,
+   "japantimes-china-measured-retaliation-chip-curbs": -0.8,
    "koreaherald-korea-workers-hang-up-on-ai": 0.3,
-   "mooth-chatgpt-desktop-uploads-code-diffs": 2.4,
-   "nbc-meta-wang-apologizes-slur": -0.5,
-   "nbc-virginia-cyber-emergency-fifth-state": 4.7,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": -1.1,
-   "nikkei-north-korea-it-workers-ai-japan": -0.6,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -12.2,
-   "nyt-spacex-covertly-used-claude-train-grok": -2.5,
-   "reuters-france-lecornu-ai-cyberattack-wave": -2.0,
+   "mooth-chatgpt-desktop-uploads-code-diffs": 1.9,
+   "nbc-meta-wang-apologizes-slur": -0.4,
+   "nbc-virginia-cyber-emergency-fifth-state": 3.8,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": -1.0,
+   "nikkei-north-korea-it-workers-ai-japan": -0.5,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -11.5,
+   "nyt-spacex-covertly-used-claude-train-grok": -2.3,
+   "reuters-france-lecornu-ai-cyberattack-wave": -1.8,
    "reuters-spain-arrest-ai-cyberattack-dgt": 0.4,
-   "river-1-base-open-2-66t-team-of-four": 6.0,
-   "semafor-ai-labs-outside-safety-auditors-accord": -1.0,
-   "semafor-openai-ho-own-chip-fab-full-vertical": -2.0,
-   "spacexsi-grok-5-beta-frontier": 11.9,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": 1.0,
-   "theblock-sanso-ai-elliptic-curve-p521": -2.5,
-   "therecord-european-banks-shut-online-services": 1.7,
-   "therecord-france-tax-site-offline-hacks": 2.4,
-   "therecord-nsa-four-algorithms-ai-labs": -0.4,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -7.4,
-   "therecord-uzbekistan-ai-agents-hack": -2.8,
-   "wa-companion-chatbot-law-takes-effect": -0.7
+   "river-1-base-open-2-66t-team-of-four": 4.8,
+   "semafor-ai-labs-outside-safety-auditors-accord": -0.9,
+   "semafor-openai-ho-own-chip-fab-full-vertical": -1.6,
+   "spacexsi-grok-5-beta-frontier": 10.3,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": 0.7,
+   "theblock-sanso-ai-elliptic-curve-p521": -2.3,
+   "therecord-european-banks-shut-online-services": 1.3,
+   "therecord-france-tax-site-offline-hacks": 1.9,
+   "therecord-nsa-four-algorithms-ai-labs": -0.3,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -7.0,
+   "therecord-uzbekistan-ai-agents-hack": -2.6,
+   "wa-companion-chatbot-law-takes-effect": -0.6
   }
  },
  "state": {
@@ -2257,11 +2264,11 @@
    ]
   },
   "deals": {
-   "asOf": "Dec 31",
-   "total": "$1.48 trillion",
-   "count": 31,
-   "since": "Jan 6",
-   "line": "$1.48 trillion in 31 deals since Jan 1",
+   "asOf": "Jan 1",
+   "total": null,
+   "count": 0,
+   "since": "Jan 1",
+   "line": "No $10B+ deals logged yet",
    "items": [
     {
      "who": "ByteDance, Alibaba, Tencent \u2192 Intel (Crescent Island chips)",
@@ -2315,11 +2322,11 @@
    "src": "Original reports and company announcements"
   },
   "jobs": {
-   "asOf": "Dec 31",
-   "total": "45,700",
-   "since": "Jan 22",
-   "line": "45,700 jobs cut because of AI, by the companies' own account, since Jan 22",
-   "reported": "plus 81,600 more in reported plans",
+   "asOf": "Jan 1",
+   "total": null,
+   "since": "Jan 1",
+   "line": "No company-confirmed AI job cuts logged yet",
+   "reported": "",
    "items": [
     {
      "who": "SAP",
@@ -2406,5 +2413,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-01T05:18:00Z"
+ "next": "2027-01-01T06:18:00Z"
 }
