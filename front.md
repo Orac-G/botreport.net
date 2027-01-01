@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 11:12 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 12:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, January 1, 2027, 11:12 ET. Every headline links to the original 
 
 ## All stories (newest first)
 
+- [Incoming Speaker JEFFRIES calls for a PAUSE of advanced AI models, he tells FT...](https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38) (Financial Times)
 - [TWO privacy slips in a week: Anthropic's CTO promises an AUDIT of its data collection and VENDORS...](https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html) (CNBC)
 - ['CYBER WINTER' is here: AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike tells CBS](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
 - [The US school that swaps TEACHERS for screens and motivational 'GUIDES' is coming to LONDON...](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) (The Guardian)
@@ -55,7 +56,6 @@ Updated Friday, January 1, 2027, 11:12 ET. Every headline links to the original 
 - [Wednesday's hack-fear RALLY: Okta JUMPED 8% to a 52-WEEK HIGH as worries over AI-assisted attacks lifted cyber stocks](https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047) (NBC News)
 - [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... MUSK says HE cut off Claude, and it's RESOLVED](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
-- [Spain ARRESTS a 21-year-old SUSPECTED of the AI-POWERED hack on its TRAFFIC AUTHORITY](https://www.yahoo.com/news/articles/spain-arrests-man-suspected-ai-112211493.html) (Reuters via Yahoo News)
 - [Ethereum researcher claims an AI-aided attack BEATS the standard way to crack P-521... method kept SECRET](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) (The Block · Not yet verified)
 
 ## Quote of the Day
@@ -65,15 +65,15 @@ Updated Friday, January 1, 2027, 11:12 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **35/100, Curious (level 2 of 5), down 29 in 24 hours.**
+How Sci-Fi is Today? **45/100, Uncanny (level 3 of 5), down 18 in 24 hours.**
 
 What moved it:
 
-- China's draft AI law: guard against 'autonomous escape' (+10)
-- Anthropic says Claude wrongly sent chat titles to Sift (+3)
+- Incoming Speaker Jeffries calls for a PAUSE of advanced AI (+15)
+- China's draft AI law: guard against 'autonomous escape' (+9)
 - Older stories cooling off (-42)
 
-Last 24 hours: 64 at 11:13 ET, 67 at 14:16 ET, 62 at 17:13 ET, 63 at 20:13 ET, 52 at 23:13 ET, 54 at 02:12 ET, 49 at 05:12 ET, 42 at 08:13 ET, 35 at 11:12 ET.
+Last 24 hours: 64 at 15:13 ET, 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET, 39 at 09:14 ET, 45 at 12:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
