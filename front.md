@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027: Citing 'cryptanalytic advances recently disclosed by U.S. frontier SI labs', NIST says elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated now and disallowed after Dec. 31, 2027, as it accelerates the move to post-quantum encryption. The same day the NSA named the algorithms it sees as vulnerable to AI-assisted discoveries, P-256 among them, Reuters reports; a senior administration official said the threat is not 'immediate and widespread'.](https://csrc.nist.gov/projects/crypto-transitions) (NIST)
+- [NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027: Citing code-breaking 'advances recently disclosed by U.S. frontier SI labs', NIST deprecates elliptic-curve encryption below 384 bits, P-256 included, and bars it after 2027. A senior U.S. official said the threat is not 'immediate and widespread', Reuters reports.](https://csrc.nist.gov/projects/crypto-transitions) (NIST)
 
 ## Top stories
 
@@ -17,6 +17,7 @@ Updated Thursday, December 31, 2026, 19:14 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [The FAA gets a FREE shot at owning up to 10% of the AI startup helping run AIR TRAFFIC...](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/) (TechCrunch)
 - [A TEAM OF FOUR, 60 days: River releases a 2.66 TRILLION-parameter open model... and says it BEATS DeepSeek's base model](https://river.ai/river-1-base) (River · Company claim)
 - [NO INJUNCTION for 25 Meta workers in the AI LAYOFFS fight... a federal court won't keep their PAY and BENEFITS coming](https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/) (Courthouse News)
 - [FCC authorizes startup Starcloud to deploy 88,000 ORBITAL DATA CENTERS... its SECOND space data-centre green light](https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/) (Courthouse News)
@@ -61,7 +62,6 @@ Updated Thursday, December 31, 2026, 19:14 ET. Every headline links to the origi
 - [FIVE tech giants on track to OUTSPEND the rest of the S&P 500 COMBINED... $1.2 TRILLION in capex expected in 2027, FT says](https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55) (Financial Times)
 - [Sellers of SMUGGLED Nvidia chips are building LEGITIMATE AI businesses in China, an FT probe of corporate ties finds](https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31) (Financial Times)
 - [North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs in JAPAN... one at a HOKKAIDO firm, Nikkei probe finds](https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe) (Nikkei Asia)
-- [AI drones find more than 2,500 UNKNOWN rock engravings in five days... art up to 50,000 YEARS OLD, ABC reports](https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940) (ABC (Australia))
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Thursday, December 31, 2026, 19:14 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **64/100, Surreal (level 4 of 5), up 13 in 24 hours.**
+How Sci-Fi is Today? **63/100, Surreal (level 4 of 5), up 15 in 24 hours.**
 
 What moved it:
 
-- Four people, 60 days: a 2.66-trillion-parameter open model (+14)
+- Four people, 60 days: a 2.66-trillion-parameter open model (+13)
 - NIST deprecates P-256 after frontier labs' code-breaking (+7)
-- Older stories cooling off (-8)
+- Older stories cooling off (-5)
 
-Last 24 hours: 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET, 62 at 13:14 ET, 67 at 16:15 ET, 64 at 19:14 ET.
+Last 24 hours: 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET, 52 at 05:13 ET, 58 at 08:14 ET, 64 at 11:13 ET, 67 at 14:16 ET, 62 at 17:13 ET, 63 at 20:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
