@@ -2,11 +2,11 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 02:12 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 03:16 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [GROK 5 arrives... SpaceX says it BEATS all public models on its own tests, but an independent index ranks it behind ANTHROPIC and OPENAI: SpaceX Super Intelligence opened Grok 5 to beta applicants, saying it beats all public models on its own engineering tests. Artificial Analysis's independent index scores it 60, behind only Anthropic and OpenAI models.](https://spacexsi.com/news/grok-5) (SpaceX Super Intelligence · Company claim)
+- [China's first AI law draft orders firms to prevent 'AUTONOMOUS ESCAPE'... and Beijing could even order AI DESTROYED, an expert says: The draft, now open for public comment, would make AI providers, including those serving China, prevent 'extreme AI risks' such as loss of control and manipulation of humans, AP reports. More readings come before it becomes law.](https://www.yahoo.com/news/world/articles/china-calls-strict-controls-ai-070345020.html) (AP)
 
 ## Top stories
 
@@ -23,6 +23,7 @@ Updated Friday, January 1, 2027, 02:12 ET. Every headline links to the original 
 - [Simon Willison: Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) (Simon Willison · Opinion)
 - [The FAA gets a FREE shot at owning up to 10% of the AI startup helping run AIR TRAFFIC...](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/) (TechCrunch)
 - [A TEAM OF FOUR, 60 days: River releases a 2.66 TRILLION-parameter open model... and says it BEATS DeepSeek's base model](https://river.ai/river-1-base) (River · Company claim)
+- [GROK 5 arrives... SpaceX says it BEATS all public models on its own tests, but an independent index ranks it behind ANTHROPIC and OPENAI](https://spacexsi.com/news/grok-5) (SpaceX Super Intelligence · Company claim)
 - [NO INJUNCTION for 25 Meta workers in the AI LAYOFFS fight... a federal court won't keep their PAY and BENEFITS coming](https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/) (Courthouse News)
 - [FCC authorizes startup Starcloud to deploy 88,000 ORBITAL DATA CENTERS... its SECOND space data-centre green light](https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/) (Courthouse News)
 - [Sebastian Raschka: The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) (Ahead of AI · Opinion)
@@ -65,15 +66,15 @@ Updated Friday, January 1, 2027, 02:12 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **54/100, Uncanny (level 3 of 5), up 1 in 24 hours.**
+How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
 
 What moved it:
 
-- Anthropic says Claude wrongly sent chat titles to Sift (+15)
-- Grok 5: top on SpaceX's own tests, not on the independent one (+10)
-- Older stories cooling off (-24)
+- China's draft AI law: guard against 'autonomous escape' (+17)
+- Anthropic says Claude wrongly sent chat titles to Sift (+7)
+- Older stories cooling off (-21)
 
-Last 24 hours: 53 at 02:13 ET, 52 at 05:13 ET, 58 at 08:14 ET, 64 at 11:13 ET, 67 at 14:16 ET, 62 at 17:13 ET, 63 at 20:13 ET, 52 at 23:13 ET, 54 at 02:12 ET.
+Last 24 hours: 50 at 06:14 ET, 56 at 09:14 ET, 63 at 12:13 ET, 64 at 15:13 ET, 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
