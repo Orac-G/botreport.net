@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 09:14 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 10:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, January 1, 2027, 09:14 ET. Every headline links to the original 
 
 ## All stories (newest first)
 
+- [TWO privacy slips in a week: Anthropic's CTO promises an AUDIT of its data collection and VENDORS...](https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html) (CNBC)
 - ['CYBER WINTER' is here: AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike tells CBS](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
 - [The US school that swaps TEACHERS for screens and motivational 'GUIDES' is coming to LONDON...](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) (The Guardian)
 - [Musk's Grok 'ODYSSEY' movie MISSES his own year-end DEADLINE, Hollywood Reporter says](https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/) (Hollywood Reporter)
@@ -36,7 +37,6 @@ Updated Friday, January 1, 2027, 09:14 ET. Every headline links to the original 
 - [France pulls its TAX WEBSITE offline until JANUARY 5... driving-licence applications HALTED after an intrusion](https://therecord.media/france-cyberattacks-website-offline) (The Record)
 - [ChatGPT Desktop UPLOADS your local code changes even with training and analytics OFF, a security firm claims](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Mooth (HelixGuard) · Not yet verified)
 - [Up for SALE at $15,000 in a Cambodian scam compound... he asked CHATGPT how to get out, AP reports](https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299) (AP)
-- [Dean Ball: The Time You Didn’t Hear](https://www.hyperdimensional.co/p/the-time-you-didnt-hear) (Hyperdimensional · Opinion)
 - [Xcel to power an UNNAMED hyperscaler for 20 YEARS... about $8 BILLION to build](https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [18 European BANKS curb online services as hacks SURGE... Italy's came 'VIA AI,' its IT firm says](https://therecord.media/european-banks-shut-online-services-amid-ai-fears) (The Record)
 - [China issues a SECOND URGENT ALERT in three days... AI hackers are DRAINING corporate bank accounts, SCMP says](https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts) (SCMP)
@@ -65,15 +65,15 @@ Updated Friday, January 1, 2027, 09:14 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **39/100, Curious (level 2 of 5), down 17 in 24 hours.**
+How Sci-Fi is Today? **37/100, Curious (level 2 of 5), down 22 in 24 hours.**
 
 What moved it:
 
 - China's draft AI law: guard against 'autonomous escape' (+10)
-- AI-enabled attacks: 5 in July, 457 in November, CrowdStrike says (+4)
-- Older stories cooling off (-31)
+- Anthropic says Claude wrongly sent chat titles to Sift (+4)
+- Older stories cooling off (-36)
 
-Last 24 hours: 63 at 12:13 ET, 64 at 15:13 ET, 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET, 39 at 09:14 ET.
+Last 24 hours: 59 at 10:14 ET, 62 at 13:14 ET, 67 at 16:15 ET, 64 at 19:14 ET, 55 at 22:13 ET, 56 at 01:13 ET, 52 at 04:13 ET, 45 at 07:14 ET, 37 at 10:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
