@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:12:54Z",
+ "updated": "2027-01-01T11:13:06Z",
  "stories": [
   {
    "id": "ap-china-draft-ai-law-autonomous-escape",
@@ -565,19 +565,6 @@
    "added": "2026-12-30T14:17:27Z"
   },
   {
-   "id": "fortune-moore-threads-s6000-export-law",
-   "cat": "business",
-   "h": "China's Moore Threads unveils a HOMEGROWN AI training chip with 'THREE TIMES' the power... DAYS before tough new US curbs become law",
-   "src": "Fortune",
-   "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
-   "t": "2026-12-30T11:11:00Z",
-   "label": "Company claim",
-   "tldr": "Chinese chip designer Moore Threads unveiled its MTT S6000 GPU in Beijing, saying it offers three times its predecessor's AI computing power and will train large models, Fortune reports. It came days before the Export Controls Modernization Act, which Trump declined to sign, takes effect on Jan. 1.",
-   "col": 2,
-   "card": "China's Moore Threads unveils an AI chip ahead of US curbs",
-   "added": "2026-12-30T11:19:39Z"
-  },
-  {
    "id": "op-dean-ball-12311416",
    "cat": "tech",
    "h": "Dean Ball: The Time You Didn\u2019t Hear",
@@ -636,11 +623,17 @@
  },
  "meter": {
   "level": 3,
-  "score": 49,
-  "delta": -3,
-  "moves": [],
+  "score": 41,
+  "delta": -8,
+  "moves": [
+   {
+    "d": -7,
+    "why": "China's first AI law draft orders firms to prevent 'AUTONOMOUS ESCA...",
+    "id": "ap-china-draft-ai-law-autonomous-escape"
+   }
+  ],
   "contrib": {
-   "anthropic-sift-chat-titles-erroneously-shared": 5.6,
+   "anthropic-sift-chat-titles-erroneously-shared": 5.5,
    "bellamy-claude-desktop-sift-chat-titles": 0.2,
    "therecord-european-banks-shut-online-services": 0.9,
    "ap-cambodia-scam-compound-chatgpt-escape": 1.1,
@@ -652,17 +645,13 @@
    "river-1-base-open-2-66t-team-of-four": 3.1,
    "techcrunch-faa-warrant-air-space-intelligence-10pct": 0.2,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.9,
-   "ft-china-worried-ai-encryption-minimax": 4.4,
-   "ap-china-draft-ai-law-autonomous-escape": 17.1,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 1.6,
+   "ft-china-worried-ai-encryption-minimax": 4.3,
+   "ap-china-draft-ai-law-autonomous-escape": 9.9,
+   "thr-musk-grok-odyssey-movie-missed-deadline": 1.4,
    "wa-companion-chatbot-law-takes-effect": -0.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-25T10:13:51Z",
-    "s": 40
-   },
    {
     "t": "2026-12-25T11:13:30Z",
     "s": 40
@@ -1334,19 +1323,19 @@
    {
     "t": "2027-01-01T10:12:54Z",
     "s": 49
+   },
+   {
+    "t": "2027-01-01T11:13:06Z",
+    "s": 41
    }
   ],
-  "at": "2027-01-01T10:12:54Z",
+  "at": "2027-01-01T11:13:06Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -3,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-25T10:13:51Z",
-     "s": 40
-    },
     {
      "t": "2026-12-25T11:13:30Z",
      "s": 40
@@ -2018,11 +2007,15 @@
     {
      "t": "2027-01-01T10:12:54Z",
      "s": 49
+    },
+    {
+     "t": "2027-01-01T11:13:06Z",
+     "s": 41
     }
    ],
    "drivers": [
     {
-     "d": 17,
+     "d": 10,
      "id": "ap-china-draft-ai-law-autonomous-escape",
      "text": "China's draft AI law: guard against 'autonomous escape'"
     },
@@ -2032,62 +2025,52 @@
      "text": "Anthropic says Claude wrongly sent chat titles to Sift"
     },
     {
-     "d": -26,
+     "d": -25,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sift-chat-titles-erroneously-shared": -0.4,
-   "ap-cambodia-scam-compound-chatgpt-escape": -0.1,
-   "ap-china-draft-ai-law-autonomous-escape": 0.2,
-   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.1,
-   "courthouse-meta-ai-layoffs-no-injunction": -0.2,
-   "ft-china-worried-ai-encryption-minimax": -0.4,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -0.1,
-   "nbc-virginia-cyber-emergency-fifth-state": -0.3,
-   "river-1-base-open-2-66t-team-of-four": -0.3,
-   "spacexsi-grok-5-beta-frontier": -0.2,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.1,
-   "therecord-france-tax-site-offline-hacks": -0.1,
-   "thr-musk-grok-odyssey-movie-missed-deadline": -0.3
+   "anthropic-sift-chat-titles-erroneously-shared": -0.1,
+   "ap-china-draft-ai-law-autonomous-escape": -7.2,
+   "ft-china-worried-ai-encryption-minimax": -0.1,
+   "thr-musk-grok-odyssey-movie-missed-deadline": -0.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": 5.6,
+   "anthropic-sift-chat-titles-erroneously-shared": 5.5,
    "ap-cambodia-scam-compound-chatgpt-escape": 1.1,
-   "ap-china-draft-ai-law-autonomous-escape": 17.1,
+   "ap-china-draft-ai-law-autonomous-escape": 9.9,
    "bellamy-claude-desktop-sift-chat-titles": 0.2,
-   "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.3,
    "coindesk-bittensor-36m-tao-hack": -0.3,
-   "defensenews-neros-bandit-drone-killer": -0.6,
-   "euronews-amodei-anthropic-avoided-compromise": -6.5,
-   "ft-china-worried-ai-encryption-minimax": 4.4,
-   "ft-data-centre-developers-pay-locals": -1.1,
-   "ft-hedge-funds-beaten-ai-rout": -3.3,
-   "japantimes-china-measured-retaliation-chip-curbs": -0.3,
+   "defensenews-neros-bandit-drone-killer": -0.5,
+   "euronews-amodei-anthropic-avoided-compromise": -5.4,
+   "ft-china-worried-ai-encryption-minimax": 4.3,
+   "ft-data-centre-developers-pay-locals": -0.9,
+   "ft-hedge-funds-beaten-ai-rout": -2.7,
+   "japantimes-china-measured-retaliation-chip-curbs": -0.2,
    "koreaherald-korea-workers-hang-up-on-ai": 0.2,
    "mooth-chatgpt-desktop-uploads-code-diffs": 1.2,
    "nbc-virginia-cyber-emergency-fifth-state": 2.4,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.9,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -6.8,
-   "nyt-spacex-covertly-used-claude-train-grok": -1.4,
-   "reuters-france-lecornu-ai-cyberattack-wave": -1.1,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -6.3,
+   "nyt-spacex-covertly-used-claude-train-grok": -1.3,
+   "reuters-france-lecornu-ai-cyberattack-wave": -1.0,
    "reuters-spain-arrest-ai-cyberattack-dgt": 0.4,
    "river-1-base-open-2-66t-team-of-four": 3.1,
    "semafor-ai-labs-outside-safety-auditors-accord": -0.7,
    "semafor-openai-ho-own-chip-fab-full-vertical": -0.5,
    "spacexsi-grok-5-beta-frontier": 2.2,
-   "suit-boswell-anthropic-claude-desktop-spyware": -2.6,
+   "suit-boswell-anthropic-claude-desktop-spyware": -2.2,
    "techcrunch-faa-warrant-air-space-intelligence-10pct": 0.2,
-   "theblock-sanso-ai-elliptic-curve-p521": -1.4,
+   "theblock-sanso-ai-elliptic-curve-p521": -1.3,
    "therecord-european-banks-shut-online-services": 0.9,
    "therecord-france-tax-site-offline-hacks": 1.2,
    "therecord-nsa-four-algorithms-ai-labs": -0.1,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -4.3,
-   "therecord-uzbekistan-ai-agents-hack": -1.5,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 1.6,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -4.0,
+   "therecord-uzbekistan-ai-agents-hack": -1.4,
+   "thr-musk-grok-odyssey-movie-missed-deadline": 1.4,
    "wa-companion-chatbot-law-takes-effect": -0.5
   }
  },
@@ -2239,21 +2222,21 @@
    ]
   },
   "crypto": {
-   "asOf": "05:13 ET",
+   "asOf": "05:18 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49504.0,
-     "chg": -2.68
+     "price": 49487.0,
+     "chg": -2.73
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1614.01,
-     "chg": -1.12
+     "price": 1613.0,
+     "chg": -1.27
     }
    ]
   },
@@ -2361,7 +2344,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "05:13 ET",
+   "asOf": "05:18 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2407,5 +2390,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-01T11:18:00Z"
+ "next": "2027-01-01T12:18:00Z"
 }
