@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 17:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 18:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -62,15 +62,15 @@ Updated Friday, January 1, 2027, 17:13 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **32/100, Curious (level 2 of 5), down 30 in 24 hours.**
+How Sci-Fi is Today? **20/100, Curious (level 2 of 5), down 42 in 24 hours.**
 
 What moved it:
 
-- China's draft AI law: guard against 'autonomous escape' (+10)
-- Hacker got into Plaud users' recordings and AI transcripts (+6)
-- Older stories cooling off (-46)
+- Hacker got into Plaud users' recordings and AI transcripts (+5)
+- Incoming Speaker Jeffries calls for a PAUSE of advanced AI (+2)
+- Older stories cooling off (-49)
 
-Last 24 hours: 63 at 20:13 ET, 52 at 23:13 ET, 54 at 02:12 ET, 49 at 05:12 ET, 42 at 08:13 ET, 35 at 11:12 ET, 40 at 14:15 ET, 32 at 17:13 ET.
+Last 24 hours: 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET, 39 at 09:14 ET, 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
