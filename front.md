@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 06:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,15 @@ Updated Friday, January 1, 2027, 06:13 ET. Every headline links to the original 
 
 ## Top stories
 
+- [California PAUSES AI CHATBOT TOYS for under-16s... no making or selling them until 2031](https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html) (Sacramento Bee via Yahoo News)
 - [Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift since 2024... and some LOCATIONS](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) (Anthropic (Claude Help Center))
 - [AI labs hire OUTSIDE SAFETY AUDITORS by the year-end DEADLINE, spy chief Clayton tells Semafor](https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord) (Semafor)
 - [A FIFTH state this month declares a CYBER EMERGENCY... Virginia's governor says AI SPEEDS attacks](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261) (NBC News)
-- [From JAN. 1, Washington's AI companions must curb ROMANCE with minors... and say they're NOT HUMAN](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm) (Washington State Legislature)
 
 ## All stories (newest first)
 
+- ['CYBER WINTER' is here: AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike tells CBS](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
+- [The US school that swaps TEACHERS for screens and motivational 'GUIDES' is coming to LONDON...](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) (The Guardian)
 - [Musk's Grok 'ODYSSEY' movie MISSES his own year-end DEADLINE, Hollywood Reporter says](https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/) (Hollywood Reporter)
 - [Zvi Mowshowitz: AI #201: DeepMind Testing Environment Hacked](https://thezvi.substack.com/p/ai-201-deepmind-hacked) (Zvi Mowshowitz · Opinion)
 - [MiniMax's latest model sets off ALARM BELLS in Beijing over AI's threat to ENCRYPTION, FT says](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e) (Financial Times · Analysis)
@@ -29,6 +31,7 @@ Updated Friday, January 1, 2027, 06:13 ET. Every headline links to the original 
 - [FCC authorizes startup Starcloud to deploy 88,000 ORBITAL DATA CENTERS... its SECOND space data-centre green light](https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/) (Courthouse News)
 - [Sebastian Raschka: The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) (Ahead of AI · Opinion)
 - [MIDDAY SCARE: Anthropic SANK more than 6% on New Year's Eve as traders backed away from the AI trade](https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
+- [From JAN. 1, Washington's AI companions must curb ROMANCE with minors... and say they're NOT HUMAN](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm) (Washington State Legislature)
 - [Cyber risks are now LOWER, says the White House's Hassett... crediting a 'SWAT TEAM' as the NSA urges FASTER upgrades](https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html) (CNBC)
 - [France pulls its TAX WEBSITE offline until JANUARY 5... driving-licence applications HALTED after an intrusion](https://therecord.media/france-cyberattacks-website-offline) (The Record)
 - [ChatGPT Desktop UPLOADS your local code changes even with training and analytics OFF, a security firm claims](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Mooth (HelixGuard) · Not yet verified)
@@ -56,7 +59,6 @@ Updated Friday, January 1, 2027, 06:13 ET. Every headline links to the original 
 - [Ethereum researcher claims an AI-aided attack BEATS the standard way to crack P-521... method kept SECRET](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) (The Block · Not yet verified)
 - [AI lets hackers strike at 'INDUSTRIAL SCALE,' France's PM warns... parliament's website STILL DOWN](https://www.yahoo.com/news/world/articles/france-facing-wave-cyberattacks-unprecedented-115206874.html) (Reuters via Yahoo News)
 - [AI agents REFUSED stolen bank logins... so their hacker aimed them at EMAIL SERVERS instead, Group-IB says](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) (The Record)
-- [Microsoft's AI chief predicts a 'SERIOUS LOSS OF CONTROL' incident in 2027... and world leaders agreeing a PAUSE](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian · Corrected: An earlier headline said Suleyman predicted agents on laptops by July; his own list says agents that were frontier during July's Hugging Face attack will run on a high-end laptop.)
 
 ## Quote of the Day
 
@@ -65,15 +67,15 @@ Updated Friday, January 1, 2027, 06:13 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **41/100, Uncanny (level 3 of 5), down 9 in 24 hours.**
+How Sci-Fi is Today? **45/100, Uncanny (level 3 of 5), down 11 in 24 hours.**
 
 What moved it:
 
-- China's draft AI law: guard against 'autonomous escape' (+10)
-- Anthropic says Claude wrongly sent chat titles to Sift (+6)
-- Older stories cooling off (-25)
+- China's draft AI law: guard against 'autonomous escape' (+9)
+- AI-enabled attacks: 5 in July, 457 in November, CrowdStrike says (+6)
+- Older stories cooling off (-26)
 
-Last 24 hours: 50 at 06:14 ET, 56 at 09:14 ET, 63 at 12:13 ET, 64 at 15:13 ET, 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET.
+Last 24 hours: 56 at 07:14 ET, 59 at 10:14 ET, 62 at 13:14 ET, 67 at 16:15 ET, 64 at 19:14 ET, 55 at 22:13 ET, 56 at 01:13 ET, 52 at 04:13 ET, 45 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
