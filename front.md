@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 03:16 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 04:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, January 1, 2027, 03:16 ET. Every headline links to the original 
 
 ## All stories (newest first)
 
+- [Musk's Grok 'ODYSSEY' movie MISSES his own year-end DEADLINE, Hollywood Reporter says](https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/) (Hollywood Reporter)
 - [Zvi Mowshowitz: AI #201: DeepMind Testing Environment Hacked](https://thezvi.substack.com/p/ai-201-deepmind-hacked) (Zvi Mowshowitz · Opinion)
 - [MiniMax's latest model sets off ALARM BELLS in Beijing over AI's threat to ENCRYPTION, FT says](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e) (Financial Times · Analysis)
 - [At MIDNIGHT, New York and Illinois start making frontier AI developers report SAFETY INCIDENTS within 72 HOURS](https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html) (Newsweek)
@@ -57,7 +58,6 @@ Updated Friday, January 1, 2027, 03:16 ET. Every headline links to the original 
 - [AI agents REFUSED stolen bank logins... so their hacker aimed them at EMAIL SERVERS instead, Group-IB says](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) (The Record)
 - [Microsoft's AI chief predicts a 'SERIOUS LOSS OF CONTROL' incident in 2027... and world leaders agreeing a PAUSE](https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman) (The Guardian · Corrected: An earlier headline said Suleyman predicted agents on laptops by July; his own list says agents that were frontier during July's Hugging Face attack will run on a high-end laptop.)
 - [China's Moore Threads unveils a HOMEGROWN AI training chip with 'THREE TIMES' the power... DAYS before tough new US curbs become law](https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/) (Fortune · Company claim)
-- [Korea lets call-centre staff HANG UP on AI callers that keep SIGHING...](https://www.koreaherald.com/article/10984488) (Korea Herald)
 
 ## Quote of the Day
 
@@ -66,15 +66,15 @@ Updated Friday, January 1, 2027, 03:16 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **53/100, Uncanny (level 3 of 5), up 3 in 24 hours.**
+How Sci-Fi is Today? **52/100, Uncanny (level 3 of 5), up 6 in 24 hours.**
 
 What moved it:
 
 - China's draft AI law: guard against 'autonomous escape' (+17)
-- Anthropic says Claude wrongly sent chat titles to Sift (+7)
-- Older stories cooling off (-21)
+- Anthropic says Claude wrongly sent chat titles to Sift (+6)
+- Older stories cooling off (-17)
 
-Last 24 hours: 50 at 06:14 ET, 56 at 09:14 ET, 63 at 12:13 ET, 64 at 15:13 ET, 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET.
+Last 24 hours: 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET, 62 at 13:14 ET, 67 at 16:15 ET, 64 at 19:14 ET, 55 at 22:13 ET, 56 at 01:13 ET, 52 at 04:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
