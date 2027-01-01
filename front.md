@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 13:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,16 +10,17 @@ Updated Friday, January 1, 2027, 13:13 ET. Every headline links to the original 
 
 ## Top stories
 
+- ['CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
 - [California PAUSES AI CHATBOT TOYS for under-16s... no making or selling them until 2031](https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html) (Sacramento Bee via Yahoo News)
 - [Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift since 2024... and some LOCATIONS](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) (Anthropic (Claude Help Center))
 - [AI labs hire OUTSIDE SAFETY AUDITORS by the year-end DEADLINE, spy chief Clayton tells Semafor](https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord) (Semafor)
-- [A FIFTH state this month declares a CYBER EMERGENCY... Virginia's governor says AI SPEEDS attacks](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261) (NBC News)
 
 ## All stories (newest first)
 
+- [California rules every public-school TEACHER must be a 'NATURAL PERSON'...](https://www.cbsnews.com/losangeles/news/california-new-laws-2027/) (CBS Los Angeles)
+- [Gary Marcus: 2026 is ending with a fizzle rather than a bang](https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather) (Marcus on AI · Opinion)
 - [Incoming Speaker JEFFRIES calls for a PAUSE of advanced AI models, he tells FT...](https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38) (Financial Times)
 - [TWO privacy slips in a week: Anthropic's CTO promises an AUDIT of its data collection and VENDORS...](https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html) (CNBC)
-- ['CYBER WINTER' is here: AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike tells CBS](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
 - [The US school that swaps TEACHERS for screens and motivational 'GUIDES' is coming to LONDON...](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) (The Guardian)
 - [Musk's Grok 'ODYSSEY' movie MISSES his own year-end DEADLINE, Hollywood Reporter says](https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/) (Hollywood Reporter)
 - [Zvi Mowshowitz: AI #201: DeepMind Testing Environment Hacked](https://thezvi.substack.com/p/ai-201-deepmind-hacked) (Zvi Mowshowitz · Opinion)
@@ -29,9 +30,9 @@ Updated Friday, January 1, 2027, 13:13 ET. Every headline links to the original 
 - [The FAA gets a FREE shot at owning up to 10% of the AI startup helping run AIR TRAFFIC...](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/) (TechCrunch)
 - [A TEAM OF FOUR, 60 days: River releases a 2.66 TRILLION-parameter open model... and says it BEATS DeepSeek's base model](https://river.ai/river-1-base) (River · Company claim)
 - [GROK 5 arrives... SpaceX says it BEATS all public models on its own tests, but an independent index ranks it behind ANTHROPIC and OPENAI](https://spacexsi.com/news/grok-5) (SpaceX Super Intelligence · Company claim)
+- [A FIFTH state this month declares a CYBER EMERGENCY... Virginia's governor says AI SPEEDS attacks](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261) (NBC News)
 - [NO INJUNCTION for 25 Meta workers in the AI LAYOFFS fight... a federal court won't keep their PAY and BENEFITS coming](https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/) (Courthouse News)
 - [FCC authorizes startup Starcloud to deploy 88,000 ORBITAL DATA CENTERS... its SECOND space data-centre green light](https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/) (Courthouse News)
-- [Sebastian Raschka: The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) (Ahead of AI · Opinion)
 - [MIDDAY SCARE: Anthropic SANK more than 6% on New Year's Eve as traders backed away from the AI trade](https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [From JAN. 1, Washington's AI companions must curb ROMANCE with minors... and say they're NOT HUMAN](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm) (Washington State Legislature)
 - [Cyber risks are now LOWER, says the White House's Hassett... crediting a 'SWAT TEAM' as the NSA urges FASTER upgrades](https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html) (CNBC)
@@ -53,25 +54,23 @@ Updated Friday, January 1, 2027, 13:13 ET. Every headline links to the original 
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
 - [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 - [NRG to build a $3.2 BILLION Texas gas plant for a MYSTERY AI giant... 15-YEAR deal](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) (CNBC)
-- [Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047) (NBC News)
-- [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... MUSK says HE cut off Claude, and it's RESOLVED](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
 
 ## Quote of the Day
 
-> “The development of artificial intelligence is materially increasing the speed, scale, and optimization of attacks.”
-> — Virginia Gov. Abigail Spanberger, declaring a state of emergency over a wave of cyberattacks on state agencies ([source](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261))
+> “We need to slow down the development of these advanced models and pause them until we can center the safety of the American people and humanity.”
+> — Hakeem Jeffries, incoming Speaker of the U.S. House, calling for a pause on advanced AI in an interview with the Financial Times ([source](https://www.yahoo.com/news/politics/articles/jeffries-calls-slow-down-ai-181226061.html))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **43/100, Uncanny (level 3 of 5), down 19 in 24 hours.**
+How Sci-Fi is Today? **40/100, Uncanny (level 3 of 5), down 27 in 24 hours.**
 
 What moved it:
 
-- Incoming Speaker Jeffries calls for a PAUSE of advanced AI (+14)
+- Incoming Speaker Jeffries calls for a PAUSE of advanced AI (+13)
 - China's draft AI law: guard against 'autonomous escape' (+9)
-- Older stories cooling off (-42)
+- Older stories cooling off (-49)
 
-Last 24 hours: 62 at 13:14 ET, 67 at 16:15 ET, 64 at 19:14 ET, 55 at 22:13 ET, 56 at 01:13 ET, 52 at 04:13 ET, 45 at 07:14 ET, 37 at 10:13 ET, 43 at 13:13 ET.
+Last 24 hours: 67 at 14:16 ET, 62 at 17:13 ET, 63 at 20:13 ET, 52 at 23:13 ET, 54 at 02:12 ET, 49 at 05:12 ET, 42 at 08:13 ET, 35 at 11:12 ET, 40 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

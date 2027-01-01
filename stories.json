@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:13:21Z",
+ "updated": "2027-01-01T19:15:31Z",
  "stories": [
   {
    "id": "cnbc-anthropic-audit-data-vendors-privacy",
@@ -13,6 +13,19 @@
    "col": 1,
    "card": "Two privacy slips in a week: Anthropic promises an AUDIT",
    "added": "2027-01-01T15:13:36Z"
+  },
+  {
+   "id": "cbsla-california-teachers-natural-persons",
+   "cat": "politics",
+   "h": "California rules every public-school TEACHER must be a 'NATURAL PERSON'...",
+   "src": "CBS Los Angeles",
+   "url": "https://www.cbsnews.com/losangeles/news/california-new-laws-2027/",
+   "t": "2027-01-01T19:11:00Z",
+   "group": "california-ai-laws-2027",
+   "tldr": "California's AB 2148 requires public school employees and contractors, from teachers to school nurses, to be a 'natural person', CBS Los Angeles reports among the state's new laws for 2027. AB 1883 bars employers from using AI surveillance tools to collect workers' data, including emotional information.",
+   "card": "California: school staff must be a 'natural person'",
+   "col": 1,
+   "added": "2027-01-01T19:16:12Z"
   },
   {
    "id": "ap-china-draft-ai-law-autonomous-escape",
@@ -56,14 +69,14 @@
   {
    "id": "cbs-cyber-winter-457-ai-attacks",
    "cat": "tech",
-   "h": "'CYBER WINTER' is here: AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike tells CBS",
+   "h": "'CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says",
    "src": "CBS News",
    "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
    "t": "2027-01-01T12:11:00Z",
    "tldr": "CrowdStrike documented 457 AI-enabled attacks in November, up from five in July, and its Adam Meyers told CBS News 'we're kind of already in the cyber winter.' Palo Alto Networks says its incident caseload has roughly quadrupled, and at least five US states have declared emergencies over AI-driven breaches.",
-   "col": 0,
    "card": "AI-enabled attacks: 5 in July, 457 in November, CrowdStrike says",
-   "added": "2027-01-01T12:16:05Z"
+   "added": "2027-01-01T12:16:05Z",
+   "top": true
   },
   {
    "id": "sacbee-california-ai-chatbot-toy-moratorium",
@@ -74,7 +87,8 @@
    "t": "2027-01-01T12:11:00Z",
    "tldr": "California's SB 867, among new AI rules the Sacramento Bee says take effect Jan. 1, pauses the making and selling of toys that use AI chatbots for children under 16 until 2031. Other new laws bar using AI to message public agencies.",
    "top": true,
-   "added": "2027-01-01T12:16:05Z"
+   "added": "2027-01-01T12:16:05Z",
+   "group": "california-ai-laws-2027"
   },
   {
    "id": "guardian-alpha-school-ai-london",
@@ -220,10 +234,10 @@
    "url": "https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
    "t": "2026-12-31T19:11:00Z",
    "red": true,
-   "top": true,
    "tldr": "Virginia Gov. Abigail Spanberger declared a state of emergency over escalating cyber threats, activating National Guard support after attacks on state agencies, NBC News reports. She says AI is materially increasing the speed and scale of attacks; Virginia is the fifth state this month to take such a step.",
    "card": "Virginia: 5th state this month to declare a cyber emergency",
-   "added": "2026-12-31T19:17:19Z"
+   "added": "2026-12-31T19:17:19Z",
+   "col": 1
   },
   {
    "id": "courthouse-meta-ai-layoffs-no-injunction",
@@ -521,49 +535,6 @@
    "added": "2026-12-30T19:14:35Z"
   },
   {
-   "id": "nbc-meta-wang-apologizes-slur",
-   "cat": "business",
-   "h": "Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks",
-   "src": "NBC News",
-   "url": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
-   "t": "2026-12-30T17:11:00Z",
-   "tldr": "Meta chief AI officer Alexandr Wang apologised on X after The New York Times reported he used a slur at a private retreat last summer and said AI would supplant humans, NBC News reports. Sen. Josh Hawley and Eric Holder condemned the remarks; Meta announced no action.",
-   "group": "meta-wang-audio",
-   "card": "Meta's AI chief apologizes for a slur on a private tape",
-   "added": "2026-12-30T17:14:30Z",
-   "col": 2
-  },
-  {
-   "id": "nyt-spacex-covertly-used-claude-train-grok",
-   "cat": "business",
-   "h": "SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... MUSK says HE cut off Claude, and it's RESOLVED",
-   "src": "New York Times",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "t": "2026-12-30T16:11:00Z",
-   "red": true,
-   "tldr": "Engineers at Elon Musk's SpaceX covertly used Anthropic's AI models to train its Grok chatbot, the New York Times reports. Musk disputes the account, saying on X that he cut off Anthropic usage at SpaceX and Tesla over \"tainted data\" and that the dispute was \"resolved rapidly\", CNBC reports.",
-   "col": 1,
-   "card": "SpaceX trained Grok on Claude, NYT says; Musk: resolved",
-   "added": "2026-12-30T16:14:18Z",
-   "hn": {
-    "url": "https://news.ycombinator.com/item?id=51121955",
-    "comments": 435
-   }
-  },
-  {
-   "id": "op-sebastian-raschka-12311816",
-   "cat": "tech",
-   "h": "Sebastian Raschka: The State of LLMs 2026: What Changed, What Worked, and What\u2019s Next",
-   "src": "Ahead of AI",
-   "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
-   "t": "2026-12-31T18:16:44Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "tldr": "Raschka argues that 2026 brought gains across architecture, pretraining, post-training and harness design, with open-weight models trailing the best proprietary ones by about three to six months. He expects efficiency to remain the main driver of LLM architecture in 2027, and is less certain whether policy will restrict open-weight releases.",
-   "added": "2026-12-31T19:17:19Z"
-  },
-  {
    "id": "op-simon-willison-01010115",
    "cat": "tech",
    "h": "Simon Willison: Grok 5 and River-1-Base",
@@ -587,19 +558,37 @@
    "opinion": true,
    "col": 1,
    "added": "2027-01-01T06:18:50Z"
+  },
+  {
+   "id": "op-gary-marcus-01011816",
+   "cat": "tech",
+   "h": "Gary Marcus: 2026 is ending with a fizzle rather than a bang",
+   "src": "Marcus on AI",
+   "url": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather",
+   "t": "2027-01-01T18:16:07Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "tldr": "Gary Marcus argues that 2026 is ending with a fizzle rather than a bang, calling AI's final months of the year rough. He credits neurosymbolic hybrids, which combine neural networks with symbolic methods, with the year's big gains in maths and coding.",
+   "added": "2027-01-01T19:16:12Z"
   }
  ],
  "quote": {
-  "text": "The development of artificial intelligence is materially increasing the speed, scale, and optimization of attacks.",
-  "who": "Virginia Gov. Abigail Spanberger, declaring a state of emergency over a wave of cyberattacks on state agencies",
-  "url": "https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
-  "day": "2026-12-31"
+  "text": "We need to slow down the development of these advanced models and pause them until we can center the safety of the American people and humanity.",
+  "who": "Hakeem Jeffries, incoming Speaker of the U.S. House, calling for a pause on advanced AI in an interview with the Financial Times",
+  "url": "https://www.yahoo.com/news/politics/articles/jeffries-calls-slow-down-ai-181226061.html",
+  "day": "2027-01-01"
  },
  "meter": {
   "level": 3,
-  "score": 43,
-  "delta": -2,
+  "score": 40,
+  "delta": -3,
   "moves": [
+   {
+    "d": -1,
+    "why": "California rules every public-school TEACHER must be a 'NATURAL PER...",
+    "id": "cbsla-california-teachers-natural-persons"
+   },
    {
     "d": -1,
     "why": "Incoming Speaker JEFFRIES calls for a PAUSE of advanced AI models,...",
@@ -607,36 +596,28 @@
    }
   ],
   "contrib": {
-   "therecord-european-banks-shut-online-services": 0.4,
-   "ap-cambodia-scam-compound-chatgpt-escape": 0.5,
+   "ap-cambodia-scam-compound-chatgpt-escape": 0.4,
    "therecord-france-tax-site-offline-hacks": 0.5,
    "mooth-chatgpt-desktop-uploads-code-diffs": 0.5,
-   "nbc-virginia-cyber-emergency-fifth-state": 1.1,
-   "spacexsi-grok-5-beta-frontier": 1.0,
-   "river-1-base-open-2-66t-team-of-four": 1.3,
-   "ft-china-worried-ai-encryption-minimax": 1.9,
-   "anthropic-sift-chat-titles-erroneously-shared": 2.4,
-   "cnbc-anthropic-audit-data-vendors-privacy": 0.3,
-   "ap-china-draft-ai-law-autonomous-escape": 8.9,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 0.3,
-   "cbs-cyber-winter-457-ai-attacks": 1.6,
-   "sacbee-california-ai-chatbot-toy-moratorium": -1.1,
-   "guardian-alpha-school-ai-london": 0.5,
-   "ft-jeffries-pause-advanced-ai-models": 13.8,
+   "nbc-virginia-cyber-emergency-fifth-state": 1.0,
+   "spacexsi-grok-5-beta-frontier": 0.9,
+   "river-1-base-open-2-66t-team-of-four": 1.2,
+   "ft-china-worried-ai-encryption-minimax": 1.7,
+   "anthropic-sift-chat-titles-erroneously-shared": 2.2,
+   "cnbc-anthropic-audit-data-vendors-privacy": 0.2,
+   "ap-china-draft-ai-law-autonomous-escape": 9.1,
+   "thr-musk-grok-odyssey-movie-missed-deadline": 0.2,
+   "cbs-cyber-winter-457-ai-attacks": 1.3,
+   "sacbee-california-ai-chatbot-toy-moratorium": -1.0,
+   "guardian-alpha-school-ai-london": 0.4,
+   "ft-jeffries-pause-advanced-ai-models": 13.1,
+   "cbsla-california-teachers-natural-persons": -1.1,
    "wa-companion-chatbot-law-takes-effect": -0.2,
-   "semafor-ai-labs-outside-safety-auditors-accord": -0.4,
+   "semafor-ai-labs-outside-safety-auditors-accord": -0.3,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-25T18:13:57Z",
-    "s": 34
-   },
-   {
-    "t": "2026-12-25T19:14:58Z",
-    "s": 31
-   },
    {
     "t": "2026-12-25T20:12:47Z",
     "s": 29
@@ -1304,23 +1285,19 @@
    {
     "t": "2027-01-01T18:13:21Z",
     "s": 43
+   },
+   {
+    "t": "2027-01-01T19:15:31Z",
+    "s": 40
    }
   ],
-  "at": "2027-01-01T18:13:21Z",
+  "at": "2027-01-01T19:15:31Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -19,
+   "delta": -27,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-25T18:13:57Z",
-     "s": 34
-    },
-    {
-     "t": "2026-12-25T19:14:58Z",
-     "s": 31
-    },
     {
      "t": "2026-12-25T20:12:47Z",
      "s": 29
@@ -1988,11 +1965,15 @@
     {
      "t": "2027-01-01T18:13:21Z",
      "s": 43
+    },
+    {
+     "t": "2027-01-01T19:15:31Z",
+     "s": 40
     }
    ],
    "drivers": [
     {
-     "d": 14,
+     "d": 13,
      "id": "ft-jeffries-pause-advanced-ai-models",
      "text": "Incoming Speaker Jeffries calls for a PAUSE of advanced AI"
     },
@@ -2002,62 +1983,69 @@
      "text": "China's draft AI law: guard against 'autonomous escape'"
     },
     {
-     "d": -42,
+     "d": -49,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "anthropic-sift-chat-titles-erroneously-shared": -0.2,
+   "ap-cambodia-scam-compound-chatgpt-escape": -0.1,
    "ap-china-draft-ai-law-autonomous-escape": 0.2,
-   "cbs-cyber-winter-457-ai-attacks": -0.4,
+   "cbs-cyber-winter-457-ai-attacks": -0.3,
+   "cbsla-california-teachers-natural-persons": -1.1,
+   "cnbc-anthropic-audit-data-vendors-privacy": -0.1,
    "ft-china-worried-ai-encryption-minimax": -0.2,
-   "ft-jeffries-pause-advanced-ai-models": -0.9,
-   "guardian-alpha-school-ai-london": -0.2,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -0.1,
+   "ft-jeffries-pause-advanced-ai-models": -0.7,
+   "guardian-alpha-school-ai-london": -0.1,
    "nbc-virginia-cyber-emergency-fifth-state": -0.1,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.1,
-   "river-1-base-open-2-66t-team-of-four": -0.2,
-   "therecord-france-tax-site-offline-hacks": -0.1
+   "river-1-base-open-2-66t-team-of-four": -0.1,
+   "sacbee-california-ai-chatbot-toy-moratorium": 0.1,
+   "semafor-ai-labs-outside-safety-auditors-accord": 0.1,
+   "spacexsi-grok-5-beta-frontier": -0.1,
+   "therecord-european-banks-shut-online-services": -0.4,
+   "thr-musk-grok-odyssey-movie-missed-deadline": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": 2.4,
-   "ap-cambodia-scam-compound-chatgpt-escape": -5.9,
-   "ap-china-draft-ai-law-autonomous-escape": 8.9,
-   "bellamy-claude-desktop-sift-chat-titles": -4.5,
-   "cbs-cyber-winter-457-ai-attacks": 1.6,
-   "cnbc-anthropic-audit-data-vendors-privacy": 0.3,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": -5.4,
-   "cnbc-hassett-cyber-risks-lower-swat-team": -1.4,
-   "cnbc-xcel-20-year-hyperscaler-8b": -0.7,
-   "euronews-amodei-anthropic-avoided-compromise": -0.9,
-   "ft-china-worried-ai-encryption-minimax": 1.9,
+   "anthropic-sift-chat-titles-erroneously-shared": 2.2,
+   "ap-cambodia-scam-compound-chatgpt-escape": -4.6,
+   "ap-china-draft-ai-law-autonomous-escape": 9.1,
+   "bellamy-claude-desktop-sift-chat-titles": -3.5,
+   "cbs-cyber-winter-457-ai-attacks": 1.3,
+   "cbsla-california-teachers-natural-persons": -1.1,
+   "cnbc-anthropic-audit-data-vendors-privacy": 0.2,
+   "cnbc-anthropic-sinks-6-nye-ai-trade": -3.8,
+   "cnbc-hassett-cyber-risks-lower-swat-team": -1.0,
+   "cnbc-xcel-20-year-hyperscaler-8b": -0.5,
+   "courthouse-fcc-starcloud-88000-orbital-data-centers": -1.6,
+   "courthouse-meta-ai-layoffs-no-injunction": -4.7,
+   "euronews-amodei-anthropic-avoided-compromise": -0.6,
+   "ft-china-worried-ai-encryption-minimax": 1.7,
    "ft-data-centre-developers-pay-locals": -0.1,
-   "ft-hedge-funds-beaten-ai-rout": -0.4,
-   "ft-jeffries-pause-advanced-ai-models": 13.8,
-   "guardian-alpha-school-ai-london": 0.5,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -6.7,
-   "nbc-virginia-cyber-emergency-fifth-state": 1.1,
+   "ft-hedge-funds-beaten-ai-rout": -0.3,
+   "ft-jeffries-pause-advanced-ai-models": 13.1,
+   "guardian-alpha-school-ai-london": 0.4,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -5.1,
+   "nbc-virginia-cyber-emergency-fifth-state": -10.1,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.5,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -2.2,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -1.8,
    "nyt-spacex-covertly-used-claude-train-grok": -0.4,
-   "reuters-france-lecornu-ai-cyberattack-wave": -0.4,
+   "reuters-france-lecornu-ai-cyberattack-wave": -0.3,
    "reuters-spain-arrest-ai-cyberattack-dgt": 0.1,
-   "river-1-base-open-2-66t-team-of-four": 1.3,
-   "sacbee-california-ai-chatbot-toy-moratorium": -1.1,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": -1.3,
-   "semafor-ai-labs-outside-safety-auditors-accord": -0.4,
-   "semafor-openai-ho-own-chip-fab-full-vertical": -0.1,
-   "spacexsi-grok-5-beta-frontier": 1.0,
+   "river-1-base-open-2-66t-team-of-four": 1.2,
+   "sacbee-california-ai-chatbot-toy-moratorium": -1.0,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": -0.9,
+   "semafor-ai-labs-outside-safety-auditors-accord": -0.3,
+   "spacexsi-grok-5-beta-frontier": 0.9,
    "suit-boswell-anthropic-claude-desktop-spyware": -0.1,
    "theblock-sanso-ai-elliptic-curve-p521": -0.4,
-   "therecord-european-banks-shut-online-services": -4.7,
-   "therecord-france-tax-site-offline-hacks": -6.7,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -1.4,
-   "therecord-uzbekistan-ai-agents-hack": -0.5,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 0.3,
+   "therecord-european-banks-shut-online-services": -4.0,
+   "therecord-france-tax-site-offline-hacks": -5.1,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -1.1,
+   "therecord-uzbekistan-ai-agents-hack": -0.4,
+   "thr-musk-grok-odyssey-movie-missed-deadline": 0.2,
    "wa-companion-chatbot-law-takes-effect": 0.7
   }
  },
@@ -2209,21 +2197,21 @@
    ]
   },
   "crypto": {
-   "asOf": "13:13 ET",
+   "asOf": "13:34 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49127.0,
-     "chg": 0.04
+     "price": 49084.0,
+     "chg": -0.17
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1617.21,
-     "chg": 2.28
+     "price": 1615.02,
+     "chg": 2.08
     }
    ]
   },
@@ -2331,7 +2319,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "13:13 ET",
+   "asOf": "13:34 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2347,7 +2335,7 @@
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 2,
+     "p": 3,
      "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
@@ -2358,7 +2346,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 73,
-     "chg": -2,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 27839
@@ -2377,5 +2365,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-01T19:18:00Z"
+ "next": "2027-01-01T20:18:00Z"
 }
