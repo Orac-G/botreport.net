@@ -2,21 +2,22 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 21:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027: Citing code-breaking 'advances recently disclosed by U.S. frontier SI labs', NIST deprecates elliptic-curve encryption below 384 bits, P-256 included, and bars it after 2027. A senior U.S. official said the threat is not 'immediate and widespread', Reuters reports.](https://csrc.nist.gov/projects/crypto-transitions) (NIST)
+- [GROK 5 arrives... SpaceX says it BEATS all public models on its own tests, but an independent index ranks it behind ANTHROPIC and OPENAI: SpaceX Super Intelligence opened Grok 5 to beta applicants, saying it beats all public models on its own engineering tests. Artificial Analysis's independent index scores it 60, behind only Anthropic and OpenAI models.](https://spacexsi.com/news/grok-5) (SpaceX Super Intelligence · Company claim)
 
 ## Top stories
 
 - [AI labs hire OUTSIDE SAFETY AUDITORS by the year-end DEADLINE, spy chief Clayton tells Semafor](https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord) (Semafor)
-- [GROK 5 lands in BETA on New Year's Eve... SpaceX says it BEATS all public models on its OWN tests](https://spacexsi.com/news/grok-5) (SpaceX Super Intelligence · Company claim)
 - [A FIFTH state this month declares a CYBER EMERGENCY... Virginia's governor says AI SPEEDS attacks](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261) (NBC News)
 - [From TOMORROW, Washington's AI companions must curb ROMANCE with minors... and say they're NOT HUMAN](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm) (Washington State Legislature)
 
 ## All stories (newest first)
 
+- [At MIDNIGHT, New York and Illinois start making frontier AI developers report SAFETY INCIDENTS within 72 HOURS](https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html) (Newsweek)
+- [Simon Willison: Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) (Simon Willison · Opinion)
 - [The FAA gets a FREE shot at owning up to 10% of the AI startup helping run AIR TRAFFIC...](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/) (TechCrunch)
 - [A TEAM OF FOUR, 60 days: River releases a 2.66 TRILLION-parameter open model... and says it BEATS DeepSeek's base model](https://river.ai/river-1-base) (River · Company claim)
 - [NO INJUNCTION for 25 Meta workers in the AI LAYOFFS fight... a federal court won't keep their PAY and BENEFITS coming](https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/) (Courthouse News)
@@ -38,8 +39,8 @@ Updated Thursday, December 31, 2026, 20:13 ET. Every headline links to the origi
 - [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
 - [Noah Smith: Let people write with AI](https://www.noahpinion.blog/p/let-people-write-with-ai) (Noahpinion · Opinion)
 - [OpenAI's hardware chief WON'T RULE OUT building its OWN CHIP FAB... 'go full full full VERTICAL'](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical) (Semafor)
+- [NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027](https://csrc.nist.gov/projects/crypto-transitions) (NIST)
 - [Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED](https://therecord.media/singapore-cyberattacks-hiv-ai) (The Record)
-- [Gary Marcus: Power and (ir)responsibility, versus results](https://garymarcus.substack.com/p/power-and-irresponsibility-versus) (Marcus on AI · Opinion)
 - [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 - [A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...](https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/) (Defense News)
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
@@ -56,12 +57,6 @@ Updated Thursday, December 31, 2026, 20:13 ET. Every headline links to the origi
 - [China's Moore Threads unveils a HOMEGROWN AI training chip with 'THREE TIMES' the power... DAYS before tough new US curbs become law](https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/) (Fortune · Company claim)
 - [Korea lets call-centre staff HANG UP on AI callers that keep SIGHING...](https://www.koreaherald.com/article/10984488) (Korea Herald)
 - [Stolen Gemini model could aid a BIOWEAPON without safeguards, Google's OWN report warned...](https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856) (ABC (Australia))
-- [BROADCOM is the secret lender behind Oracle's $15.7 BILLION loan for OPENAI chips, report says](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) (CNBC)
-- [China RACES to contain a WIDENING wave of AI-assisted hacks... Beijing urges firms to PULL THE PLUG on breached networks, SCMP says](https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace) (SCMP)
-- [Huawei hits a RECORD 1 TRILLION YUAN in sales... and touts MASSIVE demand for its AI chips, Bloomberg says](https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand) (Bloomberg)
-- [FIVE tech giants on track to OUTSPEND the rest of the S&P 500 COMBINED... $1.2 TRILLION in capex expected in 2027, FT says](https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55) (Financial Times)
-- [Sellers of SMUGGLED Nvidia chips are building LEGITIMATE AI businesses in China, an FT probe of corporate ties finds](https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31) (Financial Times)
-- [North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs in JAPAN... one at a HOKKAIDO firm, Nikkei probe finds](https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe) (Nikkei Asia)
 
 ## Quote of the Day
 
@@ -70,15 +65,15 @@ Updated Thursday, December 31, 2026, 20:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **63/100, Surreal (level 4 of 5), up 15 in 24 hours.**
+How Sci-Fi is Today? **56/100, Uncanny (level 3 of 5), up 5 in 24 hours.**
 
 What moved it:
 
-- Four people, 60 days: a 2.66-trillion-parameter open model (+13)
-- NIST deprecates P-256 after frontier labs' code-breaking (+7)
-- Older stories cooling off (-5)
+- Four people, 60 days: a 2.66-trillion-parameter open model (+14)
+- Grok 5: top on SpaceX's own tests, not on the independent one (+12)
+- Older stories cooling off (-21)
 
-Last 24 hours: 48 at 20:13 ET, 58 at 23:13 ET, 53 at 02:13 ET, 52 at 05:13 ET, 58 at 08:14 ET, 64 at 11:13 ET, 67 at 14:16 ET, 62 at 17:13 ET, 63 at 20:13 ET.
+Last 24 hours: 55 at 00:13 ET, 50 at 03:13 ET, 50 at 06:14 ET, 56 at 09:14 ET, 63 at 12:13 ET, 64 at 15:13 ET, 62 at 18:13 ET, 56 at 21:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
