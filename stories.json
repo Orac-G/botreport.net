@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:13:30Z",
+ "updated": "2027-01-01T10:12:54Z",
  "stories": [
   {
    "id": "ap-china-draft-ai-law-autonomous-escape",
@@ -636,38 +636,25 @@
  },
  "meter": {
   "level": 3,
-  "score": 52,
-  "delta": -1,
-  "moves": [
-   {
-    "d": 2,
-    "why": "Musk promised Grok would make a FULL-LENGTH 'Odyssey' movie by year...",
-    "id": "thr-musk-grok-odyssey-movie-missed-deadline"
-   },
-   {
-    "d": -1,
-    "why": "Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift s...",
-    "id": "anthropic-sift-chat-titles-erroneously-shared"
-   }
-  ],
+  "score": 49,
+  "delta": -3,
+  "moves": [],
   "contrib": {
-   "anthropic-sift-chat-titles-erroneously-shared": 6.0,
+   "anthropic-sift-chat-titles-erroneously-shared": 5.6,
    "bellamy-claude-desktop-sift-chat-titles": 0.2,
    "therecord-european-banks-shut-online-services": 0.9,
-   "ap-cambodia-scam-compound-chatgpt-escape": 1.2,
-   "therecord-france-tax-site-offline-hacks": 1.3,
-   "mooth-chatgpt-desktop-uploads-code-diffs": 1.3,
-   "nbc-virginia-cyber-emergency-fifth-state": 2.7,
-   "courthouse-meta-ai-layoffs-no-injunction": 0.2,
-   "courthouse-fcc-starcloud-88000-orbital-data-centers": 0.1,
-   "spacexsi-grok-5-beta-frontier": 2.4,
+   "ap-cambodia-scam-compound-chatgpt-escape": 1.1,
+   "therecord-france-tax-site-offline-hacks": 1.2,
+   "mooth-chatgpt-desktop-uploads-code-diffs": 1.2,
+   "nbc-virginia-cyber-emergency-fifth-state": 2.4,
+   "spacexsi-grok-5-beta-frontier": 2.2,
    "semafor-ai-labs-outside-safety-auditors-accord": -0.7,
-   "river-1-base-open-2-66t-team-of-four": 3.4,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": 0.3,
+   "river-1-base-open-2-66t-team-of-four": 3.1,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": 0.2,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.9,
-   "ft-china-worried-ai-encryption-minimax": 4.8,
-   "ap-china-draft-ai-law-autonomous-escape": 16.9,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 1.9,
+   "ft-china-worried-ai-encryption-minimax": 4.4,
+   "ap-china-draft-ai-law-autonomous-escape": 17.1,
+   "thr-musk-grok-odyssey-movie-missed-deadline": 1.6,
    "wa-companion-chatbot-law-takes-effect": -0.5
   },
   "lastAdjust": 0,
@@ -1343,13 +1330,17 @@
    {
     "t": "2027-01-01T09:13:29Z",
     "s": 52
+   },
+   {
+    "t": "2027-01-01T10:12:54Z",
+    "s": 49
    }
   ],
-  "at": "2027-01-01T09:13:29Z",
+  "at": "2027-01-01T10:12:54Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": 6,
+   "delta": -3,
    "period": "in 24 hours",
    "line": [
     {
@@ -2023,6 +2014,10 @@
     {
      "t": "2027-01-01T09:13:29Z",
      "s": 52
+    },
+    {
+     "t": "2027-01-01T10:12:54Z",
+     "s": 49
     }
    ],
    "drivers": [
@@ -2037,67 +2032,62 @@
      "text": "Anthropic says Claude wrongly sent chat titles to Sift"
     },
     {
-     "d": -17,
+     "d": -26,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sift-chat-titles-erroneously-shared": -0.6,
+   "anthropic-sift-chat-titles-erroneously-shared": -0.4,
    "ap-cambodia-scam-compound-chatgpt-escape": -0.1,
-   "ap-china-draft-ai-law-autonomous-escape": -0.1,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": -0.2,
-   "courthouse-meta-ai-layoffs-no-injunction": -0.1,
-   "ft-china-worried-ai-encryption-minimax": -0.5,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -0.2,
-   "nbc-virginia-cyber-emergency-fifth-state": -0.2,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.1,
+   "ap-china-draft-ai-law-autonomous-escape": 0.2,
+   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.1,
+   "courthouse-meta-ai-layoffs-no-injunction": -0.2,
+   "ft-china-worried-ai-encryption-minimax": -0.4,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -0.1,
+   "nbc-virginia-cyber-emergency-fifth-state": -0.3,
    "river-1-base-open-2-66t-team-of-four": -0.3,
-   "semafor-ai-labs-outside-safety-auditors-accord": 0.1,
    "spacexsi-grok-5-beta-frontier": -0.2,
    "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.1,
-   "therecord-european-banks-shut-online-services": -0.1,
-   "therecord-france-tax-site-offline-hacks": -0.2,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 1.9
+   "therecord-france-tax-site-offline-hacks": -0.1,
+   "thr-musk-grok-odyssey-movie-missed-deadline": -0.3
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": 6.0,
-   "ap-cambodia-scam-compound-chatgpt-escape": 1.2,
-   "ap-china-draft-ai-law-autonomous-escape": 16.9,
+   "anthropic-sift-chat-titles-erroneously-shared": 5.6,
+   "ap-cambodia-scam-compound-chatgpt-escape": 1.1,
+   "ap-china-draft-ai-law-autonomous-escape": 17.1,
    "bellamy-claude-desktop-sift-chat-titles": 0.2,
    "cbs-supermicro-suit-nvidia-inspector-paid-off": -0.3,
-   "cnbc-nrg-3-2b-texas-gas-plant-ai-hyperscaler": -0.1,
-   "coindesk-bittensor-36m-tao-hack": -0.4,
-   "courthouse-fcc-starcloud-88000-orbital-data-centers": 0.1,
-   "courthouse-meta-ai-layoffs-no-injunction": 0.2,
-   "defensenews-neros-bandit-drone-killer": -0.8,
-   "ft-china-worried-ai-encryption-minimax": 4.8,
-   "ft-data-centre-developers-pay-locals": -1.4,
-   "ft-hedge-funds-beaten-ai-rout": -4.2,
+   "coindesk-bittensor-36m-tao-hack": -0.3,
+   "defensenews-neros-bandit-drone-killer": -0.6,
+   "euronews-amodei-anthropic-avoided-compromise": -6.5,
+   "ft-china-worried-ai-encryption-minimax": 4.4,
+   "ft-data-centre-developers-pay-locals": -1.1,
+   "ft-hedge-funds-beaten-ai-rout": -3.3,
    "japantimes-china-measured-retaliation-chip-curbs": -0.3,
    "koreaherald-korea-workers-hang-up-on-ai": 0.2,
-   "mooth-chatgpt-desktop-uploads-code-diffs": 1.3,
-   "nbc-virginia-cyber-emergency-fifth-state": 2.7,
+   "mooth-chatgpt-desktop-uploads-code-diffs": 1.2,
+   "nbc-virginia-cyber-emergency-fifth-state": 2.4,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.9,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -7.8,
-   "nyt-spacex-covertly-used-claude-train-grok": -1.6,
-   "reuters-france-lecornu-ai-cyberattack-wave": -1.2,
-   "reuters-spain-arrest-ai-cyberattack-dgt": 0.5,
-   "river-1-base-open-2-66t-team-of-four": 3.4,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -6.8,
+   "nyt-spacex-covertly-used-claude-train-grok": -1.4,
+   "reuters-france-lecornu-ai-cyberattack-wave": -1.1,
+   "reuters-spain-arrest-ai-cyberattack-dgt": 0.4,
+   "river-1-base-open-2-66t-team-of-four": 3.1,
    "semafor-ai-labs-outside-safety-auditors-accord": -0.7,
-   "semafor-openai-ho-own-chip-fab-full-vertical": -0.7,
-   "spacexsi-grok-5-beta-frontier": 2.4,
-   "suit-boswell-anthropic-claude-desktop-spyware": -3.3,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": 0.3,
-   "theblock-sanso-ai-elliptic-curve-p521": -1.6,
+   "semafor-openai-ho-own-chip-fab-full-vertical": -0.5,
+   "spacexsi-grok-5-beta-frontier": 2.2,
+   "suit-boswell-anthropic-claude-desktop-spyware": -2.6,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": 0.2,
+   "theblock-sanso-ai-elliptic-curve-p521": -1.4,
    "therecord-european-banks-shut-online-services": 0.9,
-   "therecord-france-tax-site-offline-hacks": 1.3,
+   "therecord-france-tax-site-offline-hacks": 1.2,
    "therecord-nsa-four-algorithms-ai-labs": -0.1,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -5.0,
-   "therecord-uzbekistan-ai-agents-hack": -1.7,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 1.9,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -4.3,
+   "therecord-uzbekistan-ai-agents-hack": -1.5,
+   "thr-musk-grok-odyssey-movie-missed-deadline": 1.6,
    "wa-companion-chatbot-law-takes-effect": -0.5
   }
  },
@@ -2249,21 +2239,21 @@
    ]
   },
   "crypto": {
-   "asOf": "03:16 ET",
+   "asOf": "05:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 49356.0,
-     "chg": -3.28
+     "price": 49504.0,
+     "chg": -2.68
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1599.07,
-     "chg": -2.32
+     "price": 1614.01,
+     "chg": -1.12
     }
    ]
   },
@@ -2371,7 +2361,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "03:16 ET",
+   "asOf": "05:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2388,7 +2378,7 @@
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 4,
-     "chg": -4,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 50371
@@ -2417,5 +2407,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-01T10:18:00Z"
+ "next": "2027-01-01T11:18:00Z"
 }
