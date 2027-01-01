@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 12:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 13:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -53,10 +53,8 @@ Updated Friday, January 1, 2027, 12:13 ET. Every headline links to the original 
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
 - [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 - [NRG to build a $3.2 BILLION Texas gas plant for a MYSTERY AI giant... 15-YEAR deal](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) (CNBC)
-- [Wednesday's hack-fear RALLY: Okta JUMPED 8% to a 52-WEEK HIGH as worries over AI-assisted attacks lifted cyber stocks](https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [Meta's AI chief APOLOGIZES for using a SLUR... HAWLEY and HOLDER condemn the remarks](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047) (NBC News)
 - [SpaceX engineers COVERTLY trained GROK on Anthropic's AI, NYT says... MUSK says HE cut off Claude, and it's RESOLVED](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (New York Times)
-- [Ethereum researcher claims an AI-aided attack BEATS the standard way to crack P-521... method kept SECRET](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) (The Block · Not yet verified)
 
 ## Quote of the Day
 
@@ -65,15 +63,15 @@ Updated Friday, January 1, 2027, 12:13 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **45/100, Uncanny (level 3 of 5), down 18 in 24 hours.**
+How Sci-Fi is Today? **43/100, Uncanny (level 3 of 5), down 19 in 24 hours.**
 
 What moved it:
 
-- Incoming Speaker Jeffries calls for a PAUSE of advanced AI (+15)
+- Incoming Speaker Jeffries calls for a PAUSE of advanced AI (+14)
 - China's draft AI law: guard against 'autonomous escape' (+9)
 - Older stories cooling off (-42)
 
-Last 24 hours: 64 at 15:13 ET, 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET, 39 at 09:14 ET, 45 at 12:13 ET.
+Last 24 hours: 62 at 13:14 ET, 67 at 16:15 ET, 64 at 19:14 ET, 55 at 22:13 ET, 56 at 01:13 ET, 52 at 04:13 ET, 45 at 07:14 ET, 37 at 10:13 ET, 43 at 13:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
