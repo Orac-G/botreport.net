@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Thursday, December 31, 2026, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Thursday, December 31, 2026, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Thursday, December 31, 2026, 18:13 ET. Every headline links to the origi
 
 ## All stories (newest first)
 
+- [A TEAM OF FOUR, 60 days: River releases a 2.66 TRILLION-parameter open model... and says it BEATS DeepSeek's base model](https://river.ai/river-1-base) (River · Company claim)
 - [NO INJUNCTION for 25 Meta workers in the AI LAYOFFS fight... a federal court won't keep their PAY and BENEFITS coming](https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/) (Courthouse News)
 - [FCC authorizes startup Starcloud to deploy 88,000 ORBITAL DATA CENTERS... its SECOND space data-centre green light](https://www.courthousenews.com/fcc-grants-second-authorization-for-space-data-centers/) (Courthouse News)
 - [Sebastian Raschka: The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) (Ahead of AI · Opinion)
@@ -61,7 +62,6 @@ Updated Thursday, December 31, 2026, 18:13 ET. Every headline links to the origi
 - [Sellers of SMUGGLED Nvidia chips are building LEGITIMATE AI businesses in China, an FT probe of corporate ties finds](https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31) (Financial Times)
 - [North Korean IT operatives use AI-FAKED PHOTOS to land remote jobs in JAPAN... one at a HOKKAIDO firm, Nikkei probe finds](https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe) (Nikkei Asia)
 - [AI drones find more than 2,500 UNKNOWN rock engravings in five days... art up to 50,000 YEARS OLD, ABC reports](https://www.abc.net.au/news/2026-12-30/ai-drones-used-to-conserve-murujuga-rock-art/107523940) (ABC (Australia))
-- [The Pentagon wants SWARMS of X-ray drones to look inside suspected NUCLEAR BOMBS from 5 km away, Defense News reports](https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/) (Defense News)
 
 ## Quote of the Day
 
@@ -70,15 +70,15 @@ Updated Thursday, December 31, 2026, 18:13 ET. Every headline links to the origi
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **62/100, Surreal (level 4 of 5), up 12 in 24 hours.**
+How Sci-Fi is Today? **64/100, Surreal (level 4 of 5), up 13 in 24 hours.**
 
 What moved it:
 
-- Grok 5 arrives, topping rivals on SpaceX's own tests (+13)
+- Four people, 60 days: a 2.66-trillion-parameter open model (+14)
 - NIST deprecates P-256 after frontier labs' code-breaking (+7)
 - Older stories cooling off (-8)
 
-Last 24 hours: 51 at 21:13 ET, 55 at 00:13 ET, 50 at 03:13 ET, 50 at 06:14 ET, 56 at 09:14 ET, 63 at 12:13 ET, 64 at 15:13 ET, 62 at 18:13 ET.
+Last 24 hours: 59 at 22:15 ET, 51 at 01:13 ET, 46 at 04:13 ET, 56 at 07:14 ET, 59 at 10:14 ET, 62 at 13:14 ET, 67 at 16:15 ET, 64 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
