@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T23:13:17Z",
+ "updated": "2027-01-02T00:14:27Z",
  "stories": [
+  {
+   "id": "fortune-spacex-pentagon-no-bid-musk-meridian",
+   "cat": "military",
+   "h": "SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat",
+   "src": "Fortune",
+   "url": "https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/",
+   "t": "2027-01-02T00:11:00Z",
+   "tldr": "Fortune reports the Pentagon's AI office signed a no-bid agreement with SpaceX on Sept. 22 worth up to $2.84 billion, with $20 million committed so far. Eight days later Musk was named co-lead of a future-of-war study; Fortune says no public record connects the two.",
+   "col": 2,
+   "card": "SpaceX's no-bid Pentagon AI deal: up to $2.84 billion",
+   "added": "2027-01-02T00:15:38Z"
+  },
   {
    "id": "plaud-breach-recordings-transcripts",
    "cat": "tech",
@@ -581,13 +593,13 @@
  },
  "meter": {
   "level": 2,
-  "score": 20,
-  "delta": -12,
+  "score": 21,
+  "delta": 1,
   "moves": [
    {
-    "d": -10,
-    "why": "China's first AI law draft orders firms to prevent 'AUTONOMOUS ESCA...",
-    "id": "ap-china-draft-ai-law-autonomous-escape"
+    "d": 3,
+    "why": "SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days...",
+    "id": "fortune-spacex-pentagon-no-bid-musk-meridian"
    },
    {
     "d": -1,
@@ -597,28 +609,23 @@
   ],
   "contrib": {
    "nbc-virginia-cyber-emergency-fifth-state": 0.7,
-   "spacexsi-grok-5-beta-frontier": 0.7,
-   "river-1-base-open-2-66t-team-of-four": 0.9,
-   "ft-china-worried-ai-encryption-minimax": 1.3,
-   "anthropic-sift-chat-titles-erroneously-shared": 1.7,
+   "spacexsi-grok-5-beta-frontier": 0.6,
+   "river-1-base-open-2-66t-team-of-four": 0.8,
+   "ft-china-worried-ai-encryption-minimax": 1.2,
+   "anthropic-sift-chat-titles-erroneously-shared": 1.5,
    "cnbc-anthropic-audit-data-vendors-privacy": 0.1,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 0.1,
-   "cbs-cyber-winter-457-ai-attacks": 0.6,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.9,
+   "cbs-cyber-winter-457-ai-attacks": 0.5,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.8,
    "guardian-alpha-school-ai-london": 0.2,
-   "ft-jeffries-pause-advanced-ai-models": 2.0,
-   "cbsla-california-teachers-natural-persons": -1.5,
-   "plaud-breach-recordings-transcripts": 5.1,
-   "wa-companion-chatbot-law-takes-effect": -0.1,
-   "semafor-ai-labs-outside-safety-auditors-accord": -0.3,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.4
+   "ft-jeffries-pause-advanced-ai-models": 1.6,
+   "cbsla-california-teachers-natural-persons": -1.4,
+   "plaud-breach-recordings-transcripts": 4.0,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 2.6,
+   "semafor-ai-labs-outside-safety-auditors-accord": -0.2,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.3
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-26T00:13:51Z",
-    "s": 30
-   },
    {
     "t": "2026-12-26T01:12:36Z",
     "s": 29
@@ -1286,19 +1293,19 @@
    {
     "t": "2027-01-01T23:13:17Z",
     "s": 20
+   },
+   {
+    "t": "2027-01-02T00:14:27Z",
+    "s": 21
    }
   ],
-  "at": "2027-01-01T23:13:17Z",
+  "at": "2027-01-02T00:14:27Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -42,
+   "delta": -43,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-26T00:13:51Z",
-     "s": 30
-    },
     {
      "t": "2026-12-26T01:12:36Z",
      "s": 29
@@ -1966,67 +1973,77 @@
     {
      "t": "2027-01-01T23:13:17Z",
      "s": 20
+    },
+    {
+     "t": "2027-01-02T00:14:27Z",
+     "s": 21
     }
    ],
    "drivers": [
     {
-     "d": 5,
+     "d": 4,
      "id": "plaud-breach-recordings-transcripts",
      "text": "Hacker got into Plaud users' recordings and AI transcripts"
     },
     {
-     "d": 2,
-     "id": "ft-jeffries-pause-advanced-ai-models",
-     "text": "Incoming Speaker Jeffries calls for a PAUSE of advanced AI"
+     "d": 3,
+     "id": "fortune-spacex-pentagon-no-bid-musk-meridian",
+     "text": "SpaceX's no-bid Pentagon AI deal: up to $2.84 billion"
     },
     {
-     "d": -49,
+     "d": -50,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "ap-china-draft-ai-law-autonomous-escape": -9.9,
+   "anthropic-sift-chat-titles-erroneously-shared": -0.2,
    "cbs-cyber-winter-457-ai-attacks": -0.1,
-   "cbsla-california-teachers-natural-persons": -0.1,
+   "cbsla-california-teachers-natural-persons": 0.1,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 2.6,
    "ft-china-worried-ai-encryption-minimax": -0.1,
-   "ft-jeffries-pause-advanced-ai-models": -0.3,
-   "nbc-virginia-cyber-emergency-fifth-state": -0.1,
-   "plaud-breach-recordings-transcripts": -0.7,
-   "river-1-base-open-2-66t-team-of-four": -0.1
+   "ft-jeffries-pause-advanced-ai-models": -0.4,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.1,
+   "plaud-breach-recordings-transcripts": -1.1,
+   "river-1-base-open-2-66t-team-of-four": -0.1,
+   "sacbee-california-ai-chatbot-toy-moratorium": 0.1,
+   "semafor-ai-labs-outside-safety-auditors-accord": 0.1,
+   "spacexsi-grok-5-beta-frontier": -0.1,
+   "thr-musk-grok-odyssey-movie-missed-deadline": -0.1,
+   "wa-companion-chatbot-law-takes-effect": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": 1.7,
-   "ap-cambodia-scam-compound-chatgpt-escape": -3.8,
-   "bellamy-claude-desktop-sift-chat-titles": -2.7,
-   "cbs-cyber-winter-457-ai-attacks": 0.6,
-   "cbsla-california-teachers-natural-persons": -1.5,
+   "anthropic-sift-chat-titles-erroneously-shared": 1.5,
+   "ap-cambodia-scam-compound-chatgpt-escape": -3.3,
+   "bellamy-claude-desktop-sift-chat-titles": -2.3,
+   "cbs-cyber-winter-457-ai-attacks": 0.5,
+   "cbsla-california-teachers-natural-persons": -1.4,
    "cnbc-anthropic-audit-data-vendors-privacy": 0.1,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": -1.8,
-   "cnbc-hassett-cyber-risks-lower-swat-team": -0.5,
+   "cnbc-anthropic-sinks-6-nye-ai-trade": -1.4,
+   "cnbc-hassett-cyber-risks-lower-swat-team": -0.4,
    "cnbc-xcel-20-year-hyperscaler-8b": -0.2,
-   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.8,
-   "courthouse-meta-ai-layoffs-no-injunction": -2.3,
-   "euronews-amodei-anthropic-avoided-compromise": -0.3,
-   "ft-china-worried-ai-encryption-minimax": 1.3,
-   "ft-jeffries-pause-advanced-ai-models": 2.0,
+   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.6,
+   "courthouse-meta-ai-layoffs-no-injunction": -1.7,
+   "euronews-amodei-anthropic-avoided-compromise": -0.2,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 2.6,
+   "ft-china-worried-ai-encryption-minimax": 1.2,
+   "ft-jeffries-pause-advanced-ai-models": 1.6,
    "guardian-alpha-school-ai-london": 0.2,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -4.3,
-   "nbc-virginia-cyber-emergency-fifth-state": -7.8,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.4,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -1.3,
-   "plaud-breach-recordings-transcripts": 5.1,
-   "river-1-base-open-2-66t-team-of-four": 0.9,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.9,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": -0.5,
-   "semafor-ai-labs-outside-safety-auditors-accord": 0.7,
-   "spacexsi-grok-5-beta-frontier": -7.0,
-   "therecord-european-banks-shut-online-services": -3.0,
-   "therecord-france-tax-site-offline-hacks": -4.3,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.9,
-   "thr-musk-grok-odyssey-movie-missed-deadline": 0.1,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -3.7,
+   "nbc-virginia-cyber-emergency-fifth-state": -6.6,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.3,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -1.1,
+   "plaud-breach-recordings-transcripts": 4.0,
+   "river-1-base-open-2-66t-team-of-four": -8.5,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.8,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": -0.3,
+   "semafor-ai-labs-outside-safety-auditors-accord": 0.8,
+   "spacexsi-grok-5-beta-frontier": -6.0,
+   "therecord-european-banks-shut-online-services": -2.6,
+   "therecord-france-tax-site-offline-hacks": -3.7,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.7,
    "wa-companion-chatbot-law-takes-effect": 0.9
   }
  },
@@ -2065,7 +2082,7 @@
   },
   "stocks": {
    "asOf": "Close Dec 31",
-   "src": "Yahoo Finance / Nasdaq \u00b7 change vs. prior close",
+   "src": "Yahoo Finance \u00b7 change vs. prior close",
    "url": "https://finance.yahoo.com/quote/%5EIXIC/",
    "items": [
     {
@@ -2178,21 +2195,21 @@
    ]
   },
   "crypto": {
-   "asOf": "17:16 ET",
+   "asOf": "19:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47730.0,
-     "chg": -3.68
+     "price": 46876.0,
+     "chg": -5.08
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1568.8,
-     "chg": -2.14
+     "price": 1534.96,
+     "chg": -4.19
     }
    ]
   },
@@ -2300,7 +2317,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "17:16 ET",
+   "asOf": "19:15 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2317,7 +2334,7 @@
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 2,
-     "chg": -3,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 50371
@@ -2326,8 +2343,8 @@
      "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
-     "p": 73,
-     "chg": 1,
+     "p": 69,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 27839
@@ -2346,5 +2363,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T00:18:00Z"
+ "next": "2027-01-02T01:18:00Z"
 }

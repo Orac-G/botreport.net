@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 18:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 19:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -17,6 +17,7 @@ Updated Friday, January 1, 2027, 18:13 ET. Every headline links to the original 
 
 ## All stories (newest first)
 
+- [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
 - [A HACKER got into Plaud users' RECORDINGS and AI transcripts... customers told 16 DAYS later](https://security.plaud.ai/notice) (Plaud)
 - [California rules every public-school TEACHER must be a 'NATURAL PERSON'...](https://www.cbsnews.com/losangeles/news/california-new-laws-2027/) (CBS Los Angeles)
 - [Gary Marcus: 2026 is ending with a fizzle rather than a bang](https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather) (Marcus on AI · Opinion)
@@ -62,15 +63,15 @@ Updated Friday, January 1, 2027, 18:13 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **20/100, Curious (level 2 of 5), down 42 in 24 hours.**
+How Sci-Fi is Today? **21/100, Curious (level 2 of 5), down 43 in 24 hours.**
 
 What moved it:
 
-- Hacker got into Plaud users' recordings and AI transcripts (+5)
-- Incoming Speaker Jeffries calls for a PAUSE of advanced AI (+2)
-- Older stories cooling off (-49)
+- Hacker got into Plaud users' recordings and AI transcripts (+4)
+- SpaceX's no-bid Pentagon AI deal: up to $2.84 billion (+3)
+- Older stories cooling off (-50)
 
-Last 24 hours: 62 at 18:13 ET, 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET, 39 at 09:14 ET, 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET.
+Last 24 hours: 55 at 22:13 ET, 56 at 01:13 ET, 52 at 04:13 ET, 45 at 07:14 ET, 37 at 10:13 ET, 43 at 13:13 ET, 35 at 16:13 ET, 21 at 19:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
