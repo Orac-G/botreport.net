@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, January 2, 2027, 08:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, January 2, 2027, 09:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -60,15 +60,15 @@ Updated Saturday, January 2, 2027, 08:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **30/100, Curious (level 2 of 5), down 12 in 24 hours.**
+How Sci-Fi is Today? **29/100, Curious (level 2 of 5), down 10 in 24 hours.**
 
 What moved it:
 
-- OpenAI's machine claims cosmic censorship fails (+20)
+- OpenAI's machine claims cosmic censorship fails (+19)
 - California PAUSES AI CHATBOT TOYS for under-16s... no making... (+1)
-- Older stories cooling off (-33)
+- Older stories cooling off (-30)
 
-Last 24 hours: 42 at 08:13 ET, 35 at 11:12 ET, 40 at 14:15 ET, 32 at 17:13 ET, 18 at 20:13 ET, 14 at 23:13 ET, 24 at 02:14 ET, 34 at 05:13 ET, 30 at 08:13 ET.
+Last 24 hours: 39 at 09:14 ET, 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET, 17 at 21:13 ET, 13 at 00:13 ET, 38 at 03:18 ET, 32 at 06:14 ET, 29 at 09:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
