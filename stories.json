@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:13:33Z",
+ "updated": "2027-01-02T11:14:17Z",
  "stories": [
   {
    "id": "openai-math-cosmic-censorship-claim",
@@ -418,7 +418,7 @@
    "tldr": "A Chinese man trapped by debt in a Cambodian scam compound and listed for sale at $15,000 turned to ChatGPT, which urged him to leave safely and refused to help with scams, the AP and FRONTLINE report. Some of its advice on aid groups was wrong, a later model said.",
    "card": "Listed for sale at $15,000, he asked ChatGPT for a way out",
    "added": "2026-12-31T15:15:02Z",
-   "col": 1
+   "col": 2
   },
   {
    "id": "cnbc-xcel-20-year-hyperscaler-8b",
@@ -573,7 +573,7 @@
    "tldr": "China is set to start with measured retaliation over US chip curbs, the Japan Times reports. The measures restricting China's access to advanced AI semiconductors and chipmaking equipment are set to become law on Jan. 2, it says.",
    "card": "China set for measured payback over US chip curbs, report says",
    "added": "2026-12-31T01:14:24Z",
-   "col": 1
+   "col": 2
   }
  ],
  "quote": {
@@ -584,7 +584,7 @@
  },
  "meter": {
   "level": 2,
-  "score": 34,
+  "score": 32,
   "delta": -2,
   "moves": [
    {
@@ -594,11 +594,10 @@
    }
   ],
   "contrib": {
-   "anthropic-sift-chat-titles-erroneously-shared": 0.4,
-   "plaud-breach-recordings-transcripts": 0.4,
+   "plaud-breach-recordings-transcripts": 0.3,
    "fortune-spacex-pentagon-no-bid-musk-meridian": 0.2,
-   "ft-brussels-eu-copyright-ai-shakeup": 1.2,
-   "openai-math-cosmic-censorship-claim": 22.7,
+   "ft-brussels-eu-copyright-ai-shakeup": 1.0,
+   "openai-math-cosmic-censorship-claim": 21.6,
    "sacbee-california-ai-chatbot-toy-moratorium": -0.3,
    "cbsla-california-teachers-natural-persons": -0.6
   },
@@ -1275,13 +1274,17 @@
    {
     "t": "2027-01-02T10:13:33Z",
     "s": 34
+   },
+   {
+    "t": "2027-01-02T11:14:17Z",
+    "s": 32
    }
   ],
-  "at": "2027-01-02T10:13:33Z",
+  "at": "2027-01-02T11:14:17Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -15,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
     {
@@ -1955,11 +1958,15 @@
     {
      "t": "2027-01-02T10:13:33Z",
      "s": 34
+    },
+    {
+     "t": "2027-01-02T11:14:17Z",
+     "s": 32
     }
    ],
    "drivers": [
     {
-     "d": 23,
+     "d": 22,
      "id": "openai-math-cosmic-censorship-claim",
      "text": "OpenAI's machine claims cosmic censorship fails"
     },
@@ -1969,41 +1976,41 @@
      "text": "Brussels to rework EU copyright for AI, FT says"
     },
     {
-     "d": -39,
+     "d": -32,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sift-chat-titles-erroneously-shared": -0.1,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": -0.1,
-   "ft-brussels-eu-copyright-ai-shakeup": -0.3,
-   "openai-math-cosmic-censorship-claim": -1.2
+   "anthropic-sift-chat-titles-erroneously-shared": -0.4,
+   "ft-brussels-eu-copyright-ai-shakeup": -0.2,
+   "openai-math-cosmic-censorship-claim": -1.1,
+   "plaud-breach-recordings-transcripts": -0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": -6.0,
-   "ap-cambodia-scam-compound-chatgpt-escape": -1.3,
-   "ap-china-draft-ai-law-autonomous-escape": -1.4,
+   "anthropic-sift-chat-titles-erroneously-shared": -5.9,
+   "ap-cambodia-scam-compound-chatgpt-escape": -1.2,
+   "ap-china-draft-ai-law-autonomous-escape": -1.2,
    "bellamy-claude-desktop-sift-chat-titles": -0.2,
    "cbsla-california-teachers-natural-persons": -0.6,
    "fortune-spacex-pentagon-no-bid-musk-meridian": 0.2,
-   "ft-brussels-eu-copyright-ai-shakeup": 1.2,
-   "ft-china-worried-ai-encryption-minimax": -5.1,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -1.4,
-   "nbc-virginia-cyber-emergency-fifth-state": -2.8,
+   "ft-brussels-eu-copyright-ai-shakeup": 1.0,
+   "ft-china-worried-ai-encryption-minimax": -4.7,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -1.3,
+   "nbc-virginia-cyber-emergency-fifth-state": -2.6,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": 1.0,
-   "openai-math-cosmic-censorship-claim": 22.7,
-   "plaud-breach-recordings-transcripts": 0.4,
-   "river-1-base-open-2-66t-team-of-four": -3.6,
+   "openai-math-cosmic-censorship-claim": 21.6,
+   "plaud-breach-recordings-transcripts": 0.3,
+   "river-1-base-open-2-66t-team-of-four": -3.3,
    "sacbee-california-ai-chatbot-toy-moratorium": -0.3,
-   "semafor-ai-labs-outside-safety-auditors-accord": 0.8,
-   "spacexsi-grok-5-beta-frontier": -2.6,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.3,
-   "therecord-european-banks-shut-online-services": -1.0,
-   "therecord-france-tax-site-offline-hacks": -1.4,
-   "thr-musk-grok-odyssey-movie-missed-deadline": -1.8,
+   "semafor-ai-labs-outside-safety-auditors-accord": 0.7,
+   "spacexsi-grok-5-beta-frontier": -2.3,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.2,
+   "therecord-european-banks-shut-online-services": -0.9,
+   "therecord-france-tax-site-offline-hacks": -1.3,
+   "thr-musk-grok-odyssey-movie-missed-deadline": -1.5,
    "wa-companion-chatbot-law-takes-effect": 0.5
   }
  },
@@ -2155,21 +2162,21 @@
    ]
   },
   "crypto": {
-   "asOf": "04:14 ET",
+   "asOf": "06:14 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46977.0,
-     "chg": -5.01
+     "price": 47147.0,
+     "chg": -4.93
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1526.2,
-     "chg": -4.9
+     "price": 1527.19,
+     "chg": -5.66
     }
    ]
   },
@@ -2277,14 +2284,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "04:14 ET",
+   "asOf": "06:14 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 1,
-     "chg": -4,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 144636
@@ -2294,7 +2301,7 @@
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
      "p": 70,
-     "chg": -1,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 99283
@@ -2313,8 +2320,8 @@
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 68,
-     "chg": -3,
+     "p": 70,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 89988
@@ -2323,5 +2330,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T11:18:00Z"
+ "next": "2027-01-02T12:18:00Z"
 }
