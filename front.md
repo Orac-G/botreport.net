@@ -2,14 +2,15 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, January 2, 2027, 02:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, January 2, 2027, 03:18 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat: The Pentagon's AI office signed it on Sept. 22 and has committed $20 million so far, Fortune reports. No public record links it to Musk's war-study seat; a Pentagon official calls the deal an experiment.](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
+- [OpenAI's machine claims Penrose's COSMIC CENSORSHIP FAILS... Preskill says it may SETTLE his old bet with HAWKING: Six papers dated Dec. 30 went up on OpenAI's GitHub math repository, their main statements checked in Lean; no outside physicist has verified them yet. The same batch claims the Grand Riemann Hypothesis.](https://github.com/openai/math/tree/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026) (OpenAI (preprint) · Preprint)
 
 ## Top stories
 
+- [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
 - ['CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
 - [California PAUSES AI CHATBOT TOYS for under-16s... no making or selling them until 2031](https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html) (Sacramento Bee via Yahoo News)
 
@@ -39,7 +40,7 @@ Updated Saturday, January 2, 2027, 02:14 ET. Every headline links to the origina
 - [From JAN. 1, Washington's AI companions must curb ROMANCE with minors... and say they're NOT HUMAN](https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm) (Washington State Legislature)
 - [Cyber risks are now LOWER, says the White House's Hassett... crediting a 'SWAT TEAM' as the NSA urges FASTER upgrades](https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html) (CNBC)
 - [France pulls its TAX WEBSITE offline until JANUARY 5... driving-licence applications HALTED after an intrusion](https://therecord.media/france-cyberattacks-website-offline) (The Record)
-- [ChatGPT Desktop UPLOADS your local code changes even with training and analytics OFF, a security firm claims](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Mooth (HelixGuard) · Not yet verified)
+- [OpenAI calls it a BUG: ChatGPT Desktop UPLOADED local code changes with analytics OFF... feature now DISABLED](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (Mooth (HelixGuard))
 - [Up for SALE at $15,000 in a Cambodian scam compound... he asked CHATGPT how to get out, AP reports](https://abcnews.com/Technology/wireStory/trapped-cambodian-scam-compound-place-turn-chatgpt-139280299) (AP)
 - [Xcel to power an UNNAMED hyperscaler for 20 YEARS... about $8 BILLION to build](https://cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html) (CNBC)
 - [18 European BANKS curb online services as hacks SURGE... Italy's came 'VIA AI,' its IT firm says](https://therecord.media/european-banks-shut-online-services-amid-ai-fears) (The Record)
@@ -52,8 +53,6 @@ Updated Saturday, January 2, 2027, 02:14 ET. Every headline links to the origina
 - [NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027](https://csrc.nist.gov/projects/crypto-transitions) (NIST)
 - [Singapore's HIV testing charity gets a RANSOM note... the latest in a WAVE of hacks officials say AI may have AIDED](https://therecord.media/singapore-cyberattacks-hiv-ai) (The Record)
 - [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
-- [A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...](https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/) (Defense News)
-- [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
 
 ## Quote of the Day
 
@@ -62,15 +61,15 @@ Updated Saturday, January 2, 2027, 02:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **24/100, Curious (level 2 of 5), down 30 in 24 hours.**
+How Sci-Fi is Today? **38/100, Curious (level 2 of 5), down 15 in 24 hours.**
 
 What moved it:
 
-- SpaceX's no-bid Pentagon AI deal: up to $2.84 billion (+11)
-- Brussels to rework EU copyright for AI, FT says (+3)
-- Older stories cooling off (-44)
+- OpenAI's machine claims cosmic censorship fails (+25)
+- Brussels to rework EU copyright for AI, FT says (+2)
+- Older stories cooling off (-42)
 
-Last 24 hours: 49 at 05:12 ET, 42 at 08:13 ET, 35 at 11:12 ET, 40 at 14:15 ET, 32 at 17:13 ET, 18 at 20:13 ET, 14 at 23:13 ET, 24 at 02:14 ET.
+Last 24 hours: 41 at 06:13 ET, 39 at 09:14 ET, 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET, 17 at 21:13 ET, 13 at 00:13 ET, 38 at 03:18 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
