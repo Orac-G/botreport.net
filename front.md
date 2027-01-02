@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, January 2, 2027, 11:12 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, January 2, 2027, 12:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -15,6 +15,7 @@ Updated Saturday, January 2, 2027, 11:12 ET. Every headline links to the origina
 
 ## All stories (newest first)
 
+- [Nicholas Carr: AI is coaxing us to turn our BRAINS OFF... and we may not be able to turn them back on](https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html) (NYT Magazine / Nicholas Carr · Opinion)
 - [Zvi Mowshowitz: I Tip My Hat to the New Constitution](https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution) (Zvi Mowshowitz · Opinion)
 - [Brussels set to SHAKE UP EU copyright law for the age of AI... so publishers and musicians get a 'FAIR DEAL', FT says](https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0) (Financial Times)
 - [Simon Willison: 2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (Simon Willison · Opinion)
@@ -61,15 +62,15 @@ Updated Saturday, January 2, 2027, 11:12 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **27/100, Curious (level 2 of 5), down 8 in 24 hours.**
+How Sci-Fi is Today? **26/100, Curious (level 2 of 5), down 19 in 24 hours.**
 
 What moved it:
 
 - OpenAI's machine claims cosmic censorship fails (+17)
 - California PAUSES AI CHATBOT TOYS for under-16s... no making... (+1)
-- Older stories cooling off (-26)
+- Older stories cooling off (-37)
 
-Last 24 hours: 40 at 14:15 ET, 32 at 17:13 ET, 18 at 20:13 ET, 14 at 23:13 ET, 24 at 02:14 ET, 34 at 05:13 ET, 30 at 08:13 ET, 27 at 11:12 ET.
+Last 24 hours: 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET, 17 at 21:13 ET, 13 at 00:13 ET, 38 at 03:18 ET, 32 at 06:14 ET, 29 at 09:13 ET, 26 at 12:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
