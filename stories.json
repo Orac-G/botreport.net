@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:13:50Z",
+ "updated": "2027-01-02T10:13:33Z",
  "stories": [
   {
    "id": "openai-math-cosmic-censorship-claim",
@@ -31,7 +31,13 @@
    "tldr": "The European Commission is planning a review of the bloc's copyright legislation for the age of AI, to ensure publishers, musicians and other rights holders get a fair deal, the Financial Times reports.",
    "col": 1,
    "card": "Brussels to rework EU copyright for AI, FT says",
-   "added": "2027-01-02T07:14:54Z"
+   "added": "2027-01-02T07:14:54Z",
+   "img": {
+    "src": "img/berlaymont-building.jpg",
+    "alt": "The Berlaymont building, the European Commission's headquarters in Brussels",
+    "credit": "EmDee / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+   }
   },
   {
    "id": "fortune-spacex-pentagon-no-bid-musk-meridian",
@@ -578,7 +584,7 @@
  },
  "meter": {
   "level": 2,
-  "score": 36,
+  "score": 34,
   "delta": -2,
   "moves": [
    {
@@ -588,20 +594,16 @@
    }
   ],
   "contrib": {
-   "anthropic-sift-chat-titles-erroneously-shared": 0.5,
-   "cbsla-california-teachers-natural-persons": -0.6,
+   "anthropic-sift-chat-titles-erroneously-shared": 0.4,
    "plaud-breach-recordings-transcripts": 0.4,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.3,
-   "ft-brussels-eu-copyright-ai-shakeup": 1.5,
-   "openai-math-cosmic-censorship-claim": 23.9,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.3
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.2,
+   "ft-brussels-eu-copyright-ai-shakeup": 1.2,
+   "openai-math-cosmic-censorship-claim": 22.7,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.3,
+   "cbsla-california-teachers-natural-persons": -0.6
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-26T10:13:18Z",
-    "s": 38
-   },
    {
     "t": "2026-12-26T11:15:11Z",
     "s": 35
@@ -1269,19 +1271,19 @@
    {
     "t": "2027-01-02T09:13:50Z",
     "s": 36
+   },
+   {
+    "t": "2027-01-02T10:13:33Z",
+    "s": 34
    }
   ],
-  "at": "2027-01-02T09:13:50Z",
+  "at": "2027-01-02T10:13:33Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -16,
+   "delta": -15,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-26T10:13:18Z",
-     "s": 38
-    },
     {
      "t": "2026-12-26T11:15:11Z",
      "s": 35
@@ -1949,59 +1951,60 @@
     {
      "t": "2027-01-02T09:13:50Z",
      "s": 36
+    },
+    {
+     "t": "2027-01-02T10:13:33Z",
+     "s": 34
     }
    ],
    "drivers": [
     {
-     "d": 24,
+     "d": 23,
      "id": "openai-math-cosmic-censorship-claim",
      "text": "OpenAI's machine claims cosmic censorship fails"
     },
     {
-     "d": 2,
+     "d": 1,
      "id": "ft-brussels-eu-copyright-ai-shakeup",
      "text": "Brussels to rework EU copyright for AI, FT says"
     },
     {
-     "d": -42,
+     "d": -39,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
+   "anthropic-sift-chat-titles-erroneously-shared": -0.1,
    "fortune-spacex-pentagon-no-bid-musk-meridian": -0.1,
    "ft-brussels-eu-copyright-ai-shakeup": -0.3,
-   "ft-china-worried-ai-encryption-minimax": -0.4,
-   "openai-math-cosmic-censorship-claim": -1.1,
-   "plaud-breach-recordings-transcripts": -0.1
+   "openai-math-cosmic-censorship-claim": -1.2
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": -6.5,
-   "ap-cambodia-scam-compound-chatgpt-escape": -1.4,
-   "ap-china-draft-ai-law-autonomous-escape": -1.7,
+   "anthropic-sift-chat-titles-erroneously-shared": -6.0,
+   "ap-cambodia-scam-compound-chatgpt-escape": -1.3,
+   "ap-china-draft-ai-law-autonomous-escape": -1.4,
    "bellamy-claude-desktop-sift-chat-titles": -0.2,
    "cbsla-california-teachers-natural-persons": -0.6,
-   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.1,
-   "courthouse-meta-ai-layoffs-no-injunction": -0.3,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.3,
-   "ft-brussels-eu-copyright-ai-shakeup": 1.5,
-   "ft-china-worried-ai-encryption-minimax": -5.5,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -1.6,
-   "nbc-virginia-cyber-emergency-fifth-state": -3.1,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.2,
+   "ft-brussels-eu-copyright-ai-shakeup": 1.2,
+   "ft-china-worried-ai-encryption-minimax": -5.1,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -1.4,
+   "nbc-virginia-cyber-emergency-fifth-state": -2.8,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": 1.0,
-   "openai-math-cosmic-censorship-claim": 23.9,
+   "openai-math-cosmic-censorship-claim": 22.7,
    "plaud-breach-recordings-transcripts": 0.4,
-   "river-1-base-open-2-66t-team-of-four": -3.9,
+   "river-1-base-open-2-66t-team-of-four": -3.6,
    "sacbee-california-ai-chatbot-toy-moratorium": -0.3,
    "semafor-ai-labs-outside-safety-auditors-accord": 0.8,
-   "spacexsi-grok-5-beta-frontier": -2.8,
+   "spacexsi-grok-5-beta-frontier": -2.6,
    "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.3,
-   "therecord-european-banks-shut-online-services": -1.1,
-   "therecord-france-tax-site-offline-hacks": -1.6,
-   "thr-musk-grok-odyssey-movie-missed-deadline": -2.2,
-   "wa-companion-chatbot-law-takes-effect": 0.6
+   "therecord-european-banks-shut-online-services": -1.0,
+   "therecord-france-tax-site-offline-hacks": -1.4,
+   "thr-musk-grok-odyssey-movie-missed-deadline": -1.8,
+   "wa-companion-chatbot-law-takes-effect": 0.5
   }
  },
  "state": {
@@ -2320,5 +2323,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T10:18:00Z"
+ "next": "2027-01-02T11:18:00Z"
 }
