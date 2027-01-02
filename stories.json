@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:13:37Z",
+ "updated": "2027-01-02T15:13:25Z",
  "stories": [
   {
    "id": "openai-math-cosmic-censorship-claim",
@@ -562,6 +562,18 @@
    "card": "China set for measured payback over US chip curbs, report says",
    "added": "2026-12-31T01:14:24Z",
    "col": 2
+  },
+  {
+   "id": "op-zvi-mowshowitz-01021415",
+   "cat": "tech",
+   "h": "Zvi Mowshowitz: I Tip My Hat to the New Constitution",
+   "src": "Zvi Mowshowitz",
+   "url": "https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution",
+   "t": "2027-01-02T14:15:33Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "added": "2027-01-02T15:13:37Z"
   }
  ],
  "quote": {
@@ -572,7 +584,7 @@
  },
  "meter": {
   "level": 2,
-  "score": 29,
+  "score": 28,
   "delta": -1,
   "moves": [
    {
@@ -582,18 +594,13 @@
    }
   ],
   "contrib": {
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.1,
-   "ft-brussels-eu-copyright-ai-shakeup": 0.5,
-   "openai-math-cosmic-censorship-claim": 18.8,
+   "ft-brussels-eu-copyright-ai-shakeup": 0.4,
+   "openai-math-cosmic-censorship-claim": 18.0,
    "sacbee-california-ai-chatbot-toy-moratorium": -0.2,
    "cbsla-california-teachers-natural-persons": -0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-26T14:15:11Z",
-    "s": 41
-   },
    {
     "t": "2026-12-26T15:15:18Z",
     "s": 39
@@ -1265,19 +1272,19 @@
    {
     "t": "2027-01-02T14:13:37Z",
     "s": 29
+   },
+   {
+    "t": "2027-01-02T15:13:25Z",
+    "s": 28
    }
   ],
-  "at": "2027-01-02T14:13:37Z",
+  "at": "2027-01-02T15:13:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -10,
+   "delta": -9,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-26T14:15:11Z",
-     "s": 41
-    },
     {
      "t": "2026-12-26T15:15:18Z",
      "s": 39
@@ -1949,11 +1956,15 @@
     {
      "t": "2027-01-02T14:13:37Z",
      "s": 29
+    },
+    {
+     "t": "2027-01-02T15:13:25Z",
+     "s": 28
     }
    ],
    "drivers": [
     {
-     "d": 19,
+     "d": 18,
      "id": "openai-math-cosmic-censorship-claim",
      "text": "OpenAI's machine claims cosmic censorship fails"
     },
@@ -1963,42 +1974,42 @@
      "text": "California PAUSES AI CHATBOT TOYS for under-16s... no making..."
     },
     {
-     "d": -30,
+     "d": -28,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "cbsla-california-teachers-natural-persons": 0.1,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": -0.1,
    "ft-brussels-eu-copyright-ai-shakeup": -0.1,
    "openai-math-cosmic-censorship-claim": -0.8
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": -4.3,
-   "ap-cambodia-scam-compound-chatgpt-escape": -0.9,
-   "ap-china-draft-ai-law-autonomous-escape": -0.6,
-   "bellamy-claude-desktop-sift-chat-titles": -0.2,
-   "cbs-cyber-winter-457-ai-attacks": -4.6,
+   "anthropic-sift-chat-titles-erroneously-shared": -3.9,
+   "ap-cambodia-scam-compound-chatgpt-escape": -0.8,
+   "ap-china-draft-ai-law-autonomous-escape": -0.5,
+   "bellamy-claude-desktop-sift-chat-titles": -0.1,
+   "cbs-cyber-winter-457-ai-attacks": -3.7,
    "cbsla-california-teachers-natural-persons": -0.4,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.1,
-   "ft-brussels-eu-copyright-ai-shakeup": 0.5,
-   "ft-china-worried-ai-encryption-minimax": -3.4,
-   "guardian-alpha-school-ai-london": -1.5,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -1.0,
-   "nbc-virginia-cyber-emergency-fifth-state": -1.9,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.8,
-   "openai-math-cosmic-censorship-claim": 18.8,
-   "river-1-base-open-2-66t-team-of-four": -2.4,
+   "cnbc-anthropic-audit-data-vendors-privacy": -0.6,
+   "ft-brussels-eu-copyright-ai-shakeup": 0.4,
+   "ft-china-worried-ai-encryption-minimax": -3.1,
+   "guardian-alpha-school-ai-london": -1.2,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -0.9,
+   "nbc-virginia-cyber-emergency-fifth-state": -1.7,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.7,
+   "openai-math-cosmic-censorship-claim": 18.0,
+   "river-1-base-open-2-66t-team-of-four": -2.2,
    "sacbee-california-ai-chatbot-toy-moratorium": 1.2,
    "semafor-ai-labs-outside-safety-auditors-accord": 0.6,
-   "spacexsi-grok-5-beta-frontier": -1.7,
+   "spacexsi-grok-5-beta-frontier": -1.5,
    "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.1,
-   "therecord-european-banks-shut-online-services": -0.7,
-   "therecord-france-tax-site-offline-hacks": -1.0,
-   "thr-musk-grok-odyssey-movie-missed-deadline": -0.8,
-   "wa-companion-chatbot-law-takes-effect": 0.4
+   "therecord-european-banks-shut-online-services": -0.6,
+   "therecord-france-tax-site-offline-hacks": -0.9,
+   "thr-musk-grok-odyssey-movie-missed-deadline": -0.6,
+   "wa-companion-chatbot-law-takes-effect": 0.3
   }
  },
  "state": {
@@ -2149,21 +2160,21 @@
    ]
   },
   "crypto": {
-   "asOf": "08:14 ET",
+   "asOf": "09:51 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46946.0,
-     "chg": -5.12
+     "price": 46791.0,
+     "chg": -4.2
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1525.85,
-     "chg": -5.72
+     "price": 1511.72,
+     "chg": -5.82
     }
    ]
   },
@@ -2271,7 +2282,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "08:14 ET",
+   "asOf": "09:51 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2307,8 +2318,8 @@
      "key": "pm:which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "q": "Which AI labs will be acquired or acquihired before 2028?",
      "lead": "Inception Labs",
-     "p": 74,
-     "chg": 2,
+     "p": 72,
+     "chg": -1,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
      "v24": 89988
@@ -2317,5 +2328,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T15:18:00Z"
+ "next": "2027-01-02T16:18:00Z"
 }
