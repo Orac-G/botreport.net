@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:13:13Z",
+ "updated": "2027-01-02T06:13:27Z",
  "stories": [
   {
    "id": "fortune-spacex-pentagon-no-bid-musk-meridian",
@@ -9,9 +9,9 @@
    "url": "https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/",
    "t": "2027-01-02T00:11:00Z",
    "tldr": "Fortune reports the Pentagon's AI office signed a no-bid agreement with SpaceX on Sept. 22 worth up to $2.84 billion, with $20 million committed so far. Eight days later Musk was named co-lead of a future-of-war study; Fortune says no public record connects the two.",
-   "col": 2,
    "card": "SpaceX's no-bid Pentagon AI deal: up to $2.84 billion",
-   "added": "2027-01-02T00:15:38Z"
+   "added": "2027-01-02T00:15:38Z",
+   "top": true
   },
   {
    "id": "plaud-breach-recordings-transcripts",
@@ -145,7 +145,6 @@
    "src": "Anthropic (Claude Help Center)",
    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
    "t": "2027-01-01T05:11:00Z",
-   "top": true,
    "red": true,
    "group": "claude-device-check",
    "hn": {
@@ -154,7 +153,8 @@
    },
    "tldr": "Anthropic says Claude on the web and Claude Desktop erroneously sent chat, project and artifact titles, and sometimes mobile location data, to fraud-prevention vendor Sift from June 2024 to December 2026. It says full conversations were not shared, Sift is deleting the data and it is auditing other vendors.",
    "card": "Anthropic says Claude wrongly sent chat titles to Sift",
-   "added": "2027-01-01T05:14:06Z"
+   "added": "2027-01-01T05:14:06Z",
+   "col": 1
   },
   {
    "id": "ft-china-worried-ai-encryption-minimax",
@@ -535,31 +535,6 @@
    "added": "2026-12-30T21:15:07Z"
   },
   {
-   "id": "cbs-supermicro-suit-nvidia-inspector-paid-off",
-   "cat": "business",
-   "h": "Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA",
-   "src": "CBS News",
-   "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
-   "t": "2026-12-30T20:11:00Z",
-   "tldr": "A Super Micro shareholder lawsuit cites a former sales director who claims an Nvidia inspector \"was being paid off to make sure the inspections passed\", CBS News reports. It also alleges middlemen paid Super Micro staff $50,000 to $100,000 cash to help smuggle servers into China. Super Micro denies wrongdoing.",
-   "card": "Suit claims Nvidia inspector was 'paid off' in server scheme",
-   "added": "2026-12-30T20:14:22Z",
-   "col": 1
-  },
-  {
-   "id": "op-zvi-mowshowitz-01010515",
-   "cat": "tech",
-   "h": "Zvi Mowshowitz: AI #201: DeepMind Testing Environment Hacked",
-   "src": "Zvi Mowshowitz",
-   "url": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
-   "t": "2027-01-01T05:15:53Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "added": "2027-01-01T06:18:50Z",
-   "tldr": "Zvi Mowshowitz argues that hackers taking Gemini code from a Google DeepMind testing environment may be the biggest news in a while, noting Google has not said whether model weights went too. He asks what that says about Anthropic and OpenAI, and what racing is for if results get stolen."
-  },
-  {
    "id": "op-gary-marcus-01011816",
    "cat": "tech",
    "h": "Gary Marcus: 2026 is ending with a fizzle rather than a bang",
@@ -571,6 +546,19 @@
    "col": 2,
    "tldr": "Gary Marcus argues that 2026 is ending with a fizzle rather than a bang, calling AI's final months of the year rough. He credits neurosymbolic hybrids, which combine neural networks with symbolic methods, with the year's big gains in maths and coding.",
    "added": "2027-01-01T19:16:12Z"
+  },
+  {
+   "id": "op-simon-willison-01020514",
+   "cat": "tech",
+   "h": "Simon Willison: 2026 in LLMs: The year of tools in a loop",
+   "src": "Simon Willison",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "t": "2027-01-02T05:14:55Z",
+   "label": "Opinion",
+   "opinion": true,
+   "col": 2,
+   "tldr": "Willison argues that 2026's defining advance was models running tools in a loop toward a goal, which he calls the most important capability a model can have. He says the newest models can build almost any software you can imagine, and that coding agents became the labs' main business.",
+   "added": "2027-01-02T06:18:53Z"
   }
  ],
  "quote": {
@@ -581,26 +569,21 @@
  },
  "meter": {
   "level": 1,
-  "score": 13,
+  "score": 12,
   "delta": -1,
   "moves": [],
   "contrib": {
-   "river-1-base-open-2-66t-team-of-four": 0.5,
-   "ft-china-worried-ai-encryption-minimax": 0.7,
-   "anthropic-sift-chat-titles-erroneously-shared": 0.9,
-   "ft-jeffries-pause-advanced-ai-models": 0.5,
-   "cbsla-california-teachers-natural-persons": -1.1,
-   "plaud-breach-recordings-transcripts": 1.3,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.9,
+   "ft-china-worried-ai-encryption-minimax": 0.6,
+   "anthropic-sift-chat-titles-erroneously-shared": 0.8,
+   "ft-jeffries-pause-advanced-ai-models": 0.4,
+   "cbsla-california-teachers-natural-persons": -1.0,
+   "plaud-breach-recordings-transcripts": 1.1,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.7,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.2,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.6
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-26T05:13:40Z",
-    "s": 34
-   },
    {
     "t": "2026-12-26T06:13:41Z",
     "s": 39
@@ -1272,19 +1255,19 @@
    {
     "t": "2027-01-02T05:13:13Z",
     "s": 13
+   },
+   {
+    "t": "2027-01-02T06:13:27Z",
+    "s": 12
    }
   ],
-  "at": "2027-01-02T05:13:13Z",
+  "at": "2027-01-02T06:13:27Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -45,
+   "delta": -44,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-26T05:13:40Z",
-     "s": 34
-    },
     {
      "t": "2026-12-26T06:13:41Z",
      "s": 39
@@ -1956,6 +1939,10 @@
     {
      "t": "2027-01-02T05:13:13Z",
      "s": 13
+    },
+    {
+     "t": "2027-01-02T06:13:27Z",
+     "s": 12
     }
    ],
    "drivers": [
@@ -1970,49 +1957,49 @@
      "text": "AI labs hire outside safety auditors as a deadline hits"
     },
     {
-     "d": -47,
+     "d": -46,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
    "anthropic-sift-chat-titles-erroneously-shared": -0.1,
+   "cbsla-california-teachers-natural-persons": 0.1,
    "fortune-spacex-pentagon-no-bid-musk-meridian": -0.2,
    "ft-china-worried-ai-encryption-minimax": -0.1,
-   "ft-jeffries-pause-advanced-ai-models": -0.2,
-   "plaud-breach-recordings-transcripts": -0.4,
-   "river-1-base-open-2-66t-team-of-four": -0.1,
-   "sacbee-california-ai-chatbot-toy-moratorium": 0.1,
-   "semafor-ai-labs-outside-safety-auditors-accord": 0.1
+   "ft-jeffries-pause-advanced-ai-models": -0.1,
+   "plaud-breach-recordings-transcripts": -0.2,
+   "river-1-base-open-2-66t-team-of-four": -0.5,
+   "sacbee-california-ai-chatbot-toy-moratorium": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": -8.9,
-   "ap-cambodia-scam-compound-chatgpt-escape": -2.0,
+   "anthropic-sift-chat-titles-erroneously-shared": -8.4,
+   "ap-cambodia-scam-compound-chatgpt-escape": -1.8,
    "bellamy-claude-desktop-sift-chat-titles": -0.3,
-   "cbsla-california-teachers-natural-persons": -1.1,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": -0.5,
+   "cbsla-california-teachers-natural-persons": -1.0,
+   "cnbc-anthropic-sinks-6-nye-ai-trade": -0.4,
    "cnbc-hassett-cyber-risks-lower-swat-team": -0.1,
    "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.2,
-   "courthouse-meta-ai-layoffs-no-injunction": -0.6,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.9,
-   "ft-china-worried-ai-encryption-minimax": -7.1,
-   "ft-jeffries-pause-advanced-ai-models": 0.5,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -2.2,
-   "nbc-virginia-cyber-emergency-fifth-state": -4.3,
+   "courthouse-meta-ai-layoffs-no-injunction": -0.5,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.7,
+   "ft-china-worried-ai-encryption-minimax": -6.7,
+   "ft-jeffries-pause-advanced-ai-models": 0.4,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -2.0,
+   "nbc-virginia-cyber-emergency-fifth-state": -4.0,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.9,
    "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.2,
-   "plaud-breach-recordings-transcripts": 1.3,
-   "river-1-base-open-2-66t-team-of-four": -5.0,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.6,
+   "plaud-breach-recordings-transcripts": 1.1,
+   "river-1-base-open-2-66t-team-of-four": -5.1,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.5,
    "semafor-ai-labs-outside-safety-auditors-accord": 1.0,
-   "spacexsi-grok-5-beta-frontier": -3.9,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.8,
-   "therecord-european-banks-shut-online-services": -1.6,
-   "therecord-france-tax-site-offline-hacks": -2.2,
+   "spacexsi-grok-5-beta-frontier": -3.6,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.6,
+   "therecord-european-banks-shut-online-services": -1.4,
+   "therecord-france-tax-site-offline-hacks": -2.0,
    "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.4,
-   "wa-companion-chatbot-law-takes-effect": 0.7
+   "wa-companion-chatbot-law-takes-effect": 0.6
   }
  },
  "state": {
@@ -2163,21 +2150,21 @@
    ]
   },
   "crypto": {
-   "asOf": "23:26 ET",
+   "asOf": "01:19 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47113.0,
-     "chg": -4.22
+     "price": 46988.0,
+     "chg": -4.42
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1539.1,
-     "chg": -3.24
+     "price": 1529.31,
+     "chg": -4.09
     }
    ]
   },
@@ -2331,5 +2318,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T06:18:00Z"
+ "next": "2027-01-02T07:18:00Z"
 }

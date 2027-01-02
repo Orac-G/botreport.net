@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, January 2, 2027, 00:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, January 2, 2027, 01:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,13 +10,13 @@ Updated Saturday, January 2, 2027, 00:13 ET. Every headline links to the origina
 
 ## Top stories
 
+- [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
 - ['CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
 - [California PAUSES AI CHATBOT TOYS for under-16s... no making or selling them until 2031](https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html) (Sacramento Bee via Yahoo News)
-- [Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift since 2024... and some LOCATIONS](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) (Anthropic (Claude Help Center))
 
 ## All stories (newest first)
 
-- [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
+- [Simon Willison: 2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (Simon Willison · Opinion)
 - [A HACKER got into Plaud users' RECORDINGS and AI transcripts... customers told 16 DAYS later](https://security.plaud.ai/notice) (Plaud)
 - [California rules every public-school TEACHER must be a 'NATURAL PERSON'...](https://www.cbsnews.com/losangeles/news/california-new-laws-2027/) (CBS Los Angeles)
 - [Gary Marcus: 2026 is ending with a fizzle rather than a bang](https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather) (Marcus on AI · Opinion)
@@ -24,7 +24,7 @@ Updated Saturday, January 2, 2027, 00:13 ET. Every headline links to the origina
 - [TWO privacy slips in a week: Anthropic's CTO promises an AUDIT of its data collection and VENDORS...](https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html) (CNBC)
 - [The US school that swaps TEACHERS for screens and motivational 'GUIDES' is coming to LONDON...](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) (The Guardian)
 - [Musk's Grok 'ODYSSEY' movie MISSES his own year-end DEADLINE, Hollywood Reporter says](https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/) (Hollywood Reporter)
-- [Zvi Mowshowitz: AI #201: DeepMind Testing Environment Hacked](https://thezvi.substack.com/p/ai-201-deepmind-hacked) (Zvi Mowshowitz · Opinion)
+- [Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift since 2024... and some LOCATIONS](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) (Anthropic (Claude Help Center))
 - [MiniMax's latest model sets off ALARM BELLS in Beijing over AI's threat to ENCRYPTION, FT says](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e) (Financial Times · Analysis)
 - [At MIDNIGHT, New York and Illinois start making frontier AI developers report SAFETY INCIDENTS within 72 HOURS](https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html) (Newsweek)
 - [The FAA gets a FREE shot at owning up to 10% of the AI startup helping run AIR TRAFFIC...](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/) (TechCrunch)
@@ -53,7 +53,6 @@ Updated Saturday, January 2, 2027, 00:13 ET. Every headline links to the origina
 - [China set to start with MEASURED retaliation as tough US AI-chip curbs become law, Japan Times says](https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/) (Japan Times)
 - [A drone that HUNTS DRONES ships to SOCOM, the Marines and UKRAINE...](https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/) (Defense News)
 - [Hackers DRAIN a reported $36 MILLION from AI network Bittensor... chain HALTED as its founder vows to repay users](https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack) (CoinDesk)
-- [Super Micro suit CLAIMS an NVIDIA inspector was 'PAID OFF'... and staff got CASH to smuggle to CHINA](https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/) (CBS News)
 
 ## Quote of the Day
 
@@ -62,15 +61,15 @@ Updated Saturday, January 2, 2027, 00:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **13/100, Routine (level 1 of 5), down 45 in 24 hours.**
+How Sci-Fi is Today? **12/100, Routine (level 1 of 5), down 44 in 24 hours.**
 
 What moved it:
 
 - Hacker got into Plaud users' recordings and AI transcripts (+1)
 - AI labs hire outside safety auditors as a deadline hits (+1)
-- Older stories cooling off (-47)
+- Older stories cooling off (-46)
 
-Last 24 hours: 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET, 39 at 09:14 ET, 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET, 17 at 21:13 ET, 13 at 00:13 ET.
+Last 24 hours: 52 at 04:13 ET, 45 at 07:14 ET, 37 at 10:13 ET, 43 at 13:13 ET, 35 at 16:13 ET, 21 at 19:14 ET, 15 at 22:13 ET, 12 at 01:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
