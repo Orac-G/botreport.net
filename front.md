@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 21:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 22:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -62,15 +62,15 @@ Updated Friday, January 1, 2027, 21:13 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **17/100, Routine (level 1 of 5), down 39 in 24 hours.**
+How Sci-Fi is Today? **15/100, Routine (level 1 of 5), down 40 in 24 hours.**
 
 What moved it:
 
-- Hacker got into Plaud users' recordings and AI transcripts (+3)
-- SpaceX's no-bid Pentagon AI deal: up to $2.84 billion (+2)
-- Older stories cooling off (-44)
+- Hacker got into Plaud users' recordings and AI transcripts (+2)
+- SpaceX's no-bid Pentagon AI deal: up to $2.84 billion (+1)
+- Older stories cooling off (-43)
 
-Last 24 hours: 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET, 39 at 09:14 ET, 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET, 17 at 21:13 ET.
+Last 24 hours: 55 at 22:13 ET, 56 at 01:13 ET, 52 at 04:13 ET, 45 at 07:14 ET, 37 at 10:13 ET, 43 at 13:13 ET, 35 at 16:13 ET, 21 at 19:14 ET, 15 at 22:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
