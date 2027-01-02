@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, January 2, 2027, 06:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, January 2, 2027, 07:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -11,18 +11,18 @@ Updated Saturday, January 2, 2027, 06:14 ET. Every headline links to the origina
 ## Top stories
 
 - [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
-- ['CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
-- [California PAUSES AI CHATBOT TOYS for under-16s... no making or selling them until 2031](https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html) (Sacramento Bee via Yahoo News)
+- [A HACKER got into Plaud users' RECORDINGS and AI transcripts... customers told 16 DAYS later](https://security.plaud.ai/notice) (Plaud)
 
 ## All stories (newest first)
 
 - [Brussels set to SHAKE UP EU copyright law for the age of AI... so publishers and musicians get a 'FAIR DEAL', FT says](https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0) (Financial Times)
 - [Simon Willison: 2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (Simon Willison · Opinion)
-- [A HACKER got into Plaud users' RECORDINGS and AI transcripts... customers told 16 DAYS later](https://security.plaud.ai/notice) (Plaud)
 - [California rules every public-school TEACHER must be a 'NATURAL PERSON'...](https://www.cbsnews.com/losangeles/news/california-new-laws-2027/) (CBS Los Angeles)
 - [Gary Marcus: 2026 is ending with a fizzle rather than a bang](https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather) (Marcus on AI · Opinion)
 - [Incoming Speaker JEFFRIES calls for a PAUSE of advanced AI models, he tells FT...](https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38) (Financial Times)
 - [TWO privacy slips in a week: Anthropic's CTO promises an AUDIT of its data collection and VENDORS...](https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html) (CNBC)
+- ['CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
+- [California PAUSES AI CHATBOT TOYS for under-16s... no making or selling them until 2031](https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html) (Sacramento Bee via Yahoo News)
 - [The US school that swaps TEACHERS for screens and motivational 'GUIDES' is coming to LONDON...](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) (The Guardian)
 - [Musk's Grok 'ODYSSEY' movie MISSES his own year-end DEADLINE, Hollywood Reporter says](https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/) (Hollywood Reporter)
 - [China's first AI law draft orders firms to prevent 'AUTONOMOUS ESCAPE'... and Beijing could even order AI DESTROYED, an expert says](https://www.yahoo.com/news/world/articles/china-calls-strict-controls-ai-070345020.html) (AP)
@@ -47,7 +47,6 @@ Updated Saturday, January 2, 2027, 06:14 ET. Every headline links to the origina
 - [China issues a SECOND URGENT ALERT in three days... AI hackers are DRAINING corporate bank accounts, SCMP says](https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts) (SCMP)
 - ['A LOT OF LUCK': Amodei says Anthropic AVOIDED being compromised by this week's attacks...](https://euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft) (Euronews)
 - [Data centre builders now hand CHEQUES to households... and put residents on the PAYROLL as advocates, FT reports](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5) (Financial Times)
-- ['BEATEN AND EXHAUSTED': hedge funds suffer in the AI rout... on track for their WORST YEAR since 2022, FT says](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066) (Financial Times)
 - [Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...](https://www.hallattorneys.com/dockets/anthropic) (Boswell v. Anthropic (N.D. Cal.))
 - [OpenAI's hardware chief WON'T RULE OUT building its OWN CHIP FAB... 'go full full full VERTICAL'](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical) (Semafor)
 - [NIST DEPRECATES the widely used P-256 encryption NOW after frontier labs' code-breaking ADVANCES... DISALLOWED after 2027](https://csrc.nist.gov/projects/crypto-transitions) (NIST)
@@ -61,15 +60,15 @@ Updated Saturday, January 2, 2027, 06:14 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **32/100, Curious (level 2 of 5), down 9 in 24 hours.**
+How Sci-Fi is Today? **31/100, Curious (level 2 of 5), down 14 in 24 hours.**
 
 What moved it:
 
-- OpenAI's machine claims cosmic censorship fails (+22)
-- Brussels to rework EU copyright for AI, FT says (+1)
-- Older stories cooling off (-32)
+- OpenAI's machine claims cosmic censorship fails (+21)
+- California PAUSES AI CHATBOT TOYS for under-16s... no making... (+1)
+- Older stories cooling off (-36)
 
-Last 24 hours: 39 at 09:14 ET, 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET, 17 at 21:13 ET, 13 at 00:13 ET, 38 at 03:18 ET, 32 at 06:14 ET.
+Last 24 hours: 45 at 07:14 ET, 37 at 10:13 ET, 43 at 13:13 ET, 35 at 16:13 ET, 21 at 19:14 ET, 15 at 22:13 ET, 12 at 01:13 ET, 36 at 04:13 ET, 31 at 07:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

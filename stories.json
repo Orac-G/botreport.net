@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:14:17Z",
+ "updated": "2027-01-02T12:14:25Z",
  "stories": [
   {
    "id": "openai-math-cosmic-censorship-claim",
@@ -66,8 +66,8 @@
    "t": "2027-01-01T21:11:00Z",
    "tldr": "Plaud, maker of AI voice recorders, says recordings, transcriptions and AI summaries of a subset of customers were accessed after it found unauthorized activity in its AWS cloud storage on December 15. It began contacting customers on December 31 and says it has no evidence the data was misused.",
    "card": "Hacker got into Plaud users' recordings and AI transcripts",
-   "col": 2,
-   "added": "2027-01-01T21:13:50Z"
+   "added": "2027-01-01T21:13:50Z",
+   "top": true
   },
   {
    "id": "cnbc-anthropic-audit-data-vendors-privacy",
@@ -142,7 +142,7 @@
    "tldr": "CrowdStrike documented 457 AI-enabled attacks in November, up from five in July, and its Adam Meyers told CBS News 'we're kind of already in the cyber winter.' Palo Alto Networks says its incident caseload has roughly quadrupled, and at least five US states have declared emergencies over AI-driven breaches.",
    "card": "AI-enabled attacks: 5 in July, 457 in November, CrowdStrike says",
    "added": "2027-01-01T12:16:05Z",
-   "top": true
+   "col": 2
   },
   {
    "id": "sacbee-california-ai-chatbot-toy-moratorium",
@@ -152,9 +152,9 @@
    "url": "https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html",
    "t": "2027-01-01T12:11:00Z",
    "tldr": "California's SB 867, among new AI rules the Sacramento Bee says take effect Jan. 1, pauses the making and selling of toys that use AI chatbots for children under 16 until 2031. Other new laws bar using AI to message public agencies.",
-   "top": true,
    "added": "2027-01-01T12:16:05Z",
-   "group": "california-ai-laws-2027"
+   "group": "california-ai-laws-2027",
+   "col": 1
   },
   {
    "id": "guardian-alpha-school-ai-london",
@@ -391,7 +391,7 @@
     "comments": 733
    },
    "tldr": "Security firm Mooth found ChatGPT Desktop on macOS sending local code diffs to an OpenAI analytics endpoint even with training and analytics off. OpenAI's Thibault Sottiaux blamed a bug shipped in June, said the feature is disabled and the uploads are being discarded, and said they went unused.",
-   "col": 1,
+   "col": 0,
    "card": "OpenAI admits a bug sent users' code diffs home",
    "added": "2026-12-31T16:13:51Z"
   },
@@ -485,18 +485,6 @@
    "added": "2026-12-31T07:14:23Z"
   },
   {
-   "id": "ft-hedge-funds-beaten-ai-rout",
-   "cat": "business",
-   "h": "'BEATEN AND EXHAUSTED': hedge funds suffer in the AI rout... on track for their WORST YEAR since 2022, FT says",
-   "src": "Financial Times",
-   "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066",
-   "t": "2026-12-31T07:11:00Z",
-   "tldr": "Hedge fund managers are suffering in the AI stock rout and are on track for their worst year since the 2022 tech sell-off, the Financial Times reports.",
-   "col": 0,
-   "card": "Hedge funds 'beaten and exhausted' by the AI rout, FT says",
-   "added": "2026-12-31T07:14:23Z"
-  },
-  {
    "id": "suit-boswell-anthropic-claude-desktop-spyware",
    "cat": "tech",
    "h": "Claude users SUE Anthropic, calling its hidden device check 'SPYWARE'...",
@@ -560,7 +548,7 @@
    "added": "2027-01-02T06:18:53Z",
    "hn": {
     "url": "https://news.ycombinator.com/item?id=51154827",
-    "comments": 100
+    "comments": 145
    }
   },
   {
@@ -584,8 +572,8 @@
  },
  "meter": {
   "level": 2,
-  "score": 32,
-  "delta": -2,
+  "score": 31,
+  "delta": -1,
   "moves": [
    {
     "d": -1,
@@ -594,19 +582,14 @@
    }
   ],
   "contrib": {
-   "plaud-breach-recordings-transcripts": 0.3,
    "fortune-spacex-pentagon-no-bid-musk-meridian": 0.2,
-   "ft-brussels-eu-copyright-ai-shakeup": 1.0,
-   "openai-math-cosmic-censorship-claim": 21.6,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.3,
-   "cbsla-california-teachers-natural-persons": -0.6
+   "ft-brussels-eu-copyright-ai-shakeup": 0.8,
+   "openai-math-cosmic-censorship-claim": 20.6,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.2,
+   "cbsla-california-teachers-natural-persons": -0.5
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-26T11:15:11Z",
-    "s": 35
-   },
    {
     "t": "2026-12-26T12:17:39Z",
     "s": 44
@@ -1278,19 +1261,19 @@
    {
     "t": "2027-01-02T11:14:17Z",
     "s": 32
+   },
+   {
+    "t": "2027-01-02T12:14:25Z",
+    "s": 31
    }
   ],
-  "at": "2027-01-02T11:14:17Z",
+  "at": "2027-01-02T12:14:25Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -9,
+   "delta": -14,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-26T11:15:11Z",
-     "s": 35
-    },
     {
      "t": "2026-12-26T12:17:39Z",
      "s": 44
@@ -1962,56 +1945,62 @@
     {
      "t": "2027-01-02T11:14:17Z",
      "s": 32
+    },
+    {
+     "t": "2027-01-02T12:14:25Z",
+     "s": 31
     }
    ],
    "drivers": [
     {
-     "d": 22,
+     "d": 21,
      "id": "openai-math-cosmic-censorship-claim",
      "text": "OpenAI's machine claims cosmic censorship fails"
     },
     {
      "d": 1,
-     "id": "ft-brussels-eu-copyright-ai-shakeup",
-     "text": "Brussels to rework EU copyright for AI, FT says"
+     "id": "sacbee-california-ai-chatbot-toy-moratorium",
+     "text": "California PAUSES AI CHATBOT TOYS for under-16s... no making..."
     },
     {
-     "d": -32,
+     "d": -36,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sift-chat-titles-erroneously-shared": -0.4,
+   "cbsla-california-teachers-natural-persons": 0.1,
    "ft-brussels-eu-copyright-ai-shakeup": -0.2,
-   "openai-math-cosmic-censorship-claim": -1.1,
-   "plaud-breach-recordings-transcripts": -0.1
+   "openai-math-cosmic-censorship-claim": -1.0,
+   "plaud-breach-recordings-transcripts": -0.3,
+   "sacbee-california-ai-chatbot-toy-moratorium": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": -5.9,
-   "ap-cambodia-scam-compound-chatgpt-escape": -1.2,
-   "ap-china-draft-ai-law-autonomous-escape": -1.2,
+   "anthropic-sift-chat-titles-erroneously-shared": -5.0,
+   "ap-cambodia-scam-compound-chatgpt-escape": -1.0,
+   "ap-china-draft-ai-law-autonomous-escape": -0.9,
    "bellamy-claude-desktop-sift-chat-titles": -0.2,
-   "cbsla-california-teachers-natural-persons": -0.6,
+   "cbs-cyber-winter-457-ai-attacks": -6.7,
+   "cbsla-california-teachers-natural-persons": -0.5,
    "fortune-spacex-pentagon-no-bid-musk-meridian": 0.2,
-   "ft-brussels-eu-copyright-ai-shakeup": 1.0,
-   "ft-china-worried-ai-encryption-minimax": -4.7,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -1.3,
-   "nbc-virginia-cyber-emergency-fifth-state": -2.6,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": 1.0,
-   "openai-math-cosmic-censorship-claim": 21.6,
-   "plaud-breach-recordings-transcripts": 0.3,
-   "river-1-base-open-2-66t-team-of-four": -3.3,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.3,
-   "semafor-ai-labs-outside-safety-auditors-accord": 0.7,
-   "spacexsi-grok-5-beta-frontier": -2.3,
+   "ft-brussels-eu-copyright-ai-shakeup": 0.8,
+   "ft-china-worried-ai-encryption-minimax": -4.0,
+   "guardian-alpha-school-ai-london": -2.2,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -1.1,
+   "nbc-virginia-cyber-emergency-fifth-state": -2.2,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.8,
+   "openai-math-cosmic-censorship-claim": 20.6,
+   "river-1-base-open-2-66t-team-of-four": -2.8,
+   "sacbee-california-ai-chatbot-toy-moratorium": 0.9,
+   "semafor-ai-labs-outside-safety-auditors-accord": 0.6,
+   "spacexsi-grok-5-beta-frontier": -2.0,
    "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.2,
-   "therecord-european-banks-shut-online-services": -0.9,
-   "therecord-france-tax-site-offline-hacks": -1.3,
-   "thr-musk-grok-odyssey-movie-missed-deadline": -1.5,
-   "wa-companion-chatbot-law-takes-effect": 0.5
+   "therecord-european-banks-shut-online-services": -0.8,
+   "therecord-france-tax-site-offline-hacks": -1.1,
+   "thr-musk-grok-odyssey-movie-missed-deadline": -1.1,
+   "wa-companion-chatbot-law-takes-effect": 0.4
   }
  },
  "state": {
@@ -2162,7 +2151,7 @@
    ]
   },
   "crypto": {
-   "asOf": "06:14 ET",
+   "asOf": "06:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
@@ -2284,7 +2273,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "06:14 ET",
+   "asOf": "06:15 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
@@ -2330,5 +2319,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T12:18:00Z"
+ "next": "2027-01-02T13:18:00Z"
 }
