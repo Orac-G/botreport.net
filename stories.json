@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:14:39Z",
+ "updated": "2027-01-02T19:15:15Z",
  "stories": [
   {
    "id": "openai-math-cosmic-censorship-claim",
@@ -30,14 +30,14 @@
    "t": "2027-01-02T18:11:00Z",
    "tldr": "President Donald Trump allowed legislation tightening curbs on Chinese access to advanced US chip technology to become law without his signature, Reuters reports via SCMP. Congress passed the bill unanimously in December after the Nvidia scandal, and Beijing has warned it will take countermeasures.",
    "card": "US AI-chip curbs on China become law without Trump's signature",
-   "col": 2,
    "img": {
     "src": "img/donald-trump.jpg",
     "alt": "President Donald Trump",
     "credit": "Daniel Torok / Public domain",
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
    },
-   "added": "2027-01-02T18:15:04Z"
+   "added": "2027-01-02T18:15:04Z",
+   "top": true
   },
   {
    "id": "ft-brussels-eu-copyright-ai-shakeup",
@@ -540,19 +540,6 @@
    "added": "2026-12-31T02:14:29Z"
   },
   {
-   "id": "op-gary-marcus-01011816",
-   "cat": "tech",
-   "h": "Gary Marcus: 2026 is ending with a fizzle rather than a bang",
-   "src": "Marcus on AI",
-   "url": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather",
-   "t": "2027-01-01T18:16:07Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 2,
-   "tldr": "Gary Marcus argues that 2026 is ending with a fizzle rather than a bang, calling AI's final months of the year rough. He credits neurosymbolic hybrids, which combine neural networks with symbolic methods, with the year's big gains in maths and coding.",
-   "added": "2027-01-01T19:16:12Z"
-  },
-  {
    "id": "op-simon-willison-01020514",
    "cat": "tech",
    "h": "Simon Willison: 2026 in LLMs: The year of tools in a loop",
@@ -595,32 +582,30 @@
   }
  ],
  "quote": {
-  "text": "We need to slow down the development of these advanced models and pause them until we can center the safety of the American people and humanity.",
-  "who": "Hakeem Jeffries, incoming Speaker of the U.S. House, calling for a pause on advanced AI in an interview with the Financial Times",
-  "url": "https://www.yahoo.com/news/politics/articles/jeffries-calls-slow-down-ai-181226061.html",
-  "day": "2027-01-01"
+  "text": "I think next year is going to be a cyber hurricane. It\u2019s already started. You already see elements of it",
+  "who": "Reid Hoffman, LinkedIn co-founder and investor, on cyber threats in the year ahead, in a Fortune Brainstorm AI interview",
+  "url": "https://fortune.com/2027/01/02/linkedin-founder-reid-hoffman-ai-layoffs-silicon-valley-investor/",
+  "day": "2027-01-02"
  },
  "meter": {
   "level": 2,
-  "score": 32,
-  "delta": 6,
-  "moves": [],
+  "score": 30,
+  "delta": -2,
+  "moves": [
+   {
+    "d": -1,
+    "why": "AI-chip curbs on China become LAW without Trump's SIGNATURE... Cong...",
+    "id": "scmp-us-chip-curbs-law-without-signature"
+   }
+  ],
   "contrib": {
    "ft-brussels-eu-copyright-ai-shakeup": 0.2,
-   "openai-math-cosmic-censorship-claim": 15.0,
-   "scmp-us-chip-curbs-law-without-signature": 7.2,
-   "cbsla-california-teachers-natural-persons": -0.3
+   "openai-math-cosmic-censorship-claim": 14.7,
+   "scmp-us-chip-curbs-law-without-signature": 5.8,
+   "cbsla-california-teachers-natural-persons": -0.2
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-26T18:15:30Z",
-    "s": 41
-   },
-   {
-    "t": "2026-12-26T19:14:34Z",
-    "s": 39
-   },
    {
     "t": "2026-12-26T20:13:49Z",
     "s": 37
@@ -1288,23 +1273,19 @@
    {
     "t": "2027-01-02T18:14:22Z",
     "s": 32
+   },
+   {
+    "t": "2027-01-02T19:15:15Z",
+    "s": 30
    }
   ],
-  "at": "2027-01-02T18:14:22Z",
+  "at": "2027-01-02T19:15:15Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -11,
+   "delta": -10,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-26T18:15:30Z",
-     "s": 41
-    },
-    {
-     "t": "2026-12-26T19:14:34Z",
-     "s": 39
-    },
     {
      "t": "2026-12-26T20:13:49Z",
      "s": 37
@@ -1972,6 +1953,10 @@
     {
      "t": "2027-01-02T18:14:22Z",
      "s": 32
+    },
+    {
+     "t": "2027-01-02T19:15:15Z",
+     "s": 30
     }
    ],
    "drivers": [
@@ -1981,40 +1966,43 @@
      "text": "OpenAI's machine claims cosmic censorship fails"
     },
     {
-     "d": 7,
+     "d": 6,
      "id": "scmp-us-chip-curbs-law-without-signature",
      "text": "US AI-chip curbs on China become law without Trump's signature"
     },
     {
-     "d": -33,
+     "d": -31,
      "text": "Older stories cooling off"
     }
    ]
   },
-  "change": {},
+  "change": {
+   "cbsla-california-teachers-natural-persons": 0.1,
+   "openai-math-cosmic-censorship-claim": -0.3,
+   "scmp-us-chip-curbs-law-without-signature": -1.4
+  },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": -2.8,
-   "ap-cambodia-scam-compound-chatgpt-escape": -0.6,
+   "anthropic-sift-chat-titles-erroneously-shared": -2.6,
+   "ap-cambodia-scam-compound-chatgpt-escape": -0.5,
    "ap-china-draft-ai-law-autonomous-escape": -0.2,
-   "cbs-cyber-winter-457-ai-attacks": -1.9,
-   "cbsla-california-teachers-natural-persons": -0.3,
+   "cbs-cyber-winter-457-ai-attacks": -1.5,
+   "cbsla-california-teachers-natural-persons": 1.1,
    "cnbc-anthropic-audit-data-vendors-privacy": -0.3,
    "ft-brussels-eu-copyright-ai-shakeup": 0.2,
-   "ft-china-worried-ai-encryption-minimax": -2.2,
-   "ft-jeffries-pause-advanced-ai-models": -5.9,
-   "guardian-alpha-school-ai-london": -0.6,
+   "ft-china-worried-ai-encryption-minimax": -2.0,
+   "ft-jeffries-pause-advanced-ai-models": -4.9,
+   "guardian-alpha-school-ai-london": -0.5,
    "mooth-chatgpt-desktop-uploads-code-diffs": -0.6,
-   "nbc-virginia-cyber-emergency-fifth-state": -1.2,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.6,
-   "openai-math-cosmic-censorship-claim": 15.0,
-   "river-1-base-open-2-66t-team-of-four": -1.6,
-   "sacbee-california-ai-chatbot-toy-moratorium": 1.3,
-   "scmp-us-chip-curbs-law-without-signature": 7.2,
+   "nbc-virginia-cyber-emergency-fifth-state": -1.1,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.5,
+   "openai-math-cosmic-censorship-claim": 14.7,
+   "river-1-base-open-2-66t-team-of-four": -1.4,
+   "sacbee-california-ai-chatbot-toy-moratorium": 1.2,
+   "scmp-us-chip-curbs-law-without-signature": 5.8,
    "semafor-ai-labs-outside-safety-auditors-accord": 0.4,
-   "spacexsi-grok-5-beta-frontier": -1.1,
-   "therecord-european-banks-shut-online-services": -0.4,
+   "spacexsi-grok-5-beta-frontier": -1.0,
    "therecord-france-tax-site-offline-hacks": -0.6,
    "thr-musk-grok-odyssey-movie-missed-deadline": -0.3,
    "wa-companion-chatbot-law-takes-effect": 0.2
@@ -2168,21 +2156,21 @@
    ]
   },
   "crypto": {
-   "asOf": "12:13 ET",
+   "asOf": "14:15 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46885.0,
-     "chg": -4.8
+     "price": 47250.0,
+     "chg": -3.51
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1497.18,
-     "chg": -7.85
+     "price": 1501.78,
+     "chg": -6.73
     }
    ]
   },
@@ -2290,14 +2278,14 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "12:13 ET",
+   "asOf": "14:15 ET",
    "items": [
     {
      "key": "pm:will-trump-veto-the-chip-export-bill",
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
-     "p": 1,
-     "chg": -1,
+     "p": 2,
+     "chg": 0,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 144636
@@ -2306,7 +2294,7 @@
      "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
-     "p": 70,
+     "p": 71,
      "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
@@ -2316,8 +2304,8 @@
      "key": "pm:which-ai-companies-default-before-2028",
      "q": "Which AI companies default before 2028?",
      "lead": "Nscale",
-     "p": 30,
-     "chg": 2,
+     "p": 32,
+     "chg": 3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
      "v24": 91008
@@ -2336,5 +2324,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T19:18:00Z"
+ "next": "2027-01-02T20:18:00Z"
 }

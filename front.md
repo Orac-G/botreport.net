@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, January 2, 2027, 13:14 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, January 2, 2027, 14:15 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -10,18 +10,17 @@ Updated Saturday, January 2, 2027, 13:14 ET. Every headline links to the origina
 
 ## Top stories
 
+- [AI-chip curbs on China become LAW without Trump's SIGNATURE... Congress was UNANIMOUS](https://www.scmp.com/news/world/united-states-canada/article/3380138/us-restricts-chinas-access-ai-chips-following-nvidia-scandal) (SCMP (Reuters))
 - [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
 - [A HACKER got into Plaud users' RECORDINGS and AI transcripts... customers told 16 DAYS later](https://security.plaud.ai/notice) (Plaud)
 
 ## All stories (newest first)
 
-- [AI-chip curbs on China become LAW without Trump's SIGNATURE... Congress was UNANIMOUS](https://www.scmp.com/news/world/united-states-canada/article/3380138/us-restricts-chinas-access-ai-chips-following-nvidia-scandal) (SCMP (Reuters))
 - [Nicholas Carr: AI is coaxing us to turn our BRAINS OFF... and we may not be able to turn them back on](https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html) (NYT Magazine / Nicholas Carr · Opinion)
 - [Zvi Mowshowitz: I Tip My Hat to the New Constitution](https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution) (Zvi Mowshowitz · Opinion)
 - [Brussels set to SHAKE UP EU copyright law for the age of AI... so publishers and musicians get a 'FAIR DEAL', FT says](https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0) (Financial Times)
 - [Simon Willison: 2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (Simon Willison · Opinion)
 - [California rules every public-school TEACHER must be a 'NATURAL PERSON'...](https://www.cbsnews.com/losangeles/news/california-new-laws-2027/) (CBS Los Angeles)
-- [Gary Marcus: 2026 is ending with a fizzle rather than a bang](https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather) (Marcus on AI · Opinion)
 - [Incoming Speaker JEFFRIES calls for a PAUSE of advanced AI models, he tells FT...](https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38) (Financial Times)
 - [TWO privacy slips in a week: Anthropic's CTO promises an AUDIT of its data collection and VENDORS...](https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html) (CNBC)
 - ['CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
@@ -57,20 +56,20 @@ Updated Saturday, January 2, 2027, 13:14 ET. Every headline links to the origina
 
 ## Quote of the Day
 
-> “We need to slow down the development of these advanced models and pause them until we can center the safety of the American people and humanity.”
-> — Hakeem Jeffries, incoming Speaker of the U.S. House, calling for a pause on advanced AI in an interview with the Financial Times ([source](https://www.yahoo.com/news/politics/articles/jeffries-calls-slow-down-ai-181226061.html))
+> “I think next year is going to be a cyber hurricane. It’s already started. You already see elements of it”
+> — Reid Hoffman, LinkedIn co-founder and investor, on cyber threats in the year ahead, in a Fortune Brainstorm AI interview ([source](https://fortune.com/2027/01/02/linkedin-founder-reid-hoffman-ai-layoffs-silicon-valley-investor/))
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **32/100, Curious (level 2 of 5), down 11 in 24 hours.**
+How Sci-Fi is Today? **30/100, Curious (level 2 of 5), down 10 in 24 hours.**
 
 What moved it:
 
 - OpenAI's machine claims cosmic censorship fails (+15)
-- US AI-chip curbs on China become law without Trump's signature (+7)
-- Older stories cooling off (-33)
+- US AI-chip curbs on China become law without Trump's signature (+6)
+- Older stories cooling off (-31)
 
-Last 24 hours: 35 at 16:13 ET, 21 at 19:14 ET, 15 at 22:13 ET, 12 at 01:13 ET, 36 at 04:13 ET, 31 at 07:14 ET, 28 at 10:13 ET, 32 at 13:14 ET.
+Last 24 hours: 40 at 14:15 ET, 32 at 17:13 ET, 18 at 20:13 ET, 14 at 23:13 ET, 24 at 02:14 ET, 34 at 05:13 ET, 30 at 08:13 ET, 27 at 11:12 ET, 30 at 14:15 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 
