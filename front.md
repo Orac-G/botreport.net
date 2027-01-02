@@ -2,20 +2,20 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Saturday, January 2, 2027, 01:13 ET. Every headline links to the original reporting or primary source.
+Updated Saturday, January 2, 2027, 02:14 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
-- [China's first AI law draft orders firms to prevent 'AUTONOMOUS ESCAPE'... and Beijing could even order AI DESTROYED, an expert says: The draft, now open for public comment, would make AI providers, including those serving China, prevent 'extreme AI risks' such as loss of control and manipulation of humans, AP reports. More readings come before it becomes law.](https://www.yahoo.com/news/world/articles/china-calls-strict-controls-ai-070345020.html) (AP)
+- [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat: The Pentagon's AI office signed it on Sept. 22 and has committed $20 million so far, Fortune reports. No public record links it to Musk's war-study seat; a Pentagon official calls the deal an experiment.](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
 
 ## Top stories
 
-- [SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days before Musk's WAR-PANEL seat](https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/) (Fortune)
 - ['CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
 - [California PAUSES AI CHATBOT TOYS for under-16s... no making or selling them until 2031](https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html) (Sacramento Bee via Yahoo News)
 
 ## All stories (newest first)
 
+- [Brussels set to SHAKE UP EU copyright law for the age of AI... so publishers and musicians get a 'FAIR DEAL', FT says](https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0) (Financial Times)
 - [Simon Willison: 2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (Simon Willison · Opinion)
 - [A HACKER got into Plaud users' RECORDINGS and AI transcripts... customers told 16 DAYS later](https://security.plaud.ai/notice) (Plaud)
 - [California rules every public-school TEACHER must be a 'NATURAL PERSON'...](https://www.cbsnews.com/losangeles/news/california-new-laws-2027/) (CBS Los Angeles)
@@ -24,6 +24,7 @@ Updated Saturday, January 2, 2027, 01:13 ET. Every headline links to the origina
 - [TWO privacy slips in a week: Anthropic's CTO promises an AUDIT of its data collection and VENDORS...](https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html) (CNBC)
 - [The US school that swaps TEACHERS for screens and motivational 'GUIDES' is coming to LONDON...](https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london) (The Guardian)
 - [Musk's Grok 'ODYSSEY' movie MISSES his own year-end DEADLINE, Hollywood Reporter says](https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/) (Hollywood Reporter)
+- [China's first AI law draft orders firms to prevent 'AUTONOMOUS ESCAPE'... and Beijing could even order AI DESTROYED, an expert says](https://www.yahoo.com/news/world/articles/china-calls-strict-controls-ai-070345020.html) (AP)
 - [Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift since 2024... and some LOCATIONS](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) (Anthropic (Claude Help Center))
 - [MiniMax's latest model sets off ALARM BELLS in Beijing over AI's threat to ENCRYPTION, FT says](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e) (Financial Times · Analysis)
 - [At MIDNIGHT, New York and Illinois start making frontier AI developers report SAFETY INCIDENTS within 72 HOURS](https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html) (Newsweek)
@@ -61,15 +62,15 @@ Updated Saturday, January 2, 2027, 01:13 ET. Every headline links to the origina
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **12/100, Routine (level 1 of 5), down 44 in 24 hours.**
+How Sci-Fi is Today? **24/100, Curious (level 2 of 5), down 30 in 24 hours.**
 
 What moved it:
 
-- Hacker got into Plaud users' recordings and AI transcripts (+1)
-- AI labs hire outside safety auditors as a deadline hits (+1)
-- Older stories cooling off (-46)
+- SpaceX's no-bid Pentagon AI deal: up to $2.84 billion (+11)
+- Brussels to rework EU copyright for AI, FT says (+3)
+- Older stories cooling off (-44)
 
-Last 24 hours: 52 at 04:13 ET, 45 at 07:14 ET, 37 at 10:13 ET, 43 at 13:13 ET, 35 at 16:13 ET, 21 at 19:14 ET, 15 at 22:13 ET, 12 at 01:13 ET.
+Last 24 hours: 49 at 05:12 ET, 42 at 08:13 ET, 35 at 11:12 ET, 40 at 14:15 ET, 32 at 17:13 ET, 18 at 20:13 ET, 14 at 23:13 ET, 24 at 02:14 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

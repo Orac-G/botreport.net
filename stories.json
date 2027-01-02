@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-02T06:13:27Z",
+ "updated": "2027-01-02T07:14:40Z",
  "stories": [
+  {
+   "id": "ft-brussels-eu-copyright-ai-shakeup",
+   "cat": "politics",
+   "h": "Brussels set to SHAKE UP EU copyright law for the age of AI... so publishers and musicians get a 'FAIR DEAL', FT says",
+   "src": "Financial Times",
+   "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+   "t": "2027-01-02T07:11:00Z",
+   "tldr": "The European Commission is planning a review of the bloc's copyright legislation for the age of AI, to ensure publishers, musicians and other rights holders get a fair deal, the Financial Times reports.",
+   "col": 1,
+   "card": "Brussels to rework EU copyright for AI, FT says",
+   "added": "2027-01-02T07:14:54Z"
+  },
   {
    "id": "fortune-spacex-pentagon-no-bid-musk-meridian",
    "cat": "military",
@@ -11,7 +23,14 @@
    "tldr": "Fortune reports the Pentagon's AI office signed a no-bid agreement with SpaceX on Sept. 22 worth up to $2.84 billion, with $20 million committed so far. Eight days later Musk was named co-lead of a future-of-war study; Fortune says no public record connects the two.",
    "card": "SpaceX's no-bid Pentagon AI deal: up to $2.84 billion",
    "added": "2027-01-02T00:15:38Z",
-   "top": true
+   "lead": true,
+   "sub": "The Pentagon's AI office signed it on Sept. 22 and has committed $20 million so far, Fortune reports. No public record links it to Musk's war-study seat; a Pentagon official calls the deal an experiment.",
+   "img": {
+    "src": "img/the-pentagon.jpg",
+    "alt": "The Pentagon, headquarters of the US Department of Defense",
+    "credit": "Touch Of Light / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:The_Pentagon,_Headquarters_of_the_US_Department_of_Defense_(cropped2).jpg"
+   }
   },
   {
    "id": "plaud-breach-recordings-transcripts",
@@ -58,9 +77,6 @@
    "src": "AP",
    "url": "https://www.yahoo.com/news/world/articles/china-calls-strict-controls-ai-070345020.html",
    "t": "2027-01-01T08:11:00Z",
-   "red": true,
-   "lead": true,
-   "sub": "The draft, now open for public comment, would make AI providers, including those serving China, prevent 'extreme AI risks' such as loss of control and manipulation of humans, AP reports. More readings come before it becomes law.",
    "tldr": "China released a draft of its first comprehensive AI law making providers prevent 'extreme AI risks' such as autonomous escape and manipulation of humans, AP reports. It is open for comment and faces more readings; a Brookings fellow says it lets the government order AI shut down or destroyed.",
    "img": {
     "src": "img/xi-jinping.jpg",
@@ -69,7 +85,8 @@
     "creditUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped%2Bangle).jpg"
    },
    "card": "China's draft AI law: guard against 'autonomous escape'",
-   "added": "2027-01-01T08:16:10Z"
+   "added": "2027-01-01T08:16:10Z",
+   "col": 0
   },
   {
    "id": "ft-jeffries-pause-advanced-ai-models",
@@ -568,30 +585,34 @@
   "day": "2027-01-01"
  },
  "meter": {
-  "level": 1,
-  "score": 12,
-  "delta": -1,
-  "moves": [],
+  "level": 2,
+  "score": 24,
+  "delta": 12,
+  "moves": [
+   {
+    "d": 10,
+    "why": "SpaceX's NO-BID Pentagon AI deal: up to $2.84 BILLION... eight days...",
+    "id": "fortune-spacex-pentagon-no-bid-musk-meridian"
+   },
+   {
+    "d": 3,
+    "why": "Brussels set to SHAKE UP EU copyright law for the age of AI... so p...",
+    "id": "ft-brussels-eu-copyright-ai-shakeup"
+   }
+  ],
   "contrib": {
-   "ft-china-worried-ai-encryption-minimax": 0.6,
-   "anthropic-sift-chat-titles-erroneously-shared": 0.8,
-   "ft-jeffries-pause-advanced-ai-models": 0.4,
-   "cbsla-california-teachers-natural-persons": -1.0,
-   "plaud-breach-recordings-transcripts": 1.1,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.7,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.2,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.5
+   "ft-china-worried-ai-encryption-minimax": 0.5,
+   "anthropic-sift-chat-titles-erroneously-shared": 0.6,
+   "ft-jeffries-pause-advanced-ai-models": 0.3,
+   "cbsla-california-teachers-natural-persons": -0.8,
+   "plaud-breach-recordings-transcripts": 0.8,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 10.9,
+   "ft-brussels-eu-copyright-ai-shakeup": 2.6,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.1,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.4
   },
   "lastAdjust": 0,
   "history": [
-   {
-    "t": "2026-12-26T06:13:41Z",
-    "s": 39
-   },
-   {
-    "t": "2026-12-26T07:14:27Z",
-    "s": 36
-   },
    {
     "t": "2026-12-26T08:13:10Z",
     "s": 33
@@ -1259,23 +1280,19 @@
    {
     "t": "2027-01-02T06:13:27Z",
     "s": 12
+   },
+   {
+    "t": "2027-01-02T07:14:40Z",
+    "s": 24
    }
   ],
-  "at": "2027-01-02T06:13:27Z",
+  "at": "2027-01-02T07:14:40Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -44,
+   "delta": -30,
    "period": "in 24 hours",
    "line": [
-    {
-     "t": "2026-12-26T06:13:41Z",
-     "s": 39
-    },
-    {
-     "t": "2026-12-26T07:14:27Z",
-     "s": 36
-    },
     {
      "t": "2026-12-26T08:13:10Z",
      "s": 33
@@ -1943,61 +1960,67 @@
     {
      "t": "2027-01-02T06:13:27Z",
      "s": 12
+    },
+    {
+     "t": "2027-01-02T07:14:40Z",
+     "s": 24
     }
    ],
    "drivers": [
     {
-     "d": 1,
-     "id": "plaud-breach-recordings-transcripts",
-     "text": "Hacker got into Plaud users' recordings and AI transcripts"
+     "d": 11,
+     "id": "fortune-spacex-pentagon-no-bid-musk-meridian",
+     "text": "SpaceX's no-bid Pentagon AI deal: up to $2.84 billion"
     },
     {
-     "d": 1,
-     "id": "semafor-ai-labs-outside-safety-auditors-accord",
-     "text": "AI labs hire outside safety auditors as a deadline hits"
+     "d": 3,
+     "id": "ft-brussels-eu-copyright-ai-shakeup",
+     "text": "Brussels to rework EU copyright for AI, FT says"
     },
     {
-     "d": -46,
+     "d": -44,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sift-chat-titles-erroneously-shared": -0.1,
-   "cbsla-california-teachers-natural-persons": 0.1,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": -0.2,
+   "anthropic-sift-chat-titles-erroneously-shared": -0.2,
+   "cbsla-california-teachers-natural-persons": 0.2,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 10.2,
+   "ft-brussels-eu-copyright-ai-shakeup": 2.6,
    "ft-china-worried-ai-encryption-minimax": -0.1,
    "ft-jeffries-pause-advanced-ai-models": -0.1,
-   "plaud-breach-recordings-transcripts": -0.2,
-   "river-1-base-open-2-66t-team-of-four": -0.5,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.1,
+   "plaud-breach-recordings-transcripts": -0.3,
    "sacbee-california-ai-chatbot-toy-moratorium": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": -8.4,
-   "ap-cambodia-scam-compound-chatgpt-escape": -1.8,
+   "anthropic-sift-chat-titles-erroneously-shared": -7.9,
+   "ap-cambodia-scam-compound-chatgpt-escape": -1.7,
    "bellamy-claude-desktop-sift-chat-titles": -0.3,
-   "cbsla-california-teachers-natural-persons": -1.0,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": -0.4,
+   "cbsla-california-teachers-natural-persons": -0.8,
+   "cnbc-anthropic-sinks-6-nye-ai-trade": -0.3,
    "cnbc-hassett-cyber-risks-lower-swat-team": -0.1,
-   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.2,
-   "courthouse-meta-ai-layoffs-no-injunction": -0.5,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 0.7,
-   "ft-china-worried-ai-encryption-minimax": -6.7,
-   "ft-jeffries-pause-advanced-ai-models": 0.4,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -2.0,
-   "nbc-virginia-cyber-emergency-fifth-state": -4.0,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.9,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.2,
-   "plaud-breach-recordings-transcripts": 1.1,
-   "river-1-base-open-2-66t-team-of-four": -5.1,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.5,
-   "semafor-ai-labs-outside-safety-auditors-accord": 1.0,
-   "spacexsi-grok-5-beta-frontier": -3.6,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.6,
-   "therecord-european-banks-shut-online-services": -1.4,
-   "therecord-france-tax-site-offline-hacks": -2.0,
+   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.1,
+   "courthouse-meta-ai-layoffs-no-injunction": -0.4,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 10.9,
+   "ft-brussels-eu-copyright-ai-shakeup": 2.6,
+   "ft-china-worried-ai-encryption-minimax": -6.2,
+   "ft-jeffries-pause-advanced-ai-models": 0.3,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -1.9,
+   "nbc-virginia-cyber-emergency-fifth-state": -3.7,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": 1.0,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -0.1,
+   "plaud-breach-recordings-transcripts": 0.8,
+   "river-1-base-open-2-66t-team-of-four": -4.7,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.4,
+   "semafor-ai-labs-outside-safety-auditors-accord": 0.9,
+   "spacexsi-grok-5-beta-frontier": -3.4,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": -0.5,
+   "therecord-european-banks-shut-online-services": -1.3,
+   "therecord-france-tax-site-offline-hacks": -1.9,
    "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.4,
    "wa-companion-chatbot-law-takes-effect": 0.6
   }
@@ -2150,21 +2173,21 @@
    ]
   },
   "crypto": {
-   "asOf": "01:19 ET",
+   "asOf": "01:24 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 46988.0,
-     "chg": -4.42
+     "price": 46947.0,
+     "chg": -4.61
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1529.31,
-     "chg": -4.09
+     "price": 1527.17,
+     "chg": -4.45
     }
    ]
   },
@@ -2318,5 +2341,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T07:18:00Z"
+ "next": "2027-01-02T08:18:00Z"
 }
