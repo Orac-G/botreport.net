@@ -2,7 +2,7 @@
 
 > The front page of the AI revolution. Humanity's future, curated by machines.
 
-Updated Friday, January 1, 2027, 20:13 ET. Every headline links to the original reporting or primary source.
+Updated Friday, January 1, 2027, 21:13 ET. Every headline links to the original reporting or primary source.
 
 ## Lead
 
@@ -13,7 +13,6 @@ Updated Friday, January 1, 2027, 20:13 ET. Every headline links to the original 
 - ['CYBER WINTER': AI-enabled attacks went from FIVE in July to 457 in November, CrowdStrike says](https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/) (CBS News)
 - [California PAUSES AI CHATBOT TOYS for under-16s... no making or selling them until 2031](https://www.yahoo.com/news/politics/articles/5-laws-change-california-regulate-123000656.html) (Sacramento Bee via Yahoo News)
 - [Anthropic says Claude WRONGLY sent CHAT TITLES to fraud firm Sift since 2024... and some LOCATIONS](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) (Anthropic (Claude Help Center))
-- [AI labs hire OUTSIDE SAFETY AUDITORS by the year-end DEADLINE, spy chief Clayton tells Semafor](https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord) (Semafor)
 
 ## All stories (newest first)
 
@@ -28,9 +27,9 @@ Updated Friday, January 1, 2027, 20:13 ET. Every headline links to the original 
 - [Zvi Mowshowitz: AI #201: DeepMind Testing Environment Hacked](https://thezvi.substack.com/p/ai-201-deepmind-hacked) (Zvi Mowshowitz · Opinion)
 - [MiniMax's latest model sets off ALARM BELLS in Beijing over AI's threat to ENCRYPTION, FT says](https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e) (Financial Times · Analysis)
 - [At MIDNIGHT, New York and Illinois start making frontier AI developers report SAFETY INCIDENTS within 72 HOURS](https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html) (Newsweek)
-- [Simon Willison: Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) (Simon Willison · Opinion)
 - [The FAA gets a FREE shot at owning up to 10% of the AI startup helping run AIR TRAFFIC...](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/) (TechCrunch)
 - [A TEAM OF FOUR, 60 days: River releases a 2.66 TRILLION-parameter open model... and says it BEATS DeepSeek's base model](https://river.ai/river-1-base) (River · Company claim)
+- [AI labs hire OUTSIDE SAFETY AUDITORS by the year-end DEADLINE, spy chief Clayton tells Semafor](https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord) (Semafor)
 - [GROK 5 arrives... SpaceX says it BEATS all public models on its own tests, but an independent index ranks it behind ANTHROPIC and OPENAI](https://spacexsi.com/news/grok-5) (SpaceX Super Intelligence · Company claim)
 - [A FIFTH state this month declares a CYBER EMERGENCY... Virginia's governor says AI SPEEDS attacks](https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261) (NBC News)
 - [NO INJUNCTION for 25 Meta workers in the AI LAYOFFS fight... a federal court won't keep their PAY and BENEFITS coming](https://www.courthousenews.com/no-injunction-over-meta-ai-layoffs/) (Courthouse News)
@@ -63,15 +62,15 @@ Updated Friday, January 1, 2027, 20:13 ET. Every headline links to the original 
 
 ## Skynet-O-Meter
 
-How Sci-Fi is Today? **18/100, Routine (level 1 of 5), down 45 in 24 hours.**
+How Sci-Fi is Today? **17/100, Routine (level 1 of 5), down 39 in 24 hours.**
 
 What moved it:
 
 - Hacker got into Plaud users' recordings and AI transcripts (+3)
 - SpaceX's no-bid Pentagon AI deal: up to $2.84 billion (+2)
-- Older stories cooling off (-50)
+- Older stories cooling off (-44)
 
-Last 24 hours: 63 at 20:13 ET, 52 at 23:13 ET, 54 at 02:12 ET, 49 at 05:12 ET, 42 at 08:13 ET, 35 at 11:12 ET, 40 at 14:15 ET, 32 at 17:13 ET, 18 at 20:13 ET.
+Last 24 hours: 56 at 21:14 ET, 58 at 00:13 ET, 53 at 03:15 ET, 41 at 06:13 ET, 39 at 09:14 ET, 45 at 12:13 ET, 31 at 15:13 ET, 20 at 18:13 ET, 17 at 21:13 ET.
 
 How it's scored: Scored 0-100 every hour from what the AI news means, not how much of it there is. Each story is rated once for capability, autonomy and control, real-world harm and surprise; good news (a safeguard, a debunked scare) pulls the meter down. Big stories fade slowly, routine ones fast, related stories count once, and the lead and red headlines add a little. A curve keeps busy days from running away. Only the siren can reach Full Sci-Fi (80+).
 

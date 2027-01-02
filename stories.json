@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:13:23Z",
+ "updated": "2027-01-02T02:13:30Z",
  "stories": [
   {
    "id": "fortune-spacex-pentagon-no-bid-musk-meridian",
@@ -220,11 +220,11 @@
    "src": "Semafor",
    "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
    "t": "2026-12-31T23:11:00Z",
-   "top": true,
    "red": true,
    "tldr": "OpenAI, Anthropic, Meta and other signatories of the non-binding White House Accord on Super Intelligence hired independent firms to monitor their AI safety by a Dec. 31 deadline, intelligence director Jay Clayton told Semafor. The companies still have to define what makes a model safe.",
    "card": "AI labs hire outside safety auditors as a deadline hits",
-   "added": "2026-12-31T23:14:14Z"
+   "added": "2026-12-31T23:14:14Z",
+   "col": 1
   },
   {
    "id": "spacexsi-grok-5-beta-frontier",
@@ -547,19 +547,6 @@
    "col": 1
   },
   {
-   "id": "op-simon-willison-01010115",
-   "cat": "tech",
-   "h": "Simon Willison: Grok 5 and River-1-Base",
-   "src": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-   "t": "2027-01-01T01:15:29Z",
-   "label": "Opinion",
-   "opinion": true,
-   "col": 1,
-   "tldr": "Willison argues that Grok 5 and River-1-Base stand out less for their benchmarks than for their unusually detailed disclosure of training compute, parameters and costs. He welcomes that transparency, while noting he has not yet tried either model.",
-   "added": "2027-01-01T02:15:01Z"
-  },
-  {
    "id": "op-zvi-mowshowitz-01010515",
    "cat": "tech",
    "h": "Zvi Mowshowitz: AI #201: DeepMind Testing Environment Hacked",
@@ -569,7 +556,8 @@
    "label": "Opinion",
    "opinion": true,
    "col": 1,
-   "added": "2027-01-01T06:18:50Z"
+   "added": "2027-01-01T06:18:50Z",
+   "tldr": "Zvi Mowshowitz argues that hackers taking Gemini code from a Google DeepMind testing environment may be the biggest news in a while, noting Google has not said whether model weights went too. He asks what that says about Anthropic and OpenAI, and what racing is for if results get stolen."
   },
   {
    "id": "op-gary-marcus-01011816",
@@ -593,33 +581,28 @@
  },
  "meter": {
   "level": 1,
-  "score": 18,
-  "delta": -3,
+  "score": 17,
+  "delta": -1,
   "moves": [
    {
     "d": -1,
     "why": "A HACKER got into Plaud users' RECORDINGS and AI transcripts... cus...",
     "id": "plaud-breach-recordings-transcripts"
-   },
-   {
-    "d": -1,
-    "why": "A FIFTH state this month declares a CYBER EMERGENCY... Virginia's g...",
-    "id": "nbc-virginia-cyber-emergency-fifth-state"
    }
   ],
   "contrib": {
    "spacexsi-grok-5-beta-frontier": 0.5,
-   "river-1-base-open-2-66t-team-of-four": 0.8,
-   "ft-china-worried-ai-encryption-minimax": 1.1,
-   "anthropic-sift-chat-titles-erroneously-shared": 1.4,
+   "river-1-base-open-2-66t-team-of-four": 0.7,
+   "ft-china-worried-ai-encryption-minimax": 1.0,
+   "anthropic-sift-chat-titles-erroneously-shared": 1.2,
    "cnbc-anthropic-audit-data-vendors-privacy": 0.1,
-   "cbs-cyber-winter-457-ai-attacks": 0.4,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.8,
+   "cbs-cyber-winter-457-ai-attacks": 0.3,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.7,
    "guardian-alpha-school-ai-london": 0.1,
-   "ft-jeffries-pause-advanced-ai-models": 1.3,
-   "cbsla-california-teachers-natural-persons": -1.4,
-   "plaud-breach-recordings-transcripts": 3.2,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 2.2,
+   "ft-jeffries-pause-advanced-ai-models": 1.0,
+   "cbsla-california-teachers-natural-persons": -1.3,
+   "plaud-breach-recordings-transcripts": 2.6,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 1.7,
    "semafor-ai-labs-outside-safety-auditors-accord": -0.2,
    "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.3
   },
@@ -1296,13 +1279,17 @@
    {
     "t": "2027-01-02T01:13:23Z",
     "s": 18
+   },
+   {
+    "t": "2027-01-02T02:13:30Z",
+    "s": 17
    }
   ],
-  "at": "2027-01-02T01:13:23Z",
+  "at": "2027-01-02T02:13:30Z",
   "formulaSince": "2026-11-24T20:11:07Z",
   "formula": 5,
   "show": {
-   "delta": -45,
+   "delta": -39,
    "period": "in 24 hours",
    "line": [
     {
@@ -1976,6 +1963,10 @@
     {
      "t": "2027-01-02T01:13:23Z",
      "s": 18
+    },
+    {
+     "t": "2027-01-02T02:13:30Z",
+     "s": 17
     }
    ],
    "drivers": [
@@ -1990,54 +1981,54 @@
      "text": "SpaceX's no-bid Pentagon AI deal: up to $2.84 billion"
     },
     {
-     "d": -50,
+     "d": -44,
      "text": "Older stories cooling off"
     }
    ]
   },
   "change": {
-   "anthropic-sift-chat-titles-erroneously-shared": -0.1,
+   "anthropic-sift-chat-titles-erroneously-shared": -0.2,
    "cbs-cyber-winter-457-ai-attacks": -0.1,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": -0.4,
+   "cbsla-california-teachers-natural-persons": 0.1,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": -0.5,
    "ft-china-worried-ai-encryption-minimax": -0.1,
    "ft-jeffries-pause-advanced-ai-models": -0.3,
-   "guardian-alpha-school-ai-london": -0.1,
-   "nbc-virginia-cyber-emergency-fifth-state": -0.7,
-   "plaud-breach-recordings-transcripts": -0.8,
-   "spacexsi-grok-5-beta-frontier": -0.1
+   "plaud-breach-recordings-transcripts": -0.6,
+   "river-1-base-open-2-66t-team-of-four": -0.1,
+   "sacbee-california-ai-chatbot-toy-moratorium": 0.1
   },
   "adjustRaw": 0,
   "adjustWhyWas": "",
   "change24": {
-   "anthropic-sift-chat-titles-erroneously-shared": 1.4,
-   "ap-cambodia-scam-compound-chatgpt-escape": -3.0,
-   "bellamy-claude-desktop-sift-chat-titles": -2.1,
-   "cbs-cyber-winter-457-ai-attacks": 0.4,
-   "cbsla-california-teachers-natural-persons": -1.4,
+   "anthropic-sift-chat-titles-erroneously-shared": 1.2,
+   "ap-cambodia-scam-compound-chatgpt-escape": -2.9,
+   "bellamy-claude-desktop-sift-chat-titles": -2.0,
+   "cbs-cyber-winter-457-ai-attacks": 0.3,
+   "cbsla-california-teachers-natural-persons": -1.3,
    "cnbc-anthropic-audit-data-vendors-privacy": 0.1,
-   "cnbc-anthropic-sinks-6-nye-ai-trade": -1.1,
+   "cnbc-anthropic-sinks-6-nye-ai-trade": -1.0,
    "cnbc-hassett-cyber-risks-lower-swat-team": -0.3,
-   "cnbc-xcel-20-year-hyperscaler-8b": -0.2,
-   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.5,
-   "courthouse-meta-ai-layoffs-no-injunction": -1.4,
-   "fortune-spacex-pentagon-no-bid-musk-meridian": 2.2,
-   "ft-china-worried-ai-encryption-minimax": 1.1,
-   "ft-jeffries-pause-advanced-ai-models": 1.3,
+   "cnbc-xcel-20-year-hyperscaler-8b": -0.1,
+   "courthouse-fcc-starcloud-88000-orbital-data-centers": -0.4,
+   "courthouse-meta-ai-layoffs-no-injunction": -1.2,
+   "fortune-spacex-pentagon-no-bid-musk-meridian": 1.7,
+   "ft-china-worried-ai-encryption-minimax": 1.0,
+   "ft-jeffries-pause-advanced-ai-models": 1.0,
    "guardian-alpha-school-ai-london": 0.1,
-   "mooth-chatgpt-desktop-uploads-code-diffs": -3.4,
-   "nbc-virginia-cyber-emergency-fifth-state": -6.7,
-   "newsweek-ny-illinois-frontier-ai-laws-jan1": -0.3,
-   "nist-deprecates-p256-frontier-labs-cryptanalysis": -1.1,
-   "plaud-breach-recordings-transcripts": 3.2,
-   "river-1-base-open-2-66t-team-of-four": -7.8,
-   "sacbee-california-ai-chatbot-toy-moratorium": -0.8,
-   "scmp-china-second-alert-ai-hackers-drain-accounts": -0.3,
+   "mooth-chatgpt-desktop-uploads-code-diffs": -3.2,
+   "nbc-virginia-cyber-emergency-fifth-state": -6.4,
+   "newsweek-ny-illinois-frontier-ai-laws-jan1": 0.7,
+   "nist-deprecates-p256-frontier-labs-cryptanalysis": -1.0,
+   "plaud-breach-recordings-transcripts": 2.6,
+   "river-1-base-open-2-66t-team-of-four": -7.4,
+   "sacbee-california-ai-chatbot-toy-moratorium": -0.7,
+   "scmp-china-second-alert-ai-hackers-drain-accounts": -0.2,
    "semafor-ai-labs-outside-safety-auditors-accord": 0.9,
-   "spacexsi-grok-5-beta-frontier": -5.6,
-   "techcrunch-faa-warrant-air-space-intelligence-10pct": -1.9,
-   "therecord-european-banks-shut-online-services": -2.4,
-   "therecord-france-tax-site-offline-hacks": -3.4,
-   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.7,
+   "spacexsi-grok-5-beta-frontier": -5.2,
+   "techcrunch-faa-warrant-air-space-intelligence-10pct": -1.6,
+   "therecord-european-banks-shut-online-services": -2.3,
+   "therecord-france-tax-site-offline-hacks": -3.2,
+   "therecord-singapore-hiv-clinic-ransom-ai-wave": -0.6,
    "wa-companion-chatbot-law-takes-effect": 0.9
   }
  },
@@ -2189,21 +2180,21 @@
    ]
   },
   "crypto": {
-   "asOf": "19:14 ET",
+   "asOf": "21:13 ET",
    "src": "CoinGecko \u00b7 24-hour change",
    "url": "https://www.coingecko.com/",
    "items": [
     {
      "sym": "BTC",
      "name": "Bitcoin",
-     "price": 47097.0,
-     "chg": -4.61
+     "price": 47213.0,
+     "chg": -4.05
     },
     {
      "sym": "ETH",
      "name": "Ether",
-     "price": 1541.27,
-     "chg": -3.78
+     "price": 1547.68,
+     "chg": -2.63
     }
    ]
   },
@@ -2311,7 +2302,7 @@
    "src": "Company announcements and original reports"
   },
   "odds": {
-   "asOf": "19:14 ET",
+   "asOf": "21:13 ET",
    "items": [
     {
      "key": "pm:which-ai-companies-default-before-2028",
@@ -2328,7 +2319,7 @@
      "q": "Will Trump veto the chip export bill?",
      "lead": "",
      "p": 2,
-     "chg": -2,
+     "chg": -3,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
      "v24": 50371
@@ -2337,8 +2328,8 @@
      "key": "pm:which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "q": "Which big tech companies will acquire or acquihire an AI lab before 2028?",
      "lead": "Nvidia",
-     "p": 69,
-     "chg": -3,
+     "p": 70,
+     "chg": -2,
      "src": "Polymarket",
      "url": "https://polymarket.com/event/which-big-tech-companies-will-acquire-or-acquihire-an-ai-lab-before-2028",
      "v24": 27839
@@ -2357,5 +2348,5 @@
    "src": "The most-traded AI markets, last 24 hrs"
   }
  },
- "next": "2027-01-02T02:18:00Z"
+ "next": "2027-01-02T03:18:00Z"
 }
